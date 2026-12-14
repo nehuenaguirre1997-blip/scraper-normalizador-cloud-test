@@ -11,7 +11,8 @@ from bs4 import XMLParsedAsHTMLWarning
 
 from config import EXIT_CODE_INCIDENTE_SCRAPER, INCIDENTE_FILE, OUT_DIR
 from core.memoria_evolutiva import cargar_progreso, guardar_progreso, respaldar_todos_los_estados_cloud
-from core.procesos import gestionar_cola_slots, slug_dominio
+from core.procesos import gestionar_cola_slots, quitar_www, slug_dominio
+from core.supabase_sync import respaldar_scrapers_generados_cloud
 from core.tiempo_cloud import debe_iniciar_cierre_limpio, resumen_tiempo
 from generador.radiografia import extraer_radiografia_pagina
 from generador.sintetizador import cargar_memoria_patrones, generar_codigo_scraper
@@ -88,6 +89,7 @@ def main() -> None:
             print(f"\n[CORTE PREVENTIVO] Deteniendo generación limpiamente ({resumen_tiempo()}).", flush=True)
             guardar_progreso(progreso, sync_nube=True)
             guardar_reporte(reporte)
+            respaldar_scrapers_generados_cloud()
             respaldar_todos_los_estados_cloud()
             return
 
@@ -104,9 +106,13 @@ def main() -> None:
         try:
             url_muestra, html_muestra, radiografia = extraer_radiografia_pagina(tienda)
         except Exception as e_rad:
-            print(f"  [DESCARTADA TRIAJE] Error descargando muestra ({e_rad})", flush=True)
-            progreso["descartados_triaje"].append(dom)
-            guardar_progreso(progreso, sync_nube=True)
+            err_txt = str(e_rad)
+            if "Timeout" in err_txt or "timed out" in err_txt:
+                print(f"  [OMITIDA TEMPORAL] Timeout descargando muestra ({err_txt[:120]})", flush=True)
+            else:
+                print(f"  [DESCARTADA TRIAJE] Error descargando muestra ({err_txt[:160]})", flush=True)
+                progreso["descartados_triaje"].append(dom)
+                guardar_progreso(progreso, sync_nube=True)
             continue
 
         sm_info = radiografia.get("sitemap_info", {})
@@ -142,13 +148,27 @@ def main() -> None:
             for intento in range(1, MAX_INTENTOS_INTERNOS + 1):
                 if debe_iniciar_cierre_limpio():
                     guardar_progreso(progreso, sync_nube=True)
+                    respaldar_scrapers_generados_cloud()
                     respaldar_todos_los_estados_cloud()
                     return
 
                 intentos_usados = intento
                 feedback = "" if intento == 1 else f"{msg}\nLOGS:\n{logs_run[-900:]}"
                 print(f"  -> Generando scraper (intento {intento}/{MAX_INTENTOS_INTERNOS})...", flush=True)
-                est, ana, codigo, modelo_usado = generar_codigo_scraper(radiografia, feedback_error=feedback)
+
+                try:
+                    est, ana, codigo, modelo_usado = generar_codigo_scraper(radiografia, feedback_error=feedback)
+                except ValueError as e_syn:
+                    msg = f"Error de sintaxis en código generado: {e_syn}. No uses ':=' ni asignaciones encadenadas."
+                    logs_run = ""
+                    print(f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] {msg}", flush=True)
+                    continue
+                except RuntimeError as e_api:
+                    msg = f"Fallo temporal de API Gemini: {e_api}"
+                    logs_run = ""
+                    print(f"     [ESPERA API {intento}/{MAX_INTENTOS_INTERNOS}] {str(e_api)[:140]}", flush=True)
+                    time.sleep(8)
+                    continue
 
                 estrategia_actual = f"{est} [{modelo_usado}]"
                 analisis_actual = ana
@@ -170,10 +190,14 @@ def main() -> None:
 
         evolucionar_tras_exito(dom, plat, estrategia_actual, ruta_scraper, duracion_ok, intentos_usados, retest_parche)
         info_ejec = promover_y_lanzar_scraper(dom, slug)
+        respaldar_scrapers_generados_cloud()
         print(f"  -> [EJECUCIÓN] {info_ejec}", flush=True)
 
+        dom_limpio = quitar_www(dom)
         if dom not in progreso["completados"]:
             progreso["completados"].append(dom)
+        if dom_limpio not in progreso.get("cola_ejecucion", []):
+            progreso.setdefault("cola_ejecucion", []).append(dom_limpio)
         guardar_progreso(progreso, sync_nube=True)
 
         reporte.append(
