@@ -90,7 +90,7 @@ def construir_contexto_memoria_compacto(plataforma: str) -> str:
 def parsear_respuesta_delimitada(texto_raw: str) -> Tuple[str, str, str]:
     m_est = re.search(r"===ESTRATEGIA===\s*(.*?)\s*===ANALISIS===", texto_raw, flags=re.DOTALL)
     m_ana = re.search(r"===ANALISIS===\s*(.*?)\s*===CODIGO===", texto_raw, flags=re.DOTALL)
-    m_cod = re.search(r"===CODIGO===\s*(.*)$", texto_raw, flags=re.DOTALL)
+    m_cod = re.search(r"===CODIGO===\s*(.*?)(?:\n===FIN===|\Z)", texto_raw, flags=re.DOTALL)
 
     estrategia = m_est.group(1).strip() if m_est else "Crawling AIMD + Anti-Facetas + JSON-LD/HTML"
     analisis = m_ana.group(1).strip() if m_ana else "Extracción de 5 campos con validación GS1"
@@ -104,6 +104,7 @@ def parsear_respuesta_delimitada(texto_raw: str) -> Tuple[str, str, str]:
             codigo_raw = re.sub(r"^```[a-zA-Z]*\n", "", codigo_raw)
             codigo_raw = re.sub(r"\n```$", "", codigo_raw).strip()
 
+    codigo_raw = codigo_raw.replace("\t", "    ")
     return estrategia, analisis, codigo_raw + "\n"
 
 
@@ -132,5 +133,8 @@ def generar_codigo_scraper(
         log_fn=lambda m: print(f"     -> {m}", flush=True),
     )
     estrategia, analisis, codigo = parsear_respuesta_delimitada(texto_resp)
-    compile(codigo, "<scraper_generado>", "exec")
+    try:
+        compile(codigo, "<scraper_generado>", "exec")
+    except SyntaxError as se:
+        raise ValueError(f"SyntaxError en código generado (línea {se.lineno}): {se.msg}") from se
     return estrategia, analisis, codigo, modelo_usado

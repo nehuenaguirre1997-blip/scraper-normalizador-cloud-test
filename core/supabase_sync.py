@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import glob
-import json
 import os
 import re
 import sqlite3
@@ -26,6 +25,7 @@ _STATS_SB = {"filas_subidas": 0, "lotes_enviados": 0}
 def obtener_cliente_supabase() -> Optional[Client]:
     global _CLIENTE_SB
     if not SUPABASE_URL or not SUPABASE_KEY:
+        print("[SUPABASE AVISO] Faltan SUPABASE_URL o SUPABASE_KEY en el entorno.", flush=True)
         return None
     if _CLIENTE_SB is None:
         _CLIENTE_SB = create_client(SUPABASE_URL, SUPABASE_KEY)
@@ -48,6 +48,24 @@ def _validar_ean_gs1(codigo: Any) -> Optional[str]:
     verificador = int(digitos[-1])
     suma = sum(int(ch) * (3 if idx % 2 == 0 else 1) for idx, ch in enumerate(reversed(cuerpo)))
     return digitos if ((10 - (suma % 10)) % 10) == verificador else None
+
+
+def _parsear_precio_seguro(valor: Any) -> Optional[float]:
+    if valor is None:
+        return None
+    if isinstance(valor, (int, float)):
+        return float(valor)
+    limpio = re.sub(r"[^\d.,]", "", str(valor)).strip()
+    if not limpio:
+        return None
+    if "," in limpio and "." in limpio:
+        limpio = limpio.replace(".", "").replace(",", ".")
+    elif "," in limpio:
+        limpio = limpio.replace(",", ".")
+    try:
+        return float(limpio)
+    except ValueError:
+        return None
 
 
 def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
@@ -104,7 +122,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                         "marca": mar_ok[:100],
                         "cat1": c1_ok[:100],
                         "cat2": c2_ok[:100],
-                        "precio": float(precio) if precio is not None else None,
+                        "precio": _parsear_precio_seguro(precio),
                         "url": str(url or "")[:400],
                         "tienda": tienda_origen[:80],
                         "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
@@ -112,7 +130,6 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                 )
 
             if lote_valido:
-                # returning="minimal" evita descargar de vuelta los registros insertados (ahorro máximo de egress)
                 sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
                     lote_valido,
                     on_conflict="ean",
@@ -130,7 +147,8 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
             conn.commit()
 
         conn.close()
-    except Exception:
+    except Exception as e:
+        print(f"[SUPABASE ERROR productos ({tienda_origen})]: {e}", flush=True)
         return total_subidos
 
     return total_subidos
@@ -154,8 +172,8 @@ def cargar_estado_cloud(clave: str) -> Optional[Dict[str, Any]]:
         resp = sb.table(SUPABASE_TABLA_ESTADO).select("payload").eq("clave", clave).limit(1).execute()
         if resp.data and isinstance(resp.data[0].get("payload"), dict):
             return resp.data[0]["payload"]
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"[SUPABASE ERROR cargar_estado ({clave})]: {e}", flush=True)
     return None
 
 
@@ -173,11 +191,11 @@ def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> None:
             on_conflict="clave",
             returning="minimal",
         ).execute()
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"[SUPABASE ERROR guardar_estado ({clave})]: {e}", flush=True)
+
 
 def respaldar_scrapers_generados_cloud() -> int:
-    """Sube el código fuente de scrapers_generados/scraper_*.py a Supabase (~4 KB c/u)."""
     sb = obtener_cliente_supabase()
     if sb is None or not os.path.isdir(OUT_DIR):
         return 0
@@ -197,12 +215,12 @@ def respaldar_scrapers_generados_cloud() -> int:
     try:
         sb.table("scrapers_codigo").upsert(lote, on_conflict="archivo", returning="minimal").execute()
         return len(lote)
-    except Exception:
+    except Exception as e:
+        print(f"[SUPABASE ERROR respaldar_scrapers]: {e}", flush=True)
         return 0
 
 
 def restaurar_scrapers_generados_cloud() -> int:
-    """Descarga los scrapers ya generados en corridas previas para ahorrar tokens de Gemini."""
     sb = obtener_cliente_supabase()
     if sb is None:
         return 0
@@ -217,5 +235,6 @@ def restaurar_scrapers_generados_cloud() -> int:
                     f.write(row["codigo"])
                 restaurados += 1
         return restaurados
-    except Exception:
+    except Exception as e:
+        print(f"[SUPABASE ERROR restaurar_scrapers]: {e}", flush=True)
         return 0
