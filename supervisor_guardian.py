@@ -21,7 +21,6 @@ from config import (
     MAX_INTENTOS_TOTALES_CON_PROGRESO,
     MAX_PROCESOS_SIMULTANEOS,
     MAX_SILENCIO_WORKER_SEG,
-    PROGRESO_FILE,
 )
 from core.gemini_pool import descubrir_api_keys, obtener_estadisticas_tokens
 from core.memoria_evolutiva import (
@@ -30,8 +29,18 @@ from core.memoria_evolutiva import (
     registrar_aprendizaje_evolutivo,
     respaldar_todos_los_estados_cloud,
 )
-from core.procesos import detener_todos_los_scrapers, gestionar_cola_slots, obtener_scrapers_activos
-from core.supabase_sync import obtener_estadisticas_supabase, sincronizar_todas_las_dbs
+from core.procesos import (
+    detener_todos_los_scrapers,
+    gestionar_cola_slots,
+    obtener_scrapers_activos,
+    quitar_www,
+)
+from core.supabase_sync import (
+    obtener_estadisticas_supabase,
+    respaldar_scrapers_generados_cloud,
+    restaurar_scrapers_generados_cloud,
+    sincronizar_todas_las_dbs,
+)
 from core.telegram_notifier import tg_enviar_mensaje
 from core.tiempo_cloud import debe_iniciar_cierre_limpio, resumen_tiempo
 from supervisor.auditor_vivo import ejecutar_bucle_auditor
@@ -87,10 +96,26 @@ def resolver_worker_script() -> str:
     raise FileNotFoundError("No se encontró 'generar_scrapers_no_vtex.py'.")
 
 
+def _reencolar_activos_antes_de_cerrar() -> int:
+    """Devuelve a la cola los scrapers que estaban corriendo para que la próxima corrida los retome."""
+    activos = list(obtener_scrapers_activos().keys())
+    if not activos:
+        return 0
+    prog = cargar_progreso()
+    cola_actual = [quitar_www(d) for d in prog.get("cola_ejecucion", [])]
+    nueva_cola = list(dict.fromkeys([quitar_www(d) for d in activos] + cola_actual))
+    prog["cola_ejecucion"] = nueva_cola
+    guardar_progreso(prog, sync_nube=False)
+    return len(activos)
+
+
 def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     registrar_log(f"\n[CIERRE LIMPIO] {motivo} | {resumen_tiempo()}")
+
+    reencolados = _reencolar_activos_antes_de_cerrar()
     detenidos = detener_todos_los_scrapers()
     subidas = sincronizar_todas_las_dbs()
+    scrapers_respaldados = respaldar_scrapers_generados_cloud()
     respaldar_todos_los_estados_cloud()
 
     st_tok = obtener_estadisticas_tokens()
@@ -100,13 +125,23 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     resumen = (
         f"⏸️ <b>Corte Limpio Cloud</b> ({motivo})\n"
         f"⏱️ <b>Tiempo:</b> {resumen_tiempo()}\n"
-        f"🛑 <b>Scrapers detenidos ordenadamente:</b> {detenidos}\n"
+        f"🛑 <b>Scrapers pausados y reencolados:</b> {detenidos} ({reencolados} listos para próxima corrida)\n"
+        f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
         f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (total corrida: {st_sb['filas_subidas']} filas / {st_sb['lotes_enviados']} lotes)\n"
         f"🧠 <b>Gemini ({keys_n} keys):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
         f"In: {st_tok['tokens_in']} / Out: {st_tok['tokens_out']} tokens"
     )
     registrar_log(resumen)
     tg_enviar_mensaje(resumen, parse_mode="HTML")
+
+
+def _reiniciar_proceso_actual() -> None:
+    """Reinicia el supervisor en caliente tanto en Linux (Cloud) como en Windows."""
+    detener_todos_los_scrapers()
+    sincronizar_todas_las_dbs()
+    respaldar_scrapers_generados_cloud()
+    respaldar_todos_los_estados_cloud()
+    os.execv(sys.executable, [sys.executable] + sys.argv)
 
 
 def _lector_stream(stream: Any, cola: queue.Queue[Optional[str]]) -> None:
@@ -138,10 +173,21 @@ def _puntaje_avance(incidente: Dict[str, Any]) -> Tuple[int, int]:
 def bucle_supervisor_worker() -> None:
     worker = resolver_worker_script()
     keys = descubrir_api_keys()
+
     registrar_log("=" * 78)
     registrar_log(f"SUPERVISOR MODULAR INICIADO | Worker: {worker} | Keys Gemini: {len(keys)} | {resumen_tiempo()}")
     registrar_log(f"Concurrencia máx: {MAX_PROCESOS_SIMULTANEOS} | Modo Cloud: {EN_CLOUD}")
     registrar_log("=" * 78)
+
+    # 1. Hidratar scrapers previos desde Supabase para no gastar tokens regenerándolos
+    restaurados = restaurar_scrapers_generados_cloud()
+    if restaurados > 0:
+        registrar_log(f"[SUPABASE] Restaurados {restaurados} scrapers previos desde la nube (0 tokens gastados).")
+
+    # 2. Despachar inmediatamente los scrapers que quedaron pendientes en cola_ejecucion
+    activos_init = gestionar_cola_slots()
+    if activos_init:
+        registrar_log(f"[COLA] Reactivados {len(activos_init)} scrapers pendientes: {list(activos_init.keys())}")
 
     threading.Thread(
         target=ejecutar_bucle_auditor,
@@ -154,6 +200,10 @@ def bucle_supervisor_worker() -> None:
     tracker_dominios: Dict[str, Dict[str, int]] = {}
 
     while True:
+        if EVENTO_AUTORESTART_GUARDIAN.is_set() and not puede_abrir_ui():
+            registrar_log("[GUARDIÁN] Aplicando auto-reinicio en caliente...")
+            _reiniciar_proceso_actual()
+
         if debe_iniciar_cierre_limpio():
             ejecutar_cierre_limpio_cloud("Ventana de tiempo GitHub Actions alcanzada (listo para próximo disparo)")
             return
@@ -177,14 +227,26 @@ def bucle_supervisor_worker() -> None:
         hot_reload = False
 
         while True:
+            if EVENTO_AUTORESTART_GUARDIAN.is_set() and not puede_abrir_ui():
+                proc.terminate()
+                _reiniciar_proceso_actual()
+
             if debe_iniciar_cierre_limpio():
                 proc.terminate()
+                try:
+                    proc.wait(timeout=4)
+                except subprocess.TimeoutExpired:
+                    proc.kill()
                 ejecutar_cierre_limpio_cloud("Límite preventivo antes de 6h en ejecución")
                 return
 
             if EVENTO_REINICIAR_WORKER.is_set():
                 hot_reload = True
                 proc.terminate()
+                try:
+                    proc.wait(timeout=4)
+                except subprocess.TimeoutExpired:
+                    proc.kill()
                 break
 
             try:
@@ -210,8 +272,12 @@ def bucle_supervisor_worker() -> None:
         rc = proc.wait()
 
         if rc == 0:
-            registrar_log("[GUARDIÁN] Worker sin tiendas pendientes. Vigilando procesos activos hasta finalizar...")
+            registrar_log("[GUARDIÁN] Worker sin tiendas pendientes. Vigilando scrapers activos hasta finalizar...")
             while True:
+                if EVENTO_AUTORESTART_GUARDIAN.is_set() and not puede_abrir_ui():
+                    _reiniciar_proceso_actual()
+                if EVENTO_REINICIAR_WORKER.is_set():
+                    break
                 if debe_iniciar_cierre_limpio():
                     ejecutar_cierre_limpio_cloud("Fin de ventana de tiempo mientras corrían scrapers")
                     return
@@ -220,6 +286,7 @@ def bucle_supervisor_worker() -> None:
                     ejecutar_cierre_limpio_cloud("Cola vacía y todos los scrapers completados")
                     return
                 time.sleep(20)
+            continue
 
         dominio = ""
         plataforma = "GENERAL"

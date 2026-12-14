@@ -175,3 +175,47 @@ def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> None:
         ).execute()
     except Exception:
         pass
+
+def respaldar_scrapers_generados_cloud() -> int:
+    """Sube el código fuente de scrapers_generados/scraper_*.py a Supabase (~4 KB c/u)."""
+    sb = obtener_cliente_supabase()
+    if sb is None or not os.path.isdir(OUT_DIR):
+        return 0
+    lote = []
+    ahora = datetime.now(timezone.utc).isoformat()
+    for ruta in sorted(glob.glob(os.path.join(OUT_DIR, "scraper_*.py"))):
+        nombre = os.path.basename(ruta)
+        try:
+            with open(ruta, "r", encoding="utf-8") as f:
+                codigo = f.read()
+            if len(codigo) > 100:
+                lote.append({"archivo": nombre, "codigo": codigo, "updated_at": ahora})
+        except Exception:
+            continue
+    if not lote:
+        return 0
+    try:
+        sb.table("scrapers_codigo").upsert(lote, on_conflict="archivo", returning="minimal").execute()
+        return len(lote)
+    except Exception:
+        return 0
+
+
+def restaurar_scrapers_generados_cloud() -> int:
+    """Descarga los scrapers ya generados en corridas previas para ahorrar tokens de Gemini."""
+    sb = obtener_cliente_supabase()
+    if sb is None:
+        return 0
+    os.makedirs(OUT_DIR, exist_ok=True)
+    try:
+        resp = sb.table("scrapers_codigo").select("archivo,codigo").execute()
+        restaurados = 0
+        for row in resp.data or []:
+            ruta = os.path.join(OUT_DIR, row["archivo"])
+            if not os.path.exists(ruta) and row.get("codigo"):
+                with open(ruta, "w", encoding="utf-8") as f:
+                    f.write(row["codigo"])
+                restaurados += 1
+        return restaurados
+    except Exception:
+        return 0
