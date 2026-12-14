@@ -93,6 +93,7 @@ def consultar_gemini_reparacion(
         "4. En todo scraper (`scrapers_generados/`), conservar siempre `appendleft(` para fichas y `append(` para paginación, y evitar sintaxis `:=` o asignaciones encadenadas.\n"
         "5. Si solo hay 1 nivel de categoría real en la tienda, repetir `cat1` en `cat2` en vez de dejar `cat2` vacío.\n"
         "6. Para archivos en `scrapers_generados/`, entregar script completo en `codigo_completo_nuevo` (sin ```).\n"
+        "9. PROHIBIDO calcular o fabricar EANs sintéticos/artificiales a partir de IDs o SKUs: si no hay EAN real en el HTML/JSON-LD, devolver `None`.\n"
         "7. Para módulos centrales (`config.py`, `generador/*.py`, `generar_scrapers_no_vtex.py`), entregar bloque literal exacto en `buscar_codigo` y `reemplazar_codigo`, y activar `reiniciar_worker=True` (NUNCA detener scrapers activos).\n"
         f"8. Tope de concurrencia: `MAX_PROCESOS_SIMULTANEOS` ({MAX_PROCESOS_SIMULTANEOS}).\n\n"
         f"CONTEXTO:\n{json.dumps(contexto, ensure_ascii=False, separators=(',', ':'))}"
@@ -148,6 +149,7 @@ def _reemplazar_tolerante(contenido: str, buscar: str, reemplazar: str) -> Optio
 
 
 def _validar_seguridad(ruta: str, codigo: str) -> Tuple[bool, str]:
+    
     if len(codigo.strip()) < 120:
         return False, "Código vacío o demasiado corto."
     try:
@@ -156,6 +158,8 @@ def _validar_seguridad(ruta: str, codigo: str) -> Tuple[bool, str]:
         return False, f"SyntaxError: {se}"
     if "scrapers_generados/" in ruta.replace("\\", "/"):
         low = codigo.lower()
+        if any(t in low for t in ("ean_sintetico", "generar_ean", "calcular_ean", "fake_ean", "synthetic_ean")):
+            return False, "El scraper intenta calcular EANs sintéticos prohibidos."
         if "def extraer_producto" not in codigo or "--db" not in codigo:
             return False, "Falta `extraer_producto` o `--db`."
         if not ("append(" in low and "appendleft(" in low):

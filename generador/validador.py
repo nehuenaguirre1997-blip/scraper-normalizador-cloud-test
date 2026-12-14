@@ -134,6 +134,8 @@ def auditar_db_prueba(db_path: str, ts_inicio: float) -> Tuple[int, List[Dict[st
 def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
     with open(ruta_py, "r", encoding="utf-8") as f:
         src = f.read().lower()
+    if any(t in src for t in ("ean_sintetico", "generar_ean", "calcular_ean", "fake_ean", "synthetic_ean")):
+        return False, "PROHIBIDO generar o calcular EANs sintéticos; extraer solo EAN real del HTML."
     if not any(t in src for t in ("page", "p=", "pagina", "next", "pagin", "offset", "start=")):
         return False, "Falta soporte de paginación en el código."
     if not ("append(" in src and "appendleft(" in src):
