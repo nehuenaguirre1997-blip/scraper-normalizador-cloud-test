@@ -1,0 +1,269 @@
+from __future__ import annotations
+
+import json
+import os
+import re
+import shutil
+import sqlite3
+import subprocess
+import sys
+import threading
+import time
+from datetime import datetime
+from typing import Any, Callable, Dict, List, Optional, Tuple
+
+from pydantic import BaseModel, Field
+
+from config import BACKUP_DIR, MAX_PROCESOS_SIMULTANEOS, OUT_DIR
+from core.gemini_pool import consultar_gemini_con_pool
+from core.memoria_evolutiva import registrar_aprendizaje_evolutivo
+from core.procesos import (
+    construir_mapa_slug_a_dominio,
+    detener_scraper_dominio,
+    lanzar_scraper_dominio,
+    quitar_www,
+    slug_dominio,
+)
+
+LOCK_PATCH = threading.Lock()
+
+
+class OpcionReparacion(BaseModel):
+    prioridad: int = Field(description="1 para principal, 2 para respaldo")
+    dominio_asociado: str = Field(default="")
+    titulo: str = Field(description="Título técnico breve (máx 65 caracteres)")
+    explicacion_detallada: str = Field(description="Qué se modificó y por qué resuelve el fallo")
+    archivo_objetivo: str = Field(description="Ruta relativa del .py a modificar")
+    comando_pip: str = Field(default="")
+    buscar_codigo: str = Field(default="")
+    reemplazar_codigo: str = Field(default="")
+    codigo_completo_nuevo: str = Field(default="")
+
+
+class PlanAutoreparacion(BaseModel):
+    respuesta_directa: str
+    causa_raiz: str
+    regla_preventiva_aprendida: str
+    reflexion_evolutiva: str
+    nuevos_params_url_basura: List[str] = Field(default_factory=list)
+    requiere_aplicar_codigo: bool = Field(default=True)
+    aplicar_todas_las_soluciones: bool = Field(default=False)
+    reiniciar_worker: bool = Field(default=False)
+    reiniciar_guardian: bool = Field(default=False)
+    dominios_scrapers_a_reiniciar: List[str] = Field(default_factory=list)
+    limpiar_marcas_genericas_db: bool = Field(default=False)
+    es_cambio_grande: bool = Field(default=False)
+    soluciones: List[OpcionReparacion]
+
+
+def compactar_radiografia_para_tokens(rad: Dict[str, Any]) -> Dict[str, Any]:
+    """Reduce en ~70% el peso en tokens de la radiografía manteniendo los selectores clave."""
+    if not isinstance(rad, dict):
+        return {}
+    return {
+        "dominio": rad.get("dominio"),
+        "plataforma": rad.get("plataforma_detectada"),
+        "url_muestra": rad.get("url_muestra_1"),
+        "ean_esperado": rad.get("ean_esperado_muestra_1"),
+        "meta_tags": dict(list((rad.get("meta_tags") or {}).items())[:8]),
+        "json_ld_1": (rad.get("json_ld_blocks") or [""])[0][:1200],
+        "breadcrumb_1": (rad.get("breadcrumbs_html") or [""])[0][:900],
+        "nodos_clave": (rad.get("nodos_marca_ean_html") or [])[:5],
+        "ventana_ean_1": (rad.get("contexto_codigo_alrededor_ean") or [""])[0][:700],
+        "sitemaps": (rad.get("sitemap_info") or {}).get("sitemaps_detectados", [])[:3],
+    }
+
+
+def consultar_gemini_reparacion(
+    contexto: Dict[str, Any],
+    log_fn: Optional[Callable[[str], None]] = None,
+) -> Tuple[PlanAutoreparacion, str]:
+    prompt = (
+        "Eres el núcleo evolutivo de un sistema modular de scraping en Python (Cloud/Local):\n"
+        "  A) `supervisor_guardian.py` y `supervisor/*.py` (auditoría, parches y control)\n"
+        "  B) `generar_scrapers_no_vtex.py` (triaje, radiografía, generación y validación)\n"
+        "  C) `scrapers_generados/scraper_*.py` (crawlers por tienda)\n\n"
+        "REGLAS ESTRICTAS:\n"
+        "1. Mantener `def extraer_producto(url: str, html: str) -> dict | None`, `--max-productos`, `--db` y tabla SQLite `productos`.\n"
+        "2. PROHIBIDO usar `'Genérica'` o `'Sin Marca'` como fallback: si falta marca real, devolver `None`.\n"
+        "3. SITEMAPS XML: extraer `<loc>` con regex, nunca con `html.parser`.\n"
+        "4. Para archivos en `scrapers_generados/`, entregar script completo en `codigo_completo_nuevo` (sin ```).\n"
+        "5. Para módulos centrales, entregar bloque literal en `buscar_codigo` y `reemplazar_codigo`.\n"
+        f"6. Tope de concurrencia: `MAX_PROCESOS_SIMULTANEOS` ({MAX_PROCESOS_SIMULTANEOS}).\n\n"
+        f"CONTEXTO:\n{json.dumps(contexto, ensure_ascii=False, separators=(',', ':'))}"
+    )
+
+    clave_cache = f"rep:{contexto.get('tipo')}:{contexto.get('dominio', '')}:{str(contexto.get('detalle_error', ''))[:120]}"
+    raw_json, modelo_usado = consultar_gemini_con_pool(
+        prompt=prompt,
+        schema_cls=PlanAutoreparacion,
+        clave_cache=clave_cache,
+        log_fn=log_fn,
+    )
+    return PlanAutoreparacion.model_validate_json(raw_json), modelo_usado
+
+
+def _hacer_backup(ruta_archivo: str) -> str:
+    if not os.path.exists(ruta_archivo):
+        return ""
+    os.makedirs(BACKUP_DIR, exist_ok=True)
+    ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+    destino = os.path.join(BACKUP_DIR, f"{ts}_{os.path.basename(ruta_archivo)}")
+    shutil.copy2(ruta_archivo, destino)
+    return destino
+
+
+def _limpiar_md(codigo: str) -> str:
+    c = codigo.strip()
+    if c.startswith("```"):
+        c = re.sub(r"^```[a-zA-Z]*\n", "", c)
+        c = re.sub(r"\n```$", "", c)
+    return c.strip() + "\n"
+
+
+def _reemplazar_tolerante(contenido: str, buscar: str, reemplazar: str) -> Optional[str]:
+    if buscar in contenido:
+        return contenido.replace(buscar, reemplazar, 1)
+    c_norm, b_norm, r_norm = contenido.replace("\r\n", "\n"), buscar.replace("\r\n", "\n"), reemplazar.replace("\r\n", "\n")
+    if b_norm in c_norm:
+        return c_norm.replace(b_norm, r_norm, 1)
+    return None
+
+
+def _validar_seguridad(ruta: str, codigo: str) -> Tuple[bool, str]:
+    if len(codigo.strip()) < 120:
+        return False, "Código vacío o demasiado corto."
+    try:
+        compile(codigo, ruta, "exec")
+    except SyntaxError as se:
+        return False, f"SyntaxError: {se}"
+    if "scrapers_generados/" in ruta.replace("\\", "/"):
+        if "def extraer_producto" not in codigo or "--db" not in codigo:
+            return False, "Falta `extraer_producto` o `--db`."
+    return True, "OK"
+
+
+def aplicar_opcion_reparacion(opcion: OpcionReparacion) -> Tuple[bool, str, str]:
+    with LOCK_PATCH:
+        detalles: List[str] = []
+        if opcion.comando_pip.strip():
+            pkg = opcion.comando_pip.strip()
+            res = subprocess.run([sys.executable, "-m", "pip", "install", pkg], capture_output=True, text=True)
+            if res.returncode != 0:
+                return False, f"Falló pip install {pkg}", ""
+            detalles.append(f"• Instalado: {pkg}")
+            if not opcion.buscar_codigo.strip() and not opcion.codigo_completo_nuevo.strip():
+                return True, f"Paquete {pkg} instalado", "\n".join(detalles)
+
+        ruta = opcion.archivo_objetivo.strip()
+        if not ruta:
+            return False, "Sin archivo_objetivo", ""
+
+        if opcion.codigo_completo_nuevo.strip() and "scrapers_generados" in ruta.replace("\\", "/"):
+            nuevo = _limpiar_md(opcion.codigo_completo_nuevo)
+            ok, msg = _validar_seguridad(ruta, nuevo)
+            if not ok:
+                return False, msg, ""
+            bk = _hacer_backup(ruta)
+            os.makedirs(os.path.dirname(ruta) or ".", exist_ok=True)
+            with open(ruta, "w", encoding="utf-8") as f:
+                f.write(nuevo)
+            detalles.append(f"• Actualizado: {ruta} (backup: {bk})")
+            return True, f"Scraper actualizado en {ruta}", "\n".join(detalles)
+
+        if not os.path.exists(ruta) or not opcion.buscar_codigo.strip():
+            return False, f"No se encontró '{ruta}' o bloque buscar_codigo", ""
+
+        with open(ruta, "r", encoding="utf-8") as f:
+            actual = f.read()
+        nuevo = _reemplazar_tolerante(actual, opcion.buscar_codigo, opcion.reemplazar_codigo)
+        if nuevo is None:
+            return False, f"Bloque no hallado en {ruta}", ""
+
+        ok, msg = _validar_seguridad(ruta, nuevo)
+        if not ok:
+            return False, msg, ""
+        bk = _hacer_backup(ruta)
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(nuevo)
+        detalles.append(f"• Parcheado: {ruta} (backup: {bk})")
+        return True, f"Parche aplicado en {ruta}", "\n".join(detalles)
+
+
+def depurar_db_al_rescatar(db_path: str, limpiar_genericas: bool = False, limpiar_visitadas_si_cero: bool = False) -> int:
+    if not os.path.exists(db_path):
+        return 0
+    try:
+        conn = sqlite3.connect(db_path, timeout=4.0)
+        cur = conn.cursor()
+        if limpiar_genericas:
+            cur.execute("DELETE FROM productos WHERE LOWER(TRIM(marca)) IN ('generica', 'genérica', 'sin marca', 'n/a', '')")
+        restantes = int(cur.execute("SELECT COUNT(*) FROM productos").fetchone()[0])
+        try:
+            if limpiar_visitadas_si_cero and restantes == 0:
+                cur.execute("DELETE FROM urls_visitadas")
+            else:
+                cur.execute("DELETE FROM urls_visitadas WHERE url NOT IN (SELECT url FROM productos)")
+        except sqlite3.Error:
+            pass
+        conn.commit()
+        conn.close()
+        return restantes
+    except Exception:
+        return 0
+
+
+def relanzar_scraper_en_vivo(dominio: str, limpiar_genericas: bool = False) -> Tuple[int, bool]:
+    dom_clean = quitar_www(dominio)
+    detener_scraper_dominio(dom_clean)
+    time.sleep(0.6)
+    db_path = os.path.join(OUT_DIR, f"datos_{slug_dominio(dom_clean)}.db")
+    conservados = depurar_db_al_rescatar(db_path, limpiar_genericas=limpiar_genericas, limpiar_visitadas_si_cero=True)
+    lanzado = lanzar_scraper_dominio(dom_clean, respetar_tope=True)
+    return conservados, lanzado
+
+
+def ejecutar_plan_multi_archivo(
+    plan: PlanAutoreparacion,
+    on_restart_worker: Callable[[], None],
+    on_restart_guardian: Callable[[], None],
+) -> Tuple[List[str], List[str]]:
+    aplicadas: List[str] = []
+    dominios_reparados: List[str] = []
+    mapa_slugs = construir_mapa_slug_a_dominio()
+
+    for sol in sorted(plan.soluciones, key=lambda s: s.prioridad):
+        ok, _msg, det = aplicar_opcion_reparacion(sol)
+        if ok:
+            aplicadas.append(f"• [{os.path.basename(sol.archivo_objetivo)}] {sol.titulo}: {sol.explicacion_detallada}\n  {det}")
+            if sol.dominio_asociado.strip():
+                dominios_reparados.append(quitar_www(sol.dominio_asociado))
+            elif "scraper_" in sol.archivo_objetivo:
+                m = re.search(r"scraper_([a-z0-9_]+)\.py", sol.archivo_objetivo)
+                if m:
+                    dominios_reparados.append(mapa_slugs.get(m.group(1), m.group(1).replace("_", ".")))
+            if not plan.aplicar_todas_las_soluciones:
+                break
+
+    if aplicadas:
+        registrar_aprendizaje_evolutivo(
+            "GENERAL",
+            plan.regla_preventiva_aprendida,
+            plan.reflexion_evolutiva,
+            plan.nuevos_params_url_basura,
+        )
+
+    relanzar = list(dict.fromkeys([quitar_www(d) for d in plan.dominios_scrapers_a_reiniciar if d.strip()] + dominios_reparados))
+    runtime_msgs: List[str] = []
+    for dom in relanzar:
+        cons, lanzado = relanzar_scraper_en_vivo(dom, limpiar_genericas=plan.limpiar_marcas_genericas_db)
+        runtime_msgs.append(f"{dom} {'relanzado' if lanzado else 'encolado'} ({cons} válidas)")
+
+    if plan.reiniciar_worker:
+        on_restart_worker()
+        runtime_msgs.append("Worker recargado")
+    if plan.reiniciar_guardian:
+        runtime_msgs.append("Guardián reiniciándose")
+        on_restart_guardian()
+
+    return aplicadas, runtime_msgs

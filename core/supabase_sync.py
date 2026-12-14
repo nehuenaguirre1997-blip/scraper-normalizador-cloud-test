@@ -1,0 +1,177 @@
+from __future__ import annotations
+
+import glob
+import json
+import os
+import re
+import sqlite3
+from datetime import datetime, timezone
+from typing import Any, Dict, List, Optional
+
+from supabase import Client, create_client
+
+from config import (
+    OUT_DIR,
+    SUPABASE_BATCH_SIZE,
+    SUPABASE_KEY,
+    SUPABASE_TABLA_ESTADO,
+    SUPABASE_TABLA_PRODUCTOS,
+    SUPABASE_URL,
+)
+
+_CLIENTE_SB: Optional[Client] = None
+_STATS_SB = {"filas_subidas": 0, "lotes_enviados": 0}
+
+
+def obtener_cliente_supabase() -> Optional[Client]:
+    global _CLIENTE_SB
+    if not SUPABASE_URL or not SUPABASE_KEY:
+        return None
+    if _CLIENTE_SB is None:
+        _CLIENTE_SB = create_client(SUPABASE_URL, SUPABASE_KEY)
+    return _CLIENTE_SB
+
+
+def obtener_estadisticas_supabase() -> Dict[str, int]:
+    return dict(_STATS_SB)
+
+
+def _validar_ean_gs1(codigo: Any) -> Optional[str]:
+    digitos = re.sub(r"\D", "", str(codigo or ""))
+    if len(digitos) not in (8, 12, 13, 14) or len(set(digitos)) == 1:
+        return None
+    if len(digitos) == 13 and digitos[:2] in {str(i) for i in range(20, 30)}:
+        return None
+    if len(digitos) in (8, 12) and digitos.startswith("2"):
+        return None
+    cuerpo = digitos[:-1]
+    verificador = int(digitos[-1])
+    suma = sum(int(ch) * (3 if idx % 2 == 0 else 1) for idx, ch in enumerate(reversed(cuerpo)))
+    return digitos if ((10 - (suma % 10)) % 10) == verificador else None
+
+
+def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(productos)").fetchall()}
+    if "sincronizado_supabase" not in cols:
+        conn.execute("ALTER TABLE productos ADD COLUMN sincronizado_supabase INTEGER DEFAULT 0")
+        conn.commit()
+
+
+def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> int:
+    sb = obtener_cliente_supabase()
+    if sb is None or not os.path.exists(db_path):
+        return 0
+
+    total_subidos = 0
+    try:
+        conn = sqlite3.connect(db_path, timeout=5.0)
+        _asegurar_columna_sync(conn)
+        cur = conn.cursor()
+
+        while True:
+            filas = cur.execute(
+                """
+                SELECT ean, nombre, marca, cat1, cat2, precio, url, scraped_at
+                FROM productos
+                WHERE COALESCE(sincronizado_supabase, 0) = 0
+                LIMIT ?
+                """,
+                (SUPABASE_BATCH_SIZE,),
+            ).fetchall()
+
+            if not filas:
+                break
+
+            lote_valido: List[Dict[str, Any]] = []
+            eans_procesados: List[str] = []
+
+            for ean, nombre, marca, cat1, cat2, precio, url, scraped_at in filas:
+                ean_raw = str(ean or "").strip()
+                eans_procesados.append(ean_raw)
+                ean_ok = _validar_ean_gs1(ean_raw)
+                nom_ok = str(nombre or "").strip()
+                mar_ok = str(marca or "").strip()
+                c1_ok = str(cat1 or "").strip()
+                c2_ok = str(cat2 or "").strip()
+
+                if not (ean_ok and nom_ok and mar_ok and c1_ok and c2_ok):
+                    continue
+
+                lote_valido.append(
+                    {
+                        "ean": ean_ok,
+                        "nombre": nom_ok[:240],
+                        "marca": mar_ok[:100],
+                        "cat1": c1_ok[:100],
+                        "cat2": c2_ok[:100],
+                        "precio": float(precio) if precio is not None else None,
+                        "url": str(url or "")[:400],
+                        "tienda": tienda_origen[:80],
+                        "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
+                    }
+                )
+
+            if lote_valido:
+                # returning="minimal" evita descargar de vuelta los registros insertados (ahorro máximo de egress)
+                sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
+                    lote_valido,
+                    on_conflict="ean",
+                    returning="minimal",
+                ).execute()
+                total_subidos += len(lote_valido)
+                _STATS_SB["filas_subidas"] += len(lote_valido)
+                _STATS_SB["lotes_enviados"] += 1
+
+            placeholders = ",".join("?" for _ in eans_procesados)
+            cur.execute(
+                f"UPDATE productos SET sincronizado_supabase = 1 WHERE ean IN ({placeholders})",
+                eans_procesados,
+            )
+            conn.commit()
+
+        conn.close()
+    except Exception:
+        return total_subidos
+
+    return total_subidos
+
+
+def sincronizar_todas_las_dbs() -> int:
+    if not os.path.isdir(OUT_DIR):
+        return 0
+    total = 0
+    for db_path in sorted(glob.glob(os.path.join(OUT_DIR, "datos_*.db"))):
+        tienda = os.path.basename(db_path).replace("datos_", "").replace(".db", "")
+        total += sincronizar_db_sqlite_a_supabase(db_path, tienda_origen=tienda)
+    return total
+
+
+def cargar_estado_cloud(clave: str) -> Optional[Dict[str, Any]]:
+    sb = obtener_cliente_supabase()
+    if sb is None:
+        return None
+    try:
+        resp = sb.table(SUPABASE_TABLA_ESTADO).select("payload").eq("clave", clave).limit(1).execute()
+        if resp.data and isinstance(resp.data[0].get("payload"), dict):
+            return resp.data[0]["payload"]
+    except Exception:
+        pass
+    return None
+
+
+def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> None:
+    sb = obtener_cliente_supabase()
+    if sb is None:
+        return
+    try:
+        sb.table(SUPABASE_TABLA_ESTADO).upsert(
+            {
+                "clave": clave,
+                "payload": payload,
+                "updated_at": datetime.now(timezone.utc).isoformat(),
+            },
+            on_conflict="clave",
+            returning="minimal",
+        ).execute()
+    except Exception:
+        pass

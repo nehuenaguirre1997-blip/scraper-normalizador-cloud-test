@@ -1,0 +1,200 @@
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+import warnings
+from typing import Any, Dict
+
+from bs4 import XMLParsedAsHTMLWarning
+
+from config import EXIT_CODE_INCIDENTE_SCRAPER, INCIDENTE_FILE, OUT_DIR
+from core.memoria_evolutiva import cargar_progreso, guardar_progreso, respaldar_todos_los_estados_cloud
+from core.procesos import gestionar_cola_slots, slug_dominio
+from core.tiempo_cloud import debe_iniciar_cierre_limpio, resumen_tiempo
+from generador.radiografia import extraer_radiografia_pagina
+from generador.sintetizador import cargar_memoria_patrones, generar_codigo_scraper
+from generador.triaje import (
+    cargar_datos_entrada,
+    cargar_reporte,
+    guardar_reporte,
+    normalizar_tiendas_entrada,
+    obtener_pendientes_ordenadas,
+)
+from generador.validador import (
+    MIN_PRODUCTOS_VALIDACION,
+    eliminar_archivo_seguro,
+    evolucionar_tras_exito,
+    promover_y_lanzar_scraper,
+    validar_scraper_en_vivo,
+)
+
+warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+MIN_URLS_ESTIMADAS_CONVENIENCIA = 25
+MAX_INTENTOS_INTERNOS = 2
+PAUSA_ENTRE_TIENDAS = 1.2
+
+
+def registrar_incidente_y_salir(
+    dominio: str,
+    archivo_scraper: str,
+    url_muestra: str,
+    error_detalle: str,
+    radiografia: Dict[str, Any],
+    logs_ejecucion: str = "",
+) -> None:
+    incidente = {
+        "dominio": dominio,
+        "archivo_scraper": archivo_scraper,
+        "url_muestra": url_muestra,
+        "error_detalle": error_detalle,
+        "logs_ejecucion": logs_ejecucion[-1800:],
+        "radiografia_compacta": radiografia,
+    }
+    with open(INCIDENTE_FILE, "w", encoding="utf-8") as f:
+        json.dump(incidente, f, ensure_ascii=False, indent=2)
+    sys.exit(EXIT_CODE_INCIDENTE_SCRAPER)
+
+
+def main() -> None:
+    modo_auto = "--auto" in sys.argv
+    os.makedirs(OUT_DIR, exist_ok=True)
+
+    data = cargar_datos_entrada()
+    memoria = cargar_memoria_patrones()
+    todas_tiendas = normalizar_tiendas_entrada(data)
+    if not todas_tiendas:
+        print("No se encontraron tiendas NO-VTEX en el JSON.", flush=True)
+        return
+
+    gestionar_cola_slots()
+    pendientes = obtener_pendientes_ordenadas(todas_tiendas, memoria)
+    if not pendientes:
+        print("Todas las tiendas NO-VTEX convenientes ya fueron procesadas.", flush=True)
+        return
+
+    if not modo_auto:
+        limite_str = input(f"Hay {len(pendientes)} tiendas convenientes. ¿Cuántas procesar? [Enter = todas]: ").strip()
+        if limite_str.isdigit():
+            pendientes = pendientes[: int(limite_str)]
+
+    progreso = cargar_progreso()
+    reporte = cargar_reporte()
+
+    for idx, (sc_tienda, motivo_sc, tienda) in enumerate(pendientes, 1):
+        if debe_iniciar_cierre_limpio():
+            print(f"\n[CORTE PREVENTIVO] Deteniendo generación limpiamente ({resumen_tiempo()}).", flush=True)
+            guardar_progreso(progreso, sync_nube=True)
+            guardar_reporte(reporte)
+            respaldar_todos_los_estados_cloud()
+            return
+
+        gestionar_cola_slots()
+        dom = tienda["dominio"]
+        plat = str(tienda.get("plataforma", "Desconocida"))
+        slug = slug_dominio(dom)
+        ruta_scraper = os.path.join(OUT_DIR, f"scraper_{slug}.py")
+
+        print("\n" + "=" * 78, flush=True)
+        print(f"[{idx}/{len(pendientes)}] {dom} ({plat}) | Score: {sc_tienda} ({motivo_sc})", flush=True)
+        print("=" * 78, flush=True)
+
+        try:
+            url_muestra, html_muestra, radiografia = extraer_radiografia_pagina(tienda)
+        except Exception as e_rad:
+            print(f"  [DESCARTADA TRIAJE] Error descargando muestra ({e_rad})", flush=True)
+            progreso["descartados_triaje"].append(dom)
+            guardar_progreso(progreso, sync_nube=True)
+            continue
+
+        sm_info = radiografia.get("sitemap_info", {})
+        urls_sm = int(sm_info.get("total_urls_estimadas_sitemap", 0))
+        links_int = len(radiografia.get("links_internos_muestra", []))
+        n_muestras = len(tienda.get("urls_muestra") or [])
+        if 0 < urls_sm < MIN_URLS_ESTIMADAS_CONVENIENCIA and links_int < 12 and n_muestras < 3:
+            print(f"  [DESCARTADA TRIAJE] Catálogo chico (sitemap={urls_sm}, links={links_int})", flush=True)
+            progreso["descartados_triaje"].append(dom)
+            guardar_progreso(progreso, sync_nube=True)
+            continue
+
+        retest_parche = False
+        if os.path.exists(ruta_scraper) and os.path.exists(INCIDENTE_FILE):
+            with open(INCIDENTE_FILE, "r", encoding="utf-8") as f:
+                inc_prev = json.load(f)
+            if inc_prev.get("dominio") == dom:
+                retest_parche = True
+                eliminar_archivo_seguro(INCIDENTE_FILE)
+
+        estrategia_actual = "Parche aplicado por Guardián"
+        analisis_actual = "Validado tras autorreparación"
+        intentos_usados = 1
+        duracion_ok = 0
+
+        if retest_parche:
+            print("  -> Re-testeando scraper parcheado por Guardián...", flush=True)
+            ok, msg, muestras_db, logs_run, duracion_ok = validar_scraper_en_vivo(
+                ruta_scraper, slug, url_muestra, html_muestra
+            )
+        else:
+            ok, msg, muestras_db, logs_run = False, "", [], ""
+            for intento in range(1, MAX_INTENTOS_INTERNOS + 1):
+                if debe_iniciar_cierre_limpio():
+                    guardar_progreso(progreso, sync_nube=True)
+                    respaldar_todos_los_estados_cloud()
+                    return
+
+                intentos_usados = intento
+                feedback = "" if intento == 1 else f"{msg}\nLOGS:\n{logs_run[-900:]}"
+                print(f"  -> Generando scraper (intento {intento}/{MAX_INTENTOS_INTERNOS})...", flush=True)
+                est, ana, codigo, modelo_usado = generar_codigo_scraper(radiografia, feedback_error=feedback)
+
+                estrategia_actual = f"{est} [{modelo_usado}]"
+                analisis_actual = ana
+                with open(ruta_scraper, "w", encoding="utf-8") as f:
+                    f.write(codigo)
+
+                print(f"  -> Validando >= {MIN_PRODUCTOS_VALIDACION} productos + paginación...", flush=True)
+                ok, msg, muestras_db, logs_run, duracion_ok = validar_scraper_en_vivo(
+                    ruta_scraper, slug, url_muestra, html_muestra
+                )
+                if ok:
+                    print(f"     [VALIDADO] {msg}", flush=True)
+                    break
+                print(f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] {msg}", flush=True)
+
+        if not ok:
+            print(f"  [ESCALANDO AL GUARDIÁN] {msg}", flush=True)
+            registrar_incidente_y_salir(dom, ruta_scraper, url_muestra, msg, radiografia, logs_run)
+
+        evolucionar_tras_exito(dom, plat, estrategia_actual, ruta_scraper, duracion_ok, intentos_usados, retest_parche)
+        info_ejec = promover_y_lanzar_scraper(dom, slug)
+        print(f"  -> [EJECUCIÓN] {info_ejec}", flush=True)
+
+        if dom not in progreso["completados"]:
+            progreso["completados"].append(dom)
+        guardar_progreso(progreso, sync_nube=True)
+
+        reporte.append(
+            {
+                "dominio": dom,
+                "plataforma": plat,
+                "score_conveniencia": sc_tienda,
+                "archivo_scraper": ruta_scraper,
+                "estrategia": estrategia_actual,
+                "analisis": analisis_actual,
+                "productos_prueba": len(muestras_db),
+                "ejecucion": info_ejec,
+            }
+        )
+        guardar_reporte(reporte)
+
+        if idx < len(pendientes):
+            time.sleep(PAUSA_ENTRE_TIENDAS)
+
+    print("\nTodas las tiendas convenientes fueron procesadas.", flush=True)
+
+
+if __name__ == "__main__":
+    main()

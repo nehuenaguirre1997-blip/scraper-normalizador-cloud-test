@@ -1,0 +1,311 @@
+from __future__ import annotations
+
+import json
+import os
+import queue
+import re
+import subprocess
+import sys
+import threading
+import time
+from collections import deque
+from datetime import datetime
+from typing import Any, Callable, Dict, Optional, Tuple
+
+from config import (
+    EN_CLOUD,
+    EXIT_CODE_INCIDENTE_SCRAPER,
+    INCIDENTE_FILE,
+    LIVE_LOG_FILE,
+    MAX_INTENTOS_SIN_MEJORA,
+    MAX_INTENTOS_TOTALES_CON_PROGRESO,
+    MAX_PROCESOS_SIMULTANEOS,
+    MAX_SILENCIO_WORKER_SEG,
+    PROGRESO_FILE,
+)
+from core.gemini_pool import descubrir_api_keys, obtener_estadisticas_tokens
+from core.memoria_evolutiva import (
+    cargar_progreso,
+    guardar_progreso,
+    registrar_aprendizaje_evolutivo,
+    respaldar_todos_los_estados_cloud,
+)
+from core.procesos import detener_todos_los_scrapers, gestionar_cola_slots, obtener_scrapers_activos
+from core.supabase_sync import obtener_estadisticas_supabase, sincronizar_todas_las_dbs
+from core.telegram_notifier import tg_enviar_mensaje
+from core.tiempo_cloud import debe_iniciar_cierre_limpio, resumen_tiempo
+from supervisor.auditor_vivo import ejecutar_bucle_auditor
+from supervisor.chat_ui import iniciar_chat_ui, puede_abrir_ui
+from supervisor.reparador import (
+    aplicar_opcion_reparacion,
+    compactar_radiografia_para_tokens,
+    consultar_gemini_reparacion,
+)
+
+LOCK_LOG = threading.Lock()
+BUFFER_LOG: deque[str] = deque(maxlen=250)
+EVENTO_REINICIAR_WORKER = threading.Event()
+EVENTO_AUTORESTART_GUARDIAN = threading.Event()
+CALLBACK_CHAT_UI: Optional[Callable[[str, str], None]] = None
+
+
+def registrar_log(mensaje: str, consola: bool = True) -> None:
+    linea = f"[{datetime.now().strftime('%H:%M:%S')}] {mensaje.rstrip()}"
+    with LOCK_LOG:
+        BUFFER_LOG.append(linea)
+        try:
+            with open(LIVE_LOG_FILE, "a", encoding="utf-8") as f:
+                f.write(linea + "\n")
+        except Exception:
+            pass
+    if consola:
+        print(mensaje.rstrip(), flush=True)
+
+
+def obtener_ultimos_logs(n: int = 80) -> str:
+    with LOCK_LOG:
+        return "\n".join(list(BUFFER_LOG)[-n:])
+
+
+def notificar_ui(remitente: str, texto: str) -> None:
+    if CALLBACK_CHAT_UI:
+        try:
+            CALLBACK_CHAT_UI(remitente, texto)
+        except Exception:
+            pass
+
+
+def _set_callback_ui(cb: Optional[Callable[[str, str], None]]) -> None:
+    global CALLBACK_CHAT_UI
+    CALLBACK_CHAT_UI = cb
+
+
+def resolver_worker_script() -> str:
+    for cand in ("generar_scrapers_no_vtex.py", "generar_scrapers_no_vtex_2.py"):
+        if os.path.exists(cand):
+            return cand
+    raise FileNotFoundError("No se encontró 'generar_scrapers_no_vtex.py'.")
+
+
+def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
+    registrar_log(f"\n[CIERRE LIMPIO] {motivo} | {resumen_tiempo()}")
+    detenidos = detener_todos_los_scrapers()
+    subidas = sincronizar_todas_las_dbs()
+    respaldar_todos_los_estados_cloud()
+
+    st_tok = obtener_estadisticas_tokens()
+    st_sb = obtener_estadisticas_supabase()
+    keys_n = len(descubrir_api_keys())
+
+    resumen = (
+        f"⏸️ <b>Corte Limpio Cloud</b> ({motivo})\n"
+        f"⏱️ <b>Tiempo:</b> {resumen_tiempo()}\n"
+        f"🛑 <b>Scrapers detenidos ordenadamente:</b> {detenidos}\n"
+        f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (total corrida: {st_sb['filas_subidas']} filas / {st_sb['lotes_enviados']} lotes)\n"
+        f"🧠 <b>Gemini ({keys_n} keys):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
+        f"In: {st_tok['tokens_in']} / Out: {st_tok['tokens_out']} tokens"
+    )
+    registrar_log(resumen)
+    tg_enviar_mensaje(resumen, parse_mode="HTML")
+
+
+def _lector_stream(stream: Any, cola: queue.Queue[Optional[str]]) -> None:
+    try:
+        for linea in stream:
+            cola.put(linea)
+    finally:
+        cola.put(None)
+
+
+def _marcar_tienda_saltada(dominio: str) -> None:
+    if not dominio:
+        return
+    prog = cargar_progreso()
+    if dominio not in prog.get("saltados", []):
+        prog.setdefault("saltados", []).append(dominio)
+        guardar_progreso(prog, sync_nube=True)
+
+
+def _puntaje_avance(incidente: Dict[str, Any]) -> Tuple[int, int]:
+    det = str(incidente.get("error_detalle", ""))
+    m_v = re.search(r"Solo descargó (\d+)/\d+ productos válidos", det)
+    val = int(m_v.group(1)) if m_v else 0
+    m_db = re.search(r"En SQLite hay (\d+) filas", det)
+    tot = int(m_db.group(1)) if m_db else val
+    return val, (val * 10) + max(0, tot - val)
+
+
+def bucle_supervisor_worker() -> None:
+    worker = resolver_worker_script()
+    keys = descubrir_api_keys()
+    registrar_log("=" * 78)
+    registrar_log(f"SUPERVISOR MODULAR INICIADO | Worker: {worker} | Keys Gemini: {len(keys)} | {resumen_tiempo()}")
+    registrar_log(f"Concurrencia máx: {MAX_PROCESOS_SIMULTANEOS} | Modo Cloud: {EN_CLOUD}")
+    registrar_log("=" * 78)
+
+    threading.Thread(
+        target=ejecutar_bucle_auditor,
+        args=(registrar_log, notificar_ui, EVENTO_REINICIAR_WORKER.set, EVENTO_AUTORESTART_GUARDIAN.set),
+        daemon=True,
+    ).start()
+
+    env_sub = os.environ.copy()
+    env_sub["PYTHONIOENCODING"] = "utf-8"
+    tracker_dominios: Dict[str, Dict[str, int]] = {}
+
+    while True:
+        if debe_iniciar_cierre_limpio():
+            ejecutar_cierre_limpio_cloud("Ventana de tiempo GitHub Actions alcanzada (listo para próximo disparo)")
+            return
+
+        EVENTO_REINICIAR_WORKER.clear()
+        proc = subprocess.Popen(
+            [sys.executable, "-u", worker, "--auto"],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            env=env_sub,
+        )
+
+        cola_out: queue.Queue[Optional[str]] = queue.Queue()
+        threading.Thread(target=_lector_stream, args=(proc.stdout, cola_out), daemon=True).start()
+
+        ultimo_latido = time.time()
+        congelado = False
+        hot_reload = False
+
+        while True:
+            if debe_iniciar_cierre_limpio():
+                proc.terminate()
+                ejecutar_cierre_limpio_cloud("Límite preventivo antes de 6h en ejecución")
+                return
+
+            if EVENTO_REINICIAR_WORKER.is_set():
+                hot_reload = True
+                proc.terminate()
+                break
+
+            try:
+                linea = cola_out.get(timeout=2.0)
+                if linea is None:
+                    break
+                ultimo_latido = time.time()
+                registrar_log(linea, consola=True)
+            except queue.Empty:
+                if proc.poll() is not None:
+                    break
+                if (time.time() - ultimo_latido) > MAX_SILENCIO_WORKER_SEG:
+                    congelado = True
+                    registrar_log(f"[WATCHDOG] Worker sin actividad >{MAX_SILENCIO_WORKER_SEG}s. Reiniciando...")
+                    proc.kill()
+                    break
+
+        if hot_reload or congelado:
+            time.sleep(1.5)
+            continue
+
+        stderr_txt = proc.stderr.read() if proc.stderr else ""
+        rc = proc.wait()
+
+        if rc == 0:
+            registrar_log("[GUARDIÁN] Worker sin tiendas pendientes. Vigilando procesos activos hasta finalizar...")
+            while True:
+                if debe_iniciar_cierre_limpio():
+                    ejecutar_cierre_limpio_cloud("Fin de ventana de tiempo mientras corrían scrapers")
+                    return
+                activos = gestionar_cola_slots()
+                if not activos:
+                    ejecutar_cierre_limpio_cloud("Cola vacía y todos los scrapers completados")
+                    return
+                time.sleep(20)
+
+        dominio = ""
+        plataforma = "GENERAL"
+
+        if rc == EXIT_CODE_INCIDENTE_SCRAPER and os.path.exists(INCIDENTE_FILE):
+            with open(INCIDENTE_FILE, "r", encoding="utf-8") as f:
+                inc = json.load(f)
+            dominio = inc.get("dominio", "")
+            rad_compacta = compactar_radiografia_para_tokens(inc.get("radiografia_compacta", {}))
+            plataforma = str(rad_compacta.get("plataforma") or "GENERAL")
+
+            val_act, pts_act = _puntaje_avance(inc)
+            st = tracker_dominios.setdefault(dominio, {"totales": 0, "sin_mejora": 0, "mejor_pts": -1})
+            st["totales"] += 1
+            if pts_act > st["mejor_pts"] and pts_act > 0:
+                st["mejor_pts"] = pts_act
+                st["sin_mejora"] = 0
+            else:
+                st["sin_mejora"] += 1
+
+            if st["sin_mejora"] > MAX_INTENTOS_SIN_MEJORA or st["totales"] > MAX_INTENTOS_TOTALES_CON_PROGRESO:
+                _marcar_tienda_saltada(dominio)
+                if os.path.exists(INCIDENTE_FILE):
+                    os.remove(INCIDENTE_FILE)
+                registrar_log(f"[GUARDIÁN] Tienda saltada tras reintentos: {dominio}")
+                continue
+
+            ruta_sc = inc.get("archivo_scraper", "")
+            cod_sc = ""
+            if ruta_sc and os.path.exists(ruta_sc):
+                with open(ruta_sc, "r", encoding="utf-8") as f:
+                    cod_sc = f.read()[:11000]
+
+            ctx_err = {
+                "tipo": "FALLO_PRUEBA_10_PRODUCTOS",
+                "dominio": dominio,
+                "archivo_scraper": ruta_sc,
+                "detalle_error": inc.get("error_detalle", ""),
+                "logs": str(inc.get("logs_ejecucion", ""))[-1000:],
+                "radiografia_compacta": rad_compacta,
+                "codigo_scraper": cod_sc,
+            }
+            resumen_err = f"Fallo en {dominio}: {inc.get('error_detalle', '')}"
+        else:
+            if stderr_txt:
+                registrar_log("[STDERR]\n" + stderr_txt[-1500:])
+            ctx_err = {
+                "tipo": "EXCEPCION_PYTHON",
+                "returncode": rc,
+                "traceback": stderr_txt[-1600:],
+            }
+            resumen_err = f"Excepción Python (exit {rc})"
+
+        try:
+            plan, modelo = consultar_gemini_reparacion(ctx_err, log_fn=registrar_log)
+            for sol in sorted(plan.soluciones, key=lambda s: s.prioridad):
+                ok, msg_est, det = aplicar_opcion_reparacion(sol)
+                if ok:
+                    registrar_aprendizaje_evolutivo(
+                        plataforma,
+                        plan.regla_preventiva_aprendida,
+                        plan.reflexion_evolutiva,
+                        plan.nuevos_params_url_basura,
+                    )
+                    registrar_log(f"[AUTO-FIX {modelo}] {sol.titulo} -> {msg_est}")
+                    if plan.es_cambio_grande:
+                        tg_enviar_mensaje(f"🧬 AUTO-FIX ({modelo})\n{resumen_err}\n✅ {sol.titulo}\n{det}")
+                    break
+        except Exception as e_gem:
+            registrar_log(f"[GUARDIÁN] Espera por Gemini ({str(e_gem)[:120]})...")
+            time.sleep(20)
+
+
+def main() -> None:
+    if puede_abrir_ui():
+        threading.Thread(target=bucle_supervisor_worker, daemon=True).start()
+        iniciar_chat_ui(
+            _set_callback_ui,
+            registrar_log,
+            obtener_ultimos_logs,
+            EVENTO_REINICIAR_WORKER.set,
+            EVENTO_AUTORESTART_GUARDIAN,
+        )
+    else:
+        bucle_supervisor_worker()
+
+
+if __name__ == "__main__":
+    main()
