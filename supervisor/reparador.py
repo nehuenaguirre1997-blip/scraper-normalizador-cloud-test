@@ -1,3 +1,4 @@
+python
 from __future__ import annotations
 
 import hashlib
@@ -58,20 +59,21 @@ class PlanAutoreparacion(BaseModel):
 
 
 def compactar_radiografia_para_tokens(rad: Dict[str, Any]) -> Dict[str, Any]:
-    """Reduce en ~70% el peso en tokens de la radiografía manteniendo los selectores clave."""
     if not isinstance(rad, dict):
         return {}
     return {
         "dominio": rad.get("dominio"),
+        "base_url": rad.get("base_url"),
         "plataforma": rad.get("plataforma_detectada"),
         "url_muestra": rad.get("url_muestra_1"),
+        "todas_urls_muestra": (rad.get("todas_urls_muestra_conocidas") or [])[:8],
         "ean_esperado": rad.get("ean_esperado_muestra_1"),
-        "meta_tags": dict(list((rad.get("meta_tags") or {}).items())[:8]),
-        "json_ld_1": (rad.get("json_ld_blocks") or [""])[0][:1200],
-        "breadcrumb_1": (rad.get("breadcrumbs_html") or [""])[0][:900],
-        "nodos_clave": (rad.get("nodos_marca_ean_html") or [])[:5],
-        "ventana_ean_1": (rad.get("contexto_codigo_alrededor_ean") or [""])[0][:700],
-        "sitemaps": (rad.get("sitemap_info") or {}).get("sitemaps_detectados", [])[:3],
+        "meta_tags": dict(list((rad.get("meta_tags") or {}).items())[:12]),
+        "json_ld_blocks": [str(b)[:2400] for b in (rad.get("json_ld_blocks") or [])[:3]],
+        "breadcrumbs_html": [str(b)[:1600] for b in (rad.get("breadcrumbs_html") or [])[:2]],
+        "nodos_marca_ean_html": (rad.get("nodos_marca_ean_html") or [])[:10],
+        "contexto_codigo_alrededor_ean": [str(v)[:1000] for v in (rad.get("contexto_codigo_alrededor_ean") or [])[:3]],
+        "sitemaps": (rad.get("sitemap_info") or {}).get("sitemaps_detectados", [])[:4],
     }
 
 
@@ -89,9 +91,10 @@ def consultar_gemini_reparacion(
         "2. PROHIBIDO usar `'Genérica'` o `'Sin Marca'` como fallback: si falta marca real, devolver `None`.\n"
         "3. SITEMAPS XML: extraer `<loc>` con regex, nunca con `html.parser`.\n"
         "4. En todo scraper (`scrapers_generados/`), conservar siempre `appendleft(` para fichas y `append(` para paginación, y evitar sintaxis `:=` o asignaciones encadenadas.\n"
-        "5. Para archivos en `scrapers_generados/`, entregar script completo en `codigo_completo_nuevo` (sin ```).\n"
-        "6. Para módulos centrales (`config.py`, `generador/*.py`, `generar_scrapers_no_vtex.py`), entregar bloque literal exacto en `buscar_codigo` y `reemplazar_codigo`, y activar `reiniciar_worker=True` (NUNCA detener scrapers activos).\n"
-        f"7. Tope de concurrencia: `MAX_PROCESOS_SIMULTANEOS` ({MAX_PROCESOS_SIMULTANEOS}).\n\n"
+        "5. Si solo hay 1 nivel de categoría real en la tienda, repetir `cat1` en `cat2` en vez de dejar `cat2` vacío.\n"
+        "6. Para archivos en `scrapers_generados/`, entregar script completo en `codigo_completo_nuevo` (sin ```).\n"
+        "7. Para módulos centrales (`config.py`, `generador/*.py`, `generar_scrapers_no_vtex.py`), entregar bloque literal exacto en `buscar_codigo` y `reemplazar_codigo`, y activar `reiniciar_worker=True` (NUNCA detener scrapers activos).\n"
+        f"8. Tope de concurrencia: `MAX_PROCESOS_SIMULTANEOS` ({MAX_PROCESOS_SIMULTANEOS}).\n\n"
         f"CONTEXTO:\n{json.dumps(contexto, ensure_ascii=False, separators=(',', ':'))}"
     )
 
@@ -122,11 +125,17 @@ def _hacer_backup(ruta_archivo: str) -> str:
 
 
 def _limpiar_md(codigo: str) -> str:
-    c = codigo.strip().replace("\t", "    ")
-    if c.startswith("```"):
-        c = re.sub(r"^```[a-zA-Z]*\n", "", c)
-        c = re.sub(r"\n```$", "", c)
-    return c.strip() + "\n"
+    lineas = codigo.strip().replace("\t", "    ").splitlines()
+    if lineas and lineas[0].strip().startswith("```"):
+        lineas.pop(0)
+    if lineas and lineas[-1].strip() == "```":
+        lineas.pop()
+    while lineas and not re.match(
+        r"^\s*(?:from\s+\S+\s+import|import\s+|def\s+|class\s+|#)", lineas[0]
+    ):
+        lineas.pop(0)
+    c = "\n".join(lineas).strip()
+    return (c + "\n") if c else ""
 
 
 def _reemplazar_tolerante(contenido: str, buscar: str, reemplazar: str) -> Optional[str]:

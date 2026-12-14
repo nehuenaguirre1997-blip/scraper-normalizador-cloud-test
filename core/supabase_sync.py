@@ -1,3 +1,4 @@
+python
 from __future__ import annotations
 
 import glob
@@ -17,6 +18,13 @@ from config import (
     SUPABASE_TABLA_PRODUCTOS,
     SUPABASE_URL,
 )
+
+CATEGORIAS_INVALIDAS_SYNC = {
+    "", "inicio", "home", "tienda", "shop", "store", "productos", "producto",
+    "catalogo", "catálogo", "categorias", "categorías", "menu", "menú",
+    "ver todo", "todos", "all", "general", "generica", "genérica",
+    "sin categoria", "sin categoría", "n/a", "otros", "varios", "default", "principal",
+}
 
 _CLIENTE_SB: Optional[Client] = None
 _STATS_SB = {"filas_subidas": 0, "lotes_enviados": 0}
@@ -109,8 +117,12 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                 ean_ok = _validar_ean_gs1(ean_raw)
                 nom_ok = str(nombre or "").strip()
                 mar_ok = str(marca or "").strip()
-                c1_ok = str(cat1 or "").strip()
-                c2_ok = str(cat2 or "").strip()
+                c1_raw = str(cat1 or "").strip()
+                c2_raw = str(cat2 or "").strip()
+                c1_ok = "" if c1_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else c1_raw
+                c2_ok = "" if c2_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else c2_raw
+                if c1_ok and not c2_ok:
+                    c2_ok = c1_ok
 
                 if not (ean_ok and nom_ok and mar_ok and c1_ok and c2_ok):
                     continue

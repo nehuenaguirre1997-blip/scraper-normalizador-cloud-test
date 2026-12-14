@@ -1,3 +1,4 @@
+python
 from __future__ import annotations
 
 import hashlib
@@ -20,7 +21,6 @@ _STATS_TOKENS = {"llamadas": 0, "cache_hits": 0, "tokens_in": 0, "tokens_out": 0
 
 
 def descubrir_api_keys() -> List[str]:
-    """Detecta automáticamente GEMINI_API_KEY, GEMINI_API_KEY_2..N y GEMINI_API_KEYS."""
     indexadas: List[Tuple[int, str]] = []
     for nombre_var, valor in os.environ.items():
         val = str(valor or "").strip()
@@ -94,7 +94,6 @@ def consultar_gemini_con_pool(
             _STATS_TOKENS["cache_hits"] += 1
             return cached[1], f"{cached[2]} (caché)"
 
-    # Ordena priorizando keys fuera de cooldown
     keys_ordenadas = sorted(keys, key=lambda k: 0 if _COOLDOWN_KEYS.get(k, 0.0) <= ahora else 1)
     ultimo_error: Optional[Exception] = None
 
@@ -105,26 +104,39 @@ def consultar_gemini_con_pool(
             continue
 
         for modelo in MODELOS_OPERATIVOS:
-            try:
-                if log_fn:
-                    log_fn(f"[GEMINI POOL] Consultando {modelo} (Key #{idx_real}/{len(keys)})...")
-                with ThreadPoolExecutor(max_workers=1) as pool:
-                    fut = pool.submit(_llamar_sync, api_key, modelo, prompt, schema_cls)
-                    texto = fut.result(timeout=TIMEOUT_GEMINI_SEG)
+            reintentos_503 = 2 if len(keys_ordenadas) == 1 else 1
+            for r_idx in range(reintentos_503):
+                try:
+                    if log_fn:
+                        log_fn(f"[GEMINI POOL] Consultando {modelo} (Key #{idx_real}/{len(keys)})...")
+                    with ThreadPoolExecutor(max_workers=1) as pool:
+                        fut = pool.submit(_llamar_sync, api_key, modelo, prompt, schema_cls)
+                        texto = fut.result(timeout=TIMEOUT_GEMINI_SEG)
 
-                etiqueta = f"{modelo} (Key #{idx_real}/{len(keys)})"
-                with _LOCK_POOL:
-                    _CACHE_RESPUESTAS[hash_prompt] = (time.monotonic() + ttl_cache_seg, texto, etiqueta)
-                return texto, etiqueta
+                    etiqueta = f"{modelo} (Key #{idx_real}/{len(keys)})"
+                    with _LOCK_POOL:
+                        _CACHE_RESPUESTAS[hash_prompt] = (time.monotonic() + ttl_cache_seg, texto, etiqueta)
+                    return texto, etiqueta
 
-            except FuturesTimeoutError:
-                ultimo_error = TimeoutError(f"Timeout {TIMEOUT_GEMINI_SEG}s en {modelo}")
-            except (errors.ClientError, errors.ServerError, Exception) as err:
-                ultimo_error = err
-                msg_err = str(err)
-                if "429" in msg_err or "RESOURCE_EXHAUSTED" in msg_err or "503" in msg_err:
-                    _COOLDOWN_KEYS[api_key] = time.monotonic() + 65.0
-                    break  # Pasa inmediatamente a la siguiente API Key
-                time.sleep(1.0)
+                except FuturesTimeoutError:
+                    ultimo_error = TimeoutError(f"Timeout {TIMEOUT_GEMINI_SEG}s en {modelo}")
+                    break
+                except (errors.ClientError, errors.ServerError, Exception) as err:
+                    ultimo_error = err
+                    msg_err = str(err)
+                    if "429" in msg_err or "RESOURCE_EXHAUSTED" in msg_err:
+                        with _LOCK_POOL:
+                            _COOLDOWN_KEYS[api_key] = time.monotonic() + 65.0
+                        break
+                    if "503" in msg_err or "UNAVAILABLE" in msg_err:
+                        if r_idx + 1 < reintentos_503:
+                            time.sleep(2.5)
+                            continue
+                        if len(keys_ordenadas) > 1:
+                            with _LOCK_POOL:
+                                _COOLDOWN_KEYS[api_key] = time.monotonic() + 20.0
+                        break
+                    time.sleep(1.0)
+                    break
 
     raise RuntimeError(f"Todas las keys/modelos fallaron ({len(keys)} keys activas): {ultimo_error}")

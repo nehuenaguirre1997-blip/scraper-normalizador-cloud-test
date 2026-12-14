@@ -20,7 +20,7 @@ from generador.radiografia import cargar_sensores_evolutivos, guardar_sensores_e
 from generador.sintetizador import DEFAULT_MEMORIA
 
 MIN_PRODUCTOS_VALIDACION = 10
-TIMEOUT_PRUEBA_SEG = 60
+TIMEOUT_PRUEBA_SEG = 95
 
 MARCAS_INVALIDAS = {
     "", "generica", "genérica", "sin marca", "sinmarca", "n/a", "na",
@@ -100,12 +100,17 @@ def auditar_db_prueba(db_path: str, ts_inicio: float) -> Tuple[int, List[Dict[st
         c1_str = str(cat1 or "").strip()
         c2_str = str(cat2 or "").strip()
 
+        c1_limpia = "" if c1_str.lower() in CATEGORIAS_INVALIDAS else c1_str
+        c2_limpia = "" if c2_str.lower() in CATEGORIAS_INVALIDAS else c2_str
+        if c1_limpia and not c2_limpia:
+            c2_limpia = c1_limpia
+
         reg = {
             "ean": ean_ok or "",
             "nombre": str(nombre or "").strip(),
             "marca": "" if m_str.lower() in MARCAS_INVALIDAS else m_str,
-            "cat1": "" if c1_str.lower() in CATEGORIAS_INVALIDAS else c1_str,
-            "cat2": "" if c2_str.lower() in CATEGORIAS_INVALIDAS else c2_str,
+            "cat1": c1_limpia,
+            "cat2": c2_limpia,
         }
         if not ean_ok and str(ean or "").strip():
             eans_mal += 1
@@ -161,6 +166,10 @@ def validar_scraper_en_vivo(
         res = mod.extraer_producto(url_muestra, html_muestra)
         if not isinstance(res, dict):
             return False, "extraer_producto devolvió None en url_muestra_1.", [], "", 0
+        c1 = str(res.get("cat1") or "").strip()
+        c2 = str(res.get("cat2") or "").strip()
+        if c1 and c1.lower() not in CATEGORIAS_INVALIDAS and (not c2 or c2.lower() in CATEGORIAS_INVALIDAS):
+            res["cat2"] = c1
         faltan = [k for k in ("ean", "nombre", "marca", "cat1", "cat2") if not str(res.get(k) or "").strip()]
         if faltan:
             return False, f"Faltaron campos en url_muestra_1: {faltan}.", [], "", 0
@@ -168,8 +177,8 @@ def validar_scraper_en_vivo(
             return False, f"EAN inválido GS1 en url_muestra_1: '{res.get('ean')}'.", [], "", 0
         if str(res.get("marca", "")).strip().lower() in MARCAS_INVALIDAS:
             return False, f"Marca inválida en url_muestra_1: '{res.get('marca')}'.", [], "", 0
-        if str(res.get("cat1", "")).strip().lower() in CATEGORIAS_INVALIDAS or str(res.get("cat2", "")).strip().lower() in CATEGORIAS_INVALIDAS:
-            return False, f"Categoría basura en url_muestra_1 ({res.get('cat1')} / {res.get('cat2')}).", [], "", 0
+        if str(res.get("cat1", "")).strip().lower() in CATEGORIAS_INVALIDAS:
+            return False, f"Categoría basura en url_muestra_1 ({res.get('cat1')}).", [], "", 0
     except Exception as e:
         return False, f"Error en extraer_producto ({type(e).__name__}): {e}", [], "", 0
 

@@ -1,3 +1,4 @@
+python
 from __future__ import annotations
 
 import json
@@ -27,11 +28,12 @@ REGLAS OBLIGATORIAS:
    - `ean`: string numérico válido por GS1 Módulo 10 (8, 12, 13 o 14 dígitos). Excluir balanza/internos (EAN-13 que empiece con 20..29, o EAN-8/12 que empiece con 2). Conservar ISBN (`978`/`979`).
    - `nombre`: nombre limpio del producto.
    - `marca`: marca real (JSON-LD, meta, `.brand`, especificaciones). PROHIBIDO inventar `'Genérica'` o `'Sin Marca'`; si falta marca real, devolver `None`.
-   - `cat1`, `cat2`: categorías reales. PROHIBIDO usar `'Inicio'`, `'Home'`, `'Tienda'`, `'Productos'`, `'Catálogo'`, `'Otros'`, `'General'`; si no hay categoría real, devolver `None`.
+   - `cat1`: categoría principal real. PROHIBIDO usar `'Inicio'`, `'Home'`, `'Tienda'`, `'Productos'`, `'Catálogo'`, `'Otros'`, `'General'`; si no hay categoría real, devolver `None`.
+   - `cat2`: subcategoría real; si la tienda solo tiene 1 nivel de categoría, repetir `cat1` en `cat2` (nunca dejar `cat2` vacío).
    - Opcionales: `precio` (float), `url` (str).
 3. DISYUNTOR ANTI-BUCLE: Si `visitadas >= 120` y `guardadas == 0`, imprimir `[ANOMALIA_CERO_GUARDADAS]` y hacer `break`.
 4. SITEMAPS Y PAGINACIÓN:
-   - En URLs `.xml` o contenido `<?xml`/`<urlset`/`<sitemapindex`, extraer `<loc>` con `re.findall(r'<loc>\s*(https?://[^<\s]+)\s*</loc>', resp.text, re.I)`, nunca con `html.parser`.
+   - En URLs `.xml` o contenido `<?xml`/`<urlset`/`<sitemapindex`, extraer `<loc>` con `re.findall(r'<loc>\\s*(https?://[^<\\s]+)\\s*</loc>', resp.text, re.I)`, nunca con `html.parser`.
    - `normalizar_url(u)` eliminando `#` y params basura (`utm_*`, `fbclid`, `gclid`, `orderby`, `order`, `dir`, `sort`, `limit`, `view`, `mode`, `filter*`, `filtro*`, `color`, `talle`, `size`, `min_price`, `max_price`), conservando solo estructurales (`p`, `page`, `pagina`, `offset`, `start`, `id`, `Pr`, `sku`, `categoria`).
    - Limitar paginación <= 250 y tope 80.000 URLs. Sembrar `todas_urls_muestra_conocidas` al frente (`appendleft`) y navegación/sitemaps al final (`append`).
 5. VELOCIDAD AIMD:
@@ -41,6 +43,8 @@ REGLAS OBLIGATORIAS:
    - Soportar `--max-productos` (int, default `0`) y `--db` (str, default `"datos_{slug}.db"`).
    - Tablas: `productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)` y `urls_visitadas (url TEXT PRIMARY KEY)`.
    - Imprimir `[PROGRESO] Visitadas: X | Guardadas: Y | Cola: Z | Delay: {delay}s` con `flush=True`.
+7. SINTAXIS PYTHON ESTRICTA:
+   - PROHIBIDO usar el operador walrus (`:=`) o asignaciones encadenadas como `x += t = 1`. Usa siempre incrementos simples en una línea (`visitadas += 1`).
 
 FORMATO DE RESPUESTA OBLIGATORIO:
 ===ESTRATEGIA===
@@ -63,11 +67,11 @@ def construir_contexto_memoria_compacto(plataforma: str) -> str:
     plat_key = (plataforma or "Desconocida").strip()
     bloques: List[str] = []
 
-    patrones = memoria.get("plataformas", {}).get(plat_key, {}).get("patrones", [])[:2]
+    patrones = memoria.get("plataformas", {}).get(plat_key, {}).get("patrones", [])[:3]
     if patrones:
         resumen = [
-            f"#{i} ({p.get('dominio_origen')}): Fuentes={p.get('fuentes_datos')} | Selectores={p.get('selectores_css')[:6]}\n"
-            f"{p.get('snippet_extractor', '')[:550]}"
+            f"#{i} ({p.get('dominio_origen')}): Fuentes={p.get('fuentes_datos')} | Selectores={p.get('selectores_css')[:8]}\n"
+            f"{p.get('snippet_extractor', '')[:900]}"
             for i, p in enumerate(patrones, 1)
         ]
         bloques.append(f"PATRONES VALIDADOS '{plat_key}':\n" + "\n---\n".join(resumen))
@@ -104,8 +108,14 @@ def parsear_respuesta_delimitada(texto_raw: str) -> Tuple[str, str, str]:
             codigo_raw = re.sub(r"^```[a-zA-Z]*\n", "", codigo_raw)
             codigo_raw = re.sub(r"\n```$", "", codigo_raw).strip()
 
-    codigo_raw = codigo_raw.replace("\t", "    ")
-    return estrategia, analisis, codigo_raw + "\n"
+    lineas = codigo_raw.replace("\t", "    ").splitlines()
+    while lineas and not re.match(
+        r"^\s*(?:from\s+\S+\s+import|import\s+|def\s+|class\s+|#)", lineas[0]
+    ):
+        lineas.pop(0)
+
+    codigo_limpio = "\n".join(lineas).strip()
+    return estrategia, analisis, (codigo_limpio + "\n" if codigo_limpio else "")
 
 
 def generar_codigo_scraper(
