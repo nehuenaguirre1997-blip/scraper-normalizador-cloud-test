@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -79,21 +80,28 @@ def consultar_gemini_reparacion(
     log_fn: Optional[Callable[[str], None]] = None,
 ) -> Tuple[PlanAutoreparacion, str]:
     prompt = (
-        "Eres el núcleo evolutivo de un sistema modular de scraping en Python (Cloud/Local):\n"
+        "Eres el arquitecto autónomo de un sistema modular de scraping en Python (Cloud/Local):\n"
         "  A) `supervisor_guardian.py` y `supervisor/*.py` (auditoría, parches y control)\n"
-        "  B) `generar_scrapers_no_vtex.py` (triaje, radiografía, generación y validación)\n"
+        "  B) `generar_scrapers_no_vtex.py` y `generador/*.py` (triaje, radiografía, síntesis y validación)\n"
         "  C) `scrapers_generados/scraper_*.py` (crawlers por tienda)\n\n"
         "REGLAS ESTRICTAS:\n"
         "1. Mantener `def extraer_producto(url: str, html: str) -> dict | None`, `--max-productos`, `--db` y tabla SQLite `productos`.\n"
         "2. PROHIBIDO usar `'Genérica'` o `'Sin Marca'` como fallback: si falta marca real, devolver `None`.\n"
         "3. SITEMAPS XML: extraer `<loc>` con regex, nunca con `html.parser`.\n"
-        "4. Para archivos en `scrapers_generados/`, entregar script completo en `codigo_completo_nuevo` (sin ```).\n"
-        "5. Para módulos centrales, entregar bloque literal en `buscar_codigo` y `reemplazar_codigo`.\n"
-        f"6. Tope de concurrencia: `MAX_PROCESOS_SIMULTANEOS` ({MAX_PROCESOS_SIMULTANEOS}).\n\n"
+        "4. En todo scraper (`scrapers_generados/`), conservar siempre `appendleft(` para fichas y `append(` para paginación, y evitar sintaxis `:=` o asignaciones encadenadas.\n"
+        "5. Para archivos en `scrapers_generados/`, entregar script completo en `codigo_completo_nuevo` (sin ```).\n"
+        "6. Para módulos centrales (`config.py`, `generador/*.py`, `generar_scrapers_no_vtex.py`), entregar bloque literal exacto en `buscar_codigo` y `reemplazar_codigo`, y activar `reiniciar_worker=True` (NUNCA detener scrapers activos).\n"
+        f"7. Tope de concurrencia: `MAX_PROCESOS_SIMULTANEOS` ({MAX_PROCESOS_SIMULTANEOS}).\n\n"
         f"CONTEXTO:\n{json.dumps(contexto, ensure_ascii=False, separators=(',', ':'))}"
     )
 
-    clave_cache = f"rep:{contexto.get('tipo')}:{contexto.get('dominio', '')}:{str(contexto.get('detalle_error', ''))[:120]}"
+    tipo = str(contexto.get("tipo", ""))
+    if tipo == "DIAGNOSTICO_LOG_AUTONOMO":
+        clave_cache = ""
+    else:
+        huella_cod = hashlib.md5(str(contexto.get("codigo_scraper", "")).encode("utf-8", errors="ignore")).hexdigest()[:10]
+        clave_cache = f"rep:{tipo}:{contexto.get('dominio', '')}:{huella_cod}:{str(contexto.get('detalle_error', ''))[:80]}"
+
     raw_json, modelo_usado = consultar_gemini_con_pool(
         prompt=prompt,
         schema_cls=PlanAutoreparacion,
@@ -114,7 +122,7 @@ def _hacer_backup(ruta_archivo: str) -> str:
 
 
 def _limpiar_md(codigo: str) -> str:
-    c = codigo.strip()
+    c = codigo.strip().replace("\t", "    ")
     if c.startswith("```"):
         c = re.sub(r"^```[a-zA-Z]*\n", "", c)
         c = re.sub(r"\n```$", "", c)
@@ -138,8 +146,11 @@ def _validar_seguridad(ruta: str, codigo: str) -> Tuple[bool, str]:
     except SyntaxError as se:
         return False, f"SyntaxError: {se}"
     if "scrapers_generados/" in ruta.replace("\\", "/"):
+        low = codigo.lower()
         if "def extraer_producto" not in codigo or "--db" not in codigo:
             return False, "Falta `extraer_producto` o `--db`."
+        if not ("append(" in low and "appendleft(" in low):
+            return False, "El scraper parcheado omitió separación de cola `appendleft(` / `append(`."
     return True, "OK"
 
 
@@ -261,9 +272,9 @@ def ejecutar_plan_multi_archivo(
 
     if plan.reiniciar_worker:
         on_restart_worker()
-        runtime_msgs.append("Worker recargado")
+        runtime_msgs.append("Worker recargado sin detener scrapers")
     if plan.reiniciar_guardian:
-        runtime_msgs.append("Guardián reiniciándose")
+        runtime_msgs.append("Guardián reiniciándose sin detener scrapers")
         on_restart_guardian()
 
     return aplicadas, runtime_msgs

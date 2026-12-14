@@ -11,13 +11,14 @@ from config import (
     CICLOS_META_EVOLUCION_SISTEMA,
     ESTADO_AUDITORIA_FILE,
     INTERVALO_AUDITORIA_VIVA_SEG,
+    LIVE_LOG_FILE,
     OUT_DIR,
     REPORTE_FILE,
     UMBRAL_INACTIVIDAD_CERO_GUARDADAS_SEG,
     UMBRAL_VISITADAS_CERO_GUARDADAS,
 )
 from core.procesos import gestionar_cola_slots, quitar_www, slug_dominio
-from core.supabase_sync import sincronizar_db_sqlite_a_supabase
+from core.supabase_sync import sincronizar_todas_las_dbs
 from core.telegram_notifier import tg_enviar_mensaje
 from core.tiempo_cloud import debe_iniciar_cierre_limpio
 from supervisor.reparador import (
@@ -26,6 +27,36 @@ from supervisor.reparador import (
     ejecutar_plan_multi_archivo,
     relanzar_scraper_en_vivo,
 )
+
+
+def _leer_cola_archivo(ruta: str, max_chars: int = 3500) -> str:
+    if not os.path.exists(ruta):
+        return ""
+    try:
+        with open(ruta, "r", encoding="utf-8", errors="replace") as f:
+            txt = f.read()
+        return txt[-max_chars:]
+    except Exception:
+        return ""
+
+
+def _snapshot_modulos_core() -> Dict[str, str]:
+    """Entrega a Gemini los módulos centrales para que pueda parcharlos con precisión literal."""
+    archivos = (
+        "config.py",
+        "generar_scrapers_no_vtex.py",
+        "generador/validador.py",
+        "generador/sintetizador.py",
+    )
+    snap: Dict[str, str] = {}
+    for ruta in archivos:
+        if os.path.exists(ruta):
+            try:
+                with open(ruta, "r", encoding="utf-8") as f:
+                    snap[ruta] = f.read()[:11000]
+            except Exception:
+                pass
+    return snap
 
 
 def obtener_muestras_dominio(dominio: str) -> List[Dict[str, Any]]:
@@ -129,11 +160,14 @@ def _rescatar_scraper(
     log_fn: Callable[[str], None],
     ui_fn: Callable[[str, str], None],
 ) -> None:
-    ruta_sc = os.path.join(OUT_DIR, f"scraper_{slug_dominio(dominio)}.py")
+    slug = slug_dominio(dominio)
+    ruta_sc = os.path.join(OUT_DIR, f"scraper_{slug}.py")
     if not os.path.exists(ruta_sc):
         return
     with open(ruta_sc, "r", encoding="utf-8") as f:
         codigo_actual = f.read()[:12000]
+
+    log_scraper = _leer_cola_archivo(os.path.join(OUT_DIR, f"log_{slug}.txt"), max_chars=1500)
 
     contexto = {
         "tipo": "RESCATE_SCRAPER_EN_VIVO",
@@ -141,8 +175,9 @@ def _rescatar_scraper(
         "archivo_scraper": ruta_sc,
         "detalle_error": motivo,
         "stats_db": stats,
+        "log_scraper": log_scraper,
         "muestras": obtener_muestras_dominio(dominio),
-        "codigo_actual": codigo_actual,
+        "codigo_scraper": codigo_actual,
     }
     try:
         plan, modelo = consultar_gemini_reparacion(contexto, log_fn=log_fn)
@@ -180,32 +215,47 @@ def ejecutar_bucle_auditor(
             activos = gestionar_cola_slots()
             diagnostico = diagnosticar_terminales(activos, estado_previo)
 
-            # Sincronización incremental a Supabase (solo filas nuevas, returning="minimal")
-            subidas_ciclo = 0
-            for dom in activos:
-                db_p = os.path.join(OUT_DIR, f"datos_{slug_dominio(dom)}.db")
-                subidas_ciclo += sincronizar_db_sqlite_a_supabase(db_p, tienda_origen=dom)
+            # Sincroniza TODAS las bases datos_*.db del disco hacia Supabase (sin depender de memoria de subprocesos)
+            subidas_ciclo = sincronizar_todas_las_dbs()
             if subidas_ciclo > 0:
                 log_fn(f"[SUPABASE DELTA] +{subidas_ciclo} productos nuevos sincronizados.")
 
-            # Meta-evolución ligera (sin volcar archivos gigantes) si hay >= 2 anomalías simultáneas
-            anomalias = [d for d in diagnostico if d["estado"] == "ANOMALIA"]
-            if ciclo % CICLOS_META_EVOLUCION_SISTEMA == 0 and len(anomalias) >= 2:
-                ctx_meta = {
-                    "tipo": "META_EVOLUCION_LIGERA",
-                    "detalle_error": f"{len(anomalias)} anomalias activas",
-                    "anomalias": anomalias,
-                }
-                try:
-                    plan, modelo = consultar_gemini_reparacion(ctx_meta, log_fn=log_fn)
-                    if plan.requiere_aplicar_codigo and plan.soluciones:
-                        ap, rt = ejecutar_plan_multi_archivo(plan, on_restart_worker, on_restart_guardian)
-                        if ap:
-                            msg = f"🧬 Meta-evolución ({modelo}): {plan.causa_raiz}\n" + "\n".join(ap)
-                            log_fn(msg)
-                            tg_enviar_mensaje(msg)
-                except Exception:
-                    pass
+            # Diagnóstico autónomo sobre el log en vivo (misma lógica que este chat, sin frenar scrapers)
+            if ciclo % CICLOS_META_EVOLUCION_SISTEMA == 0:
+                log_vivo = _leer_cola_archivo(LIVE_LOG_FILE, max_chars=4500)
+                señales_fallo = (
+                    log_vivo.count("[ESCALANDO AL GUARDIÁN]")
+                    + log_vivo.count("[FALLÓ")
+                    + log_vivo.count("Tienda saltada")
+                    + log_vivo.count("Traceback")
+                )
+                anomalias = [d for d in diagnostico if d["estado"] == "ANOMALIA"]
+
+                if señales_fallo >= 4 or len(anomalias) >= 2:
+                    ctx_meta = {
+                        "tipo": "DIAGNOSTICO_LOG_AUTONOMO",
+                        "detalle_error": f"Log con {señales_fallo} eventos de fallo/escalamiento y {len(anomalias)} anomalías vivas",
+                        "anomalias": anomalias,
+                        "log_en_vivo": log_vivo,
+                        "modulos_core": _snapshot_modulos_core(),
+                    }
+                    try:
+                        plan, modelo = consultar_gemini_reparacion(ctx_meta, log_fn=log_fn)
+                        if plan.requiere_aplicar_codigo and plan.soluciones:
+                            # Forzar recarga limpia del worker sin tocar los scrapers activos en background
+                            plan.reiniciar_worker = True
+                            ap, rt = ejecutar_plan_multi_archivo(plan, on_restart_worker, on_restart_guardian)
+                            if ap:
+                                msg = (
+                                    f"🧬 Auto-Evolución desde Log ({modelo}): {plan.causa_raiz}\n"
+                                    + "\n".join(ap)
+                                    + (f"\n⚙️ {', '.join(rt)}" if rt else "")
+                                )
+                                log_fn(msg)
+                                ui_fn("Gemini (Auto-Evolución)", msg)
+                                tg_enviar_mensaje(msg)
+                    except Exception as e_meta:
+                        log_fn(f"[AUDITOR META] {str(e_meta)[:140]}")
 
             for item in diagnostico:
                 dom = item["dominio"]

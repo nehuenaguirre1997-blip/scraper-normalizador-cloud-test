@@ -15,6 +15,7 @@ from core.memoria_evolutiva import cargar_progreso, guardar_progreso
 
 _LOCK_PROC = threading.Lock()
 _PROCESOS_HIJOS: Dict[str, subprocess.Popen] = {}
+PIDS_FILE = os.path.join(OUT_DIR, ".pids_activos.json")
 
 
 def quitar_www(dominio: str) -> str:
@@ -24,6 +25,48 @@ def quitar_www(dominio: str) -> str:
 
 def slug_dominio(dominio: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", quitar_www(dominio)).strip("_")
+
+
+def _pid_vivo(pid: int) -> bool:
+    if pid <= 0:
+        return False
+    if os.name != "nt":
+        if os.path.exists(f"/proc/{pid}/stat"):
+            try:
+                with open(f"/proc/{pid}/stat", "r", encoding="utf-8", errors="ignore") as f:
+                    estado = f.read().split(")")[1].strip().split()[0]
+                return estado != "Z"
+            except Exception:
+                pass
+    try:
+        os.kill(pid, 0)
+        return True
+    except OSError:
+        return False
+
+
+def _leer_pids_disco() -> Dict[str, int]:
+    if not os.path.exists(PIDS_FILE):
+        return {}
+    try:
+        with open(PIDS_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict):
+            return {quitar_www(k): int(v) for k, v in data.items() if int(v) > 0}
+    except Exception:
+        pass
+    return {}
+
+
+def _guardar_pids_disco(mapa: Dict[str, int]) -> None:
+    os.makedirs(OUT_DIR, exist_ok=True)
+    tmp = PIDS_FILE + ".tmp"
+    try:
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(mapa, f, ensure_ascii=False, indent=2)
+        os.replace(tmp, PIDS_FILE)
+    except Exception:
+        pass
 
 
 def construir_mapa_slug_a_dominio() -> Dict[str, str]:
@@ -49,17 +92,25 @@ def construir_mapa_slug_a_dominio() -> Dict[str, str]:
 
 
 def obtener_scrapers_activos() -> Dict[str, int]:
-    """Devuelve {dominio: pid} de los scrapers hijos vivos, purgando los ya terminados."""
+    """Devuelve {dominio: pid} combinando hijos locales y el registro compartido en disco."""
     activos: Dict[str, int] = {}
     with _LOCK_PROC:
-        terminados = []
-        for dom, proc in _PROCESOS_HIJOS.items():
+        registrados = _leer_pids_disco()
+        for dom, proc in list(_PROCESOS_HIJOS.items()):
             if proc.poll() is None:
-                activos[dom] = int(proc.pid)
+                registrados[quitar_www(dom)] = int(proc.pid)
             else:
-                terminados.append(dom)
-        for dom in terminados:
-            _PROCESOS_HIJOS.pop(dom, None)
+                _PROCESOS_HIJOS.pop(dom, None)
+
+        cambio = False
+        for dom, pid in list(registrados.items()):
+            if _pid_vivo(pid):
+                activos[dom] = pid
+            else:
+                cambio = True
+
+        if cambio or len(activos) != len(registrados):
+            _guardar_pids_disco(activos)
     return activos
 
 
@@ -67,15 +118,30 @@ def detener_scraper_dominio(dominio: str) -> None:
     dom_clean = quitar_www(dominio)
     with _LOCK_PROC:
         proc = _PROCESOS_HIJOS.pop(dom_clean, None)
+        registrados = _leer_pids_disco()
+        pid_disco = registrados.pop(dom_clean, 0)
+        _guardar_pids_disco(registrados)
+
     if proc and proc.poll() is None:
         try:
             proc.terminate()
             proc.wait(timeout=4)
+            return
         except Exception:
             try:
                 proc.kill()
+                return
             except Exception:
                 pass
+
+    if pid_disco and _pid_vivo(pid_disco):
+        try:
+            os.kill(pid_disco, signal.SIGTERM)
+            time.sleep(0.5)
+            if _pid_vivo(pid_disco):
+                os.kill(pid_disco, signal.SIGKILL if hasattr(signal, "SIGKILL") else signal.SIGTERM)
+        except Exception:
+            pass
 
 
 def detener_todos_los_scrapers() -> int:
@@ -113,9 +179,10 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
     env_sub["PYTHONIOENCODING"] = "utf-8"
 
     with _LOCK_PROC:
-        if dom_clean in _PROCESOS_HIJOS and _PROCESOS_HIJOS[dom_clean].poll() is None:
+        registrados = {d: p for d, p in _leer_pids_disco().items() if _pid_vivo(p)}
+        if dom_clean in registrados:
             return True
-        if respetar_tope and len(_PROCESOS_HIJOS) >= MAX_PROCESOS_SIMULTANEOS:
+        if respetar_tope and len(registrados) >= MAX_PROCESOS_SIMULTANEOS:
             return False
 
         f_log = open(log_file, "a", encoding="utf-8")
@@ -128,6 +195,8 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
             start_new_session=True,
         )
         _PROCESOS_HIJOS[dom_clean] = proc
+        registrados[dom_clean] = int(proc.pid)
+        _guardar_pids_disco(registrados)
         time.sleep(0.4)
         return True
 
@@ -148,7 +217,7 @@ def gestionar_cola_slots() -> Dict[str, int]:
             continue
         if len(activos) < MAX_PROCESOS_SIMULTANEOS:
             if lanzar_scraper_dominio(dom_clean, respetar_tope=True):
-                activos[dom_clean] = -1
+                activos = obtener_scrapers_activos()
                 cambio = True
         else:
             pendientes.append(dom_clean)
