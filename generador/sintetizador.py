@@ -1,6 +1,3 @@
-python
-from __future__ import annotations
-
 import json
 import re
 from typing import Any, Dict, List, Tuple
@@ -25,12 +22,11 @@ Eres un ingeniero senior de Web Scraping en Python. Genera un scraper completo, 
 REGLAS OBLIGATORIAS:
 1. Librerías permitidas: `requests`, `bs4` (BeautifulSoup), `sqlite3`, `re`, `json`, `time`, `datetime` (`datetime.now(timezone.utc).isoformat()`), `urllib.parse`, `argparse`, `collections`.
 2. Implementar `def extraer_producto(url: str, html: str) -> dict | None:` devolviendo:
-   - `ean`: string numérico válido por GS1 Módulo 10 (8, 12, 13 o 14 dígitos). Excluir balanza/internos (EAN-13 que empiece con 20..29, o EAN-8/12 que empiece con 2). Conservar ISBN (`978`/`979`).
+   - `ean`: string numérico REAL extraído del HTML/JSON-LD/meta de la tienda y válido por GS1 Módulo 10 (8, 12, 13 o 14 dígitos). Excluir balanza/internos (EAN-13 que empiece con 20..29, o EAN-8/12 que empiece con 2). Conservar ISBN (`978`/`979`). PROHIBIDO calcular o fabricar EANs sintéticos a partir de IDs/SKUs; si el producto no trae EAN real en la página, devolver `None`.
    - `nombre`: nombre limpio del producto.
    - `marca`: marca real (JSON-LD, meta, `.brand`, especificaciones). PROHIBIDO inventar `'Genérica'` o `'Sin Marca'`; si falta marca real, devolver `None`.
    - `cat1`: categoría principal real. PROHIBIDO usar `'Inicio'`, `'Home'`, `'Tienda'`, `'Productos'`, `'Catálogo'`, `'Otros'`, `'General'`; si no hay categoría real, devolver `None`.
    - `cat2`: subcategoría real; si la tienda solo tiene 1 nivel de categoría, repetir `cat1` en `cat2` (nunca dejar `cat2` vacío).
-   - `ean`: string numérico REAL extraído del HTML/JSON-LD/meta de la tienda y válido por GS1 Módulo 10 (8, 12, 13 o 14 dígitos). Excluir balanza/internos (EAN-13 que empiece con 20..29, o EAN-8/12 que empiece con 2). Conservar ISBN (`978`/`979`). PROHIBIDO calcular, generar o fabricar EANs sintéticos o con dígito verificador artificial a partir de IDs/SKUs; si el producto no trae EAN real en la página, devolver `None`.
    - Opcionales: `precio` (float), `url` (str).
 3. DISYUNTOR ANTI-BUCLE: Si `visitadas >= 120` y `guardadas == 0`, imprimir `[ANOMALIA_CERO_GUARDADAS]` y hacer `break`.
 4. SITEMAPS Y PAGINACIÓN:

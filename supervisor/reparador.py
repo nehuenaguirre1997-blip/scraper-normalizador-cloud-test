@@ -1,6 +1,3 @@
-python
-from __future__ import annotations
-
 import hashlib
 import json
 import os
@@ -92,10 +89,10 @@ def consultar_gemini_reparacion(
         "3. SITEMAPS XML: extraer `<loc>` con regex, nunca con `html.parser`.\n"
         "4. En todo scraper (`scrapers_generados/`), conservar siempre `appendleft(` para fichas y `append(` para paginación, y evitar sintaxis `:=` o asignaciones encadenadas.\n"
         "5. Si solo hay 1 nivel de categoría real en la tienda, repetir `cat1` en `cat2` en vez de dejar `cat2` vacío.\n"
-        "6. Para archivos en `scrapers_generados/`, entregar script completo en `codigo_completo_nuevo` (sin ```).\n"
-        "9. PROHIBIDO calcular o fabricar EANs sintéticos/artificiales a partir de IDs o SKUs: si no hay EAN real en el HTML/JSON-LD, devolver `None`.\n"
-        "7. Para módulos centrales (`config.py`, `generador/*.py`, `generar_scrapers_no_vtex.py`), entregar bloque literal exacto en `buscar_codigo` y `reemplazar_codigo`, y activar `reiniciar_worker=True` (NUNCA detener scrapers activos).\n"
-        f"8. Tope de concurrencia: `MAX_PROCESOS_SIMULTANEOS` ({MAX_PROCESOS_SIMULTANEOS}).\n\n"
+        "6. PROHIBIDO calcular o fabricar EANs sintéticos/artificiales a partir de IDs o SKUs: si no hay EAN real en el HTML/JSON-LD, devolver `None`.\n"
+        "7. Para archivos en `scrapers_generados/`, entregar script completo en `codigo_completo_nuevo` (sin ```).\n"
+        "8. Para módulos centrales (`config.py`, `generador/*.py`, `generar_scrapers_no_vtex.py`), entregar bloque literal exacto en `buscar_codigo` y `reemplazar_codigo`, y activar `reiniciar_worker=True` (NUNCA detener scrapers activos).\n"
+        f"9. Tope de concurrencia: `MAX_PROCESOS_SIMULTANEOS` ({MAX_PROCESOS_SIMULTANEOS}).\n\n"
         f"CONTEXTO:\n{json.dumps(contexto, ensure_ascii=False, separators=(',', ':'))}"
     )
 
@@ -149,7 +146,6 @@ def _reemplazar_tolerante(contenido: str, buscar: str, reemplazar: str) -> Optio
 
 
 def _validar_seguridad(ruta: str, codigo: str) -> Tuple[bool, str]:
-    
     if len(codigo.strip()) < 120:
         return False, "Código vacío o demasiado corto."
     try:
