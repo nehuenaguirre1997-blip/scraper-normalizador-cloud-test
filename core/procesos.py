@@ -248,6 +248,9 @@ def _registrar_cuarentena_mercado(
     dominio = quitar_www(dominio)
     mercado = str(clasificacion.get("mercado") or "UNKNOWN")
     clave = "cola_internacional" if mercado != "UNKNOWN" else "cola_revision_mercado"
+    otra_clave = "cola_revision_mercado" if mercado != "UNKNOWN" else "cola_internacional"
+    otra_lista = progreso.setdefault(otra_clave, [])
+    progreso[otra_clave] = [d for d in otra_lista if quitar_www(str(d)) != dominio]
     lista = progreso.setdefault(clave, [])
     if dominio and dominio not in lista:
         lista.append(dominio)
