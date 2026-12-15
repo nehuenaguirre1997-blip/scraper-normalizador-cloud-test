@@ -180,11 +180,8 @@ def clasificar_dominio(
             "fuente": "sin_dominio", "evidencias": [], "dominio": "",
         }
 
-    override = _buscar_override(host, mapa)
-    if override:
-        return override
-
-    # El TLD geográfico prevalece sobre cualquier dato antiguo del JSON.
+    # El TLD geográfico es evidencia determinística y prevalece sobre
+    # cualquier clasificación anterior, incluso un override equivocado.
     tld = host.rsplit(".", 1)[-1] if "." in host else ""
     if tld == "ar":
         return {
@@ -197,6 +194,11 @@ def clasificar_dominio(
             "mercado": pais, "estado": "INTERNACIONAL", "confianza": 0.98,
             "fuente": "tld", "evidencias": [f".{tld}"], "dominio": host,
         }
+
+    # Solo los dominios genéricos pueden usar clasificaciones guardadas.
+    override = _buscar_override(host, mapa)
+    if override:
+        return override
 
     # Para dominios genéricos (.com, .net, etc.) se admite un mercado
     # previamente verificado o una clasificación por señales del HTML.
