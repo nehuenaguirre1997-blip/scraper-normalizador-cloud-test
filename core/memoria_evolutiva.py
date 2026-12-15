@@ -16,12 +16,13 @@ _ULTIMA_SYNC_APRENDIZAJE = 0.0
 _INTERVALO_SYNC_SEG = 45.0
 
 DEFAULT_MEMORIA: Dict[str, Any] = {
-    "version": 2,
+    "version": 3,
     "total_exitos": 0,
     "plataformas": {},
     "patrones_globales": [],
     "anti_patrones": {},
     "reglas_evolutivas_globales": [],
+    "errores_recurrentes": [],
 }
 
 
@@ -81,44 +82,136 @@ def _leer_o_hidratar_json(ruta_local: str, clave_cloud: str, default_data: Dict[
 
 
 def _fusionar_memorias(local_mem: Dict[str, Any], remoto_mem: Dict[str, Any]) -> Dict[str, Any]:
+    """Fusiona memoria sin perder aprendizajes por plataforma ni duplicar contadores."""
     fusion = copy.deepcopy(local_mem)
     for k, v in DEFAULT_MEMORIA.items():
         fusion.setdefault(k, copy.deepcopy(v))
-
     if not isinstance(remoto_mem, dict):
         return fusion
 
-    # Unir reglas evolutivas globales (incluye las reglas de marcas/categorías del Auditor)
-    glob_local = fusion.setdefault("reglas_evolutivas_globales", [])
-    for rg in remoto_mem.get("reglas_evolutivas_globales") or []:
-        if isinstance(rg, str) and rg.strip() and rg not in glob_local:
-            glob_local.append(rg)
-    fusion["reglas_evolutivas_globales"] = glob_local[-25:]
+    for regla in remoto_mem.get("reglas_evolutivas_globales") or []:
+        if isinstance(regla, str) and regla.strip() and regla not in fusion["reglas_evolutivas_globales"]:
+            fusion["reglas_evolutivas_globales"].append(regla)
+    fusion["reglas_evolutivas_globales"] = fusion["reglas_evolutivas_globales"][-40:]
 
-    # Unir anti-patrones por plataforma y GENERAL
     anti_local = fusion.setdefault("anti_patrones", {})
     for plat, reglas in (remoto_mem.get("anti_patrones") or {}).items():
         if not isinstance(reglas, list):
             continue
         dest = anti_local.setdefault(plat, [])
-        for r in reglas:
-            if isinstance(r, str) and r.strip() and r not in dest:
-                dest.append(r)
-        anti_local[plat] = dest[-15:]
+        for regla in reglas:
+            if isinstance(regla, str) and regla.strip() and regla not in dest:
+                dest.append(regla)
+        anti_local[plat] = dest[-25:]
 
-    # Unir patrones globales y éxitos por plataforma si el remoto tiene datos nuevos
-    pat_local = fusion.setdefault("patrones_globales", [])
-    for p in remoto_mem.get("patrones_globales") or []:
-        if p not in pat_local:
-            pat_local.append(p)
+    patrones_globales = fusion.setdefault("patrones_globales", [])
+    for patron in remoto_mem.get("patrones_globales") or []:
+        if patron not in patrones_globales:
+            patrones_globales.append(copy.deepcopy(patron))
+    fusion["patrones_globales"] = patrones_globales[-40:]
 
-    plats_local = fusion.setdefault("plataformas", {})
-    for plat, info in (remoto_mem.get("plataformas") or {}).items():
-        if plat not in plats_local:
-            plats_local[plat] = copy.deepcopy(info)
+    plataformas = fusion.setdefault("plataformas", {})
+    for plat, remoto in (remoto_mem.get("plataformas") or {}).items():
+        if not isinstance(remoto, dict):
+            continue
+        local = plataformas.setdefault(plat, {"exitos": 0, "patrones": []})
+        local["exitos"] = max(int(local.get("exitos", 0)), int(remoto.get("exitos", 0)))
+        mapa = {}
+        for patron in (local.get("patrones") or []) + (remoto.get("patrones") or []):
+            if not isinstance(patron, dict):
+                continue
+            clave = (
+                str(patron.get("dominio_origen", "")),
+                str(patron.get("fecha", "")),
+                str(patron.get("estrategia", "")),
+            )
+            if clave not in mapa or float(patron.get("score", 0) or 0) > float(mapa[clave].get("score", 0) or 0):
+                mapa[clave] = copy.deepcopy(patron)
+        local["patrones"] = sorted(
+            mapa.values(), key=lambda p: float(p.get("score", 0) or 0), reverse=True
+        )[:8]
 
+    errores = fusion.setdefault("errores_recurrentes", [])
+    indice = {
+        (str(x.get("plataforma", "GENERAL")), str(x.get("error_key", "OTHER"))): x
+        for x in errores if isinstance(x, dict)
+    }
+    for item in remoto_mem.get("errores_recurrentes") or []:
+        if not isinstance(item, dict):
+            continue
+        clave = (str(item.get("plataforma", "GENERAL")), str(item.get("error_key", "OTHER")))
+        previo = indice.get(clave)
+        if previo is None:
+            indice[clave] = copy.deepcopy(item)
+        else:
+            mas_nuevo = item if str(item.get("ultima_vez", "")) > str(previo.get("ultima_vez", "")) else previo
+            combinado = copy.deepcopy(mas_nuevo)
+            combinado["veces"] = max(int(item.get("veces", 0)), int(previo.get("veces", 0)))
+            indice[clave] = combinado
+    fusion["errores_recurrentes"] = sorted(
+        indice.values(), key=lambda x: str(x.get("ultima_vez", "")), reverse=True
+    )[:40]
+    fusion["total_exitos"] = max(int(fusion.get("total_exitos", 0)), int(remoto_mem.get("total_exitos", 0)))
+    fusion["version"] = 3
     return fusion
 
+
+def clasificar_error_scraping(mensaje: str) -> str:
+    txt = str(mensaje or "").lower()
+    reglas = (
+        ("PRIORITY_QUEUE", ("appendleft", "cola entre fichas", "prioridad de fichas")),
+        ("PAGINATION", ("paginación", "paginacion", "soporte de pagin", "sitemap", "no se encontraron páginas")),
+        ("EAN_NOT_FOUND", ("ean", "gtin", "código de barras", "codigo de barras")),
+        ("MISSING_BRAND", ("marca", "brand")),
+        ("BAD_CATEGORY", ("categoría", "categoria", "cat1", "cat2", "shop", "general")),
+        ("SYNTAX", ("syntaxerror", "sintaxis", "walrus", ":=")),
+        ("SQLITE", ("sqlite", "database is locked", "no se creó el sqlite")),
+        ("TIMEOUT", ("timeout", "timed out", "tiempo de espera")),
+    )
+    for clave, señales in reglas:
+        if any(s in txt for s in señales):
+            return clave
+    return "OTHER"
+
+
+def registrar_error_recurrente(
+    plataforma: str,
+    dominio: str,
+    mensaje: str,
+    prevencion: str = "",
+) -> str:
+    """Registra el tipo de fallo para que generaciones y reparaciones futuras lo reciban."""
+    clave = clasificar_error_scraping(mensaje)
+    plat = (plataforma or "GENERAL").strip() or "GENERAL"
+    ahora = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    with LOCK_ESTADO:
+        data = _leer_o_hidratar_json(MEMORIA_PATRONES_FILE, "memoria_patrones", DEFAULT_MEMORIA)
+        item = next(
+            (x for x in data.setdefault("errores_recurrentes", [])
+             if isinstance(x, dict) and x.get("plataforma") == plat and x.get("error_key") == clave),
+            None,
+        )
+        if item is None:
+            item = {
+                "plataforma": plat, "error_key": clave, "veces": 0,
+                "dominios": [], "detalle": "", "prevencion": "",
+            }
+            data["errores_recurrentes"].append(item)
+        item["veces"] = int(item.get("veces", 0)) + 1
+        item["ultima_vez"] = ahora
+        item["detalle"] = str(mensaje or "")[:360]
+        if prevencion:
+            item["prevencion"] = str(prevencion)[:360]
+        dominios = item.setdefault("dominios", [])
+        if dominio and dominio not in dominios:
+            dominios.append(dominio)
+        item["dominios"] = dominios[-12:]
+        data["errores_recurrentes"] = sorted(
+            data["errores_recurrentes"], key=lambda x: str(x.get("ultima_vez", "")), reverse=True
+        )[:40]
+        _escribir_json_atomico(MEMORIA_PATRONES_FILE, data)
+    guardar_estado_cloud("memoria_patrones", data)
+    return clave
 
 def sincronizar_aprendizaje_desde_cloud(forzar: bool = False) -> None:
     global _ULTIMA_SYNC_APRENDIZAJE
