@@ -685,6 +685,12 @@ La memoria es una ayuda basada en evidencia histórica, no una garantía de que 
 - La salida de la ejecución de prueba se escribe en un archivo de log mientras se supervisa SQLite, evitando el bloqueo por un stdout=PIPE no drenado.
 - La prueba mantiene los controles de EAN GS1, marca y categorías válidas, y exige al menos 10 productos válidos.
 
+### Deadline cloud y auto-reinicio del Guardián
+
+El inicio de la ventana de ejecución se persiste en la variable de entorno PIPELINE_START_EPOCH. Los procesos worker y los autoreinicios mediante os.execv heredan el mismo valor, por lo que reiniciar el Guardián no renueva los 15 minutos disponibles. Al alcanzarse el margen de cierre, el deadline tiene prioridad sobre cualquier autoreinicio del Guardián o del worker. Un autoreinicio del supervisor conserva los scrapers de background y sus PIDs registrados; no los mata solo por recargar el proceso supervisor.
+
+El pool de Gemini utiliza el timeout HTTP del SDK directamente. No se envuelve la llamada síncrona en ThreadPoolExecutor, cuyo context manager podía esperar a que finalizara un hilo incluso después de vencer el timeout del Future.
+
 ### Logs internos por Telegram
 
 El Guardián conserva los últimos mensajes de CMD/worker y, cada 300 segundos, combina esa salida con las últimas líneas de los logs de scrapers activos. Envía a Telegram un máximo de 10 líneas, con secretos conocidos redactados. Se requiere que TELEGRAM_BOT_TOKEN y TELEGRAM_TEST_CHAT_ID o TELEGRAM_CHAT_ID estén configurados en GitHub Secrets.
