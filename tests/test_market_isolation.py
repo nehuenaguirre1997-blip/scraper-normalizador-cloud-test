@@ -362,6 +362,10 @@ class VerifiedStoreMarketOverrideTests(unittest.TestCase):
             "supermaxi.com": "EC",
             "bizgram.com": "SG",
             "mac-center.com": "CO",
+            "mojopicon.com": "ES",
+            "comepuro.com": "ES",
+            "simodistribuciones.com": "CO",
+            "sneakerdistrict.com": "NL",
         }
         for domain, country in expected.items():
             with self.subTest(domain=domain):
