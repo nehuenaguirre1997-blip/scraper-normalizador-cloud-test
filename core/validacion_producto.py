@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import re
 import unicodedata
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, List, Literal, Tuple
+
+from pydantic import BaseModel, Field
 
 from core.mercados import normalizar_dominio
 
@@ -215,3 +217,96 @@ def validar_lote_normalizado(
     if faltantes:
         motivos.append(f"EAN_OMITIDOS_POR_GEMINI_{len(faltantes)}")
     return not motivos, list(dict.fromkeys(motivos))
+
+class DecisionCalidadLote(BaseModel):
+    indice: int
+    estado: Literal["APROBADO", "RECHAZADO", "REVISION"]
+    motivo: str = ""
+
+
+class RespuestaCalidadLote(BaseModel):
+    decisiones: List[DecisionCalidadLote] = Field(default_factory=list)
+
+
+def auditar_lote_semantico_gemini(
+    productos: List[Dict[str, Any]],
+    dominio_origen: str = "",
+) -> Tuple[bool, Dict[int, Dict[str, str]], str]:
+    """Audita por Gemini un lote completo antes del upsert del catálogo principal.
+
+    La función no corrige ni inventa campos. Si la API falla o la respuesta no
+    cubre exactamente todos los índices, devuelve ok=False y el llamador debe
+    conservar el lote en cuarentena local.
+    """
+    if not productos:
+        return True, {}, "GEMINI_QA_LOTE_VACIO"
+    if len(productos) > 60:
+        return False, {}, f"GEMINI_QA_LOTE_EXCEDE_LIMITE: {len(productos)} > 60"
+
+    muestra = []
+    for indice, item in enumerate(productos):
+        muestra.append({
+            "indice": indice,
+            "nombre": str(item.get("nombre") or "")[:240],
+            "marca": str(item.get("marca") or "")[:100],
+            "cat1": str(item.get("cat1") or "")[:100],
+            "cat2": str(item.get("cat2") or "")[:100],
+        })
+
+    prompt = (
+        "Sos el auditor semántico de un catálogo comercial argentino. "
+        "Tu función es detectar campos desplazados o inventados antes de publicar productos. "
+        "NO corrijas, NO completes y NO inventes datos. Evalúa cada fila de manera independiente. "
+        "APROBADO: el nombre identifica un producto; la marca parece ser una marca o fabricante del "
+        "producto y no el comercio, una ubicación, el dominio ni la plataforma web; cat1 es un rubro "
+        "o categoría padre y cat2 es una subcategoría genuina. Se permite cat1=cat2 si ambos contienen "
+        "una categoría comercial válida y el comercio trabaja con un solo nivel. "
+        "RECHAZADO: el campo marca contiene el nombre del comercio, ubicación, dominio, CMS/plataforma, "
+        "texto promocional o datos ajenos; cat1/cat2 contienen EAN, nombre del producto, marca, menú, "
+        "breadcrumb global o categorías hermanas sin relación padre-hijo. "
+        "Ejemplo que debe rechazarse: cat1='Aceites', cat2='Sal'. "
+        "REVISION: información insuficiente para confirmar que la marca o la jerarquía son correctas. "
+        "No rechaces una marca solo por ser poco conocida. No conviertas RECHAZADO ni REVISION en APROBADO "
+        "por intuición. Devuelve exactamente una decisión por índice, sin índices omitidos ni duplicados. "
+        "Si un producto no tiene evidencia suficiente, usa REVISION.\n\n"
+        f"COMERCIO / DOMINIO DE ORIGEN: {dominio_origen or 'no informado'}\n"
+        f"LOTE: {json.dumps(muestra, ensure_ascii=False, separators=(',', ':'))}"
+    )
+
+    try:
+        from core.gemini_pool import consultar_gemini_con_pool
+
+        texto, modelo = consultar_gemini_con_pool(
+            prompt=prompt,
+            schema_cls=RespuestaCalidadLote,
+            ttl_cache_seg=0,
+            log_fn=lambda mensaje: print(f"[GEMINI QA LOTE] {mensaje}", flush=True),
+        )
+        respuesta = RespuestaCalidadLote.model_validate(json.loads(texto))
+    except Exception as exc:
+        return False, {}, (
+            f"GEMINI_QA_NO_DISPONIBLE: {type(exc).__name__}: {str(exc)[:180]}"
+        )
+
+    esperados = set(range(len(muestra)))
+    indices = [decision.indice for decision in respuesta.decisiones]
+    if len(indices) != len(set(indices)) or set(indices) != esperados:
+        return False, {}, (
+            "GEMINI_QA_RESPUESTA_INCOMPLETA: el lote no recibió exactamente "
+            "una decisión por producto."
+        )
+
+    decisiones = {
+        decision.indice: {
+            "estado": decision.estado,
+            "motivo": decision.motivo[:220],
+        }
+        for decision in respuesta.decisiones
+    }
+    resumen = Counter(decision.estado for decision in respuesta.decisiones)
+    mensaje = (
+        f"GEMINI_QA_LOTE ({modelo}): APROBADO={resumen.get('APROBADO', 0)} | "
+        f"RECHAZADO={resumen.get('RECHAZADO', 0)} | "
+        f"REVISION={resumen.get('REVISION', 0)}"
+    )
+    return True, decisiones, mensaje
