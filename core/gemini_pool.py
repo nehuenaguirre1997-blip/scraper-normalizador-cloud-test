@@ -3,7 +3,6 @@ import os
 import re
 import threading
 import time
-from concurrent.futures import ThreadPoolExecutor, TimeoutError as FuturesTimeoutError
 from typing import Any, Dict, List, Optional, Tuple
 
 from google import genai
@@ -106,17 +105,20 @@ def consultar_gemini_con_pool(
                 try:
                     if log_fn:
                         log_fn(f"[GEMINI POOL] Consultando {modelo} (Key #{idx_real}/{len(keys)})...")
-                    with ThreadPoolExecutor(max_workers=1) as pool:
-                        fut = pool.submit(_llamar_sync, api_key, modelo, prompt, schema_cls)
-                        texto = fut.result(timeout=TIMEOUT_GEMINI_SEG)
+                    # El SDK ya aplica timeout HTTP en HttpOptions. Evitamos envolverlo
+                    # en ThreadPoolExecutor: su context manager esperaba al hilo incluso
+                    # después del timeout del Future y podía bloquear el supervisor.
+                    texto = _llamar_sync(api_key, modelo, prompt, schema_cls)
 
                     etiqueta = f"{modelo} (Key #{idx_real}/{len(keys)})"
                     with _LOCK_POOL:
                         _CACHE_RESPUESTAS[hash_prompt] = (time.monotonic() + ttl_cache_seg, texto, etiqueta)
                     return texto, etiqueta
 
-                except FuturesTimeoutError:
-                    ultimo_error = TimeoutError(f"Timeout {TIMEOUT_GEMINI_SEG}s en {modelo}")
+                except TimeoutError as err:
+                    ultimo_error = TimeoutError(f"Timeout HTTP en {modelo}: {str(err)[:160]}")
+                    if log_fn:
+                        log_fn(f"[GEMINI POOL] Timeout en {modelo}; se probará el siguiente modelo.")
                     break
                 except (errors.ClientError, errors.ServerError, Exception) as err:
                     ultimo_error = err
