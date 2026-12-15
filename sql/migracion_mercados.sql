@@ -28,3 +28,9 @@ create index if not exists observaciones_productos_dominio_idx
 
 comment on table public.observaciones_productos is
     'Última observación por EAN, mercado y dominio. No reemplaza el catálogo principal public.productos.';
+
+-- El pipeline de scraping necesita leer y hacer upsert de observaciones.
+-- SUPABASE_KEY debe corresponder al rol service_role (no publicar esa clave).
+grant select, insert, update
+    on table public.observaciones_productos
+    to service_role;
