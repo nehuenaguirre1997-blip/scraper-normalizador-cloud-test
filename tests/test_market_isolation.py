@@ -421,8 +421,10 @@ class ProductQualitySyncGuardTests(unittest.TestCase):
                 conn.commit()
                 conn.close()
 
-                with patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake), \\
-                     patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
+                with (
+                    patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake),
+                    patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
+                ):
                     supabase_sync.sincronizar_db_sqlite_a_supabase(
                         db_path,
                         tienda_origen="",
