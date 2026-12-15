@@ -40,7 +40,7 @@ function mantenerPipelineCloudActivo() {
     const headers = {
       Authorization: "Bearer " + token,
       Accept: "application/vnd.github+json",
-      "X-GitHub-Api-Version": "2022-11-28"
+      "X-GitHub-Api-Version": "2026-03-10"
     };
 
     let runs = obtenerRuns_(headers);
@@ -93,28 +93,43 @@ function mantenerPipelineCloudActivo() {
       Logger.log("Corrida estancada detectada: #" + estancada.run_number +
         " | " + estancada.status + " | " + diagnostico);
 
-      const cancelUrl = "https://api.github.com/repos/" + GITHUB_OWNER + "/" +
-        GITHUB_REPO + "/actions/runs/" + estancada.id + "/force-cancel";
-      const cancelResp = UrlFetchApp.fetch(cancelUrl, {
+      const baseRunUrl = "https://api.github.com/repos/" + GITHUB_OWNER + "/" +
+        GITHUB_REPO + "/actions/runs/" + estancada.id;
+      let cancelResp = UrlFetchApp.fetch(baseRunUrl + "/cancel", {
         method: "post",
         headers: headers,
         muteHttpExceptions: true
       });
-      const cancelCode = cancelResp.getResponseCode();
+      let cancelCode = cancelResp.getResponseCode();
 
-      if ([200, 202, 204].indexOf(cancelCode) === -1) {
-        const detalle = "GitHub rechazó force-cancel (" + cancelCode + "): " +
-          cancelResp.getContentText().slice(0, 700);
-        Logger.log(detalle);
-        notificarTelegram_(props, "No se pudo liberar la corrida #" +
-          estancada.run_number + ". " + detalle + "\n" + diagnostico);
-        return;
+      // Primero cancelación normal. Solo usar force-cancel si la corrida no responde
+      // o GitHub devuelve conflicto/no acepta la cancelación normal.
+      Utilities.sleep(1500);
+      let verificada = obtenerRun_(headers, estancada.id);
+      if (!verificada || ACTIVE_STATUSES.indexOf(verificada.status) !== -1) {
+        Logger.log("Cancelación normal no liberó run #" + estancada.run_number +
+          " (HTTP " + cancelCode + "); intentando force-cancel.");
+        const forceResp = UrlFetchApp.fetch(baseRunUrl + "/force-cancel", {
+          method: "post",
+          headers: headers,
+          muteHttpExceptions: true
+        });
+        const forceCode = forceResp.getResponseCode();
+        if ([200, 202, 204].indexOf(forceCode) === -1) {
+          const detalle = "GitHub rechazó cancelación normal (" + cancelCode +
+            ") y force-cancel (" + forceCode + "): " +
+            forceResp.getContentText().slice(0, 700);
+          Logger.log(detalle);
+          notificarTelegram_(props, "No se pudo liberar la corrida #" +
+            estancada.run_number + ". " + detalle + "\n" + diagnostico);
+          return;
+        }
+        Utilities.sleep(1500);
+        verificada = obtenerRun_(headers, estancada.id);
       }
 
       // Confirmar terminalidad antes de volver a disparar; nunca crear un duplicado
       // mientras GitHub todavía informe la corrida anterior como activa.
-      Utilities.sleep(1500);
-      const verificada = obtenerRun_(headers, estancada.id);
       if (!verificada || ACTIVE_STATUSES.indexOf(verificada.status) !== -1) {
         const estado = verificada ? verificada.status : "sin confirmación";
         const aviso = "Se solicitó cancelar la corrida estancada #" +
