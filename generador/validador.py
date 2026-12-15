@@ -57,7 +57,12 @@ def eliminar_archivo_seguro(ruta: str, reintentos: int = 5) -> None:
         pass
 
 
-def auditar_db_prueba(db_path: str, ts_inicio: float) -> Tuple[int, List[Dict[str, Any]], str]:
+def auditar_db_prueba(
+    db_path: str,
+    ts_inicio: float,
+    tienda_origen: str = "",
+    dominio_origen: str = "",
+) -> Tuple[int, List[Dict[str, Any]], str]:
     # Auditar exclusivamente el --db de esta validación; nunca tomar otra DB por mtime.
     ruta_obj = os.path.abspath(db_path)
     nota = ""
@@ -91,8 +96,8 @@ def auditar_db_prueba(db_path: str, ts_inicio: float) -> Tuple[int, List[Dict[st
             dominio = ""
         ok, motivos = validar_producto_catalogo(
             reg,
-            tienda_origen=dominio,
-            dominio_origen=dominio,
+            tienda_origen=tienda_origen or dominio,
+            dominio_origen=dominio_origen or dominio,
         )
         if ok:
             validos.append(reg)
@@ -159,7 +164,11 @@ def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
         return False, "NO_PAGINATION_SIGNAL: no se detecta lógica de paginación/sitemap en el AST."
     return True, "OK"
 
-def _validar_dict_producto(res: Dict[str, Any]) -> Tuple[bool, str]:
+def _validar_dict_producto(
+    res: Dict[str, Any],
+    tienda_origen: str = "",
+    dominio_origen: str = "",
+) -> Tuple[bool, str]:
     url = str(res.get("url") or "")
     try:
         from urllib.parse import urlsplit
@@ -168,8 +177,8 @@ def _validar_dict_producto(res: Dict[str, Any]) -> Tuple[bool, str]:
         dominio = ""
     ok, motivos = validar_producto_catalogo(
         res,
-        tienda_origen=res.get("tienda") or dominio,
-        dominio_origen=dominio,
+        tienda_origen=tienda_origen or res.get("tienda") or dominio,
+        dominio_origen=dominio_origen or dominio,
     )
     if not ok:
         return False, f"PRODUCT_QUALITY_REJECTED: {', '.join(motivos)}."
@@ -186,7 +195,7 @@ class RespuestaAuditoriaCalidad(BaseModel):
     decisiones: List[DecisionCalidadProducto] = Field(default_factory=list)
 
 
-def auditar_calidad_semantica_gemini(productos: List[Dict[str, Any]]) -> Tuple[bool, str]:
+def auditar_calidad_semantica_gemini(productos: List[Dict[str, Any]], dominio_origen: str = "") -> Tuple[bool, str]:
     """Segunda barrera IA: audita coherencia marca/categorías sin corregir ni inventar."""
     if len(productos) < MIN_PRODUCTOS_VALIDACION:
         return False, f"GEMINI_QA: se requieren {MIN_PRODUCTOS_VALIDACION} muestras; llegaron {len(productos)}."
@@ -200,7 +209,7 @@ def auditar_calidad_semantica_gemini(productos: List[Dict[str, Any]]) -> Tuple[b
             "marca": str(item.get("marca") or ""),
             "cat1": str(item.get("cat1") or ""),
             "cat2": str(item.get("cat2") or ""),
-            "url": str(item.get("url") or ""),
+            "url": str(item.get("url") or dominio_origen or ""),
         })
 
     prompt = (
@@ -215,7 +224,7 @@ def auditar_calidad_semantica_gemini(productos: List[Dict[str, Any]]) -> Tuple[b
         "REVISION si no hay evidencia suficiente para decidir. No confundas una marca poco conocida con "
         "una marca inválida solo por desconocerla. Devolvé exactamente una decisión por índice, sin omitir "
         "ni duplicar índices. Cualquier REVISION o RECHAZADO bloquea la homologación del scraper.\n\n"
-        f"DOMINIO DE LA TIENDA: {str(muestra[0]['url'])}\n"
+        f"DOMINIO DE LA TIENDA: {dominio_origen or str(muestra[0]['url'])}\n"
         f"PRODUCTOS: {json.dumps(muestra, ensure_ascii=False, separators=(',', ':'))}"
     )
     try:
@@ -280,7 +289,11 @@ def validar_scraper_en_vivo(
         algun_ok = False
         ultimo_err = "Producto inválido en url_muestra_1."
         for cand in candidatos:
-            ok_item, err_item = _validar_dict_producto(cand)
+            ok_item, err_item = _validar_dict_producto(
+                cand,
+                tienda_origen=url_muestra,
+                dominio_origen=url_muestra,
+            )
             if ok_item:
                 algun_ok = True
                 break
@@ -328,7 +341,7 @@ def validar_scraper_en_vivo(
         )
 
         while True:
-            cant_ok, _muestras_ok, _ = auditar_db_prueba(test_db, inicio)
+            cant_ok, _muestras_ok, _ = auditar_db_prueba(test_db, inicio, tienda_origen=url_muestra, dominio_origen=url_muestra)
             if cant_ok >= MIN_PRODUCTOS_VALIDACION:
                 if proc.poll() is None:
                     proc.terminate()
@@ -350,7 +363,7 @@ def validar_scraper_en_vivo(
             time.sleep(0.8)
 
     duracion = int(time.time() - inicio)
-    cant_ok, muestras_ok, diag_db = auditar_db_prueba(test_db, inicio)
+    cant_ok, muestras_ok, diag_db = auditar_db_prueba(test_db, inicio, tienda_origen=url_muestra, dominio_origen=url_muestra)
     rc = proc.returncode if proc and proc.returncode is not None else -1
     try:
         with open(log_test_path, "r", encoding="utf-8", errors="replace") as f:
@@ -359,7 +372,7 @@ def validar_scraper_en_vivo(
         logs_txt = ""
 
     if cant_ok >= MIN_PRODUCTOS_VALIDACION:
-        gemini_ok, gemini_msg = auditar_calidad_semantica_gemini(muestras_ok[:MIN_PRODUCTOS_VALIDACION])
+        gemini_ok, gemini_msg = auditar_calidad_semantica_gemini(muestras_ok[:MIN_PRODUCTOS_VALIDACION], dominio_origen=url_muestra)
         if not gemini_ok:
             return False, f"{gemini_msg} | {diag_db}", muestras_ok, logs_txt, duracion
         return True, f"OK ({cant_ok} productos + validación estructural + {gemini_msg} + paginación en {duracion}s)", muestras_ok, logs_txt, duracion
