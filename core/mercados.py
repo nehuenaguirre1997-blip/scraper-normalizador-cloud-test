@@ -23,6 +23,7 @@ _TLD_PAIS = {
     "mx": "MX", "cl": "CL", "co": "CO", "pe": "PE", "uy": "UY",
     "br": "BR", "es": "ES", "uk": "GB", "de": "DE", "fr": "FR",
     "it": "IT", "nl": "NL", "se": "SE", "ca": "CA", "au": "AU",
+    "ec": "EC", "sg": "SG",
     "jp": "JP", "cn": "CN", "in": "IN", "eu": "EU",
 }
 _PAISES_VALIDOS = {"AR", *_TLD_PAIS.values()}
