@@ -143,6 +143,23 @@ def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
     return True, "OK"
 
 
+def _validar_dict_producto(res: Dict[str, Any]) -> Tuple[bool, str]:
+    c1 = str(res.get("cat1") or "").strip()
+    c2 = str(res.get("cat2") or "").strip()
+    if c1 and c1.lower() not in CATEGORIAS_INVALIDAS and (not c2 or c2.lower() in CATEGORIAS_INVALIDAS):
+        res["cat2"] = c1
+    faltan = [k for k in ("ean", "nombre", "marca", "cat1", "cat2") if not str(res.get(k) or "").strip()]
+    if faltan:
+        return False, f"Faltaron campos en url_muestra_1: {faltan}."
+    if not validar_ean_gs1(res.get("ean")):
+        return False, f"EAN inválido GS1 en url_muestra_1: '{res.get('ean')}'."
+    if str(res.get("marca", "")).strip().lower() in MARCAS_INVALIDAS:
+        return False, f"Marca inválida en url_muestra_1: '{res.get('marca')}'."
+    if str(res.get("cat1", "")).strip().lower() in CATEGORIAS_INVALIDAS:
+        return False, f"Categoría basura en url_muestra_1 ({res.get('cat1')})."
+    return True, "OK"
+
+
 def validar_scraper_en_vivo(
     ruta_py: str,
     slug: str,
@@ -164,21 +181,27 @@ def validar_scraper_en_vivo(
             return False, "Falta def extraer_producto(url, html).", [], "", 0
 
         res = mod.extraer_producto(url_muestra, html_muestra)
-        if not isinstance(res, dict):
-            return False, "extraer_producto devolvió None en url_muestra_1.", [], "", 0
-        c1 = str(res.get("cat1") or "").strip()
-        c2 = str(res.get("cat2") or "").strip()
-        if c1 and c1.lower() not in CATEGORIAS_INVALIDAS and (not c2 or c2.lower() in CATEGORIAS_INVALIDAS):
-            res["cat2"] = c1
-        faltan = [k for k in ("ean", "nombre", "marca", "cat1", "cat2") if not str(res.get(k) or "").strip()]
-        if faltan:
-            return False, f"Faltaron campos en url_muestra_1: {faltan}.", [], "", 0
-        if not validar_ean_gs1(res.get("ean")):
-            return False, f"EAN inválido GS1 en url_muestra_1: '{res.get('ean')}'.", [], "", 0
-        if str(res.get("marca", "")).strip().lower() in MARCAS_INVALIDAS:
-            return False, f"Marca inválida en url_muestra_1: '{res.get('marca')}'.", [], "", 0
-        if str(res.get("cat1", "")).strip().lower() in CATEGORIAS_INVALIDAS:
-            return False, f"Categoría basura en url_muestra_1 ({res.get('cat1')}).", [], "", 0
+        if isinstance(res, dict):
+            candidatos = [res]
+        elif isinstance(res, list):
+            candidatos = [x for x in res if isinstance(x, dict)]
+        else:
+            candidatos = []
+
+        if not candidatos:
+            return False, "extraer_producto devolvió None o vacío en url_muestra_1.", [], "", 0
+
+        algun_ok = False
+        ultimo_err = "Producto inválido en url_muestra_1."
+        for cand in candidatos:
+            ok_item, err_item = _validar_dict_producto(cand)
+            if ok_item:
+                algun_ok = True
+                break
+            ultimo_err = err_item
+
+        if not algun_ok:
+            return False, ultimo_err, [], "", 0
     except Exception as e:
         return False, f"Error en extraer_producto ({type(e).__name__}): {e}", [], "", 0
 
