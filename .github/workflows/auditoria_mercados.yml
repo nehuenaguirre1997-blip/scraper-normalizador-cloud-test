@@ -11,6 +11,10 @@ on:
       - "tests/test_product_quality_audit.py"
       - ".github/workflows/auditoria_mercados.yml"
 
+concurrency:
+  group: pipeline-no-vtex-cloud-v2
+  cancel-in-progress: false
+
 permissions:
   contents: read
 
