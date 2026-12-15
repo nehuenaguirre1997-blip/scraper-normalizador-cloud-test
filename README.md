@@ -411,6 +411,47 @@ Ejecuta `test_cloud_pipeline.py` y comprueba el recorrido de prueba de red, vali
 
 ---
 
+## Watchdog de GitHub Actions desde Google Apps Script
+
+El código actualizado del watchdog se encuentra en `ops/mantenerPipelineCloudActivo.gs`. Este archivo debe copiarse al proyecto de Google Apps Script que contiene el trigger; **subirlo al repositorio no actualiza automáticamente el proyecto de Apps Script**.
+
+### Propiedades del proyecto Apps Script
+
+Configurar en **Project Settings → Script Properties**:
+
+| Propiedad | Obligatoria | Uso |
+|---|---:|---|
+| `GITHUB_PAT` | Sí | Token GitHub con permiso **Actions: Read and write** para este repositorio. |
+| `GEMINI_API_KEY` | No | Habilita el diagnóstico explicativo de Gemini cuando una ejecución está estancada. |
+| `GEMINI_MODEL` | No | Modelo Gemini; por defecto `gemini-3.5-flash-lite`. |
+| `TELEGRAM_BOT_TOKEN` | No | Bot para alertas del watchdog. |
+| `TELEGRAM_TEST_CHAT_ID` | No | Chat preferido para alertas; fallback: `TELEGRAM_CHAT_ID`. |
+
+No escribir estos valores directamente en el código ni en el repositorio. Para un fine-grained PAT, habilitar Actions con acceso de lectura y escritura. Para un token clásico, verificar los scopes requeridos por la API de Actions y workflow dispatch.
+
+### Activación
+
+1. Copiar el contenido de `ops/mantenerPipelineCloudActivo.gs` al editor del proyecto Apps Script.
+2. Configurar las Script Properties anteriores.
+3. Ejecutar manualmente `mantenerPipelineCloudActivo` una vez y autorizar los permisos solicitados.
+4. Ejecutar `activarVigilanciaCada5Min` una sola vez para crear el trigger periódico.
+
+`activarVigilanciaCada15Min` se mantiene como alias compatible y también instala el trigger recomendado de 5 minutos. `pausarVigilancia` elimina solamente triggers asociados a `mantenerPipelineCloudActivo`, sin borrar otros triggers del proyecto.
+
+### Política de recuperación
+
+- Una corrida en `queued`, `requested` o `pending` durante 30 minutos se considera estancada.
+- Una corrida `in_progress` que supere 25 minutos se considera estancada; el workflow tiene un límite de job de 20 minutos.
+- Las corridas `waiting` se notifican luego de 90 minutos, pero no se cancelan automáticamente porque podrían requerir aprobación.
+- El watchdog usa el endpoint `force-cancel` y verifica el estado terminal antes de disparar otra ejecución.
+- Se permiten como máximo dos recuperaciones automáticas por ventana de seis horas. Si se supera el límite, el sistema se detiene y notifica para evitar un bucle de cancelaciones y reintentos.
+- El disyuntor detiene nuevos dispatch cuando las últimas tres corridas fallan en menos de 120 segundos.
+- Gemini recibe únicamente metadatos no secretos de la ejecución y aporta diagnóstico; no decide ni ejecuta operaciones destructivas.
+
+### Diagnóstico y autorreparación en Python
+
+El supervisor ya utiliza Gemini a través de `core/gemini_pool.py` y `supervisor/reparador.py` para analizar fallos de scraping, logs, radiografías y anomalías detectadas por `supervisor/auditor_vivo.py`. Las reparaciones de scrapers siguen sujetas a validación. El watchdog externo cubre un caso diferente: una corrida de GitHub que todavía no obtuvo runner y, por lo tanto, no puede ejecutar el diagnóstico Python.
+
 ## Datos y persistencia
 
 ### Archivos locales
