@@ -378,5 +378,82 @@ class VerifiedStoreMarketOverrideTests(unittest.TestCase):
         self.assertEqual(mercados.clasificar_dominio("tienda.sg")["mercado"], "SG")
 
 
+class ProductQualitySyncGuardTests(unittest.TestCase):
+    def test_invalid_rows_are_quarantined_and_only_clean_rows_reach_product_table(self):
+        fake = FakeSupabase()
+        previous = supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA
+        supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = False
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                db_path = os.path.join(tmp, "datos_quality.db")
+                conn = sqlite3.connect(db_path)
+                conn.execute("""
+                    CREATE TABLE productos (
+                        ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT,
+                        cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT
+                    )
+                """)
+                conn.executemany(
+                    "INSERT INTO productos VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                    [
+                        (
+                            "7798033100608", "Topdesc Termómetro",
+                            "Farmacia Alem - Ushuaia, Tierra del Fuego",
+                            "7798033100608 Topdesc Termometro",
+                            "7798033100608 Topdesc Termometro", 5779,
+                            "https://farmaciaalem.com.ar/producto/termometro",
+                            "2026-12-15T00:00:00Z",
+                        ),
+                        (
+                            "7790895000997", "Sal fina 500 g",
+                            "Tienda Mitre PrestaShop 8.2", "Aceites", "Sal",
+                            1200, "https://tiendamitre.com.ar/producto/sal",
+                            "2026-12-15T00:01:00Z",
+                        ),
+                        (
+                            "4006381333931", "Set de arte Kurecolor",
+                            "KURECOLOR", "ARTISTICA", "LAPICES Y MARCADORES ARTISTICOS",
+                            240240, "https://tienda.example.com.ar/producto/set-arte",
+                            "2026-12-15T00:02:00Z",
+                        ),
+                    ],
+                )
+                conn.commit()
+                conn.close()
+
+                with patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake), \\
+                     patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
+                    supabase_sync.sincronizar_db_sqlite_a_supabase(
+                        db_path,
+                        tienda_origen="",
+                        permitir_rotacion=False,
+                    )
+
+                batches = fake.upserts.get("productos", [])
+                self.assertEqual(len(batches), 1)
+                self.assertEqual(
+                    [row["ean"] for row in batches[0]],
+                    ["4006381333931"],
+                )
+
+                conn = sqlite3.connect(db_path)
+                sidecar = conn.execute(
+                    "SELECT ean, estado, payload_json FROM observaciones_mercado_pendientes"
+                ).fetchall()
+                marcas_procesadas = conn.execute(
+                    "SELECT COUNT(*) FROM productos WHERE sincronizado_supabase = 1"
+                ).fetchone()[0]
+                conn.close()
+
+                rechazados = [row for row in sidecar if row[1] == "RECHAZADO_CALIDAD"]
+                self.assertEqual(len(rechazados), 2)
+                self.assertEqual(marcas_procesadas, 3)
+                for _ean, _estado, payload_json in rechazados:
+                    payload = json.loads(payload_json)
+                    self.assertTrue(payload.get("errores_validacion"))
+        finally:
+            supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = previous
+
+
 if __name__ == "__main__":
     unittest.main()
