@@ -159,6 +159,8 @@ def _fusionar_memorias(local_mem: Dict[str, Any], remoto_mem: Dict[str, Any]) ->
 def clasificar_error_scraping(mensaje: str) -> str:
     txt = str(mensaje or "").lower()
     reglas = (
+        ("ZERO_SAVED", ("cero_guardadas", "0 guardadas", "visitadas y 0")),
+        ("STAGNATION", ("estancado", "congelado", "sin avance", "sin actividad")),
         ("PRIORITY_QUEUE", ("appendleft", "cola entre fichas", "prioridad de fichas")),
         ("PAGINATION", ("paginación", "paginacion", "soporte de pagin", "sitemap", "no se encontraron páginas")),
         ("EAN_NOT_FOUND", ("ean", "gtin", "código de barras", "codigo de barras")),
