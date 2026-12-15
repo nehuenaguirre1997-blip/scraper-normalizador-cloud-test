@@ -397,7 +397,7 @@ def _markdown_reporte(reporte: Dict[str, Any]) -> str:
     if supabase.get("error_lectura"):
         detalle = supabase["error_lectura"].get("detalle", "sin detalle")
         lineas.extend(["## Estado de acceso a Supabase", "", f"- {detalle}", ""])
-    return "\\n".join(lineas)
+    return "\n".join(lineas)
 
 
 def ejecutar_auditoria(root: Path, output_dir: Path) -> Dict[str, Any]:
