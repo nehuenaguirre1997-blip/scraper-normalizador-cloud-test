@@ -55,9 +55,7 @@ LIVE_LOG_FILE = "guardian_live.log"
 
 EXIT_CODE_INCIDENTE_SCRAPER = 42
 
-# En GitHub Actions (2 vCPU) conviene tope 6 procesos; en local 10
-# GitHub runner habitual: 2 vCPU. 8 procesos de scraping IO-bound es un aumento
-# moderado; mantener configurable y revisar 429/503/memoria en las próximas corridas.
+# Concurrencia cloud: 8 procesos IO-bound, configurable por entorno; local: 10 por defecto.
 MAX_PROCESOS_SIMULTANEOS = int(os.getenv("MAX_PROCESOS_SIMULTANEOS", "8" if EN_CLOUD else "10"))
 INTERVALO_AUDITORIA_VIVA_SEG = int(os.getenv("INTERVALO_AUDITORIA_VIVA_SEG", "90"))
 CICLOS_ESTANCAMIENTO_RESCATE = 3
