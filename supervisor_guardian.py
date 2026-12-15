@@ -121,13 +121,20 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     st_tok = obtener_estadisticas_tokens()
     st_sb = obtener_estadisticas_supabase()
     keys_n = len(descubrir_api_keys())
+    prog_actual = cargar_progreso()
+    en_cola = len(prog_actual.get("cola_ejecucion", []))
+    completados_tot = len(prog_actual.get("completados", []))
+
+    nuevos_tot = st_sb.get("filas_subidas", 0)
+    repetidos_tot = st_sb.get("filas_repetidas", 0)
 
     resumen = (
         f"⏸️ <b>Corte Limpio Cloud</b> ({motivo})\n"
         f"⏱️ <b>Tiempo:</b> {resumen_tiempo()}\n"
         f"🛑 <b>Scrapers pausados y reencolados:</b> {detenidos} ({reencolados} listos para próxima corrida)\n"
+        f"📋 <b>Avance tiendas:</b> {completados_tot} completadas | {en_cola} en cola\n"
         f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
-        f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (total corrida: {st_sb['filas_subidas']} filas / {st_sb['lotes_enviados']} lotes)\n"
+        f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (corrida: {nuevos_tot} nuevos reales / {repetidos_tot} repetidos | {st_sb['lotes_enviados']} lotes)\n"
         f"🧠 <b>Gemini ({keys_n} keys):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
         f"In: {st_tok['tokens_in']} / Out: {st_tok['tokens_out']} tokens"
     )
