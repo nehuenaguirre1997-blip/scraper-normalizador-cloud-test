@@ -1,12 +1,14 @@
 import os
 import html
 import json
+from datetime import datetime, timezone
 import requests
 from bs4 import BeautifulSoup
 from pydantic import BaseModel, Field
 from google import genai
 from google.genai import types
 from supabase import create_client, Client
+from core.validacion_producto import validar_lote_normalizado, validar_producto_catalogo
 
 # --- CONFIGURACIÓN DESDE VARIABLES DE ENTORNO (GITHUB SECRETS) ---
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
@@ -23,7 +25,7 @@ MAX_ITEMS = int(os.environ.get("MAX_ITEMS", "5"))
 class ProductoNormalizado(BaseModel):
     ean: str
     nombre_limpio: str = Field(description="Nombre comercial estandarizado sin textos promocionales")
-    marca: str = Field(description="Marca oficial capitalizada o 'Genérica'")
+    marca: str = Field(description="Marca real respaldada por la fuente del producto; no aceptar el nombre de la tienda ni la plataforma")
     cat1: str = Field(description="Categoría principal real (ej. Almacén, Bebidas, Limpieza). Prohibido usar 'Inicio', 'Tienda' o 'Productos'")
     cat2: str = Field(description="Subcategoría específica (ej. Yerba Mate, Gaseosas, Detergentes)")
 
@@ -113,16 +115,43 @@ def normalizar_con_gemini(items: list[dict]) -> list[dict]:
         ),
     )
     resultado = json.loads(response.text)
-    return resultado.get("productos", [])
+    productos = resultado.get("productos", [])
+    ok, motivos = validar_lote_normalizado(
+        [item.get("ean") for item in items],
+        productos,
+        nombre_key="nombre_limpio",
+        tienda_origen="",
+        dominio_origen="",
+    )
+    if not ok:
+        raise ValueError(
+            "Gemini devolvió productos rechazados por el control de calidad: "
+            + ", ".join(motivos[:20])
+        )
+    return productos
 
 
 # --- GUARDADO EN SUPABASE ---
 def guardar_en_supabase(productos: list[dict]) -> int:
     if not productos:
         return 0
+    for indice, producto in enumerate(productos):
+        ok, motivos = validar_producto_catalogo({
+            "ean": producto.get("ean"),
+            "nombre": producto.get("nombre_limpio"),
+            "marca": producto.get("marca"),
+            "cat1": producto.get("cat1"),
+            "cat2": producto.get("cat2"),
+        })
+        if not ok:
+            raise ValueError(
+                f"Producto #{indice + 1} bloqueado antes del upsert: {', '.join(motivos)}"
+            )
+    ahora = datetime.now(timezone.utc).isoformat()
+    lote = [{**producto, "updated_at": ahora} for producto in productos]
     supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY)
-    # Asegúrate de tener creada la tabla 'productos_test' en Supabase con columna 'ean' como Primary Key / Unique
-    resp = supabase.table("productos_test").upsert(productos, on_conflict="ean").execute()
+    # La tabla de prueba solo recibe el lote completo si todos sus registros pasan la validación.
+    resp = supabase.table("productos_test").upsert(lote, on_conflict="ean").execute()
     return len(resp.data) if resp.data else 0
 
 
