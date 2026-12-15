@@ -85,6 +85,9 @@ def construir_contexto_memoria_compacto(plataforma: str) -> str:
     if patrones:
         resumen = []
         for i, patron in enumerate(patrones, 1):
+            if not isinstance(patron, dict):
+                resumen.append(f"#{i} regla global={str(patron)[:500]}")
+                continue
             selectores = patron.get("selectores_css") or []
             resumen.append(
                 f"#{i} dominio={patron.get('dominio_origen', '?')} score={patron.get('score', '?')} "
