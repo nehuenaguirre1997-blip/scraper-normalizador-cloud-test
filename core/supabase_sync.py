@@ -24,11 +24,12 @@ CATEGORIAS_INVALIDAS_SYNC = {
     "sin categoria", "sin categoría", "n/a", "otros", "varios", "default", "principal",
 }
 
-MAX_REPETIDOS_POR_TIENDA = 250
+# Solo corta si la MISMA tienda re-escanea 300 productos propios seguidos sin novedades
+MAX_REPETIDOS_PROPIOS = 300
 
 _CLIENTE_SB: Optional[Client] = None
 _STATS_SB = {"filas_subidas": 0, "lotes_enviados": 0}
-_REPETIDOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
+_REPETIDOS_PROPIOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
 
 
 def obtener_cliente_supabase() -> Optional[Client]:
@@ -85,7 +86,7 @@ def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
 
 
 def _rotar_tienda_repetida(slug_tienda: str) -> None:
-    """Detiene un scraper que está re-escaneando desde página 1 y libera su cupo."""
+    """Detiene un scraper que está re-escaneando su propio catálogo desde página 1."""
     try:
         from core.memoria_evolutiva import cargar_progreso, guardar_progreso
         from core.procesos import (
@@ -109,7 +110,7 @@ def _rotar_tienda_repetida(slug_tienda: str) -> None:
         ]
         guardar_progreso(prog, sync_nube=True)
         print(
-            f"[COLA ROTACIÓN] {dom_clean} superó {MAX_REPETIDOS_POR_TIENDA} EANs ya guardados. "
+            f"[COLA ROTACIÓN] {dom_clean} superó {MAX_REPETIDOS_PROPIOS} EANs propios ya guardados. "
             f"Marcado como completado y liberando slot...",
             flush=True,
         )
@@ -124,6 +125,8 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
         return 0
 
     total_nuevos_reales = 0
+    tienda_norm = tienda_origen.strip()[:80]
+
     try:
         conn = sqlite3.connect(db_path, timeout=5.0)
         _asegurar_columna_sync(conn)
@@ -170,22 +173,28 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                     "cat2": c2_ok[:100],
                     "precio": _parsear_precio_seguro(precio),
                     "url": str(url or "")[:400],
-                    "tienda": tienda_origen[:80],
+                    "tienda": tienda_norm,
                     "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
                 }
 
             if candidatos:
                 resp_ex = (
                     sb.table(SUPABASE_TABLA_PRODUCTOS)
-                    .select("ean,precio")
+                    .select("ean,precio,tienda")
                     .in_("ean", list(candidatos.keys()))
                     .execute()
                 )
-                existentes = {r["ean"]: r.get("precio") for r in (resp_ex.data or [])}
+                existentes = {
+                    r["ean"]: {
+                        "precio": r.get("precio"),
+                        "tienda": (r.get("tienda") or "").strip(),
+                    }
+                    for r in (resp_ex.data or [])
+                }
 
                 lote_upsert: List[Dict[str, Any]] = []
                 nuevos_en_lote = 0
-                repetidos_en_lote = 0
+                repetidos_propios_en_lote = 0
 
                 for ean_k, item in candidatos.items():
                     if ean_k not in existentes:
@@ -193,11 +202,17 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                         lote_upsert.append(item)
                         nuevos_en_lote += 1
                     else:
-                        repetidos_en_lote += 1
+                        info_ex = existentes[ean_k]
                         p_nuevo = item["precio"]
-                        p_viejo = _parsear_precio_seguro(existentes[ean_k])
-                        if p_nuevo is not None and p_nuevo != p_viejo:
+                        p_viejo = _parsear_precio_seguro(info_ex["precio"])
+                        precio_cambio = p_nuevo is not None and p_nuevo != p_viejo
+
+                        if precio_cambio:
                             lote_upsert.append(item)
+
+                        # Solo penaliza si el EAN ya pertenecía a ESTA MISMA tienda y no cambió
+                        if info_ex["tienda"] == tienda_norm and not precio_cambio:
+                            repetidos_propios_en_lote += 1
 
                 if lote_upsert:
                     sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
@@ -210,9 +225,9 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                 if nuevos_en_lote > 0:
                     total_nuevos_reales += nuevos_en_lote
                     _STATS_SB["filas_subidas"] += nuevos_en_lote
-                    _REPETIDOS_CONSECUTIVOS[tienda_origen] = 0
-                else:
-                    _REPETIDOS_CONSECUTIVOS[tienda_origen] += repetidos_en_lote
+                    _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
+                elif repetidos_propios_en_lote > 0:
+                    _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] += repetidos_propios_en_lote
 
             placeholders = ",".join("?" for _ in eans_procesados)
             cur.execute(
@@ -221,15 +236,15 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
             )
             conn.commit()
 
-            if tienda_origen and _REPETIDOS_CONSECUTIVOS[tienda_origen] >= MAX_REPETIDOS_POR_TIENDA:
+            if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= MAX_REPETIDOS_PROPIOS:
                 conn.close()
-                _REPETIDOS_CONSECUTIVOS[tienda_origen] = 0
-                _rotar_tienda_repetida(tienda_origen)
+                _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
+                _rotar_tienda_repetida(tienda_norm)
                 return total_nuevos_reales
 
         conn.close()
     except Exception as e:
-        print(f"[SUPABASE ERROR productos ({tienda_origen})]: {e}", flush=True)
+        print(f"[SUPABASE ERROR productos ({tienda_norm})]: {e}", flush=True)
         return total_nuevos_reales
 
     return total_nuevos_reales
