@@ -9,10 +9,16 @@ import json
 import os
 import re
 import sqlite3
+import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Iterable
+
+# Permite ejecutar el archivo directamente desde ops/ sin perder la raíz del repo.
+REPO_ROOT = Path(__file__).resolve().parents[1]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
 from config import (
     OUT_DIR,
