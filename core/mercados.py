@@ -180,17 +180,7 @@ def clasificar_dominio(
     if override:
         return override
 
-    hint = _normalizar_pais(mercado_hint)
-    if hint != "UNKNOWN":
-        return {
-            "mercado": hint,
-            "estado": "AR_ACTIVO" if hint == "AR" else "INTERNACIONAL",
-            "confianza": 0.85,
-            "fuente": "registro_verificado",
-            "evidencias": ["mercado explícito en registro de URL verificada"],
-            "dominio": host,
-        }
-
+    # El TLD geográfico prevalece sobre cualquier dato antiguo del JSON.
     tld = host.rsplit(".", 1)[-1] if "." in host else ""
     if tld == "ar":
         return {
@@ -202,6 +192,19 @@ def clasificar_dominio(
         return {
             "mercado": pais, "estado": "INTERNACIONAL", "confianza": 0.98,
             "fuente": "tld", "evidencias": [f".{tld}"], "dominio": host,
+        }
+
+    # Para dominios genéricos (.com, .net, etc.) se admite un mercado
+    # previamente verificado o una clasificación por señales del HTML.
+    hint = _normalizar_pais(mercado_hint)
+    if hint != "UNKNOWN":
+        return {
+            "mercado": hint,
+            "estado": "AR_ACTIVO" if hint == "AR" else "INTERNACIONAL",
+            "confianza": 0.85,
+            "fuente": "registro_verificado",
+            "evidencias": ["mercado explícito en registro de URL verificada"],
+            "dominio": host,
         }
 
     inferido = inferir_mercado_html(html) if html else {
@@ -233,9 +236,9 @@ def clasificar_url_o_tienda(
     dominio_tienda = normalizar_dominio(tienda)
     dominio_url = normalizar_dominio(url)
     if dominio_tienda:
-        resultado = clasificar_dominio(dominio_tienda, mapa, html, mercado_hint)
-        if resultado["mercado"] != "UNKNOWN":
-            return resultado
+        # Si conocemos el dominio de la tienda, un resultado UNKNOWN debe quedar
+        # en revisión: no inferir Argentina por una URL secundaria distinta.
+        return clasificar_dominio(dominio_tienda, mapa, html, mercado_hint)
     if dominio_url:
         return clasificar_dominio(dominio_url, mapa, html, mercado_hint)
     return clasificar_dominio("", mapa)
