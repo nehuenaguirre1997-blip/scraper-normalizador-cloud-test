@@ -16,6 +16,17 @@ RUBROS_ALTO_VALOR = (
     "bazar", "kiosco", "vinoteca", "distribuidora", "hogar", "electro",
 )
 
+DOMINIOS_BLOQUEADOS_TRIAJE = (
+    "blog.", "foro.", "noticias.", ".gob.", ".edu.", "mercadolibre.", "amazon.",
+    "ebay.", "walmart.", "target.", "costco.", "pricesmart.", "sneakerdistrict.",
+    "brickowl.", "stockx.", "goat.", "farfetch.", "ssense.", "asos.", "zalando.",
+)
+
+TLDS_EXTRANJEROS_EXCLUIR = (
+    ".mx", ".cl", ".co", ".pe", ".uy", ".br", ".es", ".uk", ".de", ".fr",
+    ".it", ".nl", ".se", ".ca", ".au", ".jp", ".cn", ".in", ".eu",
+)
+
 
 def cargar_datos_entrada() -> Dict[str, Any]:
     candidatos = [
@@ -94,6 +105,14 @@ def calcular_score_conveniencia(tienda: Dict[str, Any], memoria: Dict[str, Any])
     score = 0
     razones: List[str] = []
 
+    if any(bad in dom for bad in DOMINIOS_BLOQUEADOS_TRIAJE) or dom.endswith(TLDS_EXTRANJEROS_EXCLUIR):
+        return -100, "dominio bloqueado o extranjero"
+
+    es_ar = dom.endswith(".ar")
+    if es_ar:
+        score += 20
+        razones.append("dominio .ar")
+
     n_muestras = len(muestras)
     score += min(45, n_muestras * 9)
     razones.append(f"{n_muestras} muestras EAN")
@@ -112,10 +131,9 @@ def calcular_score_conveniencia(tienda: Dict[str, Any], memoria: Dict[str, Any])
     if any(r in texto_rubro for r in RUBROS_ALTO_VALOR):
         score += 25
         razones.append("rubro prioritario")
-
-    if any(bad in dom for bad in ("blog.", "foro.", "noticias.", ".gob.", ".edu.", "mercadolibre.", "amazon.")):
-        score -= 60
-        razones.append("dominio no conveniente")
+    elif not es_ar:
+        # Si es .com sin rubro local reconocible, se descarta para no meter tiendas extranjeras
+        return -50, ".com sin rubro local"
 
     return score, ", ".join(razones)
 
@@ -139,7 +157,7 @@ def obtener_pendientes_ordenadas(
             continue
         sc, motivo = calcular_score_conveniencia(t, memoria)
         if sc < 0:
-            progreso["descartados_triaje"].append(t["dominio"])
+            progreso.setdefault("descartados_triaje", []).append(t["dominio"])
             cambio_prog = True
             continue
         evaluadas.append((sc, motivo, t))
