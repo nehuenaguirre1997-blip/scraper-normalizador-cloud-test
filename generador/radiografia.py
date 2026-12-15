@@ -22,7 +22,7 @@ HEADERS_HTTP = {
 }
 
 DEFAULT_SENSORES: Dict[str, Any] = {
-    "version": 2,
+    "version": 3,
     "corridas_analizadas": 0,
     "keywords_nodos": {
         "brand": 10, "marca": 10, "ean": 10, "gtin": 10, "barcode": 9,
@@ -57,11 +57,62 @@ def cargar_sensores_evolutivos() -> Dict[str, Any]:
 
 
 def guardar_sensores_evolutivos(sensores: Dict[str, Any], sync_nube: bool = True) -> None:
+    import os
+    ruta_tmp = SENSORES_RADIOGRAFIA_FILE + ".tmp"
     with LOCK_ESTADO:
-        with open(SENSORES_RADIOGRAFIA_FILE, "w", encoding="utf-8") as f:
+        with open(ruta_tmp, "w", encoding="utf-8") as f:
             json.dump(sensores, f, ensure_ascii=False, indent=2)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(ruta_tmp, SENSORES_RADIOGRAFIA_FILE)
     if sync_nube:
         guardar_estado_cloud("sensores_radiografia", sensores)
+
+
+def registrar_fallo_sensor(plataforma: str, error_key: str, detalle: str = "") -> None:
+    """Ajusta de forma acotada los sensores de radiografía según fallos comprobados."""
+    sensores = cargar_sensores_evolutivos()
+    sensores.setdefault("aprendizaje_fallos", {})
+    plat = (plataforma or "GENERAL").strip() or "GENERAL"
+    fila = sensores["aprendizaje_fallos"].setdefault(plat, {})
+    fila[error_key] = int(fila.get(error_key, 0)) + 1
+    fila["ultima_vez"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()
+    if detalle:
+        fila["ultimo_detalle"] = str(detalle)[:220]
+
+    nodos = sensores.setdefault("keywords_nodos", {})
+    metas = sensores.setdefault("keywords_meta", {})
+    presupuesto = sensores.setdefault("presupuesto_caracteres", {})
+    if error_key == "MISSING_BRAND":
+        for k in ("brand", "marca", "manufacturer", "fabricante"):
+            nodos[k] = min(20, int(nodos.get(k, 10)) + 1)
+        presupuesto["max_nodos_clave"] = min(12, int(presupuesto.get("max_nodos_clave", 6)) + 1)
+    elif error_key == "EAN_NOT_FOUND":
+        for k in ("ean", "gtin", "barcode", "codigo"):
+            nodos[k] = min(20, int(nodos.get(k, 10)) + 1)
+        presupuesto["ventana_ean_radio"] = min(600, int(presupuesto.get("ventana_ean_radio", 320)) + 80)
+    elif error_key == "BAD_CATEGORY":
+        for k in ("category", "categoria"):
+            metas[k] = min(20, int(metas.get(k, 8)) + 1)
+        for k in ("breadcrumb", "migas", "ruta", "category", "categoria"):
+            sensores.setdefault("keywords_breadcrumbs", {})[k] = min(
+                20, int(sensores["keywords_breadcrumbs"].get(k, 7)) + 1
+            )
+    elif error_key == "PAGINATION":
+        presupuesto["max_links_internos"] = min(40, int(presupuesto.get("max_links_internos", 20)) + 5)
+
+    sensores["version"] = 3
+    guardar_sensores_evolutivos(sensores, sync_nube=True)
+
+
+def registrar_exito_sensor(plataforma: str, fuentes: List[str]) -> None:
+    sensores = cargar_sensores_evolutivos()
+    plat = (plataforma or "GENERAL").strip() or "GENERAL"
+    obs = sensores.setdefault("fuentes_exitosas_por_plataforma", {}).setdefault(plat, {})
+    for fuente in fuentes:
+        if fuente:
+            obs[fuente] = int(obs.get(fuente, 0)) + 1
+    guardar_sensores_evolutivos(sensores, sync_nube=True)
 
 
 def _compactar_espacios(texto: str) -> str:
