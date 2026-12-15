@@ -325,6 +325,10 @@ def verificar_url_con_ean(
 
         if raiz_final in excluir_raices or raiz_final in DOMINIOS_IGNORAR:
             return resultado
+        # Revalida el host final después de redirecciones: un .com que redirige
+        # a un TLD extranjero no debe entrar en la fuente operativa argentina.
+        if not (raiz_final.endswith(".ar") or raiz_final.endswith(".com")):
+            return resultado
 
         resultado["url"] = url_final
         resultado["dominio"] = dom_final
