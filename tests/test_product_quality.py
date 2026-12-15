@@ -3,7 +3,7 @@ import unittest
 from unittest.mock import patch
 
 from core.validacion_producto import validar_lote_normalizado, validar_producto_catalogo
-from generador.validador import auditar_calidad_semantica_gemini
+from generador.validador import auditar_calidad_semantica_gemini, _validar_dict_producto
 
 
 EAN = "4006381333931"
@@ -163,6 +163,56 @@ class GeminiSemanticAuditTests(unittest.TestCase):
             ok, mensaje = auditar_calidad_semantica_gemini(self._productos())
         self.assertFalse(ok)
         self.assertIn("GEMINI_QA_RESPUESTA_INCOMPLETA", mensaje)
+
+
+class StoreOriginContextTests(unittest.TestCase):
+    def test_rejects_store_name_as_brand_even_without_product_url(self):
+        row = {
+            "ean": "7798033100608",
+            "nombre": "Topdesc Termómetro",
+            "marca": "Farmacia Alem - Ushuaia, Tierra del Fuego",
+            "cat1": "Termómetros",
+            "cat2": "Termómetros digitales",
+        }
+        ok, mensaje = _validar_dict_producto(
+            row,
+            tienda_origen="https://farmaciaalem.com.ar/producto/termometro",
+            dominio_origen="https://farmaciaalem.com.ar",
+        )
+        self.assertFalse(ok)
+        self.assertIn("MARCA_COINCIDE_CON_TIENDA_ORIGEN", mensaje)
+
+    def test_gemini_semantic_prompt_receives_reference_domain_when_rows_lack_url(self):
+        productos = [
+            {
+                "ean": EAN,
+                "nombre": f"Set de arte Kurecolor {i}",
+                "marca": "Kurecolor",
+                "cat1": "ARTISTICA",
+                "cat2": "LAPICES Y MARCADORES ARTISTICOS",
+            }
+            for i in range(10)
+        ]
+        response = {
+            "decisiones": [
+                {"indice": i, "estado": "APROBADO", "motivo": ""}
+                for i in range(10)
+            ]
+        }
+        with patch(
+            "generador.validador.consultar_gemini_con_pool",
+            return_value=(json.dumps(response), "gemini-test"),
+        ) as llamada:
+            ok, mensaje = auditar_calidad_semantica_gemini(
+                productos,
+                dominio_origen="https://tienda.example.com.ar/producto",
+            )
+        self.assertTrue(ok, mensaje)
+        prompt = llamada.call_args.args[0]
+        self.assertIn(
+            "DOMINIO DE LA TIENDA: https://tienda.example.com.ar/producto",
+            prompt,
+        )
 
 
 if __name__ == "__main__":
