@@ -237,6 +237,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
 
                         if info_ex["tienda"] == tienda_norm and not precio_cambio:
                             repetidos_propios_en_lote += 1
+                            continue
 
                 if lote_nuevos:
                     sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
