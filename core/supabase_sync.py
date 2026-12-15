@@ -16,6 +16,7 @@ from config import (
     SUPABASE_TABLA_PRODUCTOS,
     SUPABASE_URL,
 )
+from core.procesos import quitar_www
 
 CATEGORIAS_INVALIDAS_SYNC = {
     "", "inicio", "home", "tienda", "shop", "store", "productos", "producto",
@@ -24,12 +25,13 @@ CATEGORIAS_INVALIDAS_SYNC = {
     "sin categoria", "sin categoría", "n/a", "otros", "varios", "default", "principal",
 }
 
-# Solo corta si la MISMA tienda re-escanea 300 productos propios seguidos sin novedades
+# Margen base de repetidos propios consecutivos antes de rotar una tienda
 MAX_REPETIDOS_PROPIOS = 300
 
 _CLIENTE_SB: Optional[Client] = None
 _STATS_SB = {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0}
 _REPETIDOS_PROPIOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
+_MARGEN_TIENDA_CACHE: Dict[str, int] = {}
 
 
 def obtener_cliente_supabase() -> Optional[Client]:
@@ -85,15 +87,30 @@ def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
         conn.commit()
 
 
-def _rotar_tienda_repetida(slug_tienda: str) -> None:
-    """Detiene un scraper que está re-escaneando su propio catálogo desde página 1."""
+def _obtener_umbral_repetidos_tienda(sb: Client, tienda_norm: str) -> int:
+    if tienda_norm not in _MARGEN_TIENDA_CACHE:
+        try:
+            resp = (
+                sb.table(SUPABASE_TABLA_PRODUCTOS)
+                .select("ean", count="exact", head=True)
+                .eq("tienda", tienda_norm)
+                .execute()
+            )
+            ya_guardados = int(resp.count or 0)
+        except Exception:
+            ya_guardados = 0
+        _MARGEN_TIENDA_CACHE[tienda_norm] = ya_guardados + MAX_REPETIDOS_PROPIOS
+    return _MARGEN_TIENDA_CACHE[tienda_norm]
+
+
+def _rotar_tienda_repetida(slug_tienda: str, umbral_usado: int) -> None:
+    """Detiene un scraper que está re-escaneando su propio catálogo sin novedades."""
     try:
         from core.memoria_evolutiva import cargar_progreso, guardar_progreso
         from core.procesos import (
             construir_mapa_slug_a_dominio,
             detener_scraper_dominio,
             gestionar_cola_slots,
-            quitar_www,
         )
 
         mapa = construir_mapa_slug_a_dominio()
@@ -110,7 +127,7 @@ def _rotar_tienda_repetida(slug_tienda: str) -> None:
         ]
         guardar_progreso(prog, sync_nube=True)
         print(
-            f"[COLA ROTACIÓN] {dom_clean} superó {MAX_REPETIDOS_PROPIOS} EANs propios ya guardados. "
+            f"[COLA ROTACIÓN] {dom_clean} superó {umbral_usado} EANs propios sin cambios. "
             f"Marcado como completado y liberando slot...",
             flush=True,
         )
@@ -125,7 +142,8 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
         return 0
 
     total_nuevos_reales = 0
-    tienda_norm = tienda_origen.strip()[:80]
+    tienda_norm = quitar_www(tienda_origen)[:80]
+    umbral_tienda = _obtener_umbral_repetidos_tienda(sb, tienda_norm) if tienda_norm else MAX_REPETIDOS_PROPIOS
 
     try:
         conn = sqlite3.connect(db_path, timeout=5.0)
@@ -187,7 +205,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                 existentes = {
                     r["ean"]: {
                         "precio": r.get("precio"),
-                        "tienda": (r.get("tienda") or "").strip(),
+                        "tienda": quitar_www(r.get("tienda") or ""),
                     }
                     for r in (resp_ex.data or [])
                 }
@@ -210,7 +228,6 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                         if precio_cambio:
                             lote_upsert.append(item)
 
-                        # Solo penaliza si el EAN ya pertenecía a ESTA MISMA tienda y no cambió
                         if info_ex["tienda"] == tienda_norm and not precio_cambio:
                             repetidos_propios_en_lote += 1
 
@@ -226,6 +243,8 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                     total_nuevos_reales += nuevos_en_lote
                     _STATS_SB["filas_subidas"] += nuevos_en_lote
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
+                    _MARGEN_TIENDA_CACHE.pop(tienda_norm, None)
+                    umbral_tienda = _obtener_umbral_repetidos_tienda(sb, tienda_norm) if tienda_norm else MAX_REPETIDOS_PROPIOS
                 elif repetidos_propios_en_lote > 0:
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] += repetidos_propios_en_lote
                     _STATS_SB["filas_repetidas"] += repetidos_propios_en_lote
@@ -237,10 +256,10 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
             )
             conn.commit()
 
-            if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= MAX_REPETIDOS_PROPIOS:
+            if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= umbral_tienda:
                 conn.close()
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
-                _rotar_tienda_repetida(tienda_norm)
+                _rotar_tienda_repetida(tienda_norm, umbral_tienda)
                 return total_nuevos_reales
 
         conn.close()
