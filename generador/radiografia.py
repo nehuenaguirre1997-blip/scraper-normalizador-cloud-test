@@ -99,8 +99,10 @@ def registrar_fallo_sensor(plataforma: str, error_key: str, detalle: str = "") -
             sensores.setdefault("keywords_breadcrumbs", {})[k] = min(
                 20, int(sensores["keywords_breadcrumbs"].get(k, 7)) + 1
             )
-    elif error_key == "PAGINATION":
+    elif error_key in ("PAGINATION", "ZERO_SAVED", "STAGNATION"):
         presupuesto["max_links_internos"] = min(40, int(presupuesto.get("max_links_internos", 20)) + 5)
+        if error_key == "ZERO_SAVED":
+            presupuesto["ventana_ean_radio"] = min(600, int(presupuesto.get("ventana_ean_radio", 320)) + 40)
 
     sensores["version"] = 3
     guardar_sensores_evolutivos(sensores, sync_nube=True)
