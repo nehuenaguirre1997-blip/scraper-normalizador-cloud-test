@@ -42,6 +42,8 @@ _CLIENTE_SB: Optional[Client] = None
 _STATS_SB = {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0}
 _REPETIDOS_PROPIOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
 _MARGEN_TIENDA_CACHE: Dict[str, int] = {}
+# Evita repetir cientos de upserts cuando Supabase rechaza la tabla de observaciones.
+_OBSERVACIONES_SYNC_DESHABILITADA = False
 
 
 def obtener_cliente_supabase() -> Optional[Client]:
@@ -132,6 +134,10 @@ def _guardar_observacion_local(
 
 
 def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) -> int:
+    global _OBSERVACIONES_SYNC_DESHABILITADA
+    if _OBSERVACIONES_SYNC_DESHABILITADA:
+        return 0
+
     filas = conn.execute(
         """
         SELECT ean, mercado, dominio_origen, payload_json
@@ -159,11 +165,13 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             returning="minimal",
         ).execute()
     except Exception as exc:
-        # La tabla remota se crea con sql/migracion_mercados.sql. Hasta entonces,
-        # las observaciones siguen persistidas en la SQLite y se exportan como JSONL.
+        # Una falla remota detiene nuevos intentos durante este proceso. La cola
+        # queda PENDIENTE en SQLite y se reintentará en la próxima ejecución.
+        _OBSERVACIONES_SYNC_DESHABILITADA = True
         print(
             f"[MERCADOS] {len(payloads)} observaciones conservadas localmente; "
-            f"no se pudo escribir {SUPABASE_TABLA_OBSERVACIONES}: {str(exc)[:220]}",
+            f"se pausa la sincronización remota de observaciones hasta la próxima ejecución. "
+            f"Error en {SUPABASE_TABLA_OBSERVACIONES}: {str(exc)[:220]}",
             flush=True,
         )
         return 0
