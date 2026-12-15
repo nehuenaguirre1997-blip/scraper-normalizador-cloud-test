@@ -3,7 +3,6 @@ from __future__ import annotations
 import re
 import unicodedata
 from typing import Any, Dict, List, Tuple
-from urllib.parse import urlsplit
 
 from core.mercados import normalizar_dominio
 
@@ -177,7 +176,7 @@ def validar_lote_normalizado(
     dominio_origen: Any = "",
 ) -> Tuple[bool, List[str]]:
     """Comprueba que Gemini no invente, omita, duplique ni mezcle EANs/campos."""
-    esperados_lista = [re.sub(r"\D", "", str(x or "")) for x in eans_esperados]
+    esperados_lista = [str(x or "").strip() for x in eans_esperados]
     esperados = set(esperados_lista)
     motivos: List[str] = []
     if not esperados or len(esperados) != len(esperados_lista):
@@ -190,7 +189,7 @@ def validar_lote_normalizado(
         if not isinstance(producto, dict):
             motivos.append(f"ITEM_{indice}_NO_ES_OBJETO")
             continue
-        ean = re.sub(r"\D", "", str(producto.get("ean") or ""))
+        ean = str(producto.get("ean") or "").strip()
         encontrados.append(ean)
         if ean not in esperados:
             motivos.append(f"ITEM_{indice}_EAN_NO_PROVIENE_DE_LA_ENTRADA")
