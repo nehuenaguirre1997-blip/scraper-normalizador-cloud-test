@@ -17,22 +17,25 @@ DEFAULT_MEMORIA: Dict[str, Any] = {
 }
 
 REGLAS_SCRAPER_PROMPT = """
-Eres un ingeniero senior de Web Scraping en Python. Genera un scraper completo, rápido y anti-trampas para esta tienda NO-VTEX.
+Eres un ingeniero senior de Web Scraping en Python. Genera un scraper completo, rápido, profundo y anti-trampas para esta tienda NO-VTEX.
 
 REGLAS OBLIGATORIAS:
 1. Librerías permitidas: `requests`, `bs4` (BeautifulSoup), `sqlite3`, `re`, `json`, `time`, `datetime` (`datetime.now(timezone.utc).isoformat()`), `urllib.parse`, `argparse`, `collections`.
-2. Implementar `def extraer_producto(url: str, html: str) -> dict | None:` devolviendo:
+2. Implementar `def extraer_producto(url: str, html: str) -> list[dict] | dict | None:` devolviendo un dict o una LISTA de dicts (si la ficha tiene múltiples variantes/tonos/presentaciones con distintos EAN en JSON-LD `hasVariant`/`offers`, `__NEXT_DATA__` o estado JS). Cada variante debe tener:
    - `ean`: string numérico REAL extraído del HTML/JSON-LD/meta de la tienda y válido por GS1 Módulo 10 (8, 12, 13 o 14 dígitos). Excluir balanza/internos (EAN-13 que empiece con 20..29, o EAN-8/12 que empiece con 2). Conservar ISBN (`978`/`979`). PROHIBIDO calcular o fabricar EANs sintéticos a partir de IDs/SKUs; si el producto no trae EAN real en la página, devolver `None`.
-   - `nombre`: nombre limpio del producto.
+   - `nombre`: nombre limpio del producto (incluyendo variante/tono/gramaje si hay varias).
    - `marca`: marca real (JSON-LD, meta, `.brand`, especificaciones). PROHIBIDO inventar `'Genérica'` o `'Sin Marca'`; si falta marca real, devolver `None`.
    - `cat1`: categoría principal real. PROHIBIDO usar `'Inicio'`, `'Home'`, `'Tienda'`, `'Productos'`, `'Catálogo'`, `'Otros'`, `'General'`; si no hay categoría real, devolver `None`.
    - `cat2`: subcategoría real; si la tienda solo tiene 1 nivel de categoría, repetir `cat1` en `cat2` (nunca dejar `cat2` vacío).
    - Opcionales: `precio` (float), `url` (str).
-3. DISYUNTOR ANTI-BUCLE: Si `visitadas >= 120` y `guardadas == 0`, imprimir `[ANOMALIA_CERO_GUARDADAS]` y hacer `break`.
+   - Al guardar en SQLite, soportar tanto `dict` como `list[dict]`: si devuelve lista, iterar cada variante e insertar cada EAN válido.
+3. COBERTURA COMPLETA Y DISYUNTOR ANTI-BUCLE:
+   - No te limites a la categoría de `url_muestra_1`: sembrar `todas_urls_muestra_conocidas` al frente (`appendleft`), y al final (`append`) agregar URLs de `sitemaps` (`<loc>`) más enlaces de categorías, subcategorías y marcas del menú/navegación del dominio.
+   - Si `visitadas >= 150` y `guardadas == 0`, imprimir `[ANOMALIA_CERO_GUARDADAS]` y hacer `break`.
 4. SITEMAPS Y PAGINACIÓN:
    - En URLs `.xml` o contenido `<?xml`/`<urlset`/`<sitemapindex`, extraer `<loc>` con `re.findall(r'<loc>\\s*(https?://[^<\\s]+)\\s*</loc>', resp.text, re.I)`, nunca con `html.parser`.
    - `normalizar_url(u)` eliminando `#` y params basura (`utm_*`, `fbclid`, `gclid`, `orderby`, `order`, `dir`, `sort`, `limit`, `view`, `mode`, `filter*`, `filtro*`, `color`, `talle`, `size`, `min_price`, `max_price`), conservando solo estructurales (`p`, `page`, `pagina`, `offset`, `start`, `id`, `Pr`, `sku`, `categoria`).
-   - Limitar paginación <= 250 y tope 80.000 URLs. Sembrar `todas_urls_muestra_conocidas` al frente (`appendleft`) y navegación/sitemaps al final (`append`).
+   - Limitar paginación <= 400 y tope 100.000 URLs. Sembrar fichas/muestras al frente (`appendleft`) y navegación/sitemaps al final (`append`).
 5. VELOCIDAD AIMD:
    - Con `--max-productos > 0`: `delay = 0.20` y cortar al llegar a `max_productos`.
    - Con `--max-productos == 0`: iniciar `delay = 0.45`, acelerar `max(0.06, round(delay * 0.85, 3))` cada 35 HTTP 200 seguidos; ante 429/403/503/timeout frenar `min(3.5, round(delay * 2.2, 3))` y esperar 10s.
