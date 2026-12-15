@@ -394,7 +394,7 @@ Se ejecuta manualmente desde **Actions → Pipeline Scraping y Normalizacion Clo
 5. Inyecta secretos como variables de entorno.
 6. Ejecuta `python supervisor_guardian.py`.
 
-El workflow configura `MODO_CLOUD=1`, `MAX_RUNTIME_MIN=15` y `MARGEN_CIERRE_SEG=120`. Aunque el código de configuración tiene un valor predeterminado cloud de 335 minutos, el workflow lo sobrescribe explícitamente a 15 minutos. El job tiene `timeout-minutes: 18`.
+El workflow configura `MODO_CLOUD=1`, `MAX_RUNTIME_MIN=15` y `MARGEN_CIERRE_SEG=120`. Aunque el código de configuración tiene un valor predeterminado cloud de 335 minutos, el workflow lo sobrescribe explícitamente a 15 minutos. El job tiene `timeout-minutes: 20` y ejecuta primero las pruebas unitarias de protección del cierre (`python -m unittest discover -s tests -v`).
 
 La concurrencia está agrupada como `pipeline-no-vtex-cloud` y `cancel-in-progress: false`, para evitar cancelar automáticamente una ejecución anterior del mismo grupo.
 
