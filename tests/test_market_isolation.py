@@ -369,13 +369,13 @@ class VerifiedStoreMarketOverrideTests(unittest.TestCase):
         }
         for domain, country in expected.items():
             with self.subTest(domain=domain):
-                result = clasificar_dominio(domain, mapa)
+                result = mercados.clasificar_dominio(domain, mapa)
                 self.assertEqual(result["mercado"], country)
                 self.assertEqual(result["fuente"], "manual")
 
     def test_ec_and_sg_country_code_tlds_are_supported(self):
-        self.assertEqual(clasificar_dominio("tienda.ec")["mercado"], "EC")
-        self.assertEqual(clasificar_dominio("tienda.sg")["mercado"], "SG")
+        self.assertEqual(mercados.clasificar_dominio("tienda.ec")["mercado"], "EC")
+        self.assertEqual(mercados.clasificar_dominio("tienda.sg")["mercado"], "SG")
 
 
 if __name__ == "__main__":
