@@ -1,3 +1,4 @@
+import copy
 import json
 import os
 import tempfile
@@ -5,7 +6,10 @@ import unittest
 import sqlite3
 from unittest.mock import patch
 
-from core.memoria_evolutiva import _fusionar_memorias, clasificar_error_scraping
+from core.memoria_evolutiva import _fusionar_memorias, clasificar_error_scraping, registrar_error_recurrente
+from core import memoria_evolutiva
+from generador import radiografia
+from generador.sintetizador import REGLAS_SCRAPER_PROMPT
 from generador.triaje import normalizar_tiendas_entrada
 from generador.validador import auditar_db_prueba, validar_ean_gs1, verificar_soporte_paginacion
 
@@ -71,11 +75,12 @@ class EvolutionLearningTests(unittest.TestCase):
                     {"url": "https://otra-vtex.example/p/b", "ean": "4006381333931", "plataforma": "VTEX"}
                 ],
             }
-            with patch("generador.triaje.VTEX_ARCHIVE_FILE", archive):
+            with patch("generador.triaje.VTEX_ARCHIVE_FILE", archive), patch("generador.triaje.guardar_estado_cloud") as guardar_cloud:
                 activas = normalizar_tiendas_entrada(data)
             self.assertEqual([t["dominio"] for t in activas], ["tienda-shopify.example"])
             with open(archive, "r", encoding="utf-8") as f:
                 guardado = json.load(f)
+            guardar_cloud.assert_called_once_with("urls_vtex_analisis", guardado)
             self.assertFalse(guardado["usable_en_scraping"])
             self.assertEqual(guardado["total_tiendas"], 1)
             self.assertEqual(guardado["total_registros"], 1)
@@ -132,6 +137,45 @@ def recorrer():
             self.assertEqual(count, 0)
             self.assertEqual(rows, [])
             self.assertIn("No se creó el SQLite de prueba", diag)
+
+
+    def test_prevention_is_persisted_in_error_memory(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "memoria_patrones.json")
+            with patch.object(memoria_evolutiva, "MEMORIA_PATRONES_FILE", path):
+                with patch.object(memoria_evolutiva, "cargar_estado_cloud", return_value=None):
+                    with patch.object(memoria_evolutiva, "guardar_estado_cloud"):
+                        key = registrar_error_recurrente(
+                            "Shopify", "tienda.example",
+                            "No separa cola entre fichas (appendleft) y paginación (append)",
+                            prevencion="Revisar estructura de deque en crawler.",
+                        )
+            self.assertEqual(key, "PRIORITY_QUEUE")
+            with open(path, "r", encoding="utf-8") as f:
+                memory = json.load(f)
+            item = memory["errores_recurrentes"][0]
+            self.assertIn("appendleft()", item["prevencion"])
+            self.assertIn("append()", item["prevencion"])
+            self.assertEqual(item["dominios"], ["tienda.example"])
+
+    def test_sensor_weights_adapt_after_brand_failure(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "sensores.json")
+            with patch.object(radiografia, "SENSORES_RADIOGRAFIA_FILE", path):
+                with patch.object(radiografia, "_leer_o_hidratar_json", return_value=copy.deepcopy(radiografia.DEFAULT_SENSORES)):
+                    with patch.object(radiografia, "guardar_estado_cloud"):
+                        before = copy.deepcopy(radiografia.DEFAULT_SENSORES)
+                        radiografia.registrar_fallo_sensor("Shopify", "MISSING_BRAND", "marca vacía")
+            with open(path, "r", encoding="utf-8") as f:
+                updated = json.load(f)
+            self.assertGreater(updated["keywords_nodos"]["brand"], before["keywords_nodos"]["brand"])
+            self.assertGreater(
+                updated["presupuesto_caracteres"]["max_nodos_clave"],
+                before["presupuesto_caracteres"]["max_nodos_clave"],
+            )
+
+    def test_sitemap_prompt_uses_one_runtime_escape(self):
+        self.assertIn("r'<loc>\\s*", REGLAS_SCRAPER_PROMPT)
 
 
 if __name__ == "__main__":
