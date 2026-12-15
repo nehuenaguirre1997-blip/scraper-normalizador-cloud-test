@@ -1,4 +1,6 @@
 import ast
+from collections import Counter, deque
+from typing import Literal
 import importlib.util
 import json
 import os
@@ -8,11 +10,13 @@ import sqlite3
 import subprocess
 import sys
 import time
-from collections import deque
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
 
 from config import MEMORIA_PATRONES_FILE, OUT_DIR
+from core.gemini_pool import consultar_gemini_con_pool
+from core.validacion_producto import validar_producto_catalogo
+from pydantic import BaseModel, Field
 from core.memoria_evolutiva import LOCK_ESTADO, _leer_o_hidratar_json, _escribir_json_atomico
 from core.procesos import lanzar_scraper_dominio, obtener_scrapers_activos, slug_dominio
 from core.supabase_sync import guardar_estado_cloud, sincronizar_db_sqlite_a_supabase
@@ -21,20 +25,6 @@ from generador.sintetizador import DEFAULT_MEMORIA
 
 MIN_PRODUCTOS_VALIDACION = 10
 TIMEOUT_PRUEBA_SEG = 95
-
-MARCAS_INVALIDAS = {
-    "", "generica", "genérica", "sin marca", "sinmarca", "n/a", "na",
-    "none", "null", "undefined", "otros", "otro", "varios", "default",
-    "s/m", "sm", "no aplica", "desconocida",
-}
-
-CATEGORIAS_INVALIDAS = {
-    "", "inicio", "home", "tienda", "shop", "store", "productos", "producto",
-    "catalogo", "catálogo", "categorias", "categorías", "menu", "menú",
-    "ver todo", "todos", "all", "general", "generica", "genérica",
-    "sin categoria", "sin categoría", "n/a", "otros", "varios", "default", "principal",
-}
-
 
 def validar_ean_gs1(codigo: Any) -> Optional[str]:
     if codigo is None:
@@ -82,43 +72,36 @@ def auditar_db_prueba(db_path: str, ts_inicio: float) -> Tuple[int, List[Dict[st
         return 0, [], f"Error SQLite ({e})."
 
     validos: List[Dict[str, Any]] = []
-    vacios = {"ean": 0, "nombre": 0, "marca": 0, "cat1": 0, "cat2": 0}
-    eans_mal = 0
+    rechazos = Counter()
 
     for ean, nombre, marca, cat1, cat2, precio, url in filas:
-        ean_ok = validar_ean_gs1(ean)
-        m_str = str(marca or "").strip()
-        c1_str = str(cat1 or "").strip()
-        c2_str = str(cat2 or "").strip()
-
-        c1_limpia = "" if c1_str.lower() in CATEGORIAS_INVALIDAS else c1_str
-        c2_limpia = "" if c2_str.lower() in CATEGORIAS_INVALIDAS else c2_str
-        if c1_limpia and not c2_limpia:
-            c2_limpia = c1_limpia
-
         reg = {
-            "ean": ean_ok or "",
+            "ean": str(ean or "").strip(),
             "nombre": str(nombre or "").strip(),
-            "marca": "" if m_str.lower() in MARCAS_INVALIDAS else m_str,
-            "cat1": c1_limpia,
-            "cat2": c2_limpia,
+            "marca": str(marca or "").strip(),
+            "cat1": str(cat1 or "").strip(),
+            "cat2": str(cat2 or "").strip(),
+            "precio": precio,
+            "url": str(url or "").strip(),
         }
-        if not ean_ok and str(ean or "").strip():
-            eans_mal += 1
-
-        faltan = [k for k, v in reg.items() if not v]
-        if not faltan:
-            validos.append({**reg, "precio": precio, "url": url})
+        try:
+            from urllib.parse import urlsplit
+            dominio = urlsplit(reg["url"]).hostname or ""
+        except ValueError:
+            dominio = ""
+        ok, motivos = validar_producto_catalogo(
+            reg,
+            tienda_origen=dominio,
+            dominio_origen=dominio,
+        )
+        if ok:
+            validos.append(reg)
         else:
-            for k in faltan:
-                vacios[k] += 1
+            rechazos.update(motivos)
 
-    faltantes_activos = {k: v for k, v in vacios.items() if v > 0}
     diag = f"SQLite: {len(filas)} filas ({len(validos)} válidas){nota}."
-    if faltantes_activos:
-        diag += f" Rechazadas por campo vacío/inválido: {faltantes_activos}."
-    if eans_mal:
-        diag += f" EANs inválidos GS1: {eans_mal}."
+    if rechazos:
+        diag += f" Rechazadas por control de calidad: {dict(rechazos.most_common(8))}."
     return len(validos), validos, diag
 
 
@@ -177,20 +160,89 @@ def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
     return True, "OK"
 
 def _validar_dict_producto(res: Dict[str, Any]) -> Tuple[bool, str]:
-    c1 = str(res.get("cat1") or "").strip()
-    c2 = str(res.get("cat2") or "").strip()
-    if c1 and c1.lower() not in CATEGORIAS_INVALIDAS and (not c2 or c2.lower() in CATEGORIAS_INVALIDAS):
-        res["cat2"] = c1
-    faltan = [k for k in ("ean", "nombre", "marca", "cat1", "cat2") if not str(res.get(k) or "").strip()]
-    if faltan:
-        return False, f"Faltaron campos en url_muestra_1: {faltan}."
-    if not validar_ean_gs1(res.get("ean")):
-        return False, f"EAN inválido GS1 en url_muestra_1: '{res.get('ean')}'."
-    if str(res.get("marca", "")).strip().lower() in MARCAS_INVALIDAS:
-        return False, f"Marca inválida en url_muestra_1: '{res.get('marca')}'."
-    if str(res.get("cat1", "")).strip().lower() in CATEGORIAS_INVALIDAS:
-        return False, f"Categoría basura en url_muestra_1 ({res.get('cat1')})."
+    url = str(res.get("url") or "")
+    try:
+        from urllib.parse import urlsplit
+        dominio = urlsplit(url).hostname or ""
+    except ValueError:
+        dominio = ""
+    ok, motivos = validar_producto_catalogo(
+        res,
+        tienda_origen=res.get("tienda") or dominio,
+        dominio_origen=dominio,
+    )
+    if not ok:
+        return False, f"PRODUCT_QUALITY_REJECTED: {', '.join(motivos)}."
     return True, "OK"
+
+
+class DecisionCalidadProducto(BaseModel):
+    indice: int
+    estado: Literal["APROBADO", "RECHAZADO", "REVISION"]
+    motivo: str = ""
+
+
+class RespuestaAuditoriaCalidad(BaseModel):
+    decisiones: List[DecisionCalidadProducto] = Field(default_factory=list)
+
+
+def auditar_calidad_semantica_gemini(productos: List[Dict[str, Any]]) -> Tuple[bool, str]:
+    """Segunda barrera IA: audita coherencia marca/categorías sin corregir ni inventar."""
+    if len(productos) < MIN_PRODUCTOS_VALIDACION:
+        return False, f"GEMINI_QA: se requieren {MIN_PRODUCTOS_VALIDACION} muestras; llegaron {len(productos)}."
+
+    muestra = []
+    for indice, item in enumerate(productos[:MIN_PRODUCTOS_VALIDACION]):
+        muestra.append({
+            "indice": indice,
+            "ean": str(item.get("ean") or ""),
+            "nombre": str(item.get("nombre") or ""),
+            "marca": str(item.get("marca") or ""),
+            "cat1": str(item.get("cat1") or ""),
+            "cat2": str(item.get("cat2") or ""),
+            "url": str(item.get("url") or ""),
+        })
+
+    prompt = (
+        "Actuás como auditor conservador de calidad de un catálogo de productos. "
+        "No normalices, no corrijas y no inventes valores. Evaluá cada registro de forma independiente. "
+        "APROBADO solo si nombre y marca parecen pertenecer al mismo producto, la marca parece una marca "
+        "comercial y no el nombre de la tienda, una ubicación o una plataforma web, y cat1/cat2 forman "
+        "una jerarquía comercial coherente (cat1 es padre o rubro y cat2 es subcategoría). "
+        "RECHAZADO si detectás contaminación clara: nombre de tienda como marca, CMS/plataforma como marca, "
+        "EAN/GTIN dentro de marca o categorías, breadcrumbs/menu como categoría, o categorías hermanas "
+        "sin relación jerárquica (por ejemplo 'Aceites' como cat1 y 'Sal' como cat2). "
+        "REVISION si no hay evidencia suficiente para decidir. No confundas una marca poco conocida con "
+        "una marca inválida solo por desconocerla. Devolvé exactamente una decisión por índice, sin omitir "
+        "ni duplicar índices. Cualquier REVISION o RECHAZADO bloquea la homologación del scraper.\n\n"
+        f"DOMINIO DE LA TIENDA: {str(muestra[0]['url'])}\n"
+        f"PRODUCTOS: {json.dumps(muestra, ensure_ascii=False, separators=(',', ':'))}"
+    )
+    try:
+        texto, modelo = consultar_gemini_con_pool(
+            prompt,
+            schema_cls=RespuestaAuditoriaCalidad,
+            ttl_cache_seg=600,
+            log_fn=lambda m: print(f"     -> {m}", flush=True),
+        )
+        payload = json.loads(texto)
+        respuesta = RespuestaAuditoriaCalidad.model_validate(payload)
+    except Exception as exc:
+        return False, f"GEMINI_QA_NO_DISPONIBLE: {type(exc).__name__}: {str(exc)[:180]}"
+
+    esperados = set(range(len(muestra)))
+    indices = [d.indice for d in respuesta.decisiones]
+    if len(indices) != len(set(indices)) or set(indices) != esperados:
+        return False, "GEMINI_QA_RESPUESTA_INCOMPLETA: faltan o se duplican decisiones; se bloquea por seguridad."
+
+    problemas = [
+        f"#{d.indice + 1} {d.estado}: {d.motivo[:180]}"
+        for d in respuesta.decisiones
+        if d.estado != "APROBADO"
+    ]
+    if problemas:
+        return False, f"GEMINI_QA_RECHAZÓ_MUESTRA ({modelo}): " + " | ".join(problemas[:8])
+    return True, f"GEMINI_QA_APROBADO ({modelo}; {len(muestra)} productos revisados)"
 
 
 def validar_scraper_en_vivo(
@@ -307,7 +359,10 @@ def validar_scraper_en_vivo(
         logs_txt = ""
 
     if cant_ok >= MIN_PRODUCTOS_VALIDACION:
-        return True, f"OK ({cant_ok} productos + paginación en {duracion}s)", muestras_ok, logs_txt, duracion
+        gemini_ok, gemini_msg = auditar_calidad_semantica_gemini(muestras_ok[:MIN_PRODUCTOS_VALIDACION])
+        if not gemini_ok:
+            return False, f"{gemini_msg} | {diag_db}", muestras_ok, logs_txt, duracion
+        return True, f"OK ({cant_ok} productos + validación estructural + {gemini_msg} + paginación en {duracion}s)", muestras_ok, logs_txt, duracion
 
     return False, f"Solo {cant_ok}/{MIN_PRODUCTOS_VALIDACION} válidos (rc={rc}, timeout={timed_out}). {diag_db}", muestras_ok, logs_txt, duracion
 
