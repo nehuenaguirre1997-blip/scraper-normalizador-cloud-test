@@ -9,7 +9,7 @@ from urllib.parse import urlparse
 from config import REPORTE_FILE, VTEX_ARCHIVE_FILE
 from core.memoria_evolutiva import cargar_progreso, guardar_progreso
 from core.procesos import quitar_www
-from core.supabase_sync import cargar_estado_cloud
+from core.supabase_sync import cargar_estado_cloud, guardar_estado_cloud
 
 RUBROS_ALTO_VALOR = (
     "super", "almacen", "farmacia", "perfumeria", "ferreteria", "mayorista",
@@ -132,6 +132,8 @@ def normalizar_tiendas_entrada(data: Dict[str, Any]) -> List[Dict[str, Any]]:
         "total_registros": len(vtex_registros),
     }
     _guardar_json_atomico(VTEX_ARCHIVE_FILE, archivo_vtex)
+    # Persistencia remota para análisis posterior; nunca se carga como input operativo.
+    guardar_estado_cloud("urls_vtex_analisis", archivo_vtex)
     if vtex_tiendas or vtex_registros:
         print(
             f"[VTEX ARCHIVO] Conservadas {len(vtex_tiendas)} tiendas y "
