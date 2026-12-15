@@ -64,3 +64,14 @@ jobs:
           path: urls_vtex_analisis.json
           if-no-files-found: ignore
           retention-days: 30
+
+      - name: Publicar observaciones de mercados para recuperación
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: observaciones-mercados-${{ github.run_number }}
+          path: |
+            scrapers_generados/observaciones_mercado_pendientes.jsonl
+            mapa_mercados_tiendas.json
+          if-no-files-found: ignore
+          retention-days: 90

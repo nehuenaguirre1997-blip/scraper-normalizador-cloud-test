@@ -14,6 +14,13 @@ from urllib.parse import quote_plus, unquote, urlparse
 
 import requests
 
+from core.mercados import (
+    cargar_mapa_mercados,
+    clasificar_dominio,
+    registrar_clasificacion_verificada,
+    guardar_mapa_mercados,
+)
+
 OUTPUT_JSON = "urls_con_ean_verificado.json"
 OUTPUT_TXT = "urls_verificadas.txt"
 PRINT_LOCK = threading.Lock()
@@ -302,6 +309,11 @@ def verificar_url_con_ean(
         "plataforma": "",
         "tiene_precio_visible": False,
         "http_status": 0,
+        "mercado": "UNKNOWN",
+        "estado_mercado": "REVISION",
+        "confianza_mercado": 0.0,
+        "fuente_mercado": "sin_evidencia",
+        "evidencias_mercado": [],
     }
 
     try:
@@ -312,6 +324,10 @@ def verificar_url_con_ean(
         raiz_final = dominio_raiz(dom_final)
 
         if raiz_final in excluir_raices or raiz_final in DOMINIOS_IGNORAR:
+            return resultado
+        # Revalida el host final después de redirecciones: un .com que redirige
+        # a un TLD extranjero no debe entrar en la fuente operativa argentina.
+        if not (raiz_final.endswith(".ar") or raiz_final.endswith(".com")):
             return resultado
 
         resultado["url"] = url_final
@@ -335,11 +351,17 @@ def verificar_url_con_ean(
         ubicaciones = analizar_ubicacion_ean(html_raw, ean)
         plataforma = detectar_plataforma(html_lower, headers_lower)
         tiene_precio = bool(re.search(r"\$\s*\d[\d\.,]*", html_raw)) or ('"price"' in html_lower)
+        clasificacion = clasificar_dominio(raiz_final, cargar_mapa_mercados(remoto=True), html_raw)
 
         resultado["ean_presente_en_html"] = True
         resultado["ubicacion_ean"] = ubicaciones
         resultado["plataforma"] = plataforma
         resultado["tiene_precio_visible"] = tiene_precio
+        resultado["mercado"] = clasificacion["mercado"]
+        resultado["estado_mercado"] = clasificacion["estado"]
+        resultado["confianza_mercado"] = clasificacion["confianza"]
+        resultado["fuente_mercado"] = clasificacion["fuente"]
+        resultado["evidencias_mercado"] = clasificacion["evidencias"]
 
         with PRINT_LOCK:
             print(
@@ -457,6 +479,10 @@ def main() -> None:
             "cantidad_urls_verificadas": 0,
             "ubicaciones_ean_detectadas": set(),
             "urls_muestra": [],
+            "mercado": "UNKNOWN",
+            "estado_mercado": "REVISION",
+            "confianza_mercado": 0.0,
+            "evidencias_mercado": set(),
             "_urls_vistas": set(),
         }
     )
@@ -465,6 +491,10 @@ def main() -> None:
         g = por_tienda[dom_prev]
         g["dominio"] = dom_prev
         g["plataforma"] = t_prev.get("plataforma", "")
+        g["mercado"] = t_prev.get("mercado", "UNKNOWN")
+        g["estado_mercado"] = t_prev.get("estado_mercado", "REVISION")
+        g["confianza_mercado"] = float(t_prev.get("confianza_mercado", 0.0) or 0.0)
+        g["evidencias_mercado"].update(t_prev.get("evidencias_mercado", []))
         for ub in t_prev.get("ubicaciones_ean_detectadas", []):
             g["ubicaciones_ean_detectadas"].add(ub)
         for m in t_prev.get("urls_muestra", []):
@@ -479,6 +509,11 @@ def main() -> None:
         grupo["dominio"] = raiz
         if item.get("plataforma"):
             grupo["plataforma"] = item["plataforma"]
+        if item.get("mercado") and item.get("mercado") != "UNKNOWN":
+            grupo["mercado"] = item["mercado"]
+            grupo["estado_mercado"] = item.get("estado_mercado", "REVISION")
+            grupo["confianza_mercado"] = max(float(grupo.get("confianza_mercado", 0.0)), float(item.get("confianza_mercado", 0.0) or 0.0))
+            grupo["evidencias_mercado"].update(item.get("evidencias_mercado", []))
         for ub in item["ubicacion_ean"]:
             grupo["ubicaciones_ean_detectadas"].add(ub)
         if item["url"] not in grupo["_urls_vistas"]:
@@ -496,10 +531,28 @@ def main() -> None:
     for raiz, info in por_tienda.items():
         info.pop("_urls_vistas", None)
         info["ubicaciones_ean_detectadas"] = sorted(info["ubicaciones_ean_detectadas"])
+        info["evidencias_mercado"] = sorted(info["evidencias_mercado"])
+        if info["mercado"] == "UNKNOWN":
+            clasif = clasificar_dominio(raiz, cargar_mapa_mercados(remoto=True))
+            info["mercado"] = clasif["mercado"]
+            info["estado_mercado"] = clasif["estado"]
+            info["confianza_mercado"] = clasif["confianza"]
+            info["evidencias_mercado"] = clasif["evidencias"]
         info["cantidad_urls_verificadas"] = len(info["urls_muestra"])
         tiendas_ordenadas.append(info)
 
     tiendas_ordenadas.sort(key=lambda x: x["cantidad_urls_verificadas"], reverse=True)
+
+    mapa_mercados = cargar_mapa_mercados(remoto=True)
+    for tienda in tiendas_ordenadas:
+        mapa_mercados = registrar_clasificacion_verificada(mapa_mercados, {
+            "dominio": tienda["dominio"],
+            "mercado": tienda.get("mercado"),
+            "confianza": tienda.get("confianza_mercado", 0.0),
+            "fuente": tienda.get("fuente_mercado", "registro_verificado"),
+            "evidencias": tienda.get("evidencias_mercado", []),
+        })
+    guardar_mapa_mercados(mapa_mercados, sincronizar_cloud=True)
 
     salida = {
         "total_eans_buscados": total_eans_previos + len(muestra),

@@ -1,4 +1,5 @@
 import glob
+import json
 import os
 import re
 import sqlite3
@@ -8,11 +9,14 @@ from typing import Any, Dict, List, Optional
 
 from supabase import Client, create_client
 
+from core.mercados import cargar_mapa_mercados, clasificar_url_o_tienda, normalizar_dominio
+
 from config import (
     OUT_DIR,
     SUPABASE_BATCH_SIZE,
     SUPABASE_KEY,
     SUPABASE_TABLA_ESTADO,
+    SUPABASE_TABLA_OBSERVACIONES,
     SUPABASE_TABLA_PRODUCTOS,
     SUPABASE_URL,
 )
@@ -90,7 +94,106 @@ def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
     cols = {r[1] for r in conn.execute("PRAGMA table_info(productos)").fetchall()}
     if "sincronizado_supabase" not in cols:
         conn.execute("ALTER TABLE productos ADD COLUMN sincronizado_supabase INTEGER DEFAULT 0")
-        conn.commit()
+    # Sidecar local aditivo: conserva observaciones no argentinas o sin mercado demostrado.
+    conn.execute("""
+        CREATE TABLE IF NOT EXISTS observaciones_mercado_pendientes (
+            ean TEXT NOT NULL,
+            mercado TEXT NOT NULL,
+            dominio_origen TEXT NOT NULL,
+            payload_json TEXT NOT NULL,
+            estado TEXT NOT NULL,
+            actualizado_en TEXT NOT NULL,
+            PRIMARY KEY (ean, mercado, dominio_origen)
+        )
+    """)
+    conn.commit()
+
+
+def _guardar_observacion_local(
+    conn: sqlite3.Connection,
+    payload: Dict[str, Any],
+    estado: str = "PENDIENTE",
+) -> None:
+    conn.execute(
+        """
+        INSERT OR REPLACE INTO observaciones_mercado_pendientes
+            (ean, mercado, dominio_origen, payload_json, estado, actualizado_en)
+        VALUES (?, ?, ?, ?, ?, ?)
+        """,
+        (
+            str(payload.get("ean") or ""),
+            str(payload.get("mercado") or "UNKNOWN"),
+            str(payload.get("dominio_origen") or "UNKNOWN"),
+            json.dumps(payload, ensure_ascii=False),
+            estado,
+            datetime.now(timezone.utc).isoformat(),
+        ),
+    )
+
+
+def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) -> int:
+    filas = conn.execute(
+        """
+        SELECT ean, mercado, dominio_origen, payload_json
+        FROM observaciones_mercado_pendientes
+        WHERE estado = 'PENDIENTE'
+        ORDER BY actualizado_en
+        LIMIT ?
+        """,
+        (SUPABASE_BATCH_SIZE,),
+    ).fetchall()
+    payloads = []
+    claves = []
+    for ean, mercado, dominio, payload_json in filas:
+        try:
+            payloads.append(json.loads(payload_json))
+            claves.append((ean, mercado, dominio))
+        except json.JSONDecodeError:
+            continue
+    if not payloads:
+        return 0
+    try:
+        sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
+            payloads,
+            on_conflict="ean,mercado,dominio_origen",
+            returning="minimal",
+        ).execute()
+    except Exception as exc:
+        # La tabla remota se crea con sql/migracion_mercados.sql. Hasta entonces,
+        # las observaciones siguen persistidas en la SQLite y se exportan como JSONL.
+        print(
+            f"[MERCADOS] {len(payloads)} observaciones conservadas localmente; "
+            f"no se pudo escribir {SUPABASE_TABLA_OBSERVACIONES}: {str(exc)[:220]}",
+            flush=True,
+        )
+        return 0
+
+    ahora = datetime.now(timezone.utc).isoformat()
+    conn.executemany(
+        """
+        UPDATE observaciones_mercado_pendientes
+        SET estado = 'SINCRONIZADA', actualizado_en = ?
+        WHERE ean = ? AND mercado = ? AND dominio_origen = ?
+        """,
+        [(ahora, *clave) for clave in claves],
+    )
+    conn.commit()
+    return len(payloads)
+
+
+def _resolver_dominio_tienda(tienda: str, mapa_slugs: Optional[Dict[str, str]] = None) -> str:
+    valor = str(tienda or "").strip()
+    host = normalizar_dominio(valor)
+    if host and "." in host:
+        return host
+    slug = valor.lower().removeprefix("www.")
+    if mapa_slugs:
+        dominio = mapa_slugs.get(slug)
+        if dominio:
+            return normalizar_dominio(dominio)
+    # Un slug sin correspondencia no se considera un dominio geográfico válido.
+    return ""
+
 
 
 def _obtener_umbral_repetidos_tienda(sb: Client, tienda_norm: str) -> int:
@@ -152,6 +255,8 @@ def sincronizar_db_sqlite_a_supabase(
     db_path: str,
     tienda_origen: str = "",
     permitir_rotacion: bool = True,
+    dominio_origen: str = "",
+    mapa_slugs: Optional[Dict[str, str]] = None,
 ) -> int:
     sb = obtener_cliente_supabase()
     if sb is None or not os.path.exists(db_path):
@@ -159,12 +264,16 @@ def sincronizar_db_sqlite_a_supabase(
 
     total_nuevos_reales = 0
     tienda_norm = _quitar_www(tienda_origen)[:80]
+    dominio_tienda = _resolver_dominio_tienda(dominio_origen or tienda_origen, mapa_slugs)
     umbral_tienda = _obtener_umbral_repetidos_tienda(sb, tienda_norm) if tienda_norm else MAX_REPETIDOS_PROPIOS
+    mapa = cargar_mapa_mercados(remoto=True)
+    conn = None
 
     try:
         conn = sqlite3.connect(db_path, timeout=5.0)
         _asegurar_columna_sync(conn)
         cur = conn.cursor()
+        _sincronizar_observaciones_pendientes(sb, conn)
 
         while True:
             filas = cur.execute(
@@ -176,77 +285,133 @@ def sincronizar_db_sqlite_a_supabase(
                 """,
                 (SUPABASE_BATCH_SIZE,),
             ).fetchall()
-
             if not filas:
                 break
 
-            candidatos: Dict[str, Dict[str, Any]] = {}
+            candidatos_ar: Dict[str, Dict[str, Any]] = {}
             eans_procesados: List[str] = []
 
             for ean, nombre, marca, cat1, cat2, precio, url, scraped_at in filas:
                 ean_raw = str(ean or "").strip()
+                if not ean_raw:
+                    continue
                 eans_procesados.append(ean_raw)
-                ean_ok = _validar_ean_gs1(ean_raw)
-                nom_ok = str(nombre or "").strip()
-                mar_ok = str(marca or "").strip()
-                c1_raw = str(cat1 or "").strip()
-                c2_raw = str(cat2 or "").strip()
-                c1_ok = "" if c1_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else c1_raw
-                c2_ok = "" if c2_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else c2_raw
-                if c1_ok and not c2_ok:
-                    c2_ok = c1_ok
 
-                if not (ean_ok and nom_ok and mar_ok and c1_ok and c2_ok):
+                clasificacion = clasificar_url_o_tienda(
+                    url,
+                    dominio_tienda,
+                    mapa,
+                )
+                mercado = clasificacion["mercado"]
+                dominio_observado = (
+                    clasificacion.get("dominio")
+                    or dominio_tienda
+                    or normalizar_dominio(url)
+                    or tienda_norm
+                )
+
+                ean_ok = _validar_ean_gs1(ean_raw)
+                nombre_ok = str(nombre or "").strip()
+                marca_ok = str(marca or "").strip()
+                cat1_raw = str(cat1 or "").strip()
+                cat2_raw = str(cat2 or "").strip()
+                cat1_ok = "" if cat1_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else cat1_raw
+                cat2_ok = "" if cat2_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else cat2_raw
+                if cat1_ok and not cat2_ok:
+                    cat2_ok = cat1_ok
+                if not (ean_ok and nombre_ok and marca_ok and cat1_ok and cat2_ok):
                     continue
 
-                candidatos[ean_ok] = {
+                observacion = {
                     "ean": ean_ok,
-                    "nombre": nom_ok[:240],
-                    "marca": mar_ok[:100],
-                    "cat1": c1_ok[:100],
-                    "cat2": c2_ok[:100],
+                    "mercado": mercado,
+                    "dominio_origen": dominio_observado,
+                    "tienda": tienda_norm,
+                    "nombre": nombre_ok[:240],
+                    "marca": marca_ok[:100],
+                    "cat1": cat1_ok[:100],
+                    "cat2": cat2_ok[:100],
+                    "precio": _parsear_precio_seguro(precio),
+                    # El scraper actual no registra moneda de forma estructurada.
+                    "moneda": None,
+                    "url": str(url or "")[:400],
+                    "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
+                }
+
+                if mercado == "UNKNOWN":
+                    _guardar_observacion_local(conn, observacion, estado="REVISION")
+                    continue
+
+                _guardar_observacion_local(conn, observacion, estado="PENDIENTE")
+                if mercado != "AR":
+                    # Conserva el dato internacional, pero no toca la tabla global por EAN.
+                    continue
+
+                candidatos_ar[ean_ok] = {
+                    "ean": ean_ok,
+                    "nombre": nombre_ok[:240],
+                    "marca": marca_ok[:100],
+                    "cat1": cat1_ok[:100],
+                    "cat2": cat2_ok[:100],
                     "precio": _parsear_precio_seguro(precio),
                     "url": str(url or "")[:400],
                     "tienda": tienda_norm,
                     "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
                 }
 
-            if candidatos:
-                resp_ex = (
+            # Si la migración remota no existe aún, queda una copia durable local y JSONL.
+            _sincronizar_observaciones_pendientes(sb, conn)
+
+            if candidatos_ar:
+                respuesta_existentes = (
                     sb.table(SUPABASE_TABLA_PRODUCTOS)
-                    .select("ean,precio,tienda")
-                    .in_("ean", list(candidatos.keys()))
+                    .select("ean,precio,tienda,url")
+                    .in_("ean", list(candidatos_ar.keys()))
                     .execute()
                 )
-                existentes = {
-                    r["ean"]: {
-                        "precio": r.get("precio"),
-                        "tienda": _quitar_www(r.get("tienda") or ""),
+                existentes: Dict[str, Dict[str, Any]] = {}
+                for registro in respuesta_existentes.data or []:
+                    dominio_existente = _resolver_dominio_tienda(
+                        registro.get("tienda") or "",
+                        mapa_slugs,
+                    )
+                    clasif_existente = clasificar_url_o_tienda(
+                        registro.get("url"),
+                        dominio_existente,
+                        mapa,
+                    )
+                    existentes[registro["ean"]] = {
+                        "precio": registro.get("precio"),
+                        "tienda": _quitar_www(registro.get("tienda") or ""),
+                        "mercado": clasif_existente["mercado"],
                     }
-                    for r in (resp_ex.data or [])
-                }
 
                 lote_nuevos: List[Dict[str, Any]] = []
-                lote_precios: List[Dict[str, Any]] = []
+                lote_actualizaciones: List[Dict[str, Any]] = []
                 nuevos_en_lote = 0
                 repetidos_propios_en_lote = 0
 
-                for ean_k, item in candidatos.items():
+                for ean_k, item in candidatos_ar.items():
                     if ean_k not in existentes:
                         item["auditado"] = False
                         lote_nuevos.append(item)
                         nuevos_en_lote += 1
-                    else:
-                        info_ex = existentes[ean_k]
-                        p_nuevo = item["precio"]
-                        p_viejo = _parsear_precio_seguro(info_ex["precio"])
-                        precio_cambio = p_nuevo is not None and p_nuevo != p_viejo
+                        continue
 
-                        if precio_cambio:
-                            lote_precios.append(item)
+                    info_ex = existentes[ean_k]
+                    if info_ex["mercado"] != "AR":
+                        # Corrige la fila global si previamente tenía origen extranjero
+                        # o no había evidencia suficiente, usando una observación AR validada.
+                        lote_actualizaciones.append(item)
+                        continue
 
-                        if info_ex["tienda"] == tienda_norm and not precio_cambio:
-                            repetidos_propios_en_lote += 1
+                    precio_nuevo = item["precio"]
+                    precio_viejo = _parsear_precio_seguro(info_ex["precio"])
+                    cambio_precio = precio_nuevo is not None and precio_nuevo != precio_viejo
+                    if cambio_precio:
+                        lote_actualizaciones.append(item)
+                    if info_ex["tienda"] == tienda_norm and not cambio_precio:
+                        repetidos_propios_en_lote += 1
 
                 if lote_nuevos:
                     sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
@@ -256,9 +421,9 @@ def sincronizar_db_sqlite_a_supabase(
                     ).execute()
                     _STATS_SB["lotes_enviados"] += 1
 
-                if lote_precios:
+                if lote_actualizaciones:
                     sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
-                        lote_precios,
+                        lote_actualizaciones,
                         on_conflict="ean",
                         returning="minimal",
                     ).execute()
@@ -269,20 +434,25 @@ def sincronizar_db_sqlite_a_supabase(
                     _STATS_SB["filas_subidas"] += nuevos_en_lote
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                     _MARGEN_TIENDA_CACHE.pop(tienda_norm, None)
-                    umbral_tienda = _obtener_umbral_repetidos_tienda(sb, tienda_norm) if tienda_norm else MAX_REPETIDOS_PROPIOS
+                    umbral_tienda = (
+                        _obtener_umbral_repetidos_tienda(sb, tienda_norm)
+                        if tienda_norm else MAX_REPETIDOS_PROPIOS
+                    )
                 elif repetidos_propios_en_lote > 0:
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] += repetidos_propios_en_lote
                     _STATS_SB["filas_repetidas"] += repetidos_propios_en_lote
 
-            placeholders = ",".join("?" for _ in eans_procesados)
-            cur.execute(
-                f"UPDATE productos SET sincronizado_supabase = 1 WHERE ean IN ({placeholders})",
-                eans_procesados,
-            )
-            conn.commit()
+            if eans_procesados:
+                marcadores = ",".join("?" for _ in eans_procesados)
+                cur.execute(
+                    f"UPDATE productos SET sincronizado_supabase = 1 WHERE ean IN ({marcadores})",
+                    eans_procesados,
+                )
+                conn.commit()
 
             if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= umbral_tienda:
                 conn.close()
+                conn = None
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                 if permitir_rotacion:
                     _rotar_tienda_repetida(tienda_norm, umbral_tienda)
@@ -293,25 +463,73 @@ def sincronizar_db_sqlite_a_supabase(
                     )
                 return total_nuevos_reales
 
-        conn.close()
+        if conn is not None:
+            conn.close()
     except Exception as e:
         print(f"[SUPABASE ERROR productos ({tienda_norm})]: {e}", flush=True)
+        if conn is not None:
+            try:
+                conn.close()
+            except Exception:
+                pass
         return total_nuevos_reales
 
     return total_nuevos_reales
 
 
+def exportar_observaciones_mercado_pendientes(directorio: str = OUT_DIR) -> str:
+    os.makedirs(directorio, exist_ok=True)
+    destino = os.path.join(directorio, "observaciones_mercado_pendientes.jsonl")
+    temporal = destino + ".tmp"
+    total = 0
+    with open(temporal, "w", encoding="utf-8") as salida:
+        for db_path in sorted(glob.glob(os.path.join(directorio, "datos_*.db"))):
+            try:
+                conn = sqlite3.connect(db_path, timeout=3.0)
+                _asegurar_columna_sync(conn)
+                filas = conn.execute(
+                    """
+                    SELECT payload_json, estado
+                    FROM observaciones_mercado_pendientes
+                    WHERE estado IN ('PENDIENTE', 'REVISION')
+                    """
+                ).fetchall()
+                for payload_json, estado in filas:
+                    salida.write(json.dumps({
+                        "estado_local": estado,
+                        "observacion": json.loads(payload_json),
+                    }, ensure_ascii=False) + "\n")
+                total += len(filas)
+                conn.close()
+            except Exception as exc:
+                print(f"[MERCADOS] No se pudo exportar {db_path}: {exc}", flush=True)
+    os.replace(temporal, destino)
+    print(f"[MERCADOS] Exportadas {total} observaciones pendientes/revisión a {destino}.", flush=True)
+    return destino
+
+
+
 def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
     if not os.path.isdir(OUT_DIR):
         return 0
+    try:
+        from core.procesos import construir_mapa_slug_a_dominio
+        mapa_slugs = construir_mapa_slug_a_dominio()
+    except Exception:
+        mapa_slugs = {}
+
     total = 0
     for db_path in sorted(glob.glob(os.path.join(OUT_DIR, "datos_*.db"))):
-        tienda = os.path.basename(db_path).replace("datos_", "").replace(".db", "")
+        tienda_slug = os.path.basename(db_path).replace("datos_", "").replace(".db", "")
+        dominio = mapa_slugs.get(tienda_slug, "")
         total += sincronizar_db_sqlite_a_supabase(
             db_path,
-            tienda_origen=tienda,
+            tienda_origen=tienda_slug,
             permitir_rotacion=permitir_rotacion,
+            dominio_origen=dominio,
+            mapa_slugs=mapa_slugs,
         )
+    exportar_observaciones_mercado_pendientes(OUT_DIR)
     return total
 
 

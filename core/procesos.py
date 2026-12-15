@@ -12,6 +12,7 @@ from typing import Dict
 
 from config import MAX_PROCESOS_SIMULTANEOS, OUT_DIR, PROGRESO_FILE, REPORTE_FILE
 from core.memoria_evolutiva import cargar_progreso, guardar_progreso
+from core.mercados import cargar_mapa_mercados, clasificar_dominio
 
 _LOCK_PROC = threading.Lock()
 _PROCESOS_HIJOS: Dict[str, subprocess.Popen] = {}
@@ -175,6 +176,14 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
     dom_clean = quitar_www(dominio)
     if cierre_en_curso():
         return False
+    clasificacion = clasificar_dominio(dom_clean, cargar_mapa_mercados(remoto=True))
+    if clasificacion["mercado"] != "AR":
+        print(
+            f"[CUARENTENA MERCADO] No se lanza {dom_clean}: "
+            f"{clasificacion['mercado']} / {clasificacion['estado']}.",
+            flush=True,
+        )
+        return False
     activos = obtener_scrapers_activos()
     if dom_clean in activos:
         return True
@@ -231,38 +240,82 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
         return True
 
 
+def _registrar_cuarentena_mercado(
+    progreso: dict,
+    dominio: str,
+    clasificacion: dict,
+) -> None:
+    dominio = quitar_www(dominio)
+    mercado = str(clasificacion.get("mercado") or "UNKNOWN")
+    clave = "cola_internacional" if mercado != "UNKNOWN" else "cola_revision_mercado"
+    otra_clave = "cola_revision_mercado" if mercado != "UNKNOWN" else "cola_internacional"
+    otra_lista = progreso.setdefault(otra_clave, [])
+    progreso[otra_clave] = [d for d in otra_lista if quitar_www(str(d)) != dominio]
+    lista = progreso.setdefault(clave, [])
+    if dominio and dominio not in lista:
+        lista.append(dominio)
+    progreso.setdefault("mercados_tiendas", {})[dominio] = {
+        "mercado": mercado,
+        "estado": clasificacion.get("estado", "REVISION"),
+        "confianza": clasificacion.get("confianza", 0.0),
+        "fuente": clasificacion.get("fuente", "sin_evidencia"),
+        "evidencias": list(clasificacion.get("evidencias") or []),
+    }
+
+
 def gestionar_cola_slots() -> Dict[str, int]:
+    mapa = cargar_mapa_mercados(remoto=True)
     activos = obtener_scrapers_activos()
     if cierre_en_curso():
         return activos
-    prog = cargar_progreso()
-    cola = prog.get("cola_ejecucion", [])
-    if not cola or len(activos) >= MAX_PROCESOS_SIMULTANEOS:
-        return activos
 
-    pendientes: list[str] = []
+    progreso = cargar_progreso()
     cambio = False
-    for dom in cola:
-        dom_clean = quitar_www(dom)
-        if dom_clean in activos:
+
+    # Corta scrapers no argentinos que hubieran quedado activos de ejecuciones anteriores.
+    for dominio in list(activos):
+        clasificacion = clasificar_dominio(dominio, mapa)
+        if clasificacion["mercado"] != "AR":
+            print(
+                f"[CUARENTENA MERCADO] Deteniendo {dominio}: "
+                f"{clasificacion['mercado']} / {clasificacion['estado']}.",
+                flush=True,
+            )
+            _registrar_cuarentena_mercado(progreso, dominio, clasificacion)
+            detener_scraper_dominio(dominio)
+            cambio = True
+
+    activos = obtener_scrapers_activos()
+    cola = progreso.get("cola_ejecucion", [])
+    pendientes: list[str] = []
+
+    for dominio in cola:
+        dominio_limpio = quitar_www(dominio)
+        clasificacion = clasificar_dominio(dominio_limpio, mapa)
+        if clasificacion["mercado"] != "AR":
+            _registrar_cuarentena_mercado(progreso, dominio_limpio, clasificacion)
             cambio = True
             continue
+
+        if dominio_limpio in activos:
+            cambio = True
+            continue
+
         if len(activos) < MAX_PROCESOS_SIMULTANEOS:
-            if lanzar_scraper_dominio(dom_clean, respetar_tope=True):
+            if lanzar_scraper_dominio(dominio_limpio, respetar_tope=True):
                 activos = obtener_scrapers_activos()
                 cambio = True
             else:
-                # No perder silenciosamente la tienda si hubo una carrera de slots,
-                # cierre concurrente o fallo de lanzamiento.
                 activos = obtener_scrapers_activos()
-                if dom_clean not in activos:
-                    pendientes.append(dom_clean)
+                if dominio_limpio not in activos:
+                    pendientes.append(dominio_limpio)
                 cambio = True
         else:
-            pendientes.append(dom_clean)
+            pendientes.append(dominio_limpio)
 
-    if cambio:
-        prog["cola_ejecucion"] = pendientes
-        guardar_progreso(prog, sync_nube=False)
+    if cambio or pendientes != cola:
+        progreso["cola_ejecucion"] = pendientes
+        guardar_progreso(progreso, sync_nube=False)
 
     return activos
+
