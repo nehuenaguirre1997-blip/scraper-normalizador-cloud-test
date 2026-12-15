@@ -396,7 +396,7 @@ Se ejecuta manualmente desde **Actions → Pipeline Scraping y Normalizacion Clo
 
 El workflow configura `MODO_CLOUD=1`, `MAX_RUNTIME_MIN=15` y `MARGEN_CIERRE_SEG=120`. Aunque el código de configuración tiene un valor predeterminado cloud de 335 minutos, el workflow lo sobrescribe explícitamente a 15 minutos. El job tiene `timeout-minutes: 20` y ejecuta primero las pruebas unitarias de protección del cierre (`python -m unittest discover -s tests -v`).
 
-La concurrencia está agrupada como `pipeline-no-vtex-cloud` y `cancel-in-progress: false`, para evitar cancelar automáticamente una ejecución anterior del mismo grupo.
+La concurrencia está agrupada como `pipeline-no-vtex-cloud-v2` y `cancel-in-progress: false`. El sufijo v2 separa las nuevas ejecuciones de una posible corrida antigua que haya quedado reteniendo el grupo anterior.
 
 ### Workflow de prueba
 
@@ -443,7 +443,7 @@ No escribir estos valores directamente en el código ni en el repositorio. Para 
 - Una corrida en `queued`, `requested` o `pending` durante 30 minutos se considera estancada.
 - Una corrida `in_progress` que supere 25 minutos se considera estancada; el workflow tiene un límite de job de 20 minutos.
 - Las corridas `waiting` se notifican luego de 90 minutos, pero no se cancelan automáticamente porque podrían requerir aprobación.
-- El watchdog usa el endpoint `force-cancel` y verifica el estado terminal antes de disparar otra ejecución.
+- El watchdog intenta primero la cancelación normal y recurre a `force-cancel` solo si la corrida no termina; verifica el estado terminal antes de disparar otra ejecución.
 - Se permiten como máximo dos recuperaciones automáticas por ventana de seis horas. Si se supera el límite, el sistema se detiene y notifica para evitar un bucle de cancelaciones y reintentos.
 - El disyuntor detiene nuevos dispatch cuando las últimas tres corridas fallan en menos de 120 segundos.
 - Gemini recibe únicamente metadatos no secretos de la ejecución y aporta diagnóstico; no decide ni ejecuta operaciones destructivas.
