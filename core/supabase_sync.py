@@ -233,6 +233,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                         precio_cambio = p_nuevo is not None and p_nuevo != p_viejo
 
                         if precio_cambio:
+                            item['auditado'] = False
                             lote_precios.append(item)
 
                         if info_ex["tienda"] == tienda_norm and not precio_cambio:
