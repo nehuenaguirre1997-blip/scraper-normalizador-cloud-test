@@ -261,6 +261,7 @@ def obtener_pendientes_ordenadas(
     clasificaciones = progreso.setdefault("mercados_tiendas", {})
     evaluadas: List[Tuple[int, str, Dict[str, Any]]] = []
     cambio_prog = False
+    conteo_mercados = {"AR": 0, "INTERNACIONAL": 0, "UNKNOWN": 0}
     mapa = cargar_mapa_mercados(remoto=True)
 
     def agregar_unico(lista: List[str], dominio: str) -> None:
@@ -293,11 +294,14 @@ def obtener_pendientes_ordenadas(
             "fuente": clasif["fuente"],
             "evidencias": clasif["evidencias"],
         }
+        conteo_mercados[clasif["mercado"] if clasif["mercado"] in {"AR", "UNKNOWN"} else "INTERNACIONAL"] += 1
 
         if clasif["mercado"] != "AR":
             if clasif["mercado"] == "UNKNOWN":
+                cola_internacional[:] = quitar_de_lista(cola_internacional, dominio)
                 agregar_unico(cola_revision, dominio)
             else:
+                cola_revision[:] = quitar_de_lista(cola_revision, dominio)
                 agregar_unico(cola_internacional, dominio)
             nueva_cola = quitar_de_lista(progreso.setdefault("cola_ejecucion", []), dominio)
             if nueva_cola != progreso["cola_ejecucion"]:
@@ -318,6 +322,15 @@ def obtener_pendientes_ordenadas(
 
     if cambio_prog:
         guardar_progreso(progreso, sync_nube=True)
+
+    print(
+        "[MERCADOS] Clasificación de tiendas: "
+        f"AR={conteo_mercados['AR']} | "
+        f"Internacionales={conteo_mercados['INTERNACIONAL']} | "
+        f"Revisión={conteo_mercados['UNKNOWN']} | "
+        f"Total={sum(conteo_mercados.values())}.",
+        flush=True,
+    )
 
     evaluadas.sort(key=lambda x: x[0], reverse=True)
     return evaluadas
