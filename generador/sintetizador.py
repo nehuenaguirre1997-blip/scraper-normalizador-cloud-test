@@ -1,3 +1,4 @@
+import hashlib
 import json
 import re
 from typing import Any, Dict, List, Tuple
@@ -8,7 +9,7 @@ from core.memoria_evolutiva import LOCK_ESTADO, _leer_o_hidratar_json
 from generador.radiografia import cargar_sensores_evolutivos
 
 DEFAULT_MEMORIA: Dict[str, Any] = {
-    "version": 2,
+    "version": 3,
     "total_exitos": 0,
     "plataformas": {},
     "patrones_globales": [],
@@ -46,6 +47,17 @@ REGLAS OBLIGATORIAS:
 7. SINTAXIS PYTHON ESTRICTA:
    - PROHIBIDO usar el operador walrus (`:=`) o asignaciones encadenadas como `x += t = 1`. Usa siempre incrementos simples en una línea (`visitadas += 1`).
 
+
+REGLAS REFORZADAS CONTRA ERRORES HISTÓRICOS:
+8. La cola debe implementar prioridad REAL: sembrar URLs de muestra con appendleft() y descubrimientos/paginación con append(). Deben ser llamadas ejecutables, no comentarios.
+9. Justificar selectores con evidencias de radiografía. Priorizar Product/Offer/brand/gtin en JSON-LD, meta itemprop, data-* y nodos cercanos al EAN. No asumir estructuras por plataforma.
+10. Si el EAN de referencia aparece en el HTML de la ficha, extraer ese producto; no devolver un producto genérico de una grilla.
+11. Buscar marca en JSON-LD, meta/itemprop, nodo explícito o especificaciones. No inferirla del nombre sin evidencia.
+12. Obtener categorías de breadcrumbs/navegación del producto, no del menú global. Repetir cat1 en cat2 solo si hay evidencia de un único nivel.
+13. Respetar --db literalmente, crear las tablas necesarias y comprobar que el EAN esperado queda guardado.
+14. Reutilizar requests.Session(), timeouts, reintentos con backoff para 429/5xx y cierre ordenado. No paralelizar sin límite dentro de una tienda.
+15. Si la memoria registra una causa recurrente, explicar en ===ANALISIS=== qué decisión concreta la previene; no repetir una solución fallida sin hipótesis nueva.
+
 FORMATO DE RESPUESTA OBLIGATORIO:
 ===ESTRATEGIA===
 (1 línea)
@@ -67,29 +79,57 @@ def construir_contexto_memoria_compacto(plataforma: str) -> str:
     plat_key = (plataforma or "Desconocida").strip()
     bloques: List[str] = []
 
-    patrones = memoria.get("plataformas", {}).get(plat_key, {}).get("patrones", [])[:3]
+    patrones_plat = memoria.get("plataformas", {}).get(plat_key, {}).get("patrones", []) or []
+    patrones_globales = memoria.get("patrones_globales", []) or []
+    patrones = (patrones_plat[:4] + patrones_globales[:2])[:6]
     if patrones:
-        resumen = [
-            f"#{i} ({p.get('dominio_origen')}): Fuentes={p.get('fuentes_datos')} | Selectores={p.get('selectores_css')[:8]}\n"
-            f"{p.get('snippet_extractor', '')[:900]}"
-            for i, p in enumerate(patrones, 1)
-        ]
-        bloques.append(f"PATRONES VALIDADOS '{plat_key}':\n" + "\n---\n".join(resumen))
+        resumen = []
+        for i, patron in enumerate(patrones, 1):
+            selectores = patron.get("selectores_css") or []
+            resumen.append(
+                f"#{i} dominio={patron.get('dominio_origen', '?')} score={patron.get('score', '?')} "
+                f"fuentes={patron.get('fuentes_datos', [])} selectores={selectores[:8]}\n"
+                f"{str(patron.get('snippet_extractor', ''))[:650]}"
+            )
+        bloques.append("PATRONES VALIDADOS (referencias, no copiar a ciegas):\n" + "\n---\n".join(resumen))
 
     evitar = (
-        memoria.get("anti_patrones", {}).get(plat_key, [])[-4:]
-        + memoria.get("anti_patrones", {}).get("GENERAL", [])[-3:]
-        + memoria.get("reglas_evolutivas_globales", [])[-4:]
+        (memoria.get("anti_patrones", {}).get(plat_key, []) or [])[-6:]
+        + (memoria.get("anti_patrones", {}).get("GENERAL", []) or [])[-5:]
+        + (memoria.get("reglas_evolutivas_globales", []) or [])[-6:]
     )
     if evitar:
-        bloques.append("EVITAR:\n" + "\n".join(f"- {r}" for r in evitar))
+        bloques.append("REGLAS APRENDIDAS QUE DEBEN APLICARSE:\n" + "\n".join(f"- {r}" for r in dict.fromkeys(evitar)))
 
-    basura = sensores.get("params_basura_globales", [])
+    errores = [
+        e for e in (memoria.get("errores_recurrentes") or [])
+        if isinstance(e, dict) and e.get("plataforma") in (plat_key, "GENERAL")
+    ]
+    errores.sort(key=lambda e: (int(e.get("veces", 0)), str(e.get("ultima_vez", ""))), reverse=True)
+    if errores:
+        lineas = [
+            f"- {e.get('error_key')} x{e.get('veces', 1)}; detalle={str(e.get('detalle', ''))[:180]}; "
+            f"prevención={str(e.get('prevencion', ''))[:220]}"
+            for e in errores[:6]
+        ]
+        bloques.append("ERRORES RECURRENTES: prevení estos fallos y no repitas reparaciones fallidas:\n" + "\n".join(lineas))
+
+    basura = sensores.get("params_basura_globales", []) or []
     if basura:
-        bloques.append("PARAMS TRAMPA: " + ", ".join(basura[:25]))
+        bloques.append("PARAMS TRAMPA APRENDIDOS: " + ", ".join(basura[:35]))
 
-    return "\n\n".join(bloques)
-
+    presupuesto = sensores.get("presupuesto_caracteres", {}) or {}
+    pesos = sensores.get("keywords_nodos", {}) or {}
+    meta = sensores.get("keywords_meta", {}) or {}
+    bread = sensores.get("keywords_breadcrumbs", {}) or {}
+    bloques.append("SENSORES EVOLUTIVOS: " + json.dumps({
+        "presupuesto": presupuesto,
+        "keywords_nodos_top": sorted(pesos.items(), key=lambda x: x[1], reverse=True)[:12],
+        "keywords_meta_top": sorted(meta.items(), key=lambda x: x[1], reverse=True)[:8],
+        "keywords_breadcrumbs_top": sorted(bread.items(), key=lambda x: x[1], reverse=True)[:8],
+        "fuentes_exitosas": sensores.get("fuentes_exitosas_por_plataforma", {}).get(plat_key, {}),
+    }, ensure_ascii=False, separators=(",", ":")))
+    return "\n\n".join(bloques)[:9000]
 
 def parsear_respuesta_delimitada(texto_raw: str) -> Tuple[str, str, str]:
     m_est = re.search(r"===ESTRATEGIA===\s*(.*?)\s*===ANALISIS===", texto_raw, flags=re.DOTALL)
@@ -134,7 +174,11 @@ def generar_codigo_scraper(
         )
 
     prompt = "\n\n".join(partes)
-    clave_cache = "" if feedback_error else f"gen:{radiografia.get('dominio')}:{radiografia.get('ean_esperado_muestra_1')}"
+    # La caché depende del prompt completo: los cambios de memoria/radiografía la invalidan.
+    huella_prompt = hashlib.sha256(prompt.encode("utf-8")).hexdigest()[:16]
+    clave_cache = "" if feedback_error else (
+        f"gen:{radiografia.get('dominio')}:{radiografia.get('ean_esperado_muestra_1')}:{huella_prompt}"
+    )
 
     texto_resp, modelo_usado = consultar_gemini_con_pool(
         prompt=prompt,
