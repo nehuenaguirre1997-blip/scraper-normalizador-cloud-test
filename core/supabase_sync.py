@@ -2,6 +2,7 @@ import glob
 import os
 import re
 import sqlite3
+from collections import defaultdict
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
 
@@ -23,8 +24,11 @@ CATEGORIAS_INVALIDAS_SYNC = {
     "sin categoria", "sin categoría", "n/a", "otros", "varios", "default", "principal",
 }
 
+MAX_REPETIDOS_POR_TIENDA = 250
+
 _CLIENTE_SB: Optional[Client] = None
 _STATS_SB = {"filas_subidas": 0, "lotes_enviados": 0}
+_REPETIDOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
 
 
 def obtener_cliente_supabase() -> Optional[Client]:
@@ -80,12 +84,46 @@ def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
         conn.commit()
 
 
+def _rotar_tienda_repetida(slug_tienda: str) -> None:
+    """Detiene un scraper que está re-escaneando desde página 1 y libera su cupo."""
+    try:
+        from core.memoria_evolutiva import cargar_progreso, guardar_progreso
+        from core.procesos import (
+            construir_mapa_slug_a_dominio,
+            detener_scraper_dominio,
+            gestionar_cola_slots,
+            quitar_www,
+        )
+
+        mapa = construir_mapa_slug_a_dominio()
+        dominio = mapa.get(slug_tienda, slug_tienda.replace("_", "."))
+        dom_clean = quitar_www(dominio)
+
+        detener_scraper_dominio(dom_clean)
+        prog = cargar_progreso()
+        completados = prog.setdefault("completados", [])
+        if dom_clean not in {quitar_www(d) for d in completados}:
+            completados.append(dom_clean)
+        prog["cola_ejecucion"] = [
+            d for d in prog.get("cola_ejecucion", []) if quitar_www(d) != dom_clean
+        ]
+        guardar_progreso(prog, sync_nube=True)
+        print(
+            f"[COLA ROTACIÓN] {dom_clean} superó {MAX_REPETIDOS_POR_TIENDA} EANs ya guardados. "
+            f"Marcado como completado y liberando slot...",
+            flush=True,
+        )
+        gestionar_cola_slots()
+    except Exception as e:
+        print(f"[COLA ROTACIÓN AVISO] No se pudo rotar {slug_tienda}: {e}", flush=True)
+
+
 def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> int:
     sb = obtener_cliente_supabase()
     if sb is None or not os.path.exists(db_path):
         return 0
 
-    total_subidos = 0
+    total_nuevos_reales = 0
     try:
         conn = sqlite3.connect(db_path, timeout=5.0)
         _asegurar_columna_sync(conn)
@@ -105,7 +143,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
             if not filas:
                 break
 
-            lote_valido: List[Dict[str, Any]] = []
+            candidatos: Dict[str, Dict[str, Any]] = {}
             eans_procesados: List[str] = []
 
             for ean, nombre, marca, cat1, cat2, precio, url, scraped_at in filas:
@@ -124,29 +162,57 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                 if not (ean_ok and nom_ok and mar_ok and c1_ok and c2_ok):
                     continue
 
-                lote_valido.append(
-                    {
-                        "ean": ean_ok,
-                        "nombre": nom_ok[:240],
-                        "marca": mar_ok[:100],
-                        "cat1": c1_ok[:100],
-                        "cat2": c2_ok[:100],
-                        "precio": _parsear_precio_seguro(precio),
-                        "url": str(url or "")[:400],
-                        "tienda": tienda_origen[:80],
-                        "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
-                    }
-                )
+                candidatos[ean_ok] = {
+                    "ean": ean_ok,
+                    "nombre": nom_ok[:240],
+                    "marca": mar_ok[:100],
+                    "cat1": c1_ok[:100],
+                    "cat2": c2_ok[:100],
+                    "precio": _parsear_precio_seguro(precio),
+                    "url": str(url or "")[:400],
+                    "tienda": tienda_origen[:80],
+                    "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
+                }
 
-            if lote_valido:
-                sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
-                    lote_valido,
-                    on_conflict="ean",
-                    returning="minimal",
-                ).execute()
-                total_subidos += len(lote_valido)
-                _STATS_SB["filas_subidas"] += len(lote_valido)
-                _STATS_SB["lotes_enviados"] += 1
+            if candidatos:
+                resp_ex = (
+                    sb.table(SUPABASE_TABLA_PRODUCTOS)
+                    .select("ean,precio")
+                    .in_("ean", list(candidatos.keys()))
+                    .execute()
+                )
+                existentes = {r["ean"]: r.get("precio") for r in (resp_ex.data or [])}
+
+                lote_upsert: List[Dict[str, Any]] = []
+                nuevos_en_lote = 0
+                repetidos_en_lote = 0
+
+                for ean_k, item in candidatos.items():
+                    if ean_k not in existentes:
+                        item["auditado"] = False
+                        lote_upsert.append(item)
+                        nuevos_en_lote += 1
+                    else:
+                        repetidos_en_lote += 1
+                        p_nuevo = item["precio"]
+                        p_viejo = _parsear_precio_seguro(existentes[ean_k])
+                        if p_nuevo is not None and p_nuevo != p_viejo:
+                            lote_upsert.append(item)
+
+                if lote_upsert:
+                    sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
+                        lote_upsert,
+                        on_conflict="ean",
+                        returning="minimal",
+                    ).execute()
+                    _STATS_SB["lotes_enviados"] += 1
+
+                if nuevos_en_lote > 0:
+                    total_nuevos_reales += nuevos_en_lote
+                    _STATS_SB["filas_subidas"] += nuevos_en_lote
+                    _REPETIDOS_CONSECUTIVOS[tienda_origen] = 0
+                else:
+                    _REPETIDOS_CONSECUTIVOS[tienda_origen] += repetidos_en_lote
 
             placeholders = ",".join("?" for _ in eans_procesados)
             cur.execute(
@@ -155,12 +221,18 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
             )
             conn.commit()
 
+            if tienda_origen and _REPETIDOS_CONSECUTIVOS[tienda_origen] >= MAX_REPETIDOS_POR_TIENDA:
+                conn.close()
+                _REPETIDOS_CONSECUTIVOS[tienda_origen] = 0
+                _rotar_tienda_repetida(tienda_origen)
+                return total_nuevos_reales
+
         conn.close()
     except Exception as e:
         print(f"[SUPABASE ERROR productos ({tienda_origen})]: {e}", flush=True)
-        return total_subidos
+        return total_nuevos_reales
 
-    return total_subidos
+    return total_nuevos_reales
 
 
 def sincronizar_todas_las_dbs() -> int:
