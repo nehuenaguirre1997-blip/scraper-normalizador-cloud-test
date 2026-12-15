@@ -216,14 +216,15 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                     for r in (resp_ex.data or [])
                 }
 
-                lote_upsert: List[Dict[str, Any]] = []
+                lote_nuevos: List[Dict[str, Any]] = []
+                lote_precios: List[Dict[str, Any]] = []
                 nuevos_en_lote = 0
                 repetidos_propios_en_lote = 0
 
                 for ean_k, item in candidatos.items():
                     if ean_k not in existentes:
                         item["auditado"] = False
-                        lote_upsert.append(item)
+                        lote_nuevos.append(item)
                         nuevos_en_lote += 1
                     else:
                         info_ex = existentes[ean_k]
@@ -232,14 +233,22 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                         precio_cambio = p_nuevo is not None and p_nuevo != p_viejo
 
                         if precio_cambio:
-                            lote_upsert.append(item)
+                            lote_precios.append(item)
 
                         if info_ex["tienda"] == tienda_norm and not precio_cambio:
                             repetidos_propios_en_lote += 1
 
-                if lote_upsert:
+                if lote_nuevos:
                     sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
-                        lote_upsert,
+                        lote_nuevos,
+                        on_conflict="ean",
+                        returning="minimal",
+                    ).execute()
+                    _STATS_SB["lotes_enviados"] += 1
+
+                if lote_precios:
+                    sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
+                        lote_precios,
                         on_conflict="ean",
                         returning="minimal",
                     ).execute()
