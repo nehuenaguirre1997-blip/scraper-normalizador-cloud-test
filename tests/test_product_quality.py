@@ -2,7 +2,11 @@ import json
 import unittest
 from unittest.mock import patch
 
-from core.validacion_producto import validar_lote_normalizado, validar_producto_catalogo
+from core.validacion_producto import (
+    auditar_lote_semantico_gemini,
+    validar_lote_normalizado,
+    validar_producto_catalogo,
+)
 from generador.validador import auditar_calidad_semantica_gemini, _validar_dict_producto
 
 
@@ -213,6 +217,69 @@ class StoreOriginContextTests(unittest.TestCase):
             "DOMINIO DE LA TIENDA: https://tienda.example.com.ar/producto",
             prompt,
         )
+
+
+class GeminiBatchQualityFunctionTests(unittest.TestCase):
+    def _lote(self):
+        return [
+            {
+                "ean": f"40063813339{i:02d}",
+                "nombre": f"Producto comercial {i}",
+                "marca": "Marca Comercial",
+                "cat1": "Almacén",
+                "cat2": "Galletitas",
+            }
+            for i in range(10)
+        ]
+
+    def test_audits_every_index_and_returns_individual_decisions(self):
+        response = {
+            "decisiones": [
+                {
+                    "indice": i,
+                    "estado": "RECHAZADO" if i == 3 else "APROBADO",
+                    "motivo": "Marca de tienda" if i == 3 else "",
+                }
+                for i in range(10)
+            ]
+        }
+        with patch(
+            "core.gemini_pool.consultar_gemini_con_pool",
+            return_value=(json.dumps(response), "gemini-test"),
+        ):
+            ok, decisiones, mensaje = auditar_lote_semantico_gemini(
+                self._lote(), dominio_origen="tienda.example.com.ar"
+            )
+        self.assertTrue(ok)
+        self.assertEqual(len(decisiones), 10)
+        self.assertEqual(decisiones[3]["estado"], "RECHAZADO")
+        self.assertIn("RECHAZADO=1", mensaje)
+
+    def test_incomplete_gemini_lot_fails_closed(self):
+        response = {
+            "decisiones": [
+                {"indice": i, "estado": "APROBADO", "motivo": ""}
+                for i in range(9)
+            ]
+        }
+        with patch(
+            "core.gemini_pool.consultar_gemini_con_pool",
+            return_value=(json.dumps(response), "gemini-test"),
+        ):
+            ok, decisiones, mensaje = auditar_lote_semantico_gemini(self._lote())
+        self.assertFalse(ok)
+        self.assertEqual(decisiones, {})
+        self.assertIn("GEMINI_QA_RESPUESTA_INCOMPLETA", mensaje)
+
+    def test_gemini_api_error_fails_closed(self):
+        with patch(
+            "core.gemini_pool.consultar_gemini_con_pool",
+            side_effect=RuntimeError("all models unavailable"),
+        ):
+            ok, decisiones, mensaje = auditar_lote_semantico_gemini(self._lote())
+        self.assertFalse(ok)
+        self.assertEqual(decisiones, {})
+        self.assertIn("GEMINI_QA_NO_DISPONIBLE", mensaje)
 
 
 if __name__ == "__main__":
