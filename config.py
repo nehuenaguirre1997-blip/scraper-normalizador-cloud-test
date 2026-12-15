@@ -38,7 +38,7 @@ SUPABASE_KEY = (
 )
 SUPABASE_TABLA_PRODUCTOS = os.getenv("SUPABASE_TABLA_PRODUCTOS", "productos").strip()
 SUPABASE_TABLA_ESTADO = os.getenv("SUPABASE_TABLA_ESTADO", "pipeline_estado").strip()
-SUPABASE_BATCH_SIZE = int(os.getenv("SUPABASE_BATCH_SIZE", "250"))
+SUPABASE_BATCH_SIZE = int(os.getenv("SUPABASE_BATCH_SIZE", "60"))
 
 # Rutas y carpetas
 OUT_DIR = "scrapers_generados"
