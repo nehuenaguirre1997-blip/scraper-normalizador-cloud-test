@@ -272,6 +272,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
             conn.commit()
 
             if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= umbral_tienda:
+                print(f"[CRITICO] Forzando rotación inmediata para {tienda_norm} tras {umbral_tienda} repetidos.", flush=True)
                 conn.close()
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                 _rotar_tienda_repetida(tienda_norm, umbral_tienda)
