@@ -143,7 +143,7 @@ def bucle_reporte_logs_cmd() -> None:
             f"(intervalo {INTERVALO_LOGS_CMD_SEG // 60} min)\n"
             + (logs if logs else "Sin nuevas líneas de CMD en este intervalo.")
         )
-        tg_enviar_mensaje(mensaje, parse_mode="HTML")
+        tg_enviar_mensaje(mensaje)
 
 
 def notificar_ui(remitente: str, texto: str) -> None:
@@ -443,6 +443,7 @@ def bucle_supervisor_worker() -> None:
 
             ctx_err = {
                 "tipo": "FALLO_PRUEBA_10_PRODUCTOS",
+                "plataforma": plataforma,
                 "dominio": dominio,
                 "archivo_scraper": ruta_sc,
                 "detalle_error": inc.get("error_detalle", ""),
