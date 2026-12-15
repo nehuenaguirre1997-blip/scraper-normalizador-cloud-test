@@ -10,11 +10,11 @@ from typing import Any, Dict
 from bs4 import XMLParsedAsHTMLWarning
 
 from config import EXIT_CODE_INCIDENTE_SCRAPER, INCIDENTE_FILE, OUT_DIR
-from core.memoria_evolutiva import cargar_progreso, guardar_progreso, respaldar_todos_los_estados_cloud
+from core.memoria_evolutiva import (cargar_progreso, guardar_progreso, respaldar_todos_los_estados_cloud, registrar_error_recurrente)
 from core.procesos import gestionar_cola_slots, quitar_www, slug_dominio
 from core.supabase_sync import respaldar_scrapers_generados_cloud
 from core.tiempo_cloud import debe_iniciar_cierre_limpio, resumen_tiempo
-from generador.radiografia import extraer_radiografia_pagina
+from generador.radiografia import extraer_radiografia_pagina, registrar_fallo_sensor
 from generador.sintetizador import cargar_memoria_patrones, generar_codigo_scraper
 from generador.triaje import (
     cargar_datos_entrada,
@@ -141,7 +141,7 @@ def main() -> None:
         if retest_parche:
             print("  -> Re-testeando scraper parcheado por Guardián...", flush=True)
             ok, msg, muestras_db, logs_run, duracion_ok = validar_scraper_en_vivo(
-                ruta_scraper, slug, url_muestra, html_muestra
+                ruta_scraper, slug, url_muestra, html_muestra, radiografia.get("ean_esperado_muestra_1")
             )
         else:
             ok, msg, muestras_db, logs_run = False, "", [], ""
@@ -161,7 +161,12 @@ def main() -> None:
                 except ValueError as e_syn:
                     msg = f"Error de sintaxis en código generado: {e_syn}. No uses ':=' ni asignaciones encadenadas."
                     logs_run = ""
-                    print(f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] {msg}", flush=True)
+                    error_key = registrar_error_recurrente(
+                    plat, dom, msg,
+                    prevencion=f"Aplicar corrección específica para {msg[:180]}; validar de nuevo con EAN de referencia.",
+                )
+                registrar_fallo_sensor(plat, error_key, msg)
+                print(f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] [{error_key}] {msg}", flush=True)
                     continue
                 except RuntimeError as e_api:
                     msg = f"Fallo temporal de API Gemini: {e_api}"
@@ -177,7 +182,7 @@ def main() -> None:
 
                 print(f"  -> Validando >= {MIN_PRODUCTOS_VALIDACION} productos + paginación...", flush=True)
                 ok, msg, muestras_db, logs_run, duracion_ok = validar_scraper_en_vivo(
-                    ruta_scraper, slug, url_muestra, html_muestra
+                    ruta_scraper, slug, url_muestra, html_muestra, radiografia.get("ean_esperado_muestra_1")
                 )
                 if ok:
                     print(f"     [VALIDADO] {msg}", flush=True)
@@ -185,6 +190,14 @@ def main() -> None:
                 print(f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] {msg}", flush=True)
 
         if not ok:
+            # La ruta de re-test del Guardián no pasa por el bucle de intentos normal.
+            if retest_parche:
+                error_key = registrar_error_recurrente(
+                    plat, dom, msg,
+                    prevencion=f"No repetir el último parche sin nueva evidencia; revisar radiografía y validar EAN {radiografia.get('ean_esperado_muestra_1')}.",
+                )
+                registrar_fallo_sensor(plat, error_key, msg)
+                print(f"  [MEMORIA] Error persistido: {error_key} para {plat}.", flush=True)
             print(f"  [ESCALANDO AL GUARDIÁN] {msg}", flush=True)
             registrar_incidente_y_salir(dom, ruta_scraper, url_muestra, msg, radiografia, logs_run)
 
