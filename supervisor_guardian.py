@@ -127,7 +127,7 @@ def obtener_ultimos_logs_cmd(n: int = 10) -> str:
     ]
     resultado = []
     for _, linea in ultimos:
-        limpio = linea[:420]
+        limpio = linea[:330]
         for patron, reemplazo in patrones:
             limpio = re.sub(patron, reemplazo, limpio)
         resultado.append(limpio)
