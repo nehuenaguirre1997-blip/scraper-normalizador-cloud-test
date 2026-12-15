@@ -15,12 +15,15 @@ jobs:
     steps:
       - name: Clonar repositorio
         uses: actions/checkout@v4
+
+      - name: Cachear progreso SQLite de scrapers
+        uses: actions/cache@v4
         with:
           path: scrapers_generados/datos_*.db
           key: scrapers-db-${{ github.run_id }}
           restore-keys: |
             scrapers-db-
-            
+
       - name: Configurar Python 3.11
         uses: actions/setup-python@v5
         with:
