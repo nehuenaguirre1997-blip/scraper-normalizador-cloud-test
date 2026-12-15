@@ -14,6 +14,7 @@ from core.supabase_sync import cargar_estado_cloud, guardar_estado_cloud
 LOCK_ESTADO = threading.RLock()
 _ULTIMA_SYNC_APRENDIZAJE = 0.0
 _INTERVALO_SYNC_SEG = 45.0
+_ULTIMO_ERROR_SYNC_LOG: Dict[str, float] = {}
 
 DEFAULT_MEMORIA: Dict[str, Any] = {
     "version": 3,
@@ -215,6 +216,52 @@ def registrar_error_recurrente(
     guardar_estado_cloud("memoria_patrones", data)
     return clave
 
+def _fusionar_sensores(local: Dict[str, Any], remoto: Dict[str, Any]) -> Dict[str, Any]:
+    combinado = copy.deepcopy(local or {})
+    combinado.setdefault("version", 3)
+    for clave, valor in (remoto or {}).items():
+        actual = combinado.get(clave)
+        if clave == "params_basura_globales" and isinstance(valor, list):
+            combinado[clave] = list(dict.fromkeys((actual or []) + valor))[-60:]
+        elif clave in ("keywords_nodos", "keywords_meta", "keywords_breadcrumbs", "presupuesto_caracteres"):
+            destino = combinado.setdefault(clave, {})
+            for k, v in (valor or {}).items():
+                if isinstance(v, (int, float)) and isinstance(destino.get(k), (int, float)):
+                    destino[k] = max(destino[k], v)
+                elif k not in destino:
+                    destino[k] = copy.deepcopy(v)
+        elif clave in ("aprendizaje_fallos", "fuentes_exitosas_por_plataforma"):
+            destino = combinado.setdefault(clave, {})
+            for plataforma, datos in (valor or {}).items():
+                fila = destino.setdefault(plataforma, {})
+                for k, v in (datos or {}).items():
+                    if isinstance(v, (int, float)) and isinstance(fila.get(k), (int, float)):
+                        fila[k] = max(fila[k], v)
+                    elif k == "ultima_vez":
+                        fila[k] = max(str(fila.get(k, "")), str(v))
+                    elif k not in fila or not fila[k]:
+                        fila[k] = copy.deepcopy(v)
+        elif isinstance(valor, dict) and isinstance(actual, dict):
+            destino = combinado.setdefault(clave, {})
+            for k, v in valor.items():
+                if isinstance(v, (int, float)) and isinstance(destino.get(k), (int, float)):
+                    destino[k] = max(destino[k], v)
+                elif k not in destino:
+                    destino[k] = copy.deepcopy(v)
+        elif clave not in combinado:
+            combinado[clave] = copy.deepcopy(valor)
+    combinado["version"] = max(int(combinado.get("version", 1)), int((remoto or {}).get("version", 1)))
+    return combinado
+
+
+def _reportar_error_sync(tipo: str, exc: Exception) -> None:
+    ahora = time.monotonic()
+    ultimo = _ULTIMO_ERROR_SYNC_LOG.get(tipo, 0.0)
+    if ahora - ultimo >= 300:
+        _ULTIMO_ERROR_SYNC_LOG[tipo] = ahora
+        print(f"[MEMORIA][SYNC][{tipo}] {type(exc).__name__}: {str(exc)[:220]}", flush=True)
+
+
 def sincronizar_aprendizaje_desde_cloud(forzar: bool = False) -> None:
     global _ULTIMA_SYNC_APRENDIZAJE
     ahora = time.monotonic()
@@ -229,19 +276,18 @@ def sincronizar_aprendizaje_desde_cloud(forzar: bool = False) -> None:
             fusion = _fusionar_memorias(local_mem, remoto_mem)
             if fusion != local_mem:
                 _escribir_json_atomico(MEMORIA_PATRONES_FILE, fusion)
-    except Exception:
-        pass
+    except Exception as exc:
+        _reportar_error_sync("memoria_patrones", exc)
 
     try:
         remoto_sens = cargar_estado_cloud("sensores_radiografia")
         if isinstance(remoto_sens, dict) and remoto_sens:
             local_sens = _leer_o_hidratar_json(SENSORES_RADIOGRAFIA_FILE, "sensores_radiografia", {})
-            if remoto_sens != local_sens:
-                combinado = copy.deepcopy(local_sens)
-                combinado.update(remoto_sens)
+            combinado = _fusionar_sensores(local_sens, remoto_sens)
+            if combinado != local_sens:
                 _escribir_json_atomico(SENSORES_RADIOGRAFIA_FILE, combinado)
-    except Exception:
-        pass
+    except Exception as exc:
+        _reportar_error_sync("sensores_radiografia", exc)
 
 
 def cargar_progreso() -> Dict[str, Any]:
