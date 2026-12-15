@@ -38,6 +38,7 @@ SUPABASE_KEY = (
 )
 SUPABASE_TABLA_PRODUCTOS = os.getenv("SUPABASE_TABLA_PRODUCTOS", "productos").strip()
 SUPABASE_TABLA_ESTADO = os.getenv("SUPABASE_TABLA_ESTADO", "pipeline_estado").strip()
+SUPABASE_TABLA_OBSERVACIONES = os.getenv("SUPABASE_TABLA_OBSERVACIONES", "observaciones_productos").strip()
 SUPABASE_BATCH_SIZE = int(os.getenv("SUPABASE_BATCH_SIZE", "60"))
 
 # Rutas y carpetas
@@ -49,6 +50,7 @@ REPORTE_FILE = "reporte_scrapers_no_vtex.json"
 MEMORIA_PATRONES_FILE = "memoria_patrones.json"
 SENSORES_RADIOGRAFIA_FILE = "sensores_radiografia.json"
 VTEX_ARCHIVE_FILE = "urls_vtex_analisis.json"
+MAPA_MERCADOS_FILE = os.getenv("MAPA_MERCADOS_FILE", "mapa_mercados_tiendas.json")
 INTERVALO_LOGS_CMD_SEG = int(os.getenv("INTERVALO_LOGS_CMD_SEG", "300"))
 ESTADO_AUDITORIA_FILE = "estado_auditoria_viva.json"
 LIVE_LOG_FILE = "guardian_live.log"
