@@ -553,5 +553,63 @@ class GeminiBatchSyncGateTests(unittest.TestCase):
             self.assertIn("GEMINI_QA_NO_DISPONIBLE", payload_json)
 
 
+class QuarantineExportTests(unittest.TestCase):
+    def test_export_includes_rejected_and_gemini_review_states(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = os.path.join(tmp, "datos_test.db")
+            conn = sqlite3.connect(db_path)
+            conn.execute("""
+                CREATE TABLE productos (
+                    ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT,
+                    cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT
+                )
+            """)
+            conn.execute("""
+                CREATE TABLE observaciones_mercado_pendientes (
+                    ean TEXT NOT NULL, mercado TEXT NOT NULL,
+                    dominio_origen TEXT NOT NULL, payload_json TEXT NOT NULL,
+                    estado TEXT NOT NULL, actualizado_en TEXT NOT NULL,
+                    PRIMARY KEY (ean, mercado, dominio_origen)
+                )
+            """)
+            estados = [
+                "PENDIENTE",
+                "REVISION",
+                "RECHAZADO_CALIDAD",
+                "RECHAZADO_CALIDAD_GEMINI",
+                "REVISION_GEMINI",
+            ]
+            for index, estado in enumerate(estados):
+                payload = {
+                    "ean": f"40063813339{index}0",
+                    "mercado": "AR",
+                    "dominio_origen": "tienda.example.com.ar",
+                    "errores_validacion": ["motivo de prueba"],
+                }
+                conn.execute(
+                    "INSERT INTO observaciones_mercado_pendientes VALUES (?, ?, ?, ?, ?, ?)",
+                    (
+                        payload["ean"],
+                        payload["mercado"],
+                        payload["dominio_origen"],
+                        json.dumps(payload),
+                        estado,
+                        f"2026-12-15T00:0{index}:00Z",
+                    ),
+                )
+            conn.commit()
+            conn.close()
+
+            destino = supabase_sync.exportar_observaciones_mercado_pendientes(tmp)
+            with open(destino, "r", encoding="utf-8") as f_jsonl:
+                filas = [json.loads(line) for line in f_jsonl if line.strip()]
+
+            self.assertEqual(len(filas), len(estados))
+            self.assertEqual(
+                {fila["estado_local"] for fila in filas},
+                set(estados),
+            )
+
+
 if __name__ == "__main__":
     unittest.main()
