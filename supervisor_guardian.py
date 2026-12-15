@@ -272,9 +272,15 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
 
 
 def _reiniciar_proceso_actual() -> None:
-    """Reinicia el supervisor en caliente sin permitir que el auditor relance procesos."""
+    """Reinicia solo el supervisor y conserva los scrapers que corren en background."""
+    if debe_iniciar_cierre_limpio():
+        ejecutar_cierre_limpio_cloud("Se omitió autoreinicio: deadline cloud alcanzado")
+        return
+
     activar_modo_cierre()
-    _detener_scrapers_con_timeout(timeout_seg=10.0)
+    registrar_log("[GUARDIÁN] Reiniciando supervisor; scrapers background permanecen activos.")
+    # Los scrapers usan start_new_session y registran sus PIDs en disco: no necesitan
+    # ser detenidos para reemplazar el proceso supervisor mediante execv.
     sincronizar_todas_las_dbs(permitir_rotacion=False)
     respaldar_scrapers_generados_cloud()
     respaldar_todos_los_estados_cloud()
@@ -337,13 +343,14 @@ def bucle_supervisor_worker() -> None:
     tracker_dominios: Dict[str, Dict[str, int]] = {}
 
     while True:
-        if EVENTO_AUTORESTART_GUARDIAN.is_set() and not puede_abrir_ui():
-            registrar_log("[GUARDIÁN] Aplicando auto-reinicio en caliente...")
-            _reiniciar_proceso_actual()
-
+        # El cierre de la ventana siempre tiene prioridad sobre la auto-evolución.
         if debe_iniciar_cierre_limpio():
             ejecutar_cierre_limpio_cloud("Ventana de tiempo GitHub Actions alcanzada (listo para próximo disparo)")
             return
+
+        if EVENTO_AUTORESTART_GUARDIAN.is_set() and not puede_abrir_ui():
+            registrar_log("[GUARDIÁN] Aplicando auto-reinicio en caliente...")
+            _reiniciar_proceso_actual()
 
         EVENTO_REINICIAR_WORKER.clear()
         proc = subprocess.Popen(
@@ -364,11 +371,8 @@ def bucle_supervisor_worker() -> None:
         hot_reload = False
 
         while True:
-            if EVENTO_AUTORESTART_GUARDIAN.is_set() and not puede_abrir_ui():
-                proc.terminate()
-                _reiniciar_proceso_actual()
-
             if debe_iniciar_cierre_limpio():
+                registrar_log("[GUARDIÁN] Deadline alcanzado: deteniendo worker y cerrando antes de autoreiniciar.")
                 proc.terminate()
                 try:
                     proc.wait(timeout=4)
@@ -376,6 +380,10 @@ def bucle_supervisor_worker() -> None:
                     proc.kill()
                 ejecutar_cierre_limpio_cloud("Límite preventivo antes de fin de ventana cloud")
                 return
+
+            if EVENTO_AUTORESTART_GUARDIAN.is_set() and not puede_abrir_ui():
+                proc.terminate()
+                _reiniciar_proceso_actual()
 
             if EVENTO_REINICIAR_WORKER.is_set():
                 hot_reload = True
@@ -412,13 +420,13 @@ def bucle_supervisor_worker() -> None:
         if rc == 0:
             registrar_log("[GUARDIÁN] Worker sin tiendas pendientes. Vigilando scrapers activos hasta finalizar...")
             while True:
+                if debe_iniciar_cierre_limpio():
+                    ejecutar_cierre_limpio_cloud("Fin de ventana de tiempo mientras corrían scrapers")
+                    return
                 if EVENTO_AUTORESTART_GUARDIAN.is_set() and not puede_abrir_ui():
                     _reiniciar_proceso_actual()
                 if EVENTO_REINICIAR_WORKER.is_set():
                     break
-                if debe_iniciar_cierre_limpio():
-                    ejecutar_cierre_limpio_cloud("Fin de ventana de tiempo mientras corrían scrapers")
-                    return
                 activos = gestionar_cola_slots()
                 if not activos:
                     ejecutar_cierre_limpio_cloud("Cola vacía y todos los scrapers completados")
