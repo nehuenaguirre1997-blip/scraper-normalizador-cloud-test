@@ -48,13 +48,17 @@ PROGRESO_FILE = "progreso_scrapers.json"
 REPORTE_FILE = "reporte_scrapers_no_vtex.json"
 MEMORIA_PATRONES_FILE = "memoria_patrones.json"
 SENSORES_RADIOGRAFIA_FILE = "sensores_radiografia.json"
+VTEX_ARCHIVE_FILE = "urls_vtex_analisis.json"
+INTERVALO_LOGS_CMD_SEG = int(os.getenv("INTERVALO_LOGS_CMD_SEG", "300"))
 ESTADO_AUDITORIA_FILE = "estado_auditoria_viva.json"
 LIVE_LOG_FILE = "guardian_live.log"
 
 EXIT_CODE_INCIDENTE_SCRAPER = 42
 
 # En GitHub Actions (2 vCPU) conviene tope 6 procesos; en local 10
-MAX_PROCESOS_SIMULTANEOS = int(os.getenv("MAX_PROCESOS_SIMULTANEOS", "6" if EN_CLOUD else "10"))
+# GitHub runner habitual: 2 vCPU. 8 procesos de scraping IO-bound es un aumento
+# moderado; mantener configurable y revisar 429/503/memoria en las próximas corridas.
+MAX_PROCESOS_SIMULTANEOS = int(os.getenv("MAX_PROCESOS_SIMULTANEOS", "8" if EN_CLOUD else "10"))
 INTERVALO_AUDITORIA_VIVA_SEG = int(os.getenv("INTERVALO_AUDITORIA_VIVA_SEG", "90"))
 CICLOS_ESTANCAMIENTO_RESCATE = 3
 CICLOS_META_EVOLUCION_SISTEMA = 6
