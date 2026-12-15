@@ -1,0 +1,138 @@
+import json
+import os
+import tempfile
+import unittest
+import sqlite3
+from unittest.mock import patch
+
+from core.memoria_evolutiva import _fusionar_memorias, clasificar_error_scraping
+from generador.triaje import normalizar_tiendas_entrada
+from generador.validador import auditar_db_prueba, validar_ean_gs1, verificar_soporte_paginacion
+
+
+class EvolutionLearningTests(unittest.TestCase):
+    def test_merge_keeps_existing_platform_patterns(self):
+        local = {
+            "version": 2,
+            "total_exitos": 4,
+            "plataformas": {
+                "Shopify": {
+                    "exitos": 2,
+                    "patrones": [
+                        {"dominio_origen": "a.example", "fecha": "2026-01-01", "estrategia": "A", "score": 90}
+                    ],
+                }
+            },
+            "anti_patrones": {},
+            "patrones_globales": [],
+            "reglas_evolutivas_globales": [],
+        }
+        remote = {
+            "plataformas": {
+                "Shopify": {
+                    "exitos": 5,
+                    "patrones": [
+                        {"dominio_origen": "b.example", "fecha": "2026-01-02", "estrategia": "B", "score": 95}
+                    ],
+                }
+            }
+        }
+        merged = _fusionar_memorias(local, remote)
+        self.assertEqual(merged["plataformas"]["Shopify"]["exitos"], 5)
+        domains = {p["dominio_origen"] for p in merged["plataformas"]["Shopify"]["patrones"]}
+        self.assertEqual(domains, {"a.example", "b.example"})
+        self.assertEqual(merged["version"], 3)
+
+    def test_repeated_failure_taxonomy(self):
+        self.assertEqual(
+            clasificar_error_scraping("No separa cola entre fichas (appendleft) y paginación (append)"),
+            "PRIORITY_QUEUE",
+        )
+        self.assertEqual(clasificar_error_scraping("Categoría basura en url_muestra_1"), "BAD_CATEGORY")
+        self.assertEqual(clasificar_error_scraping("Falta soporte de paginación"), "PAGINATION")
+
+    def test_vtex_is_archived_but_not_returned_to_scraping(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            archive = os.path.join(tmp, "urls_vtex_analisis.json")
+            data = {
+                "tiendas_agrupadas": [
+                    {
+                        "dominio": "tienda-vtex.example",
+                        "plataforma": "VTEX",
+                        "urls_muestra": [{"url": "https://tienda-vtex.example/producto/a", "ean": "4006381333931"}],
+                    },
+                    {
+                        "dominio": "tienda-shopify.example",
+                        "plataforma": "Shopify",
+                        "urls_muestra": [{"url": "https://tienda-shopify.example/p/a", "ean": "4006381333931"}],
+                    },
+                ],
+                "urls": [
+                    {"url": "https://otra-vtex.example/p/b", "ean": "4006381333931", "plataforma": "VTEX"}
+                ],
+            }
+            with patch("generador.triaje.VTEX_ARCHIVE_FILE", archive):
+                activas = normalizar_tiendas_entrada(data)
+            self.assertEqual([t["dominio"] for t in activas], ["tienda-shopify.example"])
+            with open(archive, "r", encoding="utf-8") as f:
+                guardado = json.load(f)
+            self.assertFalse(guardado["usable_en_scraping"])
+            self.assertEqual(guardado["total_tiendas"], 1)
+            self.assertEqual(guardado["total_registros"], 1)
+            self.assertIn(
+                "https://tienda-vtex.example/producto/a",
+                guardado["tiendas_agrupadas"][0]["urls_muestra"][0]["url"],
+            )
+
+    def test_validator_uses_ast_and_requires_executable_queue_calls(self):
+        good = """
+from collections import deque
+def extraer_producto(url, html):
+    return None
+def recorrer():
+    cola = deque()
+    cola.appendleft('/producto/1')
+    cola.append('/categoria?page=2')
+"""
+        bad = """
+def extraer_producto(url, html):
+    return None
+# deque.appendleft and append are mentioned only in this comment.
+def recorrer():
+    cola = []
+    cola.append('/categoria?page=2')
+"""
+        with tempfile.TemporaryDirectory() as tmp:
+            good_path = os.path.join(tmp, "good.py")
+            bad_path = os.path.join(tmp, "bad.py")
+            with open(good_path, "w", encoding="utf-8") as f:
+                f.write(good)
+            with open(bad_path, "w", encoding="utf-8") as f:
+                f.write(bad)
+            self.assertTrue(verificar_soporte_paginacion(good_path)[0])
+            ok, message = verificar_soporte_paginacion(bad_path)
+            self.assertFalse(ok)
+            self.assertIn("NO_PRIORITY_QUEUE", message)
+
+    def test_gs1_validation(self):
+        self.assertEqual(validar_ean_gs1("4006381333931"), "4006381333931")
+        self.assertIsNone(validar_ean_gs1("4006381333932"))
+
+    def test_validator_never_falls_back_to_another_database(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            other_db = os.path.join(tmp, "other.db")
+            missing_db = os.path.join(tmp, "expected.db")
+            conn = sqlite3.connect(other_db)
+            conn.execute(
+                "CREATE TABLE productos (ean TEXT, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT)"
+            )
+            conn.commit()
+            conn.close()
+            count, rows, diag = auditar_db_prueba(missing_db, 0)
+            self.assertEqual(count, 0)
+            self.assertEqual(rows, [])
+            self.assertIn("No se creó el SQLite de prueba", diag)
+
+
+if __name__ == "__main__":
+    unittest.main()
