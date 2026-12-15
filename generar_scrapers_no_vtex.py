@@ -162,11 +162,11 @@ def main() -> None:
                     msg = f"Error de sintaxis en código generado: {e_syn}. No uses ':=' ni asignaciones encadenadas."
                     logs_run = ""
                     error_key = registrar_error_recurrente(
-                    plat, dom, msg,
-                    prevencion=f"Aplicar corrección específica para {msg[:180]}; validar de nuevo con EAN de referencia.",
-                )
-                registrar_fallo_sensor(plat, error_key, msg)
-                print(f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] [{error_key}] {msg}", flush=True)
+                        plat, dom, msg,
+                        prevencion="Corregir sintaxis Python y volver a compilar antes de ejecutar.",
+                    )
+                    registrar_fallo_sensor(plat, error_key, msg)
+                    print(f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] [{error_key}] {msg}", flush=True)
                     continue
                 except RuntimeError as e_api:
                     msg = f"Fallo temporal de API Gemini: {e_api}"
@@ -187,7 +187,12 @@ def main() -> None:
                 if ok:
                     print(f"     [VALIDADO] {msg}", flush=True)
                     break
-                print(f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] {msg}", flush=True)
+                error_key = registrar_error_recurrente(
+                    plat, dom, msg,
+                    prevencion=f"Aplicar corrección guiada por radiografía y memoria; volver a validar EAN {radiografia.get('ean_esperado_muestra_1')}.",
+                )
+                registrar_fallo_sensor(plat, error_key, msg)
+                print(f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] [{error_key}] {msg}", flush=True)
 
         if not ok:
             # La ruta de re-test del Guardián no pasa por el bucle de intentos normal.
