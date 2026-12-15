@@ -10,6 +10,7 @@ from typing import Any, Dict, List, Optional
 from supabase import Client, create_client
 
 from core.mercados import cargar_mapa_mercados, clasificar_url_o_tienda, normalizar_dominio
+from core.validacion_producto import CATEGORIAS_INVALIDAS, validar_producto_catalogo
 
 from config import (
     OUT_DIR,
@@ -29,12 +30,7 @@ def _quitar_www(dominio: str) -> str:
 
 quitar_www = _quitar_www
 
-CATEGORIAS_INVALIDAS_SYNC = {
-    "", "inicio", "home", "tienda", "shop", "store", "productos", "producto",
-    "catalogo", "catálogo", "categorias", "categorías", "menu", "menú",
-    "ver todo", "todos", "all", "general", "generica", "genérica",
-    "sin categoria", "sin categoría", "n/a", "otros", "varios", "default", "principal",
-}
+CATEGORIAS_INVALIDAS_SYNC = CATEGORIAS_INVALIDAS
 
 MAX_REPETIDOS_PROPIOS = 300
 
@@ -271,6 +267,7 @@ def sincronizar_db_sqlite_a_supabase(
         return 0
 
     total_nuevos_reales = 0
+    total_rechazados_calidad = 0
     tienda_norm = _quitar_www(tienda_origen)[:80]
     dominio_tienda = _resolver_dominio_tienda(dominio_origen or tienda_origen, mapa_slugs)
     umbral_tienda = _obtener_umbral_repetidos_tienda(sb, tienda_norm) if tienda_norm else MAX_REPETIDOS_PROPIOS
@@ -286,7 +283,7 @@ def sincronizar_db_sqlite_a_supabase(
         while True:
             filas = cur.execute(
                 """
-                SELECT ean, nombre, marca, cat1, cat2, precio, url, scraped_at
+                SELECT rowid, ean, nombre, marca, cat1, cat2, precio, url, scraped_at
                 FROM productos
                 WHERE COALESCE(sincronizado_supabase, 0) = 0
                 LIMIT ?
@@ -297,13 +294,12 @@ def sincronizar_db_sqlite_a_supabase(
                 break
 
             candidatos_ar: Dict[str, Dict[str, Any]] = {}
-            eans_procesados: List[str] = []
+            rowids_procesados: List[int] = []
+            rechazados_lote = 0
 
-            for ean, nombre, marca, cat1, cat2, precio, url, scraped_at in filas:
+            for rowid, ean, nombre, marca, cat1, cat2, precio, url, scraped_at in filas:
+                rowids_procesados.append(int(rowid))
                 ean_raw = str(ean or "").strip()
-                if not ean_raw:
-                    continue
-                eans_procesados.append(ean_raw)
 
                 clasificacion = clasificar_url_o_tienda(
                     url,
@@ -325,13 +321,23 @@ def sincronizar_db_sqlite_a_supabase(
                 cat2_raw = str(cat2 or "").strip()
                 cat1_ok = "" if cat1_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else cat1_raw
                 cat2_ok = "" if cat2_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else cat2_raw
-                if cat1_ok and not cat2_ok:
-                    cat2_ok = cat1_ok
-                if not (ean_ok and nombre_ok and marca_ok and cat1_ok and cat2_ok):
-                    continue
+
+                registro_calidad = {
+                    "ean": ean_raw,
+                    "nombre": nombre_ok,
+                    "marca": marca_ok,
+                    "cat1": cat1_ok,
+                    "cat2": cat2_ok,
+                    "url": str(url or ""),
+                }
+                calidad_ok, motivos_calidad = validar_producto_catalogo(
+                    registro_calidad,
+                    tienda_origen=tienda_norm,
+                    dominio_origen=dominio_tienda or dominio_observado,
+                )
 
                 observacion = {
-                    "ean": ean_ok,
+                    "ean": ean_ok or ean_raw or f"SIN_EAN_ROWID_{rowid}",
                     "mercado": mercado,
                     "dominio_origen": dominio_observado,
                     "tienda": tienda_norm,
@@ -346,6 +352,13 @@ def sincronizar_db_sqlite_a_supabase(
                     "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
                 }
 
+                if not calidad_ok:
+                    observacion["errores_validacion"] = motivos_calidad
+                    _guardar_observacion_local(conn, observacion, estado="RECHAZADO_CALIDAD")
+                    rechazados_lote += 1
+                    continue
+
+                observacion["ean"] = ean_ok
                 if mercado == "UNKNOWN":
                     _guardar_observacion_local(conn, observacion, estado="REVISION")
                     continue
@@ -450,13 +463,20 @@ def sincronizar_db_sqlite_a_supabase(
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] += repetidos_propios_en_lote
                     _STATS_SB["filas_repetidas"] += repetidos_propios_en_lote
 
-            if eans_procesados:
-                marcadores = ",".join("?" for _ in eans_procesados)
+            if rowids_procesados:
+                marcadores = ",".join("?" for _ in rowids_procesados)
                 cur.execute(
-                    f"UPDATE productos SET sincronizado_supabase = 1 WHERE ean IN ({marcadores})",
-                    eans_procesados,
+                    f"UPDATE productos SET sincronizado_supabase = 1 WHERE rowid IN ({marcadores})",
+                    rowids_procesados,
                 )
                 conn.commit()
+            if rechazados_lote:
+                total_rechazados_calidad += rechazados_lote
+                print(
+                    f"[CALIDAD CUARENTENA] {tienda_norm or dominio_tienda}: "
+                    f"{rechazados_lote} filas rechazadas; conservadas en SQLite como RECHAZADO_CALIDAD.",
+                    flush=True,
+                )
 
             if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= umbral_tienda:
                 conn.close()
@@ -482,6 +502,8 @@ def sincronizar_db_sqlite_a_supabase(
                 pass
         return total_nuevos_reales
 
+    if total_rechazados_calidad:
+        print(f"[CALIDAD RESUMEN] {tienda_norm or dominio_tienda}: {total_rechazados_calidad} filas en cuarentena; no se enviaron a productos.", flush=True)
     return total_nuevos_reales
 
 
