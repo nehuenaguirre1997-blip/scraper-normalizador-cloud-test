@@ -276,6 +276,8 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                 _rotar_tienda_repetida(tienda_norm, umbral_tienda)
                 return total_nuevos_reales
+            elif tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] > (umbral_tienda * 0.8):
+                print(f"[AVISO] {tienda_norm} cerca del umbral de rotación: {_REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm]}/{umbral_tienda}", flush=True)
 
         conn.close()
     except Exception as e:
