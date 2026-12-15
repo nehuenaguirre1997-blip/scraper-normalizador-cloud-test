@@ -30,6 +30,8 @@ from core.memoria_evolutiva import (
     respaldar_todos_los_estados_cloud,
 )
 from core.procesos import (
+    activar_modo_cierre,
+    cierre_en_curso,
     detener_todos_los_scrapers,
     gestionar_cola_slots,
     obtener_scrapers_activos,
@@ -132,16 +134,25 @@ def _detener_scrapers_con_timeout(timeout_seg: float = 10.0) -> int:
 
 def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     registrar_log(f"\n[CIERRE LIMPIO] {motivo} | {resumen_tiempo()}")
+    # Primero se bloquean nuevos lanzamientos en todos los hilos (worker/auditor/sync).
+    activar_modo_cierre()
 
-    # Fusible duro: garantiza salida del proceso en <= 45s pase lo que pase con red o subprocesos
-    fusible_salida = threading.Timer(45.0, lambda: os._exit(0))
+    # Fusible final: si una API externa o SQLite queda bloqueada, el job sale igualmente.
+    fusible_salida = threading.Timer(90.0, lambda: os._exit(0))
     fusible_salida.daemon = True
     fusible_salida.start()
 
     try:
+        registrar_log("[CIERRE LIMPIO][1/5] Reencolando procesos activos...")
         reencolados = _reencolar_activos_antes_de_cerrar()
+
+        registrar_log("[CIERRE LIMPIO][2/5] Deteniendo scrapers; no se permiten nuevos lanzamientos...")
         detenidos = _detener_scrapers_con_timeout(timeout_seg=10.0)
-        subidas = sincronizar_todas_las_dbs()
+
+        registrar_log("[CIERRE LIMPIO][3/5] Sincronizando SQLite a Supabase sin rotaciones...")
+        subidas = sincronizar_todas_las_dbs(permitir_rotacion=False)
+
+        registrar_log("[CIERRE LIMPIO][4/5] Respaldando scrapers y estado...")
         scrapers_respaldados = respaldar_scrapers_generados_cloud()
         respaldar_todos_los_estados_cloud()
 
@@ -165,6 +176,7 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             f"🧠 <b>Gemini ({keys_n} keys):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
             f"In: {st_tok['tokens_in']} / Out: {st_tok['tokens_out']} tokens"
         )
+        registrar_log("[CIERRE LIMPIO][5/5] Enviando resumen y cerrando supervisor.")
         registrar_log(resumen)
         tg_enviar_mensaje(resumen, parse_mode="HTML")
     finally:
@@ -175,9 +187,10 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
 
 
 def _reiniciar_proceso_actual() -> None:
-    """Reinicia el supervisor en caliente tanto en Linux (Cloud) como en Windows."""
+    """Reinicia el supervisor en caliente sin permitir que el auditor relance procesos."""
+    activar_modo_cierre()
     _detener_scrapers_con_timeout(timeout_seg=10.0)
-    sincronizar_todas_las_dbs()
+    sincronizar_todas_las_dbs(permitir_rotacion=False)
     respaldar_scrapers_generados_cloud()
     respaldar_todos_los_estados_cloud()
     os.execv(sys.executable, [sys.executable] + sys.argv)
@@ -249,7 +262,7 @@ def bucle_supervisor_worker() -> None:
         proc = subprocess.Popen(
             [sys.executable, "-u", worker, "--auto"],
             stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
             text=True,
             encoding="utf-8",
             errors="replace",
@@ -305,7 +318,8 @@ def bucle_supervisor_worker() -> None:
             time.sleep(1.5)
             continue
 
-        stderr_txt = proc.stderr.read() if proc.stderr else ""
+        # stderr se combina con stdout para evitar que un pipe sin lector bloquee al worker.
+        stderr_txt = obtener_ultimos_logs(60)
         rc = proc.wait()
 
         if rc == 0:
@@ -373,6 +387,7 @@ def bucle_supervisor_worker() -> None:
             ctx_err = {
                 "tipo": "EXCEPCION_PYTHON",
                 "returncode": rc,
+                "salida_reciente": stderr_txt[-3500:],
                 "traceback": stderr_txt[-1600:],
             }
             resumen_err = f"Excepción Python (exit {rc})"
