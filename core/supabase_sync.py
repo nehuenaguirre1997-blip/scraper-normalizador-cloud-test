@@ -117,7 +117,12 @@ def _rotar_tienda_repetida(slug_tienda: str, umbral_usado: int) -> None:
             construir_mapa_slug_a_dominio,
             detener_scraper_dominio,
             gestionar_cola_slots,
+            cierre_en_curso,
         )
+
+        if cierre_en_curso():
+            print(f"[COLA ROTACIÓN OMITIDA] Cierre de corrida activo; no se relanza {slug_tienda}.", flush=True)
+            return
 
         mapa = construir_mapa_slug_a_dominio()
         dominio = mapa.get(slug_tienda, slug_tienda.replace("_", "."))
@@ -137,12 +142,17 @@ def _rotar_tienda_repetida(slug_tienda: str, umbral_usado: int) -> None:
             f"Marcado como completado y liberando slot...",
             flush=True,
         )
-        gestionar_cola_slots()
+        if not cierre_en_curso():
+            gestionar_cola_slots()
     except Exception as e:
         print(f"[COLA ROTACIÓN AVISO] No se pudo rotar {slug_tienda}: {e}", flush=True)
 
 
-def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> int:
+def sincronizar_db_sqlite_a_supabase(
+    db_path: str,
+    tienda_origen: str = "",
+    permitir_rotacion: bool = True,
+) -> int:
     sb = obtener_cliente_supabase()
     if sb is None or not os.path.exists(db_path):
         return 0
@@ -274,7 +284,13 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
             if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= umbral_tienda:
                 conn.close()
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
-                _rotar_tienda_repetida(tienda_norm, umbral_tienda)
+                if permitir_rotacion:
+                    _rotar_tienda_repetida(tienda_norm, umbral_tienda)
+                else:
+                    print(
+                        f"[COLA ROTACIÓN OMITIDA] Sin relanzamientos durante sincronización de cierre: {tienda_norm}.",
+                        flush=True,
+                    )
                 return total_nuevos_reales
 
         conn.close()
@@ -285,13 +301,17 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
     return total_nuevos_reales
 
 
-def sincronizar_todas_las_dbs() -> int:
+def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
     if not os.path.isdir(OUT_DIR):
         return 0
     total = 0
     for db_path in sorted(glob.glob(os.path.join(OUT_DIR, "datos_*.db"))):
         tienda = os.path.basename(db_path).replace("datos_", "").replace(".db", "")
-        total += sincronizar_db_sqlite_a_supabase(db_path, tienda_origen=tienda)
+        total += sincronizar_db_sqlite_a_supabase(
+            db_path,
+            tienda_origen=tienda,
+            permitir_rotacion=permitir_rotacion,
+        )
     return total
 
 
