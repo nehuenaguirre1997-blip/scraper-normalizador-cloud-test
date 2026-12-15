@@ -611,7 +611,13 @@ def exportar_observaciones_mercado_pendientes(directorio: str = OUT_DIR) -> str:
                     """
                     SELECT payload_json, estado
                     FROM observaciones_mercado_pendientes
-                    WHERE estado IN ('PENDIENTE', 'REVISION')
+                    WHERE estado IN (
+                        'PENDIENTE',
+                        'REVISION',
+                        'RECHAZADO_CALIDAD',
+                        'RECHAZADO_CALIDAD_GEMINI',
+                        'REVISION_GEMINI'
+                    )
                     """
                 ).fetchall()
                 for payload_json, estado in filas:
