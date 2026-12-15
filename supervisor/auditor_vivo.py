@@ -19,7 +19,7 @@ from config import (
     UMBRAL_INACTIVIDAD_CERO_GUARDADAS_SEG,
     UMBRAL_VISITADAS_CERO_GUARDADAS,
 )
-from core.procesos import gestionar_cola_slots, quitar_www, slug_dominio
+from core.procesos import cierre_en_curso, gestionar_cola_slots, quitar_www, slug_dominio
 from core.supabase_sync import sincronizar_todas_las_dbs
 from core.telegram_notifier import tg_enviar_mensaje
 from core.tiempo_cloud import debe_iniciar_cierre_limpio
@@ -162,6 +162,9 @@ def _rescatar_scraper(
     log_fn: Callable[[str], None],
     ui_fn: Callable[[str, str], None],
 ) -> None:
+    if cierre_en_curso():
+        log_fn(f"[AUDITOR] Rescate omitido por cierre de corrida: {dominio}")
+        return
     slug = slug_dominio(dominio)
     ruta_sc = os.path.join(OUT_DIR, f"scraper_{slug}.py")
     if not os.path.exists(ruta_sc):
@@ -211,19 +214,23 @@ def ejecutar_bucle_auditor(
             pass
 
     ciclo = 0
-    while not debe_iniciar_cierre_limpio():
+    while not cierre_en_curso() and not debe_iniciar_cierre_limpio():
         try:
+            if cierre_en_curso():
+                break
             ciclo += 1
             activos = gestionar_cola_slots()
             diagnostico = diagnosticar_terminales(activos, estado_previo)
 
-            # Sincroniza TODAS las bases datos_*.db del disco hacia Supabase (sin depender de memoria de subprocesos)
-            subidas_ciclo = sincronizar_todas_las_dbs()
+            # No permitir que una sincronización concurrente libere slots durante el cierre.
+            if cierre_en_curso():
+                break
+            subidas_ciclo = sincronizar_todas_las_dbs(permitir_rotacion=not cierre_en_curso())
             if subidas_ciclo > 0:
                 log_fn(f"[SUPABASE DELTA] +{subidas_ciclo} productos nuevos sincronizados.")
 
             # Diagnóstico autónomo sobre el log en vivo (misma lógica que este chat, sin frenar scrapers)
-            if ciclo % CICLOS_META_EVOLUCION_SISTEMA == 0:
+            if not cierre_en_curso() and ciclo % CICLOS_META_EVOLUCION_SISTEMA == 0:
                 log_vivo = _leer_cola_archivo(LIVE_LOG_FILE, max_chars=4500)
                 señales_fallo = (
                     log_vivo.count("[ESCALANDO AL GUARDIÁN]")
@@ -260,6 +267,8 @@ def ejecutar_bucle_auditor(
                         log_fn(f"[AUDITOR META] {str(e_meta)[:140]}")
 
             for item in diagnostico:
+                if cierre_en_curso():
+                    break
                 dom = item["dominio"]
                 pid = int(item["pid"])
                 total = int(item["guardadas"])
