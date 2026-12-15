@@ -140,6 +140,10 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     )
     registrar_log(resumen)
     tg_enviar_mensaje(resumen, parse_mode="HTML")
+    sys.stdout.flush()
+    sys.stderr.flush()
+    time.sleep(0.3)
+    os._exit(0)
 
 
 def _reiniciar_proceso_actual() -> None:
@@ -186,12 +190,10 @@ def bucle_supervisor_worker() -> None:
     registrar_log(f"Concurrencia máx: {MAX_PROCESOS_SIMULTANEOS} | Modo Cloud: {EN_CLOUD}")
     registrar_log("=" * 78)
 
-    # 1. Hidratar scrapers previos desde Supabase para no gastar tokens regenerándolos
     restaurados = restaurar_scrapers_generados_cloud()
     if restaurados > 0:
         registrar_log(f"[SUPABASE] Restaurados {restaurados} scrapers previos desde la nube (0 tokens gastados).")
 
-    # 2. Despachar inmediatamente los scrapers que quedaron pendientes en cola_ejecucion
     activos_init = gestionar_cola_slots()
     if activos_init:
         registrar_log(f"[COLA] Reactivados {len(activos_init)} scrapers pendientes: {list(activos_init.keys())}")
