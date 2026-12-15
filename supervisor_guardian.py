@@ -102,18 +102,35 @@ def obtener_ultimos_logs_cmd(n: int = 10) -> str:
     with LOCK_LOG:
         entradas.extend(list(BUFFER_CMD_LOG)[-80:])
 
-    # Los scrapers se ejecutan como procesos independientes y escriben su propio
-    # log_*.txt. Capturamos el tail de cada proceso vivo y lo unimos al stdout worker.
+    # Los scrapers escriben logs independientes. Incluir los más recientes aunque
+    # el proceso ya haya terminado, y siempre incluir los que siguen activos.
     try:
-        for dominio in obtener_scrapers_activos().keys():
-            ruta = os.path.join(OUT_DIR, f"log_{dominio.replace('.', '_')}.txt")
-            if not os.path.exists(ruta):
-                # El slug real reemplaza cualquier separador no alfanumérico.
-                from core.procesos import slug_dominio
-                ruta = os.path.join(OUT_DIR, f"log_{slug_dominio(dominio)}.txt")
-            mtime = os.path.getmtime(ruta) if os.path.exists(ruta) else time.time()
-            for linea in _tail_archivo(ruta, 4):
-                entradas.append((mtime, f"[CMD {dominio}] {linea}"))
+        from core.procesos import slug_dominio
+        activos = obtener_scrapers_activos()
+        slugs_activos = {slug_dominio(d) for d in activos}
+        archivos = []
+        if os.path.isdir(OUT_DIR):
+            for nombre in os.listdir(OUT_DIR):
+                if nombre.startswith("log_") and nombre.endswith(".txt"):
+                    ruta = os.path.join(OUT_DIR, nombre)
+                    try:
+                        mtime = os.path.getmtime(ruta)
+                    except OSError:
+                        continue
+                    slug = nombre[4:-4]
+                    archivos.append((mtime, ruta, slug, slug in slugs_activos))
+
+        recientes = sorted(archivos, key=lambda x: x[0], reverse=True)[:12]
+        seleccion = {ruta for _, ruta, _, _ in recientes}
+        for fila in archivos:
+            if fila[3]:
+                seleccion.add(fila[1])
+        for mtime, ruta, slug, activo in archivos:
+            if ruta not in seleccion:
+                continue
+            estado = "activo" if activo else "finalizado"
+            for linea in _tail_archivo(ruta, 3 if activo else 2):
+                entradas.append((mtime, f"[CMD {slug} / {estado}] {linea}"))
     except Exception as exc:
         entradas.append((time.time(), f"[CMD-LOG] No se pudo leer tail de scrapers: {exc}"))
 
