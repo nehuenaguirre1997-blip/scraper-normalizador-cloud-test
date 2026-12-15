@@ -5,6 +5,7 @@ import json
 import os
 import re
 import threading
+import time
 from datetime import datetime, timezone
 from typing import Any, Dict, Optional
 from urllib.parse import urlsplit
@@ -12,6 +13,9 @@ from urllib.parse import urlsplit
 MAPA_MERCADOS_FILE = os.getenv("MAPA_MERCADOS_FILE", "mapa_mercados_tiendas.json")
 _LOCK = threading.RLock()
 _MAPA_CACHE: Optional[Dict[str, Any]] = None
+_MAPA_CACHE_MTIME: Optional[float] = None
+_MAPA_CACHE_CARGADO_EN = 0.0
+_MAPA_CACHE_TTL_SEG = 30.0
 
 # Los TLD de país se usan como evidencia fuerte del mercado del sitio,
 # nunca del origen geográfico del producto ni del prefijo del EAN.
@@ -261,10 +265,23 @@ def _fusionar_mapas(local: Dict[str, Any], remoto: Dict[str, Any]) -> Dict[str, 
 
 
 def cargar_mapa_mercados(forzar: bool = False, remoto: bool = True) -> Dict[str, Any]:
-    global _MAPA_CACHE
+    global _MAPA_CACHE, _MAPA_CACHE_MTIME, _MAPA_CACHE_CARGADO_EN
     with _LOCK:
-        if _MAPA_CACHE is not None and not forzar:
+        try:
+            mtime_local = os.path.getmtime(MAPA_MERCADOS_FILE)
+        except OSError:
+            mtime_local = None
+        ahora = time.monotonic()
+        archivo_cambio = mtime_local != _MAPA_CACHE_MTIME
+        cache_vigente = (
+            _MAPA_CACHE is not None
+            and not forzar
+            and not archivo_cambio
+            and (ahora - _MAPA_CACHE_CARGADO_EN) < _MAPA_CACHE_TTL_SEG
+        )
+        if cache_vigente:
             return copy.deepcopy(_MAPA_CACHE)
+
         local: Dict[str, Any] = {"schema_version": 1, "dominios": {}}
         if os.path.exists(MAPA_MERCADOS_FILE):
             try:
@@ -285,6 +302,8 @@ def cargar_mapa_mercados(forzar: bool = False, remoto: bool = True) -> Dict[str,
             except Exception:
                 remoto_data = {}
         _MAPA_CACHE = _fusionar_mapas(local, remoto_data)
+        _MAPA_CACHE_MTIME = mtime_local
+        _MAPA_CACHE_CARGADO_EN = ahora
         return copy.deepcopy(_MAPA_CACHE)
 
 
@@ -304,6 +323,11 @@ def guardar_mapa_mercados(
             os.fsync(f.fileno())
         os.replace(temporal, MAPA_MERCADOS_FILE)
         _MAPA_CACHE = copy.deepcopy(limpio)
+        try:
+            _MAPA_CACHE_MTIME = os.path.getmtime(MAPA_MERCADOS_FILE)
+        except OSError:
+            _MAPA_CACHE_MTIME = None
+        _MAPA_CACHE_CARGADO_EN = time.monotonic()
     if sincronizar_cloud and os.getenv("SUPABASE_URL") and (
         os.getenv("SUPABASE_KEY") or os.getenv("SUPABASE_SERVICE_ROLE_KEY")
     ):
