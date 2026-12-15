@@ -1,11 +1,12 @@
 from __future__ import annotations
 
+import copy
 import json
 import os
 from typing import Any, Dict, List, Tuple
 from urllib.parse import urlparse
 
-from config import REPORTE_FILE
+from config import REPORTE_FILE, VTEX_ARCHIVE_FILE
 from core.memoria_evolutiva import cargar_progreso, guardar_progreso
 from core.procesos import quitar_www
 from core.supabase_sync import cargar_estado_cloud
@@ -47,11 +48,34 @@ def cargar_datos_entrada() -> Dict[str, Any]:
     raise FileNotFoundError("No se encontró 'urls_con_ean_verificado.json' ni local ni en Supabase.")
 
 
+def _guardar_json_atomico(ruta: str, payload: Dict[str, Any]) -> None:
+    carpeta = os.path.dirname(os.path.abspath(ruta))
+    os.makedirs(carpeta, exist_ok=True)
+    temporal = ruta + ".tmp"
+    with open(temporal, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(temporal, ruta)
+
+
 def normalizar_tiendas_entrada(data: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """
+    Separa VTEX del flujo ejecutable y conserva el material original para análisis.
+    El archivo de archivo VTEX nunca se consulta como entrada del scraper.
+    """
     agrupadas: Dict[str, Dict[str, Any]] = {}
+    vtex_tiendas: List[Dict[str, Any]] = []
+    vtex_registros: List[Dict[str, Any]] = []
+
+    def es_vtex(item: Dict[str, Any]) -> bool:
+        return str(item.get("plataforma", "")).strip().upper() == "VTEX"
 
     for t in data.get("tiendas_agrupadas", []):
-        if str(t.get("plataforma", "")).strip().upper() == "VTEX":
+        if not isinstance(t, dict):
+            continue
+        if es_vtex(t):
+            vtex_tiendas.append(copy.deepcopy(t))
             continue
         dom = quitar_www(str(t.get("dominio") or ""))
         if not dom:
@@ -62,41 +86,60 @@ def normalizar_tiendas_entrada(data: Dict[str, Any]) -> List[Dict[str, Any]]:
         )
         existentes = {m.get("url") for m in bucket["urls_muestra"]}
         for m in t.get("urls_muestra", []):
-            if m.get("url") and m["url"] not in existentes:
-                bucket["urls_muestra"].append(m)
+            if isinstance(m, dict) and m.get("url") and m["url"] not in existentes:
+                bucket["urls_muestra"].append(copy.deepcopy(m))
                 existentes.add(m["url"])
 
     for key_lista in ("urls", "resultados", "items"):
-        if isinstance(data.get(key_lista), list):
-            for item in data[key_lista]:
-                if not isinstance(item, dict):
-                    continue
-                if str(item.get("plataforma", "")).strip().upper() == "VTEX":
-                    continue
-                u = str(item.get("url") or "").strip()
-                ean = str(item.get("ean") or "").strip()
-                if not u or not ean:
-                    continue
-                dom = quitar_www(urlparse(u).netloc)
-                if not dom:
-                    continue
-                bucket = agrupadas.setdefault(
-                    dom,
-                    {"dominio": dom, "plataforma": item.get("plataforma", "Desconocida"), "urls_muestra": []},
-                )
-                if u not in {m.get("url") for m in bucket["urls_muestra"]}:
-                    bucket["urls_muestra"].append(
-                        {
-                            "url": u,
-                            "ean": ean,
-                            "producto": item.get("producto", item.get("nombre", "")),
-                            "rubro": item.get("rubro", ""),
-                            "ubicacion_ean": item.get("ubicacion_ean", []),
-                        }
-                    )
+        if not isinstance(data.get(key_lista), list):
+            continue
+        for item in data[key_lista]:
+            if not isinstance(item, dict):
+                continue
+            if es_vtex(item):
+                vtex_registros.append({"origen": key_lista, "registro": copy.deepcopy(item)})
+                continue
+            u = str(item.get("url") or "").strip()
+            ean = str(item.get("ean") or "").strip()
+            if not u or not ean:
+                continue
+            dom = quitar_www(urlparse(u).netloc)
+            if not dom:
+                continue
+            bucket = agrupadas.setdefault(
+                dom,
+                {"dominio": dom, "plataforma": item.get("plataforma", "Desconocida"), "urls_muestra": []},
+            )
+            if u not in {m.get("url") for m in bucket["urls_muestra"]}:
+                bucket["urls_muestra"].append({
+                    "url": u,
+                    "ean": ean,
+                    "producto": item.get("producto", item.get("nombre", "")),
+                    "rubro": item.get("rubro", ""),
+                    "ubicacion_ean": item.get("ubicacion_ean", []),
+                })
+
+    # Se sobrescribe de forma atómica en cada triaje para que el archivo no acumule
+    # datos obsoletos. No se importa ni se utiliza después como input operativo.
+    archivo_vtex = {
+        "schema_version": 1,
+        "uso": "solo_analisis_usuario",
+        "usable_en_scraping": False,
+        "advertencia": "Archivo de consulta. No cargar como entrada del pipeline NO-VTEX.",
+        "tiendas_agrupadas": vtex_tiendas,
+        "registros": vtex_registros,
+        "total_tiendas": len(vtex_tiendas),
+        "total_registros": len(vtex_registros),
+    }
+    _guardar_json_atomico(VTEX_ARCHIVE_FILE, archivo_vtex)
+    if vtex_tiendas or vtex_registros:
+        print(
+            f"[VTEX ARCHIVO] Conservadas {len(vtex_tiendas)} tiendas y "
+            f"{len(vtex_registros)} registros en {VTEX_ARCHIVE_FILE}; excluidos del scraping.",
+            flush=True,
+        )
 
     return list(agrupadas.values())
-
 
 def calcular_score_conveniencia(tienda: Dict[str, Any], memoria: Dict[str, Any]) -> Tuple[int, str]:
     dom = tienda["dominio"].lower()
