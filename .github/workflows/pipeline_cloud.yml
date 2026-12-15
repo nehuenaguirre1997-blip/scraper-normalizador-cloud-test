@@ -33,6 +33,9 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
 
+      - name: Verificar protecciones de cierre
+        run: python -m unittest discover -s tests -v
+
       - name: Ejecutar Supervisor Guardián Cloud
         env:
           MODO_CLOUD: "1"
