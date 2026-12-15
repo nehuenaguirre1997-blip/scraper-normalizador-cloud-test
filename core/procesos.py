@@ -15,6 +15,17 @@ from core.memoria_evolutiva import cargar_progreso, guardar_progreso
 
 _LOCK_PROC = threading.Lock()
 _PROCESOS_HIJOS: Dict[str, subprocess.Popen] = {}
+
+_CIERRE_EN_CURSO = threading.Event()
+
+
+def activar_modo_cierre() -> None:
+    """Bloquea nuevos lanzamientos/rotaciones durante el cierre de la corrida."""
+    _CIERRE_EN_CURSO.set()
+
+
+def cierre_en_curso() -> bool:
+    return _CIERRE_EN_CURSO.is_set()
 PIDS_FILE = os.path.join(OUT_DIR, ".pids_activos.json")
 
 
@@ -162,6 +173,8 @@ def detener_todos_los_scrapers() -> int:
 
 def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
     dom_clean = quitar_www(dominio)
+    if cierre_en_curso():
+        return False
     activos = obtener_scrapers_activos()
     if dom_clean in activos:
         return True
@@ -188,6 +201,8 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
     env_sub["PYTHONIOENCODING"] = "utf-8"
 
     with _LOCK_PROC:
+        if cierre_en_curso():
+            return False
         registrados = {d: p for d, p in _leer_pids_disco().items() if _pid_vivo(p)}
         if dom_clean in registrados:
             return True
@@ -218,6 +233,8 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
 
 def gestionar_cola_slots() -> Dict[str, int]:
     activos = obtener_scrapers_activos()
+    if cierre_en_curso():
+        return activos
     prog = cargar_progreso()
     cola = prog.get("cola_ejecucion", [])
     if not cola or len(activos) >= MAX_PROCESOS_SIMULTANEOS:
