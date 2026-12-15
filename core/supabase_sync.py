@@ -16,9 +16,14 @@ from config import (
     SUPABASE_TABLA_PRODUCTOS,
     SUPABASE_URL,
 )
+
+
 def _quitar_www(dominio: str) -> str:
     d = str(dominio or "").strip().lower()
     return d[4:] if d.startswith("www.") else d
+
+
+quitar_www = _quitar_www
 
 CATEGORIAS_INVALIDAS_SYNC = {
     "", "inicio", "home", "tienda", "shop", "store", "productos", "producto",
@@ -27,7 +32,6 @@ CATEGORIAS_INVALIDAS_SYNC = {
     "sin categoria", "sin categoría", "n/a", "otros", "varios", "default", "principal",
 }
 
-# Margen base de repetidos propios consecutivos antes de rotar una tienda
 MAX_REPETIDOS_PROPIOS = 300
 
 _CLIENTE_SB: Optional[Client] = None
@@ -117,15 +121,15 @@ def _rotar_tienda_repetida(slug_tienda: str, umbral_usado: int) -> None:
 
         mapa = construir_mapa_slug_a_dominio()
         dominio = mapa.get(slug_tienda, slug_tienda.replace("_", "."))
-        dom_clean = quitar_www(dominio)
+        dom_clean = _quitar_www(dominio)
 
         detener_scraper_dominio(dom_clean)
         prog = cargar_progreso()
         completados = prog.setdefault("completados", [])
-        if dom_clean not in {quitar_www(d) for d in completados}:
+        if dom_clean not in {_quitar_www(d) for d in completados}:
             completados.append(dom_clean)
         prog["cola_ejecucion"] = [
-            d for d in prog.get("cola_ejecucion", []) if quitar_www(d) != dom_clean
+            d for d in prog.get("cola_ejecucion", []) if _quitar_www(d) != dom_clean
         ]
         guardar_progreso(prog, sync_nube=True)
         print(
@@ -144,7 +148,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
         return 0
 
     total_nuevos_reales = 0
-    tienda_norm = quitar_www(tienda_origen)[:80]
+    tienda_norm = _quitar_www(tienda_origen)[:80]
     umbral_tienda = _obtener_umbral_repetidos_tienda(sb, tienda_norm) if tienda_norm else MAX_REPETIDOS_PROPIOS
 
     try:
@@ -207,7 +211,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                 existentes = {
                     r["ean"]: {
                         "precio": r.get("precio"),
-                        "tienda": quitar_www(r.get("tienda") or ""),
+                        "tienda": _quitar_www(r.get("tienda") or ""),
                     }
                     for r in (resp_ex.data or [])
                 }
