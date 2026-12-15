@@ -84,7 +84,7 @@ def notificar_ui(remitente: str, texto: str) -> None:
             pass
 
 
-def _set_callback_ui(cb: Optional[Callable[[str, str], None]]) -> None:
+def _set_callback_ui(cb: Optional[Callable[[str, str], None]] = None) -> None:
     global CALLBACK_CHAT_UI
     CALLBACK_CHAT_UI = cb
 
@@ -109,46 +109,74 @@ def _reencolar_activos_antes_de_cerrar() -> int:
     return len(activos)
 
 
+def _detener_scrapers_con_timeout(timeout_seg: float = 10.0) -> int:
+    """Ejecuta detener_todos_los_scrapers() sin permitir que un subproceso colgado bloquee el cierre."""
+    resultado = [0]
+
+    def _tarea_detener() -> None:
+        try:
+            resultado[0] = detener_todos_los_scrapers()
+        except Exception as exc:
+            registrar_log(f"[CIERRE LIMPIO] Aviso deteniendo scrapers: {exc}")
+
+    hilo = threading.Thread(target=_tarea_detener, daemon=True)
+    hilo.start()
+    hilo.join(timeout=timeout_seg)
+    if hilo.is_alive():
+        registrar_log(
+            f"[CIERRE LIMPIO] Timeout ({timeout_seg:.0f}s) esperando cierre de scrapers; "
+            "continuando con sincronización y salida forzada..."
+        )
+    return resultado[0]
+
+
 def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     registrar_log(f"\n[CIERRE LIMPIO] {motivo} | {resumen_tiempo()}")
 
-    reencolados = _reencolar_activos_antes_de_cerrar()
-    detenidos = detener_todos_los_scrapers()
-    subidas = sincronizar_todas_las_dbs()
-    scrapers_respaldados = respaldar_scrapers_generados_cloud()
-    respaldar_todos_los_estados_cloud()
+    # Fusible duro: garantiza salida del proceso en <= 45s pase lo que pase con red o subprocesos
+    fusible_salida = threading.Timer(45.0, lambda: os._exit(0))
+    fusible_salida.daemon = True
+    fusible_salida.start()
 
-    st_tok = obtener_estadisticas_tokens()
-    st_sb = obtener_estadisticas_supabase()
-    keys_n = len(descubrir_api_keys())
-    prog_actual = cargar_progreso()
-    en_cola = len(prog_actual.get("cola_ejecucion", []))
-    completados_tot = len(prog_actual.get("completados", []))
+    try:
+        reencolados = _reencolar_activos_antes_de_cerrar()
+        detenidos = _detener_scrapers_con_timeout(timeout_seg=10.0)
+        subidas = sincronizar_todas_las_dbs()
+        scrapers_respaldados = respaldar_scrapers_generados_cloud()
+        respaldar_todos_los_estados_cloud()
 
-    nuevos_tot = st_sb.get("filas_subidas", 0)
-    repetidos_tot = st_sb.get("filas_repetidas", 0)
+        st_tok = obtener_estadisticas_tokens()
+        st_sb = obtener_estadisticas_supabase()
+        keys_n = len(descubrir_api_keys())
+        prog_actual = cargar_progreso()
+        en_cola = len(prog_actual.get("cola_ejecucion", []))
+        completados_tot = len(prog_actual.get("completados", []))
 
-    resumen = (
-        f"⏸️ <b>Corte Limpio Cloud</b> ({motivo})\n"
-        f"⏱️ <b>Tiempo:</b> {resumen_tiempo()}\n"
-        f"🛑 <b>Scrapers pausados y reencolados:</b> {detenidos} ({reencolados} listos para próxima corrida)\n"
-        f"📋 <b>Avance tiendas:</b> {completados_tot} completadas | {en_cola} en cola\n"
-        f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
-        f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (corrida: {nuevos_tot} nuevos reales / {repetidos_tot} repetidos | {st_sb['lotes_enviados']} lotes)\n"
-        f"🧠 <b>Gemini ({keys_n} keys):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
-        f"In: {st_tok['tokens_in']} / Out: {st_tok['tokens_out']} tokens"
-    )
-    registrar_log(resumen)
-    tg_enviar_mensaje(resumen, parse_mode="HTML")
-    sys.stdout.flush()
-    sys.stderr.flush()
-    time.sleep(0.3)
-    os._exit(0)
+        nuevos_tot = st_sb.get("filas_subidas", 0)
+        repetidos_tot = st_sb.get("filas_repetidas", 0)
+
+        resumen = (
+            f"⏸️ <b>Corte Limpio Cloud</b> ({motivo})\n"
+            f"⏱️ <b>Tiempo:</b> {resumen_tiempo()}\n"
+            f"🛑 <b>Scrapers pausados y reencolados:</b> {detenidos} ({reencolados} listos para próxima corrida)\n"
+            f"📋 <b>Avance tiendas:</b> {completados_tot} completadas | {en_cola} en cola\n"
+            f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
+            f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (corrida: {nuevos_tot} nuevos reales / {repetidos_tot} repetidos | {st_sb['lotes_enviados']} lotes)\n"
+            f"🧠 <b>Gemini ({keys_n} keys):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
+            f"In: {st_tok['tokens_in']} / Out: {st_tok['tokens_out']} tokens"
+        )
+        registrar_log(resumen)
+        tg_enviar_mensaje(resumen, parse_mode="HTML")
+    finally:
+        sys.stdout.flush()
+        sys.stderr.flush()
+        time.sleep(0.3)
+        os._exit(0)
 
 
 def _reiniciar_proceso_actual() -> None:
     """Reinicia el supervisor en caliente tanto en Linux (Cloud) como en Windows."""
-    detener_todos_los_scrapers()
+    _detener_scrapers_con_timeout(timeout_seg=10.0)
     sincronizar_todas_las_dbs()
     respaldar_scrapers_generados_cloud()
     respaldar_todos_los_estados_cloud()
@@ -246,7 +274,7 @@ def bucle_supervisor_worker() -> None:
                     proc.wait(timeout=4)
                 except subprocess.TimeoutExpired:
                     proc.kill()
-                ejecutar_cierre_limpio_cloud("Límite preventivo antes de 6h en ejecución")
+                ejecutar_cierre_limpio_cloud("Límite preventivo antes de fin de ventana cloud")
                 return
 
             if EVENTO_REINICIAR_WORKER.is_set():
@@ -294,7 +322,7 @@ def bucle_supervisor_worker() -> None:
                 if not activos:
                     ejecutar_cierre_limpio_cloud("Cola vacía y todos los scrapers completados")
                     return
-                time.sleep(20)
+                time.sleep(5)
             continue
 
         dominio = ""
