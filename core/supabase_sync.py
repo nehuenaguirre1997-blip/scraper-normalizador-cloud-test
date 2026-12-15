@@ -228,6 +228,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                 elif repetidos_propios_en_lote > 0:
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] += repetidos_propios_en_lote
+                    _STATS_SB["filas_repetidas"] += repetidos_propios_en_lote
 
             placeholders = ",".join("?" for _ in eans_procesados)
             cur.execute(
