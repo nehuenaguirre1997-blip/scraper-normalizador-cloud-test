@@ -260,8 +260,8 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                     _MARGEN_TIENDA_CACHE.pop(tienda_norm, None)
                     umbral_tienda = _obtener_umbral_repetidos_tienda(sb, tienda_norm) if tienda_norm else MAX_REPETIDOS_PROPIOS
-                elif repetidos_propios_en_lote > 0:
-                    _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] += repetidos_propios_en_lote
+                else:
+                    _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] += 1
                     _STATS_SB["filas_repetidas"] += repetidos_propios_en_lote
 
             placeholders = ",".join("?" for _ in eans_procesados)
