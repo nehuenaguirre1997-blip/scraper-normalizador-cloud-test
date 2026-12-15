@@ -16,7 +16,9 @@ from config import (
     SUPABASE_TABLA_PRODUCTOS,
     SUPABASE_URL,
 )
-from core.procesos import quitar_www
+def _quitar_www(dominio: str) -> str:
+    d = str(dominio or "").strip().lower()
+    return d[4:] if d.startswith("www.") else d
 
 CATEGORIAS_INVALIDAS_SYNC = {
     "", "inicio", "home", "tienda", "shop", "store", "productos", "producto",
