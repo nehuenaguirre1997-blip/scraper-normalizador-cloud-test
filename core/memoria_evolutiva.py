@@ -186,6 +186,21 @@ def registrar_error_recurrente(
     """Registra el tipo de fallo para que generaciones y reparaciones futuras lo reciban."""
     clave = clasificar_error_scraping(mensaje)
     plat = (plataforma or "GENERAL").strip() or "GENERAL"
+    prevenciones = {
+        "PRIORITY_QUEUE": "Usar collections.deque: appendleft() para URLs de muestra/fichas y append() para categorías, paginación y sitemaps; las llamadas deben estar en el crawler real.",
+        "PAGINATION": "Implementar next/page/offset/cursor y explorar sitemap XML (<loc>) además de enlaces de categorías; poner topes para evitar bucles y comprobar más de una página.",
+        "EAN_NOT_FOUND": "Buscar gtin/ean/barcode/código en JSON-LD, meta, atributos y nodos cercanos; conservar solo EAN GS1 válido y nunca fabricar códigos.",
+        "MISSING_BRAND": "Buscar brand/manufacturer en JSON-LD, meta, datos estructurados y especificaciones; devolver None si no hay evidencia, nunca una marca genérica.",
+        "BAD_CATEGORY": "Extraer categorías desde breadcrumbs o taxonomía de la ficha, no desde el menú global; normalizar nombres y no usar Home/Shop/General.",
+        "SYNTAX": "Compilar el archivo antes de guardarlo y evitar walrus/asignaciones encadenadas; mantener una prueba de sintaxis antes de ejecutar.",
+        "SQLITE": "Escribir exclusivamente en la ruta --db, crear esquema de productos, hacer commit y cerrar conexión; no usar DBs globales como fallback.",
+        "TIMEOUT": "Reutilizar requests.Session, timeouts explícitos, reintentos con backoff y límites de páginas; no repetir requests sin progreso.",
+        "ZERO_SAVED": "Comparar EAN de referencia con HTML y respuesta extraer_producto; si no hay evidencia real, detener pronto y no recorrer miles de URLs inútiles.",
+        "STAGNATION": "Comparar URLs visitadas, filas SQLite y timestamps; rescatar solo con evidencia nueva y evitar reiniciar el mismo proceso sin cambio de hipótesis.",
+    }
+    prevencion_base = prevenciones.get(clave, "Usar la radiografía y los logs de la corrida para formular una hipótesis comprobable.")
+    observacion = str(prevencion or "").strip()
+    prevencion_final = (prevencion_base + (" Observación: " + observacion if observacion else ""))[:520]
     ahora = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     with LOCK_ESTADO:
         data = _leer_o_hidratar_json(MEMORIA_PATRONES_FILE, "memoria_patrones", DEFAULT_MEMORIA)
@@ -203,8 +218,7 @@ def registrar_error_recurrente(
         item["veces"] = int(item.get("veces", 0)) + 1
         item["ultima_vez"] = ahora
         item["detalle"] = str(mensaje or "")[:360]
-        if prevencion:
-            item["prevencion"] = str(prevencion)[:360]
+        item["prevencion"] = prevencion_final
         dominios = item.setdefault("dominios", [])
         if dominio and dominio not in dominios:
             dominios.append(dominio)
