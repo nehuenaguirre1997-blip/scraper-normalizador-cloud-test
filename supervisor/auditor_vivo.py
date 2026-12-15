@@ -186,7 +186,12 @@ def _rescatar_scraper(
     }
     try:
         plan, modelo = consultar_gemini_reparacion(contexto, log_fn=log_fn)
+        if cierre_en_curso():
+            log_fn(f"[AUDITOR] Reparación omitida por cierre de corrida: {dominio}")
+            return
         for sol in sorted(plan.soluciones, key=lambda s: s.prioridad):
+            if cierre_en_curso():
+                return
             ok, _msg, det = aplicar_opcion_reparacion(sol)
             if ok:
                 cons, lanzado = relanzar_scraper_en_vivo(dominio, limpiar_genericas=limpiar_genericas)
