@@ -343,5 +343,40 @@ class ObservationRetryGuardTests(unittest.TestCase):
             supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = previous
 
 
+class VerifiedStoreMarketOverrideTests(unittest.TestCase):
+    def test_manual_overrides_match_researched_store_markets(self):
+        with open("mapa_mercados_tiendas.json", "r", encoding="utf-8") as f:
+            mapa = json.load(f)
+
+        expected = {
+            "cuspide.com": "AR",
+            "yenny-elateneo.com": "AR",
+            "romanohnos.com": "AR",
+            "farmaciageneralpaz.com": "AR",
+            "asiamayorista.com": "AR",
+            "phoeniximport.com": "NL",
+            "russelcoinc.com": "US",
+            "myotcstore.com": "US",
+            "fahorro.com": "MX",
+            "farmaciasknop.com": "CL",
+            "supermaxi.com": "EC",
+            "bizgram.com": "SG",
+            "mac-center.com": "CO",
+            "mojopicon.com": "ES",
+            "comepuro.com": "ES",
+            "simodistribuciones.com": "CO",
+            "sneakerdistrict.com": "NL",
+        }
+        for domain, country in expected.items():
+            with self.subTest(domain=domain):
+                result = mercados.clasificar_dominio(domain, mapa)
+                self.assertEqual(result["mercado"], country)
+                self.assertEqual(result["fuente"], "manual")
+
+    def test_ec_and_sg_country_code_tlds_are_supported(self):
+        self.assertEqual(mercados.clasificar_dominio("tienda.ec")["mercado"], "EC")
+        self.assertEqual(mercados.clasificar_dominio("tienda.sg")["mercado"], "SG")
+
+
 if __name__ == "__main__":
     unittest.main()
