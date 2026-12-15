@@ -114,6 +114,28 @@ def obtener_scrapers_activos() -> Dict[str, int]:
     return activos
 
 
+def _terminar_grupo_pid(pid: int) -> None:
+    if pid <= 0:
+        return
+    if os.name != "nt" and hasattr(os, "killpg"):
+        try:
+            pgid = os.getpgid(pid)
+            os.killpg(pgid, signal.SIGTERM)
+            time.sleep(0.4)
+            if _pid_vivo(pid):
+                os.killpg(pgid, signal.SIGKILL)
+            return
+        except Exception:
+            pass
+    try:
+        os.kill(pid, signal.SIGTERM)
+        time.sleep(0.4)
+        if _pid_vivo(pid):
+            os.kill(pid, signal.SIGKILL if hasattr(signal, "SIGKILL") else signal.SIGTERM)
+    except Exception:
+        pass
+
+
 def detener_scraper_dominio(dominio: str) -> None:
     dom_clean = quitar_www(dominio)
     with _LOCK_PROC:
@@ -122,24 +144,11 @@ def detener_scraper_dominio(dominio: str) -> None:
         pid_disco = registrados.pop(dom_clean, 0)
         _guardar_pids_disco(registrados)
 
-    if proc and proc.poll() is None:
+    pid_objetivo = int(proc.pid) if proc is not None else pid_disco
+    _terminar_grupo_pid(pid_objetivo)
+    if proc is not None:
         try:
-            proc.terminate()
-            proc.wait(timeout=4)
-            return
-        except Exception:
-            try:
-                proc.kill()
-                return
-            except Exception:
-                pass
-
-    if pid_disco and _pid_vivo(pid_disco):
-        try:
-            os.kill(pid_disco, signal.SIGTERM)
-            time.sleep(0.5)
-            if _pid_vivo(pid_disco):
-                os.kill(pid_disco, signal.SIGKILL if hasattr(signal, "SIGKILL") else signal.SIGTERM)
+            proc.wait(timeout=2)
         except Exception:
             pass
 
@@ -186,18 +195,24 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
             return False
 
         f_log = open(log_file, "a", encoding="utf-8")
-        proc = subprocess.Popen(
-            [sys.executable, "-u", ruta_py, "--db", final_db],
-            cwd=out_abs,
-            stdout=f_log,
-            stderr=subprocess.STDOUT,
-            env=env_sub,
-            start_new_session=True,
-        )
+        try:
+            proc = subprocess.Popen(
+                [sys.executable, "-u", ruta_py, "--db", final_db],
+                cwd=out_abs,
+                stdin=subprocess.DEVNULL,
+                stdout=f_log,
+                stderr=subprocess.STDOUT,
+                env=env_sub,
+                start_new_session=True,
+                close_fds=True,
+            )
+        finally:
+            f_log.close()
+
         _PROCESOS_HIJOS[dom_clean] = proc
         registrados[dom_clean] = int(proc.pid)
         _guardar_pids_disco(registrados)
-        time.sleep(0.4)
+        time.sleep(0.3)
         return True
 
 
