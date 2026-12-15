@@ -5,7 +5,9 @@ import os
 import sqlite3
 import time
 from typing import Any, Callable, Dict, List, Optional
-
+def _quitar_www(dominio: str) -> str:
+    d = str(dominio or "").strip().lower()
+    return d[4:] if d.startswith("www.") else d
 from config import (
     CICLOS_ESTANCAMIENTO_RESCATE,
     CICLOS_META_EVOLUCION_SISTEMA,
