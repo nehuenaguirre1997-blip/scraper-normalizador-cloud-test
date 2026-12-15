@@ -21,6 +21,8 @@ from config import (
 )
 from core.procesos import cierre_en_curso, gestionar_cola_slots, quitar_www, slug_dominio
 from core.supabase_sync import sincronizar_todas_las_dbs
+from core.memoria_evolutiva import registrar_error_recurrente
+from generador.radiografia import registrar_fallo_sensor
 from core.telegram_notifier import tg_enviar_mensaje
 from core.tiempo_cloud import debe_iniciar_cierre_limpio
 from supervisor.reparador import (
@@ -173,9 +175,16 @@ def _rescatar_scraper(
         codigo_actual = f.read()[:12000]
 
     log_scraper = _leer_cola_archivo(os.path.join(OUT_DIR, f"log_{slug}.txt"), max_chars=1500)
+    error_key = registrar_error_recurrente(
+        "GENERAL", dominio, motivo,
+        prevencion="Comparar el progreso de SQLite y las URLs visitadas antes de relanzar; no repetir el mismo rescate sin evidencia nueva.",
+    )
+    registrar_fallo_sensor("GENERAL", error_key, motivo)
 
     contexto = {
         "tipo": "RESCATE_SCRAPER_EN_VIVO",
+        "plataforma": "GENERAL",
+        "error_key": error_key,
         "dominio": dominio,
         "archivo_scraper": ruta_sc,
         "detalle_error": motivo,
