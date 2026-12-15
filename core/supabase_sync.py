@@ -296,6 +296,9 @@ def sincronizar_db_sqlite_a_supabase(
             ).fetchall()
             if not filas:
                 break
+            if len(filas) > 0 and all(f[1] in [None] for f in filas):
+                print("[CRITICO] Estancamiento detectado: re-procesando mismos EANs", flush=True)
+                break
 
             candidatos_ar: Dict[str, Dict[str, Any]] = {}
             rowids_procesados: List[int] = []
