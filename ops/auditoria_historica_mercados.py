@@ -412,6 +412,25 @@ def _markdown_reporte(reporte: Dict[str, Any]) -> str:
         "Los EAN con contraparte argentina son candidatos para una revisión posterior; este informe no cambia ni recupera filas.",
         "",
     ]
+    dominios_candidatos = [
+        item for item in supabase.get("dominios_con_registros", [])
+        if item.get("eans_no_ar_con_contraparte_local_ar", 0) > 0
+    ][:15]
+    if dominios_candidatos:
+        lineas.extend([
+            "## Tiendas con EANs candidatos a recuperación",
+            "",
+            "| Dominio | Filas coincidentes | EAN distintos |",
+            "|---|---:|---:|",
+        ])
+        for item in dominios_candidatos:
+            lineas.append(
+                f"| {item['dominio']} | "
+                f"{item.get('filas_no_ar_con_contraparte_local_ar', 0)} | "
+                f"{item.get('eans_no_ar_con_contraparte_local_ar', 0)} |"
+            )
+        lineas.append("")
+
     if sqlite["errores"]:
         lineas.extend(["## Errores al leer SQLite", ""])
         for error in sqlite["errores"]:
