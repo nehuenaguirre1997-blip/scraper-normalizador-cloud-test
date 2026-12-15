@@ -275,6 +275,7 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                 conn.close()
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                 _rotar_tienda_repetida(tienda_norm, umbral_tienda)
+                _STATS_SB["filas_repetidas"] = 0
                 return total_nuevos_reales
 
         conn.close()
