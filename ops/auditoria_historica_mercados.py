@@ -272,6 +272,8 @@ def auditar_supabase(
     candidatos_revisables = Counter()
     eans_candidatos = {k: set() for k in ("INTERNATIONAL", "UNKNOWN")}
     por_dominio: Dict[str, Counter] = defaultdict(Counter)
+    candidatos_filas_por_dominio = Counter()
+    candidatos_eans_por_dominio: Dict[str, set[str]] = defaultdict(set)
     offset = 0
     error = None
     filas_leidas = 0
@@ -295,16 +297,18 @@ def auditar_supabase(
                 )
                 bucket = _bucket(clasificacion)
                 filas_por_mercado[bucket] += 1
-                if ean:
-                    eans_por_mercado[bucket].add(ean)
-                    if bucket != "AR" and ean in eans_locales_ar:
-                        candidatos_revisables[bucket] += 1
-                        eans_candidatos[bucket].add(ean)
                 dominio = (
                     clasificacion.get("dominio")
                     or _resolver_dominio_tienda(fila.get("tienda"), mapa_slugs)
                     or "DOMINIO_DESCONOCIDO"
                 )
+                if ean:
+                    eans_por_mercado[bucket].add(ean)
+                    if bucket != "AR" and ean in eans_locales_ar:
+                        candidatos_revisables[bucket] += 1
+                        eans_candidatos[bucket].add(ean)
+                        candidatos_filas_por_dominio[dominio] += 1
+                        candidatos_eans_por_dominio[dominio].add(ean)
                 por_dominio[dominio][bucket] += 1
             filas_leidas += len(pagina)
             if len(pagina) < page_size:
@@ -344,8 +348,21 @@ def auditar_supabase(
             k: len(eans_candidatos[k]) for k in ("INTERNATIONAL", "UNKNOWN")
         },
         "dominios_con_registros": [
-            {"dominio": dominio, "filas": sum(conteos.values()), "por_mercado": dict(conteos)}
-            for dominio, conteos in sorted(por_dominio.items())
+            {
+                "dominio": dominio,
+                "filas": sum(conteos.values()),
+                "por_mercado": dict(conteos),
+                "filas_no_ar_con_contraparte_local_ar": candidatos_filas_por_dominio.get(dominio, 0),
+                "eans_no_ar_con_contraparte_local_ar": len(candidatos_eans_por_dominio.get(dominio, set())),
+            }
+            for dominio, conteos in sorted(
+                por_dominio.items(),
+                key=lambda item: (
+                    -len(candidatos_eans_por_dominio.get(item[0], set())),
+                    -candidatos_filas_por_dominio.get(item[0], 0),
+                    item[0],
+                ),
+            )
         ],
         "migracion_observaciones_productos": migracion,
     }
