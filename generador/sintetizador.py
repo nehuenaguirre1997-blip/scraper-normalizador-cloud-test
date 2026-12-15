@@ -58,6 +58,9 @@ REGLAS REFORZADAS CONTRA ERRORES HISTÓRICOS:
 13. Respetar --db literalmente, crear las tablas necesarias y comprobar que el EAN esperado queda guardado.
 14. Reutilizar requests.Session(), timeouts, reintentos con backoff para 429/5xx y cierre ordenado. No paralelizar sin límite dentro de una tienda.
 15. Si la memoria registra una causa recurrente, explicar en ===ANALISIS=== qué decisión concreta la previene; no repetir una solución fallida sin hipótesis nueva.
+16. VALIDACIÓN SEMÁNTICA DE CADA FILA: nunca mapear el nombre del comercio, su ciudad, dominio, encabezado, footer o plataforma (PrestaShop, Shopify, WooCommerce, Tienda Nube, Magento, VTEX, etc.) a `marca`. La marca solo se extrae de evidencia de producto (Product.brand, fabricante, meta/itemprop o bloque de especificaciones). Si no existe evidencia explícita, devolver None.
+17. `cat1` y `cat2` deben ser categorías del producto y formar una jerarquía real. PROHIBIDO extraer `Marcas`, menús, filtros, breadcrumbs globales, títulos del sitio, EAN/GTIN o el nombre del producto como categoría. No emparejar categorías hermanas (ej. Aceites > Sal). Si no se puede demostrar la relación padre-hijo, devolver None y no guardar esa fila.
+18. Antes de insertar en SQLite, validar cada dict/list item de forma independiente: EAN GS1, nombre comercial, marca real, cat1 y cat2 coherentes. Rechazar la fila completa ante cualquier campo desplazado o dudoso; nunca completar campos con valores de otra columna ni inventarlos.
 
 FORMATO DE RESPUESTA OBLIGATORIO:
 ===ESTRATEGIA===
