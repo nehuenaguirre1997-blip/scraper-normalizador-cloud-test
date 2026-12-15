@@ -31,7 +31,6 @@ from core.memoria_evolutiva import (
 )
 from core.procesos import (
     activar_modo_cierre,
-    cierre_en_curso,
     detener_todos_los_scrapers,
     gestionar_cola_slots,
     obtener_scrapers_activos,
@@ -138,7 +137,7 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     activar_modo_cierre()
 
     # Fusible final: si una API externa o SQLite queda bloqueada, el job sale igualmente.
-    fusible_salida = threading.Timer(90.0, lambda: os._exit(0))
+    fusible_salida = threading.Timer(90.0, lambda: os._exit(124))
     fusible_salida.daemon = True
     fusible_salida.start()
 
