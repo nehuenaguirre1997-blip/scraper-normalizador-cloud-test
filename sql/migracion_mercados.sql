@@ -1,5 +1,5 @@
 -- Migración aditiva: conserva los productos existentes y crea observaciones por mercado.
--- Ejecutar una sola vez en Supabase SQL Editor.
+-- Ejecutar en Supabase SQL Editor. Es idempotente y puede repetirse para aplicar permisos.
 -- No modifica ni borra public.productos.
 
 create table if not exists public.observaciones_productos (
