@@ -9,7 +9,13 @@ import time
 from typing import Any, Dict, List, Optional
 
 from config import MEMORIA_PATRONES_FILE, PROGRESO_FILE, SENSORES_RADIOGRAFIA_FILE
-from core.supabase_sync import cargar_estado_cloud, guardar_estado_cloud
+def cargar_estado_cloud(clave: str):
+    from core.supabase_sync import cargar_estado_cloud as _cargar
+    return _cargar(clave)
+
+def guardar_estado_cloud(clave: str, data: dict):
+    from core.supabase_sync import guardar_estado_cloud as _guardar
+    return _guardar(clave, data)
 
 LOCK_ESTADO = threading.RLock()
 _ULTIMA_SYNC_APRENDIZAJE = 0.0
