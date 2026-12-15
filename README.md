@@ -651,7 +651,7 @@ No se declara un framework de testing (como pytest) en `requirements.txt`. El ar
 
 ### Archivo VTEX separado
 
-El triaje conserva las tiendas y registros cuya plataforma es VTEX en urls_vtex_analisis.json. El archivo se sobrescribe atómicamente en cada triaje y contiene el indicador usable_en_scraping: false. Es material de consulta para análisis manual; el worker no lo utiliza como entrada. La fuente original urls_con_ean_verificado.json no se modifica ni se borran sus URLs.
+El triaje conserva las tiendas y registros cuya plataforma es VTEX en urls_vtex_analisis.json. El archivo se sobrescribe atómicamente en cada triaje y contiene el indicador usable_en_scraping: false. Es material de consulta para análisis manual; el worker no lo utiliza como entrada. La fuente original urls_con_ean_verificado.json no se modifica ni se borran sus URLs. Además, se guarda en Supabase bajo la clave urls_vtex_analisis y se publica como artefacto de la corrida de GitHub Actions durante 30 días. El paso de artefacto se ejecuta después del supervisor.
 
 ### Cómo se construye el prompt de extracción
 
