@@ -215,9 +215,9 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                             repetidos_propios_en_lote += 1
 
                 if lote_upsert:
-                    sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
+                    # Se cambia a insert para evitar sobreescritura destructiva si el EAN ya existe
+                    sb.table(SUPABASE_TABLA_PRODUCTOS).insert(
                         lote_upsert,
-                        on_conflict="ean",
                         returning="minimal",
                     ).execute()
                     _STATS_SB["lotes_enviados"] += 1
