@@ -267,8 +267,14 @@ class SupabaseMarketIsolationTests(unittest.TestCase):
             conn.commit()
             conn.close()
 
-            with patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake), \
-                 patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
+            with (
+                patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake),
+                patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
+                patch(
+                    "core.supabase_sync.auditar_lote_semantico_gemini",
+                    return_value=(True, {0: {"estado": "APROBADO", "motivo": ""}}, "GEMINI_QA_LOTE"),
+                ),
+            ):
                 supabase_sync.sincronizar_db_sqlite_a_supabase(
                     db_path,
                     tienda_origen="",
@@ -424,6 +430,10 @@ class ProductQualitySyncGuardTests(unittest.TestCase):
                 with (
                     patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake),
                     patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
+                    patch(
+                        "core.supabase_sync.auditar_lote_semantico_gemini",
+                        return_value=(True, {0: {"estado": "APROBADO", "motivo": ""}}, "GEMINI_QA_LOTE"),
+                    ),
                 ):
                     supabase_sync.sincronizar_db_sqlite_a_supabase(
                         db_path,
@@ -455,6 +465,92 @@ class ProductQualitySyncGuardTests(unittest.TestCase):
                     self.assertTrue(payload.get("errores_validacion"))
         finally:
             supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = previous
+
+
+class GeminiBatchSyncGateTests(unittest.TestCase):
+    def _db_un_producto(self, tmp):
+        db_path = os.path.join(tmp, "datos_gemini.db")
+        conn = sqlite3.connect(db_path)
+        conn.execute("""
+            CREATE TABLE productos (
+                ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT,
+                cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT
+            )
+        """)
+        conn.execute(
+            "INSERT INTO productos VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+            (
+                "4006381333931",
+                "Set de arte Kurecolor",
+                "Kurecolor",
+                "ARTISTICA",
+                "LAPICES Y MARCADORES ARTISTICOS",
+                1200,
+                "https://tienda.example.com.ar/producto/set-arte",
+                "2026-12-15T00:00:00Z",
+            ),
+        )
+        conn.commit()
+        conn.close()
+        return db_path
+
+    def test_gemini_rejection_blocks_product_upsert_and_keeps_quarantine(self):
+        fake = FakeSupabase()
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = self._db_un_producto(tmp)
+            with (
+                patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake),
+                patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
+                patch(
+                    "core.supabase_sync.auditar_lote_semantico_gemini",
+                    return_value=(
+                        True,
+                        {0: {"estado": "RECHAZADO", "motivo": "La marca no pertenece al producto."}},
+                        "GEMINI_QA_LOTE: RECHAZADO=1",
+                    ),
+                ),
+            ):
+                supabase_sync.sincronizar_db_sqlite_a_supabase(
+                    db_path, tienda_origen="tienda.example.com.ar", permitir_rotacion=False
+                )
+
+            self.assertEqual(fake.upserts.get("productos", []), [])
+            conn = sqlite3.connect(db_path)
+            estado, payload_json = conn.execute(
+                "SELECT estado, payload_json FROM observaciones_mercado_pendientes"
+            ).fetchone()
+            marcado = conn.execute(
+                "SELECT sincronizado_supabase FROM productos"
+            ).fetchone()[0]
+            conn.close()
+            self.assertEqual(estado, "RECHAZADO_CALIDAD_GEMINI")
+            self.assertIn("GEMINI_RECHAZADO", payload_json)
+            self.assertEqual(marcado, 1)
+
+    def test_gemini_unavailable_fails_closed_and_marks_revision(self):
+        fake = FakeSupabase()
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = self._db_un_producto(tmp)
+            with (
+                patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake),
+                patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
+                patch(
+                    "core.supabase_sync.auditar_lote_semantico_gemini",
+                    return_value=(False, {}, "GEMINI_QA_NO_DISPONIBLE: timeout"),
+                ),
+            ):
+                supabase_sync.sincronizar_db_sqlite_a_supabase(
+                    db_path, tienda_origen="tienda.example.com.ar", permitir_rotacion=False
+                )
+
+            self.assertEqual(fake.upserts.get("productos", []), [])
+            conn = sqlite3.connect(db_path)
+            estado, payload_json = conn.execute(
+                "SELECT estado, payload_json FROM observaciones_mercado_pendientes"
+            ).fetchone()
+            conn.close()
+            self.assertEqual(estado, "REVISION_GEMINI")
+            self.assertIn("GEMINI_QA_NO_DISPONIBLE", payload_json)
 
 
 if __name__ == "__main__":
