@@ -196,6 +196,29 @@ class QueueMarketGuardTests(unittest.TestCase):
             self.assertFalse(procesos.lanzar_scraper_dominio("scraper.example.cl"))
 
 
+    def test_queue_manager_stops_foreign_active_scraper_and_moves_it_to_foreign_queue(self):
+        progreso = {
+            "cola_ejecucion": [],
+            "cola_revision_mercado": ["tienda.example.cl"],
+            "cola_internacional": [],
+        }
+        with patch("core.procesos.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}), \
+             patch("core.procesos.obtener_scrapers_activos", side_effect=[
+                 {"tienda.example.cl": 123},
+                 {},
+             ]), \
+             patch("core.procesos.cargar_progreso", return_value=progreso), \
+             patch("core.procesos.guardar_progreso"), \
+             patch("core.procesos.detener_scraper_dominio") as detener:
+            activos = procesos.gestionar_cola_slots()
+
+        detener.assert_called_once_with("tienda.example.cl")
+        self.assertEqual(activos, {})
+        self.assertIn("tienda.example.cl", progreso["cola_internacional"])
+        self.assertNotIn("tienda.example.cl", progreso["cola_revision_mercado"])
+        self.assertEqual(progreso["cola_ejecucion"], [])
+
+
 class SupabaseMarketIsolationTests(unittest.TestCase):
     def test_foreign_observation_never_upserts_main_product_by_ean(self):
         fake = FakeSupabase()
