@@ -10,7 +10,11 @@ from typing import Any, Dict, List, Optional
 from supabase import Client, create_client
 
 from core.mercados import cargar_mapa_mercados, clasificar_url_o_tienda, normalizar_dominio
-from core.validacion_producto import CATEGORIAS_INVALIDAS, validar_producto_catalogo
+from core.validacion_producto import (
+    CATEGORIAS_INVALIDAS,
+    auditar_lote_semantico_gemini,
+    validar_producto_catalogo,
+)
 
 from config import (
     OUT_DIR,
@@ -380,7 +384,93 @@ def sincronizar_db_sqlite_a_supabase(
                     "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
                 }
 
-            # Si la migración remota no existe aún, queda una copia durable local y JSONL.
+            # Segunda barrera: Gemini revisa semánticamente cada producto argentino
+            # del lote antes de permitir cualquier INSERT/UPSERT en el catálogo principal.
+            if candidatos_ar:
+                lote_qa = list(candidatos_ar.items())
+                qa_ok, decisiones_qa, mensaje_qa = auditar_lote_semantico_gemini(
+                    [item for _ean, item in lote_qa],
+                    dominio_origen=dominio_tienda or tienda_norm,
+                )
+                print(
+                    f"[GEMINI QA SYNC] {tienda_norm or dominio_tienda}: {mensaje_qa}",
+                    flush=True,
+                )
+
+                if not qa_ok:
+                    # Sin respuesta completa/confiable de Gemini, no se acepta ningún
+                    # producto del lote. Se conserva la evidencia para revisión local.
+                    for ean_k, item in lote_qa:
+                        observacion_qa = {
+                            "ean": ean_k,
+                            "mercado": "AR",
+                            "dominio_origen": dominio_tienda or normalizar_dominio(item.get("url")) or tienda_norm,
+                            "tienda": tienda_norm,
+                            "nombre": item.get("nombre", ""),
+                            "marca": item.get("marca", ""),
+                            "cat1": item.get("cat1", ""),
+                            "cat2": item.get("cat2", ""),
+                            "precio": item.get("precio"),
+                            "moneda": None,
+                            "url": str(item.get("url") or "")[:400],
+                            "scraped_at": item.get("scraped_at") or datetime.now(timezone.utc).isoformat(),
+                            "errores_validacion": [mensaje_qa],
+                        }
+                        _guardar_observacion_local(
+                            conn, observacion_qa, estado="REVISION_GEMINI"
+                        )
+                        candidatos_ar.pop(ean_k, None)
+                    print(
+                        f"[CALIDAD CUARENTENA GEMINI] {len(lote_qa)} filas en revisión; "
+                        "Gemini no pudo emitir una decisión completa.",
+                        flush=True,
+                    )
+                else:
+                    rechazados_gemini = 0
+                    revision_gemini = 0
+                    for indice, (ean_k, item) in enumerate(lote_qa):
+                        decision = decisiones_qa[indice]
+                        estado_decision = decision["estado"]
+                        if estado_decision == "APROBADO":
+                            continue
+
+                        motivo = decision.get("motivo") or estado_decision
+                        observacion_qa = {
+                            "ean": ean_k,
+                            "mercado": "AR",
+                            "dominio_origen": dominio_tienda or normalizar_dominio(item.get("url")) or tienda_norm,
+                            "tienda": tienda_norm,
+                            "nombre": item.get("nombre", ""),
+                            "marca": item.get("marca", ""),
+                            "cat1": item.get("cat1", ""),
+                            "cat2": item.get("cat2", ""),
+                            "precio": item.get("precio"),
+                            "moneda": None,
+                            "url": str(item.get("url") or "")[:400],
+                            "scraped_at": item.get("scraped_at") or datetime.now(timezone.utc).isoformat(),
+                            "errores_validacion": [f"GEMINI_{estado_decision}: {motivo}"],
+                        }
+                        estado_local = (
+                            "RECHAZADO_CALIDAD_GEMINI"
+                            if estado_decision == "RECHAZADO"
+                            else "REVISION_GEMINI"
+                        )
+                        _guardar_observacion_local(conn, observacion_qa, estado=estado_local)
+                        candidatos_ar.pop(ean_k, None)
+                        if estado_decision == "RECHAZADO":
+                            rechazados_gemini += 1
+                        else:
+                            revision_gemini += 1
+
+                    if rechazados_gemini or revision_gemini:
+                        print(
+                            f"[CALIDAD CUARENTENA GEMINI] rechazados={rechazados_gemini} | "
+                            f"revision={revision_gemini}; solo APROBADO puede llegar a productos.",
+                            flush=True,
+                        )
+
+            # Las observaciones aprobadas o de otros mercados se sincronizan después
+            # de la auditoría Gemini del lote argentino.
             _sincronizar_observaciones_pendientes(sb, conn)
 
             if candidatos_ar:
