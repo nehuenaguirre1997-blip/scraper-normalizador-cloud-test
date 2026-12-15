@@ -297,8 +297,11 @@ def bucle_supervisor_worker() -> None:
                     break
                 if (time.time() - ultimo_latido) > MAX_SILENCIO_WORKER_SEG:
                     congelado = True
-                    registrar_log(f"[WATCHDOG] Worker sin actividad >{MAX_SILENCIO_WORKER_SEG}s. Reiniciando...")
-                    proc.kill()
+                    registrar_log(f"[WATCHDOG] Worker sin actividad >{MAX_SILENCIO_WORKER_SEG}s. Reiniciando forzado...")
+                    try:
+                        proc.kill()
+                        os.system('pkill -f scraper_')
+                    except Exception: pass
                     break
 
         if hot_reload or congelado:
