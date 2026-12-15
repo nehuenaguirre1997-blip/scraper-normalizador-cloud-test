@@ -43,6 +43,21 @@ class FakeSupabase:
         return FakeQuery(self, table_name)
 
 
+class PermissionDeniedQuery(FakeQuery):
+    def execute(self):
+        self.client.attempts += 1
+        raise RuntimeError("permission denied for table observaciones_productos (42501)")
+
+
+class PermissionDeniedSupabase(FakeSupabase):
+    def __init__(self):
+        super().__init__()
+        self.attempts = 0
+
+    def table(self, table_name):
+        return PermissionDeniedQuery(self, table_name)
+
+
 class MarketClassificationTests(unittest.TestCase):
     def setUp(self):
         self._cache = mercados._MAPA_CACHE
@@ -283,6 +298,49 @@ class SupabaseMarketIsolationTests(unittest.TestCase):
             conn.close()
             self.assertIn(("UNKNOWN", "REVISION"), estados)
             self.assertIn(("CL", "SINCRONIZADA"), estados)
+
+
+class ObservationRetryGuardTests(unittest.TestCase):
+    def test_permission_denied_stops_retries_and_keeps_observation_pending(self):
+        fake = PermissionDeniedSupabase()
+        previous = supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA
+        supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = False
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                db_path = os.path.join(tmp, "observaciones.db")
+                conn = sqlite3.connect(db_path)
+                conn.execute("""
+                    CREATE TABLE observaciones_mercado_pendientes (
+                        ean TEXT NOT NULL, mercado TEXT NOT NULL,
+                        dominio_origen TEXT NOT NULL, payload_json TEXT NOT NULL,
+                        estado TEXT NOT NULL, actualizado_en TEXT NOT NULL,
+                        PRIMARY KEY (ean, mercado, dominio_origen)
+                    )
+                """)
+                conn.execute(
+                    "INSERT INTO observaciones_mercado_pendientes VALUES (?, ?, ?, ?, ?, ?)",
+                    ("7790000000001", "AR", "tienda.com.ar",
+                     json.dumps({"ean": "7790000000001", "mercado": "AR",
+                                 "dominio_origen": "tienda.com.ar"}),
+                     "PENDIENTE", "2026-12-15T00:00:00Z"),
+                )
+                conn.commit()
+
+                self.assertEqual(
+                    supabase_sync._sincronizar_observaciones_pendientes(fake, conn), 0
+                )
+                self.assertEqual(
+                    supabase_sync._sincronizar_observaciones_pendientes(fake, conn), 0
+                )
+                estado = conn.execute(
+                    "SELECT estado FROM observaciones_mercado_pendientes"
+                ).fetchone()[0]
+                conn.close()
+
+                self.assertEqual(fake.attempts, 1)
+                self.assertEqual(estado, "PENDIENTE")
+        finally:
+            supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = previous
 
 
 if __name__ == "__main__":
