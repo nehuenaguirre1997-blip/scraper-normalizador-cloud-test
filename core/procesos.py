@@ -251,6 +251,13 @@ def gestionar_cola_slots() -> Dict[str, int]:
             if lanzar_scraper_dominio(dom_clean, respetar_tope=True):
                 activos = obtener_scrapers_activos()
                 cambio = True
+            else:
+                # No perder silenciosamente la tienda si hubo una carrera de slots,
+                # cierre concurrente o fallo de lanzamiento.
+                activos = obtener_scrapers_activos()
+                if dom_clean not in activos:
+                    pendientes.append(dom_clean)
+                cambio = True
         else:
             pendientes.append(dom_clean)
 
