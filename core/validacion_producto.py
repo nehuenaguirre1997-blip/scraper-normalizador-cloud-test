@@ -244,6 +244,7 @@ def auditar_lote_semantico_gemini(
         return True, {}, "GEMINI_QA_LOTE_VACIO"
     if len(productos) > 60:
         return False, {}, f"GEMINI_QA_LOTE_EXCEDE_LIMITE: {len(productos)} > 60"
+    import json
 
     muestra = []
     for indice, item in enumerate(productos):
