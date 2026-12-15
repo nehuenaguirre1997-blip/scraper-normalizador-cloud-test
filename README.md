@@ -646,6 +646,62 @@ No se declara un framework de testing (como pytest) en `requirements.txt`. El ar
 
 ---
 
+
+## Aprendizaje evolutivo, archivo VTEX y rendimiento
+
+### Archivo VTEX separado
+
+El triaje conserva las tiendas y registros cuya plataforma es VTEX en urls_vtex_analisis.json. El archivo se sobrescribe atómicamente en cada triaje y contiene el indicador usable_en_scraping: false. Es material de consulta para análisis manual; el worker no lo utiliza como entrada. La fuente original urls_con_ean_verificado.json no se modifica ni se borran sus URLs.
+
+### Cómo se construye el prompt de extracción
+
+El prompt final de cada tienda se compone en este orden:
+
+1. Contrato global de extracción: campos, EAN GS1 real, CLI/SQLite, paginación, sitemaps, cola priorizada, límites y comportamiento AIMD.
+2. Memoria evolutiva: patrones validados de la plataforma, patrones globales, reglas preventivas, antipatrones y categorías de fallos recurrentes.
+3. Sensores de radiografía: ponderaciones de keywords de EAN/marca/categoría, breadcrumbs, meta tags, límites de captura y fuentes que funcionaron para la plataforma.
+4. Radiografía de la tienda: HTML y JSON-LD observados, nodos relevantes, evidencias de EAN, breadcrumbs, enlaces internos, sitemap y parámetros sospechosos.
+5. Feedback del intento anterior y logs recientes, cuando se está corrigiendo una generación.
+
+La caché del prompt incluye una huella SHA-256 del contenido completo. Una modificación de memoria, sensores o radiografía produce una clave distinta y evita reutilizar una respuesta vieja para la misma tienda/EAN.
+
+### Cómo aprende el sistema
+
+- Cada rechazo de validación se clasifica (por ejemplo PRIORITY_QUEUE, PAGINATION, EAN_NOT_FOUND, MISSING_BRAND, BAD_CATEGORY, SYNTAX, SQLITE o TIMEOUT) y se guarda con plataforma, frecuencia, fecha, dominio y prevención propuesta.
+- Los fallos actualizan los sensores de forma acotada. Por ejemplo, fallos de marca elevan el peso de brand/marca/manufacturer; fallos de EAN amplían las palabras clave y la ventana de contexto; fallos de paginación elevan el presupuesto de enlaces internos, siempre con topes.
+- Los scrapers validados actualizan patrones de extracción y registran qué fuentes de datos dieron resultado.
+- La memoria local y la remota se fusionan por claves y patrones, sin reemplazar una lista de patrones de plataforma por otra incompleta. Los contadores se fusionan usando el máximo para evitar sumar dos veces el mismo respaldo.
+- El reparador del Guardián recibe la misma memoria que el sintetizador. La clave de caché del reparador también incorpora una huella de memoria.
+- Los fallos de sincronización de la memoria dejan un log interno con límite de frecuencia para que no pasen inadvertidos ni generen spam.
+
+La memoria es una ayuda basada en evidencia histórica, no una garantía de que dos sitios con la misma plataforma tengan el mismo HTML. La radiografía actual de cada dominio sigue teniendo prioridad sobre un patrón viejo.
+
+### Validador reforzado
+
+- La comprobación de paginación/cola usa AST de Python para comprobar llamadas ejecutables y señales de paginación; no acepta un comentario que solo mencione appendleft() o append().
+- Se exige la función extraer_producto.
+- Cuando hay EAN de referencia, el scraper debe devolver exactamente ese EAN en la ficha examinada.
+- La auditoría consulta exclusivamente el archivo indicado con --db; no puede tomar por error otra DB reciente del directorio.
+- La salida de la ejecución de prueba se escribe en un archivo de log mientras se supervisa SQLite, evitando el bloqueo por un stdout=PIPE no drenado.
+- La prueba mantiene los controles de EAN GS1, marca y categorías válidas, y exige al menos 10 productos válidos.
+
+### Logs internos por Telegram
+
+El Guardián conserva los últimos mensajes de CMD/worker y, cada 300 segundos, combina esa salida con las últimas líneas de los logs de scrapers activos. Envía a Telegram un máximo de 10 líneas, con secretos conocidos redactados. Se requiere que TELEGRAM_BOT_TOKEN y TELEGRAM_TEST_CHAT_ID o TELEGRAM_CHAT_ID estén configurados en GitHub Secrets.
+
+### Paralelismo y velocidad
+
+La concurrencia cloud configurada pasa a 8 scrapers simultáneos (antes 6), con MAX_PROCESOS_SIMULTANEOS como variable de ajuste. Esto es un aumento moderado para tareas HTTP mayormente I/O-bound. No equivale a crear más procesos de generación Gemini: la generación/validación de tiendas sigue siendo secuencial, mientras que los scrapers ya promovidos descargan en background.
+
+No se aumenta sin límite la concurrencia porque puede empeorar 429/403/503, consumo de memoria, escrituras SQLite y carga de los sitios de destino. Medir al menos dos o tres ejecuciones con 8 procesos y comparar productos nuevos/minuto, errores HTTP, tiempo de validación y memoria antes de subir más. La cola ahora conserva una tienda pendiente cuando falla un lanzamiento por carrera o por falta de slot.
+
+### Pruebas automáticas nuevas
+
+tests/test_evolution_learning.py cubre fusión de memoria por plataforma, clasificación de errores, archivo VTEX no ejecutable, validación AST, EAN GS1 y aislamiento de la DB de prueba. Se ejecuta con:
+
+python -m unittest discover -s tests -v
+
+
 ## Licencia
 
 No se identifica un archivo de licencia en el repositorio. Hasta que se agregue uno, no debe asumirse una licencia open source específica.
