@@ -1,3 +1,4 @@
+import ast
 import importlib.util
 import json
 import os
@@ -7,6 +8,7 @@ import sqlite3
 import subprocess
 import sys
 import time
+from collections import deque
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -66,18 +68,9 @@ def eliminar_archivo_seguro(ruta: str, reintentos: int = 5) -> None:
 
 
 def auditar_db_prueba(db_path: str, ts_inicio: float) -> Tuple[int, List[Dict[str, Any]], str]:
-    ruta_obj = db_path
+    # Auditar exclusivamente el --db de esta validación; nunca tomar otra DB por mtime.
+    ruta_obj = os.path.abspath(db_path)
     nota = ""
-    if not os.path.exists(ruta_obj):
-        out_abs = os.path.abspath(OUT_DIR)
-        for fn in os.listdir(out_abs):
-            if fn.endswith(".db"):
-                cand = os.path.join(out_abs, fn)
-                if os.path.getmtime(cand) >= (ts_inicio - 1.0):
-                    ruta_obj = cand
-                    nota = f" [AVISO: ignoró --db y usó {fn}]"
-                    break
-
     if not os.path.exists(ruta_obj):
         return 0, [], "No se creó el SQLite de prueba."
 
@@ -130,18 +123,58 @@ def auditar_db_prueba(db_path: str, ts_inicio: float) -> Tuple[int, List[Dict[st
 
 
 def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
-    with open(ruta_py, "r", encoding="utf-8") as f:
-        src = f.read().lower()
-    if any(t in src for t in ("ean_sintetico", "generar_ean", "calcular_ean", "fake_ean", "synthetic_ean")):
-        return False, "PROHIBIDO generar o calcular EANs sintéticos; extraer solo EAN real del HTML."
-    if not any(t in src for t in ("page", "p=", "pagina", "next", "pagin", "offset", "start=")):
-        return False, "Falta soporte de paginación en el código."
-    if not ("append(" in src and "appendleft(" in src):
-        return False, "No separa cola entre fichas (appendleft) y paginación (append)."
-    if ".xml" in src and "html.parser" in src and "<loc>" not in src:
-        return False, "Parsea sitemaps XML con html.parser en vez de <loc>."
-    return True, "OK"
+    """Valida estructura ejecutable con AST; no acepta comentarios como evidencia."""
+    try:
+        with open(ruta_py, "r", encoding="utf-8") as f:
+            src = f.read()
+        tree = ast.parse(src, filename=ruta_py)
+    except (OSError, SyntaxError) as exc:
+        return False, f"No se pudo analizar AST del scraper: {exc}"
 
+    funciones = {n.name for n in ast.walk(tree) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))}
+    if "extraer_producto" not in funciones:
+        return False, "Falta def extraer_producto(url, html)."
+
+    nombres = set()
+    llamadas = set()
+    literales = []
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.Name):
+            nombres.add(nodo.id.lower())
+        elif isinstance(nodo, ast.Attribute):
+            nombres.add(nodo.attr.lower())
+        elif isinstance(nodo, ast.Call):
+            if isinstance(nodo.func, ast.Attribute):
+                llamadas.add(nodo.func.attr.lower())
+            elif isinstance(nodo.func, ast.Name):
+                llamadas.add(nodo.func.id.lower())
+        elif isinstance(nodo, ast.Constant) and isinstance(nodo.value, str):
+            literales.append(nodo.value.lower())
+
+    prohibidos = {"ean_sintetico", "generar_ean", "calcular_ean", "fake_ean", "synthetic_ean"}
+    encontrados = sorted(prohibidos.intersection(nombres))
+    if encontrados:
+        return False, f"EAN sintético prohibido: {encontrados}."
+
+    # Las llamadas tienen que existir en el código; un texto/comentario no alcanza.
+    if "appendleft" not in llamadas or "append" not in llamadas:
+        return False, "NO_PRIORITY_QUEUE: faltan llamadas ejecutables appendleft() y append()."
+
+    señales_paginacion = {
+        "page", "pagina", "paginacion", "pagination", "next", "next_page",
+        "next_url", "offset", "start", "cursor", "sitemap", "iterparse",
+    }
+    hay_nombre = any(any(k in n for k in señales_paginacion) for n in nombres)
+    hay_url_param = any(
+        re.search(r"[?&](?:page|pagina|p|offset|start|cursor)=", literal)
+        or "sitemap" in literal
+        or "rel=next" in literal
+        or "next-page" in literal
+        for literal in literales
+    )
+    if not (hay_nombre or hay_url_param):
+        return False, "NO_PAGINATION_SIGNAL: no se detecta lógica de paginación/sitemap en el AST."
+    return True, "OK"
 
 def _validar_dict_producto(res: Dict[str, Any]) -> Tuple[bool, str]:
     c1 = str(res.get("cat1") or "").strip()
@@ -165,6 +198,7 @@ def validar_scraper_en_vivo(
     slug: str,
     url_muestra: str,
     html_muestra: str,
+    ean_esperado: Optional[str] = None,
 ) -> Tuple[bool, str, List[Dict[str, Any]], str, int]:
     ok_pag, msg_pag = verificar_soporte_paginacion(ruta_py)
     if not ok_pag:
@@ -202,6 +236,18 @@ def validar_scraper_en_vivo(
 
         if not algun_ok:
             return False, ultimo_err, [], "", 0
+
+        esperado = validar_ean_gs1(ean_esperado) if ean_esperado else None
+        if esperado:
+            eans_encontrados = {
+                validar_ean_gs1(cand.get("ean"))
+                for cand in candidatos if isinstance(cand, dict)
+            }
+            if esperado not in eans_encontrados:
+                return False, (
+                    f"EAN_REFERENCE_MISMATCH: la ficha debía extraer {esperado}, "
+                    f"pero devolvió {sorted(x for x in eans_encontrados if x)}."
+                ), [], "", 0
     except Exception as e:
         return False, f"Error en extraer_producto ({type(e).__name__}): {e}", [], "", 0
 
@@ -212,51 +258,53 @@ def validar_scraper_en_vivo(
     env_sub["PYTHONIOENCODING"] = "utf-8"
     inicio = time.time()
 
-    proc = subprocess.Popen(
-        [sys.executable, "-u", os.path.abspath(ruta_py), "--max-productos", str(MIN_PRODUCTOS_VALIDACION), "--db", test_db],
-        cwd=os.path.abspath(OUT_DIR),
-        stdout=subprocess.PIPE,
-        stderr=subprocess.STDOUT,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        env=env_sub,
-    )
-
-    logs: List[str] = []
+    # Redirigir a archivo evita bloquear el crawler si se llena un PIPE sin lector.
+    log_test_path = os.path.abspath(os.path.join(OUT_DIR, f"test_{slug}.log"))
+    inicio = time.time()
+    proc = None
+    logs_txt = ""
     timed_out = False
+    with open(log_test_path, "w", encoding="utf-8", errors="replace") as f_log:
+        proc = subprocess.Popen(
+            [sys.executable, "-u", os.path.abspath(ruta_py), "--max-productos",
+             str(MIN_PRODUCTOS_VALIDACION), "--db", test_db],
+            cwd=os.path.abspath(OUT_DIR),
+            stdin=subprocess.DEVNULL,
+            stdout=f_log,
+            stderr=subprocess.STDOUT,
+            env=env_sub,
+        )
 
-    while True:
-        if proc.stdout is not None and proc.poll() is not None:
-            resto = proc.stdout.read()
-            if resto:
-                logs.extend(resto.splitlines())
+        while True:
+            cant_ok, _muestras_ok, _ = auditar_db_prueba(test_db, inicio)
+            if cant_ok >= MIN_PRODUCTOS_VALIDACION:
+                if proc.poll() is None:
+                    proc.terminate()
+                    try:
+                        proc.wait(timeout=3)
+                    except subprocess.TimeoutExpired:
+                        proc.kill()
+                        proc.wait(timeout=2)
+                break
 
-        cant_ok, muestras_ok, _ = auditar_db_prueba(test_db, inicio)
-        if cant_ok >= MIN_PRODUCTOS_VALIDACION:
-            if proc.poll() is None:
-                proc.terminate()
-                try:
-                    proc.wait(timeout=3)
-                except subprocess.TimeoutExpired:
-                    proc.kill()
-            break
+            if proc.poll() is not None:
+                break
 
-        if proc.poll() is not None:
-            break
-
-        if (time.time() - inicio) > TIMEOUT_PRUEBA_SEG:
-            timed_out = True
-            proc.kill()
-            proc.wait()
-            break
-
-        time.sleep(1.2)
+            if (time.time() - inicio) > TIMEOUT_PRUEBA_SEG:
+                timed_out = True
+                proc.kill()
+                proc.wait(timeout=5)
+                break
+            time.sleep(0.8)
 
     duracion = int(time.time() - inicio)
     cant_ok, muestras_ok, diag_db = auditar_db_prueba(test_db, inicio)
-    rc = proc.returncode if proc.returncode is not None else -1
-    logs_txt = "\n".join(logs[-25:])
+    rc = proc.returncode if proc and proc.returncode is not None else -1
+    try:
+        with open(log_test_path, "r", encoding="utf-8", errors="replace") as f:
+            logs_txt = "".join(deque(f, maxlen=25))
+    except OSError:
+        logs_txt = ""
 
     if cant_ok >= MIN_PRODUCTOS_VALIDACION:
         return True, f"OK ({cant_ok} productos + paginación en {duracion}s)", muestras_ok, logs_txt, duracion
