@@ -87,6 +87,22 @@ class MarketClassificationTests(unittest.TestCase):
         result = mercados.clasificar_dominio("tienda.mx", mercado_hint="AR")
         self.assertEqual(result["mercado"], "MX")
 
+    def test_geographic_tld_overrides_stale_saved_map_entry(self):
+        mapa = {
+            "schema_version": 1,
+            "dominios": {
+                "tienda.cl": {
+                    "mercado": "AR",
+                    "confianza": 1.0,
+                    "fuente": "registro_verificado",
+                    "evidencias": ["dato histórico contradictorio"],
+                }
+            },
+        }
+        result = mercados.clasificar_dominio("tienda.cl", mapa)
+        self.assertEqual(result["mercado"], "CL")
+        self.assertEqual(result["fuente"], "tld")
+
     def test_manual_override_classifies_generic_domain(self):
         mapa = {
             "schema_version": 1,
