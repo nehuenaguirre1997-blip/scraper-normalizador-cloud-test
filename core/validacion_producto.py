@@ -164,3 +164,51 @@ def validar_producto_catalogo(
     # Mantiene los motivos determinísticos sin duplicados ni valores originales.
     motivos = list(dict.fromkeys(motivos))
     return not motivos, motivos
+
+def validar_lote_normalizado(
+    eans_esperados: List[Any],
+    productos: List[Dict[str, Any]],
+    nombre_key: str = "nombre",
+    tienda_origen: Any = "",
+    dominio_origen: Any = "",
+) -> Tuple[bool, List[str]]:
+    """Comprueba que Gemini no invente, omita, duplique ni mezcle EANs/campos."""
+    esperados_lista = [re.sub(r"\\D", "", str(x or "")) for x in eans_esperados]
+    esperados = set(esperados_lista)
+    motivos: List[str] = []
+    if not esperados or len(esperados) != len(esperados_lista):
+        motivos.append("EAN_ORIGEN_VACIO_O_DUPLICADO")
+    if not isinstance(productos, list):
+        return False, motivos + ["RESPUESTA_GEMINI_NO_ES_LISTA"]
+
+    encontrados: List[str] = []
+    for indice, producto in enumerate(productos):
+        if not isinstance(producto, dict):
+            motivos.append(f"ITEM_{indice}_NO_ES_OBJETO")
+            continue
+        ean = re.sub(r"\\D", "", str(producto.get("ean") or ""))
+        encontrados.append(ean)
+        if ean not in esperados:
+            motivos.append(f"ITEM_{indice}_EAN_NO_PROVIENE_DE_LA_ENTRADA")
+        registro = {
+            "ean": ean,
+            "nombre": producto.get(nombre_key),
+            "marca": producto.get("marca"),
+            "cat1": producto.get("cat1"),
+            "cat2": producto.get("cat2"),
+            "url": producto.get("url", ""),
+        }
+        ok, errores = validar_producto_catalogo(
+            registro,
+            tienda_origen=tienda_origen,
+            dominio_origen=dominio_origen,
+        )
+        if not ok:
+            motivos.extend(f"ITEM_{indice}_{error}" for error in errores)
+
+    if len(encontrados) != len(set(encontrados)):
+        motivos.append("EAN_DUPLICADO_EN_RESPUESTA_GEMINI")
+    faltantes = esperados - set(encontrados)
+    if faltantes:
+        motivos.append(f"EAN_OMITIDOS_POR_GEMINI_{len(faltantes)}")
+    return not motivos, list(dict.fromkeys(motivos))
