@@ -10,6 +10,12 @@ from config import REPORTE_FILE, VTEX_ARCHIVE_FILE
 from core.memoria_evolutiva import cargar_progreso, guardar_progreso
 from core.procesos import quitar_www
 from core.supabase_sync import cargar_estado_cloud, guardar_estado_cloud
+from core.mercados import (
+    cargar_mapa_mercados,
+    clasificar_dominio,
+    registrar_clasificacion_verificada,
+    guardar_mapa_mercados,
+)
 
 RUBROS_ALTO_VALOR = (
     "super", "almacen", "farmacia", "perfumeria", "ferreteria", "mayorista",
@@ -59,68 +65,116 @@ def _guardar_json_atomico(ruta: str, payload: Dict[str, Any]) -> None:
     os.replace(temporal, ruta)
 
 
-def normalizar_tiendas_entrada(data: Dict[str, Any]) -> List[Dict[str, Any]]:
+def normalizar_tiendas_entrada(
+    data: Dict[str, Any],
+    mapa_mercados: Dict[str, Any] | None = None,
+) -> List[Dict[str, Any]]:
     """
-    Separa VTEX del flujo ejecutable y conserva el material original para análisis.
-    El archivo de archivo VTEX nunca se consulta como entrada del scraper.
+    Consolida tiendas conservando mercado, evidencias y URLs históricas.
+    La función no borra ni descarta tiendas internacionales/desconocidas.
     """
     agrupadas: Dict[str, Dict[str, Any]] = {}
     vtex_tiendas: List[Dict[str, Any]] = []
     vtex_registros: List[Dict[str, Any]] = []
+    mapa = mapa_mercados or cargar_mapa_mercados(remoto=True)
 
     def es_vtex(item: Dict[str, Any]) -> bool:
         return str(item.get("plataforma", "")).strip().upper() == "VTEX"
 
-    for t in data.get("tiendas_agrupadas", []):
-        if not isinstance(t, dict):
-            continue
-        if es_vtex(t):
-            vtex_tiendas.append(copy.deepcopy(t))
-            continue
-        dom = quitar_www(str(t.get("dominio") or ""))
-        if not dom:
-            continue
-        bucket = agrupadas.setdefault(
-            dom,
-            {"dominio": dom, "plataforma": t.get("plataforma", "Desconocida"), "urls_muestra": []},
-        )
-        existentes = {m.get("url") for m in bucket["urls_muestra"]}
-        for m in t.get("urls_muestra", []):
-            if isinstance(m, dict) and m.get("url") and m["url"] not in existentes:
-                bucket["urls_muestra"].append(copy.deepcopy(m))
-                existentes.add(m["url"])
+    def clasificar(dom: str, fuente: Dict[str, Any]) -> Dict[str, Any]:
+        estado = str(fuente.get("estado_mercado") or "").upper()
+        fuente_clasif = str(fuente.get("fuente_mercado") or "")
+        hint = ""
+        if estado in {"AR_ACTIVO", "INTERNACIONAL"} and fuente_clasif in {
+            "evidencia_html", "tld", "manual", "registro_verificado"
+        }:
+            hint = str(fuente.get("mercado") or "")
+        return clasificar_dominio(dom, mapa, mercado_hint=hint)
 
-    for key_lista in ("urls", "resultados", "items"):
-        if not isinstance(data.get(key_lista), list):
+    def obtener_bucket(dom: str, fuente: Dict[str, Any]) -> Dict[str, Any]:
+        dom = quitar_www(dom)
+        clasif = clasificar(dom, fuente)
+        bucket = agrupadas.setdefault(dom, {
+            "dominio": dom,
+            "plataforma": fuente.get("plataforma", "Desconocida"),
+            "urls_muestra": [],
+            "mercado": clasif["mercado"],
+            "estado_mercado": clasif["estado"],
+            "confianza_mercado": clasif["confianza"],
+            "fuente_mercado": clasif["fuente"],
+            "evidencias_mercado": list(clasif["evidencias"]),
+        })
+        if clasif["mercado"] != "UNKNOWN" and (
+            bucket.get("mercado") == "UNKNOWN"
+            or float(clasif["confianza"]) >= float(bucket.get("confianza_mercado", 0.0))
+        ):
+            bucket.update({
+                "mercado": clasif["mercado"],
+                "estado_mercado": clasif["estado"],
+                "confianza_mercado": clasif["confianza"],
+                "fuente_mercado": clasif["fuente"],
+                "evidencias_mercado": list(clasif["evidencias"]),
+            })
+        if fuente.get("plataforma"):
+            bucket["plataforma"] = fuente["plataforma"]
+        return bucket
+
+    for tienda in data.get("tiendas_agrupadas", []):
+        if not isinstance(tienda, dict):
             continue
-        for item in data[key_lista]:
+        if es_vtex(tienda):
+            vtex_tiendas.append(copy.deepcopy(tienda))
+            continue
+        dominio = quitar_www(str(tienda.get("dominio") or ""))
+        if not dominio:
+            continue
+        bucket = obtener_bucket(dominio, tienda)
+        urls_existentes = {m.get("url") for m in bucket["urls_muestra"]}
+        for muestra in tienda.get("urls_muestra", []):
+            if isinstance(muestra, dict) and muestra.get("url") and muestra["url"] not in urls_existentes:
+                bucket["urls_muestra"].append(copy.deepcopy(muestra))
+                urls_existentes.add(muestra["url"])
+
+    # Acepta tanto formatos históricos como el formato acumulativo actual del extractor.
+    for clave in ("urls", "resultados", "items", "todas_las_urls_verificadas"):
+        if not isinstance(data.get(clave), list):
+            continue
+        for item in data[clave]:
             if not isinstance(item, dict):
                 continue
             if es_vtex(item):
-                vtex_registros.append({"origen": key_lista, "registro": copy.deepcopy(item)})
+                vtex_registros.append({"origen": clave, "registro": copy.deepcopy(item)})
                 continue
-            u = str(item.get("url") or "").strip()
-            ean = str(item.get("ean") or "").strip()
-            if not u or not ean:
+            url = str(item.get("url") or "").strip()
+            ean = str(item.get("ean") or item.get("ean_buscado") or "").strip()
+            if not url or not ean:
                 continue
-            dom = quitar_www(urlparse(u).netloc)
-            if not dom:
+            dominio = quitar_www(urlparse(url).netloc)
+            if not dominio:
                 continue
-            bucket = agrupadas.setdefault(
-                dom,
-                {"dominio": dom, "plataforma": item.get("plataforma", "Desconocida"), "urls_muestra": []},
-            )
-            if u not in {m.get("url") for m in bucket["urls_muestra"]}:
+            bucket = obtener_bucket(dominio, item)
+            if url not in {m.get("url") for m in bucket["urls_muestra"]}:
                 bucket["urls_muestra"].append({
-                    "url": u,
+                    "url": url,
                     "ean": ean,
-                    "producto": item.get("producto", item.get("nombre", "")),
+                    "producto": item.get("producto", item.get("nombre", item.get("producto_referencia", ""))),
                     "rubro": item.get("rubro", ""),
                     "ubicacion_ean": item.get("ubicacion_ean", []),
+                    "mercado": item.get("mercado", bucket.get("mercado", "UNKNOWN")),
                 })
 
-    # Se sobrescribe de forma atómica en cada triaje para que el archivo no acumule
-    # datos obsoletos. No se importa ni se utiliza después como input operativo.
+    mapa_actualizado = mapa
+    for tienda in agrupadas.values():
+        mapa_actualizado = registrar_clasificacion_verificada(mapa_actualizado, {
+            "dominio": tienda["dominio"],
+            "mercado": tienda.get("mercado"),
+            "confianza": tienda.get("confianza_mercado", 0.0),
+            "fuente": tienda.get("fuente_mercado", "registro_verificado"),
+            "evidencias": tienda.get("evidencias_mercado", []),
+        })
+    if mapa_actualizado != mapa:
+        guardar_mapa_mercados(mapa_actualizado, sincronizar_cloud=True)
+
     archivo_vtex = {
         "schema_version": 1,
         "uso": "solo_analisis_usuario",
@@ -132,16 +186,17 @@ def normalizar_tiendas_entrada(data: Dict[str, Any]) -> List[Dict[str, Any]]:
         "total_registros": len(vtex_registros),
     }
     _guardar_json_atomico(VTEX_ARCHIVE_FILE, archivo_vtex)
-    # Persistencia remota para análisis posterior; nunca se carga como input operativo.
     guardar_estado_cloud("urls_vtex_analisis", archivo_vtex)
     if vtex_tiendas or vtex_registros:
         print(
-            f"[VTEX ARCHIVO] Conservadas {len(vtex_tiendas)} tiendas y "
-            f"{len(vtex_registros)} registros en {VTEX_ARCHIVE_FILE}; excluidos del scraping.",
+            f"[VTEX ARCHIVO] Conservadas {len(vtex_tiendas)} tiendas y {len(vtex_registros)} registros "
+            f"en {VTEX_ARCHIVE_FILE}; excluidos del scraping.",
             flush=True,
         )
 
     return list(agrupadas.values())
+
+
 
 def calcular_score_conveniencia(tienda: Dict[str, Any], memoria: Dict[str, Any]) -> Tuple[int, str]:
     dom = tienda["dominio"].lower()
@@ -150,13 +205,21 @@ def calcular_score_conveniencia(tienda: Dict[str, Any], memoria: Dict[str, Any])
     score = 0
     razones: List[str] = []
 
-    if any(bad in dom for bad in DOMINIOS_BLOQUEADOS_TRIAJE) or dom.endswith(TLDS_EXTRANJEROS_EXCLUIR):
-        return -100, "dominio bloqueado o extranjero"
+    estado = str(tienda.get("estado_mercado") or "").upper()
+    fuente_clasif = str(tienda.get("fuente_mercado") or "")
+    hint = str(tienda.get("mercado") or "") if (
+        estado in {"AR_ACTIVO", "INTERNACIONAL"}
+        and fuente_clasif in {"evidencia_html", "tld", "manual", "registro_verificado"}
+    ) else ""
+    clasif = clasificar_dominio(dom, cargar_mapa_mercados(remoto=True), mercado_hint=hint)
+    if any(bad in dom for bad in DOMINIOS_BLOQUEADOS_TRIAJE):
+        return -100, "dominio bloqueado"
+    if clasif["mercado"] != "AR":
+        return -100, f"mercado {clasif['mercado']} ({clasif['estado']})"
 
-    es_ar = dom.endswith(".ar")
-    if es_ar:
-        score += 20
-        razones.append("dominio .ar")
+    es_ar = True
+    score += 20
+    razones.append(f"mercado AR ({clasif['fuente']})")
 
     n_muestras = len(muestras)
     score += min(45, n_muestras * 9)
@@ -193,25 +256,72 @@ def obtener_pendientes_ordenadas(
         | set(progreso.get("saltados", []))
         | set(progreso.get("descartados_triaje", []))
     )
-
+    cola_internacional = progreso.setdefault("cola_internacional", [])
+    cola_revision = progreso.setdefault("cola_revision_mercado", [])
+    clasificaciones = progreso.setdefault("mercados_tiendas", {})
     evaluadas: List[Tuple[int, str, Dict[str, Any]]] = []
     cambio_prog = False
+    mapa = cargar_mapa_mercados(remoto=True)
 
-    for t in todas_tiendas:
-        if t["dominio"] in ya_procesadas:
-            continue
-        sc, motivo = calcular_score_conveniencia(t, memoria)
-        if sc < 0:
-            progreso.setdefault("descartados_triaje", []).append(t["dominio"])
+    def agregar_unico(lista: List[str], dominio: str) -> None:
+        if dominio not in lista:
+            lista.append(dominio)
+
+    def quitar_de_lista(lista: List[str], dominio: str) -> List[str]:
+        return [d for d in lista if quitar_www(str(d)) != dominio]
+
+    for tienda in todas_tiendas:
+        dominio = quitar_www(tienda["dominio"])
+        estado = str(tienda.get("estado_mercado") or "").upper()
+        fuente_clasif = str(tienda.get("fuente_mercado") or "")
+        hint = str(tienda.get("mercado") or "") if (
+            estado in {"AR_ACTIVO", "INTERNACIONAL"}
+            and fuente_clasif in {"evidencia_html", "tld", "manual", "registro_verificado"}
+        ) else ""
+        clasif = clasificar_dominio(dominio, mapa, mercado_hint=hint)
+        tienda.update({
+            "mercado": clasif["mercado"],
+            "estado_mercado": clasif["estado"],
+            "confianza_mercado": clasif["confianza"],
+            "fuente_mercado": clasif["fuente"],
+            "evidencias_mercado": clasif["evidencias"],
+        })
+        clasificaciones[dominio] = {
+            "mercado": clasif["mercado"],
+            "estado": clasif["estado"],
+            "confianza": clasif["confianza"],
+            "fuente": clasif["fuente"],
+            "evidencias": clasif["evidencias"],
+        }
+
+        if clasif["mercado"] != "AR":
+            if clasif["mercado"] == "UNKNOWN":
+                agregar_unico(cola_revision, dominio)
+            else:
+                agregar_unico(cola_internacional, dominio)
+            nueva_cola = quitar_de_lista(progreso.setdefault("cola_ejecucion", []), dominio)
+            if nueva_cola != progreso["cola_ejecucion"]:
+                progreso["cola_ejecucion"] = nueva_cola
             cambio_prog = True
             continue
-        evaluadas.append((sc, motivo, t))
+
+        cola_internacional[:] = quitar_de_lista(cola_internacional, dominio)
+        cola_revision[:] = quitar_de_lista(cola_revision, dominio)
+        if dominio in ya_procesadas:
+            continue
+        sc, motivo = calcular_score_conveniencia(tienda, memoria)
+        if sc < 0:
+            agregar_unico(progreso.setdefault("descartados_triaje", []), dominio)
+            cambio_prog = True
+            continue
+        evaluadas.append((sc, motivo, tienda))
 
     if cambio_prog:
         guardar_progreso(progreso, sync_nube=True)
 
     evaluadas.sort(key=lambda x: x[0], reverse=True)
     return evaluadas
+
 
 
 def cargar_reporte() -> List[Dict[str, Any]]:
