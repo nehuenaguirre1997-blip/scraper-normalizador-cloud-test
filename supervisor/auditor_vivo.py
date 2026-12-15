@@ -292,6 +292,9 @@ def ejecutar_bucle_auditor(
                 json.dump(estado_previo, f, ensure_ascii=False, indent=2)
 
         except Exception as e:
-            log_fn(f"[Aviso Auditor] {e}")
+            import traceback
+            tb = [l.strip() for l in traceback.format_exc().splitlines() if "File " in l]
+            origen = tb[-1] if tb else "desconocido"
+            log_fn(f"[Aviso Auditor] {e} | {origen}")
 
         time.sleep(INTERVALO_AUDITORIA_VIVA_SEG)
