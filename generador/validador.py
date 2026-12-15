@@ -13,10 +13,10 @@ from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
 
 from config import MEMORIA_PATRONES_FILE, OUT_DIR
-from core.memoria_evolutiva import LOCK_ESTADO, _leer_o_hidratar_json
+from core.memoria_evolutiva import LOCK_ESTADO, _leer_o_hidratar_json, _escribir_json_atomico
 from core.procesos import lanzar_scraper_dominio, obtener_scrapers_activos, slug_dominio
 from core.supabase_sync import guardar_estado_cloud, sincronizar_db_sqlite_a_supabase
-from generador.radiografia import cargar_sensores_evolutivos, guardar_sensores_evolutivos
+from generador.radiografia import cargar_sensores_evolutivos, guardar_sensores_evolutivos, registrar_exito_sensor
 from generador.sintetizador import DEFAULT_MEMORIA
 
 MIN_PRODUCTOS_VALIDACION = 10
@@ -361,14 +361,14 @@ def evolucionar_tras_exito(
         bucket["patrones"].sort(key=lambda x: x.get("score", 0), reverse=True)
         bucket["patrones"] = bucket["patrones"][:5]
 
-        with open(MEMORIA_PATRONES_FILE, "w", encoding="utf-8") as f:
-            json.dump(memoria, f, ensure_ascii=False, indent=2)
+        _escribir_json_atomico(MEMORIA_PATRONES_FILE, memoria)
 
     guardar_estado_cloud("memoria_patrones", memoria)
 
     sensores = cargar_sensores_evolutivos()
     sensores["corridas_analizadas"] = int(sensores.get("corridas_analizadas", 0)) + 1
     guardar_sensores_evolutivos(sensores, sync_nube=True)
+    registrar_exito_sensor(plat_key, fuentes or ["HTML_BS4"])
 
 
 def promover_y_lanzar_scraper(dominio: str, slug: str) -> str:
