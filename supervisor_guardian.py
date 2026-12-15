@@ -242,6 +242,7 @@ def bucle_supervisor_worker() -> None:
             _reiniciar_proceso_actual()
 
         if debe_iniciar_cierre_limpio():
+            registrar_log("[ALERTA] Disparador inactivo detectado. Forzando reinicio de ciclo.")
             ejecutar_cierre_limpio_cloud("Ventana de tiempo GitHub Actions alcanzada (listo para próximo disparo)")
             return
 
