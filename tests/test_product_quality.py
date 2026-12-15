@@ -46,6 +46,13 @@ class DeterministicProductQualityTests(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("MARCA_COINCIDE_CON_TIENDA_ORIGEN", motivos)
 
+    def test_rejects_text_mixed_into_ean_field(self):
+        ok, motivos = validar_producto_catalogo(
+            producto(ean="SKU-4006381333931")
+        )
+        self.assertFalse(ok)
+        self.assertIn("EAN_INVALIDO_GS1", motivos)
+
     def test_rejects_cms_platform_as_brand(self):
         ok, motivos = validar_producto_catalogo(
             producto(marca="Tienda Mitre PrestaShop 8.2", cat1="Aceites", cat2="Sal")
