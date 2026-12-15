@@ -275,6 +275,8 @@ def sincronizar_db_sqlite_a_supabase(db_path: str, tienda_origen: str = "") -> i
                 conn.close()
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                 _rotar_tienda_repetida(tienda_norm, umbral_tienda)
+                # Forzar reinicio de ciclo si el estancamiento es persistente
+                os._exit(1)
                 return total_nuevos_reales
 
         conn.close()
