@@ -2,8 +2,9 @@ import os
 import sqlite3
 import tempfile
 import unittest
+from types import SimpleNamespace
 
-from ops.auditoria_historica_mercados import auditar_bases_locales, _bucket
+from ops.auditoria_historica_mercados import auditar_bases_locales, auditar_supabase, _bucket
 
 
 class HistoricalMarketAuditTests(unittest.TestCase):
@@ -87,6 +88,72 @@ class HistoricalMarketAuditTests(unittest.TestCase):
                 conn.close()
                 self.assertEqual(esquemas_antes[path], esquema_despues)
                 self.assertIn("productos", tablas)
+
+
+
+class FakeAuditQuery:
+    def __init__(self, table_name, rows):
+        self.table_name = table_name
+        self.rows = rows
+
+    def select(self, *args, **kwargs):
+        return self
+
+    def order(self, *args, **kwargs):
+        return self
+
+    def range(self, *args, **kwargs):
+        return self
+
+    def limit(self, *args, **kwargs):
+        return self
+
+    def execute(self):
+        if self.table_name == "productos":
+            return SimpleNamespace(data=self.rows, count=len(self.rows))
+        return SimpleNamespace(data=[], count=0)
+
+
+class FakeAuditSupabase:
+    def __init__(self, rows):
+        self.rows = rows
+
+    def table(self, table_name):
+        return FakeAuditQuery(table_name, self.rows)
+
+
+class SupabaseCandidateBreakdownTests(unittest.TestCase):
+    def test_candidate_eans_are_counted_by_unknown_store_without_exposing_eans(self):
+        rows = [
+            {"ean": "EAN-1", "tienda": "unknown-shop.com", "url": "https://unknown-shop.com/p/1"},
+            {"ean": "EAN-1", "tienda": "unknown-shop.com", "url": "https://unknown-shop.com/p/2"},
+            {"ean": "EAN-2", "tienda": "unknown-shop.com", "url": "https://unknown-shop.com/p/3"},
+            {"ean": "EAN-1", "tienda": "local-shop.com.ar", "url": "https://local-shop.com.ar/p/4"},
+        ]
+        reporte = auditar_supabase(
+            FakeAuditSupabase(rows),
+            mapa_slugs={},
+            mapa_mercados={"schema_version": 1, "dominios": {}},
+            eans_locales_ar={"EAN-1"},
+            page_size=20,
+        )
+
+        self.assertEqual(reporte["filas_no_ar_con_contraparte_local_ar"]["UNKNOWN"], 2)
+        self.assertEqual(reporte["eans_no_ar_con_contraparte_local_ar"]["UNKNOWN"], 1)
+        por_dominio = {
+            item["dominio"]: item for item in reporte["dominios_con_registros"]
+        }
+        self.assertEqual(
+            por_dominio["unknown-shop.com"]["filas_no_ar_con_contraparte_local_ar"], 2
+        )
+        self.assertEqual(
+            por_dominio["unknown-shop.com"]["eans_no_ar_con_contraparte_local_ar"], 1
+        )
+        self.assertEqual(
+            por_dominio["local-shop.com.ar"]["eans_no_ar_con_contraparte_local_ar"], 0
+        )
+        self.assertNotIn("EAN-1", str(reporte))
+        self.assertNotIn("EAN-2", str(reporte))
 
 
 if __name__ == "__main__":
