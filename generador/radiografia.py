@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import re
+from datetime import datetime, timezone
 from typing import Any, Dict, List, Tuple
 from urllib.parse import urljoin, urlparse
 
@@ -76,7 +77,7 @@ def registrar_fallo_sensor(plataforma: str, error_key: str, detalle: str = "") -
     plat = (plataforma or "GENERAL").strip() or "GENERAL"
     fila = sensores["aprendizaje_fallos"].setdefault(plat, {})
     fila[error_key] = int(fila.get(error_key, 0)) + 1
-    fila["ultima_vez"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()
+    fila["ultima_vez"] = datetime.now(timezone.utc).isoformat()
     if detalle:
         fila["ultimo_detalle"] = str(detalle)[:220]
 
