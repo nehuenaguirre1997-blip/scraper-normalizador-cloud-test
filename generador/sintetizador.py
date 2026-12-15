@@ -15,6 +15,7 @@ DEFAULT_MEMORIA: Dict[str, Any] = {
     "patrones_globales": [],
     "anti_patrones": {},
     "reglas_evolutivas_globales": [],
+    "errores_recurrentes": [],
 }
 
 REGLAS_SCRAPER_PROMPT = """
