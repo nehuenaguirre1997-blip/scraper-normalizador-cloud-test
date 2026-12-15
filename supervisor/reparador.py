@@ -16,6 +16,7 @@ from pydantic import BaseModel, Field
 from config import BACKUP_DIR, MAX_PROCESOS_SIMULTANEOS, OUT_DIR
 from core.gemini_pool import consultar_gemini_con_pool
 from core.memoria_evolutiva import registrar_aprendizaje_evolutivo
+from generador.sintetizador import construir_contexto_memoria_compacto
 from core.procesos import (
     construir_mapa_slug_a_dominio,
     detener_scraper_dominio,
@@ -97,11 +98,18 @@ def consultar_gemini_reparacion(
     )
 
     tipo = str(contexto.get("tipo", ""))
+    memoria_ctx = construir_contexto_memoria_compacto(str(contexto.get("plataforma", "GENERAL")))
+    prompt += (
+        "\\n\\nMEMORIA EVOLUTIVA OBLIGATORIA PARA ESTA REPARACIÓN:\\n"
+        + (memoria_ctx or "Sin memoria específica disponible.")
+        + "\\nNo repitas automáticamente un parche que ya falló; identifica qué evidencia nueva cambia la hipótesis."
+    )
     if tipo == "DIAGNOSTICO_LOG_AUTONOMO":
         clave_cache = ""
     else:
         huella_cod = hashlib.md5(str(contexto.get("codigo_scraper", "")).encode("utf-8", errors="ignore")).hexdigest()[:10]
-        clave_cache = f"rep:{tipo}:{contexto.get('dominio', '')}:{huella_cod}:{str(contexto.get('detalle_error', ''))[:80]}"
+        huella_mem = hashlib.sha256(memoria_ctx.encode("utf-8")).hexdigest()[:10]
+        clave_cache = f"rep:{tipo}:{contexto.get('dominio', '')}:{huella_cod}:{huella_mem}:{str(contexto.get('detalle_error', ''))[:80]}"
 
     raw_json, modelo_usado = consultar_gemini_con_pool(
         prompt=prompt,
