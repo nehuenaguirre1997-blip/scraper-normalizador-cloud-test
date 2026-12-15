@@ -65,7 +65,11 @@ def _dominio_base(valor: Any) -> str:
 
 
 def _validar_ean_gs1(valor: Any) -> bool:
-    digitos = re.sub(r"\D", "", str(valor or ""))
+    # El EAN es un identificador numérico; no extraer dígitos de textos mezclados.
+    bruto = str(valor or "").strip()
+    if not bruto.isdigit():
+        return False
+    digitos = bruto
     if len(digitos) not in (8, 12, 13, 14) or len(set(digitos)) == 1:
         return False
     if len(digitos) == 13 and digitos[:2] in {str(i) for i in range(20, 30)}:
