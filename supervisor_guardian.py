@@ -16,6 +16,7 @@ from config import (
     EN_CLOUD,
     EXIT_CODE_INCIDENTE_SCRAPER,
     INCIDENTE_FILE,
+    INTERVALO_LOGS_CMD_SEG,
     LIVE_LOG_FILE,
     MAX_INTENTOS_SIN_MEJORA,
     MAX_INTENTOS_TOTALES_CON_PROGRESO,
@@ -54,15 +55,18 @@ from supervisor.reparador import (
 
 LOCK_LOG = threading.Lock()
 BUFFER_LOG: deque[str] = deque(maxlen=250)
+BUFFER_CMD_LOG: deque[Tuple[float, str]] = deque(maxlen=160)
 EVENTO_REINICIAR_WORKER = threading.Event()
 EVENTO_AUTORESTART_GUARDIAN = threading.Event()
 CALLBACK_CHAT_UI: Optional[Callable[[str, str], None]] = None
 
 
-def registrar_log(mensaje: str, consola: bool = True) -> None:
+def registrar_log(mensaje: str, consola: bool = True, desde_cmd: bool = False) -> None:
     linea = f"[{datetime.now().strftime('%H:%M:%S')}] {mensaje.rstrip()}"
     with LOCK_LOG:
         BUFFER_LOG.append(linea)
+        if desde_cmd:
+            BUFFER_CMD_LOG.append((time.time(), linea))
         try:
             with open(LIVE_LOG_FILE, "a", encoding="utf-8") as f:
                 f.write(linea + "\n")
@@ -75,6 +79,71 @@ def registrar_log(mensaje: str, consola: bool = True) -> None:
 def obtener_ultimos_logs(n: int = 80) -> str:
     with LOCK_LOG:
         return "\n".join(list(BUFFER_LOG)[-n:])
+
+
+def _tail_archivo(ruta: str, cantidad: int = 4) -> list[str]:
+    try:
+        with open(ruta, "rb") as f:
+            f.seek(0, os.SEEK_END)
+            posicion = f.tell()
+            bloque = b""
+            while posicion > 0 and bloque.count(b"\n") <= cantidad:
+                paso = min(4096, posicion)
+                posicion -= paso
+                f.seek(posicion)
+                bloque = f.read(paso) + bloque
+        return bloque.decode("utf-8", errors="replace").splitlines()[-cantidad:]
+    except Exception:
+        return []
+
+
+def obtener_ultimos_logs_cmd(n: int = 10) -> str:
+    entradas: list[Tuple[float, str]] = []
+    with LOCK_LOG:
+        entradas.extend(list(BUFFER_CMD_LOG)[-80:])
+
+    # Los scrapers se ejecutan como procesos independientes y escriben su propio
+    # log_*.txt. Capturamos el tail de cada proceso vivo y lo unimos al stdout worker.
+    try:
+        for dominio in obtener_scrapers_activos().keys():
+            ruta = os.path.join(OUT_DIR, f"log_{dominio.replace('.', '_')}.txt")
+            if not os.path.exists(ruta):
+                # El slug real reemplaza cualquier separador no alfanumérico.
+                from core.procesos import slug_dominio
+                ruta = os.path.join(OUT_DIR, f"log_{slug_dominio(dominio)}.txt")
+            mtime = os.path.getmtime(ruta) if os.path.exists(ruta) else time.time()
+            for linea in _tail_archivo(ruta, 4):
+                entradas.append((mtime, f"[CMD {dominio}] {linea}"))
+    except Exception as exc:
+        entradas.append((time.time(), f"[CMD-LOG] No se pudo leer tail de scrapers: {exc}"))
+
+    entradas.sort(key=lambda x: x[0])
+    ultimos = entradas[-max(1, n):]
+    patrones = [
+        (r"AIza[0-9A-Za-z_-]{20,}", "[REDACTED_GEMINI_KEY]"),
+        (r"bot\d{6,}:[A-Za-z0-9_-]{20,}", "[REDACTED_TELEGRAM_TOKEN]"),
+        (r"gh[pousr]_[A-Za-z0-9_]{20,}", "[REDACTED_GITHUB_TOKEN]"),
+        (r"(?i)(Bearer\s+)[A-Za-z0-9._-]{16,}", r"\1[REDACTED]"),
+    ]
+    resultado = []
+    for _, linea in ultimos:
+        limpio = linea[:420]
+        for patron, reemplazo in patrones:
+            limpio = re.sub(patron, reemplazo, limpio)
+        resultado.append(limpio)
+    return "\n".join(resultado)
+
+
+def bucle_reporte_logs_cmd() -> None:
+    while True:
+        time.sleep(max(60, INTERVALO_LOGS_CMD_SEG))
+        logs = obtener_ultimos_logs_cmd(10)
+        mensaje = (
+            "📟 <b>Últimos 10 logs de CMD / subprocesos</b> "
+            f"(intervalo {INTERVALO_LOGS_CMD_SEG // 60} min)\n"
+            + (logs if logs else "Sin nuevas líneas de CMD en este intervalo.")
+        )
+        tg_enviar_mensaje(mensaje, parse_mode="HTML")
 
 
 def notificar_ui(remitente: str, texto: str) -> None:
@@ -244,6 +313,8 @@ def bucle_supervisor_worker() -> None:
         daemon=True,
     ).start()
 
+    threading.Thread(target=bucle_reporte_logs_cmd, name="telegram-cmd-log-reporter", daemon=True).start()
+
     env_sub = os.environ.copy()
     env_sub["PYTHONIOENCODING"] = "utf-8"
     tracker_dominios: Dict[str, Dict[str, int]] = {}
@@ -303,7 +374,7 @@ def bucle_supervisor_worker() -> None:
                 if linea is None:
                     break
                 ultimo_latido = time.time()
-                registrar_log(linea, consola=True)
+                registrar_log(linea, consola=True, desde_cmd=True)
             except queue.Empty:
                 if proc.poll() is not None:
                     break
