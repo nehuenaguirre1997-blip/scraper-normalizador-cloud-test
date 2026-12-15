@@ -28,7 +28,7 @@ CATEGORIAS_INVALIDAS_SYNC = {
 MAX_REPETIDOS_PROPIOS = 300
 
 _CLIENTE_SB: Optional[Client] = None
-_STATS_SB = {"filas_subidas": 0, "lotes_enviados": 0}
+_STATS_SB = {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0}
 _REPETIDOS_PROPIOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
 
 
