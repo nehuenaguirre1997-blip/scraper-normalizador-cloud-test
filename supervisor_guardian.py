@@ -32,6 +32,7 @@ from core.gemini_pool import (
     obtener_estadisticas_tokens,
 )
 from core.metricas_corrida import reservar_reparacion_guardian
+from core.diagnostico_scrapers import generar_diagnostico_scrapers
 from core.memoria_evolutiva import (
     cargar_progreso,
     clasificar_error_scraping,
@@ -255,6 +256,28 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
         scrapers_respaldados = respaldar_scrapers_generados_cloud()
         respaldar_todos_los_estados_cloud()
 
+        try:
+            diagnostico_scrapers = generar_diagnostico_scrapers()
+            registrar_log(
+                "[DIAGNÓSTICO SCRAPERS] "
+                f"DBs={diagnostico_scrapers['bases_detectadas']} | "
+                f"con productos={diagnostico_scrapers['bases_con_productos']} | "
+                f"productos locales={diagnostico_scrapers['productos_locales']} | "
+                f"URLs visitadas={diagnostico_scrapers['urls_visitadas']} | "
+                f"pendientes Supabase={diagnostico_scrapers['productos_pendientes_supabase']} | "
+                f"DBs con error={diagnostico_scrapers['bases_con_error_lectura']}"
+            )
+        except Exception as exc_diag:
+            diagnostico_scrapers = {
+                "bases_detectadas": 0,
+                "bases_con_productos": 0,
+                "productos_locales": 0,
+                "urls_visitadas": 0,
+                "productos_pendientes_supabase": 0,
+                "bases_con_error_lectura": 1,
+            }
+            registrar_log(f"[DIAGNÓSTICO SCRAPERS] No se pudo generar snapshot: {exc_diag}")
+
         st_tok = obtener_estadisticas_tokens()
         st_sb = obtener_estadisticas_supabase()
         estado_gemini = obtener_estado_integracion_gemini()
@@ -314,6 +337,7 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             f"📋 <b>Estado tiendas:</b> {validados_tot} scrapers validados (histórico) | {activos_antes_cierre} activos al cierre | {en_cola} en cola | {saltados_tot} saltados | {descartados_tot} descartados\n"
             f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
             f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (corrida: {nuevos_tot} nuevos reales / {repetidos_tot} repetidos | {st_sb['lotes_enviados']} lotes)\n"
+            f"📊 <b>Extracción local:</b> {diagnostico_scrapers['productos_locales']} productos en {diagnostico_scrapers['bases_con_productos']}/{diagnostico_scrapers['bases_detectadas']} DBs | {diagnostico_scrapers['urls_visitadas']} URLs visitadas | {diagnostico_scrapers['productos_pendientes_supabase']} pendientes de sincronizar\n"
             f"🔌 <b>Integraciones:</b> {estado_integraciones_txt}\n"
             f"🧠 <b>Gemini ({keys_n} claves únicas):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
             f"In: {st_tok['tokens_in']} / Out: {st_tok['tokens_out']} tokens"
