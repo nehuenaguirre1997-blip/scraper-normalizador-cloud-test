@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T12:50:40.987448+00:00",
-  "total_eans_buscados": 640,
-  "total_urls_candidatas_visitadas": 24252,
-  "total_urls_con_ean_verificado": 3672,
-  "total_tiendas_distintas": 761,
+  "updated_at": "2026-12-16T13:05:13.936335+00:00",
+  "total_eans_buscados": 680,
+  "total_urls_candidatas_visitadas": 24401,
+  "total_urls_con_ean_verificado": 3685,
+  "total_tiendas_distintas": 764,
   "total_urls_en_revision": 220,
   "total_urls_descartadas": 1703,
   "tiendas_agrupadas": [
@@ -8431,7 +8431,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 112,
+      "cantidad_urls_verificadas": 113,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -9817,6 +9817,28 @@
           ],
           "evidencia_ean": {
             "7790670052517": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/aromatizante-saphirus-bamboo-185g",
+          "ean": "7798184680424",
+          "eans_asociados": [
+            "7798184680424"
+          ],
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798184680424": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -16660,9 +16682,10 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 30,
+      "cantidad_urls_verificadas": 31,
       "ubicaciones_ean_detectadas": [
-        "Texto visible HTML"
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
       ],
       "urls_muestra": [
         {
@@ -16963,6 +16986,26 @@
           "ubicacion_ean": [
             "Texto visible HTML"
           ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/saphirus-amb-bamboo-not-verdes-frutadas-aer-x280.html",
+          "ean": "7798184680424",
+          "eans_asociados": [
+            "7798184680424"
+          ],
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798184680424": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
@@ -20182,6 +20225,263 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "royi.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 21,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "http://www.royi.com.ar/product/BBE153CAJ1",
+          "ean": "7791200200835",
+          "producto": "Vodka Infusions Cosmic Skyy 700 Ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BBE160CAJ1",
+          "ean": "7791200200880",
+          "producto": "Vodka Skyy Jungle",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/CED001CAJ1",
+          "ean": "7794940000833",
+          "producto": "Edulcorante Sweet 200 Ml Hileret Endulzante Sweet Hileret 200 Ml",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/CBI005CAJ1",
+          "ean": "7790070432988",
+          "producto": "Bizcochuelo Naranja Fortificado Exquisita 540 Gr",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/GGA049CAJ1",
+          "ean": "7622202839962",
+          "producto": "Galletitas Dulces Terrabusi Variedad 390 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/BCH017CAJ1",
+          "ean": "7790070761033",
+          "producto": "Espumante Nieto Senetiner Extra Brut 750 Ml",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/LCE009CAJ1",
+          "ean": "7790520031952",
+          "producto": "Autobrillo Ceramicol incoloro en botella 800 ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BVI723CAJ1",
+          "ean": "7790577002400",
+          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/FFI126CAJ1",
+          "ean": "7792180005052",
+          "producto": "Fideos San Agustin Rigatti x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/CHA035CAJ1",
+          "ean": "7798139291033",
+          "producto": "Harina De Grabanzo Molino Fainax X200gr cja",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/HPL003CAJ1",
+          "ean": "7798118410080",
+          "producto": "Plato De Postre Línea Forjada",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/BLI032CAJ1",
+          "ean": "7790260013218",
+          "producto": "Licor Tres Plumas de durazno 700 cc",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BSI025CAJ1",
+          "ean": "7790154008641",
+          "producto": "Sidra Pyrus cider en botela 750 cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/CCR008CAJ1",
+          "ean": "7791019171890",
+          "producto": "Aritos de cereal 3 Arroyos frutado bolsa 160 g",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/LDS170CAJ1",
+          "ean": "7791905004165",
+          "producto": "Kit Aparato + Aromatizador Harper's",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BVI422CAJ1",
+          "ean": "7790703199172",
+          "producto": "Vino Famiglia Bianchi Red Blend 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BEN015CAJ1",
+          "ean": "1007084702751",
+          "producto": "Energizante Monster Rossi 473 Cc",
+          "rubro": "Bebidas > Energizantes e Isotónicas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/CYE008CAJ1",
+          "ean": "7790387013634",
+          "producto": "Yerba Mate Taragui 250 G",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/CSO019CAJ1",
+          "ean": "7794000999398",
+          "producto": "Sopa Knorr Caserisimo Verduras Con Arroz 98 Gr",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/GGA139CAJ1",
+          "ean": "7792180004130",
+          "producto": "Grisines clásicos Paseo tipo italiano 180 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/BCE010CAJ1",
+          "ean": "7793147572952",
+          "eans_asociados": [
+            "7793147572952"
+          ],
+          "producto": "Cerveza rubia liviana Palermo 473 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793147572952": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790577002400",
+          "nombre": "null",
+          "marca": "null",
+          "precio": "null",
+          "cat1": "Bebidas",
+          "cat2": "Vinos Tintos",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "https://www.royi.com.ar/shop/almace",
+          "https://www.royi.com.ar/shop/bebida",
+          "https://www.royi.com.ar/shop/bellez",
+          "https://www.royi.com.ar/shop/golosi",
+          "https://www.royi.com.ar/shop/higien",
+          "https://www.royi.com.ar/shop/hogar",
+          "https://www.royi.com.ar/shop/limpie",
+          "https://www.royi.com.ar/shop/navida",
+          "https://www.royi.com.ar/shop/pascua"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "superguarani.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 20,
@@ -20428,242 +20728,6 @@
           "https://app.superguarani.com.ar/category/almacen",
           "https://app.superguarani.com.ar/category/bebidas-sin-alcohol",
           "https://app.superguarani.com.ar/category/lacteos"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "royi.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 20,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "http://www.royi.com.ar/product/BBE153CAJ1",
-          "ean": "7791200200835",
-          "producto": "Vodka Infusions Cosmic Skyy 700 Ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BBE160CAJ1",
-          "ean": "7791200200880",
-          "producto": "Vodka Skyy Jungle",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/CED001CAJ1",
-          "ean": "7794940000833",
-          "producto": "Edulcorante Sweet 200 Ml Hileret Endulzante Sweet Hileret 200 Ml",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/CBI005CAJ1",
-          "ean": "7790070432988",
-          "producto": "Bizcochuelo Naranja Fortificado Exquisita 540 Gr",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/GGA049CAJ1",
-          "ean": "7622202839962",
-          "producto": "Galletitas Dulces Terrabusi Variedad 390 G",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/BCH017CAJ1",
-          "ean": "7790070761033",
-          "producto": "Espumante Nieto Senetiner Extra Brut 750 Ml",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/LCE009CAJ1",
-          "ean": "7790520031952",
-          "producto": "Autobrillo Ceramicol incoloro en botella 800 ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BVI723CAJ1",
-          "ean": "7790577002400",
-          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/FFI126CAJ1",
-          "ean": "7792180005052",
-          "producto": "Fideos San Agustin Rigatti x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/CHA035CAJ1",
-          "ean": "7798139291033",
-          "producto": "Harina De Grabanzo Molino Fainax X200gr cja",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/HPL003CAJ1",
-          "ean": "7798118410080",
-          "producto": "Plato De Postre Línea Forjada",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/BLI032CAJ1",
-          "ean": "7790260013218",
-          "producto": "Licor Tres Plumas de durazno 700 cc",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BSI025CAJ1",
-          "ean": "7790154008641",
-          "producto": "Sidra Pyrus cider en botela 750 cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/CCR008CAJ1",
-          "ean": "7791019171890",
-          "producto": "Aritos de cereal 3 Arroyos frutado bolsa 160 g",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/LDS170CAJ1",
-          "ean": "7791905004165",
-          "producto": "Kit Aparato + Aromatizador Harper's",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BVI422CAJ1",
-          "ean": "7790703199172",
-          "producto": "Vino Famiglia Bianchi Red Blend 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BEN015CAJ1",
-          "ean": "1007084702751",
-          "producto": "Energizante Monster Rossi 473 Cc",
-          "rubro": "Bebidas > Energizantes e Isotónicas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/CYE008CAJ1",
-          "ean": "7790387013634",
-          "producto": "Yerba Mate Taragui 250 G",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/CSO019CAJ1",
-          "ean": "7794000999398",
-          "producto": "Sopa Knorr Caserisimo Verduras Con Arroz 98 Gr",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/GGA139CAJ1",
-          "ean": "7792180004130",
-          "producto": "Grisines clásicos Paseo tipo italiano 180 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790577002400",
-          "nombre": "null",
-          "marca": "null",
-          "precio": "null",
-          "cat1": "Bebidas",
-          "cat2": "Vinos Tintos",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "https://www.royi.com.ar/shop/almace",
-          "https://www.royi.com.ar/shop/bebida",
-          "https://www.royi.com.ar/shop/bellez",
-          "https://www.royi.com.ar/shop/golosi",
-          "https://www.royi.com.ar/shop/higien",
-          "https://www.royi.com.ar/shop/hogar",
-          "https://www.royi.com.ar/shop/limpie",
-          "https://www.royi.com.ar/shop/navida",
-          "https://www.royi.com.ar/shop/pascua"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -25227,6 +25291,219 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "distribuidorafresh.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 14,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/fideos-spaghetti-x-250-gr-schar/",
+          "ean": "8008698010037",
+          "producto": "Fideos spaghetti Schar 250 g. sin TACC",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/mix-frutos-secos-x-1-kg-cumana/",
+          "ean": "7791885409851",
+          "producto": "mix frutos secos cumana x 1kg",
+          "rubro": "Almacén > Frutos Secos y Semillas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/fideos-caseritos-al-huevo-x-400-gr-dona-rosa/",
+          "ean": "7798183230019",
+          "producto": "Pastas Doña Rosa Caseritos Al Huevo-bsa",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/marca/dona-rosa/",
+          "ean": "7798183230019",
+          "producto": "Pastas Doña Rosa Caseritos Al Huevo-bsa",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/edulcorante-en-sobres-x-100-u-liv-cabrales/",
+          "ean": "7790550002724",
+          "producto": "Edulcorante en sobres Cabrales 80 g. 100 u",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/ketchup-con-ipa-x-295-gr-pampa-gourmet/",
+          "ean": "7798131061641",
+          "producto": "Ketchup Con Ipa 295 Gr Pampa Gourmet",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/jugo-multifruta-endulzado-con-stevia-x-15-lt-cuarto-creciente/",
+          "ean": "7798083731678",
+          "producto": "Jugo Natural Sabor Multifruta Cuarto Creciente",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/mix-frutos-secos-con-pasas-x-120-gr-cumana/",
+          "ean": "7791885412295",
+          "producto": "Mix de Frutas Secas con Pasas Cumana x 120gr",
+          "rubro": "Almacén > Frutos Secos y Semillas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/shop/page/11/",
+          "ean": "7791885412295",
+          "producto": "Mix de Frutas Secas con Pasas Cumana x 120gr",
+          "rubro": "Almacén > Frutos Secos y Semillas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/levadura-de-cerveza-x-100-capsulas-geonat/",
+          "ean": "7798119961192",
+          "producto": "Suplemento Dietario Geonat Levadura De Cerveza 100 Comprimidos",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/pochoclos-popcorn-dulces-x-12-u-marloms/",
+          "ean": "7798031471120",
+          "producto": "Pochoclos Marlom's Dulce 95 Gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/tutucas-x-90-gr-julicroc/",
+          "ean": "7793706000131",
+          "producto": "Cereal azucarado JuliCroc tutucas 90 g. sin TACC",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/dulce-de-leche-endulzado-con-stevia-x-400-gr-dona-magdalena/",
+          "ean": "7798054490603",
+          "eans_asociados": [
+            "7798054490603"
+          ],
+          "producto": "Dulce De Leche D.magdalena Stevia 400g",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798054490603": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/papas-clasicas-x-160-gr-julicroc/",
+          "ean": "7793706000957",
+          "eans_asociados": [
+            "7793706000957"
+          ],
+          "producto": "Papas fritas Julicroc sin TACC bolsa 160 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793706000957": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791885409851",
+          "nombre": "Mix Frutos Secos x 1 kg - CUMANA",
+          "marca": "CUMANA",
+          "precio": "17145.00",
+          "cat1": "Frutos Secos",
+          "cat2": "Frutos Secos",
+          "imagen": "https://distribuidorafresh.com.ar/wp-content/uploads/2026/03/mix-frutos-secos-1-kg.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/aceites-y-vinagres/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/aderezos/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/cereales-de-desayuno/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/conservas-y-encurtidos/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/dulces-y-mermeladas/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/endulzantes/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/granos/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/harinas-y-premezclas/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/panificados/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/pastas-secas/",
+          "https://distribuidorafresh.com.ar/producto-categoria/bebidas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "jugueteriaeltrebol.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 13,
@@ -26128,198 +26405,6 @@
           "/categorias/9/piletas-spas-y-nauticas/",
           "/categorias/2/56/colchones-y-almohadas/",
           "/categorias/56/561149/a-pila-usb/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "distribuidorafresh.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 13,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/fideos-spaghetti-x-250-gr-schar/",
-          "ean": "8008698010037",
-          "producto": "Fideos spaghetti Schar 250 g. sin TACC",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/mix-frutos-secos-x-1-kg-cumana/",
-          "ean": "7791885409851",
-          "producto": "mix frutos secos cumana x 1kg",
-          "rubro": "Almacén > Frutos Secos y Semillas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/fideos-caseritos-al-huevo-x-400-gr-dona-rosa/",
-          "ean": "7798183230019",
-          "producto": "Pastas Doña Rosa Caseritos Al Huevo-bsa",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/marca/dona-rosa/",
-          "ean": "7798183230019",
-          "producto": "Pastas Doña Rosa Caseritos Al Huevo-bsa",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/edulcorante-en-sobres-x-100-u-liv-cabrales/",
-          "ean": "7790550002724",
-          "producto": "Edulcorante en sobres Cabrales 80 g. 100 u",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/ketchup-con-ipa-x-295-gr-pampa-gourmet/",
-          "ean": "7798131061641",
-          "producto": "Ketchup Con Ipa 295 Gr Pampa Gourmet",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/jugo-multifruta-endulzado-con-stevia-x-15-lt-cuarto-creciente/",
-          "ean": "7798083731678",
-          "producto": "Jugo Natural Sabor Multifruta Cuarto Creciente",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/mix-frutos-secos-con-pasas-x-120-gr-cumana/",
-          "ean": "7791885412295",
-          "producto": "Mix de Frutas Secas con Pasas Cumana x 120gr",
-          "rubro": "Almacén > Frutos Secos y Semillas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/shop/page/11/",
-          "ean": "7791885412295",
-          "producto": "Mix de Frutas Secas con Pasas Cumana x 120gr",
-          "rubro": "Almacén > Frutos Secos y Semillas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/levadura-de-cerveza-x-100-capsulas-geonat/",
-          "ean": "7798119961192",
-          "producto": "Suplemento Dietario Geonat Levadura De Cerveza 100 Comprimidos",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/pochoclos-popcorn-dulces-x-12-u-marloms/",
-          "ean": "7798031471120",
-          "producto": "Pochoclos Marlom's Dulce 95 Gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/tutucas-x-90-gr-julicroc/",
-          "ean": "7793706000131",
-          "producto": "Cereal azucarado JuliCroc tutucas 90 g. sin TACC",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/dulce-de-leche-endulzado-con-stevia-x-400-gr-dona-magdalena/",
-          "ean": "7798054490603",
-          "eans_asociados": [
-            "7798054490603"
-          ],
-          "producto": "Dulce De Leche D.magdalena Stevia 400g",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798054490603": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791885409851",
-          "nombre": "Mix Frutos Secos x 1 kg - CUMANA",
-          "marca": "CUMANA",
-          "precio": "17145.00",
-          "cat1": "Frutos Secos",
-          "cat2": "Frutos Secos",
-          "imagen": "https://distribuidorafresh.com.ar/wp-content/uploads/2026/03/mix-frutos-secos-1-kg.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/aceites-y-vinagres/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/aderezos/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/cereales-de-desayuno/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/conservas-y-encurtidos/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/dulces-y-mermeladas/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/endulzantes/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/granos/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/harinas-y-premezclas/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/panificados/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/pastas-secas/",
-          "https://distribuidorafresh.com.ar/producto-categoria/bebidas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -30787,9 +30872,10 @@
     {
       "dominio": "farmaciageneralpaz.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 7,
+      "cantidad_urls_verificadas": 8,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
         "Texto visible HTML"
       ],
       "urls_muestra": [
@@ -30865,6 +30951,27 @@
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/aromatizante-en-aerosol-saphirus-bamboo-x-185g-WS3444392",
+          "ean": "7798184680424",
+          "eans_asociados": [
+            "7798184680424"
+          ],
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798184680424": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
@@ -34094,6 +34201,112 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "papelerapitti.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.papelerapitti.com.ar/materia-prima/5726-queso-crema-casancrem-la-serenisima-x-290-grs.html",
+          "ean": "7791337061361",
+          "producto": "Queso Crema Casancrem Clásico 290g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.papelerapitti.com.ar/inicio/5793-queso-crema-entero-casancrem-la-serenisima-pote-x-500-gr.html",
+          "ean": "7791337061491",
+          "producto": "Queso Crema Casancrem Clásico 500g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.papelerapitti.com.ar/inicio/6009-crema-de-leche-para-batir-x-520-ml-la-serenisima.html",
+          "ean": "7790742014122",
+          "producto": "Crema para Batir 520 Ml La Serenisima",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.papelerapitti.com.ar/inicio/2471-pasta-ballina-formula-h-negro-500g.html",
+          "ean": "7798037290640",
+          "producto": "Pasta cure Ballina tortas negro sabor dulce de leche 500 g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.papelerapitti.com.ar/inicio/5887-manteca-repostera-danica-500g.html",
+          "ean": "7791620187815",
+          "producto": "Margarina Vegetal Cocina y Repostería 500 Grs Danica Margarina Danica Vegetal Cocina Y Repostería 500g",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.papelerapitti.com.ar/inicio/2367-dulce-de-leche-vacalin-x400g.html",
+          "ean": "7790616000411",
+          "eans_asociados": [
+            "7790616000411"
+          ],
+          "producto": "Dulce De Leche Vacalin 400 Gr",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790616000411": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791337061361",
+          "nombre": "QUESO CREMA CASANCREM  LA SERENÍSIMA x 290 grs",
+          "marca": "Papelera Pitti",
+          "precio": "5955.37",
+          "cat1": "Materia Prima",
+          "cat2": "",
+          "imagen": "https://www.papelerapitti.com.ar/7782-home_default/queso-crema-casancrem-la-serenisima-x-290-grs.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.papelerapitti.com.ar/materia-prima/5726-queso-crema-casancrem-la-serenisima-x-290-grs.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "capai.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 5,
@@ -34359,90 +34572,6 @@
           "imagen": "https://bunny-cdn.ventasxmayor.com/public/42841371132564091/1695385271575-878makethumbnail36.jpeg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "papelerapitti.com.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.papelerapitti.com.ar/materia-prima/5726-queso-crema-casancrem-la-serenisima-x-290-grs.html",
-          "ean": "7791337061361",
-          "producto": "Queso Crema Casancrem Clásico 290g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.papelerapitti.com.ar/inicio/5793-queso-crema-entero-casancrem-la-serenisima-pote-x-500-gr.html",
-          "ean": "7791337061491",
-          "producto": "Queso Crema Casancrem Clásico 500g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.papelerapitti.com.ar/inicio/6009-crema-de-leche-para-batir-x-520-ml-la-serenisima.html",
-          "ean": "7790742014122",
-          "producto": "Crema para Batir 520 Ml La Serenisima",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.papelerapitti.com.ar/inicio/2471-pasta-ballina-formula-h-negro-500g.html",
-          "ean": "7798037290640",
-          "producto": "Pasta cure Ballina tortas negro sabor dulce de leche 500 g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.papelerapitti.com.ar/inicio/5887-manteca-repostera-danica-500g.html",
-          "ean": "7791620187815",
-          "producto": "Margarina Vegetal Cocina y Repostería 500 Grs Danica Margarina Danica Vegetal Cocina Y Repostería 500g",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791337061361",
-          "nombre": "QUESO CREMA CASANCREM  LA SERENÍSIMA x 290 grs",
-          "marca": "Papelera Pitti",
-          "precio": "5955.37",
-          "cat1": "Materia Prima",
-          "cat2": "",
-          "imagen": "https://www.papelerapitti.com.ar/7782-home_default/queso-crema-casancrem-la-serenisima-x-290-grs.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.papelerapitti.com.ar/materia-prima/5726-queso-crema-casancrem-la-serenisima-x-290-grs.html"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -39127,6 +39256,193 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmacia9dejulio.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-shampoo-liso-extremo-400-ml-WS937345",
+          "ean": "7500435168540",
+          "producto": "Shampoo Pantene Prov Essentials Liso Extra 400ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS936288",
+          "ean": "7790010540254",
+          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/gillette-kit-maquina-para-afeitar-3-mach-recargable-2-cartuchos-WS936981",
+          "ean": "7500435198127",
+          "producto": "Máquina De Afeitar Gillette Mach3 Aquagrip C/2 Re",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/nosotras-toallas-femeninas-extra-proteccion-16-unidades-WS1939833",
+          "ean": "7702026196394",
+          "eans_asociados": [
+            "7702026196394"
+          ],
+          "producto": "Toallita Nosotras Día Y Noche 16u",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7702026196394": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7500435168540",
+          "nombre": "Pantene Shampoo Liso Extremo 400 ml",
+          "marca": "Pantene",
+          "precio": "1188.26",
+          "cat1": "Perfumes & Fragancias",
+          "cat2": "",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_5ee12ab5203944f4ae51a9dcc60bbb67_637857059345401958_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/electro-PC19398",
+          "/shop/nutricion-PC65931",
+          "/shop/accesorios-PC58684",
+          "/shop/perfumes-fragancias-PC19368"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "newgarden.com.ar",
+      "plataforma": "Magento",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://newgarden.com.ar/serum-facial-acido-hialuronico-x-30-g-veganis.html",
+          "ean": "7798216220390",
+          "producto": "Serum Acido Hialuronico 30ml Veganis",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://newgarden.com.ar/galletitas-schar-salinis-de-alemania-x-60-g-sin-tacc.html",
+          "ean": "8008698002070",
+          "producto": "Pretzels salini Schär Sin TACC 60 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://newgarden.com.ar/granola-de-quinoa-chocolate-y-coco-urban-240-g-sin-tacc.html",
+          "ean": "7798330181010",
+          "eans_asociados": [
+            "7798330181010"
+          ],
+          "producto": "Granola De Quinoa Choco Coco Urban Farm 280 Gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798330181010": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://newgarden.com.ar/chocolate-organico-colonial-80-cacao-x-100g-sin-tacc-kosher.html",
+          "ean": "7797897002943",
+          "eans_asociados": [
+            "7797897002943"
+          ],
+          "producto": "Chocolate Orgánico 80% Cacao 100 Grs Chocolate Colonial",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7797897002943": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798216220390",
+          "nombre": "Serum Facial Acido Hialuronico x 30 g Veganis",
+          "marca": "Veganis",
+          "precio": "15300",
+          "cat1": "Cuidado Facial",
+          "cat2": "Cosmética",
+          "imagen": "No detectada en fragmentos"
+        },
+        "urls_categorias_muestra": [
+          "https://newgarden.com.ar/productos-sin-lactosa/",
+          "https://newgarden.com.ar/productos-sin-sal-agregada/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "mercadodelago.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 3,
@@ -41789,71 +42105,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmacia9dejulio.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-shampoo-liso-extremo-400-ml-WS937345",
-          "ean": "7500435168540",
-          "producto": "Shampoo Pantene Prov Essentials Liso Extra 400ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS936288",
-          "ean": "7790010540254",
-          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/gillette-kit-maquina-para-afeitar-3-mach-recargable-2-cartuchos-WS936981",
-          "ean": "7500435198127",
-          "producto": "Máquina De Afeitar Gillette Mach3 Aquagrip C/2 Re",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7500435168540",
-          "nombre": "Pantene Shampoo Liso Extremo 400 ml",
-          "marca": "Pantene",
-          "precio": "1188.26",
-          "cat1": "Perfumes & Fragancias",
-          "cat2": "",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_5ee12ab5203944f4ae51a9dcc60bbb67_637857059345401958_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/electro-PC19398",
-          "/shop/nutricion-PC65931",
-          "/shop/accesorios-PC58684",
-          "/shop/perfumes-fragancias-PC19368"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "langtecnologia.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 3,
@@ -42245,84 +42496,6 @@
           "/collections/night-creams",
           "/collections/face-creams",
           "/collections/moisturizers"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "newgarden.com.ar",
-      "plataforma": "Magento",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Product identifier meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://newgarden.com.ar/serum-facial-acido-hialuronico-x-30-g-veganis.html",
-          "ean": "7798216220390",
-          "producto": "Serum Acido Hialuronico 30ml Veganis",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://newgarden.com.ar/galletitas-schar-salinis-de-alemania-x-60-g-sin-tacc.html",
-          "ean": "8008698002070",
-          "producto": "Pretzels salini Schär Sin TACC 60 g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://newgarden.com.ar/granola-de-quinoa-chocolate-y-coco-urban-240-g-sin-tacc.html",
-          "ean": "7798330181010",
-          "eans_asociados": [
-            "7798330181010"
-          ],
-          "producto": "Granola De Quinoa Choco Coco Urban Farm 280 Gr",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798330181010": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798216220390",
-          "nombre": "Serum Facial Acido Hialuronico x 30 g Veganis",
-          "marca": "Veganis",
-          "precio": "15300",
-          "cat1": "Cuidado Facial",
-          "cat2": "Cosmética",
-          "imagen": "No detectada en fragmentos"
-        },
-        "urls_categorias_muestra": [
-          "https://newgarden.com.ar/productos-sin-lactosa/",
-          "https://newgarden.com.ar/productos-sin-sal-agregada/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -43014,6 +43187,80 @@
           "https://oldrailwaylinegc.co.uk/collections/christmas-trees",
           "https://oldrailwaylinegc.co.uk/collections/christmas-lighting",
           "https://oldrailwaylinegc.co.uk/collections/christmas-village"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "puntopastelero.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.puntopastelero.com.ar/shop/7793291011741-placa-para-masa-n-4-dona-clara-27x37-cm-157024",
+          "ean": "7793291011741",
+          "producto": "Placa Masas Doña Clara Numero 4 X Un",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.puntopastelero.com.ar/shop/7798446310151-barra-proteica-entre-nuts-choco-mani-40-gr-172192",
+          "ean": "7798446310151",
+          "producto": "Barra Proteica Entrenuts Sabor Chocolate Y Maní. De 45 G",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.puntopastelero.com.ar/shop/7797897002943-tableta-colonial-80-cacao-organico-x-100-gr-sin-tacc-175406",
+          "ean": "7797897002943",
+          "eans_asociados": [
+            "7797897002943"
+          ],
+          "producto": "Chocolate Orgánico 80% Cacao 100 Grs Chocolate Colonial",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7797897002943": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7793291011741",
+          "nombre": "PLACA PARA MASA N° 4 (DOÑA CLARA) (27X37 CM)",
+          "marca": "DOÑA CLARA",
+          "precio": "21860.0",
+          "cat1": "HERRAMIENTAS",
+          "cat2": "PLACAS DONA CLARA",
+          "imagen": "https://www.puntopastelero.com.ar/web/image/product.product/109525/image_1920?unique=b7e3420"
+        },
+        "urls_categorias_muestra": [
+          "https://www.puntopastelero.com.ar/shop/category/herramientas-963",
+          "https://www.puntopastelero.com.ar/shop/category/herramientas-placas-dona-clara-997"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -45697,58 +45944,6 @@
           "imagen": "No disponible en el fragmento"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "puntopastelero.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.puntopastelero.com.ar/shop/7793291011741-placa-para-masa-n-4-dona-clara-27x37-cm-157024",
-          "ean": "7793291011741",
-          "producto": "Placa Masas Doña Clara Numero 4 X Un",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.puntopastelero.com.ar/shop/7798446310151-barra-proteica-entre-nuts-choco-mani-40-gr-172192",
-          "ean": "7798446310151",
-          "producto": "Barra Proteica Entrenuts Sabor Chocolate Y Maní. De 45 G",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7793291011741",
-          "nombre": "PLACA PARA MASA N° 4 (DOÑA CLARA) (27X37 CM)",
-          "marca": "DOÑA CLARA",
-          "precio": "21860.0",
-          "cat1": "HERRAMIENTAS",
-          "cat2": "PLACAS DONA CLARA",
-          "imagen": "https://www.puntopastelero.com.ar/web/image/product.product/109525/image_1920?unique=b7e3420"
-        },
-        "urls_categorias_muestra": [
-          "https://www.puntopastelero.com.ar/shop/category/herramientas-963",
-          "https://www.puntopastelero.com.ar/shop/category/herramientas-placas-dona-clara-997"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -49542,6 +49737,72 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "forrajeriahernandarias.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://forrajeriahernandarias.com.ar/producto/woolite-ropa-oscura-d-p-450ml-2/",
+          "ean": "7791130963497",
+          "producto": "Detergente para ropa oscura Woolite baja espuma dp 450 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://forrajeriahernandarias.com.ar/producto/saphirus-recarga-aero-bamboo/",
+          "ean": "7798184680424",
+          "eans_asociados": [
+            "7798184680424"
+          ],
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798184680424": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791130963497",
+          "nombre": "WOOLITE ROPA OSCURA D/P 450ML",
+          "marca": "WOOLITE",
+          "precio": "3500.00",
+          "cat1": "LIMPIEZA",
+          "cat2": "LIMPIEZA DE ROPA",
+          "imagen": "https://forrajeriahernandarias.com.ar/wp-content/uploads/2024/03/WOOLITE-MATIC-ROPA-OSCURA-DP-450-ML.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://forrajeriahernandarias.com.ar/categoría/alimento-seco-para-gatos/",
+          "https://forrajeriahernandarias.com.ar/categoría/alimento-seco-para-perros/",
+          "https://forrajeriahernandarias.com.ar/categoría/aromatizacion/",
+          "https://forrajeriahernandarias.com.ar/categoría/automotriz/",
+          "https://forrajeriahernandarias.com.ar/categoría/control-de-plagas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "tiendaclubdemascotas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 1,
@@ -49790,50 +50051,6 @@
           "productos.php?categoria=BEBIDAS",
           "productos.php?categoria=Botella+de+Cerveza",
           "productos.php?categoria=Cervezas"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "forrajeriahernandarias.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://forrajeriahernandarias.com.ar/producto/woolite-ropa-oscura-d-p-450ml-2/",
-          "ean": "7791130963497",
-          "producto": "Detergente para ropa oscura Woolite baja espuma dp 450 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791130963497",
-          "nombre": "WOOLITE ROPA OSCURA D/P 450ML",
-          "marca": "WOOLITE",
-          "precio": "3500.00",
-          "cat1": "LIMPIEZA",
-          "cat2": "LIMPIEZA DE ROPA",
-          "imagen": "https://forrajeriahernandarias.com.ar/wp-content/uploads/2024/03/WOOLITE-MATIC-ROPA-OSCURA-DP-450-ML.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://forrajeriahernandarias.com.ar/categoría/alimento-seco-para-gatos/",
-          "https://forrajeriahernandarias.com.ar/categoría/alimento-seco-para-perros/",
-          "https://forrajeriahernandarias.com.ar/categoría/aromatizacion/",
-          "https://forrajeriahernandarias.com.ar/categoría/automotriz/",
-          "https://forrajeriahernandarias.com.ar/categoría/control-de-plagas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -67777,6 +67994,161 @@
           "https://www.selplast.com.ar/escolar/",
           "https://www.selplast.com.ar/escolar/etiquetas1/",
           "https://www.selplast.com.ar/escolar/etiquetas1/etiquetas-escolares/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "etchizuridistribuciones.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://etchizuridistribuciones.com/product/aero-bamboo/",
+          "ean": "7798184680424",
+          "eans_asociados": [
+            "7798184680424"
+          ],
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798184680424": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798184680424",
+          "nombre": "Aero bamboo",
+          "marca": "SAPHIRUS",
+          "precio": "4462.80",
+          "cat1": "Fragancias Ambientales",
+          "cat2": "",
+          "imagen": "https://etchizuridistribuciones.com/wp-content/uploads/2025/09/AERO-BAMBOO.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://etchizuridistribuciones.com/product-category/fragancias-ambientales/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "megatone.net",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.megatone.net/producto/mesa-runko-tromen-chapa-negro-con-madera-83_MKT00FOHAO/",
+          "ean": "7798130434453",
+          "eans_asociados": [
+            "7798130434453"
+          ],
+          "producto": "Mesa Runko Tromen Chapa Negro Con Madera 83",
+          "rubro": "Hogar y Bazar > Muebles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798130434453": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798130434453",
+          "nombre": "Tromen Runko",
+          "marca": "Tromen",
+          "precio": "No detectado en fragmento",
+          "cat1": "Hogar",
+          "cat2": "Muebles",
+          "imagen": "No detectado en fragmento"
+        },
+        "urls_categorias_muestra": [
+          "https://www.megatone.net/hogar",
+          "https://www.megatone.net/electrodomesticos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "alparamis.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://alparamis.com.ar/vajilla/20689-plato-playo-linea-luxe-275-cm-vassa-7798310810787.html",
+          "ean": "7798310810787",
+          "eans_asociados": [
+            "7798310810787"
+          ],
+          "producto": "Mermelada Sabor Durazno 454 Grs Arcor Plato Playo Cerámica Luxe 27,5cm Mika",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310810787": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798310810787",
+          "nombre": "Plato Playo Línea Luxe 27.5 cm Vassa",
+          "marca": "Vassa",
+          "precio": "15470",
+          "cat1": "Mesa",
+          "cat2": "Vajilla",
+          "imagen": "https://alparamis.com.ar/6244498-home_default/plato-playo-linea-luxe-275-cm-vassa.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://alparamis.com.ar/1064-mesa",
+          "https://alparamis.com.ar/1216-vajilla"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -132303,6 +132675,539 @@
         "7799133000713": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://distribuidorafresh.com.ar/producto/papas-clasicas-x-160-gr-julicroc/",
+      "dominio": "distribuidorafresh.com.ar",
+      "dominio_raiz": "distribuidorafresh.com.ar",
+      "ean_buscado": "7793706000957",
+      "producto_referencia": "Papas fritas Julicroc sin TACC bolsa 160 g",
+      "rubro": "Almacén > Snacks y Picadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793706000957"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793706000957",
+          "producto": "Papas fritas Julicroc sin TACC bolsa 160 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793706000957": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://etchizuridistribuciones.com/product/aero-bamboo/",
+      "dominio": "etchizuridistribuciones.com",
+      "dominio_raiz": "etchizuridistribuciones.com",
+      "ean_buscado": "7798184680424",
+      "producto_referencia": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+      "rubro": "Limpieza > Desodorantes y Aromatizantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798184680424"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798184680424",
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798184680424": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/aromatizante-saphirus-bamboo-185g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7798184680424",
+      "producto_referencia": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+      "rubro": "Limpieza > Desodorantes y Aromatizantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798184680424"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798184680424",
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798184680424": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/saphirus-amb-bamboo-not-verdes-frutadas-aer-x280.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7798184680424",
+      "producto_referencia": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+      "rubro": "Limpieza > Desodorantes y Aromatizantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798184680424"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798184680424",
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798184680424": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciageneralpaz.com/shop/product/aromatizante-en-aerosol-saphirus-bamboo-x-185g-WS3444392",
+      "dominio": "www.farmaciageneralpaz.com",
+      "dominio_raiz": "farmaciageneralpaz.com",
+      "ean_buscado": "7798184680424",
+      "producto_referencia": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+      "rubro": "Limpieza > Desodorantes y Aromatizantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798184680424"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798184680424",
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798184680424": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://forrajeriahernandarias.com.ar/producto/saphirus-recarga-aero-bamboo/",
+      "dominio": "forrajeriahernandarias.com.ar",
+      "dominio_raiz": "forrajeriahernandarias.com.ar",
+      "ean_buscado": "7798184680424",
+      "producto_referencia": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+      "rubro": "Limpieza > Desodorantes y Aromatizantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798184680424"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798184680424",
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798184680424": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://royi.com.ar/product/BCE010CAJ1",
+      "dominio": "royi.com.ar",
+      "dominio_raiz": "royi.com.ar",
+      "ean_buscado": "7793147572952",
+      "producto_referencia": "Cerveza rubia liviana Palermo 473 ml",
+      "rubro": "Bebidas > Cervezas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793147572952"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793147572952",
+          "producto": "Cerveza rubia liviana Palermo 473 ml",
+          "rubro": "Bebidas > Cervezas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793147572952": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.megatone.net/producto/mesa-runko-tromen-chapa-negro-con-madera-83_MKT00FOHAO/",
+      "dominio": "www.megatone.net",
+      "dominio_raiz": "megatone.net",
+      "ean_buscado": "7798130434453",
+      "producto_referencia": "Mesa Runko Tromen Chapa Negro Con Madera 83",
+      "rubro": "Hogar y Bazar > Muebles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798130434453"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798130434453",
+          "producto": "Mesa Runko Tromen Chapa Negro Con Madera 83",
+          "rubro": "Hogar y Bazar > Muebles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798130434453": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmacia9dejulio.com.ar/shop/product/nosotras-toallas-femeninas-extra-proteccion-16-unidades-WS1939833",
+      "dominio": "www.farmacia9dejulio.com.ar",
+      "dominio_raiz": "farmacia9dejulio.com.ar",
+      "ean_buscado": "7702026196394",
+      "producto_referencia": "Toallita Nosotras Día Y Noche 16u",
+      "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7702026196394"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7702026196394",
+          "producto": "Toallita Nosotras Día Y Noche 16u",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7702026196394": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.puntopastelero.com.ar/shop/7797897002943-tableta-colonial-80-cacao-organico-x-100-gr-sin-tacc-175406",
+      "dominio": "www.puntopastelero.com.ar",
+      "dominio_raiz": "puntopastelero.com.ar",
+      "ean_buscado": "7797897002943",
+      "producto_referencia": "Chocolate Orgánico 80% Cacao 100 Grs Chocolate Colonial",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7797897002943"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7797897002943",
+          "producto": "Chocolate Orgánico 80% Cacao 100 Grs Chocolate Colonial",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7797897002943": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://newgarden.com.ar/chocolate-organico-colonial-80-cacao-x-100g-sin-tacc-kosher.html",
+      "dominio": "newgarden.com.ar",
+      "dominio_raiz": "newgarden.com.ar",
+      "ean_buscado": "7797897002943",
+      "producto_referencia": "Chocolate Orgánico 80% Cacao 100 Grs Chocolate Colonial",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7797897002943"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7797897002943",
+          "producto": "Chocolate Orgánico 80% Cacao 100 Grs Chocolate Colonial",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7797897002943": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://alparamis.com.ar/vajilla/20689-plato-playo-linea-luxe-275-cm-vassa-7798310810787.html",
+      "dominio": "alparamis.com.ar",
+      "dominio_raiz": "alparamis.com.ar",
+      "ean_buscado": "7798310810787",
+      "producto_referencia": "Mermelada Sabor Durazno 454 Grs Arcor Plato Playo Cerámica Luxe 27,5cm Mika",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798310810787"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798310810787",
+          "producto": "Mermelada Sabor Durazno 454 Grs Arcor Plato Playo Cerámica Luxe 27,5cm Mika",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798310810787": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.papelerapitti.com.ar/inicio/2367-dulce-de-leche-vacalin-x400g.html",
+      "dominio": "www.papelerapitti.com.ar",
+      "dominio_raiz": "papelerapitti.com.ar",
+      "ean_buscado": "7790616000411",
+      "producto_referencia": "Dulce De Leche Vacalin 400 Gr",
+      "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790616000411"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790616000411",
+          "producto": "Dulce De Leche Vacalin 400 Gr",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790616000411": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
