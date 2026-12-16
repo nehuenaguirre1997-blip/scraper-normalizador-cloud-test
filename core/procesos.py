@@ -291,6 +291,7 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
         if quitar_www(str(dominio))
     }
     mapa_mercados = cargar_mapa_mercados(remoto=True)
+    cambio_progreso = False
 
     resultado = {
         "validados": 0,
@@ -329,6 +330,7 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
         clasificacion = clasificar_dominio(dominio, mapa_mercados)
         if clasificacion.get("mercado") != "AR":
             _registrar_cuarentena_mercado(progreso, dominio, clasificacion)
+            cambio_progreso = True
             resultado["fuera_mercado"] += 1
             continue
 
@@ -336,7 +338,7 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
         cola_normalizada.add(dominio)
         resultado["encolados"] += 1
 
-    if resultado["encolados"] or cola_actual != progreso.get("cola_ejecucion", []):
+    if resultado["encolados"] or cambio_progreso or cola_actual != progreso.get("cola_ejecucion", []):
         progreso["cola_ejecucion"] = cola_actual
         guardar_progreso(progreso, sync_nube=False)
 
