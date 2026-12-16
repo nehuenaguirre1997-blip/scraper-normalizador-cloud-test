@@ -212,8 +212,9 @@ def main() -> None:
         print(f"  -> [EJECUCIÓN] {info_ejec}", flush=True)
 
         dom_limpio = quitar_www(dom)
-        if dom not in progreso["completados"]:
-            progreso["completados"].append(dom)
+        validados = progreso.setdefault("scrapers_validados", [])
+        if dom_limpio not in {quitar_www(d) for d in validados}:
+            validados.append(dom_limpio)
         if dom_limpio not in progreso.get("cola_ejecucion", []):
             progreso.setdefault("cola_ejecucion", []).append(dom_limpio)
         guardar_progreso(progreso, sync_nube=True)

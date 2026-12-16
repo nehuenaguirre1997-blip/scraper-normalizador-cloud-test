@@ -11,6 +11,7 @@ from google import genai
 from google.genai import errors, types
 
 from config import MODELOS_OPERATIVOS, OUT_DIR, TIMEOUT_GEMINI_SEG
+from core.metricas_corrida import incrementar_metricas_corrida, obtener_metricas_corrida
 
 _LOCK_POOL = threading.RLock()
 _COOLDOWNS: Dict[str, float] = {}
@@ -72,8 +73,13 @@ def obtener_diagnostico_api_keys() -> Dict[str, Any]:
 
 
 def obtener_estadisticas_tokens() -> Dict[str, int]:
-    with _LOCK_POOL:
-        return dict(_STATS_TOKENS)
+    persistidas = obtener_metricas_corrida().get("gemini", {})
+    return {
+        "llamadas": int(persistidas.get("llamadas", 0)),
+        "cache_hits": int(persistidas.get("cache_hits", 0)),
+        "tokens_in": int(persistidas.get("tokens_in", 0)),
+        "tokens_out": int(persistidas.get("tokens_out", 0)),
+    }
 
 
 def obtener_estado_integracion_gemini() -> Dict[str, Any]:
@@ -215,12 +221,16 @@ def _extraer_retry_delay_segundos(mensaje: str, defecto: int = 60) -> int:
 
 def _registrar_uso(resp: Any) -> None:
     meta = getattr(resp, "usage_metadata", None)
-    if not meta:
-        return
+    tokens_in = int(getattr(meta, "prompt_token_count", 0) or 0) if meta else 0
+    tokens_out = int(getattr(meta, "candidates_token_count", 0) or 0) if meta else 0
     with _LOCK_POOL:
         _STATS_TOKENS["llamadas"] += 1
-        _STATS_TOKENS["tokens_in"] += int(getattr(meta, "prompt_token_count", 0) or 0)
-        _STATS_TOKENS["tokens_out"] += int(getattr(meta, "candidates_token_count", 0) or 0)
+        _STATS_TOKENS["tokens_in"] += tokens_in
+        _STATS_TOKENS["tokens_out"] += tokens_out
+    incrementar_metricas_corrida(
+        "gemini",
+        {"llamadas": 1, "tokens_in": tokens_in, "tokens_out": tokens_out},
+    )
 
 
 def _llamar_sync(api_key: str, modelo: str, prompt: str, schema_cls: Any = None) -> str:
@@ -287,6 +297,7 @@ def consultar_gemini_con_pool(
         cached = _CACHE_RESPUESTAS.get(hash_prompt)
         if cached and cached[0] > ahora_monotonic:
             _STATS_TOKENS["cache_hits"] += 1
+            incrementar_metricas_corrida("gemini", {"cache_hits": 1})
             return cached[1], f"{cached[2]} (caché)"
 
     modelos = list(dict.fromkeys(MODELOS_OPERATIVOS))

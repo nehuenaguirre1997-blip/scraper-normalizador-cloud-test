@@ -252,7 +252,8 @@ def obtener_pendientes_ordenadas(
 ) -> List[Tuple[int, str, Dict[str, Any]]]:
     progreso = cargar_progreso()
     ya_procesadas = (
-        set(progreso.get("completados", []))
+        set(progreso.get("scrapers_validados", []))
+        | set(progreso.get("completados", []))
         | set(progreso.get("saltados", []))
         | set(progreso.get("descartados_triaje", []))
     )

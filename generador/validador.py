@@ -110,43 +110,88 @@ def auditar_db_prueba(
     return len(validos), validos, diag
 
 
-def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
-    """Valida estructura ejecutable con AST; no acepta comentarios como evidencia."""
+def _nombres_destino_ast(nodo: ast.AST) -> set[str]:
+    if isinstance(nodo, ast.Name):
+        return {nodo.id}
+    if isinstance(nodo, (ast.Tuple, ast.List)):
+        return set().union(*(_nombres_destino_ast(x) for x in nodo.elts)) if nodo.elts else set()
+    if isinstance(nodo, ast.Starred):
+        return _nombres_destino_ast(nodo.value)
+    return set()
+
+
+def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -> Tuple[bool, str]:
+    """Exige una misma collections.deque con prioridad de muestras y paginación ejecutable."""
     try:
-        with open(ruta_py, "r", encoding="utf-8") as f:
-            src = f.read()
-        tree = ast.parse(src, filename=ruta_py)
-    except (OSError, SyntaxError) as exc:
+        tree = ast.parse(src, filename=filename)
+    except SyntaxError as exc:
         return False, f"No se pudo analizar AST del scraper: {exc}"
 
     funciones = {n.name for n in ast.walk(tree) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))}
     if "extraer_producto" not in funciones:
         return False, "Falta def extraer_producto(url, html)."
 
-    nombres = set()
-    llamadas = set()
-    literales = []
+    deque_aliases: set[str] = set()
+    collections_aliases: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.ImportFrom) and nodo.module == "collections":
+            for alias in nodo.names:
+                if alias.name == "deque":
+                    deque_aliases.add(alias.asname or "deque")
+        elif isinstance(nodo, ast.Import):
+            for alias in nodo.names:
+                if alias.name == "collections":
+                    collections_aliases.add(alias.asname or "collections")
+
+    def es_constructor_deque(valor: ast.AST) -> bool:
+        if not isinstance(valor, ast.Call):
+            return False
+        fn = valor.func
+        if isinstance(fn, ast.Name):
+            return fn.id in deque_aliases
+        return (
+            isinstance(fn, ast.Attribute)
+            and fn.attr == "deque"
+            and isinstance(fn.value, ast.Name)
+            and fn.value.id in collections_aliases
+        )
+
+    variables_deque: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.Assign) and es_constructor_deque(nodo.value):
+            for destino in nodo.targets:
+                variables_deque.update(_nombres_destino_ast(destino))
+        elif isinstance(nodo, ast.AnnAssign) and es_constructor_deque(nodo.value):
+            variables_deque.update(_nombres_destino_ast(nodo.target))
+
+    variables_appendleft: set[str] = set()
+    variables_append: set[str] = set()
+    nombres: set[str] = set()
+    literales: list[str] = []
+    prohibidos = {"ean_sintetico", "generar_ean", "calcular_ean", "fake_ean", "synthetic_ean"}
+
     for nodo in ast.walk(tree):
         if isinstance(nodo, ast.Name):
             nombres.add(nodo.id.lower())
         elif isinstance(nodo, ast.Attribute):
             nombres.add(nodo.attr.lower())
-        elif isinstance(nodo, ast.Call):
-            if isinstance(nodo.func, ast.Attribute):
-                llamadas.add(nodo.func.attr.lower())
-            elif isinstance(nodo.func, ast.Name):
-                llamadas.add(nodo.func.id.lower())
+            if isinstance(nodo.value, ast.Name) and nodo.value.id in variables_deque:
+                if nodo.attr == "appendleft":
+                    variables_appendleft.add(nodo.value.id)
+                elif nodo.attr == "append":
+                    variables_append.add(nodo.value.id)
         elif isinstance(nodo, ast.Constant) and isinstance(nodo.value, str):
             literales.append(nodo.value.lower())
 
-    prohibidos = {"ean_sintetico", "generar_ean", "calcular_ean", "fake_ean", "synthetic_ean"}
     encontrados = sorted(prohibidos.intersection(nombres))
     if encontrados:
         return False, f"EAN sintético prohibido: {encontrados}."
 
-    # Las llamadas tienen que existir en el código; un texto/comentario no alcanza.
-    if "appendleft" not in llamadas or "append" not in llamadas:
-        return False, "NO_PRIORITY_QUEUE: faltan llamadas ejecutables appendleft() y append()."
+    if not (variables_appendleft & variables_append):
+        return False, (
+            "NO_PRIORITY_QUEUE: se requiere collections.deque y llamadas ejecutables "
+            "appendleft() y append() sobre la misma cola."
+        )
 
     señales_paginacion = {
         "page", "pagina", "paginacion", "pagination", "next", "next_page",
@@ -163,6 +208,16 @@ def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
     if not (hay_nombre or hay_url_param):
         return False, "NO_PAGINATION_SIGNAL: no se detecta lógica de paginación/sitemap en el AST."
     return True, "OK"
+
+
+def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
+    """Lee el scraper y delega la validación estructural a su AST."""
+    try:
+        with open(ruta_py, "r", encoding="utf-8") as f:
+            src = f.read()
+    except OSError as exc:
+        return False, f"No se pudo leer scraper: {exc}"
+    return verificar_codigo_soporte_paginacion(src, filename=ruta_py)
 
 def _validar_dict_producto(
     res: Dict[str, Any],

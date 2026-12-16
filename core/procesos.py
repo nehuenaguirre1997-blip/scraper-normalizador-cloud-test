@@ -90,7 +90,11 @@ def construir_mapa_slug_a_dominio() -> Dict[str, str]:
             with open(archivo, "r", encoding="utf-8") as f:
                 data = json.load(f)
             if isinstance(data, dict):
-                for dom in data.get("completados", []) + data.get("cola_ejecucion", []):
+                for dom in (
+                    data.get("scrapers_validados", [])
+                    + data.get("completados", [])
+                    + data.get("cola_ejecucion", [])
+                ):
                     d_clean = quitar_www(dom)
                     if d_clean:
                         mapa[slug_dominio(d_clean)] = d_clean

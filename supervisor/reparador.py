@@ -92,7 +92,7 @@ def consultar_gemini_reparacion(
         "5. Si solo hay 1 nivel de categoría real en la tienda, repetir `cat1` en `cat2` en vez de dejar `cat2` vacío.\n"
         "6. PROHIBIDO calcular o fabricar EANs sintéticos/artificiales a partir de IDs o SKUs: si no hay EAN real en el HTML/JSON-LD, devolver `None`.\n"
         "7. Para archivos en `scrapers_generados/`, entregar script completo en `codigo_completo_nuevo` (sin ```).\n"
-        "8. Para módulos centrales (`config.py`, `generador/*.py`, `generar_scrapers_no_vtex.py`), entregar bloque literal exacto en `buscar_codigo` y `reemplazar_codigo`, y activar `reiniciar_worker=True` (NUNCA detener scrapers activos).\n"
+        "8. MODIFICAR SOLO archivos `scrapers_generados/scraper_*.py`. PROHIBIDO modificar `config.py`, `core/`, `generador/`, `supervisor/`, el worker o el Guardián. Los cambios centrales requieren revisión y pruebas externas.\n"
         f"9. Tope de concurrencia: `MAX_PROCESOS_SIMULTANEOS` ({MAX_PROCESOS_SIMULTANEOS}).\n\n"
         f"CONTEXTO:\n{json.dumps(contexto, ensure_ascii=False, separators=(',', ':'))}"
     )
@@ -154,20 +154,24 @@ def _reemplazar_tolerante(contenido: str, buscar: str, reemplazar: str) -> Optio
 
 
 def _validar_seguridad(ruta: str, codigo: str) -> Tuple[bool, str]:
+    ruta_norm = os.path.normpath(str(ruta or "")).replace("\\", "/")
+    if os.path.isabs(ruta) or not ruta_norm.startswith("scrapers_generados/") or ".." in ruta_norm.split("/"):
+        return False, "AUTO_PATCH_BLOCKED: Gemini solo puede modificar scrapers_generados/scraper_*.py."
+    if not os.path.basename(ruta_norm).startswith("scraper_") or not ruta_norm.endswith(".py"):
+        return False, "AUTO_PATCH_BLOCKED: archivo objetivo fuera de la lista permitida."
     if len(codigo.strip()) < 120:
         return False, "Código vacío o demasiado corto."
     try:
         compile(codigo, ruta, "exec")
     except SyntaxError as se:
         return False, f"SyntaxError: {se}"
-    if "scrapers_generados/" in ruta.replace("\\", "/"):
-        low = codigo.lower()
-        if any(t in low for t in ("ean_sintetico", "generar_ean", "calcular_ean", "fake_ean", "synthetic_ean")):
-            return False, "El scraper intenta calcular EANs sintéticos prohibidos."
-        if "def extraer_producto" not in codigo or "--db" not in codigo:
-            return False, "Falta `extraer_producto` o `--db`."
-        if not ("append(" in low and "appendleft(" in low):
-            return False, "El scraper parcheado omitió separación de cola `appendleft(` / `append(`."
+    if "def extraer_producto" not in codigo or "--db" not in codigo:
+        return False, "Falta `extraer_producto` o `--db`."
+
+    from generador.validador import verificar_codigo_soporte_paginacion
+    ok, mensaje = verificar_codigo_soporte_paginacion(codigo, filename=ruta)
+    if not ok:
+        return False, mensaje
     return True, "OK"
 
 
@@ -175,13 +179,7 @@ def aplicar_opcion_reparacion(opcion: OpcionReparacion) -> Tuple[bool, str, str]
     with LOCK_PATCH:
         detalles: List[str] = []
         if opcion.comando_pip.strip():
-            pkg = opcion.comando_pip.strip()
-            res = subprocess.run([sys.executable, "-m", "pip", "install", pkg], capture_output=True, text=True)
-            if res.returncode != 0:
-                return False, f"Falló pip install {pkg}", ""
-            detalles.append(f"• Instalado: {pkg}")
-            if not opcion.buscar_codigo.strip() and not opcion.codigo_completo_nuevo.strip():
-                return True, f"Paquete {pkg} instalado", "\n".join(detalles)
+            return False, "AUTO_PATCH_BLOCKED: Gemini no puede instalar paquetes ni alterar el entorno de ejecución.", ""
 
         ruta = opcion.archivo_objetivo.strip()
         if not ruta:
