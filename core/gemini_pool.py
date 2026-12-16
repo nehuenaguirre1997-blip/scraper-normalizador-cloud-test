@@ -362,6 +362,8 @@ def consultar_gemini_con_pool(
         retry_until = min(combinaciones_en_cooldown)
         with _LOCK_POOL:
             _ESTADO_GEMINI["bloqueado"] = True
+            _ESTADO_GEMINI["degradado"] = True
+            _ESTADO_GEMINI["ultimo_error"] = "Todas las claves y modelos están en enfriamiento."
             _ESTADO_GEMINI["retry_until_epoch"] = retry_until
         restante = max(1, int(retry_until - ahora))
         raise RuntimeError(
