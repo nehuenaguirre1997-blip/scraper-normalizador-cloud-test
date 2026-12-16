@@ -636,6 +636,13 @@ def fusionar_db_prueba_en_final(db_prueba: str, db_final: str) -> Dict[str, int]
         qexpr = ", ".join(expresiones)
         conn.execute("BEGIN IMMEDIATE")
 
+        # Snapshot before INSERT: otherwise the UPDATE below also counts newly inserted EANs.
+        eans_existentes_previos = {
+            str(row[0]) for row in conn.execute(
+                "SELECT dst.ean FROM main.productos AS dst "
+                "WHERE EXISTS (SELECT 1 FROM prueba.productos AS src WHERE src.ean = dst.ean)"
+            ).fetchall()
+        }
         antes_insert = conn.total_changes
         conn.execute(
             f"INSERT OR IGNORE INTO main.productos ({qcols}) "
@@ -658,7 +665,7 @@ def fusionar_db_prueba_en_final(db_prueba: str, db_final: str) -> Dict[str, int]
                 f"UPDATE main.productos AS dst SET {asignaciones} "
                 "WHERE EXISTS (SELECT 1 FROM prueba.productos AS src WHERE src.ean = dst.ean)"
             )
-            actualizados = conn.total_changes - antes_update
+            actualizados = len(eans_existentes_previos)
 
         # Las filas validadas deben volver a pasar por la sincronización y el control de calidad.
         if "sincronizado_supabase" in columnas_main:
