@@ -80,6 +80,31 @@ def obtener_estado_integracion_gemini() -> Dict[str, Any]:
     with _LOCK_POOL:
         _cargar_cooldowns_locked()
         ahora = time.time()
+        keys = descubrir_api_keys()
+        modelos = list(dict.fromkeys(MODELOS_OPERATIVOS))
+        pares_activos = {
+            _id_cooldown(api_key, modelo)
+            for api_key in keys
+            for modelo in modelos
+            if _COOLDOWNS.get(_id_cooldown(api_key, modelo), 0.0) > ahora
+        }
+        total_pares = len(keys) * len(modelos)
+        if not keys:
+            _ESTADO_GEMINI["degradado"] = True
+            _ESTADO_GEMINI["ultimo_error"] = "No hay claves API configuradas."
+        elif not modelos:
+            _ESTADO_GEMINI["degradado"] = True
+            _ESTADO_GEMINI["ultimo_error"] = "No hay modelos operativos configurados."
+        elif total_pares and len(pares_activos) == total_pares:
+            _ESTADO_GEMINI["bloqueado"] = True
+            _ESTADO_GEMINI["degradado"] = True
+            _ESTADO_GEMINI["ultimo_error"] = (
+                "Todas las claves y modelos continúan en enfriamiento persistido."
+            )
+            _ESTADO_GEMINI["retry_until_epoch"] = min(
+                _COOLDOWNS[par] for par in pares_activos
+            )
+
         activos = [hasta for hasta in _COOLDOWNS.values() if hasta > ahora]
         retry_until = max(
             float(_ESTADO_GEMINI.get("retry_until_epoch", 0.0) or 0.0),
@@ -94,7 +119,6 @@ def obtener_estado_integracion_gemini() -> Dict[str, Any]:
             "retry_until_epoch": retry_until,
             "retry_after_seconds": max(0, int(retry_until - ahora)),
         }
-
 
 def _huella_clave(api_key: str) -> str:
     # Solo se persiste una huella unidireccional; nunca la API key.
