@@ -57,7 +57,11 @@ from core.supabase_sync import (
     sincronizar_todas_las_dbs,
 )
 from core.telegram_notifier import tg_enviar_mensaje
-from core.tiempo_cloud import debe_iniciar_cierre_limpio, resumen_tiempo
+from core.tiempo_cloud import (
+    debe_iniciar_cierre_limpio,
+    resumen_tiempo,
+    timeout_fusible_cierre_seg,
+)
 from supervisor.auditor_vivo import ejecutar_bucle_auditor
 from supervisor.chat_ui import iniciar_chat_ui, puede_abrir_ui
 from supervisor.reparador import (
@@ -235,8 +239,15 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     # Primero se bloquean nuevos lanzamientos en todos los hilos (worker/auditor/sync).
     activar_modo_cierre()
 
-    # Fusible final: si una API externa o SQLite queda bloqueada, el job sale igualmente.
-    fusible_salida = threading.Timer(90.0, lambda: os._exit(124))
+    # Fusible final: debe dar tiempo a sincronizar y respaldar todas las DB.
+    # El timeout nunca puede ser menor al margen configurado + 180s, y tiene un
+    # mínimo de 5 minutos. El workflow de Actions conserva un límite externo de 20m.
+    timeout_fusible = timeout_fusible_cierre_seg()
+    registrar_log(
+        f"[CIERRE LIMPIO] Fusible de seguridad: {timeout_fusible}s "
+        "(se fuerza salida solo si el cierre queda bloqueado)."
+    )
+    fusible_salida = threading.Timer(timeout_fusible, lambda: os._exit(124))
     fusible_salida.daemon = True
     fusible_salida.start()
 

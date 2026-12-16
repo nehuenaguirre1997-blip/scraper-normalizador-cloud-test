@@ -30,6 +30,16 @@ def debe_iniciar_cierre_limpio() -> bool:
     return segundos_restantes() <= MARGEN_CIERRE_SEG
 
 
+def timeout_fusible_cierre_seg() -> int:
+    """Tiempo máximo del cierre antes de forzar salida por bloqueo real.
+
+    El fusible debe permitir completar la sincronización/backup después de consumir
+    el margen de cierre de la ventana cloud. El workflow de Actions conserva además
+    su timeout externo como límite duro.
+    """
+    return max(300, int(MARGEN_CIERRE_SEG) + 180)
+
+
 def resumen_tiempo() -> str:
     trans_m = segundos_transcurridos() // 60
     if MAX_RUNTIME_MIN <= 0:
