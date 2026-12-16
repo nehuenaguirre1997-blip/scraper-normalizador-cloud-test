@@ -161,8 +161,8 @@ def diagnosticar_terminales(
         anomalia = ""
         estado_ejecucion = str(telemetria.get("status") or "")
         sin_guardadas = (
-            productos_delta == 0
-            and guardadas_log in (None, 0)
+            (productos_delta == 0 and guardadas_log in (None, 0))
+            or (productos_delta is None and guardadas_log == 0)
         )
 
         if telemetria:
@@ -176,6 +176,8 @@ def diagnosticar_terminales(
                     anomalia = f"CERO_GUARDADAS_EN_CORRIDA ({urls_delta} URLs nuevas; 0 productos)"
                 elif urls_delta >= 120 and productos_delta is not None and productos_delta < 3 and guardadas_log in (None, 0):
                     anomalia = f"RENDIMIENTO_MUY_BAJO ({urls_delta} URLs; {productos_delta} filas nuevas)"
+            elif estado_ejecucion == "running" and pid == 0:
+                anomalia = "SCRAPER_PROCESO_INTERRUMPIDO_SIN_RESUMEN"
             elif estado_ejecucion == "completed":
                 anomalia_eval = str(rendimiento.get("anomalia") or "")
                 if anomalia_eval:
