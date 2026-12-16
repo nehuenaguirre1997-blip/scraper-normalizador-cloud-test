@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T15:03:31.610086+00:00",
-  "total_eans_buscados": 1000,
-  "total_urls_candidatas_visitadas": 25610,
-  "total_urls_con_ean_verificado": 3810,
-  "total_tiendas_distintas": 785,
+  "updated_at": "2026-12-16T15:20:55.328892+00:00",
+  "total_eans_buscados": 1040,
+  "total_urls_candidatas_visitadas": 25771,
+  "total_urls_con_ean_verificado": 3825,
+  "total_tiendas_distintas": 786,
   "total_urls_en_revision": 222,
   "total_urls_descartadas": 1704,
   "tiendas_agrupadas": [
@@ -5445,7 +5445,7 @@
     {
       "dominio": "centraloeste.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 131,
+      "cantidad_urls_verificadas": 132,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -7108,6 +7108,28 @@
           ],
           "evidencia_ean": {
             "8445290648150": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.centraloeste.com.ar/3600531528997-bronzer-maybelline-city-bronze-200-medium.html",
+          "ean": "3600531528997",
+          "eans_asociados": [
+            "3600531528997"
+          ],
+          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3600531528997": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -15840,6 +15862,566 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "nadirlibros.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 34,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9786316718327/",
+          "ean": "9786316718327",
+          "producto": "Futbol Mundial 2026, Juegos De Selección Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9789878208275/",
+          "ean": "9789878208275",
+          "producto": "Libro Busca Y Encuentra Selección Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/por-la-sangre-derramada-gabriela-exilart-debolsillo/",
+          "ean": "9789877254181",
+          "producto": "Libro Por La Sangre Derramada-debolsillo-prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9789871713844/",
+          "ean": "9789871713844",
+          "producto": "Libro Heroes De La Seleccion-afa Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9789877365580/",
+          "ean": "9789877365580",
+          "producto": "Libro La nueva hermanita de Peppa",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9786316718716/",
+          "ean": "9786316718716",
+          "producto": "Libro Autoaventura- Tattoomania Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/365-cuentos-un-cuentos-para-cada-ano/",
+          "ean": "9789878201191",
+          "producto": "Libro 365 Cuentos - Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/desenredar-la-argentina-luciano-laspina/",
+          "ean": "9789500769372",
+          "producto": "Desenredar La Argentina -prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/mi-diario-panda-de-emociones-disney-pixar-planeta/",
+          "ean": "9789504977650",
+          "producto": "Libro Mi Diario Panda Emociones Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/la-traicionada-kiera-cass-roca-editorial/",
+          "ean": "9788417092726",
+          "producto": "Libro La Traicionada - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/grey-2-mas-oscuro-e-l-james/",
+          "ean": "9789502811260",
+          "producto": "Mas Oscuro-grey 2",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/bromatologia-en-casa-mariana-al-vergara/",
+          "ean": "9789501532098",
+          "producto": "Bromatologia En Casa -prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9789877694130/",
+          "ean": "9789877694130",
+          "producto": "Libro Distancia de rescate Samanta Schweblin",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/harry-potter-7-reliquias-muerte-rowling-libro-bolsillo/",
+          "ean": "9789878000169",
+          "producto": "Libro Harry Potter Y Las Reliquias D-prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/el-guardian-de-espadas-las-cronicas-de-castelana/",
+          "ean": "9789507326127",
+          "producto": "Libro El Guardian De Espadas Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9789871524853/",
+          "ean": "9789871524853",
+          "producto": "Libro 9 Meses Que Cuentan Para Toda La Vida Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/bluey-cuentos-y-aventuras/",
+          "ean": "9782764379813",
+          "producto": "Bluey, Cuentos Y Aventuras Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/el-segundo-robo-del-siglo-rodolfo-palacios-planeta/",
+          "ean": "9789504978114",
+          "producto": "Segundo Robo Del Siglo Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9786316696120/",
+          "ean": "9786316696120",
+          "producto": "Libro Para Colorear Brainrots Italianos Editorial Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9788408186915/",
+          "ean": "9788408186915",
+          "producto": "Libro Osito Tito La Casa Encantada Editorial Timun Mas",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/taylor-swift-un-diario-swiftie-marcos-bueno-laia-lopez/",
+          "ean": "9786313010943",
+          "producto": "Libro Taylor Swift: Un Diario Swiftie Marcos Bueno y Laia López",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9786075281568/",
+          "ean": "9786075281568",
+          "producto": "Manga naruto 10 re",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/guia-para-sobrevivir-al-presente/",
+          "ean": "9789500763158",
+          "eans_asociados": [
+            "9789500763158"
+          ],
+          "producto": "Guia Para Sobrevivir Al Presente",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500763158": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/primera-persona-del-singular-haruki-murakami-tusquets/",
+          "ean": "9789876706841",
+          "eans_asociados": [
+            "9789876706841"
+          ],
+          "producto": "Primera Persona En Singular - Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789876706841": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9789878454993/",
+          "ean": "9789878454993",
+          "eans_asociados": [
+            "9789878454993"
+          ],
+          "producto": "Libro Appostando El Corazón - Urano",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878454993": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/juguemos-en-familia-4/",
+          "ean": "9789878988924",
+          "eans_asociados": [
+            "9789878988924"
+          ],
+          "producto": "Libro Juguemos En Familia 4 Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878988924": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/el-talisman-stephen-king-peter-straub/",
+          "ean": "9789877256307",
+          "eans_asociados": [
+            "9789877256307"
+          ],
+          "producto": "Libro El Talisman -debolsillo Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877256307": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/diverlibros-v-bosque-encantado/",
+          "ean": "9789878988108",
+          "eans_asociados": [
+            "9789878988108"
+          ],
+          "producto": "Bosque Encantado-diverlibros - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878988108": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9786316657251/",
+          "ean": "9786316657251",
+          "eans_asociados": [
+            "9786316657251"
+          ],
+          "producto": "Manga Mi Amor por Yamada está al Nv. 999 3 Mashiro",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316657251": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9789504997238/",
+          "ean": "9789504997238",
+          "eans_asociados": [
+            "9789504997238"
+          ],
+          "producto": "Libro Te Receto Otro Gato",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504997238": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/la-salud-de-diego-nelson-castro-sudamericana/",
+          "ean": "9789500766197",
+          "eans_asociados": [
+            "9789500766197"
+          ],
+          "producto": "La Salud De Diego - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500766197": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9788891265760/",
+          "ean": "9788891265760",
+          "eans_asociados": [
+            "9788891265760"
+          ],
+          "producto": "Manga one punch man 07",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9788891265760": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/gaturro-18-el-gran-final-nik/",
+          "ean": "9789500768450",
+          "eans_asociados": [
+            "9789500768450"
+          ],
+          "producto": "Gaturro 18, El Gran Final - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500768450": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9786313075010/",
+          "ean": "9786313075010",
+          "eans_asociados": [
+            "9786313075010"
+          ],
+          "producto": "Hoppers, La Historia De Pelicula Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313075010": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "9789878208275",
+          "nombre": "Busca Y Encuentra A La Seleccion Afa - Varios - Guadal",
+          "marca": "Guadal",
+          "precio": "No disponible en el fragmento",
+          "cat1": "Juvenil",
+          "cat2": "No especificado",
+          "imagen": "//acdn-us.mitiendanube.com/stores/006/412/004/products/717706-c43c92d5013d84cf9317275624692363-1024-1024-bdfd004bc2f695ae1617767816500614-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.nadirlibros.com.ar/juvenil/",
+          "https://www.nadirlibros.com.ar/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pampadirect.com",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 33,
@@ -16660,544 +17242,6 @@
           "https://luna.acsipos.com.ar/category/bebidas1",
           "https://luna.acsipos.com.ar/category/carn",
           "https://luna.acsipos.com.ar/category/congelados"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "nadirlibros.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 33,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9786316718327/",
-          "ean": "9786316718327",
-          "producto": "Futbol Mundial 2026, Juegos De Selección Market Self",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9789878208275/",
-          "ean": "9789878208275",
-          "producto": "Libro Busca Y Encuentra Selección Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/por-la-sangre-derramada-gabriela-exilart-debolsillo/",
-          "ean": "9789877254181",
-          "producto": "Libro Por La Sangre Derramada-debolsillo-prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9789871713844/",
-          "ean": "9789871713844",
-          "producto": "Libro Heroes De La Seleccion-afa Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9789877365580/",
-          "ean": "9789877365580",
-          "producto": "Libro La nueva hermanita de Peppa",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9786316718716/",
-          "ean": "9786316718716",
-          "producto": "Libro Autoaventura- Tattoomania Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/365-cuentos-un-cuentos-para-cada-ano/",
-          "ean": "9789878201191",
-          "producto": "Libro 365 Cuentos - Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/desenredar-la-argentina-luciano-laspina/",
-          "ean": "9789500769372",
-          "producto": "Desenredar La Argentina -prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/mi-diario-panda-de-emociones-disney-pixar-planeta/",
-          "ean": "9789504977650",
-          "producto": "Libro Mi Diario Panda Emociones Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/la-traicionada-kiera-cass-roca-editorial/",
-          "ean": "9788417092726",
-          "producto": "Libro La Traicionada - Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/grey-2-mas-oscuro-e-l-james/",
-          "ean": "9789502811260",
-          "producto": "Mas Oscuro-grey 2",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/bromatologia-en-casa-mariana-al-vergara/",
-          "ean": "9789501532098",
-          "producto": "Bromatologia En Casa -prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9789877694130/",
-          "ean": "9789877694130",
-          "producto": "Libro Distancia de rescate Samanta Schweblin",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/harry-potter-7-reliquias-muerte-rowling-libro-bolsillo/",
-          "ean": "9789878000169",
-          "producto": "Libro Harry Potter Y Las Reliquias D-prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/el-guardian-de-espadas-las-cronicas-de-castelana/",
-          "ean": "9789507326127",
-          "producto": "Libro El Guardian De Espadas Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9789871524853/",
-          "ean": "9789871524853",
-          "producto": "Libro 9 Meses Que Cuentan Para Toda La Vida Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/bluey-cuentos-y-aventuras/",
-          "ean": "9782764379813",
-          "producto": "Bluey, Cuentos Y Aventuras Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/el-segundo-robo-del-siglo-rodolfo-palacios-planeta/",
-          "ean": "9789504978114",
-          "producto": "Segundo Robo Del Siglo Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9786316696120/",
-          "ean": "9786316696120",
-          "producto": "Libro Para Colorear Brainrots Italianos Editorial Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9788408186915/",
-          "ean": "9788408186915",
-          "producto": "Libro Osito Tito La Casa Encantada Editorial Timun Mas",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/taylor-swift-un-diario-swiftie-marcos-bueno-laia-lopez/",
-          "ean": "9786313010943",
-          "producto": "Libro Taylor Swift: Un Diario Swiftie Marcos Bueno y Laia López",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9786075281568/",
-          "ean": "9786075281568",
-          "producto": "Manga naruto 10 re",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/guia-para-sobrevivir-al-presente/",
-          "ean": "9789500763158",
-          "eans_asociados": [
-            "9789500763158"
-          ],
-          "producto": "Guia Para Sobrevivir Al Presente",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789500763158": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/primera-persona-del-singular-haruki-murakami-tusquets/",
-          "ean": "9789876706841",
-          "eans_asociados": [
-            "9789876706841"
-          ],
-          "producto": "Primera Persona En Singular - Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789876706841": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9789878454993/",
-          "ean": "9789878454993",
-          "eans_asociados": [
-            "9789878454993"
-          ],
-          "producto": "Libro Appostando El Corazón - Urano",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878454993": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/juguemos-en-familia-4/",
-          "ean": "9789878988924",
-          "eans_asociados": [
-            "9789878988924"
-          ],
-          "producto": "Libro Juguemos En Familia 4 Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878988924": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/el-talisman-stephen-king-peter-straub/",
-          "ean": "9789877256307",
-          "eans_asociados": [
-            "9789877256307"
-          ],
-          "producto": "Libro El Talisman -debolsillo Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789877256307": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/diverlibros-v-bosque-encantado/",
-          "ean": "9789878988108",
-          "eans_asociados": [
-            "9789878988108"
-          ],
-          "producto": "Bosque Encantado-diverlibros - Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878988108": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9786316657251/",
-          "ean": "9786316657251",
-          "eans_asociados": [
-            "9786316657251"
-          ],
-          "producto": "Manga Mi Amor por Yamada está al Nv. 999 3 Mashiro",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786316657251": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9789504997238/",
-          "ean": "9789504997238",
-          "eans_asociados": [
-            "9789504997238"
-          ],
-          "producto": "Libro Te Receto Otro Gato",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789504997238": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/la-salud-de-diego-nelson-castro-sudamericana/",
-          "ean": "9789500766197",
-          "eans_asociados": [
-            "9789500766197"
-          ],
-          "producto": "La Salud De Diego - Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789500766197": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/9788891265760/",
-          "ean": "9788891265760",
-          "eans_asociados": [
-            "9788891265760"
-          ],
-          "producto": "Manga one punch man 07",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9788891265760": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.nadirlibros.com.ar/productos/gaturro-18-el-gran-final-nik/",
-          "ean": "9789500768450",
-          "eans_asociados": [
-            "9789500768450"
-          ],
-          "producto": "Gaturro 18, El Gran Final - Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789500768450": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "9789878208275",
-          "nombre": "Busca Y Encuentra A La Seleccion Afa - Varios - Guadal",
-          "marca": "Guadal",
-          "precio": "No disponible en el fragmento",
-          "cat1": "Juvenil",
-          "cat2": "No especificado",
-          "imagen": "//acdn-us.mitiendanube.com/stores/006/412/004/products/717706-c43c92d5013d84cf9317275624692363-1024-1024-bdfd004bc2f695ae1617767816500614-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.nadirlibros.com.ar/juvenil/",
-          "https://www.nadirlibros.com.ar/productos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -19935,311 +19979,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmax.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 25,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-400ml-colageno-lifter--det--210989083",
-          "ean": "7790033342125",
-          "producto": "Acondicionador Collagen Lifter 400 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/unas-cutex-quitaesmalte-hipoalergenico-glicerina-100-ml---det--2683666300",
-          "ean": "7790416066631",
-          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/cuidado-femenino-tena-mujer-prot-discreet-natural-care-sin-alas-x15-bulto-36x15---det--FAMT217",
-          "ean": "7790770602865",
-          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-shampoo-x-200ml-glycolic-cristal--det--210989074",
-          "ean": "7790033338203",
-          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-200ml-glycolic-cristal--det--210989076",
-          "ean": "7790033338180",
-          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-alicate-de-cuticula--det--857a600",
-          "ean": "7796733098508",
-          "producto": "Alicate Para Cutícula Apper",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/proteccion-solar-nivea-sun-facial-ultra-light-daily-fluid-fps-50-40ml-tono-medio--det--10595289",
-          "ean": "4006000172521",
-          "producto": "Protector Solar Facial Nivea Sun Medio F50 + 40ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-capilatis-shampoo-brillo-exttremo-x-420-ml--det--CAPI0140010",
-          "ean": "7792640001402",
-          "producto": "Shampoo Capilatis Brillo Extremo 410 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-5-castaNo-claro--det--201010500",
-          "ean": "7792321003176",
-          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-cuidado-del-cabello--prod--66",
-          "ean": "7792321003176",
-          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/termometros-silfab-termometro-clinico-digital-cta301-c--det--32CTA301-C",
-          "ean": "4580193651389",
-          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-cepillo-de-uNas--det--857a1091",
-          "ean": "7796733098553",
-          "producto": "Cepillo Para Uñas Apper",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/tratamientos-elvive-crema-de-tratamiento-x-300gr-colageno-lifter--det--210989085",
-          "ean": "7790033342149",
-          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/anti-edad-eucerin-elasticity-filler-crema-de-dia-x-50-ml---det--1047969",
-          "ean": "4005900324016",
-          "producto": "Crema Facial De Dia Eucerin Hyaluron Filler Spf15 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/alimentos-saludables-laddu-bocadito-avellanas-x-12--det--231013",
-          "ean": "7798366050113",
-          "producto": "Bocadito de avellanas y datiles Laddubar 22 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/cuidado-femenino-nosotras-maternidad-toallas-tela-ph-x-10-bulto-12x10---det--FAMN403",
-          "ean": "7702027042010",
-          "producto": "Toallas Nosotras de maternidad 10 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/femeninas-boos-neceser-lumiere-edp-deo--det--2910ZOF20",
-          "ean": "7798332020157",
-          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/pastas-gel-sri-sri-pasta-dental-ayurvedica-libre-de-fluor-x-50gr--det--23005",
-          "ean": "8906038783224",
-          "producto": "Crema dental Sudanta cuidado total 50 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-fructis-hair-food-acondicionador-300ml-coco--det--21800970",
-          "ean": "7509552874129",
-          "producto": "Acondicionador Hair Food Coco Fructis Garnier 300 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/pastas-enjuagues-sensodyne-proesmalte-junior-90-gr--det--712600008",
-          "ean": "7794640173585",
-          "producto": "Crema dental Sensodyne Kids proesmalte 90 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/pierna-ptm-rodillera-abierta-corta-ptm-universal--det--p10.r7",
-          "ean": "7798094548395",
-          "producto": "Rodillera Deportiva Profit Color Negro",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/femeninas-pr-ne-eau-de-parfum-50ml-pr-ne-4--det--299PR4969",
-          "ean": "7791600049690",
-          "producto": "Perfume De Mujer Prune Iv 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-317-kit-men-de-coloracion-4-castaNo--det--201040400",
-          "ean": "7792321011409",
-          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/favoritos.php?tipovista=lista&tipoorden=asc&inicio=48",
-          "ean": "7792321011409",
-          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-0-5-rojo-fuego--det--201010050",
-          "ean": "7792321003527",
-          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790033342125",
-          "nombre": "Elvive Acondicionador X 400Ml Colageno Lifter",
-          "marca": "Elvive",
-          "precio": "null",
-          "cat1": "null",
-          "cat2": "null",
-          "imagen": "https://www.farmax.com.ar/images/000000021098908301843210989083.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/listar.php?s=catalogos&c=39",
-          "productos.php?amp;expand=SI"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "farmanor.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 25,
+      "cantidad_urls_verificadas": 26,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -20542,6 +20284,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmanor.com.ar/shop/product/chocolate-cofler-blanco-c-chocolinas-x-140-gr-WS2012538",
+          "ean": "7790580127336",
+          "eans_asociados": [
+            "7790580127336"
+          ],
+          "producto": "Tableta de chocolate blanco con chocolinas Cofler 140 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580127336": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -20562,6 +20325,308 @@
           "https://www.farmanor.com.ar/shop/bebidas-PC36087",
           "https://www.farmanor.com.ar/shop/bazar-PC25411",
           "https://www.farmanor.com.ar/shop/limpieza-del-hogar-PC39835"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmax.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 25,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-400ml-colageno-lifter--det--210989083",
+          "ean": "7790033342125",
+          "producto": "Acondicionador Collagen Lifter 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/unas-cutex-quitaesmalte-hipoalergenico-glicerina-100-ml---det--2683666300",
+          "ean": "7790416066631",
+          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/cuidado-femenino-tena-mujer-prot-discreet-natural-care-sin-alas-x15-bulto-36x15---det--FAMT217",
+          "ean": "7790770602865",
+          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-shampoo-x-200ml-glycolic-cristal--det--210989074",
+          "ean": "7790033338203",
+          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-200ml-glycolic-cristal--det--210989076",
+          "ean": "7790033338180",
+          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-alicate-de-cuticula--det--857a600",
+          "ean": "7796733098508",
+          "producto": "Alicate Para Cutícula Apper",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/proteccion-solar-nivea-sun-facial-ultra-light-daily-fluid-fps-50-40ml-tono-medio--det--10595289",
+          "ean": "4006000172521",
+          "producto": "Protector Solar Facial Nivea Sun Medio F50 + 40ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-capilatis-shampoo-brillo-exttremo-x-420-ml--det--CAPI0140010",
+          "ean": "7792640001402",
+          "producto": "Shampoo Capilatis Brillo Extremo 410 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-5-castaNo-claro--det--201010500",
+          "ean": "7792321003176",
+          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-cuidado-del-cabello--prod--66",
+          "ean": "7792321003176",
+          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/termometros-silfab-termometro-clinico-digital-cta301-c--det--32CTA301-C",
+          "ean": "4580193651389",
+          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-cepillo-de-uNas--det--857a1091",
+          "ean": "7796733098553",
+          "producto": "Cepillo Para Uñas Apper",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/tratamientos-elvive-crema-de-tratamiento-x-300gr-colageno-lifter--det--210989085",
+          "ean": "7790033342149",
+          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/anti-edad-eucerin-elasticity-filler-crema-de-dia-x-50-ml---det--1047969",
+          "ean": "4005900324016",
+          "producto": "Crema Facial De Dia Eucerin Hyaluron Filler Spf15 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/alimentos-saludables-laddu-bocadito-avellanas-x-12--det--231013",
+          "ean": "7798366050113",
+          "producto": "Bocadito de avellanas y datiles Laddubar 22 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/cuidado-femenino-nosotras-maternidad-toallas-tela-ph-x-10-bulto-12x10---det--FAMN403",
+          "ean": "7702027042010",
+          "producto": "Toallas Nosotras de maternidad 10 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/femeninas-boos-neceser-lumiere-edp-deo--det--2910ZOF20",
+          "ean": "7798332020157",
+          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/pastas-gel-sri-sri-pasta-dental-ayurvedica-libre-de-fluor-x-50gr--det--23005",
+          "ean": "8906038783224",
+          "producto": "Crema dental Sudanta cuidado total 50 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-fructis-hair-food-acondicionador-300ml-coco--det--21800970",
+          "ean": "7509552874129",
+          "producto": "Acondicionador Hair Food Coco Fructis Garnier 300 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/pastas-enjuagues-sensodyne-proesmalte-junior-90-gr--det--712600008",
+          "ean": "7794640173585",
+          "producto": "Crema dental Sensodyne Kids proesmalte 90 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/pierna-ptm-rodillera-abierta-corta-ptm-universal--det--p10.r7",
+          "ean": "7798094548395",
+          "producto": "Rodillera Deportiva Profit Color Negro",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/femeninas-pr-ne-eau-de-parfum-50ml-pr-ne-4--det--299PR4969",
+          "ean": "7791600049690",
+          "producto": "Perfume De Mujer Prune Iv 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-317-kit-men-de-coloracion-4-castaNo--det--201040400",
+          "ean": "7792321011409",
+          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/favoritos.php?tipovista=lista&tipoorden=asc&inicio=48",
+          "ean": "7792321011409",
+          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-0-5-rojo-fuego--det--201010050",
+          "ean": "7792321003527",
+          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790033342125",
+          "nombre": "Elvive Acondicionador X 400Ml Colageno Lifter",
+          "marca": "Elvive",
+          "precio": "null",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "https://www.farmax.com.ar/images/000000021098908301843210989083.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/listar.php?s=catalogos&c=39",
+          "productos.php?amp;expand=SI"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -21714,268 +21779,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "californiasa.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 19,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.californiasa.com.ar/producto/sprite-lata-354ml/",
-          "ean": "7790895000270",
-          "producto": "Gaseosa Sprite Lima-limón 354 Ml",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/ades-soja-liquida-frutas-trop-1lt/",
-          "ean": "7790895643866",
-          "producto": "Ades Soja + Jugo De Frutas Tropicales 1 L",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/leche-serenisima-ent-clasica-3-bot-1lt/",
-          "ean": "7790742335500",
-          "producto": "Leche La Serenisima Entera Bot 1l",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-473cc/",
-          "ean": "7793147118860",
-          "producto": "Cerveza Rubia Schneider 473 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/bizcochos-don-satur-salados-200gr/",
-          "ean": "7795735000328",
-          "producto": "Bizcocho Don Satur Salado 200g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/antitransp-rexona-act-emotion-250ml/",
-          "ean": "7791293049588",
-          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/mermelada-arcor-red-calor-ciruela-390gr/",
-          "ean": "7790580132248",
-          "producto": "Mermelada Arcor Light De Ciruela 390gr",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/chocolatada-cindor-c-vit-b3-1lt/",
-          "ean": "7791337007253",
-          "producto": "Leche Chocolatada 1 L Cindor Leche Sabor Chocolate 1 Lts Cindor",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/vino-chacabuco-chenin-dce-nat-750ml/",
-          "ean": "7791843013441",
-          "producto": "Vino Blanco Dulce Natural Chenin 750 Ml Chacabuco",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-710cc/",
-          "ean": "7793147570606",
-          "producto": "Cerveza Schneider Rubia 710 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/hamburguesa-paty-grandes-240-gr/",
-          "ean": "7790670050612",
-          "producto": "Hamburguesas Paty Grandes 2u 240g",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/hamburguesa-swift-clasica-160gr/",
-          "ean": "7790360026606",
-          "producto": "Hamburguesas Swift Clásicas 160 G 2 U",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/alimento-perro-dogui-cachorros-1-5kg/",
-          "ean": "7613287613226",
-          "producto": "Alimento seco para perro Dogui cachorros 1,5 kg",
-          "rubro": "Mascotas > Alimento para Perros",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-quilmes-clasica-lata-473cc/",
-          "ean": "7792798012923",
-          "producto": "Cerveza Clásica Quilmes 473ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/lomitos-atun-bahia-aceite-agua-170gr/",
-          "ean": "7795933000496",
-          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/caballa-caracas-aceite-380gr/",
-          "ean": "7790645002059",
-          "producto": "Caballa Caracas X 425 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/jabon-argentino-blancura-extr-150gr/",
-          "ean": "7794218106854",
-          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-santa-fe-pilsen-lata-473cc/",
-          "ean": "7793147572075",
-          "producto": "Cerveza rubia Santa Fé Pilsen 473 ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/monster-energy-the-doc-lata-473ml/",
-          "ean": "1007084702751",
-          "producto": "Energizante Monster Rossi 473 Cc",
-          "rubro": "Bebidas > Energizantes e Isotónicas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790895000270",
-          "nombre": "SPRITE LATA 354ml.",
-          "marca": "Sprite",
-          "precio": "no detectado",
-          "cat1": "Bebidas",
-          "cat2": "Gaseosas",
-          "imagen": "https://www.californiasa.com.ar/wp-content/uploads/2025/06/7790895000270.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.californiasa.com.ar/categoria-producto/bebidas/",
-          "https://www.californiasa.com.ar/categoria-producto/bebidas/gaseosas/",
-          "https://www.californiasa.com.ar/categoria-producto/almacen/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "supermaxi.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 19,
+      "cantidad_urls_verificadas": 20,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -22251,6 +22057,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/galletas-dulces-con-chispas-de-chocolate-bauducco-100-g-1513445",
+          "ean": "7891962054483",
+          "eans_asociados": [
+            "7891962054483"
+          ],
+          "producto": "Galletitas cookies original Bauducco 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891962054483": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -22275,9 +22103,268 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "californiasa.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 19,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.californiasa.com.ar/producto/sprite-lata-354ml/",
+          "ean": "7790895000270",
+          "producto": "Gaseosa Sprite Lima-limón 354 Ml",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/ades-soja-liquida-frutas-trop-1lt/",
+          "ean": "7790895643866",
+          "producto": "Ades Soja + Jugo De Frutas Tropicales 1 L",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/leche-serenisima-ent-clasica-3-bot-1lt/",
+          "ean": "7790742335500",
+          "producto": "Leche La Serenisima Entera Bot 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-473cc/",
+          "ean": "7793147118860",
+          "producto": "Cerveza Rubia Schneider 473 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/bizcochos-don-satur-salados-200gr/",
+          "ean": "7795735000328",
+          "producto": "Bizcocho Don Satur Salado 200g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/antitransp-rexona-act-emotion-250ml/",
+          "ean": "7791293049588",
+          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/mermelada-arcor-red-calor-ciruela-390gr/",
+          "ean": "7790580132248",
+          "producto": "Mermelada Arcor Light De Ciruela 390gr",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/chocolatada-cindor-c-vit-b3-1lt/",
+          "ean": "7791337007253",
+          "producto": "Leche Chocolatada 1 L Cindor Leche Sabor Chocolate 1 Lts Cindor",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/vino-chacabuco-chenin-dce-nat-750ml/",
+          "ean": "7791843013441",
+          "producto": "Vino Blanco Dulce Natural Chenin 750 Ml Chacabuco",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-710cc/",
+          "ean": "7793147570606",
+          "producto": "Cerveza Schneider Rubia 710 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/hamburguesa-paty-grandes-240-gr/",
+          "ean": "7790670050612",
+          "producto": "Hamburguesas Paty Grandes 2u 240g",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/hamburguesa-swift-clasica-160gr/",
+          "ean": "7790360026606",
+          "producto": "Hamburguesas Swift Clásicas 160 G 2 U",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/alimento-perro-dogui-cachorros-1-5kg/",
+          "ean": "7613287613226",
+          "producto": "Alimento seco para perro Dogui cachorros 1,5 kg",
+          "rubro": "Mascotas > Alimento para Perros",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-quilmes-clasica-lata-473cc/",
+          "ean": "7792798012923",
+          "producto": "Cerveza Clásica Quilmes 473ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/lomitos-atun-bahia-aceite-agua-170gr/",
+          "ean": "7795933000496",
+          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/caballa-caracas-aceite-380gr/",
+          "ean": "7790645002059",
+          "producto": "Caballa Caracas X 425 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/jabon-argentino-blancura-extr-150gr/",
+          "ean": "7794218106854",
+          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-santa-fe-pilsen-lata-473cc/",
+          "ean": "7793147572075",
+          "producto": "Cerveza rubia Santa Fé Pilsen 473 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/monster-energy-the-doc-lata-473ml/",
+          "ean": "1007084702751",
+          "producto": "Energizante Monster Rossi 473 Cc",
+          "rubro": "Bebidas > Energizantes e Isotónicas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790895000270",
+          "nombre": "SPRITE LATA 354ml.",
+          "marca": "Sprite",
+          "precio": "no detectado",
+          "cat1": "Bebidas",
+          "cat2": "Gaseosas",
+          "imagen": "https://www.californiasa.com.ar/wp-content/uploads/2025/06/7790895000270.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.californiasa.com.ar/categoria-producto/bebidas/",
+          "https://www.californiasa.com.ar/categoria-producto/bebidas/gaseosas/",
+          "https://www.californiasa.com.ar/categoria-producto/almacen/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "cuspide.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 18,
+      "cantidad_urls_verificadas": 19,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -22516,6 +22603,27 @@
           ],
           "evidencia_ean": {
             "9789500768450": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cuspide.com/producto/hoppers-operacion-castor-aventuras-de-pelicula/",
+          "ean": "9786313075010",
+          "eans_asociados": [
+            "9786313075010"
+          ],
+          "producto": "Hoppers, La Historia De Pelicula Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313075010": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -24684,6 +24792,250 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciapacheco.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://farmaciapacheco.com.ar/p/sedal-crema-balance-acondicionador-x-190-ml/a709153f-4a3a-4910-9a77-bf2dc35d93a6",
+          "ean": "7791293045863",
+          "producto": "Acondicionador Sedal crema balance 190 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/papas-fritas-sabor-a-queso-y-cebolla-lays-77-g/aba3d13f-32f3-4d1e-a61b-2dc70028b1fd",
+          "ean": "7790310985557",
+          "producto": "Papas Fritas Lays Queso Y Cebolla 77g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/nutrisse-cor-intensa-coloracion-permanente-x-45-gr/7a7da312-57ff-46bb-88c8-4d0d7b2be6ba?variant=d216aae2-1d92-4d53-9807-b6df50f71146",
+          "ean": "7509552940497",
+          "producto": "Coloracion Cor Intensa Tono 6.46",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/biferdil-kit-coloracion-permanente-en-mascara-biocolor-8-1-rubio-claro-ceniza/8738f834-7002-4812-922c-1eb069971643",
+          "ean": "7791001003031",
+          "producto": "Tintura Biferdil Bio Color Shock 8.1",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/vitamin-way-colageno-beauty-flex-360-g-sabor-limon/8923cd77-94ea-43b4-b18e-96425dd04775",
+          "ean": "7798008296602",
+          "producto": "Suplemento Dietario Vitamin Way Colageno Beauty Flex Limón 360 Gr",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/dove-acondicionador-reconstruccion-aminoacido-650-ml/3464847c-4a79-4813-9dfd-c36b6920e2da",
+          "ean": "7791293052038",
+          "producto": "Acondicionador Reconstrucción Aminoácidos 650 Ml Dove",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/simple-suplemento-nutricional-chocolate-saciety-plus-33-g/b7357e24-ed3d-439f-9b67-5f65934e9602",
+          "ean": "7790580133733",
+          "producto": "Batido Simple Chocolate 32gr",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/vim-desinfectante-avanzado-gatillo-500-ml/42795800-91b1-4467-b231-3b698d4d1882",
+          "ean": "7791290794993",
+          "producto": "Limpiador Liquido Desinfección Avanzada X 500 Ml Vim",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/plenitud-protect-panal-adulto-extra-gande-x-8-unidades/74348e42-0e38-4e75-b9b5-bcfeeb71535c",
+          "ean": "7794626011177",
+          "producto": "Pañal protect Plenitud talle XG 8 uni",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/la-gauchita-cabo-metalico-azul/0a6ec81e-d470-4a48-b405-db0bfc9f6523",
+          "ean": "7792459017106",
+          "producto": "Cabo Metálico Azul La Gauchita",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/chuker-edulcorante-comprimidos-x-300-tabletas/bdb2699a-4cab-4866-ab29-345c3a6df0d8",
+          "ean": "7792129001275",
+          "producto": "Edulcorante en pastillas Chuker sacarina 300 u",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/maquinas-afeitar-guillette-prestobarba3-sensitive-8-uds/178de66f-3da3-4f35-ab1d-3df2cffea04b",
+          "ean": "7506339337549",
+          "producto": "Máquina de afeitar Gillette Sense Care 8 uni",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/set-edp-sarkany-why-not-excess-body-splash/5046338e-5e89-467e-811f-5bc481f52626",
+          "ean": "7798422009499",
+          "producto": "Perfume De Mujer Sarkany Why Not Excess Eau De Parfum 100 Ml Y Body Splash Sarkany 50 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/old-spice-desodorante-masculino-lena-en-barra-50-g/af931aa3-1b5d-4664-9899-4bd002a471e5",
+          "ean": "7506339390230",
+          "eans_asociados": [
+            "7506339390230"
+          ],
+          "producto": "Desodorante Old Spice Leña 50 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7506339390230": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/glade-desodorante-de-ambientes-aerosol-vainilla-380-ml/4f1cb095-8017-44ec-80bd-afbbeeaa0f2e",
+          "ean": "7790520998187",
+          "eans_asociados": [
+            "7790520998187"
+          ],
+          "producto": "Aromatizante Vainilla Aerosol 360 Ml Glade",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520998187": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciapacheco.com.ar/p/bronzer-maybelline-city-bronzer/443984b4-d392-4007-a647-e771f1244697?variant=d0eadbb3-c61e-4307-a536-47f849a7f75e",
+          "ean": "3600531528997",
+          "eans_asociados": [
+            "3600531528997"
+          ],
+          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3600531528997": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791293045863",
+          "nombre": "Sedal Crema Balance Acondicionador x 190 ml",
+          "marca": "Sedal",
+          "precio": "3908.95",
+          "cat1": "Cuidado Personal",
+          "cat2": "Cuidado Capilar",
+          "imagen": "https://d2eebw31vcx88p.cloudfront.net/pacheco/uploads-r/p/45f1556deb886fdec52f08a60068d13fbb6d2b94.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/dermocosmetica/corporal/cicatrizantes",
+          "/hogar/productos-de-kiosco-y-almacen",
+          "/shop",
+          "/shop/brand-sedal",
+          "/shop/brand-eucerin",
+          "/shop/brand-vichy",
+          "/shop/brand-neutrogena",
+          "/shop/brand-dermaglos",
+          "/shop/brand-mervick-lab"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "atencion24.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 15,
@@ -25510,229 +25862,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmaciapacheco.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 15,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://farmaciapacheco.com.ar/p/sedal-crema-balance-acondicionador-x-190-ml/a709153f-4a3a-4910-9a77-bf2dc35d93a6",
-          "ean": "7791293045863",
-          "producto": "Acondicionador Sedal crema balance 190 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/papas-fritas-sabor-a-queso-y-cebolla-lays-77-g/aba3d13f-32f3-4d1e-a61b-2dc70028b1fd",
-          "ean": "7790310985557",
-          "producto": "Papas Fritas Lays Queso Y Cebolla 77g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/nutrisse-cor-intensa-coloracion-permanente-x-45-gr/7a7da312-57ff-46bb-88c8-4d0d7b2be6ba?variant=d216aae2-1d92-4d53-9807-b6df50f71146",
-          "ean": "7509552940497",
-          "producto": "Coloracion Cor Intensa Tono 6.46",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/biferdil-kit-coloracion-permanente-en-mascara-biocolor-8-1-rubio-claro-ceniza/8738f834-7002-4812-922c-1eb069971643",
-          "ean": "7791001003031",
-          "producto": "Tintura Biferdil Bio Color Shock 8.1",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/vitamin-way-colageno-beauty-flex-360-g-sabor-limon/8923cd77-94ea-43b4-b18e-96425dd04775",
-          "ean": "7798008296602",
-          "producto": "Suplemento Dietario Vitamin Way Colageno Beauty Flex Limón 360 Gr",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/dove-acondicionador-reconstruccion-aminoacido-650-ml/3464847c-4a79-4813-9dfd-c36b6920e2da",
-          "ean": "7791293052038",
-          "producto": "Acondicionador Reconstrucción Aminoácidos 650 Ml Dove",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/simple-suplemento-nutricional-chocolate-saciety-plus-33-g/b7357e24-ed3d-439f-9b67-5f65934e9602",
-          "ean": "7790580133733",
-          "producto": "Batido Simple Chocolate 32gr",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/vim-desinfectante-avanzado-gatillo-500-ml/42795800-91b1-4467-b231-3b698d4d1882",
-          "ean": "7791290794993",
-          "producto": "Limpiador Liquido Desinfección Avanzada X 500 Ml Vim",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/plenitud-protect-panal-adulto-extra-gande-x-8-unidades/74348e42-0e38-4e75-b9b5-bcfeeb71535c",
-          "ean": "7794626011177",
-          "producto": "Pañal protect Plenitud talle XG 8 uni",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/la-gauchita-cabo-metalico-azul/0a6ec81e-d470-4a48-b405-db0bfc9f6523",
-          "ean": "7792459017106",
-          "producto": "Cabo Metálico Azul La Gauchita",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/chuker-edulcorante-comprimidos-x-300-tabletas/bdb2699a-4cab-4866-ab29-345c3a6df0d8",
-          "ean": "7792129001275",
-          "producto": "Edulcorante en pastillas Chuker sacarina 300 u",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/maquinas-afeitar-guillette-prestobarba3-sensitive-8-uds/178de66f-3da3-4f35-ab1d-3df2cffea04b",
-          "ean": "7506339337549",
-          "producto": "Máquina de afeitar Gillette Sense Care 8 uni",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/set-edp-sarkany-why-not-excess-body-splash/5046338e-5e89-467e-811f-5bc481f52626",
-          "ean": "7798422009499",
-          "producto": "Perfume De Mujer Sarkany Why Not Excess Eau De Parfum 100 Ml Y Body Splash Sarkany 50 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/old-spice-desodorante-masculino-lena-en-barra-50-g/af931aa3-1b5d-4664-9899-4bd002a471e5",
-          "ean": "7506339390230",
-          "eans_asociados": [
-            "7506339390230"
-          ],
-          "producto": "Desodorante Old Spice Leña 50 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7506339390230": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciapacheco.com.ar/p/glade-desodorante-de-ambientes-aerosol-vainilla-380-ml/4f1cb095-8017-44ec-80bd-afbbeeaa0f2e",
-          "ean": "7790520998187",
-          "eans_asociados": [
-            "7790520998187"
-          ],
-          "producto": "Aromatizante Vainilla Aerosol 360 Ml Glade",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520998187": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791293045863",
-          "nombre": "Sedal Crema Balance Acondicionador x 190 ml",
-          "marca": "Sedal",
-          "precio": "3908.95",
-          "cat1": "Cuidado Personal",
-          "cat2": "Cuidado Capilar",
-          "imagen": "https://d2eebw31vcx88p.cloudfront.net/pacheco/uploads-r/p/45f1556deb886fdec52f08a60068d13fbb6d2b94.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/dermocosmetica/corporal/cicatrizantes",
-          "/hogar/productos-de-kiosco-y-almacen",
-          "/shop",
-          "/shop/brand-sedal",
-          "/shop/brand-eucerin",
-          "/shop/brand-vichy",
-          "/shop/brand-neutrogena",
-          "/shop/brand-dermaglos",
-          "/shop/brand-mervick-lab"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "woopylibreria.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 15,
@@ -25970,10 +26099,11 @@
     {
       "dominio": "puntodeventa.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 14,
+      "cantidad_urls_verificadas": 15,
       "ubicaciones_ean_detectadas": [
         "Atributo HTML",
         "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
         "Texto visible HTML"
       ],
       "urls_muestra": [
@@ -26127,6 +26257,27 @@
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://puntodeventa.ar/producto/chocolate-cofler-blanco-con-chocolinas-140g/",
+          "ean": "7790580127336",
+          "eans_asociados": [
+            "7790580127336"
+          ],
+          "producto": "Tableta de chocolate blanco con chocolinas Cofler 140 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580127336": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
@@ -27829,6 +27980,229 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "franpapel.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 13,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://franpapel.com/producto/cuaderno-mis-apuntes-style-29-7-t-dura-150-hojas-rayadas/",
+          "ean": "7792216857198",
+          "producto": "Cuaderno Mis Apuntes Style Rayadas A4 Tapa Dura 150 Hojas Surtido",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/juego-de-mesa-jumanji/",
+          "ean": "7796785180022",
+          "producto": "Juego De Mesa Jumanji Popular",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/vertice-super-colorea-barbie-6053/",
+          "ean": "9786313032396",
+          "producto": "Libro Super Colorea Barbie Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/plastilina-pelikan-barra-blanca/",
+          "ean": "7501015211144",
+          "producto": "Plastilina Blanco 180 Gr Pelikan",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/bolsa-rp-estilo-barras-22x10x30/",
+          "ean": "7798306911986",
+          "producto": "Bolsa Luna 22x10x30 Estilo Barras",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/bolsa-rp-love-colours-22x10x24/",
+          "ean": "7798306914994",
+          "producto": "Bolsa Love Colors 22X10 Cm X1 Un Market Self",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-simball-sketch-microfibra-04mm-x-5/",
+          "ean": "7798314121377",
+          "producto": "Microfibra Simball Sketch 5 Colores",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/sobre-color-medoro-1001-rojo-x10/",
+          "ean": "7793876100129",
+          "eans_asociados": [
+            "7793876100129"
+          ],
+          "producto": "Sobres Retrato Nº1color Rojo-s/e",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793876100129": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-pizzini-mio-maximarcador-surtido-x-10/",
+          "ean": "7793198811024",
+          "eans_asociados": [
+            "7793198811024"
+          ],
+          "producto": "Maximarcadores Escolares 10 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793198811024": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/etiqueta-mooving-harry-potter-1301222-2/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-trabi-junior-x-20/",
+          "ean": "7790578051520",
+          "eans_asociados": [
+            "7790578051520"
+          ],
+          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790578051520": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/lapiz-color-filgo-pinto-x-12-largo-2-grafito/",
+          "ean": "7798100967868",
+          "eans_asociados": [
+            "7798100967868"
+          ],
+          "producto": "Lápices Colores De Resina Pinto Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100967868": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/block-exito-dibujo-blanco-10-60-100009/",
+          "ean": "7791762319426",
+          "eans_asociados": [
+            "7791762319426"
+          ],
+          "producto": "Block Blanco éxito Oficio 24 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762319426": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7792216857198",
+          "nombre": "h1.product_title",
+          "marca": ".woocommerce-product-attributes-item--attribute_pa_marca",
+          "precio": ".price .amount",
+          "cat1": ".posted_in a",
+          "cat2": ".posted_in a:nth-child(2)",
+          "imagen": ".wp-post-image"
+        },
+        "urls_categorias_muestra": [
+          "https://franpapel.com/categoria-producto/escolar/",
+          "https://franpapel.com/categoria-producto/comercial/",
+          "https://franpapel.com/categoria-producto/artistica/",
+          "https://franpapel.com/categoria-producto/tecnica/",
+          "https://franpapel.com/categoria-producto/agendas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pedidomarcas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 12,
@@ -28501,209 +28875,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.delimart.com.ar/Almacén-2-3"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "franpapel.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 12,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://franpapel.com/producto/cuaderno-mis-apuntes-style-29-7-t-dura-150-hojas-rayadas/",
-          "ean": "7792216857198",
-          "producto": "Cuaderno Mis Apuntes Style Rayadas A4 Tapa Dura 150 Hojas Surtido",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/juego-de-mesa-jumanji/",
-          "ean": "7796785180022",
-          "producto": "Juego De Mesa Jumanji Popular",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/vertice-super-colorea-barbie-6053/",
-          "ean": "9786313032396",
-          "producto": "Libro Super Colorea Barbie Vertice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/plastilina-pelikan-barra-blanca/",
-          "ean": "7501015211144",
-          "producto": "Plastilina Blanco 180 Gr Pelikan",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/bolsa-rp-estilo-barras-22x10x30/",
-          "ean": "7798306911986",
-          "producto": "Bolsa Luna 22x10x30 Estilo Barras",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/bolsa-rp-love-colours-22x10x24/",
-          "ean": "7798306914994",
-          "producto": "Bolsa Love Colors 22X10 Cm X1 Un Market Self",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-simball-sketch-microfibra-04mm-x-5/",
-          "ean": "7798314121377",
-          "producto": "Microfibra Simball Sketch 5 Colores",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/sobre-color-medoro-1001-rojo-x10/",
-          "ean": "7793876100129",
-          "eans_asociados": [
-            "7793876100129"
-          ],
-          "producto": "Sobres Retrato Nº1color Rojo-s/e",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793876100129": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-pizzini-mio-maximarcador-surtido-x-10/",
-          "ean": "7793198811024",
-          "eans_asociados": [
-            "7793198811024"
-          ],
-          "producto": "Maximarcadores Escolares 10 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793198811024": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/etiqueta-mooving-harry-potter-1301222-2/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-trabi-junior-x-20/",
-          "ean": "7790578051520",
-          "eans_asociados": [
-            "7790578051520"
-          ],
-          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790578051520": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/lapiz-color-filgo-pinto-x-12-largo-2-grafito/",
-          "ean": "7798100967868",
-          "eans_asociados": [
-            "7798100967868"
-          ],
-          "producto": "Lápices Colores De Resina Pinto Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100967868": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7792216857198",
-          "nombre": "h1.product_title",
-          "marca": ".woocommerce-product-attributes-item--attribute_pa_marca",
-          "precio": ".price .amount",
-          "cat1": ".posted_in a",
-          "cat2": ".posted_in a:nth-child(2)",
-          "imagen": ".wp-post-image"
-        },
-        "urls_categorias_muestra": [
-          "https://franpapel.com/categoria-producto/escolar/",
-          "https://franpapel.com/categoria-producto/comercial/",
-          "https://franpapel.com/categoria-producto/artistica/",
-          "https://franpapel.com/categoria-producto/tecnica/",
-          "https://franpapel.com/categoria-producto/agendas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -31026,6 +31197,167 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "jugueteriascarrousel.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 9,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/muneca-paloma-hadita-alas-luminosas-modelos-coleccionables/168a8efc-756e-4cf4-9287-78d24445b4f9",
+          "ean": "5702014600614",
+          "producto": "Mini Helicopter S/e 1 Un",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/play-doh-hasbro-set-de-masa-para-modelar-pizza-y-galletas/1c5d9ee7-c89d-4b3d-808f-3271f61e0cf8?variant=8ba247fb-ad50-4b09-8ec4-47ab917520c2",
+          "ean": "5010996359476",
+          "producto": "Set De Masa Moldeable Playdoh Comida China",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/jumanji-famoso-juego-de-mesa-de-la-pelicula-popular-toyco/a2a543d0-3041-430e-bb00-1bfa924be663",
+          "ean": "7796785180022",
+          "producto": "Juego De Mesa Jumanji Popular",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/flokys-x3-heroes-de-la-ciudad-rasti-bombero-policia-medico/61f2b2d8-818d-48b0-b5d8-7b35ff36aa4a",
+          "ean": "7797336020309",
+          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/dino-launcher-vehiculo-con-lanzador-teamsterz/992dd593-0906-4f71-9762-7b0007d370ce",
+          "ean": "5050841727111",
+          "producto": "Pista De Autos Wabro Teamsterz Dino Launcher Con 1 Auto",
+          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/camion-autobomba-bombero-con-luz-y-sonido-teamsterz/aaf7b0c6-7b76-4ba7-a7c0-e8e36a9efcba",
+          "ean": "5050841656510",
+          "producto": "Camión De Bomberos Teamsterz Con Luz Y Sonido",
+          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/coche-mecedora-rocking-grey-infanti-original/c6e22617-fd5b-4838-8f44-6e89a0ad6028",
+          "ean": "6910806231697",
+          "eans_asociados": [
+            "6910806231697"
+          ],
+          "producto": "Cochecito Rocking Infanti gris",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6910806231697": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/ranas-saltarinas-jumping-froggy-ditoys-original/349ff116-e310-4ee1-8c07-8e100677a270",
+          "ean": "7798142961923",
+          "eans_asociados": [
+            "7798142961923"
+          ],
+          "producto": "Froggy Game-1192-cja",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798142961923": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/paraguas-toy-story-wabro-original-disney/a9cc1c36-5021-41eb-979b-909337d91eae",
+          "ean": "7790752222012",
+          "eans_asociados": [
+            "7790752222012"
+          ],
+          "producto": "Paraguas Wabro Toy Story",
+          "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790752222012": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "5702014600614",
+          "nombre": "Muñeca Paloma Hadita Alas Luminosas Modelos Coleccionables",
+          "marca": "Paloma",
+          "precio": "41999.00",
+          "cat1": "Muñecas Y Bebotes",
+          "cat2": "Muñecas Con Accesorios",
+          "imagen": "https://d2eebw31vcx88p.cloudfront.net/carrousel/uploads-r/p/cac4cd4489e348ef851deac67385068ed63a6750.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/bebes-y-primera-infancia/productos-para-el-bano",
+          "/shop",
+          "/shop/brand-paloma"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "ddisrl.com.ar",
       "plataforma": "Next.js / React",
       "cantidad_urls_verificadas": 8,
@@ -32413,146 +32745,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "jugueteriascarrousel.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 8,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/muneca-paloma-hadita-alas-luminosas-modelos-coleccionables/168a8efc-756e-4cf4-9287-78d24445b4f9",
-          "ean": "5702014600614",
-          "producto": "Mini Helicopter S/e 1 Un",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/play-doh-hasbro-set-de-masa-para-modelar-pizza-y-galletas/1c5d9ee7-c89d-4b3d-808f-3271f61e0cf8?variant=8ba247fb-ad50-4b09-8ec4-47ab917520c2",
-          "ean": "5010996359476",
-          "producto": "Set De Masa Moldeable Playdoh Comida China",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/jumanji-famoso-juego-de-mesa-de-la-pelicula-popular-toyco/a2a543d0-3041-430e-bb00-1bfa924be663",
-          "ean": "7796785180022",
-          "producto": "Juego De Mesa Jumanji Popular",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/flokys-x3-heroes-de-la-ciudad-rasti-bombero-policia-medico/61f2b2d8-818d-48b0-b5d8-7b35ff36aa4a",
-          "ean": "7797336020309",
-          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/dino-launcher-vehiculo-con-lanzador-teamsterz/992dd593-0906-4f71-9762-7b0007d370ce",
-          "ean": "5050841727111",
-          "producto": "Pista De Autos Wabro Teamsterz Dino Launcher Con 1 Auto",
-          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/camion-autobomba-bombero-con-luz-y-sonido-teamsterz/aaf7b0c6-7b76-4ba7-a7c0-e8e36a9efcba",
-          "ean": "5050841656510",
-          "producto": "Camión De Bomberos Teamsterz Con Luz Y Sonido",
-          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/coche-mecedora-rocking-grey-infanti-original/c6e22617-fd5b-4838-8f44-6e89a0ad6028",
-          "ean": "6910806231697",
-          "eans_asociados": [
-            "6910806231697"
-          ],
-          "producto": "Cochecito Rocking Infanti gris",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6910806231697": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/ranas-saltarinas-jumping-froggy-ditoys-original/349ff116-e310-4ee1-8c07-8e100677a270",
-          "ean": "7798142961923",
-          "eans_asociados": [
-            "7798142961923"
-          ],
-          "producto": "Froggy Game-1192-cja",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798142961923": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "5702014600614",
-          "nombre": "Muñeca Paloma Hadita Alas Luminosas Modelos Coleccionables",
-          "marca": "Paloma",
-          "precio": "41999.00",
-          "cat1": "Muñecas Y Bebotes",
-          "cat2": "Muñecas Con Accesorios",
-          "imagen": "https://d2eebw31vcx88p.cloudfront.net/carrousel/uploads-r/p/cac4cd4489e348ef851deac67385068ed63a6750.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/bebes-y-primera-infancia/productos-para-el-bano",
-          "/shop",
-          "/shop/brand-paloma"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "karukinkaushuaia.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 8,
@@ -32698,6 +32890,153 @@
           "https://www.karukinkaushuaia.com.ar/regaleria/",
           "https://www.karukinkaushuaia.com.ar/regaleria/bazar/",
           "https://www.karukinkaushuaia.com.ar/regaleria/bazar/stanley/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "peluffo.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 8,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://peluffo.ar/escolar/5624-cuaderno-exito-tapa-dura-16x21-48hjs-azul-liso-7791762427671.html",
+          "ean": "7791762427671",
+          "producto": "Cuad Exito Liso Tapa Dura Araña Azul x",
+          "rubro": "Librería > Artículos Escolares y de Oficina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/inicio/43102-separadores-a4-licencia-afa-x6-7799133015526.html",
+          "ean": "7799133015526",
+          "producto": "Separadores A4 Afa Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/comercial-escritura/43350-boligrafo-bic-4-color-firework-7501843503725.html",
+          "ean": "7501843503725",
+          "producto": "Lapicera Firework 4 Colores Bic",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/8563-marcadores-escolar-maped-duo-stamp-x8-3154148468080.html",
+          "ean": "3154148468080",
+          "producto": "Marcadores Maped Color'Peps Monster Lavables x 12 Un Marcadores X8 Maped",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/comercial-escritura/42167-marcadores-resaltador-maped-metalizado-x-4-3154147420003.html",
+          "ean": "3154147420003",
+          "producto": "Resaltador Glitter 1-5 Mm x 4 Un Maped",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/regaleria/45819-janod-magnetibook-4-estaciones-3700217327217.html",
+          "ean": "3700217327217",
+          "producto": "Libro Magnetibook 4 Estaciones Maped",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/marcadores-escolares/25941-marcadores-escolar-trabi-junior-x20-7790578051520.html",
+          "ean": "7790578051520",
+          "eans_asociados": [
+            "7790578051520"
+          ],
+          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790578051520": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/4035-block-dibujo-exito-no5-blanco-24-hojas-7791762319426.html",
+          "ean": "7791762319426",
+          "eans_asociados": [
+            "7791762319426"
+          ],
+          "producto": "Block Blanco éxito Oficio 24 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762319426": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791762427671",
+          "nombre": "CUADERNO EXITO TAPA DURA  16x21 48hjs AZUL LISO",
+          "marca": "EXITO",
+          "precio": "6500",
+          "cat1": "Escolar",
+          "cat2": "",
+          "imagen": "https://peluffo.ar/340263-home_default/cuaderno-exito-tapa-dura-16x21-48hjs-azul-liso.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://peluffo.ar/11-escolar"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -33925,131 +34264,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "peluffo.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 7,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://peluffo.ar/escolar/5624-cuaderno-exito-tapa-dura-16x21-48hjs-azul-liso-7791762427671.html",
-          "ean": "7791762427671",
-          "producto": "Cuad Exito Liso Tapa Dura Araña Azul x",
-          "rubro": "Librería > Artículos Escolares y de Oficina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/inicio/43102-separadores-a4-licencia-afa-x6-7799133015526.html",
-          "ean": "7799133015526",
-          "producto": "Separadores A4 Afa Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/comercial-escritura/43350-boligrafo-bic-4-color-firework-7501843503725.html",
-          "ean": "7501843503725",
-          "producto": "Lapicera Firework 4 Colores Bic",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/8563-marcadores-escolar-maped-duo-stamp-x8-3154148468080.html",
-          "ean": "3154148468080",
-          "producto": "Marcadores Maped Color'Peps Monster Lavables x 12 Un Marcadores X8 Maped",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/comercial-escritura/42167-marcadores-resaltador-maped-metalizado-x-4-3154147420003.html",
-          "ean": "3154147420003",
-          "producto": "Resaltador Glitter 1-5 Mm x 4 Un Maped",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/regaleria/45819-janod-magnetibook-4-estaciones-3700217327217.html",
-          "ean": "3700217327217",
-          "producto": "Libro Magnetibook 4 Estaciones Maped",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/marcadores-escolares/25941-marcadores-escolar-trabi-junior-x20-7790578051520.html",
-          "ean": "7790578051520",
-          "eans_asociados": [
-            "7790578051520"
-          ],
-          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790578051520": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791762427671",
-          "nombre": "CUADERNO EXITO TAPA DURA  16x21 48hjs AZUL LISO",
-          "marca": "EXITO",
-          "precio": "6500",
-          "cat1": "Escolar",
-          "cat2": "",
-          "imagen": "https://peluffo.ar/340263-home_default/cuaderno-exito-tapa-dura-16x21-48hjs-azul-liso.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://peluffo.ar/11-escolar"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "labanderita.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 7,
@@ -34547,6 +34761,143 @@
           "imagen": "https://supermuybarato.com.ar/uploads/0/productos/s/6181.png"
         },
         "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "yenny-elateneo.com",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.yenny-elateneo.com/productos/busca-y-encuentra-a-la-seleccion-afa/",
+          "ean": "9789878208275",
+          "producto": "Libro Busca Y Encuentra Selección Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.yenny-elateneo.com/productos/granja-mundo-de-sonidos-y-texturas-1p2h4/",
+          "ean": "9786313072651",
+          "producto": "Libro Granja-Mundo De Sonidos Y Texturas",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.yenny-elateneo.com/productos/el-magnifico-libro-de-los-gatos/",
+          "ean": "9789873993817",
+          "producto": "El Magnifico Libro De Los Gatos Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.yenny-elateneo.com/productos/cuentos-y-aventuras-bluey/",
+          "ean": "9782764379813",
+          "producto": "Bluey, Cuentos Y Aventuras Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.yenny-elateneo.com/productos/edipo-rey2/",
+          "ean": "9789501116922",
+          "producto": "Libro Edipo Rey Sófocles Sigmar",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.yenny-elateneo.com/productos/mi-amor-por-yamada-esta-al-nv-999-3/",
+          "ean": "9786316657251",
+          "eans_asociados": [
+            "9786316657251"
+          ],
+          "producto": "Manga Mi Amor por Yamada está al Nv. 999 3 Mashiro",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316657251": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.yenny-elateneo.com/productos/estamos-todos-juntos-en-esto-ivqvm/",
+          "ean": "9786313075010",
+          "eans_asociados": [
+            "9786313075010"
+          ],
+          "producto": "Hoppers, La Historia De Pelicula Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313075010": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "9789878208275",
+          "nombre": "BUSCA Y ENCUENTRA A LA SELECCION / AFA",
+          "marca": "Guadal",
+          "precio": "No disponible en el fragmento",
+          "cat1": "LIBROS",
+          "cat2": "INFANTIL Y JUVENIL",
+          "imagen": "//acdn-us.mitiendanube.com/stores/004/088/117/products/717706-c43c92d5013d84cf9317275624692363-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.yenny-elateneo.com/libros/",
+          "https://www.yenny-elateneo.com/libros/infantil-y-juvenil/",
+          "https://www.yenny-elateneo.com/libros/humanidades/educacion/politica-educativa/"
+        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -35422,121 +35773,6 @@
           "https://www.marketempresas-dreamco.com.ar/bebidas/",
           "https://www.marketempresas-dreamco.com.ar/bebidas/agua/",
           "https://www.marketempresas-dreamco.com.ar/bebidas/agua/aguas-saborizadas/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "yenny-elateneo.com",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.yenny-elateneo.com/productos/busca-y-encuentra-a-la-seleccion-afa/",
-          "ean": "9789878208275",
-          "producto": "Libro Busca Y Encuentra Selección Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.yenny-elateneo.com/productos/granja-mundo-de-sonidos-y-texturas-1p2h4/",
-          "ean": "9786313072651",
-          "producto": "Libro Granja-Mundo De Sonidos Y Texturas",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.yenny-elateneo.com/productos/el-magnifico-libro-de-los-gatos/",
-          "ean": "9789873993817",
-          "producto": "El Magnifico Libro De Los Gatos Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.yenny-elateneo.com/productos/cuentos-y-aventuras-bluey/",
-          "ean": "9782764379813",
-          "producto": "Bluey, Cuentos Y Aventuras Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.yenny-elateneo.com/productos/edipo-rey2/",
-          "ean": "9789501116922",
-          "producto": "Libro Edipo Rey Sófocles Sigmar",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.yenny-elateneo.com/productos/mi-amor-por-yamada-esta-al-nv-999-3/",
-          "ean": "9786316657251",
-          "eans_asociados": [
-            "9786316657251"
-          ],
-          "producto": "Manga Mi Amor por Yamada está al Nv. 999 3 Mashiro",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786316657251": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "9789878208275",
-          "nombre": "BUSCA Y ENCUENTRA A LA SELECCION / AFA",
-          "marca": "Guadal",
-          "precio": "No disponible en el fragmento",
-          "cat1": "LIBROS",
-          "cat2": "INFANTIL Y JUVENIL",
-          "imagen": "//acdn-us.mitiendanube.com/stores/004/088/117/products/717706-c43c92d5013d84cf9317275624692363-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.yenny-elateneo.com/libros/",
-          "https://www.yenny-elateneo.com/libros/infantil-y-juvenil/",
-          "https://www.yenny-elateneo.com/libros/humanidades/educacion/politica-educativa/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -45438,6 +45674,87 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "tiendaroy.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://tiendaroy.com.ar/producto/kit-escolar-con-stickers-7-piezas-masha-y-el-oso/",
+          "ean": "7794008029158",
+          "producto": "Kit Escolar Masha Y El Oso Ama02915",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendaroy.com.ar/producto/tizas-escolares-filgo-pinto-caja-x-10-unidades-blancas/",
+          "ean": "7798100967073",
+          "eans_asociados": [
+            "7798100967073"
+          ],
+          "producto": "Tizas escolares Filgo Pinto blancas 10 uni",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100967073": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendaroy.com.ar/producto/block-exito-n-5-blanco-liso-32x22-cm-1-unidad-blanco-liso/",
+          "ean": "7791762319426",
+          "eans_asociados": [
+            "7791762319426"
+          ],
+          "producto": "Block Blanco éxito Oficio 24 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762319426": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7794008029158",
+          "nombre": "Kit Escolar con Stickers 7 Piezas Masha y el Oso",
+          "marca": "Tapimovil",
+          "precio": "null",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -50762,66 +51079,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "tiendaroy.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://tiendaroy.com.ar/producto/kit-escolar-con-stickers-7-piezas-masha-y-el-oso/",
-          "ean": "7794008029158",
-          "producto": "Kit Escolar Masha Y El Oso Ama02915",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendaroy.com.ar/producto/tizas-escolares-filgo-pinto-caja-x-10-unidades-blancas/",
-          "ean": "7798100967073",
-          "eans_asociados": [
-            "7798100967073"
-          ],
-          "producto": "Tizas escolares Filgo Pinto blancas 10 uni",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100967073": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7794008029158",
-          "nombre": "Kit Escolar con Stickers 7 Piezas Masha y el Oso",
-          "marca": "Tapimovil",
-          "precio": "null",
-          "cat1": "null",
-          "cat2": "null",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "rayueladistribuidor.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 2,
@@ -52610,6 +52867,135 @@
           "/shop/cuidado-personal-PC61187",
           "/shop/cuidado-de-salud-PC60105",
           "/shop/nutricion-PC61223"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "casaellobo.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://casaellobo.com.ar/productos/media-dufour-dep-corta-hombre-con-logo-x12-par-cod-2039-3/",
+          "ean": "7793617941172",
+          "producto": "Medias Quarter Con Toalla De Hombre Dufour 3 U Surtido Talle Único",
+          "rubro": "Textil y Blanco > Indumentaria y Calzado",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casaellobo.com.ar/productos/paraguas-infantil-toy-story-original-cod-22201/",
+          "ean": "7790752222012",
+          "eans_asociados": [
+            "7790752222012"
+          ],
+          "producto": "Paraguas Wabro Toy Story",
+          "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790752222012": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7793617941172",
+          "nombre": "MEDIA DUFOUR DEP CORTA HOMBRE CON LOGO X12 PAR COD 2039-3",
+          "marca": "DUFOUR",
+          "precio": "33408.00",
+          "cat1": "MEDIA Y BOXER",
+          "cat2": null,
+          "imagen": "//dcdn-us.mitiendanube.com/stores/007/281/877/products/1770872705234-483b3d3ab2c07fc0af17709307340955-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://casaellobo.com.ar/media-y-boxer/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "traslospasos.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.traslospasos.com.ar/productos/brainrots-italianos-para-colorear-50-stickers-5heba/",
+          "ean": "9786316696120",
+          "producto": "Libro Para Colorear Brainrots Italianos Editorial Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.traslospasos.com.ar/productos/hoppers-operacion-castor-aventuras-de-peliculas-1xfyb/",
+          "ean": "9786313075010",
+          "eans_asociados": [
+            "9786313075010"
+          ],
+          "producto": "Hoppers, La Historia De Pelicula Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313075010": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "9786316696120",
+          "nombre": "BRAINROTS ITALIANOS PARA COLOREAR + 50 STICKERS",
+          "marca": "Guadal",
+          "precio": "No disponible en fragmentos",
+          "cat1": "Catalogo",
+          "cat2": "Infantiles",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/003/117/385/products/tci-10041249786316696120-205ce560c2f87f433617964315792916-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.traslospasos.com.ar/catalogo/promociones-sitio-web/promo-f/",
+          "https://www.traslospasos.com.ar/catalogo/ofertas/",
+          "https://www.traslospasos.com.ar/catalogo/ficcion-narrativa/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -63332,46 +63718,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "casaellobo.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://casaellobo.com.ar/productos/media-dufour-dep-corta-hombre-con-logo-x12-par-cod-2039-3/",
-          "ean": "7793617941172",
-          "producto": "Medias Quarter Con Toalla De Hombre Dufour 3 U Surtido Talle Único",
-          "rubro": "Textil y Blanco > Indumentaria y Calzado",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7793617941172",
-          "nombre": "MEDIA DUFOUR DEP CORTA HOMBRE CON LOGO X12 PAR COD 2039-3",
-          "marca": "DUFOUR",
-          "precio": "33408.00",
-          "cat1": "MEDIA Y BOXER",
-          "cat2": null,
-          "imagen": "//dcdn-us.mitiendanube.com/stores/007/281/877/products/1770872705234-483b3d3ab2c07fc0af17709307340955-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://casaellobo.com.ar/media-y-boxer/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "svfarma.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 1,
@@ -65947,50 +66293,6 @@
           "https://www.agoralibros.com.ar/libros/",
           "https://www.agoralibros.com.ar/libros/infantil-y-juvenil/",
           "https://www.agoralibros.com.ar/libros/infantil-y-juvenil/actividades-y-juegos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "traslospasos.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.traslospasos.com.ar/productos/brainrots-italianos-para-colorear-50-stickers-5heba/",
-          "ean": "9786316696120",
-          "producto": "Libro Para Colorear Brainrots Italianos Editorial Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "9786316696120",
-          "nombre": "BRAINROTS ITALIANOS PARA COLOREAR + 50 STICKERS",
-          "marca": "Guadal",
-          "precio": "No disponible en fragmentos",
-          "cat1": "Catalogo",
-          "cat2": "Infantiles",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/003/117/385/products/tci-10041249786316696120-205ce560c2f87f433617964315792916-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.traslospasos.com.ar/catalogo/promociones-sitio-web/promo-f/",
-          "https://www.traslospasos.com.ar/catalogo/ofertas/",
-          "https://www.traslospasos.com.ar/catalogo/ficcion-narrativa/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -71522,6 +71824,63 @@
           "https://farmava.com.ar/categoria-producto/cuidado-facial/",
           "https://farmava.com.ar/categoria-producto/cuidado-femenino/",
           "https://farmava.com.ar/categoria-producto/solares/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cosmetics-beautyshop.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531528997",
+          "ean": "3600531528997",
+          "eans_asociados": [
+            "3600531528997"
+          ],
+          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3600531528997": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "3600531528997",
+          "nombre": "City Bronzer Bronzing Face Powder 200 Medium Cool 8g",
+          "marca": "Maybelline",
+          "precio": "10.57",
+          "cat1": "Make Up",
+          "cat2": "Bronzers",
+          "imagen": "https://www.cosmetics-beautyshop.com/cdn/shop/products/4019721652931864_grande.jpg?v=1666314222"
+        },
+        "urls_categorias_muestra": [
+          "https://www.cosmetics-beautyshop.com/en-us/collections/perfumes",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/make-up",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/body-care",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/eco-bio",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/dermocosmetics"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -141729,6 +142088,627 @@
       ],
       "evidencia_ean": {
         "7509546677651": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531528997",
+      "dominio": "www.cosmetics-beautyshop.com",
+      "dominio_raiz": "cosmetics-beautyshop.com",
+      "ean_buscado": "3600531528997",
+      "producto_referencia": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3600531528997"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3600531528997",
+          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3600531528997": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://farmaciapacheco.com.ar/p/bronzer-maybelline-city-bronzer/443984b4-d392-4007-a647-e771f1244697?variant=d0eadbb3-c61e-4307-a536-47f849a7f75e",
+      "dominio": "farmaciapacheco.com.ar",
+      "dominio_raiz": "farmaciapacheco.com.ar",
+      "ean_buscado": "3600531528997",
+      "producto_referencia": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3600531528997"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3600531528997",
+          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3600531528997": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.centraloeste.com.ar/3600531528997-bronzer-maybelline-city-bronze-200-medium.html",
+      "dominio": "www.centraloeste.com.ar",
+      "dominio_raiz": "centraloeste.com.ar",
+      "ean_buscado": "3600531528997",
+      "producto_referencia": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3600531528997"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3600531528997",
+          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3600531528997": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.traslospasos.com.ar/productos/hoppers-operacion-castor-aventuras-de-peliculas-1xfyb/",
+      "dominio": "www.traslospasos.com.ar",
+      "dominio_raiz": "traslospasos.com.ar",
+      "ean_buscado": "9786313075010",
+      "producto_referencia": "Hoppers, La Historia De Pelicula Market Self",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786313075010"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786313075010",
+          "producto": "Hoppers, La Historia De Pelicula Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786313075010": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.yenny-elateneo.com/productos/estamos-todos-juntos-en-esto-ivqvm/",
+      "dominio": "www.yenny-elateneo.com",
+      "dominio_raiz": "yenny-elateneo.com",
+      "ean_buscado": "9786313075010",
+      "producto_referencia": "Hoppers, La Historia De Pelicula Market Self",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786313075010"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786313075010",
+          "producto": "Hoppers, La Historia De Pelicula Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786313075010": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/9786313075010/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9786313075010",
+      "producto_referencia": "Hoppers, La Historia De Pelicula Market Self",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786313075010"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786313075010",
+          "producto": "Hoppers, La Historia De Pelicula Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786313075010": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cuspide.com/producto/hoppers-operacion-castor-aventuras-de-pelicula/",
+      "dominio": "cuspide.com",
+      "dominio_raiz": "cuspide.com",
+      "ean_buscado": "9786313075010",
+      "producto_referencia": "Hoppers, La Historia De Pelicula Market Self",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786313075010"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786313075010",
+          "producto": "Hoppers, La Historia De Pelicula Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786313075010": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://peluffo.ar/escolar/4035-block-dibujo-exito-no5-blanco-24-hojas-7791762319426.html",
+      "dominio": "peluffo.ar",
+      "dominio_raiz": "peluffo.ar",
+      "ean_buscado": "7791762319426",
+      "producto_referencia": "Block Blanco éxito Oficio 24 Hojas",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762319426"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762319426",
+          "producto": "Block Blanco éxito Oficio 24 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762319426": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://tiendaroy.com.ar/producto/block-exito-n-5-blanco-liso-32x22-cm-1-unidad-blanco-liso/",
+      "dominio": "tiendaroy.com.ar",
+      "dominio_raiz": "tiendaroy.com.ar",
+      "ean_buscado": "7791762319426",
+      "producto_referencia": "Block Blanco éxito Oficio 24 Hojas",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762319426"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762319426",
+          "producto": "Block Blanco éxito Oficio 24 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762319426": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://franpapel.com/producto/block-exito-dibujo-blanco-10-60-100009/",
+      "dominio": "franpapel.com",
+      "dominio_raiz": "franpapel.com",
+      "ean_buscado": "7791762319426",
+      "producto_referencia": "Block Blanco éxito Oficio 24 Hojas",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762319426"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762319426",
+          "producto": "Block Blanco éxito Oficio 24 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762319426": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://casaellobo.com.ar/productos/paraguas-infantil-toy-story-original-cod-22201/",
+      "dominio": "casaellobo.com.ar",
+      "dominio_raiz": "casaellobo.com.ar",
+      "ean_buscado": "7790752222012",
+      "producto_referencia": "Paraguas Wabro Toy Story",
+      "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790752222012"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790752222012",
+          "producto": "Paraguas Wabro Toy Story",
+          "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790752222012": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://jugueteriascarrousel.com.ar/p/paraguas-toy-story-wabro-original-disney/a9cc1c36-5021-41eb-979b-909337d91eae",
+      "dominio": "jugueteriascarrousel.com.ar",
+      "dominio_raiz": "jugueteriascarrousel.com.ar",
+      "ean_buscado": "7790752222012",
+      "producto_referencia": "Paraguas Wabro Toy Story",
+      "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790752222012"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790752222012",
+          "producto": "Paraguas Wabro Toy Story",
+          "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790752222012": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/galletas-dulces-con-chispas-de-chocolate-bauducco-100-g-1513445",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "7891962054483",
+      "producto_referencia": "Galletitas cookies original Bauducco 100 g",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7891962054483"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7891962054483",
+          "producto": "Galletitas cookies original Bauducco 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7891962054483": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmanor.com.ar/shop/product/chocolate-cofler-blanco-c-chocolinas-x-140-gr-WS2012538",
+      "dominio": "www.farmanor.com.ar",
+      "dominio_raiz": "farmanor.com.ar",
+      "ean_buscado": "7790580127336",
+      "producto_referencia": "Tableta de chocolate blanco con chocolinas Cofler 140 grs",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580127336"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580127336",
+          "producto": "Tableta de chocolate blanco con chocolinas Cofler 140 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580127336": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://puntodeventa.ar/producto/chocolate-cofler-blanco-con-chocolinas-140g/",
+      "dominio": "puntodeventa.ar",
+      "dominio_raiz": "puntodeventa.ar",
+      "ean_buscado": "7790580127336",
+      "producto_referencia": "Tableta de chocolate blanco con chocolinas Cofler 140 grs",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580127336"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580127336",
+          "producto": "Tableta de chocolate blanco con chocolinas Cofler 140 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580127336": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
