@@ -22,6 +22,7 @@ from config import (
     MAX_INTENTOS_TOTALES_CON_PROGRESO,
     MAX_PROCESOS_SIMULTANEOS,
     MAX_SILENCIO_WORKER_SEG,
+    OUT_DIR,
 )
 from core.gemini_pool import (
     descubrir_api_keys,
@@ -262,8 +263,10 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
 
         nuevos_tot = st_sb.get("filas_subidas", 0)
         repetidos_tot = st_sb.get("filas_repetidas", 0)
+        sqlite_ok = estado_supabase.get("sqlite_saludable", True)
         integraciones_ok = (
             estado_supabase["saludable"]
+            and sqlite_ok
             and not estado_gemini["degradado"]
             and not estado_gemini["bloqueado"]
         )
@@ -281,10 +284,16 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
 
         estado_integraciones_txt = (
             f"Supabase={'OK' if estado_supabase['saludable'] else 'DEGRADADO'} "
+            f"| SQLite={'OK' if sqlite_ok else 'DEGRADADO'} "
             f"| Gemini={'OK' if not estado_gemini['degradado'] and not estado_gemini['bloqueado'] else 'DEGRADADO'}"
         )
         if not estado_supabase["saludable"]:
             registrar_log("[SUPABASE ESTADO] " + " | ".join(estado_supabase["errores"]))
+        if not sqlite_ok:
+            registrar_log(
+                "[SQLITE ESTADO] Conflicto o error en base local: "
+                + " | ".join(estado_supabase["errores"])
+            )
         if estado_gemini["degradado"] or estado_gemini["bloqueado"]:
             registrar_log(
                 "[GEMINI ESTADO] "
