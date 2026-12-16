@@ -338,6 +338,8 @@ class ObservationRetryGuardTests(unittest.TestCase):
             "error_configuracion": False,
             "error_observaciones": False,
             "error_productos": False,
+            "error_estado": False,
+            "error_respaldo": False,
             "errores": [],
         })
 
