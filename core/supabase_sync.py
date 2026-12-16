@@ -332,6 +332,7 @@ def sincronizar_db_sqlite_a_supabase(
                     "marca": marca_ok,
                     "cat1": cat1_ok,
                     "cat2": cat2_ok,
+                    "precio": precio,
                     "url": str(url or ""),
                 }
                 calidad_ok, motivos_calidad = validar_producto_catalogo(
