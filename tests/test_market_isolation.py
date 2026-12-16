@@ -43,6 +43,26 @@ class FakeSupabase:
         return FakeQuery(self, table_name)
 
 
+class ExistingProductQuery(FakeQuery):
+    def execute(self):
+        if self.table_name == "productos":
+            eans = self.filters.get("ean", [])
+            if "4006381333931" in eans:
+                return SimpleNamespace(data=[{
+                    "ean": "4006381333931",
+                    "precio": 240240,
+                    "tienda": "",
+                    "url": "https://tienda.example.com.ar/producto/set-arte",
+                }])
+        return super().execute()
+
+
+class ExistingProductSupabase(FakeSupabase):
+    def table(self, table_name):
+        return ExistingProductQuery(self, table_name)
+
+
+
 class PermissionDeniedQuery(FakeQuery):
     def execute(self):
         self.client.attempts += 1
@@ -622,6 +642,65 @@ class QuarantineExportTests(unittest.TestCase):
                 {fila["estado_local"] for fila in filas},
                 set(estados),
             )
+
+
+
+class GeminiAuditEfficiencyTests(unittest.TestCase):
+    def test_unchanged_existing_product_does_not_consume_gemini_quota(self):
+        fake = ExistingProductSupabase()
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = os.path.join(tmp, "datos_repetidos.db")
+            conn = sqlite3.connect(db_path)
+            conn.execute("""
+                CREATE TABLE productos (
+                    ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT,
+                    cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT
+                )
+            """)
+            conn.execute(
+                "INSERT INTO productos VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                (
+                    "4006381333931",
+                    "Set de arte Kurecolor",
+                    "Kurecolor",
+                    "ARTISTICA",
+                    "LAPICES Y MARCADORES ARTISTICOS",
+                    240240,
+                    "https://tienda.example.com.ar/producto/set-arte",
+                    "2026-12-16T00:00:00Z",
+                ),
+            )
+            conn.commit()
+            conn.close()
+
+            with (
+                patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake),
+                patch(
+                    "core.supabase_sync.cargar_mapa_mercados",
+                    return_value={"schema_version": 1, "dominios": {}},
+                ),
+                patch(
+                    "core.supabase_sync.auditar_lote_semantico_gemini",
+                    side_effect=AssertionError("Gemini no debe revisar un producto sin cambios"),
+                ) as auditor,
+            ):
+                supabase_sync.sincronizar_db_sqlite_a_supabase(
+                    db_path,
+                    tienda_origen="",
+                    permitir_rotacion=False,
+                )
+
+            auditor.assert_not_called()
+            self.assertEqual(fake.upserts.get("productos", []), [])
+
+            conn = sqlite3.connect(db_path)
+            sincronizado = conn.execute(
+                "SELECT sincronizado_supabase FROM productos"
+            ).fetchone()[0]
+            conn.close()
+            self.assertEqual(sincronizado, 1)
+
+
 
 
 if __name__ == "__main__":
