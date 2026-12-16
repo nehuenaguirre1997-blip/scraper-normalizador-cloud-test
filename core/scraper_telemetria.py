@@ -175,7 +175,20 @@ def reiniciar_historial_urls_para_corrida(db_path: str) -> int:
         return 0
     import sqlite3
 
-    conexion = sqlite3.connect(db_path, timeout=5.0)
+    ultimo_error = None
+    conexion = None
+    for intento in range(4):
+        try:
+            conexion = sqlite3.connect(db_path, timeout=8.0)
+            conexion.execute("PRAGMA busy_timeout=8000")
+            break
+        except sqlite3.OperationalError as exc:
+            ultimo_error = exc
+            if "locked" not in str(exc).lower() and "busy" not in str(exc).lower():
+                raise
+            time.sleep(0.25 * (intento + 1))
+    if conexion is None:
+        raise ultimo_error or RuntimeError("No se pudo abrir la DB para reiniciar URLs visitadas.")
     try:
         existe = conexion.execute(
             "SELECT 1 FROM sqlite_master WHERE type='table' AND name='urls_visitadas'"
