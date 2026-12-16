@@ -198,7 +198,7 @@ class RespuestaAuditoriaCalidad(BaseModel):
 def auditar_calidad_semantica_gemini(productos: List[Dict[str, Any]], dominio_origen: str = "") -> Tuple[bool, str]:
     """Segunda barrera IA: audita coherencia marca/categorías sin corregir ni inventar."""
     if len(productos) < MIN_PRODUCTOS_VALIDACION:
-        return False, f"GEMINI_QA: se requieren {MIN_PRODUCTOS_VALIDACION} muestras; llegaron {len(productos)}."
+        return False, f"GEMINI_QA: se requieren {MIN_PRODUCTOS_VALIDACION} muestras; llegaron {len(productos)}. Posible estancamiento."
 
     muestra = []
     for indice, item in enumerate(productos[:MIN_PRODUCTOS_VALIDACION]):
