@@ -164,6 +164,16 @@ def clasificar_error_scraping(mensaje: str) -> str:
         return "INSUFFICIENT_PRODUCTS"
 
     reglas = (
+        ("SAMPLE_EAN_MISSING", (
+            "ean_referencia_ausente_en_html",
+            "ean_esperado_en_html=no",
+            "ean_reference_not_in_html",
+        )),
+        ("EXTRACTOR_NO_MATCH", (
+            "extractor_no_match",
+            "extraer_producto devolvió none",
+            "extraer_producto devolvio none",
+        )),
         ("SQLITE_LOCK", (
             "database is locked", "database table is locked", "sqlite_busy",
             "sqlite_locked", "operationalerror: database is locked",

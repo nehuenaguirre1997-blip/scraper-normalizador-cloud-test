@@ -213,7 +213,11 @@ def _rescatar_scraper(
             ok, _msg, det = aplicar_opcion_reparacion(sol)
             if ok:
                 cons, lanzado = relanzar_scraper_en_vivo(dominio, limpiar_genericas=limpiar_genericas)
-                resumen = f"🧬 Auto-fix ({modelo}) en {dominio}: {sol.titulo} | {'relanzado' if lanzado else 'encolado'} ({cons} válidas)"
+                resumen = (
+                    f"🧬 Auto-fix ({modelo}) en {dominio}: {sol.titulo} | "
+                    f"{'reiniciado' if lanzado else 'encolado'}; "
+                    f"se conservaron {cons} registros previos (no es un conteo de productos nuevos)."
+                )
                 log_fn(resumen)
                 ui_fn("Gemini (Auto-Fix)", resumen)
                 tg_enviar_mensaje(f"{resumen}\n{det}")

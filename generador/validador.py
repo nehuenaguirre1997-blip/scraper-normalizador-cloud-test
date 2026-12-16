@@ -324,12 +324,78 @@ def auditar_calidad_semantica_gemini(productos: List[Dict[str, Any]], dominio_or
     return True, f"GEMINI_QA_APROBADO ({modelo}; {len(muestra)} productos revisados)"
 
 
+def diagnosticar_extraccion_vacia(
+    url: str,
+    html: str,
+    ean_esperado: Optional[str] = None,
+    contexto_respuesta: Optional[Dict[str, Any]] = None,
+) -> str:
+    """Resume evidencias observables cuando el parser devuelve None/lista vacía."""
+    contenido = str(html or "")
+    esperado = validar_ean_gs1(ean_esperado) if ean_esperado else None
+    esperado_presente = bool(
+        esperado and re.search(r"(?<!\d)" + re.escape(esperado) + r"(?!\d)", contenido)
+    )
+    candidatos = sorted({
+        codigo
+        for codigo in re.findall(r"(?<!\d)\d{8,14}(?!\d)", contenido)
+        if validar_ean_gs1(codigo)
+    })
+    scripts_ld = re.findall(
+        r"<script\b[^>]*type=[\"']application/ld\+json[\"'][^>]*>(.*?)</script>",
+        contenido,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    productos_ld = len(re.findall(
+        r'"@type"\s*:\s*(?:\[\s*)?"Product"',
+        "\n".join(scripts_ld),
+        flags=re.IGNORECASE,
+    ))
+    title_match = re.search(r"<title\b[^>]*>(.*?)</title>", contenido, flags=re.IGNORECASE | re.DOTALL)
+    h1_match = re.search(r"<h1\b[^>]*>(.*?)</h1>", contenido, flags=re.IGNORECASE | re.DOTALL)
+
+    def texto_plano(valor: str) -> str:
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", valor or "")).strip()[:100]
+
+    title = texto_plano(title_match.group(1)) if title_match else ""
+    h1 = texto_plano(h1_match.group(1)) if h1_match else ""
+    contexto = contexto_respuesta or {}
+    estado_http = contexto.get("http_status", "no registrado")
+    tipo_contenido = str(contexto.get("content_type") or "no registrado")[:80]
+    final_url = str(contexto.get("url_final") or url)[:180]
+
+    if not contenido.strip():
+        hipotesis = "HTML_VACIO"
+    elif esperado and not esperado_presente:
+        hipotesis = "EAN_REFERENCIA_AUSENTE_EN_HTML; probar otra URL de muestra o datos estructurados/estado JS"
+    elif esperado_presente and productos_ld == 0:
+        hipotesis = "EAN_PRESENTE_SIN_PRODUCT_JSONLD; revisar meta tags, atributos data-* y estado JS"
+    elif esperado_presente:
+        hipotesis = "EAN_PRESENTE; el extractor no está mapeando el nodo de producto"
+    elif productos_ld == 0:
+        hipotesis = "SIN_PRODUCT_JSONLD_DETECTABLE; revisar estado JS, meta tags y HTML alternativo"
+    else:
+        hipotesis = "PRODUCT_JSONLD_PRESENTE; revisar mapeo de gtin/brand/category"
+
+    ean_txt = ", ".join(candidatos[:8]) or "ninguno"
+    return (
+        "EXTRACTOR_NO_MATCH: "
+        f"url={url[:180]} | url_final={final_url} | HTTP={estado_http} | "
+        f"content_type={tipo_contenido} | html_chars={len(contenido)} | "
+        f"ean_esperado={esperado or 'no informado'} | ean_esperado_en_html={'SI' if esperado_presente else 'NO'} | "
+        f"ean_gs1_detectados={ean_txt} | jsonld_scripts={len(scripts_ld)} | "
+        f"product_jsonld={productos_ld} | title={title or 'ausente'} | h1={h1 or 'ausente'} | "
+        f"hipotesis={hipotesis}"
+    )
+
+
 def validar_scraper_en_vivo(
     ruta_py: str,
     slug: str,
     url_muestra: str,
     html_muestra: str,
     ean_esperado: Optional[str] = None,
+    contexto_respuesta: Optional[Dict[str, Any]] = None,
 ) -> Tuple[bool, str, List[Dict[str, Any]], str, int]:
     ok_pag, msg_pag = verificar_soporte_paginacion(ruta_py)
     if not ok_pag:
@@ -354,7 +420,10 @@ def validar_scraper_en_vivo(
             candidatos = []
 
         if not candidatos:
-            return False, "extraer_producto devolvió None o vacío en url_muestra_1.", [], "", 0
+            detalle = diagnosticar_extraccion_vacia(
+                url_muestra, html_muestra, ean_esperado, contexto_respuesta
+            )
+            return False, detalle, [], "", 0
 
         algun_ok = False
         ultimo_err = "Producto inválido en url_muestra_1."
@@ -379,9 +448,12 @@ def validar_scraper_en_vivo(
                 for cand in candidatos if isinstance(cand, dict)
             }
             if esperado not in eans_encontrados:
+                detalle = diagnosticar_extraccion_vacia(
+                    url_muestra, html_muestra, esperado, contexto_respuesta
+                )
                 return False, (
                     f"EAN_REFERENCE_MISMATCH: la ficha debía extraer {esperado}, "
-                    f"pero devolvió {sorted(x for x in eans_encontrados if x)}."
+                    f"pero devolvió {sorted(x for x in eans_encontrados if x)}. {detalle}"
                 ), [], "", 0
     except Exception as e:
         return False, f"Error en extraer_producto ({type(e).__name__}): {e}", [], "", 0
@@ -447,7 +519,11 @@ def validar_scraper_en_vivo(
             return False, f"{gemini_msg} | {diag_db}", muestras_ok, logs_txt, duracion
         return True, f"OK ({cant_ok} productos + validación estructural + {gemini_msg} + paginación en {duracion}s)", muestras_ok, logs_txt, duracion
 
-    return False, f"Solo {cant_ok}/{MIN_PRODUCTOS_VALIDACION} válidos (rc={rc}, timeout={timed_out}). {diag_db}", muestras_ok, logs_txt, duracion
+    cola_log = " | LOG_TAIL=" + " || ".join(logs_txt.splitlines()[-12:]) if logs_txt else ""
+    return False, (
+        f"Solo {cant_ok}/{MIN_PRODUCTOS_VALIDACION} válidos (rc={rc}, timeout={timed_out}). "
+        f"{diag_db}{cola_log}"
+    ), muestras_ok, logs_txt, duracion
 
 
 def evolucionar_tras_exito(
@@ -509,16 +585,147 @@ def evolucionar_tras_exito(
     registrar_exito_sensor(plat_key, fuentes or ["HTML_BS4"])
 
 
+def fusionar_db_prueba_en_final(db_prueba: str, db_final: str) -> Dict[str, int]:
+    """Incorpora filas validadas de prueba a la DB existente sin descartar la muestra."""
+    if not os.path.exists(db_prueba):
+        return {"insertados": 0, "actualizados": 0}
+    os.makedirs(os.path.dirname(os.path.abspath(db_final)), exist_ok=True)
+    conn = sqlite3.connect(db_final, timeout=30.0)
+    try:
+        conn.execute("PRAGMA busy_timeout = 30000")
+        conn.execute("ATTACH DATABASE ? AS prueba", (os.path.abspath(db_prueba),))
+        test_tables = {
+            row[0] for row in conn.execute(
+                "SELECT name FROM prueba.sqlite_master WHERE type='table'"
+            ).fetchall()
+        }
+        if "productos" not in test_tables:
+            raise RuntimeError("La DB de prueba no contiene la tabla productos.")
+
+        main_tables = {
+            row[0] for row in conn.execute(
+                "SELECT name FROM main.sqlite_master WHERE type='table'"
+            ).fetchall()
+        }
+        if "productos" not in main_tables:
+            conn.execute("CREATE TABLE main.productos AS SELECT * FROM prueba.productos WHERE 0")
+            conn.execute(
+                "CREATE UNIQUE INDEX IF NOT EXISTS main.idx_productos_ean_merge ON productos(ean)"
+            )
+
+        columnas_test = {
+            row[1] for row in conn.execute("PRAGMA prueba.table_info(productos)").fetchall()
+        }
+        columnas_main = {
+            row[1] for row in conn.execute("PRAGMA main.table_info(productos)").fetchall()
+        }
+        if "ean" not in columnas_test or "ean" not in columnas_main:
+            raise RuntimeError("No se puede fusionar productos: falta la columna ean.")
+
+        comunes = [
+            c for c in ("ean", "nombre", "marca", "cat1", "cat2", "precio", "url", "scraped_at")
+            if c in columnas_test and c in columnas_main
+        ]
+        columnas_insert = list(comunes)
+        expresiones = [f'src."{c}"' for c in columnas_insert]
+        if "sincronizado_supabase" in columnas_main and "sincronizado_supabase" not in columnas_test:
+            columnas_insert.append("sincronizado_supabase")
+            expresiones.append("0")
+
+        qcols = ", ".join(f'"{c}"' for c in columnas_insert)
+        qexpr = ", ".join(expresiones)
+        conn.execute("BEGIN IMMEDIATE")
+
+        antes_insert = conn.total_changes
+        conn.execute(
+            f"INSERT OR IGNORE INTO main.productos ({qcols}) "
+            f"SELECT {qexpr} FROM prueba.productos AS src "
+            "WHERE src.ean IS NOT NULL AND TRIM(CAST(src.ean AS TEXT)) <> '' "
+            "AND NOT EXISTS (SELECT 1 FROM main.productos AS dst WHERE dst.ean = src.ean)"
+        )
+        insertados = conn.total_changes - antes_insert
+
+        columnas_update = [c for c in comunes if c != "ean"]
+        actualizados = 0
+        if columnas_update:
+            asignaciones = ", ".join(
+                f'"{c}" = (SELECT src."{c}" FROM prueba.productos AS src '
+                f"WHERE src.ean = dst.ean LIMIT 1)"
+                for c in columnas_update
+            )
+            antes_update = conn.total_changes
+            conn.execute(
+                f"UPDATE main.productos AS dst SET {asignaciones} "
+                "WHERE EXISTS (SELECT 1 FROM prueba.productos AS src WHERE src.ean = dst.ean)"
+            )
+            actualizados = conn.total_changes - antes_update
+
+        # Las filas validadas deben volver a pasar por la sincronización y el control de calidad.
+        if "sincronizado_supabase" in columnas_main:
+            conn.execute(
+                "UPDATE main.productos SET sincronizado_supabase = 0 "
+                "WHERE ean IN (SELECT ean FROM prueba.productos)"
+            )
+
+        # No copiar urls_visitadas: la DB de prueba corta al llegar a 10 productos y no
+        # persiste la cola restante. Copiarla podría dar por visitadas categorías cuya
+        # paginación quedó pendiente, ocultando páginas que aún contienen productos.
+        conn.commit()
+        return {"insertados": int(insertados), "actualizados": int(actualizados)}
+    except Exception:
+        conn.rollback()
+        raise
+    finally:
+        try:
+            conn.execute("DETACH DATABASE prueba")
+        except sqlite3.Error:
+            pass
+        conn.close()
+
+
+def limpiar_historial_visitas_db_prueba(db_prueba: str) -> int:
+    """Una DB de validación se detiene a los 10 productos; su cola no es un crawl completo."""
+    if not os.path.exists(db_prueba):
+        return 0
+    conn = sqlite3.connect(db_prueba, timeout=10.0)
+    try:
+        existe = conn.execute(
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='urls_visitadas'"
+        ).fetchone()
+        if not existe:
+            return 0
+        antes = conn.execute("SELECT COUNT(*) FROM urls_visitadas").fetchone()[0]
+        conn.execute("DELETE FROM urls_visitadas")
+        conn.commit()
+        return int(antes or 0)
+    finally:
+        conn.close()
+
+
 def promover_y_lanzar_scraper(dominio: str, slug: str) -> str:
     out_abs = os.path.abspath(OUT_DIR)
     test_db = os.path.join(out_abs, f"test_{slug}.db")
     final_db = os.path.join(out_abs, f"datos_{slug}.db")
 
     if os.path.exists(test_db):
+        urls_prueba_reiniciadas = limpiar_historial_visitas_db_prueba(test_db)
+        if urls_prueba_reiniciadas:
+            print(
+                f"[PROMOCIÓN DB] {dominio}: se reinician {urls_prueba_reiniciadas} URLs del test "
+                "porque la prueba corta a 10 productos y no conserva la cola pendiente.",
+                flush=True,
+            )
         if not os.path.exists(final_db):
             shutil.move(test_db, final_db)
+            print(f"[PROMOCIÓN DB] {dominio}: DB de validación promovida.", flush=True)
         else:
+            fusion = fusionar_db_prueba_en_final(test_db, final_db)
             eliminar_archivo_seguro(test_db)
+            print(
+                f"[PROMOCIÓN DB] {dominio}: muestra preservada en DB existente | "
+                f"insertados={fusion['insertados']} | actualizados={fusion['actualizados']}.",
+                flush=True,
+            )
 
     subidos = sincronizar_db_sqlite_a_supabase(final_db, tienda_origen=dominio)
     lanzado = lanzar_scraper_dominio(dominio, respetar_tope=True)

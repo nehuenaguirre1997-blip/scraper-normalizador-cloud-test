@@ -226,10 +226,11 @@ def depurar_db_al_rescatar(db_path: str, limpiar_genericas: bool = False, limpia
             cur.execute("DELETE FROM productos WHERE LOWER(TRIM(marca)) IN ('generica', 'genérica', 'sin marca', 'n/a', '')")
         restantes = int(cur.execute("SELECT COUNT(*) FROM productos").fetchone()[0])
         try:
+            # urls_visitadas incluye fichas, categorías, paginación y páginas que no
+            # produjeron registros. Borrar estas últimas hace que cada rescate repita
+            # exactamente los mismos errores y entre en un bucle sin progreso.
             if limpiar_visitadas_si_cero and restantes == 0:
                 cur.execute("DELETE FROM urls_visitadas")
-            else:
-                cur.execute("DELETE FROM urls_visitadas WHERE url NOT IN (SELECT url FROM productos)")
         except sqlite3.Error:
             pass
         conn.commit()
@@ -283,7 +284,10 @@ def ejecutar_plan_multi_archivo(
     runtime_msgs: List[str] = []
     for dom in relanzar:
         cons, lanzado = relanzar_scraper_en_vivo(dom, limpiar_genericas=plan.limpiar_marcas_genericas_db)
-        runtime_msgs.append(f"{dom} {'relanzado' if lanzado else 'encolado'} ({cons} válidas)")
+        runtime_msgs.append(
+            f"{dom} {'reiniciado' if lanzado else 'encolado'}; "
+            f"DB preservada con {cons} registros existentes (sin afirmar altas nuevas)"
+        )
 
     if plan.reiniciar_worker:
         on_restart_worker()

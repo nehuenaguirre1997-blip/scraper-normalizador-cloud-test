@@ -78,3 +78,16 @@ jobs:
             mapa_mercados_tiendas.json
           if-no-files-found: ignore
           retention-days: 90
+
+      - name: Publicar diagnóstico de extracción por tienda
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-scrapers-${{ github.run_number }}
+          path: |
+            scrapers_generados/log_*.txt
+            scrapers_generados/test_*.log
+            scrapers_generados/diagnostico_scrapers_*.json
+            scrapers_generados/metricas_corrida_*.json
+          if-no-files-found: ignore
+          retention-days: 30

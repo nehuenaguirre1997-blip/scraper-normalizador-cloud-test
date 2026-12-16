@@ -175,14 +175,70 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
         raise ValueError(f"La tienda {tienda.get('dominio')} no tiene urls_muestra.")
 
     primera = muestras[0]
-    url_muestra = primera["url"]
-    ean_ref = str(primera["ean"])
+    resp = None
+    html_raw = ""
+    muestras_probadas: List[Dict[str, Any]] = []
+
+    # Si la primera URL candidata no contiene su EAN, probamos otras fichas conocidas
+    # antes de concluir que la tienda no permite extraer productos.
+    for indice, candidata in enumerate(muestras[:4]):
+        url_candidata = str(candidata.get("url") or "").strip()
+        ean_candidato = re.sub(r"\D", "", str(candidata.get("ean") or ""))
+        if not url_candidata:
+            continue
+        try:
+            respuesta = requests.get(
+                url_candidata,
+                headers=HEADERS_HTTP,
+                timeout=15 if indice == 0 else 8,
+            )
+            respuesta.raise_for_status()
+            html_candidato = respuesta.text or ""
+            ean_presente = bool(
+                ean_candidato and re.search(
+                    r"(?<!\d)" + re.escape(ean_candidato) + r"(?!\d)",
+                    html_candidato,
+                )
+            )
+            soup_candidata = BeautifulSoup(html_candidato, "html.parser")
+            h1_tag = soup_candidata.find("h1")
+            h1_candidata = _compactar_espacios(
+                h1_tag.get_text(" ", strip=True)
+            ) if h1_tag else ""
+            muestras_probadas.append({
+                "url": url_candidata,
+                "ean_esperado": ean_candidato,
+                "http_status": int(respuesta.status_code),
+                "content_type": str(respuesta.headers.get("Content-Type") or "")[:100],
+                "html_chars": len(html_candidato),
+                "ean_presente_html": ean_presente,
+                "h1": h1_candidata[:120],
+            })
+            if resp is None:
+                primera, resp, html_raw = candidata, respuesta, html_candidato
+            if ean_presente:
+                primera, resp, html_raw = candidata, respuesta, html_candidato
+                break
+        except Exception as exc:
+            muestras_probadas.append({
+                "url": url_candidata,
+                "ean_esperado": ean_candidato,
+                "error": f"{type(exc).__name__}: {str(exc)[:120]}",
+            })
+
+    if resp is None:
+        detalle = " | ".join(
+            f"{m.get('url', '')}: {m.get('error', 'sin respuesta')}"
+            for m in muestras_probadas
+        )
+        raise RuntimeError(
+            f"No se pudo descargar ninguna URL de muestra. {detalle[:500]}"
+        )
+
+    url_muestra = str(primera["url"])
+    ean_ref = str(primera.get("ean") or "")
     parsed = urlparse(url_muestra)
     base_url = f"{parsed.scheme}://{parsed.netloc}"
-
-    resp = requests.get(url_muestra, headers=HEADERS_HTTP, timeout=15)
-    resp.raise_for_status()
-    html_raw = resp.text
     soup = BeautifulSoup(html_raw, "html.parser")
 
     json_ld_list: List[str] = []
@@ -269,6 +325,17 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
         "todas_urls_muestra_conocidas": [m["url"] for m in muestras[:6]],
         "ean_esperado_muestra_1": ean_ref,
         "producto_referencia": primera.get("producto", ""),
+        "http_status": int(resp.status_code),
+        "content_type": str(resp.headers.get("Content-Type") or "")[:100],
+        "url_final": str(resp.url),
+        "html_chars": len(html_raw),
+        "ean_ref_presente_html": bool(
+            ean_ref and re.search(
+                r"(?<!\d)" + re.escape(re.sub(r"\D", "", ean_ref)) + r"(?!\d)",
+                html_raw,
+            )
+        ),
+        "muestras_probadas": muestras_probadas[:4],
         "h1": h1_list,
         "meta_tags": metas,
         "json_ld_blocks": json_ld_list,
