@@ -327,10 +327,27 @@ class SupabaseMarketIsolationTests(unittest.TestCase):
 
 
 class ObservationRetryGuardTests(unittest.TestCase):
+    def setUp(self):
+        self.previous_disabled = supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA
+        self.previous_health = {
+            key: (list(value) if isinstance(value, list) else value)
+            for key, value in supabase_sync._ESTADO_INTEGRACION_SUPABASE.items()
+        }
+        supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = False
+        supabase_sync._ESTADO_INTEGRACION_SUPABASE.update({
+            "error_configuracion": False,
+            "error_observaciones": False,
+            "error_productos": False,
+            "errores": [],
+        })
+
+    def tearDown(self):
+        supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = self.previous_disabled
+        supabase_sync._ESTADO_INTEGRACION_SUPABASE.clear()
+        supabase_sync._ESTADO_INTEGRACION_SUPABASE.update(self.previous_health)
+
     def test_permission_denied_stops_retries_and_keeps_observation_pending(self):
         fake = PermissionDeniedSupabase()
-        previous = supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA
-        supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = False
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 db_path = os.path.join(tmp, "observaciones.db")
@@ -365,8 +382,9 @@ class ObservationRetryGuardTests(unittest.TestCase):
 
                 self.assertEqual(fake.attempts, 1)
                 self.assertEqual(estado, "PENDIENTE")
-        finally:
-            supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = previous
+                health = supabase_sync.obtener_estado_integracion_supabase()
+                self.assertFalse(health["saludable"])
+                self.assertTrue(health["error_observaciones"])
 
 
 class VerifiedStoreMarketOverrideTests(unittest.TestCase):
