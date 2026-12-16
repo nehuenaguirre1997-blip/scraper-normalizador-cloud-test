@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T15:52:18.356173+00:00",
-  "total_eans_buscados": 1120,
-  "total_urls_candidatas_visitadas": 26034,
-  "total_urls_con_ean_verificado": 3855,
-  "total_tiendas_distintas": 790,
-  "total_urls_en_revision": 222,
+  "updated_at": "2026-12-16T16:05:47.619779+00:00",
+  "total_eans_buscados": 1160,
+  "total_urls_candidatas_visitadas": 26173,
+  "total_urls_con_ean_verificado": 3860,
+  "total_tiendas_distintas": 792,
+  "total_urls_en_revision": 223,
   "total_urls_descartadas": 1705,
   "tiendas_agrupadas": [
     {
@@ -20850,7 +20850,7 @@
     {
       "dominio": "matchalife.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 23,
+      "cantidad_urls_verificadas": 24,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -21167,6 +21167,28 @@
           ],
           "evidencia_ean": {
             "7898954933689": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/amande-amande-bebida-almendras-500/",
+          "ean": "7798411150065",
+          "eans_asociados": [
+            "7798411150065"
+          ],
+          "producto": "Bebida vegetal base almendras barista Amande tetra 500 ml",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798411150065": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -39454,6 +39476,111 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "aloise.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.aloise.com.ar/tienda/electrodomesticos/agua-caliente/termotanque/termotanque-saiar-nl-tepc055esarik2-55-litros-electrico-superior",
+          "ean": "7796999007962",
+          "producto": "Termotanque Saiar Elec Pol 55l Tepco55esarik2-tepc055esarik2-cja",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.aloise.com.ar/tienda/hogar-y-aire-libre/tiempo-libre/camping-y-jardin/escalera-mor-005103-5-escalones-aluminio",
+          "ean": "7896020651031",
+          "producto": "Escalera Mor X 1 Un 5 Escalones Aluminio S/e 1 Un",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.aloise.com.ar/tienda/tecnologia/audio/auricular/auricular-eurosound-es-fb1804-wa-futbol-bluetooth-in-ear-azul-y-blanco",
+          "ean": "7798366204295",
+          "producto": "Auriculares In Ear Bluetooth Fútbol Eurosound",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.aloise.com.ar/tienda/tecnologia/imagen-y-video/televisor/televisor-smart-lg-oled65a1-65-oled-uhd-4k-hdr",
+          "ean": "7790653061574",
+          "eans_asociados": [
+            "7790653061574"
+          ],
+          "producto": "Oled 65'' Lg Oled65a1 Uhd 4k Smart Tv",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790653061574": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.aloise.com.ar/tienda/electrodomesticos/climatizacion/calefactor-gas/calefactor-coppens-pel25tb-ia-2500-kcal-multigas-tiro-balanceado",
+          "ean": "7798102241522",
+          "eans_asociados": [
+            "7798102241522"
+          ],
+          "producto": "Calefactor Coppens Peltre Acero 2500 kcal/h - TB, MG, C/SALIDA IZQ",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798102241522": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7796999007962",
+          "nombre": "Termotanque Saiar-Nl TEPC055ESARIK2 55 Litros Electrico Superior",
+          "marca": "Saiar",
+          "precio": "470812.45",
+          "cat1": "electrodomesticos",
+          "cat2": "agua-caliente",
+          "imagen": "http://www.aloise.com.ar/Image/0/700_700-62010_1.png"
+        },
+        "urls_categorias_muestra": [
+          "http://www.aloise.com.ar/tienda/electrodomesticos/agua-caliente/termotanque/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "menorprecio.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -42079,90 +42206,6 @@
           "https://oldrailwaylinegc.co.uk/collections/christmas-trees",
           "https://oldrailwaylinegc.co.uk/collections/christmas-lighting",
           "https://oldrailwaylinegc.co.uk/collections/christmas-village"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "aloise.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.aloise.com.ar/tienda/electrodomesticos/agua-caliente/termotanque/termotanque-saiar-nl-tepc055esarik2-55-litros-electrico-superior",
-          "ean": "7796999007962",
-          "producto": "Termotanque Saiar Elec Pol 55l Tepco55esarik2-tepc055esarik2-cja",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.aloise.com.ar/tienda/hogar-y-aire-libre/tiempo-libre/camping-y-jardin/escalera-mor-005103-5-escalones-aluminio",
-          "ean": "7896020651031",
-          "producto": "Escalera Mor X 1 Un 5 Escalones Aluminio S/e 1 Un",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.aloise.com.ar/tienda/tecnologia/audio/auricular/auricular-eurosound-es-fb1804-wa-futbol-bluetooth-in-ear-azul-y-blanco",
-          "ean": "7798366204295",
-          "producto": "Auriculares In Ear Bluetooth Fútbol Eurosound",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.aloise.com.ar/tienda/tecnologia/imagen-y-video/televisor/televisor-smart-lg-oled65a1-65-oled-uhd-4k-hdr",
-          "ean": "7790653061574",
-          "eans_asociados": [
-            "7790653061574"
-          ],
-          "producto": "Oled 65'' Lg Oled65a1 Uhd 4k Smart Tv",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790653061574": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7796999007962",
-          "nombre": "Termotanque Saiar-Nl TEPC055ESARIK2 55 Litros Electrico Superior",
-          "marca": "Saiar",
-          "precio": "470812.45",
-          "cat1": "electrodomesticos",
-          "cat2": "agua-caliente",
-          "imagen": "http://www.aloise.com.ar/Image/0/700_700-62010_1.png"
-        },
-        "urls_categorias_muestra": [
-          "http://www.aloise.com.ar/tienda/electrodomesticos/agua-caliente/termotanque/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -53706,6 +53749,80 @@
         "urls_categorias_muestra": [
           "/categories/swimming",
           "/categories/gaming-chair"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "aynicocina.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://aynicocina.com.ar/producto/cremoso-de-almendras-ingredientes-reales-spelta/",
+          "ean": "7798411150065",
+          "eans_asociados": [
+            "7798411150065"
+          ],
+          "producto": "Bebida vegetal base almendras barista Amande tetra 500 ml",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798411150065": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://aynicocina.com.ar/producto/camembert-de-caju-madurado-ingredientes-reales-spelta-hormita/",
+          "ean": "7798411150065",
+          "eans_asociados": [
+            "7798411150065"
+          ],
+          "producto": "Bebida vegetal base almendras barista Amande tetra 500 ml",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798411150065": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7798411150065",
+          "nombre": "Cremoso de Almendras INGREDIENTES REALES \"Spelta\"",
+          "marca": "Ayni Cocina",
+          "precio": "8250",
+          "cat1": "Frescos",
+          "cat2": "Lacteos Vegetales",
+          "imagen": "https://aynicocina.com.ar/wp-content/uploads/2026/08/spelta-almendras-ayni.jpeg"
+        },
+        "urls_categorias_muestra": [
+          "https://aynicocina.com.ar/categoria-producto/almacen/aceites-y-grasas/",
+          "https://aynicocina.com.ar/categoria-producto/frescos/lacteos-vegetales/",
+          "https://aynicocina.com.ar/categoria-producto/frutas-y-verduras/frutas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -72661,6 +72778,58 @@
         "urls_categorias_muestra": [
           "https://x5pc.com.ar/seguridad/",
           "https://x5pc.com.ar/seguridad/nvr-dvr/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cordonat.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cordonat.com.ar/productos/termo-bomba-exata-tramontina-acero-inox-sifon-vidrio-18-lts1/",
+          "ean": "7891116123546",
+          "eans_asociados": [
+            "7891116123546"
+          ],
+          "producto": "Termo Acero Inoxidable Exata 1.8L Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891116123546": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7891116123546",
+          "nombre": "Termo Bomba Exata Tramontina Acero Inox Sifón Vidrio 1,8 Lts",
+          "marca": "Tramontina",
+          "precio": "78749",
+          "cat1": "SALUD Y BELLEZA",
+          "cat2": "ELECTRODOMESTICOS DE BELLEZA",
+          "imagen": "//acdn-us.mitiendanube.com/stores/721/800/products/d_969786-mlu74112949576_012024-b-dd607e55bd0a8f87f917618449673948-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.cordonat.com.ar/mas-categorias/electrodomesticos-de-belleza/",
+          "https://www.cordonat.com.ar/mas-categorias/depilacion-y-barberia/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -144728,6 +144897,212 @@
       ],
       "evidencia_ean": {
         "6941545633749": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://matchalife.ar/product/amande-amande-bebida-almendras-500/",
+      "dominio": "matchalife.ar",
+      "dominio_raiz": "matchalife.ar",
+      "ean_buscado": "7798411150065",
+      "producto_referencia": "Bebida vegetal base almendras barista Amande tetra 500 ml",
+      "rubro": "Frescos y Lácteos > Leches",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798411150065"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798411150065",
+          "producto": "Bebida vegetal base almendras barista Amande tetra 500 ml",
+          "rubro": "Frescos y Lácteos > Leches",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798411150065": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://aynicocina.com.ar/producto/cremoso-de-almendras-ingredientes-reales-spelta/",
+      "dominio": "aynicocina.com.ar",
+      "dominio_raiz": "aynicocina.com.ar",
+      "ean_buscado": "7798411150065",
+      "producto_referencia": "Bebida vegetal base almendras barista Amande tetra 500 ml",
+      "rubro": "Frescos y Lácteos > Leches",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798411150065"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798411150065",
+          "producto": "Bebida vegetal base almendras barista Amande tetra 500 ml",
+          "rubro": "Frescos y Lácteos > Leches",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798411150065": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://aynicocina.com.ar/producto/camembert-de-caju-madurado-ingredientes-reales-spelta-hormita/",
+      "dominio": "aynicocina.com.ar",
+      "dominio_raiz": "aynicocina.com.ar",
+      "ean_buscado": "7798411150065",
+      "producto_referencia": "Bebida vegetal base almendras barista Amande tetra 500 ml",
+      "rubro": "Frescos y Lácteos > Leches",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798411150065"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798411150065",
+          "producto": "Bebida vegetal base almendras barista Amande tetra 500 ml",
+          "rubro": "Frescos y Lácteos > Leches",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798411150065": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.cordonat.com.ar/productos/termo-bomba-exata-tramontina-acero-inox-sifon-vidrio-18-lts1/",
+      "dominio": "www.cordonat.com.ar",
+      "dominio_raiz": "cordonat.com.ar",
+      "ean_buscado": "7891116123546",
+      "producto_referencia": "Termo Acero Inoxidable Exata 1.8L Blanco",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7891116123546"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7891116123546",
+          "producto": "Termo Acero Inoxidable Exata 1.8L Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7891116123546": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.aloise.com.ar/tienda/electrodomesticos/climatizacion/calefactor-gas/calefactor-coppens-pel25tb-ia-2500-kcal-multigas-tiro-balanceado",
+      "dominio": "www.aloise.com.ar",
+      "dominio_raiz": "aloise.com.ar",
+      "ean_buscado": "7798102241522",
+      "producto_referencia": "Calefactor Coppens Peltre Acero 2500 kcal/h - TB, MG, C/SALIDA IZQ",
+      "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798102241522"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798102241522",
+          "producto": "Calefactor Coppens Peltre Acero 2500 kcal/h - TB, MG, C/SALIDA IZQ",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798102241522": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
