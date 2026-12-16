@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T13:35:37.857229+00:00",
-  "total": 1703,
+  "updated_at": "2026-12-16T13:50:12.863103+00:00",
+  "total": 1704,
   "urls": [
     {
       "url": "https://pricely.ar/product/7790895000270",
@@ -32024,6 +32024,48 @@
       "http_status": 200,
       "clasificacion": "NON_RETAIL",
       "motivo_clasificacion": "El sitio es un comparador de precios que redirige a otros supermercados (Coto, Jumbo, Disco) en lugar de ser una tienda con carrito de compras propio."
+    },
+    {
+      "url": "https://mateg.com.ar/producto/simonaggio-juego-cuchilla-de-cocina-cuchillo/",
+      "dominio": "mateg.com.ar",
+      "dominio_raiz": "mateg.com.ar",
+      "ean_buscado": "7896211812371",
+      "producto_referencia": "Cuchillo Simonaggio",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7896211812371"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7896211812371",
+          "producto": "Cuchillo Simonaggio",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7896211812371": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      },
+      "clasificacion": "NON_RETAIL",
+      "motivo_clasificacion": "El sitio funciona como un catálogo informativo o de exhibición para distribuidores/mayoristas, no permite la compra directa (no hay carrito, ni precios visibles, ni proceso de checkout)."
     }
   ]
 }
