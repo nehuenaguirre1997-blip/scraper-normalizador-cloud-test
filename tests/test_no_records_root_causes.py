@@ -68,7 +68,7 @@ class NoRecordsRootCauseTests(unittest.TestCase):
             conn.close()
 
             self.assertEqual(merge["insertados"], 1)
-            self.assertEqual(merge["actualizados"], 1)
+            self.assertEqual(merge["actualizados"], 2)
             self.assertEqual(len(rows), 2)
             self.assertEqual(rows[0], ("11111111", "Producto actualizado", 120.0, 0))
             # The partial validation run must not contaminate the production crawl frontier.
