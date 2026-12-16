@@ -289,6 +289,9 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Se fuerza el reset de auditado=False para asegurar que el auditor re-procese
+        # si el scraper detecta cambios en campos críticos.
+        sb.table(SUPABASE_TABLA_PRODUCTOS).update({"auditado": False}).in_("ean", [p['ean'] for p in payloads]).execute()
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
