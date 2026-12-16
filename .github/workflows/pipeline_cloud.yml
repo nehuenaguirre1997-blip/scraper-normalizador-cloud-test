@@ -1,5 +1,9 @@
 name: Pipeline Scraping y Normalizacion Cloud
 
+permissions:
+  actions: write
+  contents: read
+
 on:
   workflow_dispatch:
 
@@ -94,5 +98,47 @@ jobs:
             scrapers_generados/telemetria_scrapers/**/*.html
             progreso_scrapers.json
             estado_auditoria_viva.json
+            pipeline_continuation.json
           if-no-files-found: ignore
           retention-days: 30
+
+      - name: Detectar si queda trabajo en la cola
+        id: continuidad
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          ruta = Path("pipeline_continuation.json")
+          dispatch = False
+          pendientes = 0
+
+          if ruta.exists():
+              estado = json.loads(ruta.read_text(encoding="utf-8"))
+              if not isinstance(estado, dict):
+                  raise ValueError("pipeline_continuation.json debe contener un objeto JSON.")
+              pendientes = max(0, int(estado.get("pendientes", 0)))
+              dispatch = estado.get("continuar") is True and pendientes > 0
+              print(
+                  "[AUTO-CONTINUACIÓN] "
+                  + ("Quedan tareas; se solicitará otro workflow." if dispatch else "No quedan tareas pendientes.")
+                  + f" pendientes={pendientes}"
+              )
+          else:
+              print("[AUTO-CONTINUACIÓN] No existe manifiesto de continuidad; no se dispara otro workflow.")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as salida:
+              salida.write(f"dispatch_next={'true' if dispatch else 'false'}\\n")
+          PY
+
+      - name: Disparar el siguiente workflow cloud
+        if: success() && steps.continuidad.outputs.dispatch_next == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST \
+            "repos/${GITHUB_REPOSITORY}/actions/workflows/pipeline_cloud.yml/dispatches" \
+            -f ref=main
+          echo "[AUTO-CONTINUACIÓN] Workflow siguiente enviado a la cola de GitHub Actions."
