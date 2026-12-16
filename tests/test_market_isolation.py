@@ -417,10 +417,16 @@ class ProductQualitySyncGuardTests(unittest.TestCase):
                             "2026-12-15T00:01:00Z",
                         ),
                         (
+                            "5901234123457", "Sal fina 500 g",
+                            "Celusal", "Almacén", "Sales",
+                            -25, "https://tienda.example.com.ar/producto/sal",
+                            "2026-12-15T00:02:00Z",
+                        ),
+                        (
                             "4006381333931", "Set de arte Kurecolor",
                             "KURECOLOR", "ARTISTICA", "LAPICES Y MARCADORES ARTISTICOS",
                             240240, "https://tienda.example.com.ar/producto/set-arte",
-                            "2026-12-15T00:02:00Z",
+                            "2026-12-15T00:03:00Z",
                         ),
                     ],
                 )
@@ -458,8 +464,8 @@ class ProductQualitySyncGuardTests(unittest.TestCase):
                 conn.close()
 
                 rechazados = [row for row in sidecar if row[1] == "RECHAZADO_CALIDAD"]
-                self.assertEqual(len(rechazados), 2)
-                self.assertEqual(marcas_procesadas, 3)
+                self.assertEqual(len(rechazados), 3)
+                self.assertEqual(marcas_procesadas, 4)
                 for _ean, _estado, payload_json in rechazados:
                     payload = json.loads(payload_json)
                     self.assertTrue(payload.get("errores_validacion"))
