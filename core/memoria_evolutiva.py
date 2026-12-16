@@ -158,8 +158,21 @@ def _fusionar_memorias(local_mem: Dict[str, Any], remoto_mem: Dict[str, Any]) ->
 
 
 def clasificar_error_scraping(mensaje: str) -> str:
+    """Clasifica por evidencia de fallo; mencionar SQLite en un diagnóstico no implica bloqueo."""
     txt = str(mensaje or "").lower()
+    if re.search(r"\bsolo\s+\d+\s*/\s*\d+\s+v[aá]lidos", txt):
+        return "INSUFFICIENT_PRODUCTS"
+
     reglas = (
+        ("SQLITE_LOCK", (
+            "database is locked", "database table is locked", "sqlite_busy",
+            "sqlite_locked", "operationalerror: database is locked",
+        )),
+        ("SQLITE", (
+            "no se creó el sqlite", "no se creo el sqlite",
+            "unable to open database file", "database disk image is malformed",
+            "disk i/o error", "sqlite error:", "sqliteexception",
+        )),
         ("ZERO_SAVED", ("cero_guardadas", "0 guardadas", "visitadas y 0")),
         ("STAGNATION", ("estancado", "congelado", "sin avance", "sin actividad")),
         ("PRIORITY_QUEUE", ("appendleft", "cola entre fichas", "prioridad de fichas")),
@@ -168,7 +181,6 @@ def clasificar_error_scraping(mensaje: str) -> str:
         ("MISSING_BRAND", ("marca", "brand")),
         ("BAD_CATEGORY", ("categoría", "categoria", "cat1", "cat2", "shop", "general")),
         ("SYNTAX", ("syntaxerror", "sintaxis", "walrus", ":=")),
-        ("SQLITE", ("sqlite", "database is locked", "no se creó el sqlite")),
         ("TIMEOUT", ("timeout", "timed out", "tiempo de espera")),
     )
     for clave, señales in reglas:
@@ -306,9 +318,37 @@ def sincronizar_aprendizaje_desde_cloud(forzar: bool = False) -> None:
 
 def cargar_progreso() -> Dict[str, Any]:
     sincronizar_aprendizaje_desde_cloud(forzar=False)
-    default_prog = {"completados": [], "saltados": [], "descartados_triaje": [], "cola_ejecucion": []}
+    default_prog = {
+        "scrapers_validados": [],
+        "completados": [],
+        "saltados": [],
+        "descartados_triaje": [],
+        "cola_ejecucion": [],
+    }
+    migrado = False
     with LOCK_ESTADO:
-        return _leer_o_hidratar_json(PROGRESO_FILE, "progreso_scrapers", default_prog)
+        progreso = _leer_o_hidratar_json(PROGRESO_FILE, "progreso_scrapers", default_prog)
+        if not isinstance(progreso, dict):
+            progreso = dict(default_prog)
+        validados = progreso.setdefault("scrapers_validados", [])
+        legacy = progreso.get("completados", [])
+        if isinstance(legacy, list) and legacy:
+            vistos = {str(d).strip().lower() for d in validados}
+            for dominio in legacy:
+                limpio = str(dominio or "").strip()
+                if limpio and limpio.lower() not in vistos:
+                    validados.append(limpio)
+                    vistos.add(limpio.lower())
+            # El campo antiguo contaba scrapers generados/validados, no crawls terminados.
+            progreso["completados"] = []
+            _escribir_json_atomico(PROGRESO_FILE, progreso)
+            migrado = True
+        progreso.setdefault("saltados", [])
+        progreso.setdefault("descartados_triaje", [])
+        progreso.setdefault("cola_ejecucion", [])
+    if migrado:
+        guardar_estado_cloud("progreso_scrapers", progreso)
+    return progreso
 
 
 def guardar_progreso(progreso: Dict[str, Any], sync_nube: bool = True) -> None:

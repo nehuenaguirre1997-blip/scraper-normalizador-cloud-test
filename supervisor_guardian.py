@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import queue
@@ -30,8 +31,10 @@ from core.gemini_pool import (
     obtener_estado_integracion_gemini,
     obtener_estadisticas_tokens,
 )
+from core.metricas_corrida import reservar_reparacion_guardian
 from core.memoria_evolutiva import (
     cargar_progreso,
+    clasificar_error_scraping,
     guardar_progreso,
     registrar_aprendizaje_evolutivo,
     respaldar_todos_los_estados_cloud,
@@ -241,6 +244,7 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
         registrar_log("[CIERRE LIMPIO][1/5] Reencolando procesos activos...")
         reencolados = _reencolar_activos_antes_de_cerrar()
 
+        activos_antes_cierre = len(obtener_scrapers_activos())
         registrar_log("[CIERRE LIMPIO][2/5] Deteniendo scrapers; no se permiten nuevos lanzamientos...")
         detenidos = _detener_scrapers_con_timeout(timeout_seg=10.0)
 
@@ -259,7 +263,9 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
         keys_n = diagnostico_keys["claves_unicas"]
         prog_actual = cargar_progreso()
         en_cola = len(prog_actual.get("cola_ejecucion", []))
-        completados_tot = len(prog_actual.get("completados", []))
+        validados_tot = len(prog_actual.get("scrapers_validados", []))
+        saltados_tot = len(prog_actual.get("saltados", []))
+        descartados_tot = len(prog_actual.get("descartados_triaje", []))
 
         nuevos_tot = st_sb.get("filas_subidas", 0)
         repetidos_tot = st_sb.get("filas_repetidas", 0)
@@ -305,7 +311,7 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             f"⏸️ <b>Corte Limpio Cloud</b> ({motivo})\n"
             f"⏱️ <b>Tiempo:</b> {resumen_tiempo()}\n"
             f"🛑 <b>Scrapers pausados y reencolados:</b> {detenidos} ({reencolados} listos para próxima corrida)\n"
-            f"📋 <b>Avance tiendas:</b> {completados_tot} completadas | {en_cola} en cola\n"
+            f"📋 <b>Estado tiendas:</b> {validados_tot} scrapers validados (histórico) | {activos_antes_cierre} activos al cierre | {en_cola} en cola | {saltados_tot} saltados | {descartados_tot} descartados\n"
             f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
             f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (corrida: {nuevos_tot} nuevos reales / {repetidos_tot} repetidos | {st_sb['lotes_enviados']} lotes)\n"
             f"🔌 <b>Integraciones:</b> {estado_integraciones_txt}\n"
@@ -564,6 +570,27 @@ def bucle_supervisor_worker() -> None:
                 "traceback": stderr_txt[-1600:],
             }
             resumen_err = f"Excepción Python (exit {rc})"
+
+        detalle_para_clasificar = str(
+            ctx_err.get("detalle_error") or ctx_err.get("traceback") or resumen_err
+        )
+        clave_error = clasificar_error_scraping(detalle_para_clasificar)
+        codigo_actual = str(ctx_err.get("codigo_scraper") or "")
+        huella_reparacion = hashlib.sha256(
+            (clave_error + "\\n" + codigo_actual).encode("utf-8", errors="ignore")
+        ).hexdigest()
+        if not reservar_reparacion_guardian(
+            dominio or "__GENERAL__", huella_reparacion, max_por_tienda=2
+        ):
+            if dominio:
+                _marcar_tienda_saltada(dominio)
+            if os.path.exists(INCIDENTE_FILE):
+                os.remove(INCIDENTE_FILE)
+            registrar_log(
+                f"[GUARDIÁN] Reparación bloqueada para {dominio or 'incidente general'}: "
+                "misma huella ya reparada o límite de 2 reparaciones por tienda alcanzado."
+            )
+            continue
 
         try:
             plan, modelo = consultar_gemini_reparacion(ctx_err, log_fn=registrar_log)

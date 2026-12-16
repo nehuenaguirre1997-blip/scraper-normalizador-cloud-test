@@ -1,5 +1,6 @@
 from __future__ import annotations
 from core.procesos import quitar_www
+import hashlib
 import json
 import os
 import sqlite3
@@ -22,6 +23,7 @@ from config import (
 from core.procesos import cierre_en_curso, gestionar_cola_slots, quitar_www, slug_dominio
 from core.supabase_sync import sincronizar_todas_las_dbs
 from core.memoria_evolutiva import registrar_error_recurrente
+from core.metricas_corrida import reservar_reparacion_guardian
 from generador.radiografia import registrar_fallo_sensor
 from core.telegram_notifier import tg_enviar_mensaje
 from core.tiempo_cloud import debe_iniciar_cierre_limpio
@@ -193,6 +195,13 @@ def _rescatar_scraper(
         "muestras": obtener_muestras_dominio(dominio),
         "codigo_scraper": codigo_actual,
     }
+    huella = hashlib.sha256(
+        (error_key + "\\n" + codigo_actual).encode("utf-8", errors="ignore")
+    ).hexdigest()
+    if not reservar_reparacion_guardian(dominio, huella, max_por_tienda=2):
+        log_fn(f"[AUDITOR] Rescate omitido para {dominio}: límite de reparaciones de la corrida alcanzado.")
+        return
+
     try:
         plan, modelo = consultar_gemini_reparacion(contexto, log_fn=log_fn)
         if cierre_en_curso():
@@ -262,7 +271,15 @@ def ejecutar_bucle_auditor(
                         "log_en_vivo": log_vivo,
                         "modulos_core": _snapshot_modulos_core(),
                     }
+                    huella_meta = hashlib.sha256(
+                        log_vivo.encode("utf-8", errors="ignore")
+                    ).hexdigest()
                     try:
+                        if not reservar_reparacion_guardian(
+                            "__SISTEMA__", huella_meta, max_por_tienda=1
+                        ):
+                            log_fn("[AUDITOR META] Auto-evolución global omitida: ya se alcanzó el límite de una propuesta por corrida.")
+                            continue
                         plan, modelo = consultar_gemini_reparacion(ctx_meta, log_fn=log_fn)
                         if plan.requiere_aplicar_codigo and plan.soluciones:
                             # Forzar recarga limpia del worker sin tocar los scrapers activos en background

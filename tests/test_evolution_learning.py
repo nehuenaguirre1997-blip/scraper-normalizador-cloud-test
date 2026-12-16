@@ -54,6 +54,15 @@ class EvolutionLearningTests(unittest.TestCase):
         )
         self.assertEqual(clasificar_error_scraping("Categoría basura en url_muestra_1"), "BAD_CATEGORY")
         self.assertEqual(clasificar_error_scraping("Falta soporte de paginación"), "PAGINATION")
+        self.assertEqual(
+            clasificar_error_scraping("Solo 1/10 válidos. SQLite: 1 filas (1 válidas)."),
+            "INSUFFICIENT_PRODUCTS",
+        )
+        self.assertEqual(clasificar_error_scraping("SQLite: 1 filas (1 válidas)"), "OTHER")
+        self.assertEqual(
+            clasificar_error_scraping("sqlite3.OperationalError: database is locked"),
+            "SQLITE_LOCK",
+        )
 
     def test_vtex_is_archived_but_not_returned_to_scraping(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -107,17 +116,43 @@ def recorrer():
     cola = []
     cola.append('/categoria?page=2')
 """
+        split_queues = """
+from collections import deque
+def extraer_producto(url, html):
+    return None
+def recorrer():
+    fichas = deque()
+    enlaces = deque()
+    fichas.appendleft('/producto/1')
+    enlaces.append('/categoria?page=2')
+"""
+        attribute_only = """
+from collections import deque
+def extraer_producto(url, html):
+    return None
+def recorrer():
+    cola = deque()
+    alta_prioridad = cola.appendleft
+    paginacion = cola.append
+"""
         with tempfile.TemporaryDirectory() as tmp:
             good_path = os.path.join(tmp, "good.py")
             bad_path = os.path.join(tmp, "bad.py")
+            split_path = os.path.join(tmp, "split.py")
+            attribute_path = os.path.join(tmp, "attribute_only.py")
             with open(good_path, "w", encoding="utf-8") as f:
                 f.write(good)
             with open(bad_path, "w", encoding="utf-8") as f:
                 f.write(bad)
+            with open(split_path, "w", encoding="utf-8") as f:
+                f.write(split_queues)
+            with open(attribute_path, "w", encoding="utf-8") as f:
+                f.write(attribute_only)
             self.assertTrue(verificar_soporte_paginacion(good_path)[0])
-            ok, message = verificar_soporte_paginacion(bad_path)
-            self.assertFalse(ok)
-            self.assertIn("NO_PRIORITY_QUEUE", message)
+            for path in (bad_path, split_path, attribute_path):
+                ok, message = verificar_soporte_paginacion(path)
+                self.assertFalse(ok)
+                self.assertIn("NO_PRIORITY_QUEUE", message)
 
     def test_gs1_validation(self):
         self.assertEqual(validar_ean_gs1("4006381333931"), "4006381333931")

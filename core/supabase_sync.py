@@ -18,6 +18,8 @@ from core.validacion_producto import (
     validar_producto_catalogo,
 )
 
+from core.metricas_corrida import incrementar_metricas_corrida, obtener_metricas_corrida
+
 from config import (
     OUT_DIR,
     SUPABASE_BATCH_SIZE,
@@ -125,7 +127,12 @@ def obtener_cliente_supabase() -> Optional[Client]:
 
 
 def obtener_estadisticas_supabase() -> Dict[str, int]:
-    return dict(_STATS_SB)
+    persistidas = obtener_metricas_corrida().get("supabase", {})
+    return {
+        "filas_subidas": int(persistidas.get("filas_subidas", 0)),
+        "filas_repetidas": int(persistidas.get("filas_repetidas", 0)),
+        "lotes_enviados": int(persistidas.get("lotes_enviados", 0)),
+    }
 
 
 def _validar_ean_gs1(codigo: Any) -> Optional[str]:
@@ -365,16 +372,16 @@ def _rotar_tienda_repetida(slug_tienda: str, umbral_usado: int) -> None:
 
         detener_scraper_dominio(dom_clean)
         prog = cargar_progreso()
-        completados = prog.setdefault("completados", [])
-        if dom_clean not in {_quitar_www(d) for d in completados}:
-            completados.append(dom_clean)
+        validados = prog.setdefault("scrapers_validados", [])
+        if dom_clean not in {_quitar_www(d) for d in validados}:
+            validados.append(dom_clean)
         prog["cola_ejecucion"] = [
             d for d in prog.get("cola_ejecucion", []) if _quitar_www(d) != dom_clean
         ]
         guardar_progreso(prog, sync_nube=True)
         print(
             f"[COLA ROTACIÓN] {dom_clean} superó {umbral_usado} EANs propios sin cambios. "
-            f"Marcado como completado y liberando slot...",
+            f"Marcado como scraper validado/rotado y liberando slot...",
             flush=True,
         )
         if not cierre_en_curso():
@@ -683,6 +690,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                         returning="minimal",
                     ).execute()
                     _STATS_SB["lotes_enviados"] += 1
+                    incrementar_metricas_corrida("supabase", {"lotes_enviados": 1})
 
                 if lote_actualizaciones:
                     sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
@@ -691,10 +699,12 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                         returning="minimal",
                     ).execute()
                     _STATS_SB["lotes_enviados"] += 1
+                    incrementar_metricas_corrida("supabase", {"lotes_enviados": 1})
 
                 if nuevos_en_lote > 0:
                     total_nuevos_reales += nuevos_en_lote
                     _STATS_SB["filas_subidas"] += nuevos_en_lote
+                    incrementar_metricas_corrida("supabase", {"filas_subidas": nuevos_en_lote})
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                     _MARGEN_TIENDA_CACHE.pop(tienda_norm, None)
                     umbral_tienda = (
@@ -704,6 +714,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                 elif repetidos_propios_en_lote > 0:
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] += repetidos_propios_en_lote
                     _STATS_SB["filas_repetidas"] += repetidos_propios_en_lote
+                    incrementar_metricas_corrida("supabase", {"filas_repetidas": repetidos_propios_en_lote})
 
             if rowids_procesados:
                 marcadores = ",".join("?" for _ in rowids_procesados)
