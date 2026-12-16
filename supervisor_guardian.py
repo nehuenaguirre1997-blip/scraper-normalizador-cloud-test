@@ -376,6 +376,17 @@ def bucle_supervisor_worker() -> None:
         + f" | claves únicas: {diagnostico_keys['claves_unicas']}"
         + f" | valores duplicados: {diagnostico_keys['valores_duplicados']}"
     )
+    fuente_supabase = (
+        "SUPABASE_SERVICE_ROLE_KEY"
+        if os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "").strip()
+        else "SUPABASE_KEY"
+        if os.environ.get("SUPABASE_KEY", "").strip()
+        else "NINGUNA"
+    )
+    registrar_log(
+        f"[SUPABASE CONFIG] URL={'presente' if os.environ.get('SUPABASE_URL', '').strip() else 'ausente'}"
+        f" | credencial seleccionada: {fuente_supabase}"
+    )
     registrar_log(f"Concurrencia máx: {MAX_PROCESOS_SIMULTANEOS} | Modo Cloud: {EN_CLOUD}")
     registrar_log("=" * 78)
 
