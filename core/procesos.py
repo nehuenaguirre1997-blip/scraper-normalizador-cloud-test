@@ -8,11 +8,13 @@ import subprocess
 import sys
 import threading
 import time
+import uuid
 from typing import Dict
 
 from config import MAX_PROCESOS_SIMULTANEOS, OUT_DIR, PROGRESO_FILE, REPORTE_FILE
 from core.memoria_evolutiva import cargar_progreso, guardar_progreso
 from core.mercados import cargar_mapa_mercados, clasificar_dominio
+from core.scraper_telemetria import directorio_intento, obtener_run_id
 
 _LOCK_PROC = threading.Lock()
 _PROCESOS_HIJOS: Dict[str, subprocess.Popen] = {}
@@ -212,6 +214,16 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
 
     env_sub = os.environ.copy()
     env_sub["PYTHONIOENCODING"] = "utf-8"
+    run_id = obtener_run_id()
+    attempt_id = uuid.uuid4().hex[:12]
+    telemetria_dir = directorio_intento(dom_clean, attempt_id, base_dir=out_abs, run_id=run_id)
+    telemetria_dir.mkdir(parents=True, exist_ok=True)
+    env_sub["SCRAPER_DOMAIN"] = dom_clean
+    env_sub["SCRAPER_ATTEMPT_ID"] = attempt_id
+    env_sub["SCRAPER_RUN_ID"] = run_id
+    env_sub["SCRAPER_OUT_DIR"] = out_abs
+    env_sub["SCRAPER_DB_PATH"] = final_db
+    env_sub["SCRAPER_TELEMETRY_DIR"] = str(telemetria_dir)
 
     with _LOCK_PROC:
         if cierre_en_curso():
@@ -224,8 +236,14 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
 
         f_log = open(log_file, "a", encoding="utf-8")
         try:
+            runner_py = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scraper_runner.py")
+            comando = (
+                [sys.executable, "-u", runner_py, ruta_py, "--db", final_db]
+                if os.path.isfile(runner_py)
+                else [sys.executable, "-u", ruta_py, "--db", final_db]
+            )
             proc = subprocess.Popen(
-                [sys.executable, "-u", ruta_py, "--db", final_db],
+                comando,
                 cwd=out_abs,
                 stdin=subprocess.DEVNULL,
                 stdout=f_log,
@@ -239,6 +257,11 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
 
         _PROCESOS_HIJOS[dom_clean] = proc
         registrados[dom_clean] = int(proc.pid)
+        print(
+            f"[SCRAPER LAUNCH] {dom_clean} | pid={proc.pid} | intento={attempt_id} | "
+            f"telemetria={telemetria_dir}",
+            flush=True,
+        )
         _guardar_pids_disco(registrados)
         time.sleep(0.3)
         return True
