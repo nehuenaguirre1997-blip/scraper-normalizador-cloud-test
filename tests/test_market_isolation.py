@@ -62,7 +62,6 @@ class ExistingProductSupabase(FakeSupabase):
         return ExistingProductQuery(self, table_name)
 
 
-
 class PermissionDeniedQuery(FakeQuery):
     def execute(self):
         self.client.attempts += 1
@@ -265,11 +264,9 @@ class QueueMarketGuardTests(unittest.TestCase):
             self.assertEqual(resultado["sin_archivo"], 1)
             guardar.assert_called_once()
 
-
     def test_non_argentinian_scraper_cannot_be_launched(self):
         with patch("core.procesos.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
             self.assertFalse(procesos.lanzar_scraper_dominio("scraper.example.cl"))
-
 
     def test_queue_manager_stops_foreign_active_scraper_and_moves_it_to_foreign_queue(self):
         progreso = {
@@ -306,7 +303,6 @@ class SupabaseMarketIsolationTests(unittest.TestCase):
                     precio REAL, url TEXT, scraped_at TEXT
                 )
             """)
-            # Mismo EAN internacional y argentino: el catálogo principal debe tomar AR.
             conn.executemany(
                 "INSERT INTO productos VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
                 [
@@ -330,10 +326,6 @@ class SupabaseMarketIsolationTests(unittest.TestCase):
             with (
                 patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake),
                 patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
-                patch(
-                    "core.supabase_sync.auditar_lote_semantico_gemini",
-                    return_value=(True, {0: {"estado": "APROBADO", "motivo": ""}}, "GEMINI_QA_LOTE"),
-                ),
             ):
                 supabase_sync.sincronizar_db_sqlite_a_supabase(
                     db_path,
@@ -516,10 +508,6 @@ class ProductQualitySyncGuardTests(unittest.TestCase):
                 with (
                     patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake),
                     patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
-                    patch(
-                        "core.supabase_sync.auditar_lote_semantico_gemini",
-                        return_value=(True, {0: {"estado": "APROBADO", "motivo": ""}}, "GEMINI_QA_LOTE"),
-                    ),
                 ):
                     supabase_sync.sincronizar_db_sqlite_a_supabase(
                         db_path,
@@ -531,8 +519,13 @@ class ProductQualitySyncGuardTests(unittest.TestCase):
                 self.assertEqual(len(batches), 1)
                 self.assertEqual(
                     [row["ean"] for row in batches[0]],
-                    ["4006381333931"],
+                    ["7798033100608", "7790895000997", "4006381333931"],
                 )
+                por_ean = {row["ean"]: row for row in batches[0]}
+                self.assertEqual(por_ean["7798033100608"]["marca"], "")
+                self.assertEqual(por_ean["7798033100608"]["cat1"], "")
+                self.assertEqual(por_ean["7790895000997"]["marca"], "")
+                self.assertFalse(por_ean["7798033100608"]["auditado"])
 
                 conn = sqlite3.connect(db_path)
                 sidecar = conn.execute(
@@ -544,18 +537,13 @@ class ProductQualitySyncGuardTests(unittest.TestCase):
                 conn.close()
 
                 rechazados = [row for row in sidecar if row[1] == "RECHAZADO_CALIDAD"]
-                self.assertEqual(len(rechazados), 3)
-                producto_precio_rechazado = next(
-                    row for row in rechazados if row[0] == "5901234123457"
-                )
+                self.assertEqual(len(rechazados), 1)
+                self.assertEqual(rechazados[0][0], "5901234123457")
                 self.assertIn(
                     "PRECIO_NEGATIVO",
-                    json.loads(producto_precio_rechazado[2])["errores_validacion"],
+                    json.loads(rechazados[0][2])["errores_validacion"],
                 )
                 self.assertEqual(marcas_procesadas, 4)
-                for _ean, _estado, payload_json in rechazados:
-                    payload = json.loads(payload_json)
-                    self.assertTrue(payload.get("errores_validacion"))
         finally:
             supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = previous
 
@@ -596,29 +584,18 @@ class GeminiBatchSyncGateTests(unittest.TestCase):
                 patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
                 patch(
                     "core.supabase_sync.auditar_lote_semantico_gemini",
-                    return_value=(
-                        True,
-                        {0: {"estado": "RECHAZADO", "motivo": "La marca no pertenece al producto."}},
-                        "GEMINI_QA_LOTE: RECHAZADO=1",
-                    ),
-                ),
+                    side_effect=AssertionError("La auditoría semántica se delega al auditor externo"),
+                ) as auditor,
             ):
                 supabase_sync.sincronizar_db_sqlite_a_supabase(
                     db_path, tienda_origen="tienda.example.com.ar", permitir_rotacion=False
                 )
 
-            self.assertEqual(fake.upserts.get("productos", []), [])
-            conn = sqlite3.connect(db_path)
-            estado, payload_json = conn.execute(
-                "SELECT estado, payload_json FROM observaciones_mercado_pendientes"
-            ).fetchone()
-            marcado = conn.execute(
-                "SELECT sincronizado_supabase FROM productos"
-            ).fetchone()[0]
-            conn.close()
-            self.assertEqual(estado, "RECHAZADO_CALIDAD_GEMINI")
-            self.assertIn("GEMINI_RECHAZADO", payload_json)
-            self.assertEqual(marcado, 1)
+            auditor.assert_not_called()
+            batches = fake.upserts.get("productos", [])
+            self.assertEqual(len(batches), 1)
+            self.assertEqual(batches[0][0]["ean"], "4006381333931")
+            self.assertFalse(batches[0][0]["auditado"])
 
     def test_gemini_unavailable_fails_closed_and_marks_revision(self):
         fake = FakeSupabase()
@@ -629,21 +606,17 @@ class GeminiBatchSyncGateTests(unittest.TestCase):
                 patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
                 patch(
                     "core.supabase_sync.auditar_lote_semantico_gemini",
-                    return_value=(False, {}, "GEMINI_QA_NO_DISPONIBLE: timeout"),
-                ),
+                    side_effect=AssertionError("No debe depender de Gemini durante la ingesta"),
+                ) as auditor,
             ):
                 supabase_sync.sincronizar_db_sqlite_a_supabase(
                     db_path, tienda_origen="tienda.example.com.ar", permitir_rotacion=False
                 )
 
-            self.assertEqual(fake.upserts.get("productos", []), [])
-            conn = sqlite3.connect(db_path)
-            estado, payload_json = conn.execute(
-                "SELECT estado, payload_json FROM observaciones_mercado_pendientes"
-            ).fetchone()
-            conn.close()
-            self.assertEqual(estado, "REVISION_GEMINI")
-            self.assertIn("GEMINI_QA_NO_DISPONIBLE", payload_json)
+            auditor.assert_not_called()
+            batches = fake.upserts.get("productos", [])
+            self.assertEqual(len(batches), 1)
+            self.assertFalse(batches[0][0]["auditado"])
 
 
 class QuarantineExportTests(unittest.TestCase):
@@ -704,7 +677,6 @@ class QuarantineExportTests(unittest.TestCase):
             )
 
 
-
 class GeminiAuditEfficiencyTests(unittest.TestCase):
     def test_unchanged_existing_product_does_not_consume_gemini_quota(self):
         fake = ExistingProductSupabase()
@@ -759,8 +731,6 @@ class GeminiAuditEfficiencyTests(unittest.TestCase):
             ).fetchone()[0]
             conn.close()
             self.assertEqual(sincronizado, 1)
-
-
 
 
 if __name__ == "__main__":
