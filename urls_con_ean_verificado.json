@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T09:50:56.897145+00:00",
-  "total_eans_buscados": 160,
-  "total_urls_candidatas_visitadas": 22570,
-  "total_urls_con_ean_verificado": 3509,
-  "total_tiendas_distintas": 720,
+  "updated_at": "2026-12-16T10:05:13.886733+00:00",
+  "total_eans_buscados": 200,
+  "total_urls_candidatas_visitadas": 22713,
+  "total_urls_con_ean_verificado": 3516,
+  "total_tiendas_distintas": 721,
   "total_urls_en_revision": 215,
   "total_urls_descartadas": 1703,
   "tiendas_agrupadas": [
@@ -17263,12 +17263,13 @@
     {
       "dominio": "farmar.com.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 26,
+      "cantidad_urls_verificadas": 27,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
         "Script / Variable JS",
-        "Texto visible HTML"
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
       ],
       "urls_muestra": [
         {
@@ -17577,6 +17578,27 @@
             "Meta tag",
             "Texto visible HTML"
           ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmar.com.ar/producto/817562-pato-purif-bloque-adh-lavanda-8-2gr",
+          "ean": "7790520026217",
+          "eans_asociados": [
+            "7790520026217"
+          ],
+          "producto": "Adhesivo Lavanda x1 8.2 gr Pato Adhesivo Lavanda X1 Un 8.2 Gr Pato",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790520026217": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
@@ -23829,6 +23851,201 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "atomoconviene.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 14,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/67557-fideos-guiseros-lucchetti-penne-rigate-500-grs--7790070336361.html",
+          "ean": "7790070336361",
+          "producto": "Fideos penne rigate N45 Lucchetti 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/quesos-untables/44529-queso-untable-tonadita-jamon-180-grs--7798060852990.html",
+          "ean": "7798060852990",
+          "producto": "Queso Untable Tonadita Jamón 180 G",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/leches-larga-vida/10529-leche-u-a-t--las-tres-ninas-con-proteinas-1-lts---7798338291803.html",
+          "ean": "7798338291803",
+          "producto": "Leche Descremada Las Tres Niñas Con Proteína 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/arroz/3865-arroz-integral-ala---1000-grs--7791120098888.html",
+          "ean": "7791120098888",
+          "producto": "Arroz Integral 1 Kg Molinos Ala Arroz Molinos Ala Integral X1kg",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/mayonesa/86411-mayonesa-hellmann-s-clasica-237-grs--7794000006065.html",
+          "ean": "7794000006065",
+          "producto": "Mayonesa Hellmann's Clásica Sin Tacc Doypack 237 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/especias/42824-especias-alicante-albahaca-st-20-grs--7790150413005.html",
+          "ean": "7790150413005",
+          "producto": "Albahaca Alicante en sobre 20 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/24002-fideos-guiseros-san-agustin-rigatti-500-grs--7792180005052.html",
+          "ean": "7792180005052",
+          "producto": "Fideos San Agustin Rigatti x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/especias/21930-pimienta-reina-mora-molida-negra-25-grs--7794268004896.html",
+          "ean": "7794268004896",
+          "producto": "Pimienta Negra Reina Mora X 25 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/limpieza-de-bano/6018-limpiad-bano-lysoform-gatillo-500-ml---7790520999252.html",
+          "ean": "7790520999252",
+          "producto": "Limpiador Desinfectante Baño Gatillo 500 Ml Lysoform",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/jabon-en-pan/95991-jabon-en-pan-argentino-blanco-150-grs--7794218106854.html",
+          "ean": "7794218106854",
+          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/cereales/3350-cereal-yari-almoh-rell-choc-180-grs--7794571000653.html",
+          "ean": "7794571000653",
+          "producto": "Almohaditas Yari Rellenas Chocolat 180gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/bizcochuelos-brownies-y-tortas/41312-bizcochue-p-pre-favorita-vainilla-forti-450-grs--7790070417282.html",
+          "ean": "7790070417282",
+          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/mostaza/24477-mostaza-natura-dp-250-cc---7791866004211.html",
+          "ean": "7791866004211",
+          "producto": "Mostaza Natura 250 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/caramelos-gomitas-y-chupetines/86202-caramelos-flynn-paff-uva-128-grs--7790380029007.html",
+          "ean": "7790380029007",
+          "eans_asociados": [
+            "7790380029007"
+          ],
+          "producto": "Caramelos masticables Flynn Paff uva 128 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790380029007": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790070336361",
+          "nombre": "FIDEOS GUISEROS LUCCHETTI PENNE RIGATE 500 GRS",
+          "marca": "LUCCHETTI",
+          "precio": "1746",
+          "cat1": "ALMACÉN",
+          "cat2": "PASTAS",
+          "imagen": "https://atomoconviene.com/atomo-ecommerce/66186-large_default/fideos-guiseros-lucchetti-penne-rigate-500-grs-.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://atomoconviene.com/atomo-ecommerce/152-productos-de-afeitar",
+          "https://atomoconviene.com/atomo-ecommerce/208-productos-para-lavavajillas"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "jugueteriaeltrebol.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 13,
@@ -24152,179 +24369,6 @@
         "urls_categorias_muestra": [
           "productos_listado/bebes-y-niaos_accesorios/1-31",
           "productos_listado/cuidado-capilar_coloracion-y-oxidantes/2-16"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "atomoconviene.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 13,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/67557-fideos-guiseros-lucchetti-penne-rigate-500-grs--7790070336361.html",
-          "ean": "7790070336361",
-          "producto": "Fideos penne rigate N45 Lucchetti 500 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/quesos-untables/44529-queso-untable-tonadita-jamon-180-grs--7798060852990.html",
-          "ean": "7798060852990",
-          "producto": "Queso Untable Tonadita Jamón 180 G",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/leches-larga-vida/10529-leche-u-a-t--las-tres-ninas-con-proteinas-1-lts---7798338291803.html",
-          "ean": "7798338291803",
-          "producto": "Leche Descremada Las Tres Niñas Con Proteína 1l",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/arroz/3865-arroz-integral-ala---1000-grs--7791120098888.html",
-          "ean": "7791120098888",
-          "producto": "Arroz Integral 1 Kg Molinos Ala Arroz Molinos Ala Integral X1kg",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/mayonesa/86411-mayonesa-hellmann-s-clasica-237-grs--7794000006065.html",
-          "ean": "7794000006065",
-          "producto": "Mayonesa Hellmann's Clásica Sin Tacc Doypack 237 Gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/especias/42824-especias-alicante-albahaca-st-20-grs--7790150413005.html",
-          "ean": "7790150413005",
-          "producto": "Albahaca Alicante en sobre 20 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/24002-fideos-guiseros-san-agustin-rigatti-500-grs--7792180005052.html",
-          "ean": "7792180005052",
-          "producto": "Fideos San Agustin Rigatti x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/especias/21930-pimienta-reina-mora-molida-negra-25-grs--7794268004896.html",
-          "ean": "7794268004896",
-          "producto": "Pimienta Negra Reina Mora X 25 Gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/limpieza-de-bano/6018-limpiad-bano-lysoform-gatillo-500-ml---7790520999252.html",
-          "ean": "7790520999252",
-          "producto": "Limpiador Desinfectante Baño Gatillo 500 Ml Lysoform",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/jabon-en-pan/95991-jabon-en-pan-argentino-blanco-150-grs--7794218106854.html",
-          "ean": "7794218106854",
-          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/cereales/3350-cereal-yari-almoh-rell-choc-180-grs--7794571000653.html",
-          "ean": "7794571000653",
-          "producto": "Almohaditas Yari Rellenas Chocolat 180gr",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/bizcochuelos-brownies-y-tortas/41312-bizcochue-p-pre-favorita-vainilla-forti-450-grs--7790070417282.html",
-          "ean": "7790070417282",
-          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/mostaza/24477-mostaza-natura-dp-250-cc---7791866004211.html",
-          "ean": "7791866004211",
-          "producto": "Mostaza Natura 250 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790070336361",
-          "nombre": "FIDEOS GUISEROS LUCCHETTI PENNE RIGATE 500 GRS",
-          "marca": "LUCCHETTI",
-          "precio": "1746",
-          "cat1": "ALMACÉN",
-          "cat2": "PASTAS",
-          "imagen": "https://atomoconviene.com/atomo-ecommerce/66186-large_default/fideos-guiseros-lucchetti-penne-rigate-500-grs-.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://atomoconviene.com/atomo-ecommerce/152-productos-de-afeitar",
-          "https://atomoconviene.com/atomo-ecommerce/208-productos-para-lavavajillas"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -25659,6 +25703,179 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "silbermarket.com.ar",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 12,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://silbermarket.com.ar/producto/7790520996022",
+          "ean": "7790520996022",
+          "producto": "Aromatizante Ambiental Glade Paraiso Azul 270ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790070760784",
+          "ean": "7790070760784",
+          "producto": "Vino Tinto Red Blend 750 Ml Emilia",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7793253000929",
+          "ean": "7793253000929",
+          "producto": "Limpiador Líquido Pinoluz Aceite De Pino 4 L",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7794626013300",
+          "ean": "7794626013300",
+          "producto": "Pañales Natural Care Xxg X 30 Un Huggies",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7798338290486",
+          "ean": "7798338290486",
+          "producto": "Leche Larga Vida Angelita Entera 2% x 1lt",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7793147573102",
+          "ean": "7793147573102",
+          "producto": "Cerveza Heineken Lata x 473Cc",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7798353194752",
+          "ean": "7798353194752",
+          "producto": "Vino tinto Blend de tintas Pispi 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790070417282",
+          "ean": "7790070417282",
+          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7891000345344",
+          "ean": "7891000345344",
+          "producto": "Caldo De Gallina En Cubos 9.5 Grs 6 Un Maggi",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7792321003527",
+          "ean": "7792321003527",
+          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7891000360552",
+          "ean": "7891000360552",
+          "producto": "Nesquik cereal 400 grs",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790380029007",
+          "ean": "7790380029007",
+          "eans_asociados": [
+            "7790380029007"
+          ],
+          "producto": "Caramelos masticables Flynn Paff uva 128 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790380029007": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790520996022",
+          "nombre": "Aromatizante ambiente Glade Automatico paraiso azul repuesto 175 gr",
+          "marca": "GLADE",
+          "precio": "7698.90",
+          "cat1": "N/A",
+          "cat2": "N/A",
+          "imagen": "https://arvital.vtexassets.com/arquivos/ids/409268/158635.jpg?v=638739455470070000"
+        },
+        "urls_categorias_muestra": [
+          "https://silbermarket.com.ar/catalogo",
+          "https://silbermarket.com.ar/categorias"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "woopylibreria.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 11,
@@ -25964,157 +26181,6 @@
           "https://clubdebeneficios.com/productos/comfort.html",
           "https://clubdebeneficios.com/productos/sun.html",
           "https://clubdebeneficios.com/catalog/category/view/s/skin-care-nuevo/id/3415/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "silbermarket.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 11,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://silbermarket.com.ar/producto/7790520996022",
-          "ean": "7790520996022",
-          "producto": "Aromatizante Ambiental Glade Paraiso Azul 270ml",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7790070760784",
-          "ean": "7790070760784",
-          "producto": "Vino Tinto Red Blend 750 Ml Emilia",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7793253000929",
-          "ean": "7793253000929",
-          "producto": "Limpiador Líquido Pinoluz Aceite De Pino 4 L",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7794626013300",
-          "ean": "7794626013300",
-          "producto": "Pañales Natural Care Xxg X 30 Un Huggies",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7798338290486",
-          "ean": "7798338290486",
-          "producto": "Leche Larga Vida Angelita Entera 2% x 1lt",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7793147573102",
-          "ean": "7793147573102",
-          "producto": "Cerveza Heineken Lata x 473Cc",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7798353194752",
-          "ean": "7798353194752",
-          "producto": "Vino tinto Blend de tintas Pispi 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7790070417282",
-          "ean": "7790070417282",
-          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7891000345344",
-          "ean": "7891000345344",
-          "producto": "Caldo De Gallina En Cubos 9.5 Grs 6 Un Maggi",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7792321003527",
-          "ean": "7792321003527",
-          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7891000360552",
-          "ean": "7891000360552",
-          "producto": "Nesquik cereal 400 grs",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790520996022",
-          "nombre": "Aromatizante ambiente Glade Automatico paraiso azul repuesto 175 gr",
-          "marca": "GLADE",
-          "precio": "7698.90",
-          "cat1": "N/A",
-          "cat2": "N/A",
-          "imagen": "https://arvital.vtexassets.com/arquivos/ids/409268/158635.jpg?v=638739455470070000"
-        },
-        "urls_categorias_muestra": [
-          "https://silbermarket.com.ar/catalogo",
-          "https://silbermarket.com.ar/categorias"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -40123,6 +40189,228 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "laeditorial.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.laeditorial.com.ar/artistica/4819-craquelador-alba-gel-x-100ml-7796374011003",
+          "ean": "7796374011003",
+          "producto": "Craquelador Universal Gel 100ml",
+          "rubro": "Almacén > Kiosco y Tabaco",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/53457-acuarela-alba-x-12-colores-surtidos-7792833260548",
+          "ean": "7792833260548",
+          "producto": "Acuarela Colores Surtido Alba 12 U",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/48598-agenda-mooving-pocket-sv-spring-2027-7798166461607",
+          "ean": "7798166461607",
+          "eans_asociados": [
+            "7798166461607"
+          ],
+          "producto": "Agenda Pocket Ink-s/e",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798166461607": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7796374011003",
+          "nombre": "Craquelador Alba Gel x 100ml",
+          "marca": "Alba",
+          "precio": "null",
+          "cat1": "Artistica",
+          "cat2": "null",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "https://www.laeditorial.com.ar/artistica"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "mitrelibreria.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mitrelibreria.com.ar/productos/flokys-heroes-de-la-ciudad-zizfj/",
+          "ean": "7797336020309",
+          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mitrelibreria.com.ar/productos/cuaderno-a5-nat-rayado/?entry_path=category",
+          "ean": "7791762002144",
+          "producto": "Cuaderno 16x21 Ledesma Nat Tapa Blanda 70h Rayadas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mitrelibreria.com.ar/productos/agenda-pocket-cosida-mooving-spring-1cc5h/",
+          "ean": "7798166461607",
+          "eans_asociados": [
+            "7798166461607"
+          ],
+          "producto": "Agenda Pocket Ink-s/e",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798166461607": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7797336020309",
+          "nombre": "FLOKYS HEROES DE LA CIUDAD",
+          "marca": "",
+          "precio": "25400",
+          "cat1": "JUGUETERIA",
+          "cat2": "JUGUETES POR EDADES",
+          "imagen": "//acdn-us.mitiendanube.com/stores/001/742/756/products/97-984511ad7743ec9ace17620584744406-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://mitrelibreria.com.ar/todos-los-productos/jugueteria/",
+          "https://mitrelibreria.com.ar/todos-los-productos/jugueteria/juguetes-por-edades/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "rodo.com.ar",
+      "plataforma": "Magento",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.rodo.com.ar/sistema-de-audio-lg-xboom-xl9t-bluetooth-negro.html",
+          "ean": "8806096103197",
+          "producto": "Torre De Sonido Lg Xl9s",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/lavarropas-automatico-drean-lfdr1012tg0-10kg-1200rpm-inverter-gris.html",
+          "ean": "7795473036825",
+          "producto": "Lavarropas Drean 10 Kg 1200 Rpm Gris Lfdr1012tg0",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/smart-tv-55-samsung-qled-4k-qn55q65cagczb-quantum-dot.html",
+          "ean": "8806094950502",
+          "eans_asociados": [
+            "8806094950502"
+          ],
+          "producto": "Smart Tv 55 Samsung 4k Qled Qn55q65c",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094950502": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "8806096103197",
+          "nombre": null,
+          "marca": null,
+          "precio": null,
+          "cat1": null,
+          "cat2": null,
+          "imagen": null
+        },
+        "urls_categorias_muestra": [
+          "https://www.rodo.com.ar/productos/ofertas/televisores.html",
+          "https://www.rodo.com.ar/productos/celulares.html",
+          "https://www.rodo.com.ar/catalog/category/view/s/televisores/id/207/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -41979,60 +42267,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "laeditorial.com.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.laeditorial.com.ar/artistica/4819-craquelador-alba-gel-x-100ml-7796374011003",
-          "ean": "7796374011003",
-          "producto": "Craquelador Universal Gel 100ml",
-          "rubro": "Almacén > Kiosco y Tabaco",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/53457-acuarela-alba-x-12-colores-surtidos-7792833260548",
-          "ean": "7792833260548",
-          "producto": "Acuarela Colores Surtido Alba 12 U",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7796374011003",
-          "nombre": "Craquelador Alba Gel x 100ml",
-          "marca": "Alba",
-          "precio": "null",
-          "cat1": "Artistica",
-          "cat2": "null",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "https://www.laeditorial.com.ar/artistica"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "tiendanegocio.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 2,
@@ -42243,58 +42477,6 @@
           "https://webuniverso.com.ar/categoria-producto/jugueteria/bel-gioco/",
           "https://webuniverso.com.ar/categoria-producto/jugueteria/blower/",
           "https://webuniverso.com.ar/categoria-producto/jugueteria/calesita-rivaplast/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "mitrelibreria.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://mitrelibreria.com.ar/productos/flokys-heroes-de-la-ciudad-zizfj/",
-          "ean": "7797336020309",
-          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mitrelibreria.com.ar/productos/cuaderno-a5-nat-rayado/?entry_path=category",
-          "ean": "7791762002144",
-          "producto": "Cuaderno 16x21 Ledesma Nat Tapa Blanda 70h Rayadas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7797336020309",
-          "nombre": "FLOKYS HEROES DE LA CIUDAD",
-          "marca": "",
-          "precio": "25400",
-          "cat1": "JUGUETERIA",
-          "cat2": "JUGUETES POR EDADES",
-          "imagen": "//acdn-us.mitiendanube.com/stores/001/742/756/products/97-984511ad7743ec9ace17620584744406-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://mitrelibreria.com.ar/todos-los-productos/jugueteria/",
-          "https://mitrelibreria.com.ar/todos-los-productos/jugueteria/juguetes-por-edades/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -45771,56 +45953,6 @@
         "urls_categorias_muestra": [
           "/productos?pp=if&ver_mas_vendedores=1",
           "/telefonia?vendedores=store_gs"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "rodo.com.ar",
-      "plataforma": "Magento",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.rodo.com.ar/sistema-de-audio-lg-xboom-xl9t-bluetooth-negro.html",
-          "ean": "8806096103197",
-          "producto": "Torre De Sonido Lg Xl9s",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/lavarropas-automatico-drean-lfdr1012tg0-10kg-1200rpm-inverter-gris.html",
-          "ean": "7795473036825",
-          "producto": "Lavarropas Drean 10 Kg 1200 Rpm Gris Lfdr1012tg0",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "8806096103197",
-          "nombre": null,
-          "marca": null,
-          "precio": null,
-          "cat1": null,
-          "cat2": null,
-          "imagen": null
-        },
-        "urls_categorias_muestra": [
-          "https://www.rodo.com.ar/productos/ofertas/televisores.html",
-          "https://www.rodo.com.ar/productos/celulares.html",
-          "https://www.rodo.com.ar/catalog/category/view/s/televisores/id/207/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -62934,6 +63066,57 @@
           "https://www.bodegasbelmonte.com/es/35-vinos-tintos",
           "https://www.bodegasbelmonte.com/es/3-do-ribera-del-duero",
           "https://www.bodegasbelmonte.com/es/133-productos-gourmet"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "dulsisa.com",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.dulsisa.com/productos/nikitos-papas-fritas-corte-americano-x65-g/",
+          "ean": "7798052360922",
+          "eans_asociados": [
+            "7798052360922"
+          ],
+          "producto": "Papas fritas corte americano Nikitos 65 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798052360922": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798052360922",
+          "nombre": "Nikitos Papas Fritas Corte Americano x65 g",
+          "marca": "Nikitos",
+          "precio": "1950",
+          "cat1": "productos",
+          "cat2": null,
+          "imagen": "https://acdn-us.mitiendanube.com/stores/313/507/products/nikitos-papas-fritas-corte-americano-x65-g-f86e4c3ebb6ae478d217918245514735-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.dulsisa.com/productos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -120733,6 +120916,293 @@
       ],
       "evidencia_ean": {
         "8437003136054": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmar.com.ar/producto/817562-pato-purif-bloque-adh-lavanda-8-2gr",
+      "dominio": "www.farmar.com.ar",
+      "dominio_raiz": "farmar.com.ar",
+      "ean_buscado": "7790520026217",
+      "producto_referencia": "Adhesivo Lavanda x1 8.2 gr Pato Adhesivo Lavanda X1 Un 8.2 Gr Pato",
+      "rubro": "Limpieza > Limpieza de Baño",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790520026217"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790520026217",
+          "producto": "Adhesivo Lavanda x1 8.2 gr Pato Adhesivo Lavanda X1 Un 8.2 Gr Pato",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790520026217": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.rodo.com.ar/smart-tv-55-samsung-qled-4k-qn55q65cagczb-quantum-dot.html",
+      "dominio": "www.rodo.com.ar",
+      "dominio_raiz": "rodo.com.ar",
+      "ean_buscado": "8806094950502",
+      "producto_referencia": "Smart Tv 55 Samsung 4k Qled Qn55q65c",
+      "rubro": "Electro y Tecnología > Audio y Video",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8806094950502"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8806094950502",
+          "producto": "Smart Tv 55 Samsung 4k Qled Qn55q65c",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8806094950502": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://atomoconviene.com/atomo-ecommerce/caramelos-gomitas-y-chupetines/86202-caramelos-flynn-paff-uva-128-grs--7790380029007.html",
+      "dominio": "atomoconviene.com",
+      "dominio_raiz": "atomoconviene.com",
+      "ean_buscado": "7790380029007",
+      "producto_referencia": "Caramelos masticables Flynn Paff uva 128 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790380029007"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790380029007",
+          "producto": "Caramelos masticables Flynn Paff uva 128 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790380029007": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://silbermarket.com.ar/producto/7790380029007",
+      "dominio": "silbermarket.com.ar",
+      "dominio_raiz": "silbermarket.com.ar",
+      "ean_buscado": "7790380029007",
+      "producto_referencia": "Caramelos masticables Flynn Paff uva 128 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790380029007"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790380029007",
+          "producto": "Caramelos masticables Flynn Paff uva 128 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790380029007": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://mitrelibreria.com.ar/productos/agenda-pocket-cosida-mooving-spring-1cc5h/",
+      "dominio": "mitrelibreria.com.ar",
+      "dominio_raiz": "mitrelibreria.com.ar",
+      "ean_buscado": "7798166461607",
+      "producto_referencia": "Agenda Pocket Ink-s/e",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798166461607"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798166461607",
+          "producto": "Agenda Pocket Ink-s/e",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798166461607": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.laeditorial.com.ar/escolar/48598-agenda-mooving-pocket-sv-spring-2027-7798166461607",
+      "dominio": "www.laeditorial.com.ar",
+      "dominio_raiz": "laeditorial.com.ar",
+      "ean_buscado": "7798166461607",
+      "producto_referencia": "Agenda Pocket Ink-s/e",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798166461607"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798166461607",
+          "producto": "Agenda Pocket Ink-s/e",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798166461607": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.dulsisa.com/productos/nikitos-papas-fritas-corte-americano-x65-g/",
+      "dominio": "www.dulsisa.com",
+      "dominio_raiz": "dulsisa.com",
+      "ean_buscado": "7798052360922",
+      "producto_referencia": "Papas fritas corte americano Nikitos 65 g",
+      "rubro": "Almacén > Snacks y Picadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798052360922"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798052360922",
+          "producto": "Papas fritas corte americano Nikitos 65 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798052360922": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
