@@ -213,6 +213,13 @@ def probar_extractor_con_evidencia(
             "muestras": len(candidatas), "motivo": "No se pudo importar el scraper parcheado.",
         }
     modulo = importlib.util.module_from_spec(spec)
+    import sys
+    argv_original = sys.argv[:]
+    path_original = sys.path[:]
+    sys.argv = [ruta_py]
+    directorio_scraper = os.path.dirname(os.path.abspath(ruta_py))
+    if directorio_scraper not in sys.path:
+        sys.path.insert(0, directorio_scraper)
     try:
         spec.loader.exec_module(modulo)
     except Exception as exc:
@@ -221,6 +228,9 @@ def probar_extractor_con_evidencia(
             "muestras": len(candidatas),
             "motivo": f"Importación fallida: {type(exc).__name__}: {str(exc)[:220]}",
         }
+    finally:
+        sys.argv = argv_original
+        sys.path[:] = path_original
 
     if not hasattr(modulo, "extraer_producto"):
         return {
