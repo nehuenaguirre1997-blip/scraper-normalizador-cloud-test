@@ -348,43 +348,42 @@ class ObservationRetryGuardTests(unittest.TestCase):
 
     def test_permission_denied_stops_retries_and_keeps_observation_pending(self):
         fake = PermissionDeniedSupabase()
-        try:
-            with tempfile.TemporaryDirectory() as tmp:
-                db_path = os.path.join(tmp, "observaciones.db")
-                conn = sqlite3.connect(db_path)
-                conn.execute("""
-                    CREATE TABLE observaciones_mercado_pendientes (
-                        ean TEXT NOT NULL, mercado TEXT NOT NULL,
-                        dominio_origen TEXT NOT NULL, payload_json TEXT NOT NULL,
-                        estado TEXT NOT NULL, actualizado_en TEXT NOT NULL,
-                        PRIMARY KEY (ean, mercado, dominio_origen)
-                    )
-                """)
-                conn.execute(
-                    "INSERT INTO observaciones_mercado_pendientes VALUES (?, ?, ?, ?, ?, ?)",
-                    ("7790000000001", "AR", "tienda.com.ar",
-                     json.dumps({"ean": "7790000000001", "mercado": "AR",
-                                 "dominio_origen": "tienda.com.ar"}),
-                     "PENDIENTE", "2026-12-15T00:00:00Z"),
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = os.path.join(tmp, "observaciones.db")
+            conn = sqlite3.connect(db_path)
+            conn.execute("""
+                CREATE TABLE observaciones_mercado_pendientes (
+                    ean TEXT NOT NULL, mercado TEXT NOT NULL,
+                    dominio_origen TEXT NOT NULL, payload_json TEXT NOT NULL,
+                    estado TEXT NOT NULL, actualizado_en TEXT NOT NULL,
+                    PRIMARY KEY (ean, mercado, dominio_origen)
                 )
-                conn.commit()
+            """)
+            conn.execute(
+                "INSERT INTO observaciones_mercado_pendientes VALUES (?, ?, ?, ?, ?, ?)",
+                ("7790000000001", "AR", "tienda.com.ar",
+                 json.dumps({"ean": "7790000000001", "mercado": "AR",
+                             "dominio_origen": "tienda.com.ar"}),
+                 "PENDIENTE", "2026-12-15T00:00:00Z"),
+            )
+            conn.commit()
 
-                self.assertEqual(
-                    supabase_sync._sincronizar_observaciones_pendientes(fake, conn), 0
-                )
-                self.assertEqual(
-                    supabase_sync._sincronizar_observaciones_pendientes(fake, conn), 0
-                )
-                estado = conn.execute(
-                    "SELECT estado FROM observaciones_mercado_pendientes"
-                ).fetchone()[0]
-                conn.close()
+            self.assertEqual(
+                supabase_sync._sincronizar_observaciones_pendientes(fake, conn), 0
+            )
+            self.assertEqual(
+                supabase_sync._sincronizar_observaciones_pendientes(fake, conn), 0
+            )
+            estado = conn.execute(
+                "SELECT estado FROM observaciones_mercado_pendientes"
+            ).fetchone()[0]
+            conn.close()
 
-                self.assertEqual(fake.attempts, 1)
-                self.assertEqual(estado, "PENDIENTE")
-                health = supabase_sync.obtener_estado_integracion_supabase()
-                self.assertFalse(health["saludable"])
-                self.assertTrue(health["error_observaciones"])
+            self.assertEqual(fake.attempts, 1)
+            self.assertEqual(estado, "PENDIENTE")
+            health = supabase_sync.obtener_estado_integracion_supabase()
+            self.assertFalse(health["saludable"])
+            self.assertTrue(health["error_observaciones"])
 
 
 class VerifiedStoreMarketOverrideTests(unittest.TestCase):
