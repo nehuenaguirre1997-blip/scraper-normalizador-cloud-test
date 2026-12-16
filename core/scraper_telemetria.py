@@ -185,8 +185,12 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
         delta_urls = max(0, urls_fin - urls_inicio)
 
     anomalia = ""
+    http = estado.get("http") or {}
+    requests_n = int(http.get("requests") or 0)
     if estado.get("status") == "failed":
         anomalia = "SCRAPER_EXIT_ERROR"
+    elif estado.get("status") == "completed" and requests_n > 0 and delta_productos == 0:
+        anomalia = "COMPLETED_WITHOUT_NEW_PRODUCTS"
     elif delta_urls is not None and delta_productos is not None:
         if delta_urls >= 30 and delta_productos == 0:
             anomalia = "FINISHED_WITHOUT_PRODUCTS"
