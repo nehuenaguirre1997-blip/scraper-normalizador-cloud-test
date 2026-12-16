@@ -250,6 +250,9 @@ def consultar_gemini_con_pool(
 ) -> Tuple[str, str]:
     keys = descubrir_api_keys()
     if not keys:
+        with _LOCK_POOL:
+            _ESTADO_GEMINI["degradado"] = True
+            _ESTADO_GEMINI["ultimo_error"] = "No hay claves API configuradas."
         raise RuntimeError("No se detectó ninguna variable GEMINI_API_KEY* en el entorno.")
 
     hash_prompt = clave_cache or hashlib.sha256(prompt.encode("utf-8")).hexdigest()
@@ -264,6 +267,9 @@ def consultar_gemini_con_pool(
 
     modelos = list(dict.fromkeys(MODELOS_OPERATIVOS))
     if not modelos:
+        with _LOCK_POOL:
+            _ESTADO_GEMINI["degradado"] = True
+            _ESTADO_GEMINI["ultimo_error"] = "No hay modelos operativos configurados."
         raise RuntimeError("No hay modelos Gemini operativos configurados.")
 
     ultimo_error: Optional[Exception] = None
@@ -375,6 +381,8 @@ def consultar_gemini_con_pool(
         retry_until = min(cooldowns_vistos)
         with _LOCK_POOL:
             _ESTADO_GEMINI["bloqueado"] = True
+            _ESTADO_GEMINI["degradado"] = True
+            _ESTADO_GEMINI["ultimo_error"] = "No hay pares clave/modelo disponibles durante el enfriamiento."
             _ESTADO_GEMINI["retry_until_epoch"] = retry_until
         restante = max(1, int(retry_until - ahora))
         raise RuntimeError(
