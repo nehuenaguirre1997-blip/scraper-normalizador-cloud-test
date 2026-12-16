@@ -48,6 +48,8 @@ _ESTADO_INTEGRACION_SUPABASE = {
     "error_configuracion": False,
     "error_observaciones": False,
     "error_productos": False,
+    "error_estado": False,
+    "error_respaldo": False,
     "errores": [],
 }
 
@@ -58,6 +60,8 @@ def _registrar_error_integracion_supabase(tipo: str, mensaje: Any) -> None:
         "error_configuracion",
         "error_observaciones",
         "error_productos",
+        "error_estado",
+        "error_respaldo",
     }:
         return
     _ESTADO_INTEGRACION_SUPABASE[tipo] = True
@@ -82,6 +86,8 @@ def obtener_estado_integracion_supabase() -> Dict[str, Any]:
             "error_configuracion",
             "error_observaciones",
             "error_productos",
+            "error_estado",
+            "error_respaldo",
         )
     )
     return estado
@@ -97,7 +103,12 @@ def obtener_cliente_supabase() -> Optional[Client]:
         print("[SUPABASE AVISO] Faltan SUPABASE_URL o SUPABASE_KEY en el entorno.", flush=True)
         return None
     if _CLIENTE_SB is None:
-        _CLIENTE_SB = create_client(SUPABASE_URL, SUPABASE_KEY)
+        try:
+            _CLIENTE_SB = create_client(SUPABASE_URL, SUPABASE_KEY)
+        except Exception as exc:
+            _registrar_error_integracion_supabase("error_configuracion", exc)
+            print(f"[SUPABASE ERROR cliente]: {str(exc)[:220]}", flush=True)
+            return None
     return _CLIENTE_SB
 
 
@@ -734,6 +745,7 @@ def cargar_estado_cloud(clave: str) -> Optional[Dict[str, Any]]:
         if resp.data and isinstance(resp.data[0].get("payload"), dict):
             return resp.data[0]["payload"]
     except Exception as e:
+        _registrar_error_integracion_supabase("error_estado", e)
         print(f"[SUPABASE ERROR cargar_estado ({clave})]: {e}", flush=True)
     return None
 
@@ -753,6 +765,7 @@ def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> None:
             returning="minimal",
         ).execute()
     except Exception as e:
+        _registrar_error_integracion_supabase("error_estado", e)
         print(f"[SUPABASE ERROR guardar_estado ({clave})]: {e}", flush=True)
 
 
@@ -777,6 +790,7 @@ def respaldar_scrapers_generados_cloud() -> int:
         sb.table("scrapers_codigo").upsert(lote, on_conflict="archivo", returning="minimal").execute()
         return len(lote)
     except Exception as e:
+        _registrar_error_integracion_supabase("error_respaldo", e)
         print(f"[SUPABASE ERROR respaldar_scrapers]: {e}", flush=True)
         return 0
 
@@ -797,5 +811,6 @@ def restaurar_scrapers_generados_cloud() -> int:
                 restaurados += 1
         return restaurados
     except Exception as e:
+        _registrar_error_integracion_supabase("error_respaldo", e)
         print(f"[SUPABASE ERROR restaurar_scrapers]: {e}", flush=True)
         return 0
