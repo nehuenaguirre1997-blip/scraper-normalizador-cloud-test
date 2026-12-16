@@ -15,6 +15,7 @@ from core.mercados import cargar_mapa_mercados, clasificar_url_o_tienda, normali
 from core.validacion_producto import (
     CATEGORIAS_INVALIDAS,
     auditar_lote_semantico_gemini,
+    limpiar_campos_secundarios,
     validar_producto_catalogo,
 )
 
@@ -40,7 +41,7 @@ quitar_www = _quitar_www
 
 CATEGORIAS_INVALIDAS_SYNC = CATEGORIAS_INVALIDAS
 
-MAX_REPETIDOS_PROPIOS = 300
+MAX_REPETIDOS_PROPIOS = 120
 
 _CLIENTE_SB: Optional[Client] = None
 _STATS_SB = {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0}
@@ -334,21 +335,8 @@ def _resolver_dominio_tienda(tienda: str, mapa_slugs: Optional[Dict[str, str]] =
     return ""
 
 
-
 def _obtener_umbral_repetidos_tienda(sb: Client, tienda_norm: str) -> int:
-    if tienda_norm not in _MARGEN_TIENDA_CACHE:
-        try:
-            resp = (
-                sb.table(SUPABASE_TABLA_PRODUCTOS)
-                .select("ean", count="exact", head=True)
-                .eq("tienda", tienda_norm)
-                .execute()
-            )
-            ya_guardados = int(resp.count or 0)
-        except Exception:
-            ya_guardados = 0
-        _MARGEN_TIENDA_CACHE[tienda_norm] = ya_guardados + MAX_REPETIDOS_PROPIOS
-    return _MARGEN_TIENDA_CACHE[tienda_norm]
+    return MAX_REPETIDOS_PROPIOS
 
 
 def _rotar_tienda_repetida(slug_tienda: str, umbral_usado: int) -> None:
@@ -451,11 +439,20 @@ def _sincronizar_db_sqlite_a_supabase_impl(
 
                 ean_ok = _validar_ean_gs1(ean_raw)
                 nombre_ok = str(nombre or "").strip()
-                marca_ok = str(marca or "").strip()
-                cat1_raw = str(cat1 or "").strip()
-                cat2_raw = str(cat2 or "").strip()
-                cat1_ok = "" if cat1_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else cat1_raw
-                cat2_ok = "" if cat2_raw.lower() in CATEGORIAS_INVALIDAS_SYNC else cat2_raw
+                saneados = limpiar_campos_secundarios(
+                    {
+                        "nombre": nombre_ok,
+                        "marca": marca,
+                        "cat1": cat1,
+                        "cat2": cat2,
+                        "url": url,
+                    },
+                    tienda_origen=tienda_norm,
+                    dominio_origen=dominio_tienda or dominio_observado,
+                )
+                marca_ok = saneados["marca"]
+                cat1_ok = saneados["cat1"]
+                cat2_ok = saneados["cat2"]
 
                 registro_calidad = {
                     "ean": ean_raw,
@@ -517,12 +514,8 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                 }
 
             # Liberar el lock de escritura local ANTES de consultar Supabase/Gemini.
-            # Las llamadas de red pueden tardar varios segundos y el scraper debe
-            # poder seguir insertando productos en esta misma base.
             conn.commit()
 
-            # Consultar primero el catálogo: Gemini solo debe revisar filas que realmente
-            # requieren INSERT/UPDATE. Los EAN ya existentes y sin cambios no consumen cuota.
             existentes: Dict[str, Dict[str, Any]] = {}
             eans_que_requieren_qa = set()
             if candidatos_ar:
@@ -558,8 +551,6 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                     if precio_nuevo is not None and precio_nuevo != precio_viejo:
                         eans_que_requieren_qa.add(ean_k)
 
-            # Segunda barrera: Gemini revisa semánticamente cada producto argentino
-            # que va a insertarse o actualizarse en el catálogo principal.
             if eans_que_requieren_qa:
                 lote_qa = [
                     (ean_k, item)
@@ -576,8 +567,6 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                 )
 
                 if not qa_ok:
-                    # Sin respuesta completa/confiable de Gemini, no se acepta ningún
-                    # producto del lote. Se conserva la evidencia para revisión local.
                     for ean_k, item in lote_qa:
                         observacion_qa = {
                             "ean": ean_k,
@@ -647,12 +636,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                             flush=True,
                         )
 
-            # Las decisiones Gemini pueden haber añadido filas a cuarentena.
-            # Confirmarlas antes de iniciar nuevos requests externos y liberar SQLite.
             conn.commit()
-
-            # Las observaciones aprobadas o de otros mercados se sincronizan después
-            # de la auditoría Gemini del lote argentino.
             _sincronizar_observaciones_pendientes(sb, conn)
 
             if candidatos_ar:
@@ -670,8 +654,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
 
                     info_ex = existentes[ean_k]
                     if info_ex["mercado"] != "AR":
-                        # Corrige la fila global si previamente tenía origen extranjero
-                        # o no había evidencia suficiente, usando una observación AR validada.
+                        item["auditado"] = False
                         lote_actualizaciones.append(item)
                         continue
 
@@ -819,7 +802,6 @@ def exportar_observaciones_mercado_pendientes(directorio: str = OUT_DIR) -> str:
     return destino
 
 
-
 def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
     if not os.path.isdir(OUT_DIR):
         return 0
@@ -829,28 +811,9 @@ def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
     except Exception:
         mapa_slugs = {}
 
-    activos_slugs = set()
-    if permitir_rotacion:
-        try:
-            from core.procesos import obtener_scrapers_activos, slug_dominio
-            activos_slugs = {
-                slug_dominio(dominio_activo)
-                for dominio_activo in obtener_scrapers_activos()
-            }
-        except Exception as exc:
-            print(
-                f"[SUPABASE SYNC] No se pudo consultar scrapers activos; "
-                f"se mantiene sincronización con timeout SQLite: {str(exc)[:140]}",
-                flush=True,
-            )
-
     total = 0
-    omitidas_activas = 0
     for db_path in sorted(glob.glob(os.path.join(OUT_DIR, "datos_*.db"))):
         tienda_slug = os.path.basename(db_path).replace("datos_", "").replace(".db", "")
-        if tienda_slug in activos_slugs:
-            omitidas_activas += 1
-            continue
         dominio = mapa_slugs.get(tienda_slug, "")
         total += sincronizar_db_sqlite_a_supabase(
             db_path,
@@ -858,12 +821,6 @@ def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
             permitir_rotacion=permitir_rotacion,
             dominio_origen=dominio,
             mapa_slugs=mapa_slugs,
-        )
-    if omitidas_activas:
-        print(
-            f"[SUPABASE SYNC] Se omitieron {omitidas_activas} bases de scrapers activos; "
-            "se sincronizarán cuando terminen o durante el cierre limpio.",
-            flush=True,
         )
     exportar_observaciones_mercado_pendientes(OUT_DIR)
     return total
