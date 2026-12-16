@@ -24,8 +24,10 @@ _LOGS_COOLDOWN_EMITIDOS: set[str] = set()
 _STATS_TOKENS = {"llamadas": 0, "cache_hits": 0, "tokens_in": 0, "tokens_out": 0}
 _ESTADO_GEMINI = {
     "bloqueado": False,
+    "degradado": False,
     "errores_429": 0,
     "ultimo_modelo_limitado": "",
+    "ultimo_error": "",
     "retry_until_epoch": 0.0,
 }
 
@@ -85,8 +87,10 @@ def obtener_estado_integracion_gemini() -> Dict[str, Any]:
         )
         return {
             "bloqueado": bool(_ESTADO_GEMINI["bloqueado"]),
+            "degradado": bool(_ESTADO_GEMINI["degradado"]),
             "errores_429": int(_ESTADO_GEMINI["errores_429"]),
             "ultimo_modelo_limitado": str(_ESTADO_GEMINI["ultimo_modelo_limitado"]),
+            "ultimo_error": str(_ESTADO_GEMINI["ultimo_error"]),
             "retry_until_epoch": retry_until,
             "retry_after_seconds": max(0, int(retry_until - ahora)),
         }
@@ -376,6 +380,9 @@ def consultar_gemini_con_pool(
             f"próximo reintento en {_formatear_espera(restante)}."
         )
 
+    with _LOCK_POOL:
+        _ESTADO_GEMINI["degradado"] = True
+        _ESTADO_GEMINI["ultimo_error"] = str(ultimo_error or "Error desconocido")[:240]
     raise RuntimeError(
         f"Todas las keys/modelos fallaron ({len(keys)} claves únicas, "
         f"{len(modelos)} modelos): {ultimo_error}"
