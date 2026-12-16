@@ -32,6 +32,7 @@ from core.gemini_pool import (
     obtener_estadisticas_tokens,
 )
 from core.metricas_corrida import reservar_reparacion_guardian
+from core.pipeline_continuation import escribir_estado_continuacion
 from core.diagnostico_scrapers import generar_diagnostico_scrapers
 from core.memoria_evolutiva import (
     cargar_progreso,
@@ -301,6 +302,30 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             and not estado_gemini["bloqueado"]
         )
         exit_code = 0 if integraciones_ok else 1
+
+        # Dejar un manifiesto explícito para que GitHub Actions pueda continuar
+        # la cola en un workflow nuevo cuando el cierre haya sido saludable.
+        try:
+            estado_continuacion = escribir_estado_continuacion(
+                pendientes=en_cola,
+                motivo=motivo,
+            )
+            estado_txt = (
+                "SIGUIENTE WORKFLOW REQUERIDO"
+                if estado_continuacion["continuar"]
+                else "COLA VACÍA; NO SE DISPARA OTRO WORKFLOW"
+            )
+            registrar_log(
+                f"[AUTO-CONTINUACIÓN] {estado_txt} | "
+                f"pendientes={estado_continuacion['pendientes']} | "
+                f"run_id={estado_continuacion.get('run_id') or 'local'}"
+            )
+        except Exception as exc_continuacion:
+            exit_code = 1
+            registrar_log(
+                "[AUTO-CONTINUACIÓN] No se pudo guardar el estado de continuidad: "
+                f"{type(exc_continuacion).__name__}: {str(exc_continuacion)[:240]}"
+            )
 
         if diagnostico_keys["variables_presentes"]:
             registrar_log(
