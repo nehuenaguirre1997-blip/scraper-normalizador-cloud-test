@@ -23,8 +23,10 @@ class GeminiPoolResilienceTests(unittest.TestCase):
         gemini_pool._ESTADO_CARGADO = False
         gemini_pool._ESTADO_GEMINI.update({
             "bloqueado": False,
+            "degradado": False,
             "errores_429": 0,
             "ultimo_modelo_limitado": "",
+            "ultimo_error": "",
             "retry_until_epoch": 0.0,
         })
         gemini_pool._LOGS_COOLDOWN_EMITIDOS.clear()
