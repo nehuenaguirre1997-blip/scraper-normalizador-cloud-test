@@ -249,10 +249,10 @@ class QueueMarketGuardTests(unittest.TestCase):
                 "saltados": ["skipped.example.com.ar"],
                 "descartados_triaje": [],
             }
-            with patch("core.procesos.OUT_DIR", tmp), \\
-                 patch("core.procesos.cargar_progreso", return_value=progreso), \\
-                 patch("core.procesos.guardar_progreso") as guardar, \\
-                 patch("core.procesos.obtener_scrapers_activos", return_value={"active.example.com.ar": 123}), \\
+            with patch("core.procesos.OUT_DIR", tmp), \
+                 patch("core.procesos.cargar_progreso", return_value=progreso), \
+                 patch("core.procesos.guardar_progreso") as guardar, \
+                 patch("core.procesos.obtener_scrapers_activos", return_value={"active.example.com.ar": 123}), \
                  patch("core.procesos.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
                 resultado = procesos.encolar_scrapers_validados_pendientes()
 
