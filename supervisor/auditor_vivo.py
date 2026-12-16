@@ -481,29 +481,124 @@ def ejecutar_bucle_auditor(
                 pid = int(item["pid"])
                 total = int(item["guardadas"])
                 vis = int(item["visitadas"])
-                anomalia = item["anomalia"]
+                anomalia = str(item.get("anomalia") or "")
+                telemetria = item.get("telemetria") or {}
+                attempt_id = str(item.get("attempt_id") or "")
+                if not attempt_id:
+                    attempt_id = f"legacy-{pid}-{vis}-{total}-{anomalia[:40]}"
 
-                reg = estado_previo.setdefault(dom, {"activo": True, "ultimo_total": total, "sin_avance": 0, "rescates": 0})
+                reg = estado_previo.setdefault(
+                    dom,
+                    {
+                        "activo": True,
+                        "ultimo_total": total,
+                        "sin_avance": 0,
+                        "rescates": 0,
+                        "fallos_reparacion": 0,
+                        "ultimo_attempt_rescatado": "",
+                    },
+                )
                 reg["activo"] = pid > 0
-                delta = total - int(reg.get("ultimo_total", 0))
+                delta = total - int(reg.get("ultimo_total", total))
                 reg["ultimo_total"] = total
 
-                sano_chico = total >= 20 and (total / max(1, vis)) >= 0.60
-                reg["sin_avance"] = 0 if (delta > 1 or sano_chico) else int(reg.get("sin_avance", 0)) + 1
+                productos_delta = item.get("productos_delta")
+                urls_delta = item.get("urls_delta")
+                guardadas_log = (telemetria.get("progreso_scraper") or {}).get("guardadas")
+                hubo_extraccion = (
+                    (isinstance(productos_delta, int) and productos_delta > 0)
+                    or (isinstance(guardadas_log, int) and guardadas_log > 0)
+                )
+                if hubo_extraccion:
+                    reg["sin_avance"] = 0
+                    # Un intento nuevo que sí extrae productos demuestra recuperación.
+                    reg["fallos_reparacion"] = 0
+                else:
+                    sano_chico = total >= 20 and (total / max(1, vis)) >= 0.60
+                    reg["sin_avance"] = (
+                        0 if (delta > 1 or sano_chico)
+                        else int(reg.get("sin_avance", 0)) + 1
+                    )
 
-                if int(reg.get("rescates", 0)) >= 2:
+                motivo_rescate = anomalia
+                if not motivo_rescate and reg["sin_avance"] >= CICLOS_ESTANCAMIENTO_RESCATE and pid > 0:
+                    motivo_rescate = (
+                        f"ESTANCAMIENTO_SIN_PRODUCTOS: +{delta} filas en "
+                        f"{CICLOS_ESTANCAMIENTO_RESCATE} ciclos de auditoría"
+                    )
+
+                if not motivo_rescate:
                     continue
 
+                if int(reg.get("rescates", 0)) >= 2:
+                    if pid > 0:
+                        from core.procesos import detener_scraper_dominio
+                        detener_scraper_dominio(dom)
+                    registro_cuarentena = marcar_scraper_en_cuarentena(
+                        dom,
+                        motivo_rescate,
+                        detalles={
+                            "rescates": int(reg.get("rescates", 0)),
+                            "fallos_reparacion": int(reg.get("fallos_reparacion", 0)),
+                            "ultimo_attempt_id": attempt_id,
+                            "productos_delta": productos_delta,
+                            "urls_delta": urls_delta,
+                            "guardadas_log": guardadas_log,
+                        },
+                    )
+                    reg["activo"] = False
+                    reg["cuarentena"] = registro_cuarentena
+                    continue
+
+                if reg.get("ultimo_attempt_rescatado") == attempt_id:
+                    continue
+
+                reg["ultimo_attempt_rescatado"] = attempt_id
+                reg["rescates"] = int(reg.get("rescates", 0)) + 1
+                reg["sin_avance"] = 0
                 db_p = os.path.join(OUT_DIR, f"datos_{slug_dominio(dom)}.db")
                 stats = inspeccionar_db_solo_lectura(db_p)
 
-                if any(k in anomalia for k in ("CERO_GUARDADAS", "MARCAS_GENERICAS", "CAIDO_PREMATURO")):
-                    reg["rescates"] = int(reg.get("rescates", 0)) + 1
-                    _rescatar_scraper(dom, anomalia, stats, "MARCAS_GENERICAS" in anomalia, log_fn, ui_fn)
-                elif reg["sin_avance"] >= CICLOS_ESTANCAMIENTO_RESCATE and pid > 0:
-                    reg["sin_avance"] = 0
-                    reg["rescates"] = int(reg.get("rescates", 0)) + 1
-                    _rescatar_scraper(dom, f"Estancado (+{delta} en {CICLOS_ESTANCAMIENTO_RESCATE} ciclos)", stats, False, log_fn, ui_fn)
+                log_fn(
+                    f"[AUDITOR ANOMALÍA] {dom} | {motivo_rescate} | "
+                    f"productos_delta={productos_delta} | urls_delta={urls_delta} | "
+                    f"guardadas_log={guardadas_log} | rescate={reg['rescates']}/2"
+                )
+                reparado = _rescatar_scraper(
+                    dom,
+                    motivo_rescate,
+                    stats,
+                    "MARCAS_GENERICAS" in motivo_rescate,
+                    log_fn,
+                    ui_fn,
+                    telemetria=telemetria,
+                )
+                if reparado:
+                    reg["fallos_reparacion"] = 0
+                else:
+                    reg["fallos_reparacion"] = int(reg.get("fallos_reparacion", 0)) + 1
+                    log_fn(
+                        f"[AUDITOR REPARACIÓN SIN RESULTADO] {dom} | "
+                        f"fallos={reg['fallos_reparacion']} | "
+                        "Gemini no consiguió aplicar un parche comprobable."
+                    )
+                    if reg["fallos_reparacion"] >= 2:
+                        if pid > 0:
+                            from core.procesos import detener_scraper_dominio
+                            detener_scraper_dominio(dom)
+                        registro_cuarentena = marcar_scraper_en_cuarentena(
+                            dom,
+                            "Dos intentos de reparación sin parche aplicable o sin prueba offline válida.",
+                            detalles={
+                                "rescates": int(reg.get("rescates", 0)),
+                                "fallos_reparacion": int(reg.get("fallos_reparacion", 0)),
+                                "ultimo_attempt_id": attempt_id,
+                                "productos_delta": productos_delta,
+                                "urls_delta": urls_delta,
+                            },
+                        )
+                        reg["activo"] = False
+                        reg["cuarentena"] = registro_cuarentena
 
             with open(ESTADO_AUDITORIA_FILE, "w", encoding="utf-8") as f:
                 json.dump(estado_previo, f, ensure_ascii=False, indent=2)
