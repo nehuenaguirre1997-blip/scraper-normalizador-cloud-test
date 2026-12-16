@@ -233,7 +233,7 @@ def auditar_calidad_semantica_gemini(productos: List[Dict[str, Any]], dominio_or
         "REVISION si no hay evidencia suficiente para decidir. No confundas una marca poco conocida con "
         "una marca inválida solo por desconocerla. Devolvé exactamente una decisión por índice, sin omitir "
         "ni duplicar índices. Cualquier REVISION o RECHAZADO bloquea la homologación del scraper.\n\n"
-        f"DOMINIO DE LA TIENDA: {dominio_origen or str(muestra[0]['url'])}\n"
+        f"DOMINIO DE LA TIENDA: {dominio_origen or 'no informado'}\n"
         "INICIO_DATOS_DE_PRODUCTO_NO_CONFIABLES (JSON):\n"
         f"{json.dumps(muestra, ensure_ascii=False, separators=(',', ':'))}"
         "\nFIN_DATOS_DE_PRODUCTO_NO_CONFIABLES"
