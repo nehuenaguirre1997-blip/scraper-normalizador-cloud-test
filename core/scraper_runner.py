@@ -150,6 +150,13 @@ def _capturar_respuesta(method: str, url: str, response: Any, elapsed_ms: int) -
                     "ean_like_values": int(meta.get("ean_like_values", 0)),
                 })
 
+        ESTADO["http"] = dict(CONTADORES)
+        if CONTADORES["requests"] % 10 == 0 or snapshot_file:
+            try:
+                guardar_json_atomico(_DIR / "estado.json", ESTADO)
+            except Exception:
+                pass
+
         _escribir_evento({
             "time": _ahora(),
             "method": str(method).upper(),
