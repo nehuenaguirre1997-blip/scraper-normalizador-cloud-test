@@ -176,13 +176,13 @@ def diagnosticar_terminales(
                     f"SCRAPER_EXIT_ERROR (exit={telemetria.get('exit_code')}; "
                     f"error={str(telemetria.get('error') or '')[:180]})"
                 )
+            elif estado_ejecucion == "running" and pid == 0:
+                anomalia = "SCRAPER_PROCESO_INTERRUMPIDO_SIN_RESUMEN"
             elif estado_ejecucion == "running" and urls_delta is not None:
                 if urls_delta >= 50 and sin_guardadas:
                     anomalia = f"CERO_GUARDADAS_EN_CORRIDA ({urls_delta} URLs nuevas; 0 productos)"
                 elif urls_delta >= 120 and productos_delta is not None and productos_delta < 3 and guardadas_log in (None, 0):
                     anomalia = f"RENDIMIENTO_MUY_BAJO ({urls_delta} URLs; {productos_delta} filas nuevas)"
-            elif estado_ejecucion == "running" and pid == 0:
-                anomalia = "SCRAPER_PROCESO_INTERRUMPIDO_SIN_RESUMEN"
             elif estado_ejecucion == "completed":
                 anomalia_eval = str(rendimiento.get("anomalia") or "")
                 if anomalia_eval:
