@@ -235,7 +235,7 @@ class QueueMarketGuardTests(unittest.TestCase):
                 "scraper_skipped_example_com_ar.py",
             ):
                 with open(os.path.join(tmp, filename), "w", encoding="utf-8") as f:
-                    f.write("# scraper validado\\n")
+                    f.write("# scraper validado\n")
 
             progreso = {
                 "scrapers_validados": [
