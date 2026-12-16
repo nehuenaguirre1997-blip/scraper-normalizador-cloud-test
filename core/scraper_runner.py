@@ -258,7 +258,7 @@ class _CapturadorProgreso:
         while "\n" in self.buffer:
             linea, self.buffer = self.buffer.split("\n", 1)
             coincidencia = re.search(
-                r"Visitadas\\s*:\\s*(\\d+).*?Guardadas\\s*:\\s*(\\d+)",
+                r"Visitadas\s*:\s*(\d+).*?Guardadas\s*:\s*(\d+)",
                 linea,
                 re.I,
             )
