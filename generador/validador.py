@@ -175,11 +175,15 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
             nombres.add(nodo.id.lower())
         elif isinstance(nodo, ast.Attribute):
             nombres.add(nodo.attr.lower())
-            if isinstance(nodo.value, ast.Name) and nodo.value.id in variables_deque:
-                if nodo.attr == "appendleft":
-                    variables_appendleft.add(nodo.value.id)
-                elif nodo.attr == "append":
-                    variables_append.add(nodo.value.id)
+        elif isinstance(nodo, ast.Call):
+            fn = nodo.func
+            if isinstance(fn, ast.Attribute) and isinstance(fn.value, ast.Name):
+                nombre_cola = fn.value.id
+                if nombre_cola in variables_deque:
+                    if fn.attr == "appendleft":
+                        variables_appendleft.add(nombre_cola)
+                    elif fn.attr == "append":
+                        variables_append.add(nombre_cola)
         elif isinstance(nodo, ast.Constant) and isinstance(nodo.value, str):
             literales.append(nodo.value.lower())
 
