@@ -320,9 +320,9 @@ def auditar_lote_semantico_gemini(
         "por intuición. Devuelve exactamente una decisión por índice, sin índices omitidos ni duplicados. "
         "Si un producto no tiene evidencia suficiente, usa REVISION.\n\n"
         f"COMERCIO / DOMINIO DE ORIGEN: {dominio_origen or 'no informado'}\n"
-        "INICIO_DATOS_DE_PRODUCTO_NO_CONFIABLES (JSON):\\n"
+        "INICIO_DATOS_DE_PRODUCTO_NO_CONFIABLES (JSON):\n"
         f"{json.dumps(muestra, ensure_ascii=False, separators=(',', ':'))}"
-        "\\nFIN_DATOS_DE_PRODUCTO_NO_CONFIABLES"
+        "\nFIN_DATOS_DE_PRODUCTO_NO_CONFIABLES"
     )
 
     try:
