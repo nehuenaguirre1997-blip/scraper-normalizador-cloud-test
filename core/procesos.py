@@ -238,8 +238,16 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
         if respetar_tope and len(registrados) >= MAX_PROCESOS_SIMULTANEOS:
             return False
 
-        urls_reiniciadas = reiniciar_historial_urls_para_corrida(final_db)
-        if urls_reiniciadas:
+        try:
+            urls_reiniciadas = reiniciar_historial_urls_para_corrida(final_db)
+        except Exception as exc:
+            urls_reiniciadas = -1
+            print(
+                f"[SCRAPER NUEVA CORRIDA] {dom_clean}: no se pudo limpiar urls_visitadas "
+                f"({type(exc).__name__}: {str(exc)[:180]}). Se lanza igualmente; productos preservados.",
+                flush=True,
+            )
+        if urls_reiniciadas > 0:
             print(
                 f"[SCRAPER NUEVA CORRIDA] {dom_clean}: se reabren {urls_reiniciadas} URLs visitadas "
                 "para volver a extraer y actualizar el catálogo; productos preservados.",
