@@ -334,6 +334,7 @@ def cargar_progreso() -> Dict[str, Any]:
         "saltados": [],
         "descartados_triaje": [],
         "cola_ejecucion": [],
+        "scrapers_cuarentena": {},
     }
     migrado = False
     with LOCK_ESTADO:
@@ -366,6 +367,42 @@ def guardar_progreso(progreso: Dict[str, Any], sync_nube: bool = True) -> None:
         _escribir_json_atomico(PROGRESO_FILE, progreso)
     if sync_nube:
         guardar_estado_cloud("progreso_scrapers", progreso)
+
+
+def marcar_scraper_en_cuarentena(
+    dominio: str,
+    motivo: str,
+    detalles: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """Bloquea persistentemente un scraper que agotó reparaciones sin extraer productos."""
+    host = str(dominio or "").strip().lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if not host:
+        raise ValueError("No se puede poner en cuarentena un dominio vacío.")
+
+    progreso = cargar_progreso()
+    cuarentena = progreso.setdefault("scrapers_cuarentena", {})
+    anterior = cuarentena.get(host, {}) if isinstance(cuarentena, dict) else {}
+    registro = {
+        "motivo": str(motivo or "Extracción sin resultados tras reparaciones")[:700],
+        "intentos_cuarentena": int(anterior.get("intentos_cuarentena", 0)) + 1,
+        "actualizado_en": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "detalles": dict(detalles or {}),
+    }
+    cuarentena[host] = registro
+    progreso["scrapers_cuarentena"] = cuarentena
+    progreso["cola_ejecucion"] = [
+        d for d in progreso.get("cola_ejecucion", [])
+        if str(d or "").strip().lower().removeprefix("www.") != host
+    ]
+    guardar_progreso(progreso, sync_nube=True)
+    print(
+        f"[CUARENTENA SCRAPER] {host}: {registro['motivo']} | "
+        "no se volverá a ejecutar automáticamente hasta revisión.",
+        flush=True,
+    )
+    return registro
 
 
 def registrar_aprendizaje_evolutivo(
