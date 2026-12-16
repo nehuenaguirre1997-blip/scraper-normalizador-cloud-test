@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T10:21:03.426027+00:00",
-  "total_eans_buscados": 240,
-  "total_urls_candidatas_visitadas": 22829,
-  "total_urls_con_ean_verificado": 3524,
-  "total_tiendas_distintas": 721,
-  "total_urls_en_revision": 216,
+  "updated_at": "2026-12-16T10:36:42.519230+00:00",
+  "total_eans_buscados": 280,
+  "total_urls_candidatas_visitadas": 22991,
+  "total_urls_con_ean_verificado": 3542,
+  "total_tiendas_distintas": 727,
+  "total_urls_en_revision": 217,
   "total_urls_descartadas": 1703,
   "tiendas_agrupadas": [
     {
@@ -8322,7 +8322,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 109,
+      "cantidad_urls_verificadas": 110,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -9642,6 +9642,28 @@
           ],
           "evidencia_ean": {
             "7622210812919": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/harina-lucchetti-noquis-500g",
+          "ean": "7790070506658",
+          "eans_asociados": [
+            "7790070506658"
+          ],
+          "producto": "Lucchetti Premezcla ñoquis X400g Premezcla Para ñoquis Lucchetti 400 Gr",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070506658": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -11395,7 +11417,7 @@
     {
       "dominio": "distribuidoralayapa.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 65,
+      "cantidad_urls_verificadas": 66,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -12212,6 +12234,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoralayapa.com.ar/producto/jabon-duc-hidrative-110/",
+          "ean": "7790828104907",
+          "eans_asociados": [
+            "7790828104907"
+          ],
+          "producto": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790828104907": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -12238,7 +12282,7 @@
     {
       "dominio": "dipa.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 62,
+      "cantidad_urls_verificadas": 63,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -12965,6 +13009,27 @@
           ],
           "evidencia_ean": {
             "7791293052281": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rosario.dipa.ar/tintos/49099-partridge-cabernet-sauvignon-750-cc-7798123971316.html",
+          "ean": "7798123971316",
+          "eans_asociados": [
+            "7798123971316"
+          ],
+          "producto": "Vino Partridge Cabernet Sauvignon x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798123971316": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -16619,9 +16684,10 @@
     {
       "dominio": "superonline.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 27,
+      "cantidad_urls_verificadas": 28,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
         "Meta tag",
         "Texto visible HTML"
       ],
@@ -16948,6 +17014,28 @@
             "Meta tag",
             "Texto visible HTML"
           ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/choclo-cremoso-amarillo-dona-pupa-tetra-340-g",
+          "ean": "7798096031093",
+          "eans_asociados": [
+            "7798096031093"
+          ],
+          "producto": "Choclo cremoso amarillo Doña Pupa tetra 340 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798096031093": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
@@ -17959,313 +18047,12 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmax.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 25,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-400ml-colageno-lifter--det--210989083",
-          "ean": "7790033342125",
-          "producto": "Acondicionador Collagen Lifter 400 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/unas-cutex-quitaesmalte-hipoalergenico-glicerina-100-ml---det--2683666300",
-          "ean": "7790416066631",
-          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/cuidado-femenino-tena-mujer-prot-discreet-natural-care-sin-alas-x15-bulto-36x15---det--FAMT217",
-          "ean": "7790770602865",
-          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-shampoo-x-200ml-glycolic-cristal--det--210989074",
-          "ean": "7790033338203",
-          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-200ml-glycolic-cristal--det--210989076",
-          "ean": "7790033338180",
-          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-alicate-de-cuticula--det--857a600",
-          "ean": "7796733098508",
-          "producto": "Alicate Para Cutícula Apper",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/proteccion-solar-nivea-sun-facial-ultra-light-daily-fluid-fps-50-40ml-tono-medio--det--10595289",
-          "ean": "4006000172521",
-          "producto": "Protector Solar Facial Nivea Sun Medio F50 + 40ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-capilatis-shampoo-brillo-exttremo-x-420-ml--det--CAPI0140010",
-          "ean": "7792640001402",
-          "producto": "Shampoo Capilatis Brillo Extremo 410 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-5-castaNo-claro--det--201010500",
-          "ean": "7792321003176",
-          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-cuidado-del-cabello--prod--66",
-          "ean": "7792321003176",
-          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/termometros-silfab-termometro-clinico-digital-cta301-c--det--32CTA301-C",
-          "ean": "4580193651389",
-          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-cepillo-de-uNas--det--857a1091",
-          "ean": "7796733098553",
-          "producto": "Cepillo Para Uñas Apper",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/tratamientos-elvive-crema-de-tratamiento-x-300gr-colageno-lifter--det--210989085",
-          "ean": "7790033342149",
-          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/anti-edad-eucerin-elasticity-filler-crema-de-dia-x-50-ml---det--1047969",
-          "ean": "4005900324016",
-          "producto": "Crema Facial De Dia Eucerin Hyaluron Filler Spf15 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/alimentos-saludables-laddu-bocadito-avellanas-x-12--det--231013",
-          "ean": "7798366050113",
-          "producto": "Bocadito de avellanas y datiles Laddubar 22 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/cuidado-femenino-nosotras-maternidad-toallas-tela-ph-x-10-bulto-12x10---det--FAMN403",
-          "ean": "7702027042010",
-          "producto": "Toallas Nosotras de maternidad 10 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/femeninas-boos-neceser-lumiere-edp-deo--det--2910ZOF20",
-          "ean": "7798332020157",
-          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/pastas-gel-sri-sri-pasta-dental-ayurvedica-libre-de-fluor-x-50gr--det--23005",
-          "ean": "8906038783224",
-          "producto": "Crema dental Sudanta cuidado total 50 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-fructis-hair-food-acondicionador-300ml-coco--det--21800970",
-          "ean": "7509552874129",
-          "producto": "Acondicionador Hair Food Coco Fructis Garnier 300 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/pastas-enjuagues-sensodyne-proesmalte-junior-90-gr--det--712600008",
-          "ean": "7794640173585",
-          "producto": "Crema dental Sensodyne Kids proesmalte 90 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/pierna-ptm-rodillera-abierta-corta-ptm-universal--det--p10.r7",
-          "ean": "7798094548395",
-          "producto": "Rodillera Deportiva Profit Color Negro",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/femeninas-pr-ne-eau-de-parfum-50ml-pr-ne-4--det--299PR4969",
-          "ean": "7791600049690",
-          "producto": "Perfume De Mujer Prune Iv 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-317-kit-men-de-coloracion-4-castaNo--det--201040400",
-          "ean": "7792321011409",
-          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/favoritos.php?tipovista=lista&tipoorden=asc&inicio=48",
-          "ean": "7792321011409",
-          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-0-5-rojo-fuego--det--201010050",
-          "ean": "7792321003527",
-          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790033342125",
-          "nombre": "Elvive Acondicionador X 400Ml Colageno Lifter",
-          "marca": "Elvive",
-          "precio": "null",
-          "cat1": "null",
-          "cat2": "null",
-          "imagen": "https://www.farmax.com.ar/images/000000021098908301843210989083.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/listar.php?s=catalogos&c=39",
-          "productos.php?amp;expand=SI"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "angelitagolosinas.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 25,
+      "cantidad_urls_verificadas": 26,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
         "Meta tag",
         "Texto visible HTML"
       ],
@@ -18569,6 +18356,28 @@
             "Texto visible HTML"
           ],
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://angelitagolosinas.com.ar/Jabon_De_Tocador_Duc_110Gr_Hidrative_Cod_15217_-15217.shtml",
+          "ean": "7790828104907",
+          "eans_asociados": [
+            "7790828104907"
+          ],
+          "producto": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790828104907": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -18586,6 +18395,308 @@
         },
         "urls_categorias_muestra": [
           "/golosinas_golosinas_productos_regionales_____________0-1-17-29-0.htm"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmax.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 25,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-400ml-colageno-lifter--det--210989083",
+          "ean": "7790033342125",
+          "producto": "Acondicionador Collagen Lifter 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/unas-cutex-quitaesmalte-hipoalergenico-glicerina-100-ml---det--2683666300",
+          "ean": "7790416066631",
+          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/cuidado-femenino-tena-mujer-prot-discreet-natural-care-sin-alas-x15-bulto-36x15---det--FAMT217",
+          "ean": "7790770602865",
+          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-shampoo-x-200ml-glycolic-cristal--det--210989074",
+          "ean": "7790033338203",
+          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-200ml-glycolic-cristal--det--210989076",
+          "ean": "7790033338180",
+          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-alicate-de-cuticula--det--857a600",
+          "ean": "7796733098508",
+          "producto": "Alicate Para Cutícula Apper",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/proteccion-solar-nivea-sun-facial-ultra-light-daily-fluid-fps-50-40ml-tono-medio--det--10595289",
+          "ean": "4006000172521",
+          "producto": "Protector Solar Facial Nivea Sun Medio F50 + 40ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-capilatis-shampoo-brillo-exttremo-x-420-ml--det--CAPI0140010",
+          "ean": "7792640001402",
+          "producto": "Shampoo Capilatis Brillo Extremo 410 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-5-castaNo-claro--det--201010500",
+          "ean": "7792321003176",
+          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-cuidado-del-cabello--prod--66",
+          "ean": "7792321003176",
+          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/termometros-silfab-termometro-clinico-digital-cta301-c--det--32CTA301-C",
+          "ean": "4580193651389",
+          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-cepillo-de-uNas--det--857a1091",
+          "ean": "7796733098553",
+          "producto": "Cepillo Para Uñas Apper",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/tratamientos-elvive-crema-de-tratamiento-x-300gr-colageno-lifter--det--210989085",
+          "ean": "7790033342149",
+          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/anti-edad-eucerin-elasticity-filler-crema-de-dia-x-50-ml---det--1047969",
+          "ean": "4005900324016",
+          "producto": "Crema Facial De Dia Eucerin Hyaluron Filler Spf15 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/alimentos-saludables-laddu-bocadito-avellanas-x-12--det--231013",
+          "ean": "7798366050113",
+          "producto": "Bocadito de avellanas y datiles Laddubar 22 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/cuidado-femenino-nosotras-maternidad-toallas-tela-ph-x-10-bulto-12x10---det--FAMN403",
+          "ean": "7702027042010",
+          "producto": "Toallas Nosotras de maternidad 10 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/femeninas-boos-neceser-lumiere-edp-deo--det--2910ZOF20",
+          "ean": "7798332020157",
+          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/pastas-gel-sri-sri-pasta-dental-ayurvedica-libre-de-fluor-x-50gr--det--23005",
+          "ean": "8906038783224",
+          "producto": "Crema dental Sudanta cuidado total 50 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-fructis-hair-food-acondicionador-300ml-coco--det--21800970",
+          "ean": "7509552874129",
+          "producto": "Acondicionador Hair Food Coco Fructis Garnier 300 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/pastas-enjuagues-sensodyne-proesmalte-junior-90-gr--det--712600008",
+          "ean": "7794640173585",
+          "producto": "Crema dental Sensodyne Kids proesmalte 90 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/pierna-ptm-rodillera-abierta-corta-ptm-universal--det--p10.r7",
+          "ean": "7798094548395",
+          "producto": "Rodillera Deportiva Profit Color Negro",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/femeninas-pr-ne-eau-de-parfum-50ml-pr-ne-4--det--299PR4969",
+          "ean": "7791600049690",
+          "producto": "Perfume De Mujer Prune Iv 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-317-kit-men-de-coloracion-4-castaNo--det--201040400",
+          "ean": "7792321011409",
+          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/favoritos.php?tipovista=lista&tipoorden=asc&inicio=48",
+          "ean": "7792321011409",
+          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-0-5-rojo-fuego--det--201010050",
+          "ean": "7792321003527",
+          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790033342125",
+          "nombre": "Elvive Acondicionador X 400Ml Colageno Lifter",
+          "marca": "Elvive",
+          "precio": "null",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "https://www.farmax.com.ar/images/000000021098908301843210989083.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/listar.php?s=catalogos&c=39",
+          "productos.php?amp;expand=SI"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -21617,6 +21728,241 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "supermaxi.com",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.supermaxi.com/producto/esponja-para-limpieza-max-multiuso-go-unidad-1833337",
+          "ean": "7792459161021",
+          "producto": "Esponja Go max multiuso 1 u",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/vino-tinto-malbec-trapiche-750-ml-337886",
+          "ean": "7790240017045",
+          "producto": "Vino Alaris Malbec x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/vino-tinto-roble-cabernet-sauvignon-san-gimignano-750-ml-339450",
+          "ean": "7798094121109",
+          "producto": "Vino San Gimignano Cabernet Sauvignon Roble X 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/chocolate-en-tableta-con-galleta-y-mani-nestle-choco-trio-90-g-1774580",
+          "ean": "7891000377642",
+          "producto": "Chocolate Choco Trio Maní 90 Grs Nestlé®",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/jarro-pergamino-0691al36-cristar-unidad-1069786",
+          "ean": "7702147259916",
+          "producto": "Jarro Mug De Vidrio Pergamino 312 Cc",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/lanzador-dinosaurio-teamsterz-incluye-1-vehiculo-1507379",
+          "ean": "5050841727111",
+          "producto": "Pista De Autos Wabro Teamsterz Dino Launcher Con 1 Auto",
+          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/espatula-para-hamburguesa-de-acero-inoxidable-tramontina-unidad-1821896",
+          "ean": "7891112324565",
+          "producto": "Espatula Hamburguesa Tramontina",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/filtros-de-aspiradora-erg21-a-erg-24-electrolux-x-2-uds-1693133",
+          "ean": "7896347161053",
+          "producto": "Kit de Filtros para Aspiradoras Ergorápido ERG10 al ERG25 (FEE10)",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/cerveza-alemana-sin-alcohol-oettinger-500-ml-1877452",
+          "ean": "4014086020407",
+          "producto": "Cerveza Sin Alcohol 500 Ml Oettinger Cerveza Importada Alcoholfree X 500 Ml Oettinger",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/alimento-humedo-para-perros-adultos-multiproteina-dog-chow-85-g-2008921",
+          "ean": "7891000423318",
+          "producto": "Alimento para perro húmedo Dog Chow adulto multi proteína 85g",
+          "rubro": "Mascotas > Alimento para Perros",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/sonajero-pajarito-winfun-para-bebe-1445348",
+          "ean": "4895038502406",
+          "producto": "Sonajero pajaro",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/vino-blanco-chardonnay-trapiche-750-ml-337903",
+          "ean": "7790240072792",
+          "producto": "Vino blanco Chardonnay Reserva Trapiche 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/plato-hondo-olivo-concreto-corona-611-1-ml-1828500",
+          "ean": "7702484310882",
+          "producto": "Bowl 611.1cc Olivo",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/plastilina-moldeable-color-blanca-pelikan-180-g-1534614",
+          "ean": "7501015211144",
+          "producto": "Plastilina Blanco 180 Gr Pelikan",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/galletas-dulces-de-avena-y-pasas-frutigran-175-gr-1019164",
+          "ean": "7790045000808",
+          "producto": "Galletitas avena y pasas Frutigran 175 grs",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/vino-tinto-argentino-malbec-finca-la-linda-la-linda-750-ml-1633366",
+          "ean": "7791203003341",
+          "eans_asociados": [
+            "7791203003341"
+          ],
+          "producto": "Vino tinto Malbec La Linda en botella 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791203003341": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7792459161021",
+          "nombre": "Esponja Para Limpieza Max Multiuso GO! Unidad",
+          "marca": "Go!",
+          "precio": "0.49",
+          "cat1": "Mantenimiento del hogar",
+          "cat2": "Limpieza y desinfección del hogar",
+          "imagen": "https://storage.googleapis.com/cf-max/items/igm/1500x1500/7792459161021-1.png"
+        },
+        "urls_categorias_muestra": [
+          "/catalogo/mantenimiento-del-hogar",
+          "/catalogo/mantenimiento-del-hogar/limpieza-y-desinfeccion-del-hogar",
+          "/catalogo/mantenimiento-del-hogar/limpieza-y-desinfeccion-del-hogar/panos-esponjas-y-estropajos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "distribuidoranimax.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 15,
@@ -21809,218 +22155,6 @@
           "https://distribuidoranimax.com.ar/categorias/2/2_71/",
           "https://distribuidoranimax.com.ar/categorias/4/",
           "https://distribuidoranimax.com.ar/categorias/11/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "supermaxi.com",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 15,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.supermaxi.com/producto/esponja-para-limpieza-max-multiuso-go-unidad-1833337",
-          "ean": "7792459161021",
-          "producto": "Esponja Go max multiuso 1 u",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/vino-tinto-malbec-trapiche-750-ml-337886",
-          "ean": "7790240017045",
-          "producto": "Vino Alaris Malbec x 750cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/vino-tinto-roble-cabernet-sauvignon-san-gimignano-750-ml-339450",
-          "ean": "7798094121109",
-          "producto": "Vino San Gimignano Cabernet Sauvignon Roble X 750cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/chocolate-en-tableta-con-galleta-y-mani-nestle-choco-trio-90-g-1774580",
-          "ean": "7891000377642",
-          "producto": "Chocolate Choco Trio Maní 90 Grs Nestlé®",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/jarro-pergamino-0691al36-cristar-unidad-1069786",
-          "ean": "7702147259916",
-          "producto": "Jarro Mug De Vidrio Pergamino 312 Cc",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/lanzador-dinosaurio-teamsterz-incluye-1-vehiculo-1507379",
-          "ean": "5050841727111",
-          "producto": "Pista De Autos Wabro Teamsterz Dino Launcher Con 1 Auto",
-          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/espatula-para-hamburguesa-de-acero-inoxidable-tramontina-unidad-1821896",
-          "ean": "7891112324565",
-          "producto": "Espatula Hamburguesa Tramontina",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/filtros-de-aspiradora-erg21-a-erg-24-electrolux-x-2-uds-1693133",
-          "ean": "7896347161053",
-          "producto": "Kit de Filtros para Aspiradoras Ergorápido ERG10 al ERG25 (FEE10)",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/cerveza-alemana-sin-alcohol-oettinger-500-ml-1877452",
-          "ean": "4014086020407",
-          "producto": "Cerveza Sin Alcohol 500 Ml Oettinger Cerveza Importada Alcoholfree X 500 Ml Oettinger",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/alimento-humedo-para-perros-adultos-multiproteina-dog-chow-85-g-2008921",
-          "ean": "7891000423318",
-          "producto": "Alimento para perro húmedo Dog Chow adulto multi proteína 85g",
-          "rubro": "Mascotas > Alimento para Perros",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/sonajero-pajarito-winfun-para-bebe-1445348",
-          "ean": "4895038502406",
-          "producto": "Sonajero pajaro",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/vino-blanco-chardonnay-trapiche-750-ml-337903",
-          "ean": "7790240072792",
-          "producto": "Vino blanco Chardonnay Reserva Trapiche 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/plato-hondo-olivo-concreto-corona-611-1-ml-1828500",
-          "ean": "7702484310882",
-          "producto": "Bowl 611.1cc Olivo",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/plastilina-moldeable-color-blanca-pelikan-180-g-1534614",
-          "ean": "7501015211144",
-          "producto": "Plastilina Blanco 180 Gr Pelikan",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/galletas-dulces-de-avena-y-pasas-frutigran-175-gr-1019164",
-          "ean": "7790045000808",
-          "producto": "Galletitas avena y pasas Frutigran 175 grs",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7792459161021",
-          "nombre": "Esponja Para Limpieza Max Multiuso GO! Unidad",
-          "marca": "Go!",
-          "precio": "0.49",
-          "cat1": "Mantenimiento del hogar",
-          "cat2": "Limpieza y desinfección del hogar",
-          "imagen": "https://storage.googleapis.com/cf-max/items/igm/1500x1500/7792459161021-1.png"
-        },
-        "urls_categorias_muestra": [
-          "/catalogo/mantenimiento-del-hogar",
-          "/catalogo/mantenimiento-del-hogar/limpieza-y-desinfeccion-del-hogar",
-          "/catalogo/mantenimiento-del-hogar/limpieza-y-desinfeccion-del-hogar/panos-esponjas-y-estropajos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -22657,6 +22791,222 @@
           "https://cuspide.com/categoria-producto/infantil-y-juvenil/",
           "https://cuspide.com/categoria-producto/infantil-y-juvenil/literatura-infantil-y-juvenil/",
           "https://cuspide.com/categoria-producto/artes/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "atomoconviene.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 15,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/67557-fideos-guiseros-lucchetti-penne-rigate-500-grs--7790070336361.html",
+          "ean": "7790070336361",
+          "producto": "Fideos penne rigate N45 Lucchetti 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/quesos-untables/44529-queso-untable-tonadita-jamon-180-grs--7798060852990.html",
+          "ean": "7798060852990",
+          "producto": "Queso Untable Tonadita Jamón 180 G",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/leches-larga-vida/10529-leche-u-a-t--las-tres-ninas-con-proteinas-1-lts---7798338291803.html",
+          "ean": "7798338291803",
+          "producto": "Leche Descremada Las Tres Niñas Con Proteína 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/arroz/3865-arroz-integral-ala---1000-grs--7791120098888.html",
+          "ean": "7791120098888",
+          "producto": "Arroz Integral 1 Kg Molinos Ala Arroz Molinos Ala Integral X1kg",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/mayonesa/86411-mayonesa-hellmann-s-clasica-237-grs--7794000006065.html",
+          "ean": "7794000006065",
+          "producto": "Mayonesa Hellmann's Clásica Sin Tacc Doypack 237 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/especias/42824-especias-alicante-albahaca-st-20-grs--7790150413005.html",
+          "ean": "7790150413005",
+          "producto": "Albahaca Alicante en sobre 20 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/24002-fideos-guiseros-san-agustin-rigatti-500-grs--7792180005052.html",
+          "ean": "7792180005052",
+          "producto": "Fideos San Agustin Rigatti x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/especias/21930-pimienta-reina-mora-molida-negra-25-grs--7794268004896.html",
+          "ean": "7794268004896",
+          "producto": "Pimienta Negra Reina Mora X 25 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/limpieza-de-bano/6018-limpiad-bano-lysoform-gatillo-500-ml---7790520999252.html",
+          "ean": "7790520999252",
+          "producto": "Limpiador Desinfectante Baño Gatillo 500 Ml Lysoform",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/jabon-en-pan/95991-jabon-en-pan-argentino-blanco-150-grs--7794218106854.html",
+          "ean": "7794218106854",
+          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/cereales/3350-cereal-yari-almoh-rell-choc-180-grs--7794571000653.html",
+          "ean": "7794571000653",
+          "producto": "Almohaditas Yari Rellenas Chocolat 180gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/bizcochuelos-brownies-y-tortas/41312-bizcochue-p-pre-favorita-vainilla-forti-450-grs--7790070417282.html",
+          "ean": "7790070417282",
+          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/mostaza/24477-mostaza-natura-dp-250-cc---7791866004211.html",
+          "ean": "7791866004211",
+          "producto": "Mostaza Natura 250 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/caramelos-gomitas-y-chupetines/86202-caramelos-flynn-paff-uva-128-grs--7790380029007.html",
+          "ean": "7790380029007",
+          "eans_asociados": [
+            "7790380029007"
+          ],
+          "producto": "Caramelos masticables Flynn Paff uva 128 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790380029007": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/jabones/13900-jabon-tocador-duc-hidratante-110-grs--7790828104907.html",
+          "ean": "7790828104907",
+          "eans_asociados": [
+            "7790828104907"
+          ],
+          "producto": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790828104907": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790070336361",
+          "nombre": "FIDEOS GUISEROS LUCCHETTI PENNE RIGATE 500 GRS",
+          "marca": "LUCCHETTI",
+          "precio": "1746",
+          "cat1": "ALMACÉN",
+          "cat2": "PASTAS",
+          "imagen": "https://atomoconviene.com/atomo-ecommerce/66186-large_default/fideos-guiseros-lucchetti-penne-rigate-500-grs-.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://atomoconviene.com/atomo-ecommerce/152-productos-de-afeitar",
+          "https://atomoconviene.com/atomo-ecommerce/208-productos-para-lavavajillas"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -23940,173 +24290,173 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "atomoconviene.com",
-      "plataforma": "PrestaShop",
+      "dominio": "borrachines.com.ar",
+      "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 14,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
-        "Meta tag"
+        "Texto visible HTML"
       ],
       "urls_muestra": [
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/67557-fideos-guiseros-lucchetti-penne-rigate-500-grs--7790070336361.html",
-          "ean": "7790070336361",
-          "producto": "Fideos penne rigate N45 Lucchetti 500 g",
-          "rubro": "Almacén > Pastas Secas",
+          "url": "https://borrachines.com.ar/producto/santa-julia-reserva-malbec-750ml/",
+          "ean": "7791728247671",
+          "producto": "Vino Tinto Santa Julia Reserva Malbec 750ml",
+          "rubro": "Bebidas > Vinos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/quesos-untables/44529-queso-untable-tonadita-jamon-180-grs--7798060852990.html",
-          "ean": "7798060852990",
-          "producto": "Queso Untable Tonadita Jamón 180 G",
-          "rubro": "Frescos y Lácteos > Quesos",
+          "url": "https://borrachines.com.ar/producto/havana-club-3-anos-750ml/",
+          "ean": "7792410532433",
+          "producto": "Ron Havana Club Blanco 750cc",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/leches-larga-vida/10529-leche-u-a-t--las-tres-ninas-con-proteinas-1-lts---7798338291803.html",
-          "ean": "7798338291803",
-          "producto": "Leche Descremada Las Tres Niñas Con Proteína 1l",
-          "rubro": "Frescos y Lácteos > Leches",
+          "url": "https://borrachines.com.ar/producto/saint-felicien-malbec-750ml/",
+          "ean": "7794450088581",
+          "producto": "Vino Tinto Saint Felicien Malbec 750 Cc",
+          "rubro": "Bebidas > Vinos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/arroz/3865-arroz-integral-ala---1000-grs--7791120098888.html",
-          "ean": "7791120098888",
-          "producto": "Arroz Integral 1 Kg Molinos Ala Arroz Molinos Ala Integral X1kg",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "url": "https://borrachines.com.ar/producto/nieto-senetiner-extra-brut-750ml/",
+          "ean": "7790070761033",
+          "producto": "Espumante Nieto Senetiner Extra Brut 750 Ml",
+          "rubro": "Bebidas > Espumantes y Sidras",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/mayonesa/86411-mayonesa-hellmann-s-clasica-237-grs--7794000006065.html",
-          "ean": "7794000006065",
-          "producto": "Mayonesa Hellmann's Clásica Sin Tacc Doypack 237 Gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
+          "url": "https://borrachines.com.ar/producto/emilia-dulce-natural-rose-malbec-750ml/",
+          "ean": "7790070760739",
+          "producto": "Vino Malbec Rose Emilia 750 Ml",
+          "rubro": "Bebidas > Vinos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/especias/42824-especias-alicante-albahaca-st-20-grs--7790150413005.html",
-          "ean": "7790150413005",
-          "producto": "Albahaca Alicante en sobre 20 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
+          "url": "https://borrachines.com.ar/producto/smirnoff-clasico-n21-triple-destilled-700ml/",
+          "ean": "7791250001345",
+          "producto": "Vodka Smirnoff 700 Ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/24002-fideos-guiseros-san-agustin-rigatti-500-grs--7792180005052.html",
-          "ean": "7792180005052",
-          "producto": "Fideos San Agustin Rigatti x 500gr",
-          "rubro": "Almacén > Pastas Secas",
+          "url": "https://borrachines.com.ar/producto/vino-tinto-alma-mora-syrah-750ml-finca-las-moras/",
+          "ean": "7790240042092",
+          "producto": "Vino Tinto Alma Mora Syrah 750 Ml",
+          "rubro": "Bebidas > Vinos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/especias/21930-pimienta-reina-mora-molida-negra-25-grs--7794268004896.html",
-          "ean": "7794268004896",
-          "producto": "Pimienta Negra Reina Mora X 25 Gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
+          "url": "https://borrachines.com.ar/producto/smirnoff-raspberry-700ml/",
+          "ean": "7791250001871",
+          "producto": "Vodka Smirnoff Raspberry 700 Ml Vodka Sabor Raspberry 700 Ml Smirnoff",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/limpieza-de-bano/6018-limpiad-bano-lysoform-gatillo-500-ml---7790520999252.html",
-          "ean": "7790520999252",
-          "producto": "Limpiador Desinfectante Baño Gatillo 500 Ml Lysoform",
-          "rubro": "Limpieza > Limpieza de Baño",
+          "url": "https://borrachines.com.ar/producto/carpano-rosso-classico-950ml/",
+          "ean": "7790290008192",
+          "producto": "Vermouth Rosso 950 Ml Carpano Vermouth Carpano Rosso 950 Ml",
+          "rubro": "Bebidas > Aperitivos y Licores",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/jabon-en-pan/95991-jabon-en-pan-argentino-blanco-150-grs--7794218106854.html",
-          "ean": "7794218106854",
-          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
+          "url": "https://borrachines.com.ar/producto/vino-tinto-san-felipe-roble-cabernet-sauvignon-750ml-mendoza/",
+          "ean": "7790577002400",
+          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
+          "rubro": "Bebidas > Vinos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/cereales/3350-cereal-yari-almoh-rell-choc-180-grs--7794571000653.html",
-          "ean": "7794571000653",
-          "producto": "Almohaditas Yari Rellenas Chocolat 180gr",
-          "rubro": "Almacén > Cereales y Barritas",
+          "url": "https://borrachines.com.ar/producto/estiba-malbec-750ml/",
+          "ean": "7794450090959",
+          "producto": "Vino Tinto Estiba I Malbec 750 Cc",
+          "rubro": "Bebidas > Vinos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/bizcochuelos-brownies-y-tortas/41312-bizcochue-p-pre-favorita-vainilla-forti-450-grs--7790070417282.html",
-          "ean": "7790070417282",
-          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "url": "https://borrachines.com.ar/producto/martini-rosso-l-1000ml/",
+          "ean": "7790950134810",
+          "producto": "Aperitivo Martini rosso 1 l",
+          "rubro": "Bebidas > Aperitivos y Licores",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/mostaza/24477-mostaza-natura-dp-250-cc---7791866004211.html",
-          "ean": "7791866004211",
-          "producto": "Mostaza Natura 250 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
+          "url": "https://borrachines.com.ar/producto/paz-vinedos-antiguos-malbec-750ml/",
+          "ean": "7790240093780",
+          "producto": "Vino tinto Malbec Paz 750 ml",
+          "rubro": "Bebidas > Vinos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://atomoconviene.com/atomo-ecommerce/caramelos-gomitas-y-chupetines/86202-caramelos-flynn-paff-uva-128-grs--7790380029007.html",
-          "ean": "7790380029007",
+          "url": "https://borrachines.com.ar/producto/la-linda-malbec-750ml/",
+          "ean": "7791203003341",
           "eans_asociados": [
-            "7790380029007"
+            "7791203003341"
           ],
-          "producto": "Caramelos masticables Flynn Paff uva 128 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
+          "producto": "Vino tinto Malbec La Linda en botella 750 ml",
+          "rubro": "Bebidas > Vinos",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7790380029007": {
+            "7791203003341": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -24119,17 +24469,18 @@
         "motivo_descarte": "",
         "estrategia_recomendada": "json_ld",
         "campos_detectados": {
-          "ean": "7790070336361",
-          "nombre": "FIDEOS GUISEROS LUCCHETTI PENNE RIGATE 500 GRS",
-          "marca": "LUCCHETTI",
-          "precio": "1746",
-          "cat1": "ALMACÉN",
-          "cat2": "PASTAS",
-          "imagen": "https://atomoconviene.com/atomo-ecommerce/66186-large_default/fideos-guiseros-lucchetti-penne-rigate-500-grs-.jpg"
+          "ean": "7790577002400",
+          "nombre": "Vino Tinto San Felipe Roble Cabernet Sauvignon 750ml Mendoza",
+          "marca": "San Felipe",
+          "precio": "6300.63",
+          "cat1": "CEPAS",
+          "cat2": "Cabernet Sauvignon",
+          "imagen": "https://borrachines.com.ar/wp-content/uploads/Vino-Tinto-San-Felipe-Roble-Cabernet-Sauvignon-750ml-WEB-jpg.jpg"
         },
         "urls_categorias_muestra": [
-          "https://atomoconviene.com/atomo-ecommerce/152-productos-de-afeitar",
-          "https://atomoconviene.com/atomo-ecommerce/208-productos-para-lavavajillas"
+          "https://borrachines.com.ar/categoria-producto/aguas/",
+          "https://borrachines.com.ar/categoria-producto/combos/",
+          "https://borrachines.com.ar/categoria-producto/vinos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -24458,180 +24809,6 @@
         "urls_categorias_muestra": [
           "productos_listado/bebes-y-niaos_accesorios/1-31",
           "productos_listado/cuidado-capilar_coloracion-y-oxidantes/2-16"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "borrachines.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 13,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://borrachines.com.ar/producto/santa-julia-reserva-malbec-750ml/",
-          "ean": "7791728247671",
-          "producto": "Vino Tinto Santa Julia Reserva Malbec 750ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/havana-club-3-anos-750ml/",
-          "ean": "7792410532433",
-          "producto": "Ron Havana Club Blanco 750cc",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/saint-felicien-malbec-750ml/",
-          "ean": "7794450088581",
-          "producto": "Vino Tinto Saint Felicien Malbec 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/nieto-senetiner-extra-brut-750ml/",
-          "ean": "7790070761033",
-          "producto": "Espumante Nieto Senetiner Extra Brut 750 Ml",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/emilia-dulce-natural-rose-malbec-750ml/",
-          "ean": "7790070760739",
-          "producto": "Vino Malbec Rose Emilia 750 Ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/smirnoff-clasico-n21-triple-destilled-700ml/",
-          "ean": "7791250001345",
-          "producto": "Vodka Smirnoff 700 Ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/vino-tinto-alma-mora-syrah-750ml-finca-las-moras/",
-          "ean": "7790240042092",
-          "producto": "Vino Tinto Alma Mora Syrah 750 Ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/smirnoff-raspberry-700ml/",
-          "ean": "7791250001871",
-          "producto": "Vodka Smirnoff Raspberry 700 Ml Vodka Sabor Raspberry 700 Ml Smirnoff",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/carpano-rosso-classico-950ml/",
-          "ean": "7790290008192",
-          "producto": "Vermouth Rosso 950 Ml Carpano Vermouth Carpano Rosso 950 Ml",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/vino-tinto-san-felipe-roble-cabernet-sauvignon-750ml-mendoza/",
-          "ean": "7790577002400",
-          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/estiba-malbec-750ml/",
-          "ean": "7794450090959",
-          "producto": "Vino Tinto Estiba I Malbec 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/martini-rosso-l-1000ml/",
-          "ean": "7790950134810",
-          "producto": "Aperitivo Martini rosso 1 l",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/paz-vinedos-antiguos-malbec-750ml/",
-          "ean": "7790240093780",
-          "producto": "Vino tinto Malbec Paz 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790577002400",
-          "nombre": "Vino Tinto San Felipe Roble Cabernet Sauvignon 750ml Mendoza",
-          "marca": "San Felipe",
-          "precio": "6300.63",
-          "cat1": "CEPAS",
-          "cat2": "Cabernet Sauvignon",
-          "imagen": "https://borrachines.com.ar/wp-content/uploads/Vino-Tinto-San-Felipe-Roble-Cabernet-Sauvignon-750ml-WEB-jpg.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://borrachines.com.ar/categoria-producto/aguas/",
-          "https://borrachines.com.ar/categoria-producto/combos/",
-          "https://borrachines.com.ar/categoria-producto/vinos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -33899,6 +34076,106 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "vitis.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://vitis.com.ar/producto/luigi-bosca-gewurztraminer-500-cc/",
+          "ean": "7791203000791",
+          "producto": "Vino Luigi Bosca Gewurztraiminer Botella 500 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://vitis.com.ar/producto/toia-gran-malbec-750-cc/",
+          "ean": "7797942007718",
+          "producto": "Vino Putruele Toia Gran Malbec 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://vitis.com.ar/producto/navarro-correas-coleccion-privada-merlot-750-cc/",
+          "ean": "7791250001703",
+          "producto": "Vino Tinto Lcp Merlot 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://vitis.com.ar/producto/paz-malbec-750-cc/",
+          "ean": "7790240093780",
+          "producto": "Vino tinto Malbec Paz 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://vitis.com.ar/producto/las-perdices-partridge-cabernet-sauvignon-750-cc/",
+          "ean": "7798123971316",
+          "eans_asociados": [
+            "7798123971316"
+          ],
+          "producto": "Vino Partridge Cabernet Sauvignon x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798123971316": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791203000791",
+          "nombre": "LUIGI BOSCA GEWÜRZTRAMINER 500 CC",
+          "marca": "LUIGI BOSCA",
+          "precio": "48800.00",
+          "cat1": "PROMOS",
+          "cat2": "VINOS",
+          "imagen": "https://vitis.com.ar/wp-content/uploads/2025/10/Luigi-Bosca-Gewurztraminer-Granos-Nobles.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://vitis.com.ar/categoria-producto/vinos/",
+          "https://vitis.com.ar/categoria-producto/espumantes/",
+          "https://vitis.com.ar/categoria-producto/whiskys/",
+          "https://vitis.com.ar/categoria-producto/promos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "menorprecio.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -36463,84 +36740,6 @@
           "imagen": "https://farmapalacio.com/wp-content/uploads/2026/09/TOALLAS-NOSOTRAS-MATERNIDAD-TELA-10-UDS-200038644-1.jpg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "vitis.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://vitis.com.ar/producto/luigi-bosca-gewurztraminer-500-cc/",
-          "ean": "7791203000791",
-          "producto": "Vino Luigi Bosca Gewurztraiminer Botella 500 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://vitis.com.ar/producto/toia-gran-malbec-750-cc/",
-          "ean": "7797942007718",
-          "producto": "Vino Putruele Toia Gran Malbec 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://vitis.com.ar/producto/navarro-correas-coleccion-privada-merlot-750-cc/",
-          "ean": "7791250001703",
-          "producto": "Vino Tinto Lcp Merlot 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://vitis.com.ar/producto/paz-malbec-750-cc/",
-          "ean": "7790240093780",
-          "producto": "Vino tinto Malbec Paz 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791203000791",
-          "nombre": "LUIGI BOSCA GEWÜRZTRAMINER 500 CC",
-          "marca": "LUIGI BOSCA",
-          "precio": "48800.00",
-          "cat1": "PROMOS",
-          "cat2": "VINOS",
-          "imagen": "https://vitis.com.ar/wp-content/uploads/2025/10/Luigi-Bosca-Gewurztraminer-Granos-Nobles.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://vitis.com.ar/categoria-producto/vinos/",
-          "https://vitis.com.ar/categoria-producto/espumantes/",
-          "https://vitis.com.ar/categoria-producto/whiskys/",
-          "https://vitis.com.ar/categoria-producto/promos/"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -40589,6 +40788,91 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "holleysfinefoods.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.holleysfinefoods.com/products/crisps-and-snacks/crisps-and-tortillas/torres-iberian-ham-flavoured-premium-potato-chips-150g/",
+          "ean": "8426944021253",
+          "producto": "Papas Fritas Sabor Jamón Ibérico 150 Grs Torres Papas Fritas Torres Jamon Iberico 150gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.holleysfinefoods.com/products/canned-and-preserved/tomatoes/mutti-passata-jar-400g/",
+          "ean": "8005110630408",
+          "producto": "Pure De Tomate Mutti Passata 400 Gr",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.holleysfinefoods.com/products/europe/mediterranean/garofalo-spaghetti-500g/",
+          "ean": "8000139910142",
+          "eans_asociados": [
+            "8000139910142"
+          ],
+          "producto": "Fideos spaghetti Garofalo en bolsa 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8000139910142": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8426944021253",
+          "nombre": "TORRES Iberian Ham Flavoured Premium Potato Chips 150g",
+          "marca": "TORRES",
+          "precio": "5.49",
+          "cat1": "crisps-and-snacks",
+          "cat2": "crisps-and-tortillas",
+          "imagen": "https://www.holleysfinefoods.com/_productimages/5231799/1000_tor354.avif"
+        },
+        "urls_categorias_muestra": [
+          "/wholesale-food/confectionery/sweets/medicated-sweets/",
+          "/wholesale-food/pantry/store-cupboard/",
+          "/wholesale-food/pantry/store-cupboard/cooking-sauce/",
+          "/wholesale-food/pantry/store-cupboard/easy-meals/",
+          "/wholesale-food/pantry/store-cupboard/gravy-and-stocks/",
+          "/wholesale-food/pantry/store-cupboard/ingredients/",
+          "/wholesale-food/pantry/store-cupboard/non-foods/",
+          "/wholesale-food/pantry/store-cupboard/oils-and-fats/",
+          "/wholesale-food/pantry/store-cupboard/pasta-and-noodles/",
+          "/wholesale-food/pantry/store-cupboard/pour-over-sauces/",
+          "/wholesale-food/pantry/store-cupboard/rice-grains-and-pulses/",
+          "/wholesale-food/pantry/store-cupboard/stuffing/",
+          "/wholesale-food/pantry/store-cupboard/vinegar/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -41868,69 +42152,6 @@
           "https://www.tiendaitec.com/ARTICULOS/CAT_ID=246/SCAT_ID=-1/SCA_ID=-1/m=0/BUS=/itec.aspx",
           "https://www.tiendaitec.com/ARTICULOS/CAT_ID=335/SCAT_ID=-1/SCA_ID=-1/m=0/BUS=/itec.aspx",
           "https://www.tiendaitec.com/ARTICULOS/CAT_ID=336/SCAT_ID=-1/SCA_ID=-1/m=0/BUS=/itec.aspx"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "holleysfinefoods.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.holleysfinefoods.com/products/crisps-and-snacks/crisps-and-tortillas/torres-iberian-ham-flavoured-premium-potato-chips-150g/",
-          "ean": "8426944021253",
-          "producto": "Papas Fritas Sabor Jamón Ibérico 150 Grs Torres Papas Fritas Torres Jamon Iberico 150gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.holleysfinefoods.com/products/canned-and-preserved/tomatoes/mutti-passata-jar-400g/",
-          "ean": "8005110630408",
-          "producto": "Pure De Tomate Mutti Passata 400 Gr",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8426944021253",
-          "nombre": "TORRES Iberian Ham Flavoured Premium Potato Chips 150g",
-          "marca": "TORRES",
-          "precio": "5.49",
-          "cat1": "crisps-and-snacks",
-          "cat2": "crisps-and-tortillas",
-          "imagen": "https://www.holleysfinefoods.com/_productimages/5231799/1000_tor354.avif"
-        },
-        "urls_categorias_muestra": [
-          "/wholesale-food/confectionery/sweets/medicated-sweets/",
-          "/wholesale-food/pantry/store-cupboard/",
-          "/wholesale-food/pantry/store-cupboard/cooking-sauce/",
-          "/wholesale-food/pantry/store-cupboard/easy-meals/",
-          "/wholesale-food/pantry/store-cupboard/gravy-and-stocks/",
-          "/wholesale-food/pantry/store-cupboard/ingredients/",
-          "/wholesale-food/pantry/store-cupboard/non-foods/",
-          "/wholesale-food/pantry/store-cupboard/oils-and-fats/",
-          "/wholesale-food/pantry/store-cupboard/pasta-and-noodles/",
-          "/wholesale-food/pantry/store-cupboard/pour-over-sauces/",
-          "/wholesale-food/pantry/store-cupboard/rice-grains-and-pulses/",
-          "/wholesale-food/pantry/store-cupboard/stuffing/",
-          "/wholesale-food/pantry/store-cupboard/vinegar/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -46414,6 +46635,145 @@
           "/shop/hogar-PC46887",
           "/shop/maquillaje-PC46770",
           "/shop/nutricion-PC46766"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "ferreterialavalle.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://ferreterialavalle.com/topetina-rectangular-x-2-unidades-diler-transparente",
+          "ean": "7797622100302",
+          "producto": "Topetina Rectangular Trans Diler",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ferreterialavalle.com/plafon-de-iluminacion-led-redondo-exterior-24w-luz-fria-aro-blanco",
+          "ean": "7798347085882",
+          "eans_asociados": [
+            "7798347085882"
+          ],
+          "producto": "Plafón LED Backlight 24W Luz Fría Redondo 30 Cm Candela",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798347085882": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7797622100302",
+          "nombre": "Topetina rectangular x 2 unidades diler TRANSPARENTE",
+          "marca": "",
+          "precio": "3219",
+          "cat1": "Herrajes",
+          "cat2": "Topes y fieltros autoadhesivos",
+          "imagen": "https://ss-cnt-001c.esmsv.com/r/content/host2/8b90b88c69dce146492091346a347f8b//img/products/product-image-28540.png"
+        },
+        "urls_categorias_muestra": [
+          "https://ferreterialavalle.com/es-ar/productos",
+          "https://ferreterialavalle.com/es-ar/herrajes",
+          "https://ferreterialavalle.com/es-ar/topes-y-fieltros-autoadhesivos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "caffecorsini.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://caffecorsini.com/en-gb/products/cofanetto-regalo-selezione-caffe-macinato-100-arabica-monorigini-kenya-costarica-india-el-salvador-sel001",
+          "ean": "8001684903726",
+          "eans_asociados": [
+            "8001684903726"
+          ],
+          "producto": "Café Corsini Arabica Coffee Selection 500g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8001684903726": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://caffecorsini.com/products/cofanetto-regalo-selezione-caffe-macinato-100-arabica-monorigini-kenya-costarica-india-el-salvador-sel001",
+          "ean": "8001684903726",
+          "eans_asociados": [
+            "8001684903726"
+          ],
+          "producto": "Café Corsini Arabica Coffee Selection 500g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8001684903726": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8001684903726",
+          "nombre": "Gift Set | Ground coffee selection 100% Arabica | Single-origin Kenya, Costa Rica, India, El Salvador",
+          "marca": "CC - Caffè Corsini",
+          "precio": "15.77",
+          "cat1": "Coffee",
+          "cat2": "Gift boxes",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "/en-gb/collections/beans",
+          "/en-gb/collections/ground-coffee",
+          "/en-gb/collections/coffee-pods",
+          "/en-gb/collections/gift-boxes-coffee"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -53486,48 +53846,6 @@
           "https://elhogarobrero.com.ar/categoria-producto/bazar/",
           "https://elhogarobrero.com.ar/categoria-producto/cable/",
           "https://elhogarobrero.com.ar/categoria-producto/canerias-y-plomeria/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "ferreterialavalle.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://ferreterialavalle.com/topetina-rectangular-x-2-unidades-diler-transparente",
-          "ean": "7797622100302",
-          "producto": "Topetina Rectangular Trans Diler",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7797622100302",
-          "nombre": "Topetina rectangular x 2 unidades diler TRANSPARENTE",
-          "marca": "",
-          "precio": "3219",
-          "cat1": "Herrajes",
-          "cat2": "Topes y fieltros autoadhesivos",
-          "imagen": "https://ss-cnt-001c.esmsv.com/r/content/host2/8b90b88c69dce146492091346a347f8b//img/products/product-image-28540.png"
-        },
-        "urls_categorias_muestra": [
-          "https://ferreterialavalle.com/es-ar/productos",
-          "https://ferreterialavalle.com/es-ar/herrajes",
-          "https://ferreterialavalle.com/es-ar/topes-y-fieltros-autoadhesivos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -63295,6 +63613,269 @@
         },
         "urls_categorias_muestra": [
           "https://www.dulsisa.com/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "bmsbaltic.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://bmsbaltic.com/en/partika/137-caffe-corsini-compagnia-dellarabica-maltas-kafijas-izlase-4x125g.html",
+          "ean": "8001684903726",
+          "eans_asociados": [
+            "8001684903726"
+          ],
+          "producto": "Café Corsini Arabica Coffee Selection 500g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8001684903726": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8001684903726",
+          "nombre": "Selection of ground coffee - Costa Rica, Kenya, El Salvador, India 4x125g CAFFE CORSINI",
+          "marca": "Caffe Corsini",
+          "precio": "23.99",
+          "cat1": "Groceries",
+          "cat2": "",
+          "imagen": "https://bmsbaltic.com/141-home_default/caffe-corsini-compagnia-dellarabica-maltas-kafijas-izlase-4x125g.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://bmsbaltic.com/en/partika/137-caffe-corsini-compagnia-dellarabica-maltas-kafijas-izlase-4x125g.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "oldrailwaylinegc.co.uk",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://oldrailwaylinegc.co.uk/products/garofalo-500g-spaghetti",
+          "ean": "8000139910142",
+          "eans_asociados": [
+            "8000139910142"
+          ],
+          "producto": "Fideos spaghetti Garofalo en bolsa 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8000139910142": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8000139910142",
+          "nombre": "Garofalo 500g Spaghetti",
+          "marca": "Garofalo",
+          "precio": "1.99",
+          "cat1": "Pasta & Noodles",
+          "cat2": "",
+          "imagen": "https://oldrailwaylinegc.co.uk/cdn/shop/products/garofalo-500g-spaghetti-4650375.jpg?v=1752938277&width=1920"
+        },
+        "urls_categorias_muestra": [
+          "https://oldrailwaylinegc.co.uk/collections/christmas",
+          "https://oldrailwaylinegc.co.uk/collections/christmas-trees",
+          "https://oldrailwaylinegc.co.uk/collections/christmas-lighting",
+          "https://oldrailwaylinegc.co.uk/collections/christmas-village"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "thecressco.co.uk",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.thecressco.co.uk/Catalogue/Ambient/D-H/Garofalo/Garofalo-Spaghetti-24-x-500g-GRF002",
+          "ean": "8000139910142",
+          "eans_asociados": [
+            "8000139910142"
+          ],
+          "producto": "Fideos spaghetti Garofalo en bolsa 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8000139910142": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": false
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8000139910142",
+          "nombre": "Garofalo - Spaghetti (24 x 500g)",
+          "marca": "Garofalo",
+          "precio": "No disponible sin login",
+          "cat1": "Ambient",
+          "cat2": "D-H",
+          "imagen": "https://cress-thecresscompany-gob2b.b-cdn.net/imagecache/4b9bc55a-ffe6-4aac-bd9c-af6b00acad12/GFR002_800x800.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/Catalogue/Christmas-Chiller-Cheese/A-Z/Appleby-Creamery",
+          "/Products/NEW-AW-Ambient-Catalogue/Bakery",
+          "/Products/NEW-AW-Ambient-Catalogue/Confectionery",
+          "/Products/NEW-AW-Ambient-Catalogue/Drinks"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "vinitos.ar",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://vinitos.ar/producto/d5ef91dd-f198-4bde-9bd9-c3f02b0a5c17",
+          "ean": "7798123971316",
+          "eans_asociados": [
+            "7798123971316"
+          ],
+          "producto": "Vino Partridge Cabernet Sauvignon x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798123971316": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7798123971316",
+          "nombre": "Partridge Cabernet Sauvignon 750 ml",
+          "marca": "Viña las Perdices",
+          "precio": "9500",
+          "cat1": "Vinos Tintos",
+          "cat2": "Cabernet Sauvignon",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "/catalogo?categoryId=feb3cd2a-8f31-4ebc-a5e7-99e34ae7a699",
+          "/catalogo?attr=bodega%3Avina-las-perdices",
+          "/catalogo?attr=varietal%3Acabernet-sauvignon"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "delsur-repuestos.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://delsur-repuestos.com.ar/producto/calefactor-estufa-volcan-5700-kcal-h-tiro-balanceado-gas/",
+          "ean": "7797037911739",
+          "eans_asociados": [
+            "7797037911739"
+          ],
+          "producto": "Calefactor a Gas Tiro Balanceado 5700 Kcal/h 46316V Gris Volcan",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797037911739": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7797037911739",
+          "nombre": ".woocommerce-loop-product__title, h1.product_title",
+          "marca": ".woocommerce-product-attributes-item--attribute_marca",
+          "precio": ".price .amount",
+          "cat1": ".posted_in a",
+          "cat2": ".posted_in a",
+          "imagen": ".wp-post-image"
+        },
+        "urls_categorias_muestra": [
+          "https://delsur-repuestos.com.ar/cat-prod/refrigeracion/",
+          "https://delsur-repuestos.com.ar/cat-prod/climatizacion/",
+          "https://delsur-repuestos.com.ar/cat-prod/herramientas-y-otros/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -121716,6 +122297,748 @@
         "7793253000905": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://caffecorsini.com/en-gb/products/cofanetto-regalo-selezione-caffe-macinato-100-arabica-monorigini-kenya-costarica-india-el-salvador-sel001",
+      "dominio": "caffecorsini.com",
+      "dominio_raiz": "caffecorsini.com",
+      "ean_buscado": "8001684903726",
+      "producto_referencia": "Café Corsini Arabica Coffee Selection 500g",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8001684903726"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8001684903726",
+          "producto": "Café Corsini Arabica Coffee Selection 500g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8001684903726": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://caffecorsini.com/products/cofanetto-regalo-selezione-caffe-macinato-100-arabica-monorigini-kenya-costarica-india-el-salvador-sel001",
+      "dominio": "caffecorsini.com",
+      "dominio_raiz": "caffecorsini.com",
+      "ean_buscado": "8001684903726",
+      "producto_referencia": "Café Corsini Arabica Coffee Selection 500g",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8001684903726"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8001684903726",
+          "producto": "Café Corsini Arabica Coffee Selection 500g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8001684903726": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://bmsbaltic.com/en/partika/137-caffe-corsini-compagnia-dellarabica-maltas-kafijas-izlase-4x125g.html",
+      "dominio": "bmsbaltic.com",
+      "dominio_raiz": "bmsbaltic.com",
+      "ean_buscado": "8001684903726",
+      "producto_referencia": "Café Corsini Arabica Coffee Selection 500g",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8001684903726"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8001684903726",
+          "producto": "Café Corsini Arabica Coffee Selection 500g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8001684903726": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://oldrailwaylinegc.co.uk/products/garofalo-500g-spaghetti",
+      "dominio": "oldrailwaylinegc.co.uk",
+      "dominio_raiz": "oldrailwaylinegc.co.uk",
+      "ean_buscado": "8000139910142",
+      "producto_referencia": "Fideos spaghetti Garofalo en bolsa 500 g",
+      "rubro": "Almacén > Pastas Secas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8000139910142"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8000139910142",
+          "producto": "Fideos spaghetti Garofalo en bolsa 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8000139910142": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.thecressco.co.uk/Catalogue/Ambient/D-H/Garofalo/Garofalo-Spaghetti-24-x-500g-GRF002",
+      "dominio": "www.thecressco.co.uk",
+      "dominio_raiz": "thecressco.co.uk",
+      "ean_buscado": "8000139910142",
+      "producto_referencia": "Fideos spaghetti Garofalo en bolsa 500 g",
+      "rubro": "Almacén > Pastas Secas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": false,
+      "http_status": 200,
+      "eans_asociados": [
+        "8000139910142"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8000139910142",
+          "producto": "Fideos spaghetti Garofalo en bolsa 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8000139910142": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.holleysfinefoods.com/products/europe/mediterranean/garofalo-spaghetti-500g/",
+      "dominio": "www.holleysfinefoods.com",
+      "dominio_raiz": "holleysfinefoods.com",
+      "ean_buscado": "8000139910142",
+      "producto_referencia": "Fideos spaghetti Garofalo en bolsa 500 g",
+      "rubro": "Almacén > Pastas Secas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8000139910142"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8000139910142",
+          "producto": "Fideos spaghetti Garofalo en bolsa 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8000139910142": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/vino-tinto-argentino-malbec-finca-la-linda-la-linda-750-ml-1633366",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "7791203003341",
+      "producto_referencia": "Vino tinto Malbec La Linda en botella 750 ml",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791203003341"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791203003341",
+          "producto": "Vino tinto Malbec La Linda en botella 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791203003341": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://superonline.ar/p/choclo-cremoso-amarillo-dona-pupa-tetra-340-g",
+      "dominio": "superonline.ar",
+      "dominio_raiz": "superonline.ar",
+      "ean_buscado": "7798096031093",
+      "producto_referencia": "Choclo cremoso amarillo Doña Pupa tetra 340 g",
+      "rubro": "Almacén > Conservas y Encurtidos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798096031093"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798096031093",
+          "producto": "Choclo cremoso amarillo Doña Pupa tetra 340 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798096031093": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://borrachines.com.ar/producto/la-linda-malbec-750ml/",
+      "dominio": "borrachines.com.ar",
+      "dominio_raiz": "borrachines.com.ar",
+      "ean_buscado": "7791203003341",
+      "producto_referencia": "Vino tinto Malbec La Linda en botella 750 ml",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791203003341"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791203003341",
+          "producto": "Vino tinto Malbec La Linda en botella 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791203003341": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://rosario.dipa.ar/tintos/49099-partridge-cabernet-sauvignon-750-cc-7798123971316.html",
+      "dominio": "rosario.dipa.ar",
+      "dominio_raiz": "dipa.ar",
+      "ean_buscado": "7798123971316",
+      "producto_referencia": "Vino Partridge Cabernet Sauvignon x 750cc",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798123971316"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798123971316",
+          "producto": "Vino Partridge Cabernet Sauvignon x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798123971316": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://vinitos.ar/producto/d5ef91dd-f198-4bde-9bd9-c3f02b0a5c17",
+      "dominio": "vinitos.ar",
+      "dominio_raiz": "vinitos.ar",
+      "ean_buscado": "7798123971316",
+      "producto_referencia": "Vino Partridge Cabernet Sauvignon x 750cc",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798123971316"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798123971316",
+          "producto": "Vino Partridge Cabernet Sauvignon x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798123971316": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/harina-lucchetti-noquis-500g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7790070506658",
+      "producto_referencia": "Lucchetti Premezcla ñoquis X400g Premezcla Para ñoquis Lucchetti 400 Gr",
+      "rubro": "Almacén > Comidas Listas y Caldos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790070506658"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790070506658",
+          "producto": "Lucchetti Premezcla ñoquis X400g Premezcla Para ñoquis Lucchetti 400 Gr",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790070506658": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://vitis.com.ar/producto/las-perdices-partridge-cabernet-sauvignon-750-cc/",
+      "dominio": "vitis.com.ar",
+      "dominio_raiz": "vitis.com.ar",
+      "ean_buscado": "7798123971316",
+      "producto_referencia": "Vino Partridge Cabernet Sauvignon x 750cc",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798123971316"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798123971316",
+          "producto": "Vino Partridge Cabernet Sauvignon x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798123971316": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://ferreterialavalle.com/plafon-de-iluminacion-led-redondo-exterior-24w-luz-fria-aro-blanco",
+      "dominio": "ferreterialavalle.com",
+      "dominio_raiz": "ferreterialavalle.com",
+      "ean_buscado": "7798347085882",
+      "producto_referencia": "Plafón LED Backlight 24W Luz Fría Redondo 30 Cm Candela",
+      "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798347085882"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798347085882",
+          "producto": "Plafón LED Backlight 24W Luz Fría Redondo 30 Cm Candela",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798347085882": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://angelitagolosinas.com.ar/Jabon_De_Tocador_Duc_110Gr_Hidrative_Cod_15217_-15217.shtml",
+      "dominio": "angelitagolosinas.com.ar",
+      "dominio_raiz": "angelitagolosinas.com.ar",
+      "ean_buscado": "7790828104907",
+      "producto_referencia": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+      "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790828104907"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790828104907",
+          "producto": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790828104907": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://distribuidoralayapa.com.ar/producto/jabon-duc-hidrative-110/",
+      "dominio": "distribuidoralayapa.com.ar",
+      "dominio_raiz": "distribuidoralayapa.com.ar",
+      "ean_buscado": "7790828104907",
+      "producto_referencia": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+      "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790828104907"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790828104907",
+          "producto": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790828104907": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://atomoconviene.com/atomo-ecommerce/jabones/13900-jabon-tocador-duc-hidratante-110-grs--7790828104907.html",
+      "dominio": "atomoconviene.com",
+      "dominio_raiz": "atomoconviene.com",
+      "ean_buscado": "7790828104907",
+      "producto_referencia": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+      "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790828104907"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790828104907",
+          "producto": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790828104907": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://delsur-repuestos.com.ar/producto/calefactor-estufa-volcan-5700-kcal-h-tiro-balanceado-gas/",
+      "dominio": "delsur-repuestos.com.ar",
+      "dominio_raiz": "delsur-repuestos.com.ar",
+      "ean_buscado": "7797037911739",
+      "producto_referencia": "Calefactor a Gas Tiro Balanceado 5700 Kcal/h 46316V Gris Volcan",
+      "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7797037911739"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7797037911739",
+          "producto": "Calefactor a Gas Tiro Balanceado 5700 Kcal/h 46316V Gris Volcan",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7797037911739": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
