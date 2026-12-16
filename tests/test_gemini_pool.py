@@ -92,6 +92,13 @@ class GeminiPoolResilienceTests(unittest.TestCase):
             # Simula un proceso nuevo después de restaurar la caché de Actions.
             gemini_pool._COOLDOWNS.clear()
             gemini_pool._ESTADO_CARGADO = False
+            gemini_pool._ESTADO_GEMINI.update({
+                "bloqueado": False, "degradado": False, "ultimo_error": "",
+                "retry_until_epoch": 0.0,
+            })
+            persisted_health = gemini_pool.obtener_estado_integracion_gemini()
+            self.assertTrue(persisted_health["bloqueado"])
+            self.assertTrue(persisted_health["degradado"])
             with self.assertRaisesRegex(RuntimeError, "GEMINI_COOLDOWN_ACTIVO"):
                 gemini_pool.consultar_gemini_con_pool("prompt-b")
             self.assertEqual(call.call_count, 1)
