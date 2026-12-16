@@ -465,6 +465,13 @@ class ProductQualitySyncGuardTests(unittest.TestCase):
 
                 rechazados = [row for row in sidecar if row[1] == "RECHAZADO_CALIDAD"]
                 self.assertEqual(len(rechazados), 3)
+                producto_precio_rechazado = next(
+                    row for row in rechazados if row[0] == "5901234123457"
+                )
+                self.assertIn(
+                    "PRECIO_NEGATIVO",
+                    json.loads(producto_precio_rechazado[2])["errores_validacion"],
+                )
                 self.assertEqual(marcas_procesadas, 4)
                 for _ean, _estado, payload_json in rechazados:
                     payload = json.loads(payload_json)
