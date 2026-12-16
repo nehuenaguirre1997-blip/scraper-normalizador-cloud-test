@@ -95,6 +95,17 @@ class GeminiPoolResilienceTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "GEMINI_COOLDOWN_ACTIVO"):
                 gemini_pool.consultar_gemini_con_pool("prompt-b")
             self.assertEqual(call.call_count, 1)
+            health = gemini_pool.obtener_estado_integracion_gemini()
+            self.assertTrue(health["bloqueado"])
+            self.assertTrue(health["degradado"])
+
+    def test_missing_api_keys_marks_gemini_integration_degraded(self):
+        with patch.dict(os.environ, {"GEMINI_API_KEYS": ""}, clear=True):
+            with self.assertRaisesRegex(RuntimeError, "No se detectó"):
+                gemini_pool.consultar_gemini_con_pool("prompt-empty")
+        health = gemini_pool.obtener_estado_integracion_gemini()
+        self.assertTrue(health["degradado"])
+        self.assertIn("No hay claves", health["ultimo_error"])
 
     def test_quota_on_one_model_falls_back_to_an_available_model(self):
         error = RuntimeError(
