@@ -247,6 +247,49 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
     )
 
 
+class _CapturadorProgreso:
+    def __init__(self, destino):
+        self.destino = destino
+        self.buffer = ""
+
+    def write(self, texto):
+        escrito = self.destino.write(texto)
+        self.buffer += str(texto)
+        while "\n" in self.buffer:
+            linea, self.buffer = self.buffer.split("\n", 1)
+            coincidencia = re.search(
+                r"Visitadas\\s*:\\s*(\\d+).*?Guardadas\\s*:\\s*(\\d+)",
+                linea,
+                re.I,
+            )
+            if coincidencia:
+                ESTADO["progreso_scraper"] = {
+                    "visitadas": int(coincidencia.group(1)),
+                    "guardadas": int(coincidencia.group(2)),
+                    "linea": linea[:300],
+                    "actualizado_en": _ahora(),
+                }
+                if _DIR is not None:
+                    try:
+                        guardar_json_atomico(_DIR / "estado.json", ESTADO)
+                    except Exception:
+                        pass
+        return escrito
+
+    def flush(self):
+        return self.destino.flush()
+
+    def fileno(self):
+        return self.destino.fileno()
+
+    def isatty(self):
+        return self.destino.isatty()
+
+    @property
+    def encoding(self):
+        return getattr(self.destino, "encoding", "utf-8")
+
+
 def main() -> int:
     global _LOCK, _RUTA_EVENTOS, _DIR
     if len(sys.argv) < 2:
@@ -298,6 +341,8 @@ def main() -> int:
         pass
 
     sys.argv = [script] + args_scraper
+    stdout_original = sys.stdout
+    sys.stdout = _CapturadorProgreso(stdout_original)
     try:
         runpy.run_path(script, run_name="__main__")
     except SystemExit as exc:
@@ -310,6 +355,8 @@ def main() -> int:
         error = f"{type(exc).__name__}: {str(exc)}"
         traceback.print_exc()
     finally:
+        sys.stdout.flush()
+        sys.stdout = stdout_original
         _finalizar(exit_code, status, error)
 
     return exit_code
