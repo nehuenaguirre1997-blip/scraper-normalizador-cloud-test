@@ -348,7 +348,11 @@ def main() -> int:
     except SystemExit as exc:
         valor = exc.code
         exit_code = int(valor) if isinstance(valor, int) else (0 if valor is None else 1)
-        status = "completed" if exit_code == 0 else "failed"
+        if exit_code == 143:
+            status = "interrupted"
+            error = "Proceso detenido mediante SIGTERM (pausa, reparación o cierre del supervisor)."
+        else:
+            status = "completed" if exit_code == 0 else "failed"
     except BaseException as exc:
         exit_code = 1
         status = "failed"
