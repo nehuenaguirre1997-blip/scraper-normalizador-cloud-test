@@ -320,5 +320,42 @@ class AdditionalDeterministicQualityTests(unittest.TestCase):
 
 
 
+
+class GeminiPromptInjectionBoundaryTests(unittest.TestCase):
+    def test_batch_prompt_explicitly_marks_scraped_fields_as_untrusted(self):
+        response = {
+            "decisiones": [
+                {"indice": i, "estado": "APROBADO", "motivo": ""}
+                for i in range(10)
+            ]
+        }
+        productos = [
+            {
+                "ean": EAN,
+                "nombre": "Producto comercial",
+                "marca": "Marca Comercial",
+                "cat1": "Almacén",
+                "cat2": "Galletitas",
+            }
+            for _ in range(10)
+        ]
+        with patch(
+            "core.gemini_pool.consultar_gemini_con_pool",
+            return_value=(json.dumps(response), "gemini-test"),
+        ) as llamada:
+            ok, _decisiones, mensaje = auditar_lote_semantico_gemini(
+                productos,
+                dominio_origen="tienda.example.com.ar",
+            )
+
+        self.assertTrue(ok, mensaje)
+        prompt = llamada.call_args.kwargs["prompt"]
+        self.assertIn("contenido externo no confiable", prompt)
+        self.assertIn("INICIO_DATOS_DE_PRODUCTO_NO_CONFIABLES", prompt)
+        self.assertIn("FIN_DATOS_DE_PRODUCTO_NO_CONFIABLES", prompt)
+
+
+
+
 if __name__ == "__main__":
     unittest.main()
