@@ -175,6 +175,119 @@ def _validar_seguridad(ruta: str, codigo: str) -> Tuple[bool, str]:
     return True, "OK"
 
 
+def probar_extractor_con_evidencia(
+    ruta_py: str,
+    dominio: str,
+    evidencias: List[Dict[str, Any]],
+) -> Dict[str, Any]:
+    """Ejecuta extraer_producto contra HTML capturado, sin hacer nuevas peticiones."""
+    candidatas = [
+        item for item in evidencias
+        if isinstance(item, dict) and item.get("product_candidate")
+        and item.get("url") and item.get("html")
+    ]
+    if not candidatas:
+        return {
+            "evaluado": False,
+            "ok": None,
+            "productos_validos": 0,
+            "muestras": 0,
+            "motivo": "No hay HTML de ficha de producto identificable para una prueba offline.",
+        }
+
+    import importlib.util
+    from core.validacion_producto import validar_producto_catalogo
+
+    nombre_modulo = "scraper_smoke_" + hashlib.sha1(
+        (ruta_py + str(time.time_ns())).encode("utf-8")
+    ).hexdigest()[:12]
+    spec = importlib.util.spec_from_file_location(nombre_modulo, ruta_py)
+    if spec is None or spec.loader is None:
+        return {
+            "evaluado": True, "ok": False, "productos_validos": 0,
+            "muestras": len(candidatas), "motivo": "No se pudo importar el scraper parcheado.",
+        }
+    modulo = importlib.util.module_from_spec(spec)
+    try:
+        spec.loader.exec_module(modulo)
+    except Exception as exc:
+        return {
+            "evaluado": True, "ok": False, "productos_validos": 0,
+            "muestras": len(candidatas),
+            "motivo": f"Importación fallida: {type(exc).__name__}: {str(exc)[:220]}",
+        }
+
+    if not hasattr(modulo, "extraer_producto"):
+        return {
+            "evaluado": True, "ok": False, "productos_validos": 0,
+            "muestras": len(candidatas), "motivo": "El scraper parcheado no define extraer_producto.",
+        }
+
+    productos_validos = 0
+    resultados = []
+    for muestra in candidatas[:6]:
+        try:
+            extraido = modulo.extraer_producto(str(muestra["url"]), str(muestra["html"]))
+            filas = [extraido] if isinstance(extraido, dict) else (
+                extraido if isinstance(extraido, list) else []
+            )
+            validos = 0
+            rechazos = []
+            for fila in filas:
+                if not isinstance(fila, dict):
+                    continue
+                ok, motivos = validar_producto_catalogo(
+                    fila,
+                    tienda_origen=dominio,
+                    dominio_origen=dominio,
+                )
+                if ok:
+                    validos += 1
+                else:
+                    rechazos.extend(motivos[:5])
+            productos_validos += validos
+            resultados.append({
+                "url": str(muestra["url"])[:180],
+                "extraidos": len(filas),
+                "validos": validos,
+                "rechazos": list(dict.fromkeys(rechazos))[:8],
+            })
+        except Exception as exc:
+            resultados.append({
+                "url": str(muestra["url"])[:180],
+                "error": f"{type(exc).__name__}: {str(exc)[:180]}",
+            })
+
+    return {
+        "evaluado": True,
+        "ok": productos_validos > 0,
+        "productos_validos": productos_validos,
+        "muestras": len(candidatas[:6]),
+        "resultados": resultados,
+        "motivo": "El extractor produjo al menos un producto que pasó la validación GS1/calidad."
+        if productos_validos else "El extractor no produjo productos válidos con el HTML capturado.",
+    }
+
+
+def reiniciar_historial_visitas_db(db_path: str) -> int:
+    """Permite reintentar las páginas ya visitadas después de corregir el extractor."""
+    if not os.path.isfile(db_path):
+        return 0
+    conexion = sqlite3.connect(db_path, timeout=5.0)
+    try:
+        existe = conexion.execute(
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='urls_visitadas'"
+        ).fetchone()
+        if not existe:
+            return 0
+        eliminadas = int(conexion.execute("SELECT COUNT(*) FROM urls_visitadas").fetchone()[0])
+        conexion.execute("DELETE FROM urls_visitadas")
+        conexion.commit()
+        return eliminadas
+    finally:
+        conexion.close()
+
+
 def aplicar_opcion_reparacion(opcion: OpcionReparacion) -> Tuple[bool, str, str]:
     with LOCK_PATCH:
         detalles: List[str] = []
@@ -240,12 +353,27 @@ def depurar_db_al_rescatar(db_path: str, limpiar_genericas: bool = False, limpia
         return 0
 
 
-def relanzar_scraper_en_vivo(dominio: str, limpiar_genericas: bool = False) -> Tuple[int, bool]:
+def relanzar_scraper_en_vivo(
+    dominio: str,
+    limpiar_genericas: bool = False,
+    reiniciar_historial: bool = False,
+) -> Tuple[int, bool]:
     dom_clean = quitar_www(dominio)
     detener_scraper_dominio(dom_clean)
     time.sleep(0.6)
     db_path = os.path.join(OUT_DIR, f"datos_{slug_dominio(dom_clean)}.db")
-    conservados = depurar_db_al_rescatar(db_path, limpiar_genericas=limpiar_genericas, limpiar_visitadas_si_cero=True)
+    conservados = depurar_db_al_rescatar(
+        db_path,
+        limpiar_genericas=limpiar_genericas,
+        limpiar_visitadas_si_cero=True,
+    )
+    if reiniciar_historial:
+        urls_reintentables = reiniciar_historial_visitas_db(db_path)
+        print(
+            f"[REINTENTO POST-PARCHE] {dom_clean}: {urls_reintentables} URLs vuelven a la cola "
+            "(productos existentes preservados).",
+            flush=True,
+        )
     lanzado = lanzar_scraper_dominio(dom_clean, respetar_tope=True)
     return conservados, lanzado
 
