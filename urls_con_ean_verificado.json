@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T11:35:23.178219+00:00",
-  "total_eans_buscados": 440,
-  "total_urls_candidatas_visitadas": 23446,
-  "total_urls_con_ean_verificado": 3589,
-  "total_tiendas_distintas": 745,
+  "updated_at": "2026-12-16T11:50:53.249454+00:00",
+  "total_eans_buscados": 480,
+  "total_urls_candidatas_visitadas": 23598,
+  "total_urls_con_ean_verificado": 3607,
+  "total_tiendas_distintas": 749,
   "total_urls_en_revision": 217,
   "total_urls_descartadas": 1703,
   "tiendas_agrupadas": [
@@ -8344,7 +8344,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 111,
+      "cantidad_urls_verificadas": 112,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -9708,6 +9708,28 @@
           ],
           "evidencia_ean": {
             "7791813421054": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/arandanos-congelados-green-life-300g",
+          "ean": "7790670052517",
+          "eans_asociados": [
+            "7790670052517"
+          ],
+          "producto": "Arándanos congelados Green life 300 g",
+          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790670052517": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -18216,326 +18238,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmaplus.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 26,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaplus.com.ar/sedal-ceramidas-shampoo-x-340-ml/p",
-          "ean": "7791293045733",
-          "producto": "Shampoo Sedal Ceramidas x 340cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/johnsons-baby-acondicionar-ph-balanceado-200ml/p",
-          "ean": "7790010003261",
-          "producto": "Acondicionador para bebé Johnson's original 200 ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/gillette-espuma-de-afeitar-foamy-sensitive-175gr/p",
-          "ean": "7500435219648",
-          "producto": "Espuma de Afeitar Gillette Sensitive x 175gr",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/pantene-pro-v-miracles-shampoo-detox-limpia-purifica-400-ml/p",
-          "ean": "7500435229821",
-          "producto": "Shampoo Pantene Detox x 400cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/pantene-acondicionador-miracle-hidratacion-extrema-x-170-ml-/p",
-          "ean": "7500435106412",
-          "producto": "Acondicionador Fortalecedor Diario Pantene Pro-V 3 Minute Miracle Hidratación Extrema 170 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/siempre-libre-especial-x-8-unidades/p",
-          "ean": "7790010002653",
-          "producto": "Toallas Siempre Libre Especial x 8un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/mach3-carbono-repuesto-maquina-de-afeitar-3-hojas-2-unidades/p",
-          "ean": "7500435225366",
-          "producto": "Repuesto de Afeitar Mach3 Carbono x 2 Un Gillette",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/bic-maquina-afeitar-descartable-soleil-escape-lavanda-3-uds/p",
-          "ean": "7501014501390",
-          "producto": "Maquina de afeitar femenina Bic comfort 2 3 uni Maquina de afeitar femenina Bic comfort 2 3 uni",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/dove-regeneracion-extrema-shampoo-x-400-ml/p",
-          "ean": "7791293047171",
-          "producto": "Shampoo Dove Regeneración + Retinol 400 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/rexona-men-v8-antitranspirante-aerosol-250ml/p",
-          "ean": "7791293049595",
-          "producto": "Desodorante Antitranspirante Aerosol V8 250 Ml Rexona",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/herbal-essences-aqua-oil-aloe-aceite-de-argan-repair-100ml/p",
-          "ean": "7500435171212",
-          "producto": "Óleo argan Herbal Essences 100 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/citizen-termometro-digital-301c-con-alarma-de-alerta/p",
-          "ean": "4580193651389",
-          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/huggies-toallitas-humedas--puro-y-natural-x-80-unidades/p",
-          "ean": "7794626011108",
-          "producto": "Toallas Humedas Huggies Puro Y Natural X80",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/vitamin-way-colageno-beauty-flex-360g-sabor-limon/p",
-          "ean": "7798008296602",
-          "producto": "Suplemento Dietario Vitamin Way Colageno Beauty Flex Limón 360 Gr",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/nosotras-toallitas-higienicas-tela-ultrainvisible-x-8-u/p",
-          "ean": "7702026195878",
-          "producto": "Toalla Nosotras Ultrainvisible Curv Tipo Algodón X 8 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/eucerin-elasticity-filler-crema-de-dia-fuerza-elasticidad-50-barr/p",
-          "ean": "4005900324016",
-          "producto": "Crema Facial De Dia Eucerin Hyaluron Filler Spf15 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/q-soft-hisopos-pote-x-100-unidades-/p",
-          "ean": "7790773007117",
-          "producto": "Hisopos Qsoft 100 U",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/capilatis-pelo-mixto-con-ortiga-shampoo-x-420ml/p",
-          "ean": "7792640004571",
-          "producto": "Shampoo Capilatis pelo mixto 420 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/la-roche-posayeffaclar-gel-microexfoliante-400ml-barr/p",
-          "ean": "3337875708289",
-          "producto": "Gel Exfoliante La Roche-Posay Effaclar 400ml",
-          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/m-force-preservativos-ultra-sensible-3-unidades/p",
-          "ean": "7798140257028",
-          "producto": "Preservativos ultra sensibilidad M Force 3 uni",
-          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/crema-dental-colgate-total-12-encias-reforzadas-90gr/p",
-          "ean": "7509546688497",
-          "producto": "Pasta dental Colgate total 12 encías sanas 90 g",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/vichy-dercos-kera-solutions-shampoo-reparador-250ml-barr/p",
-          "ean": "3337875673907",
-          "producto": "Shampoo Vichy Dercos Kera Solutions 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/gynoderm-jabon-liquido-higiene-femenina-ph-balanceado-180ml/p",
-          "ean": "7798024550511",
-          "producto": "Jabon intimo femenino Gynoderm envase 180 g",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/algabo-baby-travel-6-paq-x-8-un-toa-hum/p",
-          "ean": "7791274202391",
-          "producto": "Toallitas húmedas pack individual Algabo x6 8 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/dermo-vagisil-lubricante-intimo-gel-30g/p",
-          "ean": "7798092840163",
-          "producto": "Gel íntimo lubricante Dermovagisil hidratante 30 g",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaplus.com.ar/perfume-mujer-cher-zarci-elixir-edp-50ml/p",
-          "ean": "7798422001530",
-          "producto": "Perfume De Mujer Cher Zarci Elixir 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_vtex",
-        "campos_detectados": {
-          "ean": "7791293045733",
-          "nombre": "Sedal Ceramidas Shampoo X 340 Ml",
-          "marca": "Sedal",
-          "precio": "6891",
-          "cat1": "Cuidado Personal",
-          "cat2": "Cuidado Capilar",
-          "imagen": "https://pedidosfarma.vtexassets.com/arquivos/ids/175227/Sedal-Ceramidas-Shampoo-X-340-Ml.jpg?v=637396001214030000"
-        },
-        "urls_categorias_muestra": [
-          "/Cuidado Personal/Cuidado Capilar/Shampoo/",
-          "/Cuidado Personal/Cuidado Capilar/",
-          "/Cuidado Personal/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "nadirlibros.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 26,
+      "cantidad_urls_verificadas": 27,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -18894,6 +18599,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/el-talisman-stephen-king-peter-straub/",
+          "ean": "9789877256307",
+          "eans_asociados": [
+            "9789877256307"
+          ],
+          "producto": "Libro El Talisman -debolsillo Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877256307": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -18912,6 +18639,323 @@
         "urls_categorias_muestra": [
           "https://www.nadirlibros.com.ar/juvenil/",
           "https://www.nadirlibros.com.ar/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmaplus.com.ar",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 26,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaplus.com.ar/sedal-ceramidas-shampoo-x-340-ml/p",
+          "ean": "7791293045733",
+          "producto": "Shampoo Sedal Ceramidas x 340cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/johnsons-baby-acondicionar-ph-balanceado-200ml/p",
+          "ean": "7790010003261",
+          "producto": "Acondicionador para bebé Johnson's original 200 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/gillette-espuma-de-afeitar-foamy-sensitive-175gr/p",
+          "ean": "7500435219648",
+          "producto": "Espuma de Afeitar Gillette Sensitive x 175gr",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/pantene-pro-v-miracles-shampoo-detox-limpia-purifica-400-ml/p",
+          "ean": "7500435229821",
+          "producto": "Shampoo Pantene Detox x 400cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/pantene-acondicionador-miracle-hidratacion-extrema-x-170-ml-/p",
+          "ean": "7500435106412",
+          "producto": "Acondicionador Fortalecedor Diario Pantene Pro-V 3 Minute Miracle Hidratación Extrema 170 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/siempre-libre-especial-x-8-unidades/p",
+          "ean": "7790010002653",
+          "producto": "Toallas Siempre Libre Especial x 8un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/mach3-carbono-repuesto-maquina-de-afeitar-3-hojas-2-unidades/p",
+          "ean": "7500435225366",
+          "producto": "Repuesto de Afeitar Mach3 Carbono x 2 Un Gillette",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/bic-maquina-afeitar-descartable-soleil-escape-lavanda-3-uds/p",
+          "ean": "7501014501390",
+          "producto": "Maquina de afeitar femenina Bic comfort 2 3 uni Maquina de afeitar femenina Bic comfort 2 3 uni",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/dove-regeneracion-extrema-shampoo-x-400-ml/p",
+          "ean": "7791293047171",
+          "producto": "Shampoo Dove Regeneración + Retinol 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/rexona-men-v8-antitranspirante-aerosol-250ml/p",
+          "ean": "7791293049595",
+          "producto": "Desodorante Antitranspirante Aerosol V8 250 Ml Rexona",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/herbal-essences-aqua-oil-aloe-aceite-de-argan-repair-100ml/p",
+          "ean": "7500435171212",
+          "producto": "Óleo argan Herbal Essences 100 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/citizen-termometro-digital-301c-con-alarma-de-alerta/p",
+          "ean": "4580193651389",
+          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/huggies-toallitas-humedas--puro-y-natural-x-80-unidades/p",
+          "ean": "7794626011108",
+          "producto": "Toallas Humedas Huggies Puro Y Natural X80",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/vitamin-way-colageno-beauty-flex-360g-sabor-limon/p",
+          "ean": "7798008296602",
+          "producto": "Suplemento Dietario Vitamin Way Colageno Beauty Flex Limón 360 Gr",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/nosotras-toallitas-higienicas-tela-ultrainvisible-x-8-u/p",
+          "ean": "7702026195878",
+          "producto": "Toalla Nosotras Ultrainvisible Curv Tipo Algodón X 8 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/eucerin-elasticity-filler-crema-de-dia-fuerza-elasticidad-50-barr/p",
+          "ean": "4005900324016",
+          "producto": "Crema Facial De Dia Eucerin Hyaluron Filler Spf15 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/q-soft-hisopos-pote-x-100-unidades-/p",
+          "ean": "7790773007117",
+          "producto": "Hisopos Qsoft 100 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/capilatis-pelo-mixto-con-ortiga-shampoo-x-420ml/p",
+          "ean": "7792640004571",
+          "producto": "Shampoo Capilatis pelo mixto 420 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/la-roche-posayeffaclar-gel-microexfoliante-400ml-barr/p",
+          "ean": "3337875708289",
+          "producto": "Gel Exfoliante La Roche-Posay Effaclar 400ml",
+          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/m-force-preservativos-ultra-sensible-3-unidades/p",
+          "ean": "7798140257028",
+          "producto": "Preservativos ultra sensibilidad M Force 3 uni",
+          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/crema-dental-colgate-total-12-encias-reforzadas-90gr/p",
+          "ean": "7509546688497",
+          "producto": "Pasta dental Colgate total 12 encías sanas 90 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/vichy-dercos-kera-solutions-shampoo-reparador-250ml-barr/p",
+          "ean": "3337875673907",
+          "producto": "Shampoo Vichy Dercos Kera Solutions 250 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/gynoderm-jabon-liquido-higiene-femenina-ph-balanceado-180ml/p",
+          "ean": "7798024550511",
+          "producto": "Jabon intimo femenino Gynoderm envase 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/algabo-baby-travel-6-paq-x-8-un-toa-hum/p",
+          "ean": "7791274202391",
+          "producto": "Toallitas húmedas pack individual Algabo x6 8 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/dermo-vagisil-lubricante-intimo-gel-30g/p",
+          "ean": "7798092840163",
+          "producto": "Gel íntimo lubricante Dermovagisil hidratante 30 g",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaplus.com.ar/perfume-mujer-cher-zarci-elixir-edp-50ml/p",
+          "ean": "7798422001530",
+          "producto": "Perfume De Mujer Cher Zarci Elixir 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_vtex",
+        "campos_detectados": {
+          "ean": "7791293045733",
+          "nombre": "Sedal Ceramidas Shampoo X 340 Ml",
+          "marca": "Sedal",
+          "precio": "6891",
+          "cat1": "Cuidado Personal",
+          "cat2": "Cuidado Capilar",
+          "imagen": "https://pedidosfarma.vtexassets.com/arquivos/ids/175227/Sedal-Ceramidas-Shampoo-X-340-Ml.jpg?v=637396001214030000"
+        },
+        "urls_categorias_muestra": [
+          "/Cuidado Personal/Cuidado Capilar/Shampoo/",
+          "/Cuidado Personal/Cuidado Capilar/",
+          "/Cuidado Personal/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -21021,6 +21065,263 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "supermaxi.com",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.supermaxi.com/producto/esponja-para-limpieza-max-multiuso-go-unidad-1833337",
+          "ean": "7792459161021",
+          "producto": "Esponja Go max multiuso 1 u",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/vino-tinto-malbec-trapiche-750-ml-337886",
+          "ean": "7790240017045",
+          "producto": "Vino Alaris Malbec x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/vino-tinto-roble-cabernet-sauvignon-san-gimignano-750-ml-339450",
+          "ean": "7798094121109",
+          "producto": "Vino San Gimignano Cabernet Sauvignon Roble X 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/chocolate-en-tableta-con-galleta-y-mani-nestle-choco-trio-90-g-1774580",
+          "ean": "7891000377642",
+          "producto": "Chocolate Choco Trio Maní 90 Grs Nestlé®",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/jarro-pergamino-0691al36-cristar-unidad-1069786",
+          "ean": "7702147259916",
+          "producto": "Jarro Mug De Vidrio Pergamino 312 Cc",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/lanzador-dinosaurio-teamsterz-incluye-1-vehiculo-1507379",
+          "ean": "5050841727111",
+          "producto": "Pista De Autos Wabro Teamsterz Dino Launcher Con 1 Auto",
+          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/espatula-para-hamburguesa-de-acero-inoxidable-tramontina-unidad-1821896",
+          "ean": "7891112324565",
+          "producto": "Espatula Hamburguesa Tramontina",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/filtros-de-aspiradora-erg21-a-erg-24-electrolux-x-2-uds-1693133",
+          "ean": "7896347161053",
+          "producto": "Kit de Filtros para Aspiradoras Ergorápido ERG10 al ERG25 (FEE10)",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/cerveza-alemana-sin-alcohol-oettinger-500-ml-1877452",
+          "ean": "4014086020407",
+          "producto": "Cerveza Sin Alcohol 500 Ml Oettinger Cerveza Importada Alcoholfree X 500 Ml Oettinger",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/alimento-humedo-para-perros-adultos-multiproteina-dog-chow-85-g-2008921",
+          "ean": "7891000423318",
+          "producto": "Alimento para perro húmedo Dog Chow adulto multi proteína 85g",
+          "rubro": "Mascotas > Alimento para Perros",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/sonajero-pajarito-winfun-para-bebe-1445348",
+          "ean": "4895038502406",
+          "producto": "Sonajero pajaro",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/vino-blanco-chardonnay-trapiche-750-ml-337903",
+          "ean": "7790240072792",
+          "producto": "Vino blanco Chardonnay Reserva Trapiche 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/plato-hondo-olivo-concreto-corona-611-1-ml-1828500",
+          "ean": "7702484310882",
+          "producto": "Bowl 611.1cc Olivo",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/plastilina-moldeable-color-blanca-pelikan-180-g-1534614",
+          "ean": "7501015211144",
+          "producto": "Plastilina Blanco 180 Gr Pelikan",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/galletas-dulces-de-avena-y-pasas-frutigran-175-gr-1019164",
+          "ean": "7790045000808",
+          "producto": "Galletitas avena y pasas Frutigran 175 grs",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/vino-tinto-argentino-malbec-finca-la-linda-la-linda-750-ml-1633366",
+          "ean": "7791203003341",
+          "eans_asociados": [
+            "7791203003341"
+          ],
+          "producto": "Vino tinto Malbec La Linda en botella 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791203003341": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/cesto-con-tapa-softex-crema-curver-56-l-1983133",
+          "ean": "3253924848068",
+          "eans_asociados": [
+            "3253924848068"
+          ],
+          "producto": "Cesta de ropa Curver softex blanco",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3253924848068": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7792459161021",
+          "nombre": "Esponja Para Limpieza Max Multiuso GO! Unidad",
+          "marca": "Go!",
+          "precio": "0.49",
+          "cat1": "Mantenimiento del hogar",
+          "cat2": "Limpieza y desinfección del hogar",
+          "imagen": "https://storage.googleapis.com/cf-max/items/igm/1500x1500/7792459161021-1.png"
+        },
+        "urls_categorias_muestra": [
+          "/catalogo/mantenimiento-del-hogar",
+          "/catalogo/mantenimiento-del-hogar/limpieza-y-desinfeccion-del-hogar",
+          "/catalogo/mantenimiento-del-hogar/limpieza-y-desinfeccion-del-hogar/panos-esponjas-y-estropajos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "doan.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 16,
@@ -21905,241 +22206,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "supermaxi.com",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.supermaxi.com/producto/esponja-para-limpieza-max-multiuso-go-unidad-1833337",
-          "ean": "7792459161021",
-          "producto": "Esponja Go max multiuso 1 u",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/vino-tinto-malbec-trapiche-750-ml-337886",
-          "ean": "7790240017045",
-          "producto": "Vino Alaris Malbec x 750cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/vino-tinto-roble-cabernet-sauvignon-san-gimignano-750-ml-339450",
-          "ean": "7798094121109",
-          "producto": "Vino San Gimignano Cabernet Sauvignon Roble X 750cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/chocolate-en-tableta-con-galleta-y-mani-nestle-choco-trio-90-g-1774580",
-          "ean": "7891000377642",
-          "producto": "Chocolate Choco Trio Maní 90 Grs Nestlé®",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/jarro-pergamino-0691al36-cristar-unidad-1069786",
-          "ean": "7702147259916",
-          "producto": "Jarro Mug De Vidrio Pergamino 312 Cc",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/lanzador-dinosaurio-teamsterz-incluye-1-vehiculo-1507379",
-          "ean": "5050841727111",
-          "producto": "Pista De Autos Wabro Teamsterz Dino Launcher Con 1 Auto",
-          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/espatula-para-hamburguesa-de-acero-inoxidable-tramontina-unidad-1821896",
-          "ean": "7891112324565",
-          "producto": "Espatula Hamburguesa Tramontina",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/filtros-de-aspiradora-erg21-a-erg-24-electrolux-x-2-uds-1693133",
-          "ean": "7896347161053",
-          "producto": "Kit de Filtros para Aspiradoras Ergorápido ERG10 al ERG25 (FEE10)",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/cerveza-alemana-sin-alcohol-oettinger-500-ml-1877452",
-          "ean": "4014086020407",
-          "producto": "Cerveza Sin Alcohol 500 Ml Oettinger Cerveza Importada Alcoholfree X 500 Ml Oettinger",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/alimento-humedo-para-perros-adultos-multiproteina-dog-chow-85-g-2008921",
-          "ean": "7891000423318",
-          "producto": "Alimento para perro húmedo Dog Chow adulto multi proteína 85g",
-          "rubro": "Mascotas > Alimento para Perros",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/sonajero-pajarito-winfun-para-bebe-1445348",
-          "ean": "4895038502406",
-          "producto": "Sonajero pajaro",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/vino-blanco-chardonnay-trapiche-750-ml-337903",
-          "ean": "7790240072792",
-          "producto": "Vino blanco Chardonnay Reserva Trapiche 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/plato-hondo-olivo-concreto-corona-611-1-ml-1828500",
-          "ean": "7702484310882",
-          "producto": "Bowl 611.1cc Olivo",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/plastilina-moldeable-color-blanca-pelikan-180-g-1534614",
-          "ean": "7501015211144",
-          "producto": "Plastilina Blanco 180 Gr Pelikan",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/galletas-dulces-de-avena-y-pasas-frutigran-175-gr-1019164",
-          "ean": "7790045000808",
-          "producto": "Galletitas avena y pasas Frutigran 175 grs",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermaxi.com/producto/vino-tinto-argentino-malbec-finca-la-linda-la-linda-750-ml-1633366",
-          "ean": "7791203003341",
-          "eans_asociados": [
-            "7791203003341"
-          ],
-          "producto": "Vino tinto Malbec La Linda en botella 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791203003341": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7792459161021",
-          "nombre": "Esponja Para Limpieza Max Multiuso GO! Unidad",
-          "marca": "Go!",
-          "precio": "0.49",
-          "cat1": "Mantenimiento del hogar",
-          "cat2": "Limpieza y desinfección del hogar",
-          "imagen": "https://storage.googleapis.com/cf-max/items/igm/1500x1500/7792459161021-1.png"
-        },
-        "urls_categorias_muestra": [
-          "/catalogo/mantenimiento-del-hogar",
-          "/catalogo/mantenimiento-del-hogar/limpieza-y-desinfeccion-del-hogar",
-          "/catalogo/mantenimiento-del-hogar/limpieza-y-desinfeccion-del-hogar/panos-esponjas-y-estropajos"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "cuspide.com",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 16,
@@ -22363,6 +22429,243 @@
           "https://cuspide.com/categoria-producto/infantil-y-juvenil/",
           "https://cuspide.com/categoria-producto/infantil-y-juvenil/literatura-infantil-y-juvenil/",
           "https://cuspide.com/categoria-producto/artes/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "atomoconviene.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/67557-fideos-guiseros-lucchetti-penne-rigate-500-grs--7790070336361.html",
+          "ean": "7790070336361",
+          "producto": "Fideos penne rigate N45 Lucchetti 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/quesos-untables/44529-queso-untable-tonadita-jamon-180-grs--7798060852990.html",
+          "ean": "7798060852990",
+          "producto": "Queso Untable Tonadita Jamón 180 G",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/leches-larga-vida/10529-leche-u-a-t--las-tres-ninas-con-proteinas-1-lts---7798338291803.html",
+          "ean": "7798338291803",
+          "producto": "Leche Descremada Las Tres Niñas Con Proteína 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/arroz/3865-arroz-integral-ala---1000-grs--7791120098888.html",
+          "ean": "7791120098888",
+          "producto": "Arroz Integral 1 Kg Molinos Ala Arroz Molinos Ala Integral X1kg",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/mayonesa/86411-mayonesa-hellmann-s-clasica-237-grs--7794000006065.html",
+          "ean": "7794000006065",
+          "producto": "Mayonesa Hellmann's Clásica Sin Tacc Doypack 237 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/especias/42824-especias-alicante-albahaca-st-20-grs--7790150413005.html",
+          "ean": "7790150413005",
+          "producto": "Albahaca Alicante en sobre 20 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/24002-fideos-guiseros-san-agustin-rigatti-500-grs--7792180005052.html",
+          "ean": "7792180005052",
+          "producto": "Fideos San Agustin Rigatti x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/especias/21930-pimienta-reina-mora-molida-negra-25-grs--7794268004896.html",
+          "ean": "7794268004896",
+          "producto": "Pimienta Negra Reina Mora X 25 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/limpieza-de-bano/6018-limpiad-bano-lysoform-gatillo-500-ml---7790520999252.html",
+          "ean": "7790520999252",
+          "producto": "Limpiador Desinfectante Baño Gatillo 500 Ml Lysoform",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/jabon-en-pan/95991-jabon-en-pan-argentino-blanco-150-grs--7794218106854.html",
+          "ean": "7794218106854",
+          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/cereales/3350-cereal-yari-almoh-rell-choc-180-grs--7794571000653.html",
+          "ean": "7794571000653",
+          "producto": "Almohaditas Yari Rellenas Chocolat 180gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/bizcochuelos-brownies-y-tortas/41312-bizcochue-p-pre-favorita-vainilla-forti-450-grs--7790070417282.html",
+          "ean": "7790070417282",
+          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/mostaza/24477-mostaza-natura-dp-250-cc---7791866004211.html",
+          "ean": "7791866004211",
+          "producto": "Mostaza Natura 250 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/caramelos-gomitas-y-chupetines/86202-caramelos-flynn-paff-uva-128-grs--7790380029007.html",
+          "ean": "7790380029007",
+          "eans_asociados": [
+            "7790380029007"
+          ],
+          "producto": "Caramelos masticables Flynn Paff uva 128 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790380029007": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/jabones/13900-jabon-tocador-duc-hidratante-110-grs--7790828104907.html",
+          "ean": "7790828104907",
+          "eans_asociados": [
+            "7790828104907"
+          ],
+          "producto": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790828104907": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/integral-y-salvado/88484-pan-integral-la-espa-ola-multisemillas-400-grs--7793412001309.html",
+          "ean": "7793412001309",
+          "eans_asociados": [
+            "7793412001309"
+          ],
+          "producto": "Pan multicereal La Española bolsa 400 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7793412001309": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790070336361",
+          "nombre": "FIDEOS GUISEROS LUCCHETTI PENNE RIGATE 500 GRS",
+          "marca": "LUCCHETTI",
+          "precio": "1746",
+          "cat1": "ALMACÉN",
+          "cat2": "PASTAS",
+          "imagen": "https://atomoconviene.com/atomo-ecommerce/66186-large_default/fideos-guiseros-lucchetti-penne-rigate-500-grs-.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://atomoconviene.com/atomo-ecommerce/152-productos-de-afeitar",
+          "https://atomoconviene.com/atomo-ecommerce/208-productos-para-lavavajillas"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -22989,222 +23292,6 @@
           "/collections/ofertas",
           "/collections/beauty",
           "/collections/hogar"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "atomoconviene.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 15,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/67557-fideos-guiseros-lucchetti-penne-rigate-500-grs--7790070336361.html",
-          "ean": "7790070336361",
-          "producto": "Fideos penne rigate N45 Lucchetti 500 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/quesos-untables/44529-queso-untable-tonadita-jamon-180-grs--7798060852990.html",
-          "ean": "7798060852990",
-          "producto": "Queso Untable Tonadita Jamón 180 G",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/leches-larga-vida/10529-leche-u-a-t--las-tres-ninas-con-proteinas-1-lts---7798338291803.html",
-          "ean": "7798338291803",
-          "producto": "Leche Descremada Las Tres Niñas Con Proteína 1l",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/arroz/3865-arroz-integral-ala---1000-grs--7791120098888.html",
-          "ean": "7791120098888",
-          "producto": "Arroz Integral 1 Kg Molinos Ala Arroz Molinos Ala Integral X1kg",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/mayonesa/86411-mayonesa-hellmann-s-clasica-237-grs--7794000006065.html",
-          "ean": "7794000006065",
-          "producto": "Mayonesa Hellmann's Clásica Sin Tacc Doypack 237 Gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/especias/42824-especias-alicante-albahaca-st-20-grs--7790150413005.html",
-          "ean": "7790150413005",
-          "producto": "Albahaca Alicante en sobre 20 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/pastas-secas-guiseras/24002-fideos-guiseros-san-agustin-rigatti-500-grs--7792180005052.html",
-          "ean": "7792180005052",
-          "producto": "Fideos San Agustin Rigatti x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/especias/21930-pimienta-reina-mora-molida-negra-25-grs--7794268004896.html",
-          "ean": "7794268004896",
-          "producto": "Pimienta Negra Reina Mora X 25 Gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/limpieza-de-bano/6018-limpiad-bano-lysoform-gatillo-500-ml---7790520999252.html",
-          "ean": "7790520999252",
-          "producto": "Limpiador Desinfectante Baño Gatillo 500 Ml Lysoform",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/jabon-en-pan/95991-jabon-en-pan-argentino-blanco-150-grs--7794218106854.html",
-          "ean": "7794218106854",
-          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/cereales/3350-cereal-yari-almoh-rell-choc-180-grs--7794571000653.html",
-          "ean": "7794571000653",
-          "producto": "Almohaditas Yari Rellenas Chocolat 180gr",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/bizcochuelos-brownies-y-tortas/41312-bizcochue-p-pre-favorita-vainilla-forti-450-grs--7790070417282.html",
-          "ean": "7790070417282",
-          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/mostaza/24477-mostaza-natura-dp-250-cc---7791866004211.html",
-          "ean": "7791866004211",
-          "producto": "Mostaza Natura 250 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/caramelos-gomitas-y-chupetines/86202-caramelos-flynn-paff-uva-128-grs--7790380029007.html",
-          "ean": "7790380029007",
-          "eans_asociados": [
-            "7790380029007"
-          ],
-          "producto": "Caramelos masticables Flynn Paff uva 128 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790380029007": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atomoconviene.com/atomo-ecommerce/jabones/13900-jabon-tocador-duc-hidratante-110-grs--7790828104907.html",
-          "ean": "7790828104907",
-          "eans_asociados": [
-            "7790828104907"
-          ],
-          "producto": "Jabón De Tocador Duc Hidrative Fresia Y Muguet 1 U - 110 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790828104907": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790070336361",
-          "nombre": "FIDEOS GUISEROS LUCCHETTI PENNE RIGATE 500 GRS",
-          "marca": "LUCCHETTI",
-          "precio": "1746",
-          "cat1": "ALMACÉN",
-          "cat2": "PASTAS",
-          "imagen": "https://atomoconviene.com/atomo-ecommerce/66186-large_default/fideos-guiseros-lucchetti-penne-rigate-500-grs-.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://atomoconviene.com/atomo-ecommerce/152-productos-de-afeitar",
-          "https://atomoconviene.com/atomo-ecommerce/208-productos-para-lavavajillas"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -25414,6 +25501,204 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "necxus.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 13,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.necxus.com.ar/productos/46648/colchon-inflable-intex-dura-beam-queen-152x203x25-cm-inflador",
+          "ean": "6941057418438",
+          "producto": "Colchón Inflable Intex Dura-Beam 152 X 203 X 25 Cm 26120/3",
+          "rubro": "Juguetería y Tiempo Libre > Camping y Aire Libre",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/19309/entrenador-de-piernas-megafit-leg-magic",
+          "ean": "7791073000822",
+          "producto": "Entrenador Megafit De Piernas Leg Mactic X 1 Un cja",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/23772/pileta-estructural-rectangular-intex-ultra-xtr-549-x-274-x-132-cm-17203-litros-c",
+          "ean": "6941057416601",
+          "producto": "Pileta Estructural Rectangular Intex Ultra Xtr 549 X 274 X 132 Cm 25627/4",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/44462/disco-rigido-hdd-seagate-skyhawk-ia-16tb-sata-3-5-7200rpm",
+          "ean": "5692003500240",
+          "producto": "Disco Rigido HDD Seagate SkyHawk IA 16TB SATA 3.5\" 7200rpm ST16000VE004",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/16283/juego-de-dardos-starkiller-23534-1",
+          "ean": "7791073881544",
+          "producto": "Juego De Dardos Tiro Al Blanco Starkiller Puntas Pvc 41,5 Cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/36696/camara-bala-hanwha-infrarroja-de-2-mp",
+          "ean": "8801089212382",
+          "producto": "Camara de seguridad tipo bala Hanwha infrarroja de 2 MP",
+          "rubro": "Electro y Tecnología > Smart Home y Seguridad",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/45133/amplificador-de-guitarra-marshall-15w-color-negro",
+          "ean": "5030463475836",
+          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/21943/smart-tv-philips-led-hd-24-pulgadas",
+          "ean": "8718863026366",
+          "producto": "Led 24\" Philips 24phd5565/77 Tv Hd",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/44716/pc-tecnobrand-intel-core-i3-12100-8gb-ram-480gb-ssd-kit-mouse-y-teclado-trust-od",
+          "ean": "5692003500325",
+          "producto": "PC Tecnobrand Intel Core i3 12100 8GB RAM 480GB SSD Kit Mouse y Teclado Trust Ody II Inalámbrico PCTBCI316G480SB",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/19606/calefactor-a-gas-foco-2000-kcal-tiro-balanceado",
+          "ean": "7791073879367",
+          "producto": "Calefactor Foco Tiro Balanceado 2000 Cal/H Gas Natural G/N",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/20268/bote-inflable-intex-explorer-300-22701-4",
+          "ean": "6941057453323",
+          "producto": "Bote Inflable Intex Explorer 300 22701/4",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/45035/servidor-nas-asustor-drivestor-4-pro-gen2-as3304t-2-5gbe",
+          "ean": "5692003502237",
+          "producto": "Servidor NAS Asustor Drivestor 4 Pro Gen2 AS3304T 2.5GbE Transcodificación 4K AS3304TV2-4U12T",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/46053/freidora-de-aire-digital-atma-pro-6-5-litros-1300w-negro-fr60arbp",
+          "ean": "7799111038882",
+          "eans_asociados": [
+            "7799111038882"
+          ],
+          "producto": "Freidora de Aire Digital 6.5 Lts 1300 W Negro 94FR60ARBP Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111038882": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6941057418438",
+          "nombre": "Colchón Inflable Intex Dura-Beam Queen 152x203x25 cm + Inflador",
+          "marca": "INTEX",
+          "precio": "86999.00",
+          "cat1": "Camping, Playa Y Viaje",
+          "cat2": "Colchones y Almohadas",
+          "imagen": "https://www.necxus.com.ar/img/og/productos/46648.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/categorias/49/aires-y-calefaccion/",
+          "/categorias/8/audio-tv-y-video/",
+          "/categorias/2/camping-playa-y-viaje/",
+          "/categorias/40/celulares-y-smartwatches/",
+          "/categorias/7/consolas-gaming-y-videojuegos/",
+          "/categorias/6/electrodomesticos/",
+          "/categorias/4/electronica-y-seguridad/",
+          "/categorias/62/hogar-y-bazar/",
+          "/categorias/45/infantiles/",
+          "/categorias/1/informatica/",
+          "/categorias/68/instrumentos-musicales/",
+          "/categorias/15/jardin-patio-y-parrilla/",
+          "/categorias/30/notebooks/",
+          "/categorias/9/piletas-spas-y-nauticas/",
+          "/categorias/2/56/colchones-y-almohadas/",
+          "/categorias/56/561149/a-pila-usb/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pedidomarcas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 12,
@@ -26229,182 +26514,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "necxus.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 12,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.necxus.com.ar/productos/46648/colchon-inflable-intex-dura-beam-queen-152x203x25-cm-inflador",
-          "ean": "6941057418438",
-          "producto": "Colchón Inflable Intex Dura-Beam 152 X 203 X 25 Cm 26120/3",
-          "rubro": "Juguetería y Tiempo Libre > Camping y Aire Libre",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/19309/entrenador-de-piernas-megafit-leg-magic",
-          "ean": "7791073000822",
-          "producto": "Entrenador Megafit De Piernas Leg Mactic X 1 Un cja",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/23772/pileta-estructural-rectangular-intex-ultra-xtr-549-x-274-x-132-cm-17203-litros-c",
-          "ean": "6941057416601",
-          "producto": "Pileta Estructural Rectangular Intex Ultra Xtr 549 X 274 X 132 Cm 25627/4",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/44462/disco-rigido-hdd-seagate-skyhawk-ia-16tb-sata-3-5-7200rpm",
-          "ean": "5692003500240",
-          "producto": "Disco Rigido HDD Seagate SkyHawk IA 16TB SATA 3.5\" 7200rpm ST16000VE004",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/16283/juego-de-dardos-starkiller-23534-1",
-          "ean": "7791073881544",
-          "producto": "Juego De Dardos Tiro Al Blanco Starkiller Puntas Pvc 41,5 Cm",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/36696/camara-bala-hanwha-infrarroja-de-2-mp",
-          "ean": "8801089212382",
-          "producto": "Camara de seguridad tipo bala Hanwha infrarroja de 2 MP",
-          "rubro": "Electro y Tecnología > Smart Home y Seguridad",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/45133/amplificador-de-guitarra-marshall-15w-color-negro",
-          "ean": "5030463475836",
-          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/21943/smart-tv-philips-led-hd-24-pulgadas",
-          "ean": "8718863026366",
-          "producto": "Led 24\" Philips 24phd5565/77 Tv Hd",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/44716/pc-tecnobrand-intel-core-i3-12100-8gb-ram-480gb-ssd-kit-mouse-y-teclado-trust-od",
-          "ean": "5692003500325",
-          "producto": "PC Tecnobrand Intel Core i3 12100 8GB RAM 480GB SSD Kit Mouse y Teclado Trust Ody II Inalámbrico PCTBCI316G480SB",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/19606/calefactor-a-gas-foco-2000-kcal-tiro-balanceado",
-          "ean": "7791073879367",
-          "producto": "Calefactor Foco Tiro Balanceado 2000 Cal/H Gas Natural G/N",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/20268/bote-inflable-intex-explorer-300-22701-4",
-          "ean": "6941057453323",
-          "producto": "Bote Inflable Intex Explorer 300 22701/4",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.necxus.com.ar/productos/45035/servidor-nas-asustor-drivestor-4-pro-gen2-as3304t-2-5gbe",
-          "ean": "5692003502237",
-          "producto": "Servidor NAS Asustor Drivestor 4 Pro Gen2 AS3304T 2.5GbE Transcodificación 4K AS3304TV2-4U12T",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6941057418438",
-          "nombre": "Colchón Inflable Intex Dura-Beam Queen 152x203x25 cm + Inflador",
-          "marca": "INTEX",
-          "precio": "86999.00",
-          "cat1": "Camping, Playa Y Viaje",
-          "cat2": "Colchones y Almohadas",
-          "imagen": "https://www.necxus.com.ar/img/og/productos/46648.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/categorias/49/aires-y-calefaccion/",
-          "/categorias/8/audio-tv-y-video/",
-          "/categorias/2/camping-playa-y-viaje/",
-          "/categorias/40/celulares-y-smartwatches/",
-          "/categorias/7/consolas-gaming-y-videojuegos/",
-          "/categorias/6/electrodomesticos/",
-          "/categorias/4/electronica-y-seguridad/",
-          "/categorias/62/hogar-y-bazar/",
-          "/categorias/45/infantiles/",
-          "/categorias/1/informatica/",
-          "/categorias/68/instrumentos-musicales/",
-          "/categorias/15/jardin-patio-y-parrilla/",
-          "/categorias/30/notebooks/",
-          "/categorias/9/piletas-spas-y-nauticas/",
-          "/categorias/2/56/colchones-y-almohadas/",
-          "/categorias/56/561149/a-pila-usb/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "woopylibreria.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 12,
@@ -26737,6 +26846,167 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "delimart.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 11,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.delimart.com.ar/madalenas_vainilla_valente_200_gr",
+          "ean": "7793890259094",
+          "producto": "Magdalenas Sabor Vainilla 200 Grs Valente",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/mostaza_danica_220_gr",
+          "ean": "7791620187686",
+          "producto": "Mostaza X 220 Gr Danica",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/milanesas_de_soja_con_calabaza_granja_del_sol_330_g",
+          "ean": "7790070035998",
+          "producto": "Milanesas De Soja Granja De Sol Con Calabaza 4u 330g",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/yogur_bebible_de_vainilla_la_serenisima_nutricion_activa_x_900_gr",
+          "ean": "7791337010369",
+          "producto": "Yogur Bebible La Serenísima Entero Vainilla 900g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/dulce_de_leche_aireado_la_serenisima_x300_gr",
+          "ean": "7790742624901",
+          "producto": "D.leche La Serenisima Aireado 300g",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/suavizante_concentrado_downy_agua_clara_1_l",
+          "ean": "7500435207188",
+          "producto": "Suavizante Downy Concentrado Agua Clara Botella 1l",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/pan_dulce_con_frutas_9_de_oro_500_gr",
+          "ean": "7792180138392",
+          "producto": "Pan Dulce Con Frutas 9 De Oro X500g",
+          "rubro": "Almacén > Cajas Navideñas y Fiestas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/galletitas_criollitas_lacteadas_118_g",
+          "ean": "7790040047013",
+          "producto": "Galletitas crackers lacteadas Criollitas 118 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/Lentejas_Albor_500_gr",
+          "ean": "7798005730062",
+          "producto": "Lentejas Albor 500 grs",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/yogur_cremigal_x170_gr_natural_endulzado",
+          "ean": "7798001563138",
+          "producto": "Yogur natural endulzado Cremigal en pote 170 grs",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.delimart.com.ar/arandanos_congelados_green_life_300_gr",
+          "ean": "7790670052517",
+          "eans_asociados": [
+            "7790670052517"
+          ],
+          "producto": "Arándanos congelados Green life 300 g",
+          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790670052517": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7793890259094",
+          "nombre": "Magdalenas Valente Vainilla 200 g",
+          "marca": "Valente",
+          "precio": "3270.42",
+          "cat1": "Almacén",
+          "cat2": "",
+          "imagen": "https://www.delimart.com.ar/user-content/48c815c5-20d9-4d8f-a1c2-52c978f72798.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.delimart.com.ar/Almacén-2-3"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "distribuidoramif.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 10,
@@ -26874,145 +27144,6 @@
           "https://distribuidoramif.com.ar/categoria-producto/bebidas/cervezas/",
           "https://distribuidoramif.com.ar/categoria-producto/combos/",
           "https://distribuidoramif.com.ar/categoria-producto/comestibles/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "delimart.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 10,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.delimart.com.ar/madalenas_vainilla_valente_200_gr",
-          "ean": "7793890259094",
-          "producto": "Magdalenas Sabor Vainilla 200 Grs Valente",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.delimart.com.ar/mostaza_danica_220_gr",
-          "ean": "7791620187686",
-          "producto": "Mostaza X 220 Gr Danica",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.delimart.com.ar/milanesas_de_soja_con_calabaza_granja_del_sol_330_g",
-          "ean": "7790070035998",
-          "producto": "Milanesas De Soja Granja De Sol Con Calabaza 4u 330g",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.delimart.com.ar/yogur_bebible_de_vainilla_la_serenisima_nutricion_activa_x_900_gr",
-          "ean": "7791337010369",
-          "producto": "Yogur Bebible La Serenísima Entero Vainilla 900g",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.delimart.com.ar/dulce_de_leche_aireado_la_serenisima_x300_gr",
-          "ean": "7790742624901",
-          "producto": "D.leche La Serenisima Aireado 300g",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.delimart.com.ar/suavizante_concentrado_downy_agua_clara_1_l",
-          "ean": "7500435207188",
-          "producto": "Suavizante Downy Concentrado Agua Clara Botella 1l",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.delimart.com.ar/pan_dulce_con_frutas_9_de_oro_500_gr",
-          "ean": "7792180138392",
-          "producto": "Pan Dulce Con Frutas 9 De Oro X500g",
-          "rubro": "Almacén > Cajas Navideñas y Fiestas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.delimart.com.ar/galletitas_criollitas_lacteadas_118_g",
-          "ean": "7790040047013",
-          "producto": "Galletitas crackers lacteadas Criollitas 118 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.delimart.com.ar/Lentejas_Albor_500_gr",
-          "ean": "7798005730062",
-          "producto": "Lentejas Albor 500 grs",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.delimart.com.ar/yogur_cremigal_x170_gr_natural_endulzado",
-          "ean": "7798001563138",
-          "producto": "Yogur natural endulzado Cremigal en pote 170 grs",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7793890259094",
-          "nombre": "Magdalenas Valente Vainilla 200 g",
-          "marca": "Valente",
-          "precio": "3270.42",
-          "cat1": "Almacén",
-          "cat2": "",
-          "imagen": "https://www.delimart.com.ar/user-content/48c815c5-20d9-4d8f-a1c2-52c978f72798.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.delimart.com.ar/Almacén-2-3"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -29930,6 +30061,146 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "bodegamiamiga.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 8,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://bodegamiamiga.com/producto/finca-las-moras-malbec-750-ml/",
+          "ean": "7790240128598",
+          "producto": "Vino Tinto Finca Las Moras Malbec 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/trapiche-malbec-750-ml/",
+          "ean": "7790240017045",
+          "producto": "Vino Alaris Malbec x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/maison-perrier-citrus-cherry-bloom-330ml/",
+          "ean": "8445291613553",
+          "producto": "Agua Con Gas Sabor Citrus Y Cherry X 330 Ml Maison Perrier",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/pascual-toso-alta-cabernet-sauvignon-750-ml/",
+          "ean": "7791670000461",
+          "producto": "Vino Pascual Toso alta Cabernet sauvignon 750m",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/cristar-mf-vaso-berlin-cervecero-19oz/",
+          "ean": "7798099590375",
+          "producto": "Vino tinto especial Blend Del fin del Mundo 750ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/paulaner-oktoberfest-bier-500ml-lata/",
+          "ean": "4066600611684",
+          "producto": "Cerveza Paulaner Oktoberfest X500ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/la-capilla-crianza-ribera-del-duero-750-ml/",
+          "ean": "8437003136054",
+          "eans_asociados": [
+            "8437003136054"
+          ],
+          "producto": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8437003136054": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/altos-las-hormigas-malbec-750-ml/",
+          "ean": "7798051950032",
+          "eans_asociados": [
+            "7798051950032"
+          ],
+          "producto": "Vino tinto Malbec Altos Las Hormigas 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798051950032": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790240128598",
+          "nombre": "finca las moras malbec 750 ml",
+          "marca": "finca las moras",
+          "precio": "6.50",
+          "cat1": "Vinos",
+          "cat2": "Tinto",
+          "imagen": "https://bodegamiamiga.b-cdn.net/wp-content/uploads/2023/05/FINCA-LAS-MORAS-MALBEC-750-ML.png"
+        },
+        "urls_categorias_muestra": [
+          "https://bodegamiamiga.com/categoria-producto/licores/",
+          "https://bodegamiamiga.com/categoria-producto/vinos/",
+          "https://bodegamiamiga.com/categoria-producto/alimentos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmaciageneralpaz.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 7,
@@ -30702,125 +30973,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "bodegamiamiga.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 7,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://bodegamiamiga.com/producto/finca-las-moras-malbec-750-ml/",
-          "ean": "7790240128598",
-          "producto": "Vino Tinto Finca Las Moras Malbec 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/trapiche-malbec-750-ml/",
-          "ean": "7790240017045",
-          "producto": "Vino Alaris Malbec x 750cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/maison-perrier-citrus-cherry-bloom-330ml/",
-          "ean": "8445291613553",
-          "producto": "Agua Con Gas Sabor Citrus Y Cherry X 330 Ml Maison Perrier",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/pascual-toso-alta-cabernet-sauvignon-750-ml/",
-          "ean": "7791670000461",
-          "producto": "Vino Pascual Toso alta Cabernet sauvignon 750m",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/cristar-mf-vaso-berlin-cervecero-19oz/",
-          "ean": "7798099590375",
-          "producto": "Vino tinto especial Blend Del fin del Mundo 750ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/paulaner-oktoberfest-bier-500ml-lata/",
-          "ean": "4066600611684",
-          "producto": "Cerveza Paulaner Oktoberfest X500ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/la-capilla-crianza-ribera-del-duero-750-ml/",
-          "ean": "8437003136054",
-          "eans_asociados": [
-            "8437003136054"
-          ],
-          "producto": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8437003136054": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790240128598",
-          "nombre": "finca las moras malbec 750 ml",
-          "marca": "finca las moras",
-          "precio": "6.50",
-          "cat1": "Vinos",
-          "cat2": "Tinto",
-          "imagen": "https://bodegamiamiga.b-cdn.net/wp-content/uploads/2023/05/FINCA-LAS-MORAS-MALBEC-750-ML.png"
-        },
-        "urls_categorias_muestra": [
-          "https://bodegamiamiga.com/categoria-producto/licores/",
-          "https://bodegamiamiga.com/categoria-producto/vinos/",
-          "https://bodegamiamiga.com/categoria-producto/alimentos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "farmaciaschester.com.ar",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 7,
@@ -31064,6 +31216,286 @@
           "/shop/bebe-maternidad-PC18889",
           "/shop/cuidado-de-adulto-PC18902",
           "/shop/cuidado-de-salud-PC18897"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "jugueteriascarrousel.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/muneca-paloma-hadita-alas-luminosas-modelos-coleccionables/168a8efc-756e-4cf4-9287-78d24445b4f9",
+          "ean": "5702014600614",
+          "producto": "Mini Helicopter S/e 1 Un",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/play-doh-hasbro-set-de-masa-para-modelar-pizza-y-galletas/1c5d9ee7-c89d-4b3d-808f-3271f61e0cf8?variant=8ba247fb-ad50-4b09-8ec4-47ab917520c2",
+          "ean": "5010996359476",
+          "producto": "Set De Masa Moldeable Playdoh Comida China",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/jumanji-famoso-juego-de-mesa-de-la-pelicula-popular-toyco/a2a543d0-3041-430e-bb00-1bfa924be663",
+          "ean": "7796785180022",
+          "producto": "Juego De Mesa Jumanji Popular",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/flokys-x3-heroes-de-la-ciudad-rasti-bombero-policia-medico/61f2b2d8-818d-48b0-b5d8-7b35ff36aa4a",
+          "ean": "7797336020309",
+          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/dino-launcher-vehiculo-con-lanzador-teamsterz/992dd593-0906-4f71-9762-7b0007d370ce",
+          "ean": "5050841727111",
+          "producto": "Pista De Autos Wabro Teamsterz Dino Launcher Con 1 Auto",
+          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/camion-autobomba-bombero-con-luz-y-sonido-teamsterz/aaf7b0c6-7b76-4ba7-a7c0-e8e36a9efcba",
+          "ean": "5050841656510",
+          "producto": "Camión De Bomberos Teamsterz Con Luz Y Sonido",
+          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/coche-mecedora-rocking-grey-infanti-original/c6e22617-fd5b-4838-8f44-6e89a0ad6028",
+          "ean": "6910806231697",
+          "eans_asociados": [
+            "6910806231697"
+          ],
+          "producto": "Cochecito Rocking Infanti gris",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6910806231697": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "5702014600614",
+          "nombre": "Muñeca Paloma Hadita Alas Luminosas Modelos Coleccionables",
+          "marca": "Paloma",
+          "precio": "41999.00",
+          "cat1": "Muñecas Y Bebotes",
+          "cat2": "Muñecas Con Accesorios",
+          "imagen": "https://d2eebw31vcx88p.cloudfront.net/carrousel/uploads-r/p/cac4cd4489e348ef851deac67385068ed63a6750.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/bebes-y-primera-infancia/productos-para-el-bano",
+          "/shop",
+          "/shop/brand-paloma"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "ofertagamer.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://ofertagamer.com.ar/productos/adaptador-inalambrico-wifi-300mbps-usb-antena-mercusys-pcreg-59643.html",
+          "ean": "6935364099602",
+          "producto": "Adaptador Wi-Fi USB Mercusys MW300UH Doble Antena 2.4Ghz 300Mbps",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/productos/amplificador-de-guitarra-marshall-mg15-15w-color-negro-f0440246017-47137.html",
+          "ean": "5030463475836",
+          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/comparar/amplificador-de-guitarra-marshall-mg15-15w-color-negro-mg15g-d-modelo-2682002.html",
+          "ean": "5030463475836",
+          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/productos/router-mrecusys-mr30g-ac1200-wireless-dual-band-gigabit-7526.html",
+          "ean": "6957939000615",
+          "producto": "Router Mercusys MR30G AC1200 4 Antenas Dual Band",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/productos/adaptador-usb-wi-fi-mini-300-mbps-mercusys-mw300um-82773.html",
+          "ean": "6957939000349",
+          "eans_asociados": [
+            "6957939000349"
+          ],
+          "producto": "Adaptador Wi-Fi USB Mercusys MW300UM Mini 2.4Ghz 300Mbps",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6957939000349": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/productos/freidora-de-aire-digital-atma-pro-65-litros-1300w-negro-fr60arbp-86926.html",
+          "ean": "7799111038882",
+          "eans_asociados": [
+            "7799111038882"
+          ],
+          "producto": "Freidora de Aire Digital 6.5 Lts 1300 W Negro 94FR60ARBP Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111038882": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/productos/freidora-de-aire-digital-atma-pro-65-litros-1300w-negro-fr60arbp-86925.html",
+          "ean": "7799111038882",
+          "eans_asociados": [
+            "7799111038882"
+          ],
+          "producto": "Freidora de Aire Digital 6.5 Lts 1300 W Negro 94FR60ARBP Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111038882": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "6935364099602",
+          "nombre": "Adaptador Inalambrico Wifi 300mbps Usb Antena Mercusys Pcreg",
+          "marca": "Mercusys",
+          "precio": "no detectado en fragmento",
+          "cat1": "Cables y accesorios",
+          "cat2": "Redes y conectividad",
+          "imagen": "https://mla-s1-p.mlstatic.com/877409-MLA53443320540_012023-F.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/categorias/procesadores",
+          "/categorias/placas-de-video",
+          "/categorias/memorias-ram",
+          "/categorias/motherboards",
+          "/categorias/almacenamiento",
+          "/categorias/refrigeracion",
+          "/categorias/fuentes",
+          "/categorias/gabinetes",
+          "/categorias/pc-armadas",
+          "/categorias/notebooks",
+          "/categorias/servidores",
+          "/categorias/accesorios-de-notebooks",
+          "/categorias/auriculares",
+          "/categorias/teclados-y-mouse",
+          "/categorias/sillas-y-escritorios",
+          "/categorias/mouse",
+          "/categorias/teclados",
+          "/categorias/accesorios-de-perifericos",
+          "/categorias/monitores",
+          "/categorias/televisores-y-proyectores",
+          "/categorias/audio-y-video",
+          "/categorias/gaming-y-consolas",
+          "/categorias/redes-y-conectividad",
+          "/categorias/impresion",
+          "/categorias/celulares-y-tablets",
+          "/categorias/seguridad",
+          "/categorias/energia",
+          "/categorias/cables-y-accesorios",
+          "/categorias/hogar-y-herramientas",
+          "/categorias/otros"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -31372,103 +31804,6 @@
           "/shop/limpieza-PC25637",
           "/shop/perfumeria-PC25630",
           "/shop/quesos-y-fiambres-PC25622"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "jugueteriascarrousel.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/muneca-paloma-hadita-alas-luminosas-modelos-coleccionables/168a8efc-756e-4cf4-9287-78d24445b4f9",
-          "ean": "5702014600614",
-          "producto": "Mini Helicopter S/e 1 Un",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/play-doh-hasbro-set-de-masa-para-modelar-pizza-y-galletas/1c5d9ee7-c89d-4b3d-808f-3271f61e0cf8?variant=8ba247fb-ad50-4b09-8ec4-47ab917520c2",
-          "ean": "5010996359476",
-          "producto": "Set De Masa Moldeable Playdoh Comida China",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/jumanji-famoso-juego-de-mesa-de-la-pelicula-popular-toyco/a2a543d0-3041-430e-bb00-1bfa924be663",
-          "ean": "7796785180022",
-          "producto": "Juego De Mesa Jumanji Popular",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/flokys-x3-heroes-de-la-ciudad-rasti-bombero-policia-medico/61f2b2d8-818d-48b0-b5d8-7b35ff36aa4a",
-          "ean": "7797336020309",
-          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/dino-launcher-vehiculo-con-lanzador-teamsterz/992dd593-0906-4f71-9762-7b0007d370ce",
-          "ean": "5050841727111",
-          "producto": "Pista De Autos Wabro Teamsterz Dino Launcher Con 1 Auto",
-          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriascarrousel.com.ar/p/camion-autobomba-bombero-con-luz-y-sonido-teamsterz/aaf7b0c6-7b76-4ba7-a7c0-e8e36a9efcba",
-          "ean": "5050841656510",
-          "producto": "Camión De Bomberos Teamsterz Con Luz Y Sonido",
-          "rubro": "Juguetería y Tiempo Libre > Rodados y Vehículos Infantiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "5702014600614",
-          "nombre": "Muñeca Paloma Hadita Alas Luminosas Modelos Coleccionables",
-          "marca": "Paloma",
-          "precio": "41999.00",
-          "cat1": "Muñecas Y Bebotes",
-          "cat2": "Muñecas Con Accesorios",
-          "imagen": "https://d2eebw31vcx88p.cloudfront.net/carrousel/uploads-r/p/cac4cd4489e348ef851deac67385068ed63a6750.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/bebes-y-primera-infancia/productos-para-el-bano",
-          "/shop",
-          "/shop/brand-paloma"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -34349,127 +34684,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "ofertagamer.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://ofertagamer.com.ar/productos/adaptador-inalambrico-wifi-300mbps-usb-antena-mercusys-pcreg-59643.html",
-          "ean": "6935364099602",
-          "producto": "Adaptador Wi-Fi USB Mercusys MW300UH Doble Antena 2.4Ghz 300Mbps",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ofertagamer.com.ar/productos/amplificador-de-guitarra-marshall-mg15-15w-color-negro-f0440246017-47137.html",
-          "ean": "5030463475836",
-          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ofertagamer.com.ar/comparar/amplificador-de-guitarra-marshall-mg15-15w-color-negro-mg15g-d-modelo-2682002.html",
-          "ean": "5030463475836",
-          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ofertagamer.com.ar/productos/router-mrecusys-mr30g-ac1200-wireless-dual-band-gigabit-7526.html",
-          "ean": "6957939000615",
-          "producto": "Router Mercusys MR30G AC1200 4 Antenas Dual Band",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ofertagamer.com.ar/productos/adaptador-usb-wi-fi-mini-300-mbps-mercusys-mw300um-82773.html",
-          "ean": "6957939000349",
-          "eans_asociados": [
-            "6957939000349"
-          ],
-          "producto": "Adaptador Wi-Fi USB Mercusys MW300UM Mini 2.4Ghz 300Mbps",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6957939000349": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "6935364099602",
-          "nombre": "Adaptador Inalambrico Wifi 300mbps Usb Antena Mercusys Pcreg",
-          "marca": "Mercusys",
-          "precio": "no detectado en fragmento",
-          "cat1": "Cables y accesorios",
-          "cat2": "Redes y conectividad",
-          "imagen": "https://mla-s1-p.mlstatic.com/877409-MLA53443320540_012023-F.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/categorias/procesadores",
-          "/categorias/placas-de-video",
-          "/categorias/memorias-ram",
-          "/categorias/motherboards",
-          "/categorias/almacenamiento",
-          "/categorias/refrigeracion",
-          "/categorias/fuentes",
-          "/categorias/gabinetes",
-          "/categorias/pc-armadas",
-          "/categorias/notebooks",
-          "/categorias/servidores",
-          "/categorias/accesorios-de-notebooks",
-          "/categorias/auriculares",
-          "/categorias/teclados-y-mouse",
-          "/categorias/sillas-y-escritorios",
-          "/categorias/mouse",
-          "/categorias/teclados",
-          "/categorias/accesorios-de-perifericos",
-          "/categorias/monitores",
-          "/categorias/televisores-y-proyectores",
-          "/categorias/audio-y-video",
-          "/categorias/gaming-y-consolas",
-          "/categorias/redes-y-conectividad",
-          "/categorias/impresion",
-          "/categorias/celulares-y-tablets",
-          "/categorias/seguridad",
-          "/categorias/energia",
-          "/categorias/cables-y-accesorios",
-          "/categorias/hogar-y-herramientas",
-          "/categorias/otros"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "vitis.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 5,
@@ -34854,6 +35068,214 @@
         },
         "urls_categorias_muestra": [
           "https://www.supermercadolibero.com.ar/frescos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "casadelaudio.com",
+      "plataforma": "Magento",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://casadelaudio.com/pava-electrica-electrolux-ek10-1-7lts-2000watts.html",
+          "ean": "7896347193849",
+          "producto": "Jarra Eléctrica 1,7 Lts 1850 W Negra EKA10 Electrolux Jarra Eléctrica Mate Eka10 Electrolux",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casadelaudio.com/freezer-patrick-fhp300b-dual-300lts.html",
+          "ean": "7797062000941",
+          "producto": "Freezer Fhp300b Patrick",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casadelaudio.com/exprimidor-de-jugo-peabody-pe-ec402r-100watts.html",
+          "ean": "7798111677084",
+          "producto": "Exprimidor de Citricos Peabody PE-EC402R Rojo",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casadelaudio.com/mixer-peabody-pe-lma328rm-1000watts-roja.html",
+          "ean": "7798373231833",
+          "producto": "Licuadora de mano Peabody Roja 1000W Acero inoxidable PE-LMA328RM",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casadelaudio.com/lavasecarropas-torre-philco-phlft157gt-ia-15kg-7kg-1400rpm-inverter.html",
+          "ean": "7799111690424",
+          "eans_asociados": [
+            "7799111690424"
+          ],
+          "producto": "Lavasecarropas Inverter 15 Kg 1400 Rpm Carga Frontal Dark Inox 94phlft157gt Philco",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111690424": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7896347193849",
+          "nombre": "",
+          "marca": "Electrolux",
+          "precio": "",
+          "cat1": "",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "/catalog/category/view/s/motos/id/10168/",
+          "/otras-categorias.html",
+          "/otras-categorias/automotor.html",
+          "/otras-categorias/automotor/neumaticos.html",
+          "/otras-categorias/automotor/auto-estereos.html",
+          "/otras-categorias/mascotas.html",
+          "/otras-categorias/mascotas/bebederos-y-comederos.html",
+          "/otras-categorias/indumentaria.html",
+          "/otras-categorias/indumentaria/valijas.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "elespejolibros.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://elespejolibros.com.ar/productos/mi-diario-panda-de-emociones-pixar/",
+          "ean": "9789504977650",
+          "producto": "Libro Mi Diario Panda Emociones Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elespejolibros.com.ar/productos/el-arte-de-amar-erich-fromm/",
+          "ean": "9789878220864",
+          "producto": "Libro El Arte De Amar Booket Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elespejolibros.com.ar/productos/diego-desde-adentro-signorini-fernando/",
+          "ean": "9789504974840",
+          "producto": "Diego Desde Adentro - Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elespejolibros.com.ar/productos/primera-persona-del-singular-murakami-haruki/",
+          "ean": "9789876706841",
+          "eans_asociados": [
+            "9789876706841"
+          ],
+          "producto": "Primera Persona En Singular - Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789876706841": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elespejolibros.com.ar/productos/el-talisman-stephen-king-peter-straub/",
+          "ean": "9789877256307",
+          "eans_asociados": [
+            "9789877256307"
+          ],
+          "producto": "Libro El Talisman -debolsillo Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877256307": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "9789504977650",
+          "nombre": "MI DIARIO PANDA DE EMOCIONES - PIXAR",
+          "marca": "PLANETA JUNIOR",
+          "precio": "No disponible en fragmentos",
+          "cat1": "INFANTIL",
+          "cat2": "No disponible",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/526/507/products/9789504977650_1-d124b8078208323c3a16620669333371-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://elespejolibros.com.ar/infantil/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -37134,82 +37556,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "casadelaudio.com",
-      "plataforma": "Magento",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://casadelaudio.com/pava-electrica-electrolux-ek10-1-7lts-2000watts.html",
-          "ean": "7896347193849",
-          "producto": "Jarra Eléctrica 1,7 Lts 1850 W Negra EKA10 Electrolux Jarra Eléctrica Mate Eka10 Electrolux",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://casadelaudio.com/freezer-patrick-fhp300b-dual-300lts.html",
-          "ean": "7797062000941",
-          "producto": "Freezer Fhp300b Patrick",
-          "rubro": "Electro y Tecnología > Heladeras y Freezers",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://casadelaudio.com/exprimidor-de-jugo-peabody-pe-ec402r-100watts.html",
-          "ean": "7798111677084",
-          "producto": "Exprimidor de Citricos Peabody PE-EC402R Rojo",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://casadelaudio.com/mixer-peabody-pe-lma328rm-1000watts-roja.html",
-          "ean": "7798373231833",
-          "producto": "Licuadora de mano Peabody Roja 1000W Acero inoxidable PE-LMA328RM",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7896347193849",
-          "nombre": "",
-          "marca": "Electrolux",
-          "precio": "",
-          "cat1": "",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "/catalog/category/view/s/motos/id/10168/",
-          "/otras-categorias.html",
-          "/otras-categorias/automotor.html",
-          "/otras-categorias/automotor/neumaticos.html",
-          "/otras-categorias/automotor/auto-estereos.html",
-          "/otras-categorias/mascotas.html",
-          "/otras-categorias/mascotas/bebederos-y-comederos.html",
-          "/otras-categorias/indumentaria.html",
-          "/otras-categorias/indumentaria/valijas.html"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "farmapalacio.com",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 4,
@@ -37539,69 +37885,65 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "elespejolibros.com.ar",
-      "plataforma": "Tienda Nube",
+      "dominio": "naldo.com.ar",
+      "plataforma": "VTEX",
       "cantidad_urls_verificadas": 4,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
         "Meta tag",
-        "Texto visible HTML"
+        "Product identifier meta tag",
+        "Script / Variable JS"
       ],
       "urls_muestra": [
         {
-          "url": "https://elespejolibros.com.ar/productos/mi-diario-panda-de-emociones-pixar/",
-          "ean": "9789504977650",
-          "producto": "Libro Mi Diario Panda Emociones Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
+          "url": "https://www.naldo.com.ar/set-de-herramientas-50-piezas-con-maletin-46647/p",
+          "ean": "7798429021180",
+          "producto": "Set De Herramientas 50 Piezas Con Maletin",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
+            "Meta tag"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://elespejolibros.com.ar/productos/el-arte-de-amar-erich-fromm/",
-          "ean": "9789878220864",
-          "producto": "Libro El Arte De Amar Booket Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
+          "url": "https://www.naldo.com.ar/booster-de-comer-infanti-foods-up-47245/p",
+          "ean": "7805435010074",
+          "producto": "Booster de comer Infanti Foods Up",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
           "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
             "Meta tag",
-            "Texto visible HTML"
+            "Script / Variable JS"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://elespejolibros.com.ar/productos/diego-desde-adentro-signorini-fernando/",
-          "ean": "9789504974840",
-          "producto": "Diego Desde Adentro - Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
+          "url": "https://www.naldo.com.ar/gabinete-de-herramientas-metalica-91-piezas-45565/p?skuId=45820",
+          "ean": "7798429020480",
+          "producto": "Gabinete De herramientas Metálica 91 Piezas",
+          "rubro": "Automotor > Herramientas y Seguridad Automotor",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
+            "Meta tag"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://elespejolibros.com.ar/productos/primera-persona-del-singular-murakami-haruki/",
-          "ean": "9789876706841",
+          "url": "https://www.naldo.com.ar/cochecito-rocking-infanti-gris-46547/p?skuId=46820",
+          "ean": "6910806231697",
           "eans_asociados": [
-            "9789876706841"
+            "6910806231697"
           ],
-          "producto": "Primera Persona En Singular - Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
+          "producto": "Cochecito Rocking Infanti gris",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
           "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
+            "Product identifier meta tag",
             "Meta tag",
-            "Texto visible HTML"
+            "Script / Variable JS"
           ],
           "evidencia_ean": {
-            "9789876706841": {
-              "method": "structured_product_identifier",
+            "6910806231697": {
+              "method": "product_meta_identifier",
               "confidence": "high"
             }
           },
@@ -37611,18 +37953,19 @@
       "analisis_gemini": {
         "es_tienda_real": true,
         "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
+        "estrategia_recomendada": "json_ld",
         "campos_detectados": {
-          "ean": "9789504977650",
-          "nombre": "MI DIARIO PANDA DE EMOCIONES - PIXAR",
-          "marca": "PLANETA JUNIOR",
-          "precio": "No disponible en fragmentos",
-          "cat1": "INFANTIL",
-          "cat2": "No disponible",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/526/507/products/9789504977650_1-d124b8078208323c3a16620669333371-640-0.webp"
+          "ean": "7798429021180",
+          "nombre": "Set De Herramientas 50 Piezas Con Maletin",
+          "marca": "SALKOR",
+          "precio": "52581",
+          "cat1": "Herramientas",
+          "cat2": "Set de herramientas",
+          "imagen": "https://naldoar.vtexassets.com/arquivos/ids/208411/image-886403d6ef744612882e24f959ecf611.jpg?v=639032364700270000"
         },
         "urls_categorias_muestra": [
-          "https://elespejolibros.com.ar/infantil/"
+          "https://www.naldo.com.ar/herramientas",
+          "https://www.naldo.com.ar/herramientas/herramientas-manuales"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -39400,70 +39743,6 @@
           "imagen": "https://bunny-cdn.ventasxmayor.com/public/71076829691137750/1772222682828-80002233.jpeg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "naldo.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Script / Variable JS"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.naldo.com.ar/set-de-herramientas-50-piezas-con-maletin-46647/p",
-          "ean": "7798429021180",
-          "producto": "Set De Herramientas 50 Piezas Con Maletin",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/booster-de-comer-infanti-foods-up-47245/p",
-          "ean": "7805435010074",
-          "producto": "Booster de comer Infanti Foods Up",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/gabinete-de-herramientas-metalica-91-piezas-45565/p?skuId=45820",
-          "ean": "7798429020480",
-          "producto": "Gabinete De herramientas Metálica 91 Piezas",
-          "rubro": "Automotor > Herramientas y Seguridad Automotor",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798429021180",
-          "nombre": "Set De Herramientas 50 Piezas Con Maletin",
-          "marca": "SALKOR",
-          "precio": "52581",
-          "cat1": "Herramientas",
-          "cat2": "Set de herramientas",
-          "imagen": "https://naldoar.vtexassets.com/arquivos/ids/208411/image-886403d6ef744612882e24f959ecf611.jpg?v=639032364700270000"
-        },
-        "urls_categorias_muestra": [
-          "https://www.naldo.com.ar/herramientas",
-          "https://www.naldo.com.ar/herramientas/herramientas-manuales"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -41398,6 +41677,80 @@
           "/shop/category/escolar-407",
           "/shop/category/libreria-7",
           "/shop/category/68"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "praga.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://praga.com.ar/producto/cafetera-electrica-negra-midea-125l-color-negro/",
+          "ean": "7797087509931",
+          "producto": "Cafetera 1,25 Lts 1000 W Negra CM-M112BAR1 Midea",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://praga.com.ar/codigo-universal-de-producto/7797087509931/",
+          "ean": "7797087509931",
+          "producto": "Cafetera 1,25 Lts 1000 W Negra CM-M112BAR1 Midea",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://praga.com.ar/producto/aire-acondicionado-split-electra-inverter-3010-frigorias-blanco/",
+          "ean": "0798190224183",
+          "eans_asociados": [
+            "0798190224183"
+          ],
+          "producto": "Aire Acondicionado Electra 3024/Frigorías AFS12IX10 Inverter 3517W",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "0798190224183": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7797087509931",
+          "nombre": "Cafetera Eléctrica de Goteo Midea 1.25L - Negro",
+          "marca": "Midea",
+          "precio": "54999",
+          "cat1": "Cafeteras",
+          "cat2": "Pequeños Electrodomésticos",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://praga.com.ar/tienda-praga/?fcat=climatizacion",
+          "https://praga.com.ar/tienda-praga/?fcat=electrodomesticos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -45472,58 +45825,6 @@
           "https://www.durtom.com/categoria-producto/deportes-y-aire-libre/",
           "https://www.durtom.com/categoria-producto/salud-y-belleza/",
           "https://www.durtom.com/categoria-producto/seguridad-y-vigilancia/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "praga.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://praga.com.ar/producto/cafetera-electrica-negra-midea-125l-color-negro/",
-          "ean": "7797087509931",
-          "producto": "Cafetera 1,25 Lts 1000 W Negra CM-M112BAR1 Midea",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://praga.com.ar/codigo-universal-de-producto/7797087509931/",
-          "ean": "7797087509931",
-          "producto": "Cafetera 1,25 Lts 1000 W Negra CM-M112BAR1 Midea",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7797087509931",
-          "nombre": "Cafetera Eléctrica de Goteo Midea 1.25L - Negro",
-          "marca": "Midea",
-          "precio": "54999",
-          "cat1": "Cafeteras",
-          "cat2": "Pequeños Electrodomésticos",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://praga.com.ar/tienda-praga/?fcat=climatizacion",
-          "https://praga.com.ar/tienda-praga/?fcat=electrodomesticos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -65480,6 +65781,218 @@
           "https://ferreterialosgringos.com.ar/product-category/construccion/",
           "https://ferreterialosgringos.com.ar/product-category/hogar-y-jardin/",
           "https://ferreterialosgringos.com.ar/product-category/electricidad/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "baliquors.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.baliquors.com.ar/shop/5114-promo-5-1-altos-las-hormigas-clasico-malbec-750cc-4498",
+          "ean": "7798051950032",
+          "eans_asociados": [
+            "7798051950032"
+          ],
+          "producto": "Vino tinto Malbec Altos Las Hormigas 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798051950032": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798051950032",
+          "nombre": "Promo 5+1 Altos Las Hormigas Clasico Malbec 750cc",
+          "marca": "Altos Las Hormigas",
+          "precio": "No detectado en fragmento",
+          "cat1": "Promos",
+          "cat2": "",
+          "imagen": "https://www.baliquors.com.ar/web/image/product.template/4498/image_1024"
+        },
+        "urls_categorias_muestra": [
+          "/shop/category/promos-62"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "littlethinkeruae.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://littlethinkeruae.com/product/parkfield-baby-ducky/?v=b6bb43df4525",
+          "ean": "4893413810290",
+          "eans_asociados": [
+            "4893413810290"
+          ],
+          "producto": "Patito Bebe 81029-s/e",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4893413810290": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4893413810290",
+          "nombre": "",
+          "marca": "Parkfield",
+          "precio": "",
+          "cat1": "Baby Play",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://littlethinkeruae.com/product-category/baby-play/",
+          "https://littlethinkeruae.com/product-category/role-play/",
+          "https://littlethinkeruae.com/product-category/play-house-kitchen-sets/play-food/",
+          "https://littlethinkeruae.com/product-category/books/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "azulyrosapty.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://azulyrosapty.com/producto/coche-mecedor-rocking-infanti-gris/",
+          "ean": "6910806231697",
+          "eans_asociados": [
+            "6910806231697"
+          ],
+          "producto": "Cochecito Rocking Infanti gris",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6910806231697": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "6910806231697",
+          "nombre": "COCHE MECEDOR ROCKING INFANTI GRIS A609-GREY",
+          "marca": "INFANTI",
+          "precio": "179.95",
+          "cat1": "¡OFERTAS!",
+          "cat2": "COCHES",
+          "imagen": null
+        },
+        "urls_categorias_muestra": [
+          "https://azulyrosapty.com/categoria-producto/coches-bebe-panama/",
+          "https://azulyrosapty.com/categoria-producto/corral-cuna/",
+          "https://azulyrosapty.com/categoria-producto/sillas-de-auto/",
+          "https://azulyrosapty.com/categoria-producto/moises/",
+          "https://azulyrosapty.com/categoria-producto/sillas-de-comer/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "elreydelconfort.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://elreydelconfort.com.ar/lavado/2835-0314907_LAVASECARROPAS-PHILCO-PHLFT157GT-105-KG7-KG-INOX-7799111690424.html",
+          "ean": "7799111690424",
+          "eans_asociados": [
+            "7799111690424"
+          ],
+          "producto": "Lavasecarropas Inverter 15 Kg 1400 Rpm Carga Frontal Dark Inox 94phlft157gt Philco",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799111690424": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7799111690424",
+          "nombre": "LAVASECARROPAS PHILCO PHLFT157GT 10+5 KG/7 KG INOX",
+          "marca": "PHILCO",
+          "precio": "2943960",
+          "cat1": "LAVADO",
+          "cat2": null,
+          "imagen": "https://elreydelconfort.com.ar/5503-home_default/0314907_LAVASECARROPAS-PHILCO-PHLFT157GT-105-KG7-KG-INOX.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://elreydelconfort.com.ar/643-lavado",
+          "https://elreydelconfort.com.ar/2-productos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -126580,6 +127093,745 @@
       ],
       "evidencia_ean": {
         "7798310621369": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://atomoconviene.com/atomo-ecommerce/integral-y-salvado/88484-pan-integral-la-espa-ola-multisemillas-400-grs--7793412001309.html",
+      "dominio": "atomoconviene.com",
+      "dominio_raiz": "atomoconviene.com",
+      "ean_buscado": "7793412001309",
+      "producto_referencia": "Pan multicereal La Española bolsa 400 grs",
+      "rubro": "Panadería y Repostería > Panificados y Budines",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793412001309"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793412001309",
+          "producto": "Pan multicereal La Española bolsa 400 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793412001309": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.baliquors.com.ar/shop/5114-promo-5-1-altos-las-hormigas-clasico-malbec-750cc-4498",
+      "dominio": "www.baliquors.com.ar",
+      "dominio_raiz": "baliquors.com.ar",
+      "ean_buscado": "7798051950032",
+      "producto_referencia": "Vino tinto Malbec Altos Las Hormigas 750 ml",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798051950032"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798051950032",
+          "producto": "Vino tinto Malbec Altos Las Hormigas 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798051950032": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://praga.com.ar/producto/aire-acondicionado-split-electra-inverter-3010-frigorias-blanco/",
+      "dominio": "praga.com.ar",
+      "dominio_raiz": "praga.com.ar",
+      "ean_buscado": "0798190224183",
+      "producto_referencia": "Aire Acondicionado Electra 3024/Frigorías AFS12IX10 Inverter 3517W",
+      "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "0798190224183"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "0798190224183",
+          "producto": "Aire Acondicionado Electra 3024/Frigorías AFS12IX10 Inverter 3517W",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "0798190224183": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://bodegamiamiga.com/producto/altos-las-hormigas-malbec-750-ml/",
+      "dominio": "bodegamiamiga.com",
+      "dominio_raiz": "bodegamiamiga.com",
+      "ean_buscado": "7798051950032",
+      "producto_referencia": "Vino tinto Malbec Altos Las Hormigas 750 ml",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798051950032"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798051950032",
+          "producto": "Vino tinto Malbec Altos Las Hormigas 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798051950032": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://littlethinkeruae.com/product/parkfield-baby-ducky/?v=b6bb43df4525",
+      "dominio": "littlethinkeruae.com",
+      "dominio_raiz": "littlethinkeruae.com",
+      "ean_buscado": "4893413810290",
+      "producto_referencia": "Patito Bebe 81029-s/e",
+      "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4893413810290"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4893413810290",
+          "producto": "Patito Bebe 81029-s/e",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4893413810290": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/el-talisman-stephen-king-peter-straub/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9789877256307",
+      "producto_referencia": "Libro El Talisman -debolsillo Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789877256307"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789877256307",
+          "producto": "Libro El Talisman -debolsillo Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789877256307": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://elespejolibros.com.ar/productos/el-talisman-stephen-king-peter-straub/",
+      "dominio": "elespejolibros.com.ar",
+      "dominio_raiz": "elespejolibros.com.ar",
+      "ean_buscado": "9789877256307",
+      "producto_referencia": "Libro El Talisman -debolsillo Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789877256307"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789877256307",
+          "producto": "Libro El Talisman -debolsillo Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789877256307": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/arandanos-congelados-green-life-300g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7790670052517",
+      "producto_referencia": "Arándanos congelados Green life 300 g",
+      "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790670052517"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790670052517",
+          "producto": "Arándanos congelados Green life 300 g",
+          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790670052517": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.delimart.com.ar/arandanos_congelados_green_life_300_gr",
+      "dominio": "www.delimart.com.ar",
+      "dominio_raiz": "delimart.com.ar",
+      "ean_buscado": "7790670052517",
+      "producto_referencia": "Arándanos congelados Green life 300 g",
+      "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790670052517"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790670052517",
+          "producto": "Arándanos congelados Green life 300 g",
+          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790670052517": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/cesto-con-tapa-softex-crema-curver-56-l-1983133",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "3253924848068",
+      "producto_referencia": "Cesta de ropa Curver softex blanco",
+      "rubro": "Hogar y Bazar > Organización del Hogar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3253924848068"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3253924848068",
+          "producto": "Cesta de ropa Curver softex blanco",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3253924848068": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://jugueteriascarrousel.com.ar/p/coche-mecedora-rocking-grey-infanti-original/c6e22617-fd5b-4838-8f44-6e89a0ad6028",
+      "dominio": "jugueteriascarrousel.com.ar",
+      "dominio_raiz": "jugueteriascarrousel.com.ar",
+      "ean_buscado": "6910806231697",
+      "producto_referencia": "Cochecito Rocking Infanti gris",
+      "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6910806231697"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6910806231697",
+          "producto": "Cochecito Rocking Infanti gris",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6910806231697": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://ofertagamer.com.ar/productos/freidora-de-aire-digital-atma-pro-65-litros-1300w-negro-fr60arbp-86926.html",
+      "dominio": "ofertagamer.com.ar",
+      "dominio_raiz": "ofertagamer.com.ar",
+      "ean_buscado": "7799111038882",
+      "producto_referencia": "Freidora de Aire Digital 6.5 Lts 1300 W Negro 94FR60ARBP Atma",
+      "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799111038882"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799111038882",
+          "producto": "Freidora de Aire Digital 6.5 Lts 1300 W Negro 94FR60ARBP Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799111038882": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.naldo.com.ar/cochecito-rocking-infanti-gris-46547/p?skuId=46820",
+      "dominio": "www.naldo.com.ar",
+      "dominio_raiz": "naldo.com.ar",
+      "ean_buscado": "6910806231697",
+      "producto_referencia": "Cochecito Rocking Infanti gris",
+      "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Script / Variable JS"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6910806231697"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6910806231697",
+          "producto": "Cochecito Rocking Infanti gris",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6910806231697": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://ofertagamer.com.ar/productos/freidora-de-aire-digital-atma-pro-65-litros-1300w-negro-fr60arbp-86925.html",
+      "dominio": "ofertagamer.com.ar",
+      "dominio_raiz": "ofertagamer.com.ar",
+      "ean_buscado": "7799111038882",
+      "producto_referencia": "Freidora de Aire Digital 6.5 Lts 1300 W Negro 94FR60ARBP Atma",
+      "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799111038882"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799111038882",
+          "producto": "Freidora de Aire Digital 6.5 Lts 1300 W Negro 94FR60ARBP Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799111038882": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.necxus.com.ar/productos/46053/freidora-de-aire-digital-atma-pro-6-5-litros-1300w-negro-fr60arbp",
+      "dominio": "www.necxus.com.ar",
+      "dominio_raiz": "necxus.com.ar",
+      "ean_buscado": "7799111038882",
+      "producto_referencia": "Freidora de Aire Digital 6.5 Lts 1300 W Negro 94FR60ARBP Atma",
+      "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799111038882"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799111038882",
+          "producto": "Freidora de Aire Digital 6.5 Lts 1300 W Negro 94FR60ARBP Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799111038882": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://azulyrosapty.com/producto/coche-mecedor-rocking-infanti-gris/",
+      "dominio": "azulyrosapty.com",
+      "dominio_raiz": "azulyrosapty.com",
+      "ean_buscado": "6910806231697",
+      "producto_referencia": "Cochecito Rocking Infanti gris",
+      "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6910806231697"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6910806231697",
+          "producto": "Cochecito Rocking Infanti gris",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6910806231697": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://casadelaudio.com/lavasecarropas-torre-philco-phlft157gt-ia-15kg-7kg-1400rpm-inverter.html",
+      "dominio": "casadelaudio.com",
+      "dominio_raiz": "casadelaudio.com",
+      "ean_buscado": "7799111690424",
+      "producto_referencia": "Lavasecarropas Inverter 15 Kg 1400 Rpm Carga Frontal Dark Inox 94phlft157gt Philco",
+      "rubro": "Electro y Tecnología > Lavado y Secado",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799111690424"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799111690424",
+          "producto": "Lavasecarropas Inverter 15 Kg 1400 Rpm Carga Frontal Dark Inox 94phlft157gt Philco",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799111690424": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://elreydelconfort.com.ar/lavado/2835-0314907_LAVASECARROPAS-PHILCO-PHLFT157GT-105-KG7-KG-INOX-7799111690424.html",
+      "dominio": "elreydelconfort.com.ar",
+      "dominio_raiz": "elreydelconfort.com.ar",
+      "ean_buscado": "7799111690424",
+      "producto_referencia": "Lavasecarropas Inverter 15 Kg 1400 Rpm Carga Frontal Dark Inox 94phlft157gt Philco",
+      "rubro": "Electro y Tecnología > Lavado y Secado",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799111690424"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799111690424",
+          "producto": "Lavasecarropas Inverter 15 Kg 1400 Rpm Carga Frontal Dark Inox 94phlft157gt Philco",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799111690424": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
