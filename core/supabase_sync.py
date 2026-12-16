@@ -61,7 +61,7 @@ def _registrar_error_integracion_supabase(tipo: str, mensaje: Any) -> None:
     }:
         return
     _ESTADO_INTEGRACION_SUPABASE[tipo] = True
-    texto = re.sub(r"(?i)(bearer\\s+)[^\\s]+", r"\\1[REDACTED]", str(mensaje or ""))
+    texto = re.sub(r"(?i)(bearer\s+)[^\s]+", r"\1[REDACTED]", str(mensaje or ""))
     texto = texto[:220]
     errores = _ESTADO_INTEGRACION_SUPABASE["errores"]
     if texto and texto not in errores:
