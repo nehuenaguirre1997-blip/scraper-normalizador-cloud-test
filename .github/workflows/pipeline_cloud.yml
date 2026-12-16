@@ -89,5 +89,10 @@ jobs:
             scrapers_generados/test_*.log
             scrapers_generados/diagnostico_scrapers_*.json
             scrapers_generados/metricas_corrida_*.json
+            scrapers_generados/telemetria_scrapers/**/*.json
+            scrapers_generados/telemetria_scrapers/**/*.jsonl
+            scrapers_generados/telemetria_scrapers/**/*.html
+            progreso_scrapers.json
+            estado_auditoria_viva.json
           if-no-files-found: ignore
           retention-days: 30
