@@ -22,6 +22,7 @@ from config import (
     MAX_INTENTOS_TOTALES_CON_PROGRESO,
     MAX_PROCESOS_SIMULTANEOS,
     MAX_SILENCIO_WORKER_SEG,
+    OUT_DIR,
 )
 from core.gemini_pool import (
     descubrir_api_keys,
