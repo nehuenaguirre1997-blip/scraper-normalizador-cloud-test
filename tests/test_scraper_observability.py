@@ -1,3 +1,4 @@
+import io
 import json
 import os
 import sqlite3
@@ -6,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from core import memoria_evolutiva, procesos
+from core import memoria_evolutiva, procesos, scraper_runner
 from core.scraper_telemetria import (
     cargar_evidencias_html,
     evaluar_rendimiento_intento,
@@ -181,6 +182,43 @@ class ScraperObservabilityTests(unittest.TestCase):
             self.assertEqual(registro["motivo"], "Dos reparaciones fallidas")
             self.assertEqual(progreso["cola_ejecucion"], ["other.example.com.ar"])
             self.assertIn("store.example.com.ar", progreso["scrapers_cuarentena"])
+
+    def test_repair_failures_are_persisted_across_attempts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "progreso.json")
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump({"scrapers_cuarentena": {}, "scrapers_reparaciones": {}}, f)
+            with patch.object(memoria_evolutiva, "PROGRESO_FILE", path):
+                with patch.object(memoria_evolutiva, "sincronizar_aprendizaje_desde_cloud"):
+                    with patch.object(memoria_evolutiva, "guardar_estado_cloud"):
+                        primero = memoria_evolutiva.registrar_resultado_reparacion_scraper(
+                            "store.example.com.ar", "SIN_PARCHE", "attempt-1", "Gemini no propuso código"
+                        )
+                        segundo = memoria_evolutiva.registrar_resultado_reparacion_scraper(
+                            "store.example.com.ar", "SIN_PARCHE", "attempt-2", "El segundo parche tampoco fue válido"
+                        )
+            self.assertEqual(primero["fallos_consecutivos"], 1)
+            self.assertFalse(primero["cuarentena_recomendada"])
+            self.assertEqual(segundo["fallos_consecutivos"], 2)
+            self.assertTrue(segundo["cuarentena_recomendada"])
+
+    def test_runner_captures_guardadas_from_scraper_progress_log(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            old_dir = scraper_runner._DIR
+            old_estado = dict(scraper_runner.ESTADO)
+            scraper_runner._DIR = Path(tmp)
+            scraper_runner.ESTADO.clear()
+            salida = io.StringIO()
+            try:
+                capturador = scraper_runner._CapturadorProgreso(salida)
+                capturador.write("[PROGRESO] Visitadas: 82 | Guardadas: 11 | Cola: 9\n")
+                self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["visitadas"], 82)
+                self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["guardadas"], 11)
+                self.assertIn("Guardadas: 11", salida.getvalue())
+            finally:
+                scraper_runner._DIR = old_dir
+                scraper_runner.ESTADO.clear()
+                scraper_runner.ESTADO.update(old_estado)
 
     def test_queue_seed_does_not_requeue_quarantined_store(self):
         with tempfile.TemporaryDirectory() as tmp:
