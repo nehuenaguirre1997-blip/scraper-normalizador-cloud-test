@@ -304,6 +304,8 @@ def sincronizar_db_sqlite_a_supabase(
             for rowid, ean, nombre, marca, cat1, cat2, precio, url, scraped_at in filas:
                 rowids_procesados.append(int(rowid))
                 ean_raw = str(ean or "").strip()
+                if not ean_raw or ean_raw == "0":
+                    continue
 
                 clasificacion = clasificar_url_o_tienda(
                     url,
