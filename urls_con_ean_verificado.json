@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T09:35:55.908775+00:00",
-  "total_eans_buscados": 120,
-  "total_urls_candidatas_visitadas": 22423,
-  "total_urls_con_ean_verificado": 3484,
-  "total_tiendas_distintas": 716,
+  "updated_at": "2026-12-16T09:50:56.897145+00:00",
+  "total_eans_buscados": 160,
+  "total_urls_candidatas_visitadas": 22570,
+  "total_urls_con_ean_verificado": 3509,
+  "total_tiendas_distintas": 720,
   "total_urls_en_revision": 215,
   "total_urls_descartadas": 1703,
   "tiendas_agrupadas": [
@@ -6962,9 +6962,10 @@
     {
       "dominio": "elahorroonline.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 113,
+      "cantidad_urls_verificadas": 116,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
         "Texto visible HTML"
       ],
       "urls_muestra": [
@@ -8210,6 +8211,69 @@
             "Texto visible HTML"
           ],
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elahorroonline.com.ar/producto/mantecol-bocadito-26gr/",
+          "ean": "7622201816384",
+          "eans_asociados": [
+            "7622201816384"
+          ],
+          "producto": "Postre de maní Mantecol 26 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201816384": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elahorroonline.com.ar/producto/aceite-de-maiz-arcor/",
+          "ean": "7790580160807",
+          "eans_asociados": [
+            "7790580160807"
+          ],
+          "producto": "Aceite de maíz Arcor 900 cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580160807": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elahorroonline.com.ar/producto/shampoo-dove-cuidado-400ml/",
+          "ean": "7791293047454",
+          "eans_asociados": [
+            "7791293047454"
+          ],
+          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293047454": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -8236,11 +8300,12 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 108,
+      "cantidad_urls_verificadas": 109,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
-        "Texto visible HTML"
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
       ],
       "urls_muestra": [
         {
@@ -9537,6 +9602,28 @@
             "Meta tag",
             "Texto visible HTML"
           ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/jugo-clight-limonada-8g",
+          "ean": "7622210812919",
+          "eans_asociados": [
+            "7622210812919"
+          ],
+          "producto": "Jugo en polvo Clight limonada 8 g",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622210812919": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
@@ -11286,7 +11373,7 @@
     {
       "dominio": "distribuidoralayapa.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 63,
+      "cantidad_urls_verificadas": 65,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -12059,6 +12146,50 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoralayapa.com.ar/producto/mantecol-x-26-gr/",
+          "ean": "7622201816384",
+          "eans_asociados": [
+            "7622201816384"
+          ],
+          "producto": "Postre de maní Mantecol 26 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201816384": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoralayapa.com.ar/producto/mani-con-chocolate-croppers-x-85-gr/",
+          "ean": "7790524324746",
+          "eans_asociados": [
+            "7790524324746"
+          ],
+          "producto": "Maní con chocolate Croppers 85 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790524324746": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -12085,9 +12216,10 @@
     {
       "dominio": "dipa.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 61,
+      "cantidad_urls_verificadas": 62,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
         "Meta tag",
         "Texto visible HTML"
       ],
@@ -12794,6 +12926,27 @@
             "Meta tag",
             "Texto visible HTML"
           ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rosario.dipa.ar/acondicionador/64856-acondsuave-fuerza-reparadora-930cc-7791293052281.html",
+          "ean": "7791293052281",
+          "eans_asociados": [
+            "7791293052281"
+          ],
+          "producto": "acondicionador suave fuerza reparadora x 930cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791293052281": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
@@ -16799,9 +16952,10 @@
     {
       "dominio": "masivos.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 26,
+      "cantidad_urls_verificadas": 27,
       "ubicaciones_ean_detectadas": [
-        "Texto visible HTML"
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
       ],
       "urls_muestra": [
         {
@@ -17062,6 +17216,26 @@
           "ubicacion_ean": [
             "Texto visible HTML"
           ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/suave-crema-de-enjuague-ceramidas-930c-20409",
+          "ean": "7791293052281",
+          "eans_asociados": [
+            "7791293052281"
+          ],
+          "producto": "acondicionador suave fuerza reparadora x 930cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293052281": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
@@ -18693,9 +18867,10 @@
     {
       "dominio": "farmanor.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 22,
+      "cantidad_urls_verificadas": 23,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
         "Texto visible HTML"
       ],
       "urls_muestra": [
@@ -18931,6 +19106,27 @@
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmanor.com.ar/shop/product/mantecol-x-26-gr-WS1521029",
+          "ean": "7622201816384",
+          "eans_asociados": [
+            "7622201816384"
+          ],
+          "producto": "Postre de maní Mantecol 26 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201816384": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
@@ -19713,6 +19909,289 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "matchalife.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 20,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://matchalife.ar/product/nescafe-nescafe-tostado-molido-190g/",
+          "ean": "8445291583719",
+          "producto": "Café Molido Nescafe® Tostado Y Molido Puro 190 G",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/bimbo-bimbo-artesano-brioche-500/",
+          "ean": "7793890262407",
+          "producto": "pan bimbo brioche artesano x 500gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/alicante-alicante-pimenton-dulce-25g/",
+          "ean": "7790150564844",
+          "producto": "Pimentón dulce Alicante sobre 25 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/diet-kont-diet-kont-gelatina-cereza-30g/",
+          "ean": "7792160040196",
+          "producto": "Gelatina Diet Cormillot Cereza 24 Gr",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/orali-tortilla-220g/",
+          "ean": "7791218123799",
+          "producto": "Tortillas Trigo Blanco x 6 Un 220 Grs Oralí",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/sueno-ver-sueno-ver-zanahoria-rallada-x2/",
+          "ean": "7798096880974",
+          "producto": "Zanahoria Rallada Roots Sueño Verde",
+          "rubro": "Frutas y Verduras > Verduras y Hortalizas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/shark-shark-pan-arabe-blanco-190/",
+          "ean": "7791522000014",
+          "producto": "Pan Arabe Shark 5 Bsa 190 Gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/vacalin-q-cremoso-400g/",
+          "ean": "7790616000442",
+          "producto": "Queso Cremoso Vacalin X 400grs",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/delhi-tea-delhi-tea-english-breakfast-20/",
+          "ean": "7798389121494",
+          "producto": "Té Negro Delhi Tea English Breakfast 20 Saquitos",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/marloms-marloms-popcorn-dulce-x95g/",
+          "ean": "7798031471120",
+          "producto": "Pochoclos Marlom's Dulce 95 Gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/aglu-aglu-gal-vanilla-x500g/",
+          "ean": "7798128410117",
+          "producto": "Anillitos De Vainilla 500 Gr Aglu",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/sturla-sturla-harina-de-amaranto-2/",
+          "ean": "7798125100325",
+          "producto": "Harina De Amaranto-bsa",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/gauchitas-papas-sal-marina-80grs/",
+          "ean": "7793126001954",
+          "producto": "Papas fritas Gauchitas con sal marina 80 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/7798109288179/",
+          "ean": "7798109288179",
+          "producto": "Molinillo 1854 Juliana López May dulce especiado 70 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://matchalife.ar/product/santa-mar-santa-mar-babaganush-180g/",
+          "ean": "7798015650633",
+          "producto": "Babaganush 250 Gr Santa Maria",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/mate-co-mate-co-limon-repuesto-250g/",
+          "ean": "7798312360778",
+          "producto": "Blend Lemon 250 Gr Mate & Co",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/pampagourmet-chutney-de-frutas-miel-y-especias-300g/",
+          "ean": "7798131060736",
+          "producto": "Chutney De Frutas Con Miel",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/dimax-dimax-almidon-de-maiz-1kg/",
+          "ean": "7798144941022",
+          "producto": "Almidon De Maiz Dimax P/ Celiacos-para Celiacos-bsa",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/boutique-potato-chips-sabor-mostaza-y-miel-65g/",
+          "ean": "7798181040122",
+          "producto": "Chips Papas Mostaza Y Miel Boutique Chips X65g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/urban-far-urban-far-choco-coco-240-g/",
+          "ean": "7798330181010",
+          "eans_asociados": [
+            "7798330181010"
+          ],
+          "producto": "Granola De Quinoa Choco Coco Urban Farm 280 Gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798330181010": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8445291583719",
+          "nombre": "NESCAFE NESCAFE TOSTADO MOLIDO 190G",
+          "marca": "NESCAFE",
+          "precio": "8600.00",
+          "cat1": "Almacén",
+          "cat2": "",
+          "imagen": "https://matchalife.ar/wp-content/uploads/2020/10/cropped-logo-matchalife-1.png"
+        },
+        "urls_categorias_muestra": [
+          "https://matchalife.ar/product-category/almacen/",
+          "https://matchalife.ar/product-category/almacen/aceites/",
+          "https://matchalife.ar/product-category/bebidas/",
+          "https://matchalife.ar/product-category/infusiones/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "californiasa.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 19,
@@ -19967,266 +20446,6 @@
           "https://www.californiasa.com.ar/categoria-producto/bebidas/",
           "https://www.californiasa.com.ar/categoria-producto/bebidas/gaseosas/",
           "https://www.californiasa.com.ar/categoria-producto/almacen/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "matchalife.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 19,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://matchalife.ar/product/nescafe-nescafe-tostado-molido-190g/",
-          "ean": "8445291583719",
-          "producto": "Café Molido Nescafe® Tostado Y Molido Puro 190 G",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/bimbo-bimbo-artesano-brioche-500/",
-          "ean": "7793890262407",
-          "producto": "pan bimbo brioche artesano x 500gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/alicante-alicante-pimenton-dulce-25g/",
-          "ean": "7790150564844",
-          "producto": "Pimentón dulce Alicante sobre 25 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/diet-kont-diet-kont-gelatina-cereza-30g/",
-          "ean": "7792160040196",
-          "producto": "Gelatina Diet Cormillot Cereza 24 Gr",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/orali-tortilla-220g/",
-          "ean": "7791218123799",
-          "producto": "Tortillas Trigo Blanco x 6 Un 220 Grs Oralí",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/sueno-ver-sueno-ver-zanahoria-rallada-x2/",
-          "ean": "7798096880974",
-          "producto": "Zanahoria Rallada Roots Sueño Verde",
-          "rubro": "Frutas y Verduras > Verduras y Hortalizas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/shark-shark-pan-arabe-blanco-190/",
-          "ean": "7791522000014",
-          "producto": "Pan Arabe Shark 5 Bsa 190 Gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/vacalin-q-cremoso-400g/",
-          "ean": "7790616000442",
-          "producto": "Queso Cremoso Vacalin X 400grs",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/delhi-tea-delhi-tea-english-breakfast-20/",
-          "ean": "7798389121494",
-          "producto": "Té Negro Delhi Tea English Breakfast 20 Saquitos",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/marloms-marloms-popcorn-dulce-x95g/",
-          "ean": "7798031471120",
-          "producto": "Pochoclos Marlom's Dulce 95 Gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/aglu-aglu-gal-vanilla-x500g/",
-          "ean": "7798128410117",
-          "producto": "Anillitos De Vainilla 500 Gr Aglu",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/sturla-sturla-harina-de-amaranto-2/",
-          "ean": "7798125100325",
-          "producto": "Harina De Amaranto-bsa",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/gauchitas-papas-sal-marina-80grs/",
-          "ean": "7793126001954",
-          "producto": "Papas fritas Gauchitas con sal marina 80 grs",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/7798109288179/",
-          "ean": "7798109288179",
-          "producto": "Molinillo 1854 Juliana López May dulce especiado 70 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://matchalife.ar/product/santa-mar-santa-mar-babaganush-180g/",
-          "ean": "7798015650633",
-          "producto": "Babaganush 250 Gr Santa Maria",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/mate-co-mate-co-limon-repuesto-250g/",
-          "ean": "7798312360778",
-          "producto": "Blend Lemon 250 Gr Mate & Co",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/pampagourmet-chutney-de-frutas-miel-y-especias-300g/",
-          "ean": "7798131060736",
-          "producto": "Chutney De Frutas Con Miel",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/dimax-dimax-almidon-de-maiz-1kg/",
-          "ean": "7798144941022",
-          "producto": "Almidon De Maiz Dimax P/ Celiacos-para Celiacos-bsa",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matchalife.ar/product/boutique-potato-chips-sabor-mostaza-y-miel-65g/",
-          "ean": "7798181040122",
-          "producto": "Chips Papas Mostaza Y Miel Boutique Chips X65g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8445291583719",
-          "nombre": "NESCAFE NESCAFE TOSTADO MOLIDO 190G",
-          "marca": "NESCAFE",
-          "precio": "8600.00",
-          "cat1": "Almacén",
-          "cat2": "",
-          "imagen": "https://matchalife.ar/wp-content/uploads/2020/10/cropped-logo-matchalife-1.png"
-        },
-        "urls_categorias_muestra": [
-          "https://matchalife.ar/product-category/almacen/",
-          "https://matchalife.ar/product-category/almacen/aceites/",
-          "https://matchalife.ar/product-category/bebidas/",
-          "https://matchalife.ar/product-category/infusiones/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -20851,6 +21070,240 @@
           "/productosvirales.html",
           "/catalog/category/view/s/snacks-dulces-y-salados/id/2834/",
           "https://encombo.com.ar/catalog/category/view/s/skin-care-nuevo/id/3415/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "soylola.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://soylola.com/toallas-femeninas/48409-tf-siempre-libre-esp-adapt-seca-c-a-16un-7790010002684.html",
+          "ean": "7790010002684",
+          "producto": "Toallas Femeninas Especial Seca Con Alas 16 Un Siempre Libre",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/acondicionador/64111-acondicionador-elvive-colageno-lifter-400-cc-7790033342125.html",
+          "ean": "7790033342125",
+          "producto": "Acondicionador Collagen Lifter 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/cremas-de-tratamiento/62753-serumoleo-sedal-toque-de-seda-60cc-7891150101777.html",
+          "ean": "7891150101777",
+          "producto": "Sérum oleo Sedal toque de seda 60 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/papel-higienico/45241-papel-hig-elegante-max-sh-80mt-4un-7793344904228.html",
+          "ean": "7793344904228",
+          "producto": "Papel higiénico hoja simple Elegante 4 x 80 m",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/desodorante-personal/62908-desodorante-personal-dove-all-body-raspberry-150-cc-7791293051666.html",
+          "ean": "7791293051666",
+          "producto": "Deo Fem Dove Allbody Raspberry X 150ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/insecticidas-y-repelentes/7803-insecticida-raid-mata-polillas-360cc-7790520025715.html",
+          "ean": "7790520025715",
+          "producto": "Insecticida Polillas Aero 360 Ml Raid",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/desinfectantes-liquidos/64742--7793253007591.html",
+          "ean": "7793253007591",
+          "producto": "Limpiador desinfectante Poett Huellitas de Frescura 900 ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/proteccion-solar/63168-protector-solar-zono-kids-fps-50-cgatillo-200-cc-7790299004164.html",
+          "ean": "7790299004164",
+          "producto": "Protector solar Zono Kids FP50 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/cremas-de-tratamiento/64154-crema-de-tratamiento-elvive-colageno-lifter-300-gr-7790033342149.html",
+          "ean": "7790033342149",
+          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/accesorios/57141-guante-slow-exfoliante-7896001026025.html",
+          "ean": "7896001026025",
+          "producto": "Guante De Baño Exfoliante Lanossi",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/cremas-de-tratamiento/51839-bifasico-issue-saloon-x200cc-7793008010517.html",
+          "ean": "7793008010517",
+          "producto": "Tratamiento Issue saloon soft shine 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/protectores/50963-protdiario-calipso-anat-normal-c-perf-20-7790770602285.html",
+          "ean": "7790770602285",
+          "producto": "Protector diario Calipso normal y fragancia 20 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/jabones-tocador/65057--7790740001971.html",
+          "ean": "7790740001971",
+          "producto": "Plusbelle kids jabón de tocador Humectación tropical 120 grs",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/panales-descartables/64695--7790073034295.html",
+          "ean": "7790073034295",
+          "producto": "Pañales Pampers Supersec talle G 40 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/limpiadores/50392-limpiadzorro-multiuso-p-vidrios-dp-450cc-7790990002018.html",
+          "ean": "7790990002018",
+          "producto": "Limpiavidrios y Multiuso Recarga 450 Ml Zorro",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/acondicionador/64003--7791293052281.html",
+          "ean": "7791293052281",
+          "eans_asociados": [
+            "7791293052281"
+          ],
+          "producto": "acondicionador suave fuerza reparadora x 930cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293052281": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790010002684",
+          "nombre": "TOALLAS FEMENINAS SIEMPRE LIBRE ESPECIAL ADAPT SECA C/A 16 UN",
+          "marca": "SIEMPRE LIBRE",
+          "precio": "6063",
+          "cat1": "PARA SENTIRTE BIEN",
+          "cat2": "HIGIENE PERSONAL",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://soylola.com/202009-productos-para-afeitado",
+          "https://soylola.com/401007-productos-para-el-calzado"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -21484,20 +21937,227 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "soylola.com",
-      "plataforma": "PrestaShop",
+      "dominio": "atencion24.ar",
+      "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 15,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://atencion24.ar/producto/smirnoff-tamarindo-x-700-ml/",
+          "ean": "7791250003400",
+          "producto": "Vodka Smirnoff Spicy Tamarindo 700 Cc Vodka Sabor Tamarindo Picante 700 Cc Smirnoff",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/cerveza-brahma-laton-x-710/",
+          "ean": "7792798015061",
+          "producto": "Cerveza Brahma 710 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/chocolate-kitkat-blanco-x-41-5-g/",
+          "ean": "7891000379028",
+          "producto": "Oblea Kitkat White 4 Fingers X 41.5 Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/cerveza-quilmes-laton-x-710/",
+          "ean": "7792798014835",
+          "producto": "Cerveza Quilmes Clasica 710cc",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/gatorade-manzana-500-cc/",
+          "ean": "7792170042005",
+          "producto": "Isotónica Gatorade Manzana Botella 500 Ml",
+          "rubro": "Bebidas > Energizantes e Isotónicas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/smirnoff-ice-red-berries-x-473-cc/",
+          "ean": "7791250003189",
+          "producto": "Vodka Red Barries Ice Smirnoff 473 Ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://atencion24.ar/producto/saladix-extra-picante/",
+          "ean": "7790040147775",
+          "producto": "Snacks Horneados Sabor Extra Picante 100 Grs Saladix",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/yogur-manfrey-frutado-frutilla-x-150g/",
+          "ean": "7791058004159",
+          "producto": "Yogur entero Manfrey frutilla 150 g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/gaseosa-paso-de-los-toros-pomelo-2-25-lt/",
+          "ean": "7791813423386",
+          "producto": "Gaseosa pomelo Paso de los Toros 2,25 lts",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/vino-blanco-chacabuco-botella-metal-chenin-dulce-natural-x-500-ml/",
+          "ean": "7791843022511",
+          "producto": "Vino blanco Chenin dulce Chacabuco 500 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/yogur-manfrey-frutado-durazno-x-150-gr/",
+          "ean": "7791058790663",
+          "producto": "Yogur Manfrey Ent Troz De Durazno 150Gr",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/jugo-cepita-botella-durazno-x-1-l/",
+          "ean": "7790895009846",
+          "producto": "Jugo Sabor Durazno 1 Lts Cepita",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/cheetos-queso-x-151g/",
+          "ean": "7790310984505",
+          "producto": "Cheetos Queso 140 Gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/cerveza-budweiser-x-1-lt/",
+          "ean": "7793147001056",
+          "producto": "Cerveza rubia Budweiser 1 lt",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/mantecol-x-26g/",
+          "ean": "7622201816384",
+          "eans_asociados": [
+            "7622201816384"
+          ],
+          "producto": "Postre de maní Mantecol 26 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201816384": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791250003400",
+          "nombre": "SMIRNOFF TAMARINDO X 700 ML",
+          "marca": "SMIRNOFF",
+          "precio": "12400.00",
+          "cat1": "VODKAS Y WHISKYS",
+          "cat2": "SMIRNOFF",
+          "imagen": "https://atencion24.ar/wp-content/uploads/2024/08/IMG_3969-scaled.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://atencion24.ar/categoria-producto/vodkas-y-whiskys/",
+          "https://atencion24.ar/categoria-producto/vodkas-y-whiskys/smirnoff/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmacorp.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 15,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
         "Meta tag",
         "Texto visible HTML"
       ],
       "urls_muestra": [
         {
-          "url": "https://soylola.com/toallas-femeninas/48409-tf-siempre-libre-esp-adapt-seca-c-a-16un-7790010002684.html",
-          "ean": "7790010002684",
-          "producto": "Toallas Femeninas Especial Seca Con Alas 16 Un Siempre Libre",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "url": "https://farmacorp.com/products/8445290070647",
+          "ean": "8445290070647",
+          "producto": "Alimento Esterilizado Pescado Cat Chow 3 Kg",
+          "rubro": "Mascotas > Alimento para Gatos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
             "Meta tag",
@@ -21506,10 +22166,10 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/acondicionador/64111-acondicionador-elvive-colageno-lifter-400-cc-7790033342125.html",
-          "ean": "7790033342125",
-          "producto": "Acondicionador Collagen Lifter 400 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "url": "https://farmacorp.com/products/7501058753458",
+          "ean": "7501058753458",
+          "producto": "Quitamanchas Vanish polvo blanco 120 g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
             "Meta tag",
@@ -21518,33 +22178,9 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/cremas-de-tratamiento/62753-serumoleo-sedal-toque-de-seda-60cc-7891150101777.html",
-          "ean": "7891150101777",
-          "producto": "Sérum oleo Sedal toque de seda 60 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://soylola.com/papel-higienico/45241-papel-hig-elegante-max-sh-80mt-4un-7793344904228.html",
-          "ean": "7793344904228",
-          "producto": "Papel higiénico hoja simple Elegante 4 x 80 m",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://soylola.com/desodorante-personal/62908-desodorante-personal-dove-all-body-raspberry-150-cc-7791293051666.html",
-          "ean": "7791293051666",
-          "producto": "Deo Fem Dove Allbody Raspberry X 150ml",
+          "url": "https://farmacorp.com/products/7791293049588",
+          "ean": "7791293049588",
+          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
           "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
@@ -21554,10 +22190,10 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/insecticidas-y-repelentes/7803-insecticida-raid-mata-polillas-360cc-7790520025715.html",
-          "ean": "7790520025715",
-          "producto": "Insecticida Polillas Aero 360 Ml Raid",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "url": "https://farmacorp.com/products/7790040148840",
+          "ean": "7790040148840",
+          "producto": "Alfajor Triple Bon o Bon 60 Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
             "Meta tag",
@@ -21566,10 +22202,10 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/desinfectantes-liquidos/64742--7793253007591.html",
-          "ean": "7793253007591",
-          "producto": "Limpiador desinfectante Poett Huellitas de Frescura 900 ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "url": "https://farmacorp.com/products/7702626214825",
+          "ean": "7702626214825",
+          "producto": "Quitamanchas Vanish polvo rosa repuesto 450 g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
             "Meta tag",
@@ -21578,10 +22214,10 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/proteccion-solar/63168-protector-solar-zono-kids-fps-50-cgatillo-200-cc-7790299004164.html",
-          "ean": "7790299004164",
-          "producto": "Protector solar Zono Kids FP50 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "url": "https://farmacorp.com/products/7790040143692",
+          "ean": "7790040143692",
+          "producto": "Galletas Rellenas Bañadas de Chocolate Cofler 132 Gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
             "Meta tag",
@@ -21590,9 +22226,9 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/cremas-de-tratamiento/64154-crema-de-tratamiento-elvive-colageno-lifter-300-gr-7790033342149.html",
-          "ean": "7790033342149",
-          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
+          "url": "https://farmacorp.com/products/7891150097148",
+          "ean": "7891150097148",
+          "producto": "Acondicionador Bond Intense Repair 250 Ml Dove Acondicionador Dove Bond Intense Repair 250 Ml",
           "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
@@ -21602,10 +22238,10 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/accesorios/57141-guante-slow-exfoliante-7896001026025.html",
-          "ean": "7896001026025",
-          "producto": "Guante De Baño Exfoliante Lanossi",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "url": "https://farmacorp.com/products/7798216220390",
+          "ean": "7798216220390",
+          "producto": "Serum Acido Hialuronico 30ml Veganis",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
             "Meta tag",
@@ -21614,10 +22250,10 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/cremas-de-tratamiento/51839-bifasico-issue-saloon-x200cc-7793008010517.html",
-          "ean": "7793008010517",
-          "producto": "Tratamiento Issue saloon soft shine 200 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "url": "https://farmacorp.com/products/7798262020197",
+          "ean": "7798262020197",
+          "producto": "Puré de pera Zummy pouch 110 g",
+          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
             "Meta tag",
@@ -21626,10 +22262,10 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/protectores/50963-protdiario-calipso-anat-normal-c-perf-20-7790770602285.html",
-          "ean": "7790770602285",
-          "producto": "Protector diario Calipso normal y fragancia 20 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "url": "https://farmacorp.com/products/7509552848205",
+          "ean": "7509552848205",
+          "producto": "Esmalte De Uñas Vogue Efecto Gel Vida 14 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
             "Meta tag",
@@ -21638,9 +22274,45 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/jabones-tocador/65057--7790740001971.html",
-          "ean": "7790740001971",
-          "producto": "Plusbelle kids jabón de tocador Humectación tropical 120 grs",
+          "url": "https://farmacorp.com/products/7798186034751",
+          "ean": "7798186034751",
+          "producto": "Caramelos Bull Dog Sabor Tutti Frutti 18 G",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmacorp.com/products/7891024123362",
+          "ean": "7891024123362",
+          "producto": "Pasta Dental Colgate Max White Crystal Mint 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmacorp.com/products/7610400068529",
+          "ean": "7610400068529",
+          "producto": "Bombones Lindt surtidos lindor caja 200 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmacorp.com/products/7702425805187",
+          "ean": "7702425805187",
+          "producto": "Toallas Húmedas Huggies Limpieza X80",
           "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
@@ -21650,46 +22322,45 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://soylola.com/panales-descartables/64695--7790073034295.html",
-          "ean": "7790073034295",
-          "producto": "Pañales Pampers Supersec talle G 40 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "url": "https://farmacorp.com/products/7790524324746",
+          "ean": "7790524324746",
+          "eans_asociados": [
+            "7790524324746"
+          ],
+          "producto": "Maní con chocolate Croppers 85 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
           "ubicacion_ean": [
+            "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Meta tag",
             "Texto visible HTML"
           ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://soylola.com/limpiadores/50392-limpiadzorro-multiuso-p-vidrios-dp-450cc-7790990002018.html",
-          "ean": "7790990002018",
-          "producto": "Limpiavidrios y Multiuso Recarga 450 Ml Zorro",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
+          "evidencia_ean": {
+            "7790524324746": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
           "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
         "es_tienda_real": true,
-        "motivo_descarte": "",
+        "motivo_descarte": null,
         "estrategia_recomendada": "json_ld",
         "campos_detectados": {
-          "ean": "7790010002684",
-          "nombre": "TOALLAS FEMENINAS SIEMPRE LIBRE ESPECIAL ADAPT SECA C/A 16 UN",
-          "marca": "SIEMPRE LIBRE",
-          "precio": "6063",
-          "cat1": "PARA SENTIRTE BIEN",
-          "cat2": "HIGIENE PERSONAL",
-          "imagen": ""
+          "ean": "8445290070647",
+          "nombre": "Alimento Purina Cat Chow Multiproteína Esterilizados X 3K",
+          "marca": "PURINA",
+          "precio": "148.0",
+          "cat1": "Hogar",
+          "cat2": "Mascotas",
+          "imagen": "https://farmacorp.com/cdn/shop/files/8445290070647.jpg?v=1769024205&width=2048"
         },
         "urls_categorias_muestra": [
-          "https://soylola.com/202009-productos-para-afeitado",
-          "https://soylola.com/401007-productos-para-el-calzado"
+          "/collections/ofertas",
+          "/collections/beauty",
+          "/collections/hogar"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -22774,390 +23445,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "atencion24.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 14,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://atencion24.ar/producto/smirnoff-tamarindo-x-700-ml/",
-          "ean": "7791250003400",
-          "producto": "Vodka Smirnoff Spicy Tamarindo 700 Cc Vodka Sabor Tamarindo Picante 700 Cc Smirnoff",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/cerveza-brahma-laton-x-710/",
-          "ean": "7792798015061",
-          "producto": "Cerveza Brahma 710 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/chocolate-kitkat-blanco-x-41-5-g/",
-          "ean": "7891000379028",
-          "producto": "Oblea Kitkat White 4 Fingers X 41.5 Gr",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/cerveza-quilmes-laton-x-710/",
-          "ean": "7792798014835",
-          "producto": "Cerveza Quilmes Clasica 710cc",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/gatorade-manzana-500-cc/",
-          "ean": "7792170042005",
-          "producto": "Isotónica Gatorade Manzana Botella 500 Ml",
-          "rubro": "Bebidas > Energizantes e Isotónicas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/smirnoff-ice-red-berries-x-473-cc/",
-          "ean": "7791250003189",
-          "producto": "Vodka Red Barries Ice Smirnoff 473 Ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://atencion24.ar/producto/saladix-extra-picante/",
-          "ean": "7790040147775",
-          "producto": "Snacks Horneados Sabor Extra Picante 100 Grs Saladix",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/yogur-manfrey-frutado-frutilla-x-150g/",
-          "ean": "7791058004159",
-          "producto": "Yogur entero Manfrey frutilla 150 g",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/gaseosa-paso-de-los-toros-pomelo-2-25-lt/",
-          "ean": "7791813423386",
-          "producto": "Gaseosa pomelo Paso de los Toros 2,25 lts",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/vino-blanco-chacabuco-botella-metal-chenin-dulce-natural-x-500-ml/",
-          "ean": "7791843022511",
-          "producto": "Vino blanco Chenin dulce Chacabuco 500 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/yogur-manfrey-frutado-durazno-x-150-gr/",
-          "ean": "7791058790663",
-          "producto": "Yogur Manfrey Ent Troz De Durazno 150Gr",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/jugo-cepita-botella-durazno-x-1-l/",
-          "ean": "7790895009846",
-          "producto": "Jugo Sabor Durazno 1 Lts Cepita",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/cheetos-queso-x-151g/",
-          "ean": "7790310984505",
-          "producto": "Cheetos Queso 140 Gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://atencion24.ar/producto/cerveza-budweiser-x-1-lt/",
-          "ean": "7793147001056",
-          "producto": "Cerveza rubia Budweiser 1 lt",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791250003400",
-          "nombre": "SMIRNOFF TAMARINDO X 700 ML",
-          "marca": "SMIRNOFF",
-          "precio": "12400.00",
-          "cat1": "VODKAS Y WHISKYS",
-          "cat2": "SMIRNOFF",
-          "imagen": "https://atencion24.ar/wp-content/uploads/2024/08/IMG_3969-scaled.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://atencion24.ar/categoria-producto/vodkas-y-whiskys/",
-          "https://atencion24.ar/categoria-producto/vodkas-y-whiskys/smirnoff/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmacorp.com",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 14,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://farmacorp.com/products/8445290070647",
-          "ean": "8445290070647",
-          "producto": "Alimento Esterilizado Pescado Cat Chow 3 Kg",
-          "rubro": "Mascotas > Alimento para Gatos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7501058753458",
-          "ean": "7501058753458",
-          "producto": "Quitamanchas Vanish polvo blanco 120 g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7791293049588",
-          "ean": "7791293049588",
-          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7790040148840",
-          "ean": "7790040148840",
-          "producto": "Alfajor Triple Bon o Bon 60 Gr",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7702626214825",
-          "ean": "7702626214825",
-          "producto": "Quitamanchas Vanish polvo rosa repuesto 450 g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7790040143692",
-          "ean": "7790040143692",
-          "producto": "Galletas Rellenas Bañadas de Chocolate Cofler 132 Gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7891150097148",
-          "ean": "7891150097148",
-          "producto": "Acondicionador Bond Intense Repair 250 Ml Dove Acondicionador Dove Bond Intense Repair 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7798216220390",
-          "ean": "7798216220390",
-          "producto": "Serum Acido Hialuronico 30ml Veganis",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7798262020197",
-          "ean": "7798262020197",
-          "producto": "Puré de pera Zummy pouch 110 g",
-          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7509552848205",
-          "ean": "7509552848205",
-          "producto": "Esmalte De Uñas Vogue Efecto Gel Vida 14 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7798186034751",
-          "ean": "7798186034751",
-          "producto": "Caramelos Bull Dog Sabor Tutti Frutti 18 G",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7891024123362",
-          "ean": "7891024123362",
-          "producto": "Pasta Dental Colgate Max White Crystal Mint 180 g",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7610400068529",
-          "ean": "7610400068529",
-          "producto": "Bombones Lindt surtidos lindor caja 200 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp.com/products/7702425805187",
-          "ean": "7702425805187",
-          "producto": "Toallas Húmedas Huggies Limpieza X80",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8445290070647",
-          "nombre": "Alimento Purina Cat Chow Multiproteína Esterilizados X 3K",
-          "marca": "PURINA",
-          "precio": "148.0",
-          "cat1": "Hogar",
-          "cat2": "Mascotas",
-          "imagen": "https://farmacorp.com/cdn/shop/files/8445290070647.jpg?v=1769024205&width=2048"
-        },
-        "urls_categorias_muestra": [
-          "/collections/ofertas",
-          "/collections/beauty",
-          "/collections/hogar"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "farmaciapacheco.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 14,
@@ -23355,6 +23642,188 @@
           "/shop/brand-neutrogena",
           "/shop/brand-dermaglos",
           "/shop/brand-mervick-lab"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "unishop.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 14,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://unishop.com.ar/p/canasta-liquida-lavanda-repuesto-50-ml/3145453c-ca6a-4409-afb5-af1750c1b873",
+          "ean": "7790520026132",
+          "producto": "Limpiador inodoro canasta liquida Pato lavanda 50 ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/shampoo-restaurador-linea-brillo-extremo-420-ml/79baf2ee-9ed9-4ed0-9b77-ee199d05a36e",
+          "ean": "7792640001402",
+          "producto": "Shampoo Capilatis Brillo Extremo 410 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/protectos-solar-locion-gatillo-fps50-200-ml/b35af979-b5d5-4878-bb0d-b6726f0191e2",
+          "ean": "7790299004164",
+          "producto": "Protector solar Zono Kids FP50 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/lysoform-limpiador-banos-a-gatillo-500-ml/a1ccba9a-9777-4630-a9aa-f9635b48e16d",
+          "ean": "7790520999252",
+          "producto": "Limpiador Desinfectante Baño Gatillo 500 Ml Lysoform",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/cepillo-de-unas/ddf45dfb-6d2f-41af-96f5-12e92bcf88c1",
+          "ean": "7796733098553",
+          "producto": "Cepillo Para Uñas Apper",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/kit-coloracion-permanente-cor-intensa/f36b54f4-05e4-4b8f-82d4-4bbad5fabb86?variant=de154d80-4779-46fa-8b05-1426fd7dcb7a",
+          "ean": "7509552940497",
+          "producto": "Coloracion Cor Intensa Tono 6.46",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/desodorante-antitranspirante-men-dry-fresh-sin-siliconas-150-ml/dcf4f9c2-dbed-4d26-8807-d1586e7fd66a",
+          "ean": "4005900973856",
+          "producto": "Desodorante antitranspirante Nivea Men Dry Fresh sin siliconas 150 ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/munequera-elasticflex/5a92d345-fbeb-48d4-9066-571d6dff88ff?variant=82aeb4fb-d407-42e1-bf20-87d55e1d6001",
+          "ean": "7798082446337",
+          "producto": "Muñequera Elasticflex Talle L Body Care",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/elvive-acondicionador-reparacion-total-extreme-750-ml/b23ebed9-7133-4b31-8c86-7158596089c9",
+          "ean": "7509552902488",
+          "producto": "Acondicionador Elvive Rt5 Extreme 750ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/pasta-dental-sudanta-libre-fluor-50-gr/72e262bd-b3e7-45f6-9d37-91ade454e993",
+          "ean": "8906038783224",
+          "producto": "Crema dental Sudanta cuidado total 50 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/endulzante-dietetico-en-tabletas-300-comprimidos/730db114-ef0c-47b9-8465-0132ebe1a62b",
+          "ean": "7792129001275",
+          "producto": "Edulcorante en pastillas Chuker sacarina 300 u",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/maquina-de-afeitar-aceites-botanicos-prestobarba-ultragrip2-plus-3-unid/7708a46b-b9c3-4119-b15d-02affd04fe42",
+          "ean": "7500435198738",
+          "producto": "Afeitadora Prestorbarba ultragrip2 plus con aceite botánicos 3 uni",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/cepillo-dental-micro-cepillos-interndentales-expert-10-unidades/7b32a919-1d26-49a2-a1a6-b018cd430932",
+          "ean": "7500435151924",
+          "producto": "Cepillo interdental Oral B expert 10 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unishop.com.ar/p/shampoo-fortalecimiento-400-ml/600a4307-368d-438a-8f78-7c29352b0712",
+          "ean": "7791293047454",
+          "eans_asociados": [
+            "7791293047454"
+          ],
+          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7791293047454": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790520026132",
+          "nombre": "PATO PURIFIC Canasta liquida lavanda repuesto 50 ml",
+          "marca": "Pato Purific",
+          "precio": "6100.00",
+          "cat1": "Hogar",
+          "cat2": "Limpieza",
+          "imagen": "https://d2eebw31vcx88p.cloudfront.net/unishop/uploads-r/p/55038cfa9128e19747d4b327eeb068a3a49b87d7.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://unishop.com.ar/perfumes-y-fragancias",
+          "/dermocosmetica/corporal/cicatrizantes",
+          "/shop",
+          "/shop/brand-pato-purific"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -23683,167 +24152,6 @@
         "urls_categorias_muestra": [
           "productos_listado/bebes-y-niaos_accesorios/1-31",
           "productos_listado/cuidado-capilar_coloracion-y-oxidantes/2-16"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "unishop.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 13,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://unishop.com.ar/p/canasta-liquida-lavanda-repuesto-50-ml/3145453c-ca6a-4409-afb5-af1750c1b873",
-          "ean": "7790520026132",
-          "producto": "Limpiador inodoro canasta liquida Pato lavanda 50 ml",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/shampoo-restaurador-linea-brillo-extremo-420-ml/79baf2ee-9ed9-4ed0-9b77-ee199d05a36e",
-          "ean": "7792640001402",
-          "producto": "Shampoo Capilatis Brillo Extremo 410 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/protectos-solar-locion-gatillo-fps50-200-ml/b35af979-b5d5-4878-bb0d-b6726f0191e2",
-          "ean": "7790299004164",
-          "producto": "Protector solar Zono Kids FP50 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/lysoform-limpiador-banos-a-gatillo-500-ml/a1ccba9a-9777-4630-a9aa-f9635b48e16d",
-          "ean": "7790520999252",
-          "producto": "Limpiador Desinfectante Baño Gatillo 500 Ml Lysoform",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/cepillo-de-unas/ddf45dfb-6d2f-41af-96f5-12e92bcf88c1",
-          "ean": "7796733098553",
-          "producto": "Cepillo Para Uñas Apper",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/kit-coloracion-permanente-cor-intensa/f36b54f4-05e4-4b8f-82d4-4bbad5fabb86?variant=de154d80-4779-46fa-8b05-1426fd7dcb7a",
-          "ean": "7509552940497",
-          "producto": "Coloracion Cor Intensa Tono 6.46",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/desodorante-antitranspirante-men-dry-fresh-sin-siliconas-150-ml/dcf4f9c2-dbed-4d26-8807-d1586e7fd66a",
-          "ean": "4005900973856",
-          "producto": "Desodorante antitranspirante Nivea Men Dry Fresh sin siliconas 150 ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/munequera-elasticflex/5a92d345-fbeb-48d4-9066-571d6dff88ff?variant=82aeb4fb-d407-42e1-bf20-87d55e1d6001",
-          "ean": "7798082446337",
-          "producto": "Muñequera Elasticflex Talle L Body Care",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/elvive-acondicionador-reparacion-total-extreme-750-ml/b23ebed9-7133-4b31-8c86-7158596089c9",
-          "ean": "7509552902488",
-          "producto": "Acondicionador Elvive Rt5 Extreme 750ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/pasta-dental-sudanta-libre-fluor-50-gr/72e262bd-b3e7-45f6-9d37-91ade454e993",
-          "ean": "8906038783224",
-          "producto": "Crema dental Sudanta cuidado total 50 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/endulzante-dietetico-en-tabletas-300-comprimidos/730db114-ef0c-47b9-8465-0132ebe1a62b",
-          "ean": "7792129001275",
-          "producto": "Edulcorante en pastillas Chuker sacarina 300 u",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/maquina-de-afeitar-aceites-botanicos-prestobarba-ultragrip2-plus-3-unid/7708a46b-b9c3-4119-b15d-02affd04fe42",
-          "ean": "7500435198738",
-          "producto": "Afeitadora Prestorbarba ultragrip2 plus con aceite botánicos 3 uni",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unishop.com.ar/p/cepillo-dental-micro-cepillos-interndentales-expert-10-unidades/7b32a919-1d26-49a2-a1a6-b018cd430932",
-          "ean": "7500435151924",
-          "producto": "Cepillo interdental Oral B expert 10 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790520026132",
-          "nombre": "PATO PURIFIC Canasta liquida lavanda repuesto 50 ml",
-          "marca": "Pato Purific",
-          "precio": "6100.00",
-          "cat1": "Hogar",
-          "cat2": "Limpieza",
-          "imagen": "https://d2eebw31vcx88p.cloudfront.net/unishop/uploads-r/p/55038cfa9128e19747d4b327eeb068a3a49b87d7.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://unishop.com.ar/perfumes-y-fragancias",
-          "/dermocosmetica/corporal/cicatrizantes",
-          "/shop",
-          "/shop/brand-pato-purific"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -29549,6 +29857,244 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "bodegamiamiga.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://bodegamiamiga.com/producto/finca-las-moras-malbec-750-ml/",
+          "ean": "7790240128598",
+          "producto": "Vino Tinto Finca Las Moras Malbec 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/trapiche-malbec-750-ml/",
+          "ean": "7790240017045",
+          "producto": "Vino Alaris Malbec x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/maison-perrier-citrus-cherry-bloom-330ml/",
+          "ean": "8445291613553",
+          "producto": "Agua Con Gas Sabor Citrus Y Cherry X 330 Ml Maison Perrier",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/pascual-toso-alta-cabernet-sauvignon-750-ml/",
+          "ean": "7791670000461",
+          "producto": "Vino Pascual Toso alta Cabernet sauvignon 750m",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/cristar-mf-vaso-berlin-cervecero-19oz/",
+          "ean": "7798099590375",
+          "producto": "Vino tinto especial Blend Del fin del Mundo 750ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/paulaner-oktoberfest-bier-500ml-lata/",
+          "ean": "4066600611684",
+          "producto": "Cerveza Paulaner Oktoberfest X500ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/la-capilla-crianza-ribera-del-duero-750-ml/",
+          "ean": "8437003136054",
+          "eans_asociados": [
+            "8437003136054"
+          ],
+          "producto": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8437003136054": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790240128598",
+          "nombre": "finca las moras malbec 750 ml",
+          "marca": "finca las moras",
+          "precio": "6.50",
+          "cat1": "Vinos",
+          "cat2": "Tinto",
+          "imagen": "https://bodegamiamiga.b-cdn.net/wp-content/uploads/2023/05/FINCA-LAS-MORAS-MALBEC-750-ML.png"
+        },
+        "urls_categorias_muestra": [
+          "https://bodegamiamiga.com/categoria-producto/licores/",
+          "https://bodegamiamiga.com/categoria-producto/vinos/",
+          "https://bodegamiamiga.com/categoria-producto/alimentos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "ecomodico.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://ecomodico.com/p/arroz-gallo-risotto-primavera-240-gr/5fc81d3f-0749-413d-9db8-7c060bf991d4",
+          "ean": "7790070431745",
+          "producto": "Arroz Gallo Risotto Primavera x 240gr",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/aperitivo-campari-bitter-milano-750-m-l/a069c74f-5b09-43be-994f-cc8a1ffb6646",
+          "ean": "7791200200781",
+          "producto": "Aperitivo Campari Bitter 750 ml",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/aceto-balsamico-glaze-aji-picante-casalta-250-ml/fb66513c-b8c6-4827-92a9-3ef3035991da",
+          "ean": "7790139101961",
+          "producto": "Aceto Glaze Aji Picante Casalta 250 Ml Aceto Glaze Aji Picante Casalta X 250 Ml",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/espumante-cuvee-extra-brut-cruzat-750-ml/42505edf-e77f-4615-86e1-8e0016456dfd",
+          "ean": "7798172810017",
+          "producto": "Espumante Cruzat cuvée extra brut 750 cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/cafe-molido-torrado-5-hispanos-250-gr/9c50a6bd-297b-4d37-99b1-cec7776b5110",
+          "ean": "7794520025638",
+          "producto": "Café molido 5 Hispanos torrado 250 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/maquina-de-afeitar-gillette-prestobarba3-sensitive-8-un/f74893ff-ee50-42e9-ab55-733d618e99fc",
+          "ean": "7506339337549",
+          "producto": "Máquina de afeitar Gillette Sense Care 8 uni",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/aceite-de-maiz-arcor-900-ml/c043bac8-24e7-4e0b-a6be-ba552b091ddd",
+          "ean": "7790580160807",
+          "eans_asociados": [
+            "7790580160807"
+          ],
+          "producto": "Aceite de maíz Arcor 900 cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580160807": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790070431745",
+          "nombre": "Arroz Gallo Risotto Primavera 240 Gr",
+          "marca": "Gallo",
+          "precio": "3269.00",
+          "cat1": "Supermercado",
+          "cat2": "Almacén",
+          "imagen": "https://d2eebw31vcx88p.cloudfront.net/ecomodico/uploads/e507727d47eb6fb3dbb7a0063f5cf38e1613d211.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/supermercado/cuidado-del-hogar/limpiadores-para-cocina/productos-para-lavavajillas",
+          "/shop",
+          "/shop/brand-gallo"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pointlaventanita.com",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 6,
@@ -29750,103 +30296,6 @@
           "http://mall.icbc.com.ar/categoria-envios-prioritarios-3952",
           "http://mall.icbc.com.ar/categoria-tecno-12",
           "http://mall.icbc.com.ar/categoria-hogar-19"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "bodegamiamiga.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://bodegamiamiga.com/producto/finca-las-moras-malbec-750-ml/",
-          "ean": "7790240128598",
-          "producto": "Vino Tinto Finca Las Moras Malbec 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/trapiche-malbec-750-ml/",
-          "ean": "7790240017045",
-          "producto": "Vino Alaris Malbec x 750cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/maison-perrier-citrus-cherry-bloom-330ml/",
-          "ean": "8445291613553",
-          "producto": "Agua Con Gas Sabor Citrus Y Cherry X 330 Ml Maison Perrier",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/pascual-toso-alta-cabernet-sauvignon-750-ml/",
-          "ean": "7791670000461",
-          "producto": "Vino Pascual Toso alta Cabernet sauvignon 750m",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/cristar-mf-vaso-berlin-cervecero-19oz/",
-          "ean": "7798099590375",
-          "producto": "Vino tinto especial Blend Del fin del Mundo 750ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/paulaner-oktoberfest-bier-500ml-lata/",
-          "ean": "4066600611684",
-          "producto": "Cerveza Paulaner Oktoberfest X500ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790240128598",
-          "nombre": "finca las moras malbec 750 ml",
-          "marca": "finca las moras",
-          "precio": "6.50",
-          "cat1": "Vinos",
-          "cat2": "Tinto",
-          "imagen": "https://bodegamiamiga.b-cdn.net/wp-content/uploads/2023/05/FINCA-LAS-MORAS-MALBEC-750-ML.png"
-        },
-        "urls_categorias_muestra": [
-          "https://bodegamiamiga.com/categoria-producto/licores/",
-          "https://bodegamiamiga.com/categoria-producto/vinos/",
-          "https://bodegamiamiga.com/categoria-producto/alimentos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -30431,103 +30880,6 @@
         },
         "urls_categorias_muestra": [
           "index.php?pagina=catalogos"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "ecomodico.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://ecomodico.com/p/arroz-gallo-risotto-primavera-240-gr/5fc81d3f-0749-413d-9db8-7c060bf991d4",
-          "ean": "7790070431745",
-          "producto": "Arroz Gallo Risotto Primavera x 240gr",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/aperitivo-campari-bitter-milano-750-m-l/a069c74f-5b09-43be-994f-cc8a1ffb6646",
-          "ean": "7791200200781",
-          "producto": "Aperitivo Campari Bitter 750 ml",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/aceto-balsamico-glaze-aji-picante-casalta-250-ml/fb66513c-b8c6-4827-92a9-3ef3035991da",
-          "ean": "7790139101961",
-          "producto": "Aceto Glaze Aji Picante Casalta 250 Ml Aceto Glaze Aji Picante Casalta X 250 Ml",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/espumante-cuvee-extra-brut-cruzat-750-ml/42505edf-e77f-4615-86e1-8e0016456dfd",
-          "ean": "7798172810017",
-          "producto": "Espumante Cruzat cuvée extra brut 750 cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/cafe-molido-torrado-5-hispanos-250-gr/9c50a6bd-297b-4d37-99b1-cec7776b5110",
-          "ean": "7794520025638",
-          "producto": "Café molido 5 Hispanos torrado 250 g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/maquina-de-afeitar-gillette-prestobarba3-sensitive-8-un/f74893ff-ee50-42e9-ab55-733d618e99fc",
-          "ean": "7506339337549",
-          "producto": "Máquina de afeitar Gillette Sense Care 8 uni",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790070431745",
-          "nombre": "Arroz Gallo Risotto Primavera 240 Gr",
-          "marca": "Gallo",
-          "precio": "3269.00",
-          "cat1": "Supermercado",
-          "cat2": "Almacén",
-          "imagen": "https://d2eebw31vcx88p.cloudfront.net/ecomodico/uploads/e507727d47eb6fb3dbb7a0063f5cf38e1613d211.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/supermercado/cuidado-del-hogar/limpiadores-para-cocina/productos-para-lavavajillas",
-          "/shop",
-          "/shop/brand-gallo"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -33228,6 +33580,127 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "ofertagamer.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://ofertagamer.com.ar/productos/adaptador-inalambrico-wifi-300mbps-usb-antena-mercusys-pcreg-59643.html",
+          "ean": "6935364099602",
+          "producto": "Adaptador Wi-Fi USB Mercusys MW300UH Doble Antena 2.4Ghz 300Mbps",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/productos/amplificador-de-guitarra-marshall-mg15-15w-color-negro-f0440246017-47137.html",
+          "ean": "5030463475836",
+          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/comparar/amplificador-de-guitarra-marshall-mg15-15w-color-negro-mg15g-d-modelo-2682002.html",
+          "ean": "5030463475836",
+          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/productos/router-mrecusys-mr30g-ac1200-wireless-dual-band-gigabit-7526.html",
+          "ean": "6957939000615",
+          "producto": "Router Mercusys MR30G AC1200 4 Antenas Dual Band",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/productos/adaptador-usb-wi-fi-mini-300-mbps-mercusys-mw300um-82773.html",
+          "ean": "6957939000349",
+          "eans_asociados": [
+            "6957939000349"
+          ],
+          "producto": "Adaptador Wi-Fi USB Mercusys MW300UM Mini 2.4Ghz 300Mbps",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6957939000349": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "6935364099602",
+          "nombre": "Adaptador Inalambrico Wifi 300mbps Usb Antena Mercusys Pcreg",
+          "marca": "Mercusys",
+          "precio": "no detectado en fragmento",
+          "cat1": "Cables y accesorios",
+          "cat2": "Redes y conectividad",
+          "imagen": "https://mla-s1-p.mlstatic.com/877409-MLA53443320540_012023-F.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/categorias/procesadores",
+          "/categorias/placas-de-video",
+          "/categorias/memorias-ram",
+          "/categorias/motherboards",
+          "/categorias/almacenamiento",
+          "/categorias/refrigeracion",
+          "/categorias/fuentes",
+          "/categorias/gabinetes",
+          "/categorias/pc-armadas",
+          "/categorias/notebooks",
+          "/categorias/servidores",
+          "/categorias/accesorios-de-notebooks",
+          "/categorias/auriculares",
+          "/categorias/teclados-y-mouse",
+          "/categorias/sillas-y-escritorios",
+          "/categorias/mouse",
+          "/categorias/teclados",
+          "/categorias/accesorios-de-perifericos",
+          "/categorias/monitores",
+          "/categorias/televisores-y-proyectores",
+          "/categorias/audio-y-video",
+          "/categorias/gaming-y-consolas",
+          "/categorias/redes-y-conectividad",
+          "/categorias/impresion",
+          "/categorias/celulares-y-tablets",
+          "/categorias/seguridad",
+          "/categorias/energia",
+          "/categorias/cables-y-accesorios",
+          "/categorias/hogar-y-herramientas",
+          "/categorias/otros"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "menorprecio.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -34454,106 +34927,6 @@
           "https://redfarmashop.com/product-category/accesorios/termometros/",
           "https://redfarmashop.com/product-category/accesorios/unas-accesorios/",
           "https://redfarmashop.com/product-category/algodones-y-accesorios/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "ofertagamer.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://ofertagamer.com.ar/productos/adaptador-inalambrico-wifi-300mbps-usb-antena-mercusys-pcreg-59643.html",
-          "ean": "6935364099602",
-          "producto": "Adaptador Wi-Fi USB Mercusys MW300UH Doble Antena 2.4Ghz 300Mbps",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ofertagamer.com.ar/productos/amplificador-de-guitarra-marshall-mg15-15w-color-negro-f0440246017-47137.html",
-          "ean": "5030463475836",
-          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ofertagamer.com.ar/comparar/amplificador-de-guitarra-marshall-mg15-15w-color-negro-mg15g-d-modelo-2682002.html",
-          "ean": "5030463475836",
-          "producto": "Amplificador De Guitarra Marshall Mg15 15w Color Negro MG15G-D",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ofertagamer.com.ar/productos/router-mrecusys-mr30g-ac1200-wireless-dual-band-gigabit-7526.html",
-          "ean": "6957939000615",
-          "producto": "Router Mercusys MR30G AC1200 4 Antenas Dual Band",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "6935364099602",
-          "nombre": "Adaptador Inalambrico Wifi 300mbps Usb Antena Mercusys Pcreg",
-          "marca": "Mercusys",
-          "precio": "no detectado en fragmento",
-          "cat1": "Cables y accesorios",
-          "cat2": "Redes y conectividad",
-          "imagen": "https://mla-s1-p.mlstatic.com/877409-MLA53443320540_012023-F.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/categorias/procesadores",
-          "/categorias/placas-de-video",
-          "/categorias/memorias-ram",
-          "/categorias/motherboards",
-          "/categorias/almacenamiento",
-          "/categorias/refrigeracion",
-          "/categorias/fuentes",
-          "/categorias/gabinetes",
-          "/categorias/pc-armadas",
-          "/categorias/notebooks",
-          "/categorias/servidores",
-          "/categorias/accesorios-de-notebooks",
-          "/categorias/auriculares",
-          "/categorias/teclados-y-mouse",
-          "/categorias/sillas-y-escritorios",
-          "/categorias/mouse",
-          "/categorias/teclados",
-          "/categorias/accesorios-de-perifericos",
-          "/categorias/monitores",
-          "/categorias/televisores-y-proyectores",
-          "/categorias/audio-y-video",
-          "/categorias/gaming-y-consolas",
-          "/categorias/redes-y-conectividad",
-          "/categorias/impresion",
-          "/categorias/celulares-y-tablets",
-          "/categorias/seguridad",
-          "/categorias/energia",
-          "/categorias/cables-y-accesorios",
-          "/categorias/hogar-y-herramientas",
-          "/categorias/otros"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -36056,6 +36429,167 @@
           "/?marca=total#catalogo",
           "/?marca=black-decker#catalogo"
         ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "supermercadolibero.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.supermercadolibero.com.ar/frescos/7798136870545-detalle",
+          "ean": "7798136870545",
+          "producto": "Yogur Dahí Firme Entero Natural Sin Azucar 190g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supermercadolibero.com.ar/en/almacen/7791416066720-detalle",
+          "ean": "7791416066720",
+          "producto": "Alimento seco para perro Raza 1.5 kg. adultos pequeños carne",
+          "rubro": "Mascotas > Alimento para Perros",
+          "ubicacion_ean": [
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermercadolibero.com.ar/almacen/7790349000894-detalle",
+          "ean": "7790349000894",
+          "producto": "Obleas Zupay de dulce de leche 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermercadolibero.com.ar/perfumeria/7791293047454-detalle",
+          "ean": "7791293047454",
+          "eans_asociados": [
+            "7791293047454"
+          ],
+          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791293047454": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798136870545",
+          "nombre": "Yogur Ent. Natural S/ Azúcar Dahí x 190 Gr.",
+          "marca": "Dahí",
+          "precio": null,
+          "cat1": "Frescos",
+          "cat2": null,
+          "imagen": null
+        },
+        "urls_categorias_muestra": [
+          "https://www.supermercadolibero.com.ar/frescos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "fullfarma.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.fullfarma.com.ar/fragancias/fragancias-masculinas/kevin-spirit-neceser-edt--ml+desodorante-17640",
+          "ean": "7791600296230",
+          "producto": "Necessaire Kevin spirit deo 150 cc. + eau 60 cc",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.fullfarma.com.ar/fragancias/fragancias-masculinas/kevin-bolsito-spirit-edtdeo-22173",
+          "ean": "7791600161439",
+          "producto": "Necessaire Kevin spirit EDT 60 cc + DEO 150 cc",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.fullfarma.com.ar/nutricin/suplementos-dietarios/natufarma-natubrown-comprimidos-x--15627",
+          "ean": "7795379100644",
+          "producto": "Suplemento Dietario Natubrown Natufarma 30 Comprimidos",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.fullfarma.com.ar/cuidado-capilar/shampoo/dove-sh-ritual-fortaleci-x-20236",
+          "ean": "7791293047454",
+          "eans_asociados": [
+            "7791293047454"
+          ],
+          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293047454": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791600296230",
+          "nombre": "KEVIN SPIRIT NECESER EDT 60 ML+DESODORANTE",
+          "marca": "KEVIN",
+          "precio": "17860.0",
+          "cat1": "",
+          "cat2": "",
+          "imagen": "https://www.fullfarma.com.ar/img/producto/kevin_spirit_bolsito_deo1621692002435.jpg"
+        },
+        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -38988,64 +39522,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "supermercadolibero.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.supermercadolibero.com.ar/frescos/7798136870545-detalle",
-          "ean": "7798136870545",
-          "producto": "Yogur Dahí Firme Entero Natural Sin Azucar 190g",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://supermercadolibero.com.ar/en/almacen/7791416066720-detalle",
-          "ean": "7791416066720",
-          "producto": "Alimento seco para perro Raza 1.5 kg. adultos pequeños carne",
-          "rubro": "Mascotas > Alimento para Perros",
-          "ubicacion_ean": [
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermercadolibero.com.ar/almacen/7790349000894-detalle",
-          "ean": "7790349000894",
-          "producto": "Obleas Zupay de dulce de leche 100 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798136870545",
-          "nombre": "Yogur Ent. Natural S/ Azúcar Dahí x 190 Gr.",
-          "marca": "Dahí",
-          "precio": null,
-          "cat1": "Frescos",
-          "cat2": null,
-          "imagen": null
-        },
-        "urls_categorias_muestra": [
-          "https://www.supermercadolibero.com.ar/frescos"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "mendozapets.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 3,
@@ -39415,66 +39891,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "fullfarma.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.fullfarma.com.ar/fragancias/fragancias-masculinas/kevin-spirit-neceser-edt--ml+desodorante-17640",
-          "ean": "7791600296230",
-          "producto": "Necessaire Kevin spirit deo 150 cc. + eau 60 cc",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.fullfarma.com.ar/fragancias/fragancias-masculinas/kevin-bolsito-spirit-edtdeo-22173",
-          "ean": "7791600161439",
-          "producto": "Necessaire Kevin spirit EDT 60 cc + DEO 150 cc",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.fullfarma.com.ar/nutricin/suplementos-dietarios/natufarma-natubrown-comprimidos-x--15627",
-          "ean": "7795379100644",
-          "producto": "Suplemento Dietario Natubrown Natufarma 30 Comprimidos",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791600296230",
-          "nombre": "KEVIN SPIRIT NECESER EDT 60 ML+DESODORANTE",
-          "marca": "KEVIN",
-          "precio": "17860.0",
-          "cat1": "",
-          "cat2": "",
-          "imagen": "https://www.fullfarma.com.ar/img/producto/kevin_spirit_bolsito_deo1621692002435.jpg"
-        },
-        "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "bazarmafersa.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 3,
@@ -39544,6 +39960,164 @@
           "https://bazarmafersa.com.ar/categoria-producto/parrilla/provoleteras/",
           "https://bazarmafersa.com.ar/categoria-producto/parrilla/braseros/",
           "https://bazarmafersa.com.ar/categoria-producto/organizacion-y-hogar/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "myshopify.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://n1vvyb-iw.myshopify.com/products/weleda-weleda-calendula-body-emulsion-for-babies-and-children-200ml",
+          "ean": "4001638088183",
+          "producto": "Leche Corporal Weleda Bebé X200ml Calendula Pvc 200 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmacorp-development.myshopify.com/products/7790742131409",
+          "ean": "7790742131409",
+          "producto": "Queso Cremón Untable La Serenísima Fuente De Vitaminas 200 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmacorp-development.myshopify.com/products/7790524324746",
+          "ean": "7790524324746",
+          "eans_asociados": [
+            "7790524324746"
+          ],
+          "producto": "Maní con chocolate Croppers 85 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790524324746": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "4001638088183",
+          "nombre": "Weleda Calendula Body Emulsion for Babies and Children 200ml",
+          "marca": "Weleda",
+          "precio": "29.00",
+          "cat1": "Baby & Toddler",
+          "cat2": "Baby Skin Care",
+          "imagen": "//n1vvyb-iw.myshopify.com/cdn/shop/files/4001638096539.jpg?v=1790880756"
+        },
+        "urls_categorias_muestra": [
+          "/collections/face-care",
+          "/collections/day-creams",
+          "/collections/night-creams",
+          "/collections/face-creams",
+          "/collections/moisturizers"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "newgarden.com.ar",
+      "plataforma": "Magento",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://newgarden.com.ar/serum-facial-acido-hialuronico-x-30-g-veganis.html",
+          "ean": "7798216220390",
+          "producto": "Serum Acido Hialuronico 30ml Veganis",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://newgarden.com.ar/galletitas-schar-salinis-de-alemania-x-60-g-sin-tacc.html",
+          "ean": "8008698002070",
+          "producto": "Pretzels salini Schär Sin TACC 60 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://newgarden.com.ar/granola-de-quinoa-chocolate-y-coco-urban-240-g-sin-tacc.html",
+          "ean": "7798330181010",
+          "eans_asociados": [
+            "7798330181010"
+          ],
+          "producto": "Granola De Quinoa Choco Coco Urban Farm 280 Gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798330181010": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798216220390",
+          "nombre": "Serum Facial Acido Hialuronico x 30 g Veganis",
+          "marca": "Veganis",
+          "precio": "15300",
+          "cat1": "Cuidado Facial",
+          "cat2": "Cosmética",
+          "imagen": "No detectada en fragmentos"
+        },
+        "urls_categorias_muestra": [
+          "https://newgarden.com.ar/productos-sin-lactosa/",
+          "https://newgarden.com.ar/productos-sin-sal-agregada/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -42010,63 +42584,6 @@
           "https://jumamayorista.com.ar/product-category/bebes/",
           "https://jumamayorista.com.ar/product-category/bebes/accesorios/",
           "https://jumamayorista.com.ar/product-category/bebes/accesorios/alfombrasygimnasios/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "myshopify.com",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://n1vvyb-iw.myshopify.com/products/weleda-weleda-calendula-body-emulsion-for-babies-and-children-200ml",
-          "ean": "4001638088183",
-          "producto": "Leche Corporal Weleda Bebé X200ml Calendula Pvc 200 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmacorp-development.myshopify.com/products/7790742131409",
-          "ean": "7790742131409",
-          "producto": "Queso Cremón Untable La Serenísima Fuente De Vitaminas 200 Gr",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_shopify",
-        "campos_detectados": {
-          "ean": "4001638088183",
-          "nombre": "Weleda Calendula Body Emulsion for Babies and Children 200ml",
-          "marca": "Weleda",
-          "precio": "29.00",
-          "cat1": "Baby & Toddler",
-          "cat2": "Baby Skin Care",
-          "imagen": "//n1vvyb-iw.myshopify.com/cdn/shop/files/4001638096539.jpg?v=1790880756"
-        },
-        "urls_categorias_muestra": [
-          "/collections/face-care",
-          "/collections/day-creams",
-          "/collections/night-creams",
-          "/collections/face-creams",
-          "/collections/moisturizers"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -44935,61 +45452,6 @@
           "/collections/coleccion-iconicos",
           "/collections/exhibidores",
           "/collections/difusor-spa"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "newgarden.com.ar",
-      "plataforma": "Magento",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://newgarden.com.ar/serum-facial-acido-hialuronico-x-30-g-veganis.html",
-          "ean": "7798216220390",
-          "producto": "Serum Acido Hialuronico 30ml Veganis",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://newgarden.com.ar/galletitas-schar-salinis-de-alemania-x-60-g-sin-tacc.html",
-          "ean": "8008698002070",
-          "producto": "Pretzels salini Schär Sin TACC 60 g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798216220390",
-          "nombre": "Serum Facial Acido Hialuronico x 30 g Veganis",
-          "marca": "Veganis",
-          "precio": "15300",
-          "cat1": "Cuidado Facial",
-          "cat2": "Cosmética",
-          "imagen": "No detectada en fragmentos"
-        },
-        "urls_categorias_muestra": [
-          "https://newgarden.com.ar/productos-sin-lactosa/",
-          "https://newgarden.com.ar/productos-sin-sal-agregada/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -62254,6 +62716,224 @@
           "https://pwfinefoods.co.uk/products/store-cupboard/",
           "https://pwfinefoods.co.uk/products/store-cupboard/pasta/",
           "https://pwfinefoods.co.uk/products/store-cupboard/sauces/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "alkirtas.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.alkirtas.com/jouet-tunisie/36786-bus-lol-avec-surprise-k563-2023700000000.html",
+          "ean": "2023700000000",
+          "eans_asociados": [
+            "2023700000000"
+          ],
+          "producto": "Peceto Oferta Envasado Al Vacío 1.2 Kg",
+          "rubro": "Carnicería y Pescadería > Carne Vacuna",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "2023700000000": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "2023700000000",
+          "nombre": "BUS LOL AVEC SURPRISE K563",
+          "marca": "JLSD",
+          "precio": "142.448",
+          "cat1": "Jeux et jouets",
+          "cat2": null,
+          "imagen": "https://www.alkirtas.com/11760-home_default/bus-lol-avec-surprise-k563.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.alkirtas.com/133-reliure-plastification-bureautique-tunisie",
+          "https://www.alkirtas.com/601-jeux-educatifs"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "atlanticbooks.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://atlanticbooks.com/products/aprendiendo-a-leer-descubriendo-el-tesoro-9798177540245",
+          "ean": "9798177540245",
+          "eans_asociados": [
+            "9798177540245"
+          ],
+          "producto": "Case Urbano Design Ipod Touch 5 Silicone Capitan America. Case Urbano Design Ipod Touch 5 Silicone Capitan America-ipod",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9798177540245": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "9798177540245",
+          "nombre": "Aprendiendo a leer: Descubriendo el tesoro",
+          "marca": "Independently Published",
+          "precio": "107700",
+          "cat1": "Collections",
+          "cat2": "Shop by BISAC - Juvenile Nonfiction",
+          "imagen": "https://atlanticbooks.com/cdn/shop/files/9798177540245_1024x1024.webp?v=1791397829"
+        },
+        "urls_categorias_muestra": [
+          "https://atlanticbooks.com/collections/social-sciences-and-education",
+          "https://atlanticbooks.com/collections/business-management",
+          "https://atlanticbooks.com/collections/career-counselling"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "suplexmayor.com",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.suplexmayor.com/productos/mani-con-chocolate-croppers-x-85g-1pbiw/",
+          "ean": "7790524324746",
+          "eans_asociados": [
+            "7790524324746"
+          ],
+          "producto": "Maní con chocolate Croppers 85 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790524324746": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790524324746",
+          "nombre": "Maní con Chocolate Croppers x 85g",
+          "marca": "",
+          "precio": "1576",
+          "cat1": "Productos",
+          "cat2": "",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/008/015/561/products/croppers-maniconchocolate-85g-364bac01b0c51e268c17896862111707-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.suplexmayor.com/productos1/proteinas/",
+          "https://www.suplexmayor.com/productos1/creatina/",
+          "https://www.suplexmayor.com/productos1/barras-proteicas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "bodegasbelmonte.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.bodegasbelmonte.com/es/do-ribera-del-duero/2076-vino-la-capilla-crianza-2023-75-cl-8437003136054.html",
+          "ean": "8437003136054",
+          "eans_asociados": [
+            "8437003136054"
+          ],
+          "producto": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8437003136054": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8437003136054",
+          "nombre": "VINO LA CAPILLA CRIANZA 2023 75 CL.",
+          "marca": "Bodegas Belmonte",
+          "precio": "16.75",
+          "cat1": "VINOS",
+          "cat2": "VINOS TINTOS",
+          "imagen": "https://www.bodegasbelmonte.com/2836-home_default/vino-la-capilla-crianza-2023-75-cl.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.bodegasbelmonte.com/es/8-vinos",
+          "https://www.bodegasbelmonte.com/es/35-vinos-tintos",
+          "https://www.bodegasbelmonte.com/es/3-do-ribera-del-duero",
+          "https://www.bodegasbelmonte.com/es/133-productos-gourmet"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -119021,6 +119701,1038 @@
       ],
       "evidencia_ean": {
         "7798225221623": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://elahorroonline.com.ar/producto/mantecol-bocadito-26gr/",
+      "dominio": "elahorroonline.com.ar",
+      "dominio_raiz": "elahorroonline.com.ar",
+      "ean_buscado": "7622201816384",
+      "producto_referencia": "Postre de maní Mantecol 26 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622201816384"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622201816384",
+          "producto": "Postre de maní Mantecol 26 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622201816384": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://distribuidoralayapa.com.ar/producto/mantecol-x-26-gr/",
+      "dominio": "distribuidoralayapa.com.ar",
+      "dominio_raiz": "distribuidoralayapa.com.ar",
+      "ean_buscado": "7622201816384",
+      "producto_referencia": "Postre de maní Mantecol 26 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622201816384"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622201816384",
+          "producto": "Postre de maní Mantecol 26 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622201816384": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmanor.com.ar/shop/product/mantecol-x-26-gr-WS1521029",
+      "dominio": "www.farmanor.com.ar",
+      "dominio_raiz": "farmanor.com.ar",
+      "ean_buscado": "7622201816384",
+      "producto_referencia": "Postre de maní Mantecol 26 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622201816384"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622201816384",
+          "producto": "Postre de maní Mantecol 26 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622201816384": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://atencion24.ar/producto/mantecol-x-26g/",
+      "dominio": "atencion24.ar",
+      "dominio_raiz": "atencion24.ar",
+      "ean_buscado": "7622201816384",
+      "producto_referencia": "Postre de maní Mantecol 26 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622201816384"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622201816384",
+          "producto": "Postre de maní Mantecol 26 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622201816384": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://elahorroonline.com.ar/producto/aceite-de-maiz-arcor/",
+      "dominio": "elahorroonline.com.ar",
+      "dominio_raiz": "elahorroonline.com.ar",
+      "ean_buscado": "7790580160807",
+      "producto_referencia": "Aceite de maíz Arcor 900 cc",
+      "rubro": "Almacén > Aceites y Vinagres",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580160807"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580160807",
+          "producto": "Aceite de maíz Arcor 900 cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580160807": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://ecomodico.com/p/aceite-de-maiz-arcor-900-ml/c043bac8-24e7-4e0b-a6be-ba552b091ddd",
+      "dominio": "ecomodico.com",
+      "dominio_raiz": "ecomodico.com",
+      "ean_buscado": "7790580160807",
+      "producto_referencia": "Aceite de maíz Arcor 900 cc",
+      "rubro": "Almacén > Aceites y Vinagres",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580160807"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580160807",
+          "producto": "Aceite de maíz Arcor 900 cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580160807": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.alkirtas.com/jouet-tunisie/36786-bus-lol-avec-surprise-k563-2023700000000.html",
+      "dominio": "www.alkirtas.com",
+      "dominio_raiz": "alkirtas.com",
+      "ean_buscado": "2023700000000",
+      "producto_referencia": "Peceto Oferta Envasado Al Vacío 1.2 Kg",
+      "rubro": "Carnicería y Pescadería > Carne Vacuna",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "2023700000000"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "2023700000000",
+          "producto": "Peceto Oferta Envasado Al Vacío 1.2 Kg",
+          "rubro": "Carnicería y Pescadería > Carne Vacuna",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "2023700000000": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://newgarden.com.ar/granola-de-quinoa-chocolate-y-coco-urban-240-g-sin-tacc.html",
+      "dominio": "newgarden.com.ar",
+      "dominio_raiz": "newgarden.com.ar",
+      "ean_buscado": "7798330181010",
+      "producto_referencia": "Granola De Quinoa Choco Coco Urban Farm 280 Gr",
+      "rubro": "Almacén > Cereales y Barritas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798330181010"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798330181010",
+          "producto": "Granola De Quinoa Choco Coco Urban Farm 280 Gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798330181010": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://matchalife.ar/product/urban-far-urban-far-choco-coco-240-g/",
+      "dominio": "matchalife.ar",
+      "dominio_raiz": "matchalife.ar",
+      "ean_buscado": "7798330181010",
+      "producto_referencia": "Granola De Quinoa Choco Coco Urban Farm 280 Gr",
+      "rubro": "Almacén > Cereales y Barritas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798330181010"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798330181010",
+          "producto": "Granola De Quinoa Choco Coco Urban Farm 280 Gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798330181010": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://atlanticbooks.com/products/aprendiendo-a-leer-descubriendo-el-tesoro-9798177540245",
+      "dominio": "atlanticbooks.com",
+      "dominio_raiz": "atlanticbooks.com",
+      "ean_buscado": "9798177540245",
+      "producto_referencia": "Case Urbano Design Ipod Touch 5 Silicone Capitan America. Case Urbano Design Ipod Touch 5 Silicone Capitan America-ipod",
+      "rubro": "Electro y Tecnología > Celulares y Telefonía",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9798177540245"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9798177540245",
+          "producto": "Case Urbano Design Ipod Touch 5 Silicone Capitan America. Case Urbano Design Ipod Touch 5 Silicone Capitan America-ipod",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9798177540245": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.masivos.com/producto/suave-crema-de-enjuague-ceramidas-930c-20409",
+      "dominio": "www.masivos.com",
+      "dominio_raiz": "masivos.com",
+      "ean_buscado": "7791293052281",
+      "producto_referencia": "acondicionador suave fuerza reparadora x 930cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293052281"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293052281",
+          "producto": "acondicionador suave fuerza reparadora x 930cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293052281": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://soylola.com/acondicionador/64003--7791293052281.html",
+      "dominio": "soylola.com",
+      "dominio_raiz": "soylola.com",
+      "ean_buscado": "7791293052281",
+      "producto_referencia": "acondicionador suave fuerza reparadora x 930cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293052281"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293052281",
+          "producto": "acondicionador suave fuerza reparadora x 930cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293052281": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://rosario.dipa.ar/acondicionador/64856-acondsuave-fuerza-reparadora-930cc-7791293052281.html",
+      "dominio": "rosario.dipa.ar",
+      "dominio_raiz": "dipa.ar",
+      "ean_buscado": "7791293052281",
+      "producto_referencia": "acondicionador suave fuerza reparadora x 930cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293052281"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293052281",
+          "producto": "acondicionador suave fuerza reparadora x 930cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293052281": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://ofertagamer.com.ar/productos/adaptador-usb-wi-fi-mini-300-mbps-mercusys-mw300um-82773.html",
+      "dominio": "ofertagamer.com.ar",
+      "dominio_raiz": "ofertagamer.com.ar",
+      "ean_buscado": "6957939000349",
+      "producto_referencia": "Adaptador Wi-Fi USB Mercusys MW300UM Mini 2.4Ghz 300Mbps",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6957939000349"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6957939000349",
+          "producto": "Adaptador Wi-Fi USB Mercusys MW300UM Mini 2.4Ghz 300Mbps",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6957939000349": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://elahorroonline.com.ar/producto/shampoo-dove-cuidado-400ml/",
+      "dominio": "elahorroonline.com.ar",
+      "dominio_raiz": "elahorroonline.com.ar",
+      "ean_buscado": "7791293047454",
+      "producto_referencia": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293047454"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293047454",
+          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293047454": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://unishop.com.ar/p/shampoo-fortalecimiento-400-ml/600a4307-368d-438a-8f78-7c29352b0712",
+      "dominio": "unishop.com.ar",
+      "dominio_raiz": "unishop.com.ar",
+      "ean_buscado": "7791293047454",
+      "producto_referencia": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293047454"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293047454",
+          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293047454": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://bodegamiamiga.com/producto/la-capilla-crianza-ribera-del-duero-750-ml/",
+      "dominio": "bodegamiamiga.com",
+      "dominio_raiz": "bodegamiamiga.com",
+      "ean_buscado": "8437003136054",
+      "producto_referencia": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8437003136054"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8437003136054",
+          "producto": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8437003136054": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://farmacorp.com/products/7790524324746",
+      "dominio": "farmacorp.com",
+      "dominio_raiz": "farmacorp.com",
+      "ean_buscado": "7790524324746",
+      "producto_referencia": "Maní con chocolate Croppers 85 grs",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790524324746"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790524324746",
+          "producto": "Maní con chocolate Croppers 85 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790524324746": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermercadolibero.com.ar/perfumeria/7791293047454-detalle",
+      "dominio": "www.supermercadolibero.com.ar",
+      "dominio_raiz": "supermercadolibero.com.ar",
+      "ean_buscado": "7791293047454",
+      "producto_referencia": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293047454"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293047454",
+          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293047454": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.fullfarma.com.ar/cuidado-capilar/shampoo/dove-sh-ritual-fortaleci-x-20236",
+      "dominio": "www.fullfarma.com.ar",
+      "dominio_raiz": "fullfarma.com.ar",
+      "ean_buscado": "7791293047454",
+      "producto_referencia": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293047454"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293047454",
+          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293047454": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://farmacorp-development.myshopify.com/products/7790524324746",
+      "dominio": "farmacorp-development.myshopify.com",
+      "dominio_raiz": "myshopify.com",
+      "ean_buscado": "7790524324746",
+      "producto_referencia": "Maní con chocolate Croppers 85 grs",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790524324746"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790524324746",
+          "producto": "Maní con chocolate Croppers 85 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790524324746": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.suplexmayor.com/productos/mani-con-chocolate-croppers-x-85g-1pbiw/",
+      "dominio": "www.suplexmayor.com",
+      "dominio_raiz": "suplexmayor.com",
+      "ean_buscado": "7790524324746",
+      "producto_referencia": "Maní con chocolate Croppers 85 grs",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790524324746"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790524324746",
+          "producto": "Maní con chocolate Croppers 85 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790524324746": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://distribuidoralayapa.com.ar/producto/mani-con-chocolate-croppers-x-85-gr/",
+      "dominio": "distribuidoralayapa.com.ar",
+      "dominio_raiz": "distribuidoralayapa.com.ar",
+      "ean_buscado": "7790524324746",
+      "producto_referencia": "Maní con chocolate Croppers 85 grs",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790524324746"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790524324746",
+          "producto": "Maní con chocolate Croppers 85 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790524324746": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/jugo-clight-limonada-8g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7622210812919",
+      "producto_referencia": "Jugo en polvo Clight limonada 8 g",
+      "rubro": "Bebidas > Jugos y Saborizadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622210812919"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622210812919",
+          "producto": "Jugo en polvo Clight limonada 8 g",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622210812919": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.bodegasbelmonte.com/es/do-ribera-del-duero/2076-vino-la-capilla-crianza-2023-75-cl-8437003136054.html",
+      "dominio": "www.bodegasbelmonte.com",
+      "dominio_raiz": "bodegasbelmonte.com",
+      "ean_buscado": "8437003136054",
+      "producto_referencia": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8437003136054"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8437003136054",
+          "producto": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8437003136054": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
