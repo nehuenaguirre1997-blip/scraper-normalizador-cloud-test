@@ -334,6 +334,8 @@ def cargar_progreso() -> Dict[str, Any]:
         "saltados": [],
         "descartados_triaje": [],
         "cola_ejecucion": [],
+        "scrapers_cuarentena": {},
+        "scrapers_reparaciones": {},
     }
     migrado = False
     with LOCK_ESTADO:
@@ -356,6 +358,8 @@ def cargar_progreso() -> Dict[str, Any]:
         progreso.setdefault("saltados", [])
         progreso.setdefault("descartados_triaje", [])
         progreso.setdefault("cola_ejecucion", [])
+        progreso.setdefault("scrapers_cuarentena", {})
+        progreso.setdefault("scrapers_reparaciones", {})
     if migrado:
         guardar_estado_cloud("progreso_scrapers", progreso)
     return progreso
@@ -366,6 +370,116 @@ def guardar_progreso(progreso: Dict[str, Any], sync_nube: bool = True) -> None:
         _escribir_json_atomico(PROGRESO_FILE, progreso)
     if sync_nube:
         guardar_estado_cloud("progreso_scrapers", progreso)
+
+
+def obtener_estado_reparacion_scraper(dominio: str) -> Dict[str, Any]:
+    host = str(dominio or "").strip().lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if not host:
+        return {}
+    progreso = cargar_progreso()
+    estados = progreso.get("scrapers_reparaciones") or {}
+    registro = estados.get(host, {}) if isinstance(estados, dict) else {}
+    return dict(registro) if isinstance(registro, dict) else {}
+
+
+def registrar_resultado_reparacion_scraper(
+    dominio: str,
+    resultado: str,
+    attempt_id: str = "",
+    detalle: str = "",
+) -> Dict[str, Any]:
+    """Persiste si un parche funcionó en ejecución real o falló dos veces."""
+    host = str(dominio or "").strip().lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if not host:
+        raise ValueError("No se puede registrar una reparación sin dominio.")
+
+    progreso = cargar_progreso()
+    estados = progreso.setdefault("scrapers_reparaciones", {})
+    registro = estados.setdefault(host, {
+        "parches_aplicados": 0,
+        "fallos_consecutivos": 0,
+        "pendiente_verificacion": False,
+    })
+    resultado = str(resultado or "").upper()
+    ahora = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+
+    if resultado == "PARCHE_APLICADO":
+        registro["parches_aplicados"] = int(registro.get("parches_aplicados", 0)) + 1
+        registro["pendiente_verificacion"] = True
+        registro["attempt_id_parche"] = str(attempt_id or "")
+        registro["parche_aplicado_en"] = ahora
+        registro["ultimo_detalle"] = str(detalle or "")[:500]
+    elif resultado == "MEJORO":
+        registro["fallos_consecutivos"] = 0
+        registro["pendiente_verificacion"] = False
+        registro["ultimo_resultado"] = "MEJORO"
+        registro["ultimo_attempt_evaluado"] = str(attempt_id or "")
+        registro["ultima_mejora_en"] = ahora
+        registro["ultimo_detalle"] = str(detalle or "")[:500]
+    elif resultado in {"SIN_PARCHE", "SIN_MEJORA"}:
+        intento = str(attempt_id or "")
+        if intento and registro.get("ultimo_attempt_fallido") == intento:
+            return dict(registro)
+        registro["fallos_consecutivos"] = int(registro.get("fallos_consecutivos", 0)) + 1
+        registro["pendiente_verificacion"] = False
+        registro["ultimo_resultado"] = resultado
+        registro["ultimo_attempt_fallido"] = intento
+        registro["ultima_falla_en"] = ahora
+        registro["ultimo_detalle"] = str(detalle or "")[:500]
+    else:
+        raise ValueError(f"Resultado de reparación desconocido: {resultado}")
+
+    cuarentena_recomendada = int(registro.get("fallos_consecutivos", 0)) >= 2
+    registro["cuarentena_recomendada"] = cuarentena_recomendada
+    progreso["scrapers_reparaciones"] = estados
+    guardar_progreso(progreso, sync_nube=True)
+    print(
+        f"[REPARACIÓN SCRAPER] {host} | resultado={resultado} | "
+        f"fallos_consecutivos={registro.get('fallos_consecutivos', 0)} | "
+        f"cuarentena_recomendada={cuarentena_recomendada}",
+        flush=True,
+    )
+    return dict(registro)
+
+
+def marcar_scraper_en_cuarentena(
+    dominio: str,
+    motivo: str,
+    detalles: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """Bloquea persistentemente un scraper que agotó reparaciones sin extraer productos."""
+    host = str(dominio or "").strip().lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if not host:
+        raise ValueError("No se puede poner en cuarentena un dominio vacío.")
+
+    progreso = cargar_progreso()
+    cuarentena = progreso.setdefault("scrapers_cuarentena", {})
+    anterior = cuarentena.get(host, {}) if isinstance(cuarentena, dict) else {}
+    registro = {
+        "motivo": str(motivo or "Extracción sin resultados tras reparaciones")[:700],
+        "intentos_cuarentena": int(anterior.get("intentos_cuarentena", 0)) + 1,
+        "actualizado_en": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "detalles": dict(detalles or {}),
+    }
+    cuarentena[host] = registro
+    progreso["scrapers_cuarentena"] = cuarentena
+    progreso["cola_ejecucion"] = [
+        d for d in progreso.get("cola_ejecucion", [])
+        if str(d or "").strip().lower().removeprefix("www.") != host
+    ]
+    guardar_progreso(progreso, sync_nube=True)
+    print(
+        f"[CUARENTENA SCRAPER] {host}: {registro['motivo']} | "
+        "no se volverá a ejecutar automáticamente hasta revisión.",
+        flush=True,
+    )
+    return registro
 
 
 def registrar_aprendizaje_evolutivo(

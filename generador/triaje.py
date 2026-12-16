@@ -256,6 +256,7 @@ def obtener_pendientes_ordenadas(
         | set(progreso.get("completados", []))
         | set(progreso.get("saltados", []))
         | set(progreso.get("descartados_triaje", []))
+        | set((progreso.get("scrapers_cuarentena") or {}).keys())
     )
     cola_internacional = progreso.setdefault("cola_internacional", [])
     cola_revision = progreso.setdefault("cola_revision_mercado", [])
