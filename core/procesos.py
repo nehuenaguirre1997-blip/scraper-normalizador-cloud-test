@@ -307,6 +307,12 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
     ]
     cola_normalizada = set(cola_actual)
     activos = set(obtener_scrapers_activos())
+    cuarentena = progreso.get("scrapers_cuarentena") or {}
+    dominios_cuarentena = {
+        quitar_www(str(dominio))
+        for dominio in cuarentena.keys()
+        if quitar_www(str(dominio))
+    } if isinstance(cuarentena, dict) else set()
     omitidos = {
         quitar_www(str(dominio))
         for clave in ("saltados", "descartados_triaje")
@@ -324,6 +330,7 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
         "sin_archivo": 0,
         "fuera_mercado": 0,
         "omitidos": 0,
+        "en_cuarentena": 0,
     }
 
     for dominio_original in progreso.get("scrapers_validados", []):
@@ -332,6 +339,9 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
             continue
         resultado["validados"] += 1
 
+        if dominio in dominios_cuarentena:
+            resultado["en_cuarentena"] += 1
+            continue
         if dominio in omitidos:
             resultado["omitidos"] += 1
             continue
