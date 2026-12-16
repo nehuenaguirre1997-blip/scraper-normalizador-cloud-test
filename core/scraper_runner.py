@@ -62,16 +62,16 @@ def _escribir_evento(evento: Dict[str, Any]) -> None:
 
 
 def _extraer_resumen_html(html: str) -> Dict[str, Any]:
-    title = re.search(r"<title\\b[^>]*>(.*?)</title>", html, re.I | re.S)
-    h1 = re.search(r"<h1\\b[^>]*>(.*?)</h1>", html, re.I | re.S)
+    title = re.search(r"<title\b[^>]*>(.*?)</title>", html, re.I | re.S)
+    h1 = re.search(r"<h1\b[^>]*>(.*?)</h1>", html, re.I | re.S)
     product_jsonld = len(re.findall(
-        r'"@type"\\s*:\\s*(?:\\[\\s*)?"Product"',
+        r'"@type"\s*:\s*(?:\[\s*)?"Product"',
         html,
         re.I,
     ))
-    ean_count = len(set(re.findall(r"(?<!\\d)\\d{8,14}(?!\\d)", html)))
+    ean_count = len(set(re.findall(r"(?<!\d)\d{8,14}(?!\d)", html)))
     def texto(match):
-        return re.sub(r"\\s+", " ", re.sub(r"<[^>]+>", " ", match.group(1))).strip()[:160] if match else ""
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", match.group(1))).strip()[:160] if match else ""
     return {
         "title": texto(title),
         "h1": texto(h1),
