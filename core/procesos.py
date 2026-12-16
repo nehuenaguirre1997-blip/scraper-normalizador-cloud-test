@@ -14,7 +14,11 @@ from typing import Dict
 from config import MAX_PROCESOS_SIMULTANEOS, OUT_DIR, PROGRESO_FILE, REPORTE_FILE
 from core.memoria_evolutiva import cargar_progreso, guardar_progreso
 from core.mercados import cargar_mapa_mercados, clasificar_dominio
-from core.scraper_telemetria import directorio_intento, obtener_run_id
+from core.scraper_telemetria import (
+    directorio_intento,
+    obtener_run_id,
+    reiniciar_historial_urls_para_corrida,
+)
 
 _LOCK_PROC = threading.Lock()
 _PROCESOS_HIJOS: Dict[str, subprocess.Popen] = {}
@@ -234,6 +238,13 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
         if respetar_tope and len(registrados) >= MAX_PROCESOS_SIMULTANEOS:
             return False
 
+        urls_reiniciadas = reiniciar_historial_urls_para_corrida(final_db)
+        if urls_reiniciadas:
+            print(
+                f"[SCRAPER NUEVA CORRIDA] {dom_clean}: se reabren {urls_reiniciadas} URLs visitadas "
+                "para volver a extraer y actualizar el catálogo; productos preservados.",
+                flush=True,
+            )
         f_log = open(log_file, "a", encoding="utf-8")
         try:
             runner_py = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scraper_runner.py")
