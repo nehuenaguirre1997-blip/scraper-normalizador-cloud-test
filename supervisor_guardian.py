@@ -43,6 +43,7 @@ from core.memoria_evolutiva import (
 from core.procesos import (
     activar_modo_cierre,
     detener_todos_los_scrapers,
+    encolar_scrapers_validados_pendientes,
     gestionar_cola_slots,
     obtener_scrapers_activos,
     quitar_www,
@@ -432,6 +433,18 @@ def bucle_supervisor_worker() -> None:
     restaurados = restaurar_scrapers_generados_cloud()
     if restaurados > 0:
         registrar_log(f"[SUPABASE] Restaurados {restaurados} scrapers previos desde la nube (0 tokens gastados).")
+
+    estado_cola_inicial = encolar_scrapers_validados_pendientes()
+    registrar_log(
+        "[COLA INICIAL] "
+        f"Validados={estado_cola_inicial['validados']} | "
+        f"encolados para scraping={estado_cola_inicial['encolados']} | "
+        f"ya en cola={estado_cola_inicial['ya_en_cola']} | "
+        f"activos={estado_cola_inicial['ya_activos']} | "
+        f"sin archivo={estado_cola_inicial['sin_archivo']} | "
+        f"fuera de AR={estado_cola_inicial['fuera_mercado']} | "
+        f"omitidos={estado_cola_inicial['omitidos']}"
+    )
 
     activos_init = gestionar_cola_slots()
     if activos_init:
