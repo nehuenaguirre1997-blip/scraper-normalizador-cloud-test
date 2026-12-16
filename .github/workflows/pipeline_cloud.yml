@@ -130,7 +130,7 @@ jobs:
               print("[AUTO-CONTINUACIÓN] No existe manifiesto de continuidad; no se dispara otro workflow.")
 
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as salida:
-              salida.write(f"dispatch_next={'true' if dispatch else 'false'}\\n")
+              print(f"dispatch_next={str(dispatch).lower()}", file=salida)
           PY
 
       - name: Disparar el siguiente workflow cloud
