@@ -42,7 +42,7 @@ class ScraperObservabilityTests(unittest.TestCase):
             "progreso_scraper": {"guardadas": 17, "visitadas": 90},
         }
         resultado = evaluar_rendimiento_intento(estado)
-        self.assertIsNone(resultado["anomalia"])
+        self.assertEqual(resultado["anomalia"], "")
 
     def test_runtime_http_failure_is_classified(self):
         estado = {
