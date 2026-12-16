@@ -114,7 +114,23 @@ def consultar_gemini_reparacion(
     else:
         huella_cod = hashlib.md5(str(contexto.get("codigo_scraper", "")).encode("utf-8", errors="ignore")).hexdigest()[:10]
         huella_mem = hashlib.sha256(memoria_ctx.encode("utf-8")).hexdigest()[:10]
-        clave_cache = f"rep:{tipo}:{contexto.get('dominio', '')}:{huella_cod}:{huella_mem}:{str(contexto.get('detalle_error', ''))[:80]}"
+        evidencia_cache = {
+            clave: contexto.get(clave)
+            for clave in (
+                "evidencia_html_real",
+                "telemetria_runtime",
+                "log_scraper_completo_relevante",
+                "stats_db",
+                "detalle_error",
+            )
+        }
+        huella_evidencia = hashlib.sha256(
+            json.dumps(evidencia_cache, ensure_ascii=False, sort_keys=True, default=str).encode("utf-8")
+        ).hexdigest()[:12]
+        clave_cache = (
+            f"rep:{tipo}:{contexto.get('dominio', '')}:{huella_cod}:"
+            f"{huella_mem}:{huella_evidencia}:{str(contexto.get('detalle_error', ''))[:80]}"
+        )
 
     raw_json, modelo_usado = consultar_gemini_con_pool(
         prompt=prompt,
