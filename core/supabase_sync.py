@@ -294,6 +294,9 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             on_conflict="ean,mercado,dominio_origen",
             returning="minimal",
         ).execute()
+        # Forzar reseteo de auditoría en caso de actualización de datos existentes
+        conn.execute("UPDATE productos SET auditado = 0 WHERE ean IN ({})".format(','.join(['?']*len(claves))), [c[0] for c in claves])
+        conn.commit()
     except Exception as exc:
         # Una falla remota detiene nuevos intentos durante este proceso. La cola
         # queda PENDIENTE en SQLite y se reintentará en la próxima ejecución.
