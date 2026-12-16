@@ -187,15 +187,25 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
     anomalia = ""
     http = estado.get("http") or {}
     requests_n = int(http.get("requests") or 0)
+    progreso = estado.get("progreso_scraper") or {}
+    guardadas_en_log = progreso.get("guardadas")
+    if not isinstance(guardadas_en_log, int):
+        guardadas_en_log = None
+
+    sin_productos = (
+        (delta_productos == 0 if delta_productos is not None else True)
+        and (guardadas_en_log in (None, 0))
+    )
     if estado.get("status") == "failed":
         anomalia = "SCRAPER_EXIT_ERROR"
-    elif estado.get("status") == "completed" and requests_n > 0 and delta_productos == 0:
-        anomalia = "COMPLETED_WITHOUT_NEW_PRODUCTS"
-    elif delta_urls is not None and delta_productos is not None:
-        if delta_urls >= 30 and delta_productos == 0:
-            anomalia = "FINISHED_WITHOUT_PRODUCTS"
-        elif delta_urls >= 100 and delta_productos < 3:
-            anomalia = "VERY_LOW_PRODUCT_YIELD"
+    elif estado.get("status") == "completed" and requests_n == 0:
+        anomalia = "COMPLETED_WITHOUT_HTTP_REQUESTS"
+    elif estado.get("status") == "completed" and requests_n > 0 and sin_productos:
+        anomalia = "COMPLETED_WITHOUT_PRODUCTS"
+    elif delta_urls is not None and delta_urls >= 30 and sin_productos:
+        anomalia = "FINISHED_WITHOUT_PRODUCTS"
+    elif delta_urls is not None and delta_urls >= 100 and delta_productos is not None and delta_productos < 3 and (guardadas_en_log in (None, 0)):
+        anomalia = "VERY_LOW_PRODUCT_YIELD"
     return {
         "productos_delta": delta_productos,
         "urls_delta": delta_urls,
