@@ -4,6 +4,7 @@ import os
 import re
 import sqlite3
 import threading
+from contextlib import contextmanager
 from collections import defaultdict
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
@@ -175,6 +176,43 @@ def _conectar_sqlite_sync(db_path: str) -> sqlite3.Connection:
     conn = sqlite3.connect(db_path, timeout=30.0)
     conn.execute("PRAGMA busy_timeout = 30000")
     return conn
+
+
+@contextmanager
+def _bloquear_sync_db(db_path: str):
+    """Bloqueo por archivo compartido entre hilos y procesos del mismo runner."""
+    lock_thread = _obtener_lock_sync_db(db_path)
+    with lock_thread:
+        lock_path = os.path.realpath(db_path) + ".sync.lock"
+        os.makedirs(os.path.dirname(lock_path), exist_ok=True)
+        with open(lock_path, "a+b") as lock_file:
+            backend = None
+            try:
+                if os.name == "nt":
+                    import msvcrt
+                    lock_file.seek(0)
+                    if os.path.getsize(lock_path) == 0:
+                        lock_file.write(b"0")
+                        lock_file.flush()
+                    lock_file.seek(0)
+                    msvcrt.locking(lock_file.fileno(), msvcrt.LK_LOCK, 1)
+                    backend = ("msvcrt", msvcrt)
+                else:
+                    import fcntl
+                    fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)
+                    backend = ("fcntl", fcntl)
+                yield
+            finally:
+                if backend:
+                    nombre, modulo = backend
+                    try:
+                        lock_file.seek(0)
+                        if nombre == "msvcrt":
+                            modulo.locking(lock_file.fileno(), modulo.LK_UNLCK, 1)
+                        else:
+                            modulo.flock(lock_file.fileno(), modulo.LOCK_UN)
+                    except OSError:
+                        pass
 
 
 def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
@@ -723,8 +761,7 @@ def sincronizar_db_sqlite_a_supabase(
     dominio_origen: str = "",
     mapa_slugs: Optional[Dict[str, str]] = None,
 ) -> int:
-    lock = _obtener_lock_sync_db(db_path)
-    with lock:
+    with _bloquear_sync_db(db_path):
         return _sincronizar_db_sqlite_a_supabase_impl(
             db_path,
             tienda_origen=tienda_origen,
