@@ -37,7 +37,6 @@ def escribir_estado_continuacion(
     try:
         with open(temporal, "w", encoding="utf-8") as archivo:
             json.dump(estado, archivo, ensure_ascii=False, indent=2)
-            archivo.write("\\n")
         os.replace(temporal, destino)
     except Exception:
         try:
