@@ -43,7 +43,7 @@ def auditar_calidad_catalogo(
     while True:
         respuesta = (
             cliente.table(tabla)
-            .select("ean,nombre,marca,cat1,cat2,tienda,url")
+            .select("ean,nombre,marca,cat1,cat2,precio,tienda,url")
             .order("ean", desc=False)
             .range(offset, offset + page_size - 1)
             .execute()

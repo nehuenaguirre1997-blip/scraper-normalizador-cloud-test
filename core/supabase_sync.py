@@ -332,6 +332,7 @@ def sincronizar_db_sqlite_a_supabase(
                     "marca": marca_ok,
                     "cat1": cat1_ok,
                     "cat2": cat2_ok,
+                    "precio": precio,
                     "url": str(url or ""),
                 }
                 calidad_ok, motivos_calidad = validar_producto_catalogo(
@@ -384,10 +385,51 @@ def sincronizar_db_sqlite_a_supabase(
                     "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
                 }
 
-            # Segunda barrera: Gemini revisa semánticamente cada producto argentino
-            # del lote antes de permitir cualquier INSERT/UPSERT en el catálogo principal.
+            # Consultar primero el catálogo: Gemini solo debe revisar filas que realmente
+            # requieren INSERT/UPDATE. Los EAN ya existentes y sin cambios no consumen cuota.
+            existentes: Dict[str, Dict[str, Any]] = {}
+            eans_que_requieren_qa = set()
             if candidatos_ar:
-                lote_qa = list(candidatos_ar.items())
+                respuesta_existentes = (
+                    sb.table(SUPABASE_TABLA_PRODUCTOS)
+                    .select("ean,precio,tienda,url")
+                    .in_("ean", list(candidatos_ar.keys()))
+                    .execute()
+                )
+                for registro in respuesta_existentes.data or []:
+                    dominio_existente = _resolver_dominio_tienda(
+                        registro.get("tienda") or "",
+                        mapa_slugs,
+                    )
+                    clasif_existente = clasificar_url_o_tienda(
+                        registro.get("url"),
+                        dominio_existente,
+                        mapa,
+                    )
+                    existentes[registro["ean"]] = {
+                        "precio": registro.get("precio"),
+                        "tienda": _quitar_www(registro.get("tienda") or ""),
+                        "mercado": clasif_existente["mercado"],
+                    }
+
+                for ean_k, item in candidatos_ar.items():
+                    info_ex = existentes.get(ean_k)
+                    if info_ex is None or info_ex["mercado"] != "AR":
+                        eans_que_requieren_qa.add(ean_k)
+                        continue
+                    precio_nuevo = item["precio"]
+                    precio_viejo = _parsear_precio_seguro(info_ex["precio"])
+                    if precio_nuevo is not None and precio_nuevo != precio_viejo:
+                        eans_que_requieren_qa.add(ean_k)
+
+            # Segunda barrera: Gemini revisa semánticamente cada producto argentino
+            # que va a insertarse o actualizarse en el catálogo principal.
+            if eans_que_requieren_qa:
+                lote_qa = [
+                    (ean_k, item)
+                    for ean_k, item in candidatos_ar.items()
+                    if ean_k in eans_que_requieren_qa
+                ]
                 qa_ok, decisiones_qa, mensaje_qa = auditar_lote_semantico_gemini(
                     [item for _ean, item in lote_qa],
                     dominio_origen=dominio_tienda or tienda_norm,
@@ -474,29 +516,6 @@ def sincronizar_db_sqlite_a_supabase(
             _sincronizar_observaciones_pendientes(sb, conn)
 
             if candidatos_ar:
-                respuesta_existentes = (
-                    sb.table(SUPABASE_TABLA_PRODUCTOS)
-                    .select("ean,precio,tienda,url")
-                    .in_("ean", list(candidatos_ar.keys()))
-                    .execute()
-                )
-                existentes: Dict[str, Dict[str, Any]] = {}
-                for registro in respuesta_existentes.data or []:
-                    dominio_existente = _resolver_dominio_tienda(
-                        registro.get("tienda") or "",
-                        mapa_slugs,
-                    )
-                    clasif_existente = clasificar_url_o_tienda(
-                        registro.get("url"),
-                        dominio_existente,
-                        mapa,
-                    )
-                    existentes[registro["ean"]] = {
-                        "precio": registro.get("precio"),
-                        "tienda": _quitar_www(registro.get("tienda") or ""),
-                        "mercado": clasif_existente["mercado"],
-                    }
-
                 lote_nuevos: List[Dict[str, Any]] = []
                 lote_actualizaciones: List[Dict[str, Any]] = []
                 nuevos_en_lote = 0
