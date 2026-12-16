@@ -49,6 +49,7 @@ jobs:
       - name: Auditar URLs, SQLite y Supabase (solo lectura)
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
         run: python ops/auditoria_historica_mercados.py --output audit_output
 

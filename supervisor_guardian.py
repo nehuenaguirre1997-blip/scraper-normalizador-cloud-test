@@ -23,7 +23,12 @@ from config import (
     MAX_PROCESOS_SIMULTANEOS,
     MAX_SILENCIO_WORKER_SEG,
 )
-from core.gemini_pool import descubrir_api_keys, obtener_estadisticas_tokens
+from core.gemini_pool import (
+    descubrir_api_keys,
+    obtener_diagnostico_api_keys,
+    obtener_estado_integracion_gemini,
+    obtener_estadisticas_tokens,
+)
 from core.memoria_evolutiva import (
     cargar_progreso,
     guardar_progreso,
@@ -39,6 +44,7 @@ from core.procesos import (
 )
 from core.supabase_sync import (
     obtener_estadisticas_supabase,
+    obtener_estado_integracion_supabase,
     respaldar_scrapers_generados_cloud,
     restaurar_scrapers_generados_cloud,
     sincronizar_todas_las_dbs,
@@ -227,6 +233,9 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     fusible_salida.daemon = True
     fusible_salida.start()
 
+    # El cierre exitoso solo devuelve 0 cuando las integraciones esenciales están sanas.
+    # Si el propio cierre falla, conservar código no-cero para que Actions no pinte verde.
+    exit_code = 1
     try:
         registrar_log("[CIERRE LIMPIO][1/5] Reencolando procesos activos...")
         reencolados = _reencolar_activos_antes_de_cerrar()
@@ -243,13 +252,45 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
 
         st_tok = obtener_estadisticas_tokens()
         st_sb = obtener_estadisticas_supabase()
-        keys_n = len(descubrir_api_keys())
+        estado_gemini = obtener_estado_integracion_gemini()
+        estado_supabase = obtener_estado_integracion_supabase()
+        diagnostico_keys = obtener_diagnostico_api_keys()
+        keys_n = diagnostico_keys["claves_unicas"]
         prog_actual = cargar_progreso()
         en_cola = len(prog_actual.get("cola_ejecucion", []))
         completados_tot = len(prog_actual.get("completados", []))
 
         nuevos_tot = st_sb.get("filas_subidas", 0)
         repetidos_tot = st_sb.get("filas_repetidas", 0)
+        integraciones_ok = (
+            estado_supabase["saludable"]
+            and not estado_gemini["degradado"]
+            and not estado_gemini["bloqueado"]
+        )
+        exit_code = 0 if integraciones_ok else 1
+
+        if diagnostico_keys["variables_presentes"]:
+            registrar_log(
+                "[GEMINI CONFIG] Variables presentes: "
+                + ", ".join(diagnostico_keys["variables_presentes"])
+                + f" | claves únicas: {keys_n}"
+                + f" | valores duplicados: {diagnostico_keys['valores_duplicados']}"
+            )
+        else:
+            registrar_log("[GEMINI CONFIG] No hay variables GEMINI_API_KEY* configuradas.")
+
+        estado_integraciones_txt = (
+            f"Supabase={'OK' if estado_supabase['saludable'] else 'DEGRADADO'} "
+            f"| Gemini={'OK' if not estado_gemini['degradado'] and not estado_gemini['bloqueado'] else 'DEGRADADO'}"
+        )
+        if not estado_supabase["saludable"]:
+            registrar_log("[SUPABASE ESTADO] " + " | ".join(estado_supabase["errores"]))
+        if estado_gemini["degradado"] or estado_gemini["bloqueado"]:
+            registrar_log(
+                "[GEMINI ESTADO] "
+                + str(estado_gemini.get("ultimo_error") or "Proveedor no disponible.")
+                + f" | reintento en {estado_gemini.get('retry_after_seconds', 0)} segundos."
+            )
 
         resumen = (
             f"⏸️ <b>Corte Limpio Cloud</b> ({motivo})\n"
@@ -258,17 +299,23 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             f"📋 <b>Avance tiendas:</b> {completados_tot} completadas | {en_cola} en cola\n"
             f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
             f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (corrida: {nuevos_tot} nuevos reales / {repetidos_tot} repetidos | {st_sb['lotes_enviados']} lotes)\n"
-            f"🧠 <b>Gemini ({keys_n} keys):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
+            f"🔌 <b>Integraciones:</b> {estado_integraciones_txt}\n"
+            f"🧠 <b>Gemini ({keys_n} claves únicas):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
             f"In: {st_tok['tokens_in']} / Out: {st_tok['tokens_out']} tokens"
         )
         registrar_log("[CIERRE LIMPIO][5/5] Enviando resumen y cerrando supervisor.")
         registrar_log(resumen)
         tg_enviar_mensaje(resumen, parse_mode="HTML")
+        if not integraciones_ok:
+            registrar_log(
+                "[CIERRE LIMPIO] Ejecución terminada con integraciones degradadas; "
+                "GitHub Actions recibirá código de salida 1."
+            )
     finally:
         sys.stdout.flush()
         sys.stderr.flush()
         time.sleep(0.3)
-        os._exit(0)
+        os._exit(exit_code)
 
 
 def _reiniciar_proceso_actual() -> None:
@@ -318,7 +365,28 @@ def bucle_supervisor_worker() -> None:
     keys = descubrir_api_keys()
 
     registrar_log("=" * 78)
-    registrar_log(f"SUPERVISOR MODULAR INICIADO | Worker: {worker} | Keys Gemini: {len(keys)} | {resumen_tiempo()}")
+    diagnostico_keys = obtener_diagnostico_api_keys()
+    registrar_log(
+        f"SUPERVISOR MODULAR INICIADO | Worker: {worker} | "
+        f"Keys Gemini únicas: {len(keys)} | {resumen_tiempo()}"
+    )
+    registrar_log(
+        "[GEMINI CONFIG] Variables presentes: "
+        + (", ".join(diagnostico_keys["variables_presentes"]) or "ninguna")
+        + f" | claves únicas: {diagnostico_keys['claves_unicas']}"
+        + f" | valores duplicados: {diagnostico_keys['valores_duplicados']}"
+    )
+    fuente_supabase = (
+        "SUPABASE_SERVICE_ROLE_KEY"
+        if os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "").strip()
+        else "SUPABASE_KEY"
+        if os.environ.get("SUPABASE_KEY", "").strip()
+        else "NINGUNA"
+    )
+    registrar_log(
+        f"[SUPABASE CONFIG] URL={'presente' if os.environ.get('SUPABASE_URL', '').strip() else 'ausente'}"
+        f" | credencial seleccionada: {fuente_supabase}"
+    )
     registrar_log(f"Concurrencia máx: {MAX_PROCESOS_SIMULTANEOS} | Modo Cloud: {EN_CLOUD}")
     registrar_log("=" * 78)
 

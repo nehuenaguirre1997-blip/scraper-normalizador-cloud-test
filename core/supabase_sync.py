@@ -44,15 +44,71 @@ _REPETIDOS_PROPIOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
 _MARGEN_TIENDA_CACHE: Dict[str, int] = {}
 # Evita repetir cientos de upserts cuando Supabase rechaza la tabla de observaciones.
 _OBSERVACIONES_SYNC_DESHABILITADA = False
+_ESTADO_INTEGRACION_SUPABASE = {
+    "error_configuracion": False,
+    "error_observaciones": False,
+    "error_productos": False,
+    "error_estado": False,
+    "error_respaldo": False,
+    "errores": [],
+}
+
+
+def _registrar_error_integracion_supabase(tipo: str, mensaje: Any) -> None:
+    """Acumula fallas de la corrida sin incluir credenciales ni datos sensibles."""
+    if tipo not in {
+        "error_configuracion",
+        "error_observaciones",
+        "error_productos",
+        "error_estado",
+        "error_respaldo",
+    }:
+        return
+    _ESTADO_INTEGRACION_SUPABASE[tipo] = True
+    texto = re.sub(r"(?i)(bearer\s+)[^\s]+", r"\1[REDACTED]", str(mensaje or ""))
+    texto = texto[:220]
+    errores = _ESTADO_INTEGRACION_SUPABASE["errores"]
+    if texto and texto not in errores:
+        errores.append(texto)
+        del errores[:-8]
+
+
+def obtener_estado_integracion_supabase() -> Dict[str, Any]:
+    estado = {
+        clave: valor
+        for clave, valor in _ESTADO_INTEGRACION_SUPABASE.items()
+        if clave != "errores"
+    }
+    estado["errores"] = list(_ESTADO_INTEGRACION_SUPABASE["errores"])
+    estado["saludable"] = not any(
+        estado[k]
+        for k in (
+            "error_configuracion",
+            "error_observaciones",
+            "error_productos",
+            "error_estado",
+            "error_respaldo",
+        )
+    )
+    return estado
 
 
 def obtener_cliente_supabase() -> Optional[Client]:
     global _CLIENTE_SB
     if not SUPABASE_URL or not SUPABASE_KEY:
+        _registrar_error_integracion_supabase(
+            "error_configuracion",
+            "Faltan SUPABASE_URL o credencial de servidor en el entorno.",
+        )
         print("[SUPABASE AVISO] Faltan SUPABASE_URL o SUPABASE_KEY en el entorno.", flush=True)
         return None
     if _CLIENTE_SB is None:
-        _CLIENTE_SB = create_client(SUPABASE_URL, SUPABASE_KEY)
+        try:
+            _CLIENTE_SB = create_client(SUPABASE_URL, SUPABASE_KEY)
+        except Exception as exc:
+            _registrar_error_integracion_supabase("error_configuracion", exc)
+            print(f"[SUPABASE ERROR cliente]: {str(exc)[:220]}", flush=True)
+            return None
     return _CLIENTE_SB
 
 
@@ -168,6 +224,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
         # Una falla remota detiene nuevos intentos durante este proceso. La cola
         # queda PENDIENTE en SQLite y se reintentará en la próxima ejecución.
         _OBSERVACIONES_SYNC_DESHABILITADA = True
+        _registrar_error_integracion_supabase("error_observaciones", exc)
         print(
             f"[MERCADOS] {len(payloads)} observaciones conservadas localmente; "
             f"se pausa la sincronización remota de observaciones hasta la próxima ejecución. "
@@ -603,6 +660,7 @@ def sincronizar_db_sqlite_a_supabase(
         if conn is not None:
             conn.close()
     except Exception as e:
+        _registrar_error_integracion_supabase("error_productos", e)
         print(f"[SUPABASE ERROR productos ({tienda_norm})]: {e}", flush=True)
         if conn is not None:
             try:
@@ -687,6 +745,7 @@ def cargar_estado_cloud(clave: str) -> Optional[Dict[str, Any]]:
         if resp.data and isinstance(resp.data[0].get("payload"), dict):
             return resp.data[0]["payload"]
     except Exception as e:
+        _registrar_error_integracion_supabase("error_estado", e)
         print(f"[SUPABASE ERROR cargar_estado ({clave})]: {e}", flush=True)
     return None
 
@@ -706,6 +765,7 @@ def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> None:
             returning="minimal",
         ).execute()
     except Exception as e:
+        _registrar_error_integracion_supabase("error_estado", e)
         print(f"[SUPABASE ERROR guardar_estado ({clave})]: {e}", flush=True)
 
 
@@ -730,6 +790,7 @@ def respaldar_scrapers_generados_cloud() -> int:
         sb.table("scrapers_codigo").upsert(lote, on_conflict="archivo", returning="minimal").execute()
         return len(lote)
     except Exception as e:
+        _registrar_error_integracion_supabase("error_respaldo", e)
         print(f"[SUPABASE ERROR respaldar_scrapers]: {e}", flush=True)
         return 0
 
@@ -750,5 +811,6 @@ def restaurar_scrapers_generados_cloud() -> int:
                 restaurados += 1
         return restaurados
     except Exception as e:
+        _registrar_error_integracion_supabase("error_respaldo", e)
         print(f"[SUPABASE ERROR restaurar_scrapers]: {e}", flush=True)
         return 0

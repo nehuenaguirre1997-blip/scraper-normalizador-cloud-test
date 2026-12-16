@@ -30,7 +30,14 @@ comment on table public.observaciones_productos is
     'Última observación por EAN, mercado y dominio. No reemplaza el catálogo principal public.productos.';
 
 -- El pipeline de scraping necesita leer y hacer upsert de observaciones.
--- SUPABASE_KEY debe corresponder al rol service_role (no publicar esa clave).
+-- Configurar SUPABASE_SERVICE_ROLE_KEY en GitHub Actions (nunca usar la clave anon
+-- para escrituras ni publicar la clave de servidor).
+grant usage on schema public to service_role;
+
 grant select, insert, update
     on table public.observaciones_productos
     to service_role;
+
+
+-- Refresca el esquema que expone PostgREST tras crear la tabla y aplicar permisos.
+notify pgrst, 'reload schema';

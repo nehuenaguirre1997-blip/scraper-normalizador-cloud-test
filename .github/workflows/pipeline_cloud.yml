@@ -19,7 +19,9 @@ jobs:
       - name: Cachear progreso SQLite de scrapers
         uses: actions/cache@v4
         with:
-          path: scrapers_generados/datos_*.db
+          path: |
+            scrapers_generados/datos_*.db
+            scrapers_generados/gemini_cooldowns.json
           key: scrapers-db-${{ github.run_id }}
           restore-keys: |
             scrapers-db-
@@ -51,6 +53,7 @@ jobs:
           GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
           GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_TEST_CHAT_ID: ${{ secrets.TELEGRAM_TEST_CHAT_ID }}

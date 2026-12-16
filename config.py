@@ -32,10 +32,16 @@ TG_API_BASE = "https://api.telegram.org/bot"
 
 # Supabase
 SUPABASE_URL = os.getenv("SUPABASE_URL", "").strip()
-SUPABASE_KEY = (
-    os.getenv("SUPABASE_KEY", "").strip()
-    or os.getenv("SUPABASE_SERVICE_ROLE_KEY", "").strip()
-)
+def resolver_supabase_key(entorno=None) -> str:
+    """Prioriza la credencial explícita de servidor sobre la clave genérica heredada."""
+    entorno = os.environ if entorno is None else entorno
+    return (
+        str(entorno.get("SUPABASE_SERVICE_ROLE_KEY", "") or "").strip()
+        or str(entorno.get("SUPABASE_KEY", "") or "").strip()
+    )
+
+
+SUPABASE_KEY = resolver_supabase_key()
 SUPABASE_TABLA_PRODUCTOS = os.getenv("SUPABASE_TABLA_PRODUCTOS", "productos").strip()
 SUPABASE_TABLA_ESTADO = os.getenv("SUPABASE_TABLA_ESTADO", "pipeline_estado").strip()
 SUPABASE_TABLA_OBSERVACIONES = os.getenv("SUPABASE_TABLA_OBSERVACIONES", "observaciones_productos").strip()
