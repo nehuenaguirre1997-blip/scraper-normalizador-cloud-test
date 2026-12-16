@@ -267,6 +267,84 @@ def _registrar_cuarentena_mercado(
     }
 
 
+def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
+    """
+    Recupera el trabajo de scraping en cada ejecución programada.
+
+    scrapers_validados significa que el código superó la prueba inicial; no
+    significa que el catálogo ya se haya rastreado. Por eso esos scrapers deben
+    volver a entrar en cola en cada corrida, salvo que estén activos, ya
+    encolados, explícitamente saltados/descartados o fuera del mercado AR.
+    """
+    progreso = cargar_progreso()
+    cola_actual = [
+        quitar_www(str(dominio))
+        for dominio in progreso.get("cola_ejecucion", [])
+        if quitar_www(str(dominio))
+    ]
+    cola_normalizada = set(cola_actual)
+    activos = set(obtener_scrapers_activos())
+    omitidos = {
+        quitar_www(str(dominio))
+        for clave in ("saltados", "descartados_triaje")
+        for dominio in progreso.get(clave, [])
+        if quitar_www(str(dominio))
+    }
+    mapa_mercados = cargar_mapa_mercados(remoto=True)
+    cambio_progreso = False
+
+    resultado = {
+        "validados": 0,
+        "encolados": 0,
+        "ya_en_cola": 0,
+        "ya_activos": 0,
+        "sin_archivo": 0,
+        "fuera_mercado": 0,
+        "omitidos": 0,
+    }
+
+    for dominio_original in progreso.get("scrapers_validados", []):
+        dominio = quitar_www(str(dominio_original))
+        if not dominio:
+            continue
+        resultado["validados"] += 1
+
+        if dominio in omitidos:
+            resultado["omitidos"] += 1
+            continue
+        if dominio in activos:
+            resultado["ya_activos"] += 1
+            continue
+        if dominio in cola_normalizada:
+            resultado["ya_en_cola"] += 1
+            continue
+
+        ruta_scraper = os.path.join(
+            os.path.abspath(OUT_DIR),
+            f"scraper_{slug_dominio(dominio)}.py",
+        )
+        if not os.path.isfile(ruta_scraper):
+            resultado["sin_archivo"] += 1
+            continue
+
+        clasificacion = clasificar_dominio(dominio, mapa_mercados)
+        if clasificacion.get("mercado") != "AR":
+            _registrar_cuarentena_mercado(progreso, dominio, clasificacion)
+            cambio_progreso = True
+            resultado["fuera_mercado"] += 1
+            continue
+
+        cola_actual.append(dominio)
+        cola_normalizada.add(dominio)
+        resultado["encolados"] += 1
+
+    if resultado["encolados"] or cambio_progreso or cola_actual != progreso.get("cola_ejecucion", []):
+        progreso["cola_ejecucion"] = cola_actual
+        guardar_progreso(progreso, sync_nube=False)
+
+    return resultado
+
+
 def gestionar_cola_slots() -> Dict[str, int]:
     mapa = cargar_mapa_mercados(remoto=True)
     activos = obtener_scrapers_activos()

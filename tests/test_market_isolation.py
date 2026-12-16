@@ -226,6 +226,46 @@ class TriageMarketTests(unittest.TestCase):
 
 
 class QueueMarketGuardTests(unittest.TestCase):
+    def test_validated_scrapers_are_requeued_for_a_new_run(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for filename in (
+                "scraper_store_example_com_ar.py",
+                "scraper_active_example_com_ar.py",
+                "scraper_foreign_example_cl.py",
+                "scraper_skipped_example_com_ar.py",
+            ):
+                with open(os.path.join(tmp, filename), "w", encoding="utf-8") as f:
+                    f.write("# scraper validado\n")
+
+            progreso = {
+                "scrapers_validados": [
+                    "store.example.com.ar",
+                    "www.active.example.com.ar",
+                    "foreign.example.cl",
+                    "skipped.example.com.ar",
+                    "missing.example.com.ar",
+                ],
+                "cola_ejecucion": [],
+                "saltados": ["skipped.example.com.ar"],
+                "descartados_triaje": [],
+            }
+            with patch("core.procesos.OUT_DIR", tmp), \
+                 patch("core.procesos.cargar_progreso", return_value=progreso), \
+                 patch("core.procesos.guardar_progreso") as guardar, \
+                 patch("core.procesos.obtener_scrapers_activos", return_value={"active.example.com.ar": 123}), \
+                 patch("core.procesos.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
+                resultado = procesos.encolar_scrapers_validados_pendientes()
+
+            self.assertEqual(progreso["cola_ejecucion"], ["store.example.com.ar"])
+            self.assertEqual(resultado["validados"], 5)
+            self.assertEqual(resultado["encolados"], 1)
+            self.assertEqual(resultado["ya_activos"], 1)
+            self.assertEqual(resultado["fuera_mercado"], 1)
+            self.assertEqual(resultado["omitidos"], 1)
+            self.assertEqual(resultado["sin_archivo"], 1)
+            guardar.assert_called_once()
+
+
     def test_non_argentinian_scraper_cannot_be_launched(self):
         with patch("core.procesos.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
             self.assertFalse(procesos.lanzar_scraper_dominio("scraper.example.cl"))
