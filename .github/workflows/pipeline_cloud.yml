@@ -6,6 +6,12 @@ permissions:
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pipeline_cloud.yml"
+      - "core/pipeline_continuation.py"
+      - "supervisor_guardian.py"
 
 concurrency:
   group: pipeline-no-vtex-cloud-v2
