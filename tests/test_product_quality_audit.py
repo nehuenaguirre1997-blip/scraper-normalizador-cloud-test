@@ -62,6 +62,7 @@ class HistoricalProductQualityAuditTests(unittest.TestCase):
                 "marca": "Tienda Mitre PrestaShop 8.2",
                 "cat1": "Aceites",
                 "cat2": "Sal",
+                "precio": -25,
                 "tienda": "tiendamitre.com.ar",
                 "url": "https://tiendamitre.com.ar/producto/sal",
             },
@@ -75,6 +76,7 @@ class HistoricalProductQualityAuditTests(unittest.TestCase):
         self.assertEqual(reporte["filas_sin_alertas_deterministicas"], 1)
         self.assertIn("MARCA_COINCIDE_CON_TIENDA_ORIGEN", reporte["motivos_rechazo"])
         self.assertIn("MARCA_PARECE_PLATAFORMA_WEB", reporte["motivos_rechazo"])
+        self.assertIn("PRECIO_NEGATIVO", reporte["motivos_rechazo"])
         self.assertEqual(fake.calls, 2)
         serialized = str(reporte)
         for sensitive in ("7798033100608", "4006381333931", "Topdesc Termómetro", "https://"):
