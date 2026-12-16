@@ -3,6 +3,7 @@ import json
 import os
 import re
 import sqlite3
+import threading
 from collections import defaultdict
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
@@ -44,12 +45,19 @@ _REPETIDOS_PROPIOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
 _MARGEN_TIENDA_CACHE: Dict[str, int] = {}
 # Evita repetir cientos de upserts cuando Supabase rechaza la tabla de observaciones.
 _OBSERVACIONES_SYNC_DESHABILITADA = False
+
+# Serializa la sincronización por archivo SQLite: el auditor, el validador y
+# el cierre cloud pueden solicitar la misma base desde hilos distintos.
+_LOCKS_DB_MASTER = threading.Lock()
+_LOCKS_SYNC_DB: Dict[str, threading.RLock] = {}
+
 _ESTADO_INTEGRACION_SUPABASE = {
     "error_configuracion": False,
     "error_observaciones": False,
     "error_productos": False,
     "error_estado": False,
     "error_respaldo": False,
+    "error_sqlite": False,
     "errores": [],
 }
 
@@ -62,6 +70,7 @@ def _registrar_error_integracion_supabase(tipo: str, mensaje: Any) -> None:
         "error_productos",
         "error_estado",
         "error_respaldo",
+        "error_sqlite",
     }:
         return
     _ESTADO_INTEGRACION_SUPABASE[tipo] = True
@@ -90,6 +99,8 @@ def obtener_estado_integracion_supabase() -> Dict[str, Any]:
             "error_respaldo",
         )
     )
+    # Separa el fallo del archivo SQLite local de los permisos/API remotos.
+    estado["sqlite_saludable"] = not estado["error_sqlite"]
     return estado
 
 
@@ -146,6 +157,24 @@ def _parsear_precio_seguro(valor: Any) -> Optional[float]:
         return float(limpio)
     except ValueError:
         return None
+
+
+def _obtener_lock_sync_db(db_path: str) -> threading.RLock:
+    clave = os.path.realpath(db_path)
+    with _LOCKS_DB_MASTER:
+        lock = _LOCKS_SYNC_DB.get(clave)
+        if lock is None:
+            lock = threading.RLock()
+            _LOCKS_SYNC_DB[clave] = lock
+        return lock
+
+
+def _conectar_sqlite_sync(db_path: str) -> sqlite3.Connection:
+    # Da margen a una escritura breve del scraper y configura el busy handler
+    # explícitamente. Las transacciones del sincronizador se acortan más abajo.
+    conn = sqlite3.connect(db_path, timeout=30.0)
+    conn.execute("PRAGMA busy_timeout = 30000")
+    return conn
 
 
 def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
@@ -316,7 +345,7 @@ def _rotar_tienda_repetida(slug_tienda: str, umbral_usado: int) -> None:
         print(f"[COLA ROTACIÓN AVISO] No se pudo rotar {slug_tienda}: {e}", flush=True)
 
 
-def sincronizar_db_sqlite_a_supabase(
+def _sincronizar_db_sqlite_a_supabase_impl(
     db_path: str,
     tienda_origen: str = "",
     permitir_rotacion: bool = True,
@@ -336,7 +365,7 @@ def sincronizar_db_sqlite_a_supabase(
     conn = None
 
     try:
-        conn = sqlite3.connect(db_path, timeout=5.0)
+        conn = _conectar_sqlite_sync(db_path)
         _asegurar_columna_sync(conn)
         cur = conn.cursor()
         _sincronizar_observaciones_pendientes(sb, conn)
@@ -441,6 +470,11 @@ def sincronizar_db_sqlite_a_supabase(
                     "tienda": tienda_norm,
                     "scraped_at": scraped_at or datetime.now(timezone.utc).isoformat(),
                 }
+
+            # Liberar el lock de escritura local ANTES de consultar Supabase/Gemini.
+            # Las llamadas de red pueden tardar varios segundos y el scraper debe
+            # poder seguir insertando productos en esta misma base.
+            conn.commit()
 
             # Consultar primero el catálogo: Gemini solo debe revisar filas que realmente
             # requieren INSERT/UPDATE. Los EAN ya existentes y sin cambios no consumen cuota.
@@ -568,6 +602,10 @@ def sincronizar_db_sqlite_a_supabase(
                             flush=True,
                         )
 
+            # Las decisiones Gemini pueden haber añadido filas a cuarentena.
+            # Confirmarlas antes de iniciar nuevos requests externos y liberar SQLite.
+            conn.commit()
+
             # Las observaciones aprobadas o de otros mercados se sincronizan después
             # de la auditoría Gemini del lote argentino.
             _sincronizar_observaciones_pendientes(sb, conn)
@@ -660,8 +698,12 @@ def sincronizar_db_sqlite_a_supabase(
         if conn is not None:
             conn.close()
     except Exception as e:
-        _registrar_error_integracion_supabase("error_productos", e)
-        print(f"[SUPABASE ERROR productos ({tienda_norm})]: {e}", flush=True)
+        if isinstance(e, sqlite3.Error):
+            _registrar_error_integracion_supabase("error_sqlite", e)
+            print(f"[SQLITE ERROR sincronización ({tienda_norm})]: {e}", flush=True)
+        else:
+            _registrar_error_integracion_supabase("error_productos", e)
+            print(f"[SUPABASE ERROR productos ({tienda_norm})]: {e}", flush=True)
         if conn is not None:
             try:
                 conn.close()
@@ -672,6 +714,24 @@ def sincronizar_db_sqlite_a_supabase(
     if total_rechazados_calidad:
         print(f"[CALIDAD RESUMEN] {tienda_norm or dominio_tienda}: {total_rechazados_calidad} filas en cuarentena; no se enviaron a productos.", flush=True)
     return total_nuevos_reales
+
+
+def sincronizar_db_sqlite_a_supabase(
+    db_path: str,
+    tienda_origen: str = "",
+    permitir_rotacion: bool = True,
+    dominio_origen: str = "",
+    mapa_slugs: Optional[Dict[str, str]] = None,
+) -> int:
+    lock = _obtener_lock_sync_db(db_path)
+    with lock:
+        return _sincronizar_db_sqlite_a_supabase_impl(
+            db_path,
+            tienda_origen=tienda_origen,
+            permitir_rotacion=permitir_rotacion,
+            dominio_origen=dominio_origen,
+            mapa_slugs=mapa_slugs,
+        )
 
 
 def exportar_observaciones_mercado_pendientes(directorio: str = OUT_DIR) -> str:
@@ -721,9 +781,28 @@ def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
     except Exception:
         mapa_slugs = {}
 
+    activos_slugs = set()
+    if permitir_rotacion:
+        try:
+            from core.procesos import obtener_scrapers_activos, slug_dominio
+            activos_slugs = {
+                slug_dominio(dominio_activo)
+                for dominio_activo in obtener_scrapers_activos()
+            }
+        except Exception as exc:
+            print(
+                f"[SUPABASE SYNC] No se pudo consultar scrapers activos; "
+                f"se mantiene sincronización con timeout SQLite: {str(exc)[:140]}",
+                flush=True,
+            )
+
     total = 0
+    omitidas_activas = 0
     for db_path in sorted(glob.glob(os.path.join(OUT_DIR, "datos_*.db"))):
         tienda_slug = os.path.basename(db_path).replace("datos_", "").replace(".db", "")
+        if tienda_slug in activos_slugs:
+            omitidas_activas += 1
+            continue
         dominio = mapa_slugs.get(tienda_slug, "")
         total += sincronizar_db_sqlite_a_supabase(
             db_path,
@@ -731,6 +810,12 @@ def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
             permitir_rotacion=permitir_rotacion,
             dominio_origen=dominio,
             mapa_slugs=mapa_slugs,
+        )
+    if omitidas_activas:
+        print(
+            f"[SUPABASE SYNC] Se omitieron {omitidas_activas} bases de scrapers activos; "
+            "se sincronizarán cuando terminen o durante el cierre limpio.",
+            flush=True,
         )
     exportar_observaciones_mercado_pendientes(OUT_DIR)
     return total
