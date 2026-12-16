@@ -181,7 +181,7 @@ def _conectar_sqlite_sync(db_path: str) -> sqlite3.Connection:
     # Da margen a una escritura breve del scraper y configura el busy handler
     # explícitamente. Las transacciones del sincronizador se acortan más abajo.
     conn = sqlite3.connect(db_path, timeout=30.0)
-    conn.execute("PRAGMA busy_timeout = 30000")
+    conn.execute("PRAGMA busy_timeout = 60000"); conn.execute("PRAGMA journal_mode = WAL")
     return conn
 
 
