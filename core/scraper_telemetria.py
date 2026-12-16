@@ -169,6 +169,29 @@ def contar_productos_y_urls(db_path: str) -> Dict[str, Optional[int]]:
     return resultado
 
 
+def reiniciar_historial_urls_para_corrida(db_path: str) -> int:
+    """Vacía solo urls_visitadas antes de una nueva corrida; nunca borra productos."""
+    if not db_path or not os.path.isfile(db_path):
+        return 0
+    import sqlite3
+
+    conexion = sqlite3.connect(db_path, timeout=5.0)
+    try:
+        existe = conexion.execute(
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='urls_visitadas'"
+        ).fetchone()
+        if not existe:
+            return 0
+        cantidad = int(
+            conexion.execute("SELECT COUNT(*) FROM urls_visitadas").fetchone()[0]
+        )
+        conexion.execute("DELETE FROM urls_visitadas")
+        conexion.commit()
+        return cantidad
+    finally:
+        conexion.close()
+
+
 def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
     inicio = estado.get("db_inicio") or {}
     fin = estado.get("db_fin") or {}
@@ -193,8 +216,8 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
         guardadas_en_log = None
 
     sin_productos = (
-        (delta_productos == 0 if delta_productos is not None else True)
-        and (guardadas_en_log in (None, 0))
+        (delta_productos == 0 and guardadas_en_log in (None, 0))
+        or (delta_productos is None and guardadas_en_log == 0)
     )
     if estado.get("status") == "failed":
         anomalia = "SCRAPER_EXIT_ERROR"
