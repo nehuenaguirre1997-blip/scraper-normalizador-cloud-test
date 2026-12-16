@@ -22,7 +22,12 @@ from config import (
 )
 from core.procesos import cierre_en_curso, gestionar_cola_slots, quitar_www, slug_dominio
 from core.supabase_sync import sincronizar_todas_las_dbs
-from core.memoria_evolutiva import registrar_error_recurrente, marcar_scraper_en_cuarentena
+from core.memoria_evolutiva import (
+    registrar_error_recurrente,
+    marcar_scraper_en_cuarentena,
+    obtener_estado_reparacion_scraper,
+    registrar_resultado_reparacion_scraper,
+)
 from core.metricas_corrida import reservar_reparacion_guardian
 from core.scraper_telemetria import (
     ultimo_estado_por_dominio,
@@ -522,6 +527,49 @@ def ejecutar_bucle_auditor(
                         else int(reg.get("sin_avance", 0)) + 1
                     )
 
+                estado_reparacion = obtener_estado_reparacion_scraper(dom)
+                pendiente_verificacion = bool(estado_reparacion.get("pendiente_verificacion"))
+                attempt_parche = str(estado_reparacion.get("attempt_id_parche") or "")
+                if pendiente_verificacion and attempt_id and attempt_id != attempt_parche:
+                    if hubo_extraccion:
+                        estado_reparacion = registrar_resultado_reparacion_scraper(
+                            dom,
+                            "MEJORO",
+                            attempt_id=attempt_id,
+                            detalle=(
+                                f"El intento posterior al parche guardó productos: "
+                                f"productos_delta={productos_delta}; guardadas_log={guardadas_log}."
+                            ),
+                        )
+                        log_fn(
+                            f"[REPARACIÓN VERIFICADA] {dom}: el parser corregido produjo "
+                            f"{productos_delta if productos_delta is not None else guardadas_log} productos."
+                        )
+                    elif anomalia:
+                        estado_reparacion = registrar_resultado_reparacion_scraper(
+                            dom,
+                            "SIN_MEJORA",
+                            attempt_id=attempt_id,
+                            detalle=f"El intento posterior al parche sigue sin extraer: {anomalia}",
+                        )
+                        if estado_reparacion.get("cuarentena_recomendada"):
+                            if pid > 0:
+                                from core.procesos import detener_scraper_dominio
+                                detener_scraper_dominio(dom)
+                            marcar_scraper_en_cuarentena(
+                                dom,
+                                "Dos reparaciones consecutivas no mejoraron la extracción real.",
+                                detalles={
+                                    "fallos_consecutivos": estado_reparacion.get("fallos_consecutivos"),
+                                    "ultimo_attempt_id": attempt_id,
+                                    "productos_delta": productos_delta,
+                                    "urls_delta": urls_delta,
+                                    "motivo": anomalia,
+                                },
+                            )
+                            reg["activo"] = False
+                            continue
+
                 motivo_rescate = anomalia
                 if not motivo_rescate and reg["sin_avance"] >= CICLOS_ESTANCAMIENTO_RESCATE and pid > 0:
                     motivo_rescate = (
@@ -576,21 +624,33 @@ def ejecutar_bucle_auditor(
                     telemetria=telemetria,
                 )
                 if reparado:
-                    reg["fallos_reparacion"] = 0
+                    resultado_reparacion = registrar_resultado_reparacion_scraper(
+                        dom,
+                        "PARCHE_APLICADO",
+                        attempt_id=attempt_id,
+                        detalle=f"Parche de Gemini aplicado; HTML capturado: {len(cargar_evidencias_html(dom))} muestras.",
+                    )
+                    reg["fallos_reparacion"] = int(resultado_reparacion.get("fallos_consecutivos", 0))
                 else:
-                    reg["fallos_reparacion"] = int(reg.get("fallos_reparacion", 0)) + 1
+                    resultado_reparacion = registrar_resultado_reparacion_scraper(
+                        dom,
+                        "SIN_PARCHE",
+                        attempt_id=attempt_id,
+                        detalle="Gemini no consiguió aplicar un parche válido o el smoke-test offline lo rechazó.",
+                    )
+                    reg["fallos_reparacion"] = int(resultado_reparacion.get("fallos_consecutivos", 0))
                     log_fn(
                         f"[AUDITOR REPARACIÓN SIN RESULTADO] {dom} | "
-                        f"fallos={reg['fallos_reparacion']} | "
+                        f"fallos consecutivos={reg['fallos_reparacion']} | "
                         "Gemini no consiguió aplicar un parche comprobable."
                     )
-                    if reg["fallos_reparacion"] >= 2:
+                    if resultado_reparacion.get("cuarentena_recomendada"):
                         if pid > 0:
                             from core.procesos import detener_scraper_dominio
                             detener_scraper_dominio(dom)
                         registro_cuarentena = marcar_scraper_en_cuarentena(
                             dom,
-                            "Dos intentos de reparación sin parche aplicable o sin prueba offline válida.",
+                            "Dos intentos consecutivos de reparación sin parche aplicable o sin prueba offline válida.",
                             detalles={
                                 "rescates": int(reg.get("rescates", 0)),
                                 "fallos_reparacion": int(reg.get("fallos_reparacion", 0)),
