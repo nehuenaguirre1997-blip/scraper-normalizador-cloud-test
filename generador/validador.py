@@ -216,7 +216,6 @@ def auditar_calidad_semantica_gemini(productos: List[Dict[str, Any]], dominio_or
             "marca": str(item.get("marca") or ""),
             "cat1": str(item.get("cat1") or ""),
             "cat2": str(item.get("cat2") or ""),
-            "url": str(item.get("url") or dominio_origen or ""),
         })
 
     prompt = (
