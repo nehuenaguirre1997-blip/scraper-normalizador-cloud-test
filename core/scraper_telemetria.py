@@ -234,13 +234,15 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
     )
     if estado.get("status") == "failed":
         anomalia = "SCRAPER_EXIT_ERROR"
+    elif estado.get("status") == "interrupted":
+        anomalia = ""
     elif estado.get("status") == "completed" and requests_n == 0:
         anomalia = "COMPLETED_WITHOUT_HTTP_REQUESTS"
     elif estado.get("status") == "completed" and requests_n > 0 and sin_productos:
         anomalia = "COMPLETED_WITHOUT_PRODUCTS"
-    elif delta_urls is not None and delta_urls >= 30 and sin_productos:
+    elif estado.get("status") == "completed" and delta_urls is not None and delta_urls >= 30 and sin_productos:
         anomalia = "FINISHED_WITHOUT_PRODUCTS"
-    elif delta_urls is not None and delta_urls >= 100 and delta_productos is not None and delta_productos < 3 and (guardadas_en_log in (None, 0)):
+    elif estado.get("status") == "completed" and delta_urls is not None and delta_urls >= 100 and delta_productos is not None and delta_productos < 3 and (guardadas_en_log in (None, 0)):
         anomalia = "VERY_LOW_PRODUCT_YIELD"
     return {
         "productos_delta": delta_productos,

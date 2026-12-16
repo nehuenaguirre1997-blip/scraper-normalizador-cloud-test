@@ -44,6 +44,18 @@ class ScraperObservabilityTests(unittest.TestCase):
         resultado = evaluar_rendimiento_intento(estado)
         self.assertEqual(resultado["anomalia"], "")
 
+    def test_intentional_supervisor_interruption_is_not_extraction_failure(self):
+        estado = {
+            "status": "interrupted",
+            "exit_code": 143,
+            "db_inicio": {"productos": 5, "urls_visitadas": 30},
+            "db_fin": {"productos": 5, "urls_visitadas": 30},
+            "http": {"requests": 0},
+            "error": "SIGTERM from supervisor",
+        }
+        resultado = evaluar_rendimiento_intento(estado)
+        self.assertEqual(resultado["anomalia"], "")
+
     def test_runtime_http_failure_is_classified(self):
         estado = {
             "status": "failed",
