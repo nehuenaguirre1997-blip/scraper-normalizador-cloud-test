@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T17:35:35.662232+00:00",
-  "total_eans_buscados": 1360,
-  "total_urls_candidatas_visitadas": 26938,
-  "total_urls_con_ean_verificado": 3913,
-  "total_tiendas_distintas": 800,
+  "updated_at": "2026-12-16T17:50:25.179391+00:00",
+  "total_eans_buscados": 1400,
+  "total_urls_candidatas_visitadas": 27071,
+  "total_urls_con_ean_verificado": 3928,
+  "total_tiendas_distintas": 802,
   "total_urls_en_revision": 227,
   "total_urls_descartadas": 1706,
   "tiendas_agrupadas": [
@@ -20125,7 +20125,7 @@
     {
       "dominio": "masivos.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 28,
+      "cantidad_urls_verificadas": 30,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -20425,6 +20425,46 @@
           ],
           "evidencia_ean": {
             "7798347082898": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/citric-jugos-liquidos-kids-manzana-200c-26287",
+          "ean": "7798085682121",
+          "eans_asociados": [
+            "7798085682121"
+          ],
+          "producto": "Jugo natural de manzana Citric Kids tetra 200 ml",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798085682121": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/pasta-veloce-sopa-carne-85g-4328",
+          "ean": "8500549432864",
+          "eans_asociados": [
+            "8500549432864"
+          ],
+          "producto": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8500549432864": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -22721,7 +22761,7 @@
     {
       "dominio": "supermaxi.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 20,
+      "cantidad_urls_verificadas": 21,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -23014,6 +23054,28 @@
           ],
           "evidencia_ean": {
             "7891962054483": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/set-de-juego-garaje-city-depot-41-piezas-1443100",
+          "ean": "6921700260805",
+          "eans_asociados": [
+            "6921700260805"
+          ],
+          "producto": "Estacionamiento Incluye 4 Autitos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6921700260805": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -26197,6 +26259,289 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "franpapel.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://franpapel.com/producto/cuaderno-mis-apuntes-style-29-7-t-dura-150-hojas-rayadas/",
+          "ean": "7792216857198",
+          "producto": "Cuaderno Mis Apuntes Style Rayadas A4 Tapa Dura 150 Hojas Surtido",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/juego-de-mesa-jumanji/",
+          "ean": "7796785180022",
+          "producto": "Juego De Mesa Jumanji Popular",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/vertice-super-colorea-barbie-6053/",
+          "ean": "9786313032396",
+          "producto": "Libro Super Colorea Barbie Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/plastilina-pelikan-barra-blanca/",
+          "ean": "7501015211144",
+          "producto": "Plastilina Blanco 180 Gr Pelikan",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/bolsa-rp-estilo-barras-22x10x30/",
+          "ean": "7798306911986",
+          "producto": "Bolsa Luna 22x10x30 Estilo Barras",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/bolsa-rp-love-colours-22x10x24/",
+          "ean": "7798306914994",
+          "producto": "Bolsa Love Colors 22X10 Cm X1 Un Market Self",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-simball-sketch-microfibra-04mm-x-5/",
+          "ean": "7798314121377",
+          "producto": "Microfibra Simball Sketch 5 Colores",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/sobre-color-medoro-1001-rojo-x10/",
+          "ean": "7793876100129",
+          "eans_asociados": [
+            "7793876100129"
+          ],
+          "producto": "Sobres Retrato Nº1color Rojo-s/e",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793876100129": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-pizzini-mio-maximarcador-surtido-x-10/",
+          "ean": "7793198811024",
+          "eans_asociados": [
+            "7793198811024"
+          ],
+          "producto": "Maximarcadores Escolares 10 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793198811024": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/etiqueta-mooving-harry-potter-1301222-2/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-trabi-junior-x-20/",
+          "ean": "7790578051520",
+          "eans_asociados": [
+            "7790578051520"
+          ],
+          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790578051520": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/lapiz-color-filgo-pinto-x-12-largo-2-grafito/",
+          "ean": "7798100967868",
+          "eans_asociados": [
+            "7798100967868"
+          ],
+          "producto": "Lápices Colores De Resina Pinto Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100967868": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/block-exito-dibujo-blanco-10-60-100009/",
+          "ean": "7791762319426",
+          "eans_asociados": [
+            "7791762319426"
+          ],
+          "producto": "Block Blanco éxito Oficio 24 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762319426": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/repuesto-luma-canson-3-pastel-pq-x-25/",
+          "ean": "7796893102596",
+          "eans_asociados": [
+            "7796893102596"
+          ],
+          "producto": "Repuesto Para Dibujo Luma Color Pastel N3",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796893102596": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/vertice-super-colorea-mega-peppa-pig-6290/",
+          "ean": "9789877769364",
+          "eans_asociados": [
+            "9789877769364"
+          ],
+          "producto": "Libro Colección Hagalo Usted Misma - Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877769364": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/vertice-super-colorea-mega-paw-patrol-6291/",
+          "ean": "9789877769364",
+          "eans_asociados": [
+            "9789877769364"
+          ],
+          "producto": "Libro Colección Hagalo Usted Misma - Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877769364": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7792216857198",
+          "nombre": "h1.product_title",
+          "marca": ".woocommerce-product-attributes-item--attribute_pa_marca",
+          "precio": ".price .amount",
+          "cat1": ".posted_in a",
+          "cat2": ".posted_in a:nth-child(2)",
+          "imagen": ".wp-post-image"
+        },
+        "urls_categorias_muestra": [
+          "https://franpapel.com/categoria-producto/escolar/",
+          "https://franpapel.com/categoria-producto/comercial/",
+          "https://franpapel.com/categoria-producto/artistica/",
+          "https://franpapel.com/categoria-producto/tecnica/",
+          "https://franpapel.com/categoria-producto/agendas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "atencion24.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 15,
@@ -28277,249 +28622,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "franpapel.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 14,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://franpapel.com/producto/cuaderno-mis-apuntes-style-29-7-t-dura-150-hojas-rayadas/",
-          "ean": "7792216857198",
-          "producto": "Cuaderno Mis Apuntes Style Rayadas A4 Tapa Dura 150 Hojas Surtido",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/juego-de-mesa-jumanji/",
-          "ean": "7796785180022",
-          "producto": "Juego De Mesa Jumanji Popular",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/vertice-super-colorea-barbie-6053/",
-          "ean": "9786313032396",
-          "producto": "Libro Super Colorea Barbie Vertice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/plastilina-pelikan-barra-blanca/",
-          "ean": "7501015211144",
-          "producto": "Plastilina Blanco 180 Gr Pelikan",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/bolsa-rp-estilo-barras-22x10x30/",
-          "ean": "7798306911986",
-          "producto": "Bolsa Luna 22x10x30 Estilo Barras",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/bolsa-rp-love-colours-22x10x24/",
-          "ean": "7798306914994",
-          "producto": "Bolsa Love Colors 22X10 Cm X1 Un Market Self",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-simball-sketch-microfibra-04mm-x-5/",
-          "ean": "7798314121377",
-          "producto": "Microfibra Simball Sketch 5 Colores",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/sobre-color-medoro-1001-rojo-x10/",
-          "ean": "7793876100129",
-          "eans_asociados": [
-            "7793876100129"
-          ],
-          "producto": "Sobres Retrato Nº1color Rojo-s/e",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793876100129": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-pizzini-mio-maximarcador-surtido-x-10/",
-          "ean": "7793198811024",
-          "eans_asociados": [
-            "7793198811024"
-          ],
-          "producto": "Maximarcadores Escolares 10 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793198811024": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/etiqueta-mooving-harry-potter-1301222-2/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-trabi-junior-x-20/",
-          "ean": "7790578051520",
-          "eans_asociados": [
-            "7790578051520"
-          ],
-          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790578051520": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/lapiz-color-filgo-pinto-x-12-largo-2-grafito/",
-          "ean": "7798100967868",
-          "eans_asociados": [
-            "7798100967868"
-          ],
-          "producto": "Lápices Colores De Resina Pinto Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100967868": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/block-exito-dibujo-blanco-10-60-100009/",
-          "ean": "7791762319426",
-          "eans_asociados": [
-            "7791762319426"
-          ],
-          "producto": "Block Blanco éxito Oficio 24 Hojas",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762319426": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/repuesto-luma-canson-3-pastel-pq-x-25/",
-          "ean": "7796893102596",
-          "eans_asociados": [
-            "7796893102596"
-          ],
-          "producto": "Repuesto Para Dibujo Luma Color Pastel N3",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796893102596": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7792216857198",
-          "nombre": "h1.product_title",
-          "marca": ".woocommerce-product-attributes-item--attribute_pa_marca",
-          "precio": ".price .amount",
-          "cat1": ".posted_in a",
-          "cat2": ".posted_in a:nth-child(2)",
-          "imagen": ".wp-post-image"
-        },
-        "urls_categorias_muestra": [
-          "https://franpapel.com/categoria-producto/escolar/",
-          "https://franpapel.com/categoria-producto/comercial/",
-          "https://franpapel.com/categoria-producto/artistica/",
-          "https://franpapel.com/categoria-producto/tecnica/",
-          "https://franpapel.com/categoria-producto/agendas/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "caferlitoral.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 13,
@@ -29272,6 +29374,201 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "napoliweb.com.ar",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 13,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779081315013",
+          "ean": "7790813150131",
+          "producto": "Levadura Instantánea Mi Pan Seca 10g",
+          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-789100033727",
+          "ean": "7891000337271",
+          "producto": "Cereal 210 Grs Nesquik®",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779389025899",
+          "ean": "7793890258998",
+          "producto": "Pan de Hamburguesa Bimbo Artesano 4 Ud",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779806085300",
+          "ean": "7798060853003",
+          "producto": "Queso Untable Tonadita Clásico 180 G",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779806085299",
+          "ean": "7798060852990",
+          "producto": "Queso Untable Tonadita Jamón 180 G",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779154004573",
+          "ean": "7791540045738",
+          "producto": "Vino Blanco Alma Mora Blend 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779389025927",
+          "ean": "7793890259278",
+          "producto": "Pan Blanco Rodajas Finas Fargo X 550g",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779121812466",
+          "ean": "7791218124666",
+          "producto": "Empanada Oralí De Carne Ahumada Cortada A Cuch",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779097519859",
+          "ean": "7790975198590",
+          "producto": "Espumante Chandon rose 750 ml",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779245901710",
+          "ean": "7792459017106",
+          "producto": "Cabo Metálico Azul La Gauchita",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779058012967",
+          "ean": "7790580129675",
+          "producto": "Jugo en polvo Arcor naranja durazno 18 g",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-789100036055",
+          "ean": "7891000360552",
+          "producto": "Nesquik cereal 400 grs",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-850054943286",
+          "ean": "8500549432864",
+          "eans_asociados": [
+            "8500549432864"
+          ],
+          "producto": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8500549432864": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "null",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7790813150131",
+          "nombre": "null",
+          "marca": "null",
+          "precio": "null",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pedidomarcas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 12,
@@ -29589,178 +29886,6 @@
           "cat1": "Bebidas",
           "cat2": "Con Alcohol",
           "imagen": "https://www.mercadolaplata.com.ar/Articulo_Foto/foto1_605_0.jpeg"
-        },
-        "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "napoliweb.com.ar",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 12,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779081315013",
-          "ean": "7790813150131",
-          "producto": "Levadura Instantánea Mi Pan Seca 10g",
-          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-789100033727",
-          "ean": "7891000337271",
-          "producto": "Cereal 210 Grs Nesquik®",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779389025899",
-          "ean": "7793890258998",
-          "producto": "Pan de Hamburguesa Bimbo Artesano 4 Ud",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779806085300",
-          "ean": "7798060853003",
-          "producto": "Queso Untable Tonadita Clásico 180 G",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779806085299",
-          "ean": "7798060852990",
-          "producto": "Queso Untable Tonadita Jamón 180 G",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779154004573",
-          "ean": "7791540045738",
-          "producto": "Vino Blanco Alma Mora Blend 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779389025927",
-          "ean": "7793890259278",
-          "producto": "Pan Blanco Rodajas Finas Fargo X 550g",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779121812466",
-          "ean": "7791218124666",
-          "producto": "Empanada Oralí De Carne Ahumada Cortada A Cuch",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779097519859",
-          "ean": "7790975198590",
-          "producto": "Espumante Chandon rose 750 ml",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779245901710",
-          "ean": "7792459017106",
-          "producto": "Cabo Metálico Azul La Gauchita",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779058012967",
-          "ean": "7790580129675",
-          "producto": "Jugo en polvo Arcor naranja durazno 18 g",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-789100036055",
-          "ean": "7891000360552",
-          "producto": "Nesquik cereal 400 grs",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "null",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7790813150131",
-          "nombre": "null",
-          "marca": "null",
-          "precio": "null",
-          "cat1": "null",
-          "cat2": "null",
-          "imagen": "null"
         },
         "urls_categorias_muestra": []
       },
@@ -32648,6 +32773,146 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "tudrogueriavirtual.com",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 9,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.tudrogueriavirtual.com/shampoo-h-s-purificacion-capilar-frasco-x-375-ml-7500435138000/p",
+          "ean": "7500435138000",
+          "producto": "Shampoo Anti-Caspa Charcoal 375 Ml Head y Shoulders",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tudrogueriavirtual.com/desodorante-axe-aerosol-body-dark-temptation-frasco-x-96-gr-7791293025797/p",
+          "ean": "7791293025797",
+          "producto": "Desodorante Masculino Body Spray Axe Dark Temptation 150ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tudrogueriavirtual.com/cepillo-dental-colgate-kids-mayor-a-5-anos-x-2-und-7509546073453/p",
+          "ean": "7509546073453",
+          "producto": "Cepillo De Dientes Kids 2 Un Colgate",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tudrogueriavirtual.com/pro-tector-capilar-pantene-proteccion-molecular-multi-beneficios-10-en-1-spray-x-170-ml/p",
+          "ean": "7500435259101",
+          "producto": "Spray Molecular Pantene 170 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tudrogueriavirtual.com/esmalte-vogue-efecto-gel-vida-frasco-x-14-ml/p",
+          "ean": "7509552848205",
+          "producto": "Esmalte De Uñas Vogue Efecto Gel Vida 14 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tudrogueriavirtual.com/talco-j-j-baby-original-frasco-x-200-gr-7891010032241/p",
+          "ean": "7891010032241",
+          "producto": "Talco Para Bebé Johnson's Regular X 200 Gr",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tudrogueriavirtual.com/seda-dental-reach-cera-est-x-50-mt-7891010038892/p",
+          "ean": "7891010038892",
+          "producto": "Hilo dental Johnson & Johnson expansion plus 50 m",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tudrogueriavirtual.com/veet-pure-y-fresh-bandas-de-cera-depilatoria-piernas-y-cuerpo-x-12-und/p",
+          "ean": "7506460101279",
+          "producto": "Bandas Depilatorias Corporales para Piel Sensible x 12 Un Veet Banda Depilatoria Corporal Para Piel Sensible",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tudrogueriavirtual.com/crema-ponds--c-extracto-pepino-frasco-x-50-gr-7501056326265/p",
+          "ean": "7501056326265",
+          "eans_asociados": [
+            "7501056326265"
+          ],
+          "producto": "Crema De Día Ponds-pepino-pot",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501056326265": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_vtex",
+        "campos_detectados": {
+          "ean": "7500435138000",
+          "nombre": "Shampoo Head Y Shoulders Purificacion Capilar X 375 Ml",
+          "marca": "PROCTER",
+          "precio": "23600",
+          "cat1": "Cuidado Personal",
+          "cat2": "Cabello",
+          "imagen": "https://unidrogas.vtexassets.com/arquivos/ids/383461/7500435138000.jpg?v=638890745960900000"
+        },
+        "urls_categorias_muestra": [
+          "/Cuidado Personal/Cabello/Champú/",
+          "/Cuidado Personal/Cabello/",
+          "/Cuidado Personal/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "ddisrl.com.ar",
       "plataforma": "Next.js / React",
       "cantidad_urls_verificadas": 8,
@@ -33225,124 +33490,6 @@
         "urls_categorias_muestra": [
           "/collections/",
           "/servlet/BookstoreSearch"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "tudrogueriavirtual.com",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 8,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.tudrogueriavirtual.com/shampoo-h-s-purificacion-capilar-frasco-x-375-ml-7500435138000/p",
-          "ean": "7500435138000",
-          "producto": "Shampoo Anti-Caspa Charcoal 375 Ml Head y Shoulders",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tudrogueriavirtual.com/desodorante-axe-aerosol-body-dark-temptation-frasco-x-96-gr-7791293025797/p",
-          "ean": "7791293025797",
-          "producto": "Desodorante Masculino Body Spray Axe Dark Temptation 150ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tudrogueriavirtual.com/cepillo-dental-colgate-kids-mayor-a-5-anos-x-2-und-7509546073453/p",
-          "ean": "7509546073453",
-          "producto": "Cepillo De Dientes Kids 2 Un Colgate",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tudrogueriavirtual.com/pro-tector-capilar-pantene-proteccion-molecular-multi-beneficios-10-en-1-spray-x-170-ml/p",
-          "ean": "7500435259101",
-          "producto": "Spray Molecular Pantene 170 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tudrogueriavirtual.com/esmalte-vogue-efecto-gel-vida-frasco-x-14-ml/p",
-          "ean": "7509552848205",
-          "producto": "Esmalte De Uñas Vogue Efecto Gel Vida 14 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tudrogueriavirtual.com/talco-j-j-baby-original-frasco-x-200-gr-7891010032241/p",
-          "ean": "7891010032241",
-          "producto": "Talco Para Bebé Johnson's Regular X 200 Gr",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tudrogueriavirtual.com/seda-dental-reach-cera-est-x-50-mt-7891010038892/p",
-          "ean": "7891010038892",
-          "producto": "Hilo dental Johnson & Johnson expansion plus 50 m",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tudrogueriavirtual.com/veet-pure-y-fresh-bandas-de-cera-depilatoria-piernas-y-cuerpo-x-12-und/p",
-          "ean": "7506460101279",
-          "producto": "Bandas Depilatorias Corporales para Piel Sensible x 12 Un Veet Banda Depilatoria Corporal Para Piel Sensible",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_vtex",
-        "campos_detectados": {
-          "ean": "7500435138000",
-          "nombre": "Shampoo Head Y Shoulders Purificacion Capilar X 375 Ml",
-          "marca": "PROCTER",
-          "precio": "23600",
-          "cat1": "Cuidado Personal",
-          "cat2": "Cabello",
-          "imagen": "https://unidrogas.vtexassets.com/arquivos/ids/383461/7500435138000.jpg?v=638890745960900000"
-        },
-        "urls_categorias_muestra": [
-          "/Cuidado Personal/Cabello/Champú/",
-          "/Cuidado Personal/Cabello/",
-          "/Cuidado Personal/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -40356,6 +40503,187 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "cebra.com.ar",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Script / Variable JS"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cebra.com.ar/playdoh-set-de-masas-moldeables-de-comida-hasbro-cookie-5010996359476/p",
+          "ean": "5010996359476",
+          "producto": "Set De Masa Moldeable Playdoh Comida China",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/flotador-inflable-flamenco-para-pileta-circular-106-cm-rosa-6920388667432/p",
+          "ean": "6920388667432",
+          "producto": "Salvavidas redondo flamenco",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/juego_de_mesa_bucanero_7796785030334/p",
+          "ean": "7796785030334",
+          "producto": "Juego Toyco Bucanero Didáctico Infantil Bucanero",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/cocina_rondi_con_accesorios_7797161030832/p",
+          "ean": "7797161030832",
+          "producto": "Cocina Rondi Kitchen",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/capitan_america_peluche_50_cm_phi_phi_toys_7799035014030/p",
+          "ean": "7799035014030",
+          "eans_asociados": [
+            "7799035014030"
+          ],
+          "producto": "Peluche Marvel Capitan America 50cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799035014030": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_vtex",
+        "campos_detectados": {
+          "ean": "5010996359476",
+          "nombre": "Play-doh Set De Masas Moldeables Cookies",
+          "marca": "Hasbro",
+          "precio": "18490",
+          "cat1": "N/A",
+          "cat2": "N/A",
+          "imagen": "https://jugueteriacebraar.vtexassets.com/arquivos/ids/201268/644764-MLA112688340281_062026.jpg?v=639161746716630000"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmapalacio.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://farmapalacio.com/producto/toallas-nosotras-maternidad-tela-10-uds/",
+          "ean": "7702027042010",
+          "producto": "Toallas Nosotras de maternidad 10 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmapalacio.com/producto/seda-dental-jj-reach-hilo-c-cera-50-mts/",
+          "ean": "7891010038892",
+          "producto": "Hilo dental Johnson & Johnson expansion plus 50 m",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmapalacio.com/producto/veet-bandas-corporal-piel-sensible-12-uds/",
+          "ean": "7506460101279",
+          "producto": "Bandas Depilatorias Corporales para Piel Sensible x 12 Un Veet Banda Depilatoria Corporal Para Piel Sensible",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmapalacio.com/producto/toallas-huggies-humedas-limpieza-cotidiana-80-und/",
+          "ean": "7702425805187",
+          "producto": "Toallas Húmedas Huggies Limpieza X80",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmapalacio.com/producto/crema-ponds-c-extracto-de-pepino-50-gr/",
+          "ean": "7501056326265",
+          "eans_asociados": [
+            "7501056326265"
+          ],
+          "producto": "Crema De Día Ponds-pepino-pot",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501056326265": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7702027042010",
+          "nombre": "TOALLAS NOSOTRAS MATERNIDAD TELA 10 UDS",
+          "marca": "",
+          "precio": "16800",
+          "cat1": "Cuidado Intimo",
+          "cat2": "Toallas",
+          "imagen": "https://farmapalacio.com/wp-content/uploads/2026/09/TOALLAS-NOSOTRAS-MATERNIDAD-TELA-10-UDS-200038644-1.jpg"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "menorprecio.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -40804,73 +41132,6 @@
           "productos.php?categoria=chocolates-y-tabletas",
           "productos.php?categoria=chocolates-y-tabletas&subcategoria=chocolates-varios"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cebra.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Script / Variable JS"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.cebra.com.ar/playdoh-set-de-masas-moldeables-de-comida-hasbro-cookie-5010996359476/p",
-          "ean": "5010996359476",
-          "producto": "Set De Masa Moldeable Playdoh Comida China",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/flotador-inflable-flamenco-para-pileta-circular-106-cm-rosa-6920388667432/p",
-          "ean": "6920388667432",
-          "producto": "Salvavidas redondo flamenco",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/juego_de_mesa_bucanero_7796785030334/p",
-          "ean": "7796785030334",
-          "producto": "Juego Toyco Bucanero Didáctico Infantil Bucanero",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/cocina_rondi_con_accesorios_7797161030832/p",
-          "ean": "7797161030832",
-          "producto": "Cocina Rondi Kitchen",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_vtex",
-        "campos_detectados": {
-          "ean": "5010996359476",
-          "nombre": "Play-doh Set De Masas Moldeables Cookies",
-          "marca": "Hasbro",
-          "precio": "18490",
-          "cat1": "N/A",
-          "cat2": "N/A",
-          "imagen": "https://jugueteriacebraar.vtexassets.com/arquivos/ids/201268/644764-MLA112688340281_062026.jpg?v=639161746716630000"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -42078,77 +42339,6 @@
         "urls_categorias_muestra": [
           "/#cats"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmapalacio.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://farmapalacio.com/producto/toallas-nosotras-maternidad-tela-10-uds/",
-          "ean": "7702027042010",
-          "producto": "Toallas Nosotras de maternidad 10 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmapalacio.com/producto/seda-dental-jj-reach-hilo-c-cera-50-mts/",
-          "ean": "7891010038892",
-          "producto": "Hilo dental Johnson & Johnson expansion plus 50 m",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmapalacio.com/producto/veet-bandas-corporal-piel-sensible-12-uds/",
-          "ean": "7506460101279",
-          "producto": "Bandas Depilatorias Corporales para Piel Sensible x 12 Un Veet Banda Depilatoria Corporal Para Piel Sensible",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmapalacio.com/producto/toallas-huggies-humedas-limpieza-cotidiana-80-und/",
-          "ean": "7702425805187",
-          "producto": "Toallas Húmedas Huggies Limpieza X80",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7702027042010",
-          "nombre": "TOALLAS NOSOTRAS MATERNIDAD TELA 10 UDS",
-          "marca": "",
-          "precio": "16800",
-          "cat1": "Cuidado Intimo",
-          "cat2": "Toallas",
-          "imagen": "https://farmapalacio.com/wp-content/uploads/2026/09/TOALLAS-NOSOTRAS-MATERNIDAD-TELA-10-UDS-200038644-1.jpg"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -43531,6 +43721,96 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "alkosto.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.alkosto.com/camara-seguridad-interior-ezviz-h1c-fhd-wifi-vision-dia/p/6941545616438",
+          "ean": "6941545616438",
+          "producto": "Cámara Ezviz Ip H1c Wifi 1080p Interior Cs-h1c",
+          "rubro": "Electro y Tecnología > Smart Home y Seguridad",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.alkosto.com/kit-filtros-2-und-hepa-aspiradora-electrolux-erg21-erg23/p/7896347161053",
+          "ean": "7896347161053",
+          "producto": "Kit de Filtros para Aspiradoras Ergorápido ERG10 al ERG25 (FEE10)",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.alkosto.com/cuchilla-afeitadora-philips-oneblade-x1-cuchilla-repuesto/p/8720689042628",
+          "ean": "8720689042628",
+          "producto": "Repuesto Máquina Afeitar Philips Oneblade Qp610",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.alkosto.com/juguete-parqueadero-garaje-con-4-carros-city-depto-happy/p/6921700260805",
+          "ean": "6921700260805",
+          "eans_asociados": [
+            "6921700260805"
+          ],
+          "producto": "Estacionamiento Incluye 4 Autitos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6921700260805": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6941545616438",
+          "nombre": "Cámara de Seguridad Interior EZVIZ H1C FHD WIFI Visión Dia|Noche",
+          "marca": "EZVIZ",
+          "precio": "113900.0",
+          "cat1": "Casa Inteligente - Domótica",
+          "cat2": "Cámaras Seguridad",
+          "imagen": "https://cdn.dam.alkosto.com/products/6941545616438/6941545616438-001.webp/camara-seguridad-interior-ezviz-h1c-fhd-wifi-vision-dia-noche?w=820"
+        },
+        "urls_categorias_muestra": [
+          "https://www.alkosto.com/casa-inteligente-domotica/c/BI_CAIN_ALKOS",
+          "https://www.alkosto.com/casa-inteligente-domotica/camaras-seguridad/c/BI_136_ALKOS"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "mercadodelago.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 3,
@@ -43879,73 +44159,6 @@
           "https://ferromundo.com.ar/product-category/electricidad/",
           "https://ferromundo.com.ar/product-category/electricidad/elementos-de-proteccion/",
           "https://ferromundo.com.ar/product-category/electricidad/elementos-de-proteccion/protectores-de-tension/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "alkosto.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.alkosto.com/camara-seguridad-interior-ezviz-h1c-fhd-wifi-vision-dia/p/6941545616438",
-          "ean": "6941545616438",
-          "producto": "Cámara Ezviz Ip H1c Wifi 1080p Interior Cs-h1c",
-          "rubro": "Electro y Tecnología > Smart Home y Seguridad",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.alkosto.com/kit-filtros-2-und-hepa-aspiradora-electrolux-erg21-erg23/p/7896347161053",
-          "ean": "7896347161053",
-          "producto": "Kit de Filtros para Aspiradoras Ergorápido ERG10 al ERG25 (FEE10)",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.alkosto.com/cuchilla-afeitadora-philips-oneblade-x1-cuchilla-repuesto/p/8720689042628",
-          "ean": "8720689042628",
-          "producto": "Repuesto Máquina Afeitar Philips Oneblade Qp610",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6941545616438",
-          "nombre": "Cámara de Seguridad Interior EZVIZ H1C FHD WIFI Visión Dia|Noche",
-          "marca": "EZVIZ",
-          "precio": "113900.0",
-          "cat1": "Casa Inteligente - Domótica",
-          "cat2": "Cámaras Seguridad",
-          "imagen": "https://cdn.dam.alkosto.com/products/6941545616438/6941545616438-001.webp/camara-seguridad-interior-ezviz-h1c-fhd-wifi-vision-dia-noche?w=820"
-        },
-        "urls_categorias_muestra": [
-          "https://www.alkosto.com/casa-inteligente-domotica/c/BI_CAIN_ALKOS",
-          "https://www.alkosto.com/casa-inteligente-domotica/camaras-seguridad/c/BI_136_ALKOS"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -47403,6 +47616,261 @@
         },
         "urls_categorias_muestra": [
           "https://rayueladistribuidor.com.ar/categoria-producto/infantil/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "mayoristas.com",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mayoristas.com/p/shampoo-hs-3en1-700ml",
+          "ean": "7500435107983",
+          "producto": "Shampoo Head & Shoulders 3en1 700 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mayoristas.com/p/desengrasante-mr-musc-ant-reg-rto500ml",
+          "ean": "7790520155245",
+          "producto": "Limpiador Mr Musculo Repuesto X 500 Ml Limpiador Desengrasante Mr Músculo Repuesto 500 Ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mayoristas.com/p/crema-ponds-ext-pepino-50-gr",
+          "ean": "7501056326265",
+          "eans_asociados": [
+            "7501056326265"
+          ],
+          "producto": "Crema De Día Ponds-pepino-pot",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501056326265": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7500435107983",
+          "nombre": "SHAMPOO H&S 3EN1 x 700ML",
+          "marca": "H&S",
+          "precio": "31071.00",
+          "cat1": "Aseo personal",
+          "cat2": "",
+          "imagen": "https://mayoristas.com/wp-content/uploads/2021/11/7500435107983-4.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://mayoristas.com/c/aseo-personal"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "organicspab2b.com.ar",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://organicspab2b.com.ar/products/corazones-aromaticos-gardenia",
+          "ean": "7798112162763",
+          "producto": "Aromatizador Corazones Blanco Gardenia Sd",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://organicspab2b.com.ar/products/vela-6-x-6-verbena-fresias",
+          "ean": "7798239339000",
+          "producto": "Vela Organic Spa Verbena & Fresias 6 Cm X 6 Cm 1 U",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://organicspab2b.com.ar/products/vela-6-x-6-gardenia",
+          "ean": "7798112168956",
+          "eans_asociados": [
+            "7798112168956"
+          ],
+          "producto": "Velón Gardenia Organic Spa 6 X 6 Cm",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798112168956": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7798112162763",
+          "nombre": "CORAZONES AROMÁTICOS GARDENIA",
+          "marca": "organic-b2b",
+          "precio": "2182.00",
+          "cat1": "CORAZONES",
+          "cat2": "GARDENIA",
+          "imagen": "https://organicspab2b.com.ar/cdn/shop/files/W35G_PACKDECORAZONESGARDENIA_a.jpg?v=1729881752"
+        },
+        "urls_categorias_muestra": [
+          "/collections/navidad-1",
+          "/collections/sale-organic-spa",
+          "/collections/coleccion-iconicos",
+          "/collections/exhibidores",
+          "/collections/difusor-spa"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cosmetics-beautyshop.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531528997",
+          "ean": "3600531528997",
+          "eans_asociados": [
+            "3600531528997"
+          ],
+          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3600531528997": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607345379067",
+          "ean": "3607345379067",
+          "eans_asociados": [
+            "3607345379067"
+          ],
+          "producto": "Base Fluida Rimmel Lasting Finish Found Classic Beige-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607345379067": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607342360075",
+          "ean": "3607342360075",
+          "eans_asociados": [
+            "3607342360075"
+          ],
+          "producto": "Base Fluida Rimmel Ivory 100-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607342360075": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "3600531528997",
+          "nombre": "City Bronzer Bronzing Face Powder 200 Medium Cool 8g",
+          "marca": "Maybelline",
+          "precio": "10.57",
+          "cat1": "Make Up",
+          "cat2": "Bronzers",
+          "imagen": "https://www.cosmetics-beautyshop.com/cdn/shop/products/4019721652931864_grande.jpg?v=1666314222"
+        },
+        "urls_categorias_muestra": [
+          "https://www.cosmetics-beautyshop.com/en-us/collections/perfumes",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/make-up",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/body-care",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/eco-bio",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/dermocosmetics"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -51779,60 +52247,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "mayoristas.com",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://mayoristas.com/p/shampoo-hs-3en1-700ml",
-          "ean": "7500435107983",
-          "producto": "Shampoo Head & Shoulders 3en1 700 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mayoristas.com/p/desengrasante-mr-musc-ant-reg-rto500ml",
-          "ean": "7790520155245",
-          "producto": "Limpiador Mr Musculo Repuesto X 500 Ml Limpiador Desengrasante Mr Músculo Repuesto 500 Ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7500435107983",
-          "nombre": "SHAMPOO H&S 3EN1 x 700ML",
-          "marca": "H&S",
-          "precio": "31071.00",
-          "cat1": "Aseo personal",
-          "cat2": "",
-          "imagen": "https://mayoristas.com/wp-content/uploads/2021/11/7500435107983-4.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://mayoristas.com/c/aseo-personal"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "cosasdepapeleria.com",
       "plataforma": "PrestaShop",
       "cantidad_urls_verificadas": 2,
@@ -51931,61 +52345,6 @@
         "urls_categorias_muestra": [
           "https://www.cotillonladocta.com.ar/golosinas/alfajores/fantoche-origen-del-alfajor-x-6-unid.html",
           "https://www.cotillonladocta.com.ar/listado-productos.htm"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "organicspab2b.com.ar",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://organicspab2b.com.ar/products/corazones-aromaticos-gardenia",
-          "ean": "7798112162763",
-          "producto": "Aromatizador Corazones Blanco Gardenia Sd",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://organicspab2b.com.ar/products/vela-6-x-6-verbena-fresias",
-          "ean": "7798239339000",
-          "producto": "Vela Organic Spa Verbena & Fresias 6 Cm X 6 Cm 1 U",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7798112162763",
-          "nombre": "CORAZONES AROMÁTICOS GARDENIA",
-          "marca": "organic-b2b",
-          "precio": "2182.00",
-          "cat1": "CORAZONES",
-          "cat2": "GARDENIA",
-          "imagen": "https://organicspab2b.com.ar/cdn/shop/files/W35G_PACKDECORAZONESGARDENIA_a.jpg?v=1729881752"
-        },
-        "urls_categorias_muestra": [
-          "/collections/navidad-1",
-          "/collections/sale-organic-spa",
-          "/collections/coleccion-iconicos",
-          "/collections/exhibidores",
-          "/collections/difusor-spa"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -54904,85 +55263,6 @@
           "https://www.newcasmont.com/296-productos-de-bebes",
           "https://www.newcasmont.com/370-productos-de-adolescentes",
           "https://www.newcasmont.com/productos-rebajados"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cosmetics-beautyshop.com",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531528997",
-          "ean": "3600531528997",
-          "eans_asociados": [
-            "3600531528997"
-          ],
-          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3600531528997": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607345379067",
-          "ean": "3607345379067",
-          "eans_asociados": [
-            "3607345379067"
-          ],
-          "producto": "Base Fluida Rimmel Lasting Finish Found Classic Beige-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607345379067": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "api_shopify",
-        "campos_detectados": {
-          "ean": "3600531528997",
-          "nombre": "City Bronzer Bronzing Face Powder 200 Medium Cool 8g",
-          "marca": "Maybelline",
-          "precio": "10.57",
-          "cat1": "Make Up",
-          "cat2": "Bronzers",
-          "imagen": "https://www.cosmetics-beautyshop.com/cdn/shop/products/4019721652931864_grande.jpg?v=1666314222"
-        },
-        "urls_categorias_muestra": [
-          "https://www.cosmetics-beautyshop.com/en-us/collections/perfumes",
-          "https://www.cosmetics-beautyshop.com/en-us/collections/make-up",
-          "https://www.cosmetics-beautyshop.com/en-us/collections/body-care",
-          "https://www.cosmetics-beautyshop.com/en-us/collections/eco-bio",
-          "https://www.cosmetics-beautyshop.com/en-us/collections/dermocosmetics"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -74236,6 +74516,117 @@
           "https://bcllibros.com.ar/categoria-producto/juvenil/",
           "https://bcllibros.com.ar/categoria-producto/ensayos-2/",
           "https://bcllibros.com.ar/categoria-producto/desarrollo-personal/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cherrycosmetics.co.uk",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cherrycosmetics.co.uk/product/rimmel-wake-me-up-foundation-100-ivory/",
+          "ean": "3607342360075",
+          "eans_asociados": [
+            "3607342360075"
+          ],
+          "producto": "Base Fluida Rimmel Ivory 100-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607342360075": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "3607342360075",
+          "nombre": "Rimmel Wake Me Up Foundation 100 Ivory",
+          "marca": "Rimmel",
+          "precio": "2.90",
+          "cat1": "Face make up",
+          "cat2": "Foundation",
+          "imagen": "https://www.cherrycosmetics.co.uk/wp-content/uploads/2020/10/Rimmel20Wake20Me20Up20Foundation2010020Ivory.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.cherrycosmetics.co.uk/product-category/eye-make-up/",
+          "https://www.cherrycosmetics.co.uk/product-category/face-make-up/",
+          "https://www.cherrycosmetics.co.uk/product-category/lip-make-up/",
+          "https://www.cherrycosmetics.co.uk/product-category/nail-products/",
+          "https://www.cherrycosmetics.co.uk/product-category/skin-care/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "mengotticouture.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mengotticouture.com/product/rimmel-wake-me-up-foundation/",
+          "ean": "3607342360075",
+          "eans_asociados": [
+            "3607342360075"
+          ],
+          "producto": "Base Fluida Rimmel Ivory 100-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607342360075": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "3607342360075",
+          "nombre": "Buy Rimmel London Rimmel, Wake Me Up Foundation | Best Price",
+          "marca": "Rimmel London",
+          "precio": "15.00",
+          "cat1": "Makeup",
+          "cat2": "Face",
+          "imagen": "https://mengotticouture.com/wp-content/uploads/2022/05/10892648-5384617298619310.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://mengotticouture.com/makeup/makeup-brushes-accessories/sponges-applicators/",
+          "https://mengotticouture.com/eyewear/sunglasses/shape/cat-eye/women/",
+          "https://mengotticouture.com/home-garden/electronics/mobile-telecommunications/",
+          "https://mengotticouture.com/kids-shopping/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -148698,6 +149089,622 @@
         "8435415105293": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.masivos.com/producto/citric-jugos-liquidos-kids-manzana-200c-26287",
+      "dominio": "www.masivos.com",
+      "dominio_raiz": "masivos.com",
+      "ean_buscado": "7798085682121",
+      "producto_referencia": "Jugo natural de manzana Citric Kids tetra 200 ml",
+      "rubro": "Bebidas > Jugos y Saborizadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798085682121"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798085682121",
+          "producto": "Jugo natural de manzana Citric Kids tetra 200 ml",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798085682121": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.tudrogueriavirtual.com/crema-ponds--c-extracto-pepino-frasco-x-50-gr-7501056326265/p",
+      "dominio": "www.tudrogueriavirtual.com",
+      "dominio_raiz": "tudrogueriavirtual.com",
+      "ean_buscado": "7501056326265",
+      "producto_referencia": "Crema De Día Ponds-pepino-pot",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7501056326265"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7501056326265",
+          "producto": "Crema De Día Ponds-pepino-pot",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7501056326265": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://mayoristas.com/p/crema-ponds-ext-pepino-50-gr",
+      "dominio": "mayoristas.com",
+      "dominio_raiz": "mayoristas.com",
+      "ean_buscado": "7501056326265",
+      "producto_referencia": "Crema De Día Ponds-pepino-pot",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7501056326265"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7501056326265",
+          "producto": "Crema De Día Ponds-pepino-pot",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7501056326265": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://farmapalacio.com/producto/crema-ponds-c-extracto-de-pepino-50-gr/",
+      "dominio": "farmapalacio.com",
+      "dominio_raiz": "farmapalacio.com",
+      "ean_buscado": "7501056326265",
+      "producto_referencia": "Crema De Día Ponds-pepino-pot",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7501056326265"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7501056326265",
+          "producto": "Crema De Día Ponds-pepino-pot",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7501056326265": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.masivos.com/producto/pasta-veloce-sopa-carne-85g-4328",
+      "dominio": "www.masivos.com",
+      "dominio_raiz": "masivos.com",
+      "ean_buscado": "8500549432864",
+      "producto_referencia": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
+      "rubro": "Almacén > Purés y Sopas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8500549432864"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8500549432864",
+          "producto": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
+          "rubro": "Almacén > Purés y Sopas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8500549432864": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://napoliweb.com.ar/producto/p-850054943286",
+      "dominio": "napoliweb.com.ar",
+      "dominio_raiz": "napoliweb.com.ar",
+      "ean_buscado": "8500549432864",
+      "producto_referencia": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
+      "rubro": "Almacén > Purés y Sopas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8500549432864"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8500549432864",
+          "producto": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
+          "rubro": "Almacén > Purés y Sopas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8500549432864": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://franpapel.com/producto/vertice-super-colorea-mega-peppa-pig-6290/",
+      "dominio": "franpapel.com",
+      "dominio_raiz": "franpapel.com",
+      "ean_buscado": "9789877769364",
+      "producto_referencia": "Libro Colección Hagalo Usted Misma - Vertice",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789877769364"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789877769364",
+          "producto": "Libro Colección Hagalo Usted Misma - Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789877769364": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://franpapel.com/producto/vertice-super-colorea-mega-paw-patrol-6291/",
+      "dominio": "franpapel.com",
+      "dominio_raiz": "franpapel.com",
+      "ean_buscado": "9789877769364",
+      "producto_referencia": "Libro Colección Hagalo Usted Misma - Vertice",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789877769364"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789877769364",
+          "producto": "Libro Colección Hagalo Usted Misma - Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789877769364": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.alkosto.com/juguete-parqueadero-garaje-con-4-carros-city-depto-happy/p/6921700260805",
+      "dominio": "www.alkosto.com",
+      "dominio_raiz": "alkosto.com",
+      "ean_buscado": "6921700260805",
+      "producto_referencia": "Estacionamiento Incluye 4 Autitos",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6921700260805"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6921700260805",
+          "producto": "Estacionamiento Incluye 4 Autitos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6921700260805": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/set-de-juego-garaje-city-depot-41-piezas-1443100",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "6921700260805",
+      "producto_referencia": "Estacionamiento Incluye 4 Autitos",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6921700260805"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6921700260805",
+          "producto": "Estacionamiento Incluye 4 Autitos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6921700260805": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607342360075",
+      "dominio": "www.cosmetics-beautyshop.com",
+      "dominio_raiz": "cosmetics-beautyshop.com",
+      "ean_buscado": "3607342360075",
+      "producto_referencia": "Base Fluida Rimmel Ivory 100-s/e",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3607342360075"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3607342360075",
+          "producto": "Base Fluida Rimmel Ivory 100-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3607342360075": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.cherrycosmetics.co.uk/product/rimmel-wake-me-up-foundation-100-ivory/",
+      "dominio": "www.cherrycosmetics.co.uk",
+      "dominio_raiz": "cherrycosmetics.co.uk",
+      "ean_buscado": "3607342360075",
+      "producto_referencia": "Base Fluida Rimmel Ivory 100-s/e",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3607342360075"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3607342360075",
+          "producto": "Base Fluida Rimmel Ivory 100-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3607342360075": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://mengotticouture.com/product/rimmel-wake-me-up-foundation/",
+      "dominio": "mengotticouture.com",
+      "dominio_raiz": "mengotticouture.com",
+      "ean_buscado": "3607342360075",
+      "producto_referencia": "Base Fluida Rimmel Ivory 100-s/e",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3607342360075"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3607342360075",
+          "producto": "Base Fluida Rimmel Ivory 100-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3607342360075": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://organicspab2b.com.ar/products/vela-6-x-6-gardenia",
+      "dominio": "organicspab2b.com.ar",
+      "dominio_raiz": "organicspab2b.com.ar",
+      "ean_buscado": "7798112168956",
+      "producto_referencia": "Velón Gardenia Organic Spa 6 X 6 Cm",
+      "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798112168956"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798112168956",
+          "producto": "Velón Gardenia Organic Spa 6 X 6 Cm",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798112168956": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.cebra.com.ar/capitan_america_peluche_50_cm_phi_phi_toys_7799035014030/p",
+      "dominio": "www.cebra.com.ar",
+      "dominio_raiz": "cebra.com.ar",
+      "ean_buscado": "7799035014030",
+      "producto_referencia": "Peluche Marvel Capitan America 50cm",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799035014030"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799035014030",
+          "producto": "Peluche Marvel Capitan America 50cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799035014030": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
