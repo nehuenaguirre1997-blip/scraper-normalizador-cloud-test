@@ -23,6 +23,9 @@ const MAX_RUNNING_MINUTES = 25;
 const MAX_WAITING_ALERT_MINUTES = 90;
 const RECOVERY_WINDOW_HOURS = 6;
 const MAX_AUTO_RECOVERIES_PER_WINDOW = 2;
+// Evita repetir ejecuciones verdes engañosas o ciclos de errores externos.
+// Las cancelaciones hechas por el propio watchdog no activan esta pausa.
+const PAUSE_AFTER_FAILED_RUN_MINUTES = 360;
 const ACTIVE_STATUSES = ["queued", "requested", "pending", "waiting", "in_progress"];
 
 function mantenerPipelineCloudActivo() {
@@ -175,7 +178,31 @@ function mantenerPipelineCloudActivo() {
       return;
     }
 
-    // 4) Disyuntor: tres fallos consecutivos rápidos. Corrige el umbral a 120 segundos.
+    // 4) Enfriamiento después de un pipeline realmente fallido.
+    // El supervisor convierte errores de integración en exit code != 0; así el watchdog
+    // ya puede distinguir un cierre degradado de un cierre saludable.
+    const ultimaTerminada = runs.find(function(r) {
+      return r.status === "completed" &&
+        (r.conclusion === "failure" || r.conclusion === "timed_out");
+    });
+    if (ultimaTerminada) {
+      const edadFallo = minutosDesde_(ultimaTerminada.updated_at || ultimaTerminada.created_at, Date.now());
+      if (edadFallo < PAUSE_AFTER_FAILED_RUN_MINUTES) {
+        const restante = PAUSE_AFTER_FAILED_RUN_MINUTES - edadFallo;
+        const aviso = "AUTO-DISPARO EN PAUSA: la última corrida #" +
+          ultimaTerminada.run_number + " terminó con " + ultimaTerminada.conclusion +
+          " hace " + edadFallo + " min. No se iniciará otra ventana durante " +
+          restante + " min. Corregir la causa y lanzar manualmente una corrida de verificación.\n" +
+          ultimaTerminada.html_url;
+        Logger.log(aviso);
+        if (debeNotificarRun_(props, ultimaTerminada.id, PAUSE_AFTER_FAILED_RUN_MINUTES)) {
+          notificarTelegram_(props, aviso);
+        }
+        return;
+      }
+    }
+
+    // 5) Disyuntor: tres fallos consecutivos rápidos. Corrige el umbral a 120 segundos.
     const ultimas3 = runs.slice(0, 3);
     if (ultimas3.length === 3 && ultimas3.every(function(r) {
       return r.conclusion === "failure" && duracionRunSegundos_(r) < 120;
@@ -187,7 +214,7 @@ function mantenerPipelineCloudActivo() {
       return;
     }
 
-    // 5) No hay runs activos: iniciar exactamente una nueva ventana.
+    // 6) No hay runs activos ni fallos recientes: iniciar exactamente una nueva ventana.
     const dispatchUrl = "https://api.github.com/repos/" + GITHUB_OWNER + "/" +
       GITHUB_REPO + "/actions/workflows/" + WORKFLOW_FILE + "/dispatches";
     const dispatchResp = UrlFetchApp.fetch(dispatchUrl, {
