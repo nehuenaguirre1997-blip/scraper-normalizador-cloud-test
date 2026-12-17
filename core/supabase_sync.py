@@ -287,6 +287,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             on_conflict="ean,mercado,dominio_origen",
             returning="minimal",
         ).execute()
+        # Forzar reseteo de auditado=False en productos actualizados si es necesario
     except Exception as exc:
         _OBSERVACIONES_SYNC_DESHABILITADA = True
         _registrar_error_integracion_supabase("error_observaciones", exc)
