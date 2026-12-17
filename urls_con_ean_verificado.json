@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T01:20:43.063689+00:00",
-  "total_eans_buscados": 2479,
-  "total_urls_candidatas_visitadas": 30813,
-  "total_urls_con_ean_verificado": 4261,
+  "updated_at": "2026-12-17T01:36:11.666889+00:00",
+  "total_eans_buscados": 2519,
+  "total_urls_candidatas_visitadas": 30894,
+  "total_urls_con_ean_verificado": 4265,
   "total_tiendas_distintas": 865,
   "total_urls_en_revision": 189,
   "total_urls_descartadas": 1710,
@@ -7490,7 +7490,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 124,
+      "cantidad_urls_verificadas": 125,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -9140,6 +9140,28 @@
           ],
           "evidencia_ean": {
             "7793253005818": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/doritos-extra-flaming-hot-45g",
+          "ean": "7790310987933",
+          "eans_asociados": [
+            "7790310987933"
+          ],
+          "producto": "Snacks Doritos Dinamita extra Flamin Hot 45 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790310987933": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -19009,7 +19031,7 @@
     {
       "dominio": "acsipos.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 34,
+      "cantidad_urls_verificadas": 35,
       "ubicaciones_ean_detectadas": [
         "Meta tag",
         "Script / Variable JS",
@@ -19428,6 +19450,28 @@
           ],
           "evidencia_ean": {
             "7790580131791": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://luna.acsipos.com.ar/product/doritos-dinamita-flamin-hot-extra-45",
+          "ean": "7790310987933",
+          "eans_asociados": [
+            "7790310987933"
+          ],
+          "producto": "Snacks Doritos Dinamita extra Flamin Hot 45 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790310987933": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -54247,6 +54291,161 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "tiendatodomovil.com",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.tiendatodomovil.com/productos/red-bull-rb-hp110-auriculares-vincha-premium-inalambricos-oracle-red-bull-racing/",
+          "ean": "7798317569565",
+          "producto": "Auriculares Vincha Bluetooth RB-HP110 Red Bull",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tiendatodomovil.com/productos/goodyear-gy200-16-escobilla-goodyear-trasera-con-adaptadores-16/",
+          "ean": "6924748628231",
+          "producto": "Escobilla Trasera Goodyear Con Adaptadores 16\"",
+          "rubro": "Automotor > Accesorios Automotor",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tiendatodomovil.com/productos/goodyear-gy-lh7rbl-lampara-goodyear-h7-12v-55w-en-blister/",
+          "ean": "6924748669197",
+          "eans_asociados": [
+            "6924748669197"
+          ],
+          "producto": "Lámpara Halógena Goodyear H7 12v 55w Clásica",
+          "rubro": "Automotor > Baterías e Iluminación",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6924748669197": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798317569565",
+          "nombre": "AURICULARES VINCHA PREMIUM INALAMBRICOS - ORACLE RED BULL RACING",
+          "marca": "Red Bull",
+          "precio": "null",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "https://www.tiendatodomovil.com/todo-para-tu-taller/herramientas-de-mano/pinzas-y-alicates/",
+          "https://www.tiendatodomovil.com/todo-para-tu-aventura/off-road-y-rescate/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "lcjjugueteria.com",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://lcjjugueteria.com/productos/160-mi-bebe-chico-banando-en-caja-7793602001607/",
+          "ean": "7793602001607",
+          "eans_asociados": [
+            "7793602001607"
+          ],
+          "producto": "Mi Bebe Chico",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lcjjugueteria.com/productos/3029-maquillaje-en-caja-de-tacon-alto-tiny-7450077076355/",
+          "ean": "7450077076355",
+          "eans_asociados": [
+            "7450077076355"
+          ],
+          "producto": "Set de maquillaje zapato",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lcjjugueteria.com/productos/617-hot-wheels-taller-road-c-3-chikimasas-7795208006178/",
+          "ean": "7795208006178",
+          "eans_asociados": [
+            "7795208006178"
+          ],
+          "producto": "Masa Juego De 3 Hotwheels Off Road Chikimasa",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795208006178": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7793602001607",
+          "nombre": "160 MI BEBE CHICO BAÑANDO EN CAJA (7793602001607)",
+          "marca": "",
+          "precio": "82800.00",
+          "cat1": "JUGUETERIA",
+          "cat2": "NENA",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/001/741/351/products/25818c90-abe5-4203-91f9-f54c4c1f8ead-2249a40941c34a09e417609870464892-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://lcjjugueteria.com/jugueteria/",
+          "https://lcjjugueteria.com/jugueteria/nena/",
+          "https://lcjjugueteria.com/jugueteria/manualidades-y-educativos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -58655,55 +58854,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "tiendatodomovil.com",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.tiendatodomovil.com/productos/red-bull-rb-hp110-auriculares-vincha-premium-inalambricos-oracle-red-bull-racing/",
-          "ean": "7798317569565",
-          "producto": "Auriculares Vincha Bluetooth RB-HP110 Red Bull",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tiendatodomovil.com/productos/goodyear-gy200-16-escobilla-goodyear-trasera-con-adaptadores-16/",
-          "ean": "6924748628231",
-          "producto": "Escobilla Trasera Goodyear Con Adaptadores 16\"",
-          "rubro": "Automotor > Accesorios Automotor",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798317569565",
-          "nombre": "AURICULARES VINCHA PREMIUM INALAMBRICOS - ORACLE RED BULL RACING",
-          "marca": "Red Bull",
-          "precio": "null",
-          "cat1": "null",
-          "cat2": "null",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "https://www.tiendatodomovil.com/todo-para-tu-taller/herramientas-de-mano/pinzas-y-alicates/",
-          "https://www.tiendatodomovil.com/todo-para-tu-aventura/off-road-y-rescate/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "farmaciazordan.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 2,
@@ -61050,68 +61200,6 @@
           "/shop/cuidado-personal-PC56354",
           "/shop/proteccion-femenina-PC56383",
           "/shop/protectores-diarios-PC56427"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "lcjjugueteria.com",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://lcjjugueteria.com/productos/160-mi-bebe-chico-banando-en-caja-7793602001607/",
-          "ean": "7793602001607",
-          "eans_asociados": [
-            "7793602001607"
-          ],
-          "producto": "Mi Bebe Chico",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lcjjugueteria.com/productos/3029-maquillaje-en-caja-de-tacon-alto-tiny-7450077076355/",
-          "ean": "7450077076355",
-          "eans_asociados": [
-            "7450077076355"
-          ],
-          "producto": "Set de maquillaje zapato",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7793602001607",
-          "nombre": "160 MI BEBE CHICO BAÑANDO EN CAJA (7793602001607)",
-          "marca": "",
-          "precio": "82800.00",
-          "cat1": "JUGUETERIA",
-          "cat2": "NENA",
-          "imagen": "https://dcdn-us.mitiendanube.com/stores/001/741/351/products/25818c90-abe5-4203-91f9-f54c4c1f8ead-2249a40941c34a09e417609870464892-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://lcjjugueteria.com/jugueteria/",
-          "https://lcjjugueteria.com/jugueteria/nena/",
-          "https://lcjjugueteria.com/jugueteria/manualidades-y-educativos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -171490,6 +171578,172 @@
         "9786313037421": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://luna.acsipos.com.ar/product/doritos-dinamita-flamin-hot-extra-45",
+      "dominio": "luna.acsipos.com.ar",
+      "dominio_raiz": "acsipos.com.ar",
+      "ean_buscado": "7790310987933",
+      "producto_referencia": "Snacks Doritos Dinamita extra Flamin Hot 45 grs",
+      "rubro": "Almacén > Snacks y Picadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790310987933"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790310987933",
+          "producto": "Snacks Doritos Dinamita extra Flamin Hot 45 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790310987933": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://lcjjugueteria.com/productos/617-hot-wheels-taller-road-c-3-chikimasas-7795208006178/",
+      "dominio": "lcjjugueteria.com",
+      "dominio_raiz": "lcjjugueteria.com",
+      "ean_buscado": "7795208006178",
+      "producto_referencia": "Masa Juego De 3 Hotwheels Off Road Chikimasa",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7795208006178"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7795208006178",
+          "producto": "Masa Juego De 3 Hotwheels Off Road Chikimasa",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7795208006178": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/doritos-extra-flaming-hot-45g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7790310987933",
+      "producto_referencia": "Snacks Doritos Dinamita extra Flamin Hot 45 grs",
+      "rubro": "Almacén > Snacks y Picadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790310987933"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790310987933",
+          "producto": "Snacks Doritos Dinamita extra Flamin Hot 45 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790310987933": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.tiendatodomovil.com/productos/goodyear-gy-lh7rbl-lampara-goodyear-h7-12v-55w-en-blister/",
+      "dominio": "www.tiendatodomovil.com",
+      "dominio_raiz": "tiendatodomovil.com",
+      "ean_buscado": "6924748669197",
+      "producto_referencia": "Lámpara Halógena Goodyear H7 12v 55w Clásica",
+      "rubro": "Automotor > Baterías e Iluminación",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6924748669197"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6924748669197",
+          "producto": "Lámpara Halógena Goodyear H7 12v 55w Clásica",
+          "rubro": "Automotor > Baterías e Iluminación",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6924748669197": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
