@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T20:20:56.241785+00:00",
-  "total_eans_buscados": 5075,
-  "total_urls_candidatas_visitadas": 39911,
-  "total_urls_con_ean_verificado": 5092,
-  "total_tiendas_distintas": 955,
+  "updated_at": "2026-12-17T20:36:26.860830+00:00",
+  "total_eans_buscados": 5115,
+  "total_urls_candidatas_visitadas": 40082,
+  "total_urls_con_ean_verificado": 5106,
+  "total_tiendas_distintas": 957,
   "total_urls_en_revision": 164,
   "total_urls_descartadas": 1713,
   "tiendas_agrupadas": [
@@ -18080,7 +18080,7 @@
     {
       "dominio": "nadirlibros.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 57,
+      "cantidad_urls_verificadas": 58,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -19116,6 +19116,28 @@
           ],
           "evidencia_ean": {
             "9789500759458": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/las-ratitas-1-tres-dos-uno-superpoderes/",
+          "ean": "9789507324932",
+          "eans_asociados": [
+            "9789507324932"
+          ],
+          "producto": "Las Ratitas-super Poderes - Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789507324932": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -22692,6 +22714,692 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "superonline.ar",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 42,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://superonline.ar/p/sazonador-maggi-completisimo-180-grs",
+          "ean": "7460123477814",
+          "producto": "Sazonador Maggi Completisimo 180 grs",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/queso-crema-clasico-casancrem-290-grs",
+          "ean": "7791337061361",
+          "producto": "Queso Crema Casancrem Clásico 290g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/papas-fritas-clasicas-230-grs-lay-s",
+          "ean": "7790310984734",
+          "producto": "Papas Fritas Lays Clásicas 230 G",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/agua-saborizada-sabor-limonada-2-25-lts-levite",
+          "ean": "7799155001705",
+          "producto": "Agua Saborizada Levité Limonada 2,25 Lt",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/leche-descremada-refrigerada-casanto-1-l",
+          "ean": "7790742192103",
+          "producto": "Leche Descremada 1 Lts Casanto",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/bolsa-para-horno-finas-hierbas-x-25-grs-maggi",
+          "ean": "8445292042543",
+          "producto": "Bolsa para Horno Maggi Finas Hierbas 24 Gr",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/pan-de-molde-brioche-artesano-500-grs",
+          "ean": "7793890262407",
+          "producto": "pan bimbo brioche artesano x 500gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/jugo-en-polvo-sabor-anana-15-grs-arcor",
+          "ean": "7790580141516",
+          "producto": "Jugo En Polvo Arcor Anana X 15 Gr Jugo en Polvo Sabor Ananá 15 Grs Arcor",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/agua-sabor-pomelo-2-25-lts-levite",
+          "ean": "7799155000876",
+          "producto": "Saborizada Levite Pomelo 2.25lt Agua Sabor Pomelo 2.25 Lts Levite",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/queso-crema-casancrem-clasico-500-grs",
+          "ean": "7791337061491",
+          "producto": "Queso Crema Casancrem Clásico 500g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/azucar-ledesma-molida-superior-bolsa-1-kg",
+          "ean": "7792540250450",
+          "producto": "Azúcar Molida 1 Kg Ledesma",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/cerveza-imperial-golden-1-l",
+          "ean": "7793147573720",
+          "producto": "Cerveza Imperial Golden 1 L",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/jugo-en-polvo-sabor-manzana-15-grs-arcor",
+          "ean": "7790580144142",
+          "producto": "Jugo Arcor Manzana x 15gr",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/risotto-cuatro-quesos-knorr-200-grs",
+          "ean": "7794000009578",
+          "producto": "Risotto Cuatro Quesos X 200 Grs Knorr",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/ramen-noodles-x-67-grs-knorr",
+          "ean": "7794000009639",
+          "producto": "Ramen Noodles X 67 Grs Knorr",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/risotto-hongos-knorr-200-grs",
+          "ean": "7794000009561",
+          "producto": "Risotto Knorr Hongos 200gr",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/nachos-dinamita-sabor-flamin-hot-82-grs-doritos",
+          "ean": "7790310987582",
+          "producto": "Snack Doritos Dinamita Flamin' Hot 82 G",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/vodka-infusions-pineapple-700ml-skyy",
+          "ean": "7791200200859",
+          "producto": "Vodka Skyy Infusions Pineapple 700 Ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/salchichas-viena-swift-sin-tacc-12-uni",
+          "ean": "7790360983954",
+          "producto": "Salchicas Cocidas Sin Piel Sin Gluten 450grs Swift",
+          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/fideos-spaghetti-250-gr-schar",
+          "ean": "8008698010037",
+          "producto": "Fideos spaghetti Schar 250 g. sin TACC",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/esponja-manoplin-bijou-vegetal-x-1-uni",
+          "ean": "7793260000332",
+          "producto": "Esponja manoplin Bijou vegetal x 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/queso-untable-la-serenisima-sabor-jamon-180-grs",
+          "ean": "7790742326607",
+          "producto": "Queso Untable Sabor Jamón x 180 Grs La Serenísima",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/salchichas-largas-union-ganadera-6-uni",
+          "ean": "7798260740158",
+          "producto": "Salchichas Largas x 6 Un 445 Grs Union Ganadera Salchichas Union Ganadera Largas X6 445grs",
+          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/agua-saborizada-sin-gas-pureza-de-las-sierras-de-naranja-1-5-lts",
+          "ean": "7798365050060",
+          "producto": "Agua saborizada sin gas Pureza de las Sierras de naranja 1.5 lts",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/queso-de-campo-con-finas-hierbas-nonna-pia",
+          "ean": "7798403210012",
+          "producto": "Queso de campo hilado artesanal sabor finas hierbas y ajo 0.210 Kg Nonna Pia Queso De Campo Hilado Nonna Pia Finas Hierbas X 210 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/salsa-chimichurri-la-parmesana-pizzero-300-g",
+          "ean": "7798224210383",
+          "producto": "Salsa chimichurri La parmesana pizzero 300 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/mini-bizcochos-oliva-y-parmesano-rianitos-200-gr",
+          "ean": "7798157740070",
+          "producto": "Mini bizcochos Rianitos oliva y parmesano 200 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/choclo-cremoso-amarillo-dona-pupa-tetra-340-g",
+          "ean": "7798096031093",
+          "eans_asociados": [
+            "7798096031093"
+          ],
+          "producto": "Choclo cremoso amarillo Doña Pupa tetra 340 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798096031093": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/azucar-mascabo-grandiet-500-g",
+          "ean": "7797330105743",
+          "eans_asociados": [
+            "7797330105743"
+          ],
+          "producto": "Azúcar mascabo Grandiet 500 g",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797330105743": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/yerba-tradicional-estacionada-x-1-kg-cachamai",
+          "ean": "7792280006157",
+          "eans_asociados": [
+            "7792280006157"
+          ],
+          "producto": "Yerba mate tradicional Cachamai estacionada 1 kg",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792280006157": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/alfajor-chocolate-blanco-tm-sol-serrano-40-g",
+          "ean": "7794903232592",
+          "eans_asociados": [
+            "7794903232592"
+          ],
+          "producto": "Alfajor chocolate blanco TM Sol Serrano 40 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794903232592": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/helado-palito-nesquik-sabor-chocolate-x-6-uni",
+          "ean": "7798304841254",
+          "eans_asociados": [
+            "7798304841254"
+          ],
+          "producto": "Helado palito Nesquik sabor chocolate x 6 uni",
+          "rubro": "Congelados > Helados y Postres Congelados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798304841254": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/cerveza-kunstmann-ipa-session-470cc",
+          "ean": "7802107000876",
+          "eans_asociados": [
+            "7802107000876"
+          ],
+          "producto": "Cerveza Kunstmann Ipa 473 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7802107000876": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/cerveza-sin-gluten-estrella-galicia-en-lata-330-ml",
+          "ean": "8412598008801",
+          "eans_asociados": [
+            "8412598008801"
+          ],
+          "producto": "Cerveza sin gluten Estrella Galicia en lata 330 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8412598008801": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/salsa-chimichurri-la-parmesana-picante-300-g",
+          "ean": "7796373003160",
+          "eans_asociados": [
+            "7796373003160"
+          ],
+          "producto": "Salsa chimichurri La Parmesana picante 300 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796373003160": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/grasa-bovina-refinada-500-grs-dona-flora",
+          "ean": "7793591040144",
+          "eans_asociados": [
+            "7793591040144"
+          ],
+          "producto": "Grasa Bovina Refinada 500 Grs Doña Flora Grasa Bovina Doña Flora Refinada 500g",
+          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793591040144": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/queso-untable-original-santa-clara-en-pote-300-g",
+          "ean": "7798312320550",
+          "eans_asociados": [
+            "7798312320550"
+          ],
+          "producto": "Queso Crema Original 300 G Santa Clara",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798312320550": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/leche-chocolatada-chocolate-tetra-brik-larga-vida-sin-lactosa-ilolay-kids-200-ml",
+          "ean": "7790787054039",
+          "eans_asociados": [
+            "7790787054039"
+          ],
+          "producto": "Leche Chocolatada Deslactosado Kids X 200 Ml Ilolay",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790787054039": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/mate-cocido-200-grs-x-100-un-nobleza-gaucha",
+          "ean": "7790070508829",
+          "eans_asociados": [
+            "7790070508829"
+          ],
+          "producto": "Mate cocido en saquitos Nobleza Gaucha x 100 uni",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070508829": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/vino-rosado-malbec-750-ml-chac-chac",
+          "ean": "7798123971606",
+          "eans_asociados": [
+            "7798123971606"
+          ],
+          "producto": "Vino rosado Malbec Las Perdices 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798123971606": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/jerez-750-ml-crotta",
+          "ean": "7794068001064",
+          "eans_asociados": [
+            "7794068001064"
+          ],
+          "producto": "Vino jerez Crotta 750 cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794068001064": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/queso-maasdam-paysan-breton-10-tranches-160-grs",
+          "ean": "3412290040982",
+          "eans_asociados": [
+            "3412290040982"
+          ],
+          "producto": "Queso Maasdam 10 Fetas 160gr Paysan Breton",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3412290040982": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7460123477814",
+          "nombre": "Sazonador Maggi Completisimo 180 g",
+          "marca": "Maggi",
+          "precio": "7205",
+          "cat1": "Almacén",
+          "cat2": "Sal, Aderezos, Especias y saborizadores",
+          "imagen": "https://img.superonline.ar/p/7460123477814/0dd405d4125a-1000.webp"
+        },
+        "urls_categorias_muestra": [
+          "/c/lacteos-y-productos-frescos",
+          "/como-funciona#categorias"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "angelitagolosinas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 41,
@@ -23370,670 +24078,6 @@
         },
         "urls_categorias_muestra": [
           "/golosinas_golosinas_productos_regionales_____________0-1-17-29-0.htm"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "superonline.ar",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 41,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://superonline.ar/p/sazonador-maggi-completisimo-180-grs",
-          "ean": "7460123477814",
-          "producto": "Sazonador Maggi Completisimo 180 grs",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/queso-crema-clasico-casancrem-290-grs",
-          "ean": "7791337061361",
-          "producto": "Queso Crema Casancrem Clásico 290g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/papas-fritas-clasicas-230-grs-lay-s",
-          "ean": "7790310984734",
-          "producto": "Papas Fritas Lays Clásicas 230 G",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/agua-saborizada-sabor-limonada-2-25-lts-levite",
-          "ean": "7799155001705",
-          "producto": "Agua Saborizada Levité Limonada 2,25 Lt",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/leche-descremada-refrigerada-casanto-1-l",
-          "ean": "7790742192103",
-          "producto": "Leche Descremada 1 Lts Casanto",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/bolsa-para-horno-finas-hierbas-x-25-grs-maggi",
-          "ean": "8445292042543",
-          "producto": "Bolsa para Horno Maggi Finas Hierbas 24 Gr",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/pan-de-molde-brioche-artesano-500-grs",
-          "ean": "7793890262407",
-          "producto": "pan bimbo brioche artesano x 500gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/jugo-en-polvo-sabor-anana-15-grs-arcor",
-          "ean": "7790580141516",
-          "producto": "Jugo En Polvo Arcor Anana X 15 Gr Jugo en Polvo Sabor Ananá 15 Grs Arcor",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/agua-sabor-pomelo-2-25-lts-levite",
-          "ean": "7799155000876",
-          "producto": "Saborizada Levite Pomelo 2.25lt Agua Sabor Pomelo 2.25 Lts Levite",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/queso-crema-casancrem-clasico-500-grs",
-          "ean": "7791337061491",
-          "producto": "Queso Crema Casancrem Clásico 500g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/azucar-ledesma-molida-superior-bolsa-1-kg",
-          "ean": "7792540250450",
-          "producto": "Azúcar Molida 1 Kg Ledesma",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/cerveza-imperial-golden-1-l",
-          "ean": "7793147573720",
-          "producto": "Cerveza Imperial Golden 1 L",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/jugo-en-polvo-sabor-manzana-15-grs-arcor",
-          "ean": "7790580144142",
-          "producto": "Jugo Arcor Manzana x 15gr",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/risotto-cuatro-quesos-knorr-200-grs",
-          "ean": "7794000009578",
-          "producto": "Risotto Cuatro Quesos X 200 Grs Knorr",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/ramen-noodles-x-67-grs-knorr",
-          "ean": "7794000009639",
-          "producto": "Ramen Noodles X 67 Grs Knorr",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/risotto-hongos-knorr-200-grs",
-          "ean": "7794000009561",
-          "producto": "Risotto Knorr Hongos 200gr",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/nachos-dinamita-sabor-flamin-hot-82-grs-doritos",
-          "ean": "7790310987582",
-          "producto": "Snack Doritos Dinamita Flamin' Hot 82 G",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/vodka-infusions-pineapple-700ml-skyy",
-          "ean": "7791200200859",
-          "producto": "Vodka Skyy Infusions Pineapple 700 Ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/salchichas-viena-swift-sin-tacc-12-uni",
-          "ean": "7790360983954",
-          "producto": "Salchicas Cocidas Sin Piel Sin Gluten 450grs Swift",
-          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/fideos-spaghetti-250-gr-schar",
-          "ean": "8008698010037",
-          "producto": "Fideos spaghetti Schar 250 g. sin TACC",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/esponja-manoplin-bijou-vegetal-x-1-uni",
-          "ean": "7793260000332",
-          "producto": "Esponja manoplin Bijou vegetal x 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/queso-untable-la-serenisima-sabor-jamon-180-grs",
-          "ean": "7790742326607",
-          "producto": "Queso Untable Sabor Jamón x 180 Grs La Serenísima",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/salchichas-largas-union-ganadera-6-uni",
-          "ean": "7798260740158",
-          "producto": "Salchichas Largas x 6 Un 445 Grs Union Ganadera Salchichas Union Ganadera Largas X6 445grs",
-          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/agua-saborizada-sin-gas-pureza-de-las-sierras-de-naranja-1-5-lts",
-          "ean": "7798365050060",
-          "producto": "Agua saborizada sin gas Pureza de las Sierras de naranja 1.5 lts",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/queso-de-campo-con-finas-hierbas-nonna-pia",
-          "ean": "7798403210012",
-          "producto": "Queso de campo hilado artesanal sabor finas hierbas y ajo 0.210 Kg Nonna Pia Queso De Campo Hilado Nonna Pia Finas Hierbas X 210 Gr",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/salsa-chimichurri-la-parmesana-pizzero-300-g",
-          "ean": "7798224210383",
-          "producto": "Salsa chimichurri La parmesana pizzero 300 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/mini-bizcochos-oliva-y-parmesano-rianitos-200-gr",
-          "ean": "7798157740070",
-          "producto": "Mini bizcochos Rianitos oliva y parmesano 200 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/choclo-cremoso-amarillo-dona-pupa-tetra-340-g",
-          "ean": "7798096031093",
-          "eans_asociados": [
-            "7798096031093"
-          ],
-          "producto": "Choclo cremoso amarillo Doña Pupa tetra 340 g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798096031093": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/azucar-mascabo-grandiet-500-g",
-          "ean": "7797330105743",
-          "eans_asociados": [
-            "7797330105743"
-          ],
-          "producto": "Azúcar mascabo Grandiet 500 g",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797330105743": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/yerba-tradicional-estacionada-x-1-kg-cachamai",
-          "ean": "7792280006157",
-          "eans_asociados": [
-            "7792280006157"
-          ],
-          "producto": "Yerba mate tradicional Cachamai estacionada 1 kg",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792280006157": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/alfajor-chocolate-blanco-tm-sol-serrano-40-g",
-          "ean": "7794903232592",
-          "eans_asociados": [
-            "7794903232592"
-          ],
-          "producto": "Alfajor chocolate blanco TM Sol Serrano 40 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794903232592": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/helado-palito-nesquik-sabor-chocolate-x-6-uni",
-          "ean": "7798304841254",
-          "eans_asociados": [
-            "7798304841254"
-          ],
-          "producto": "Helado palito Nesquik sabor chocolate x 6 uni",
-          "rubro": "Congelados > Helados y Postres Congelados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798304841254": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/cerveza-kunstmann-ipa-session-470cc",
-          "ean": "7802107000876",
-          "eans_asociados": [
-            "7802107000876"
-          ],
-          "producto": "Cerveza Kunstmann Ipa 473 ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7802107000876": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/cerveza-sin-gluten-estrella-galicia-en-lata-330-ml",
-          "ean": "8412598008801",
-          "eans_asociados": [
-            "8412598008801"
-          ],
-          "producto": "Cerveza sin gluten Estrella Galicia en lata 330 ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8412598008801": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/salsa-chimichurri-la-parmesana-picante-300-g",
-          "ean": "7796373003160",
-          "eans_asociados": [
-            "7796373003160"
-          ],
-          "producto": "Salsa chimichurri La Parmesana picante 300 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796373003160": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/grasa-bovina-refinada-500-grs-dona-flora",
-          "ean": "7793591040144",
-          "eans_asociados": [
-            "7793591040144"
-          ],
-          "producto": "Grasa Bovina Refinada 500 Grs Doña Flora Grasa Bovina Doña Flora Refinada 500g",
-          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793591040144": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/queso-untable-original-santa-clara-en-pote-300-g",
-          "ean": "7798312320550",
-          "eans_asociados": [
-            "7798312320550"
-          ],
-          "producto": "Queso Crema Original 300 G Santa Clara",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798312320550": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/leche-chocolatada-chocolate-tetra-brik-larga-vida-sin-lactosa-ilolay-kids-200-ml",
-          "ean": "7790787054039",
-          "eans_asociados": [
-            "7790787054039"
-          ],
-          "producto": "Leche Chocolatada Deslactosado Kids X 200 Ml Ilolay",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790787054039": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/mate-cocido-200-grs-x-100-un-nobleza-gaucha",
-          "ean": "7790070508829",
-          "eans_asociados": [
-            "7790070508829"
-          ],
-          "producto": "Mate cocido en saquitos Nobleza Gaucha x 100 uni",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070508829": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/vino-rosado-malbec-750-ml-chac-chac",
-          "ean": "7798123971606",
-          "eans_asociados": [
-            "7798123971606"
-          ],
-          "producto": "Vino rosado Malbec Las Perdices 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798123971606": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://superonline.ar/p/jerez-750-ml-crotta",
-          "ean": "7794068001064",
-          "eans_asociados": [
-            "7794068001064"
-          ],
-          "producto": "Vino jerez Crotta 750 cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794068001064": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7460123477814",
-          "nombre": "Sazonador Maggi Completisimo 180 g",
-          "marca": "Maggi",
-          "precio": "7205",
-          "cat1": "Almacén",
-          "cat2": "Sal, Aderezos, Especias y saborizadores",
-          "imagen": "https://img.superonline.ar/p/7460123477814/0dd405d4125a-1000.webp"
-        },
-        "urls_categorias_muestra": [
-          "/c/lacteos-y-productos-frescos",
-          "/como-funciona#categorias"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -33285,7 +33329,7 @@
     {
       "dominio": "soylola.com",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 24,
+      "cantidad_urls_verificadas": 25,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -33665,6 +33709,28 @@
           ],
           "evidencia_ean": {
             "7793253003265": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/depilacion/45835-bandas-dep-depimiel-rostro-sensarganx12un-7794728012553.html",
+          "ean": "7794728012553",
+          "eans_asociados": [
+            "7794728012553"
+          ],
+          "producto": "Banda Depilatoria De Rostro Sensitive",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794728012553": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -50055,6 +50121,176 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "qogita.com",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 9,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.qogita.com/products/04R0ZR/amd-ryzen-5-7600-processor-52-ghz-38-mb-cache-am5-socket/",
+          "ean": "0730143314572",
+          "producto": "Procesador AMD Ryzen 5 7600 AM5 Con Video Integrado y Cooler",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/EqRjJgqDJt/pupa-lasting-color-extreme-nail-polish-042-green-land/",
+          "ean": "8011607276714",
+          "producto": "Lasting Color Extreme 42 Green Land",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/13b55badd2364bb8b5953942725aa141/urevo-spacewalk-3s-electric-treadmill-black/",
+          "ean": "6975165000520",
+          "producto": "Cinta Caminadora Inteligente UREVO SpaceWalk 3S Inclinación 9% Con App",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/9WL1KE/mercusys-mr30g-ac1200-wireless-dual-band-gigabit-router-black/",
+          "ean": "6957939000615",
+          "producto": "Router Mercusys MR30G AC1200 4 Antenas Dual Band",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/dce1e3d74797419c8b467ff9fe7835c9/maxi-cosi-toucan-3-in-1-learning-tower-montessori-toddler-step-stool/",
+          "ean": "3220660347155",
+          "producto": "Torre de aprendizaje Toucan 3 en 1 Maxi Cosi",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/6jDmNQfWg5/rimmel-lasting-finish-foundation-201-classic-beige-30ml-healthy-pink-ocher/",
+          "ean": "3607345379067",
+          "eans_asociados": [
+            "3607345379067"
+          ],
+          "producto": "Base Fluida Rimmel Lasting Finish Found Classic Beige-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607345379067": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/ba19428ec66e4ca48612d8ff027528d0/qcy-h3-wireless-bluetooth-headset-on-ear-with-hybrid-noise-cancellation-white/",
+          "ean": "6957141408391",
+          "eans_asociados": [
+            "6957141408391"
+          ],
+          "producto": "Auriculares Inalámbricos Qcy Bluetooth H3 Con Anc Plegable Blanco",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6957141408391": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/8aqyZzL7Un/rimmel-london-lasting-finish-lipstick-006-longlasting-color-and-hydration/",
+          "ean": "3607345380407",
+          "eans_asociados": [
+            "3607345380407"
+          ],
+          "producto": "Lápiz Labial Rimmel Last Finish Lipstick Pink Blush-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607345380407": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/FRmBqEy9ea/rimmel-london-moisture-renew-lipstick-780-camden-brown-lipstick/",
+          "ean": "3607349610425",
+          "eans_asociados": [
+            "3607349610425"
+          ],
+          "producto": "Lápiz Labial Rimmel Moisture Renew&lift Lips 780-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607349610425": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "0730143314572",
+          "nombre": "AMD Ryzen 5 7600 Processor 5.2 GHz 38 MB Cache AM5 Socket",
+          "marca": "Amd",
+          "precio": "No disponible en fragmentos",
+          "cat1": "No disponible",
+          "cat2": "No disponible",
+          "imagen": "https://static.prod.qogita.com/files/images/variants/AchhyA6GFR9e8SkN9Rs2e4.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/categories/health-beauty/fragrance/",
+          "/categories/health-beauty/makeup/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "coca-cola.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 8,
@@ -50421,155 +50657,6 @@
         "urls_categorias_muestra": [
           "/collections/electro-belleza",
           "/collections/electro"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "qogita.com",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 8,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.qogita.com/products/04R0ZR/amd-ryzen-5-7600-processor-52-ghz-38-mb-cache-am5-socket/",
-          "ean": "0730143314572",
-          "producto": "Procesador AMD Ryzen 5 7600 AM5 Con Video Integrado y Cooler",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/EqRjJgqDJt/pupa-lasting-color-extreme-nail-polish-042-green-land/",
-          "ean": "8011607276714",
-          "producto": "Lasting Color Extreme 42 Green Land",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/13b55badd2364bb8b5953942725aa141/urevo-spacewalk-3s-electric-treadmill-black/",
-          "ean": "6975165000520",
-          "producto": "Cinta Caminadora Inteligente UREVO SpaceWalk 3S Inclinación 9% Con App",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/9WL1KE/mercusys-mr30g-ac1200-wireless-dual-band-gigabit-router-black/",
-          "ean": "6957939000615",
-          "producto": "Router Mercusys MR30G AC1200 4 Antenas Dual Band",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/dce1e3d74797419c8b467ff9fe7835c9/maxi-cosi-toucan-3-in-1-learning-tower-montessori-toddler-step-stool/",
-          "ean": "3220660347155",
-          "producto": "Torre de aprendizaje Toucan 3 en 1 Maxi Cosi",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/6jDmNQfWg5/rimmel-lasting-finish-foundation-201-classic-beige-30ml-healthy-pink-ocher/",
-          "ean": "3607345379067",
-          "eans_asociados": [
-            "3607345379067"
-          ],
-          "producto": "Base Fluida Rimmel Lasting Finish Found Classic Beige-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607345379067": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/ba19428ec66e4ca48612d8ff027528d0/qcy-h3-wireless-bluetooth-headset-on-ear-with-hybrid-noise-cancellation-white/",
-          "ean": "6957141408391",
-          "eans_asociados": [
-            "6957141408391"
-          ],
-          "producto": "Auriculares Inalámbricos Qcy Bluetooth H3 Con Anc Plegable Blanco",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6957141408391": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/8aqyZzL7Un/rimmel-london-lasting-finish-lipstick-006-longlasting-color-and-hydration/",
-          "ean": "3607345380407",
-          "eans_asociados": [
-            "3607345380407"
-          ],
-          "producto": "Lápiz Labial Rimmel Last Finish Lipstick Pink Blush-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607345380407": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "0730143314572",
-          "nombre": "AMD Ryzen 5 7600 Processor 5.2 GHz 38 MB Cache AM5 Socket",
-          "marca": "Amd",
-          "precio": "No disponible en fragmentos",
-          "cat1": "No disponible",
-          "cat2": "No disponible",
-          "imagen": "https://static.prod.qogita.com/files/images/variants/AchhyA6GFR9e8SkN9Rs2e4.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/categories/health-beauty/fragrance/",
-          "/categories/health-beauty/makeup/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -51889,6 +51976,172 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "redcolon.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 8,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/magistral-platinum-limon-amari-x500ml-WS3095490",
+          "ean": "7790990003381",
+          "producto": "Detergente Magistral Platinum Limón Amarillo Botella 500 ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/trix-cereal-230-g-WS2521269",
+          "ean": "8445290270184",
+          "producto": "Cereal Trix® X 230gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS2018571",
+          "ean": "7790010540254",
+          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/sun-abrillantador-liquido-triple-a-p-lavavajillas-500ml-WS2329429",
+          "ean": "7791290791954",
+          "producto": "Abrillantador para Lavavajillas Triple Acción 500 Ml Sun Abrillantador Para Maquina Lavavajilla Sun Triple 500ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/carefree-protectores-diarios-tanga-sin-perfume-neutraliza-olores-x-20-un-WS2017871",
+          "ean": "7790010002851",
+          "eans_asociados": [
+            "7790010002851"
+          ],
+          "producto": "Protector Diario Tanga Sin Perfume x 20 Un Carefree",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010002851": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/chocolate-cofler-air-mixto-blancoleche-x-27-g-WS3404140",
+          "ean": "7790580103385",
+          "eans_asociados": [
+            "7790580103385"
+          ],
+          "producto": "Chocolate Cofler Air mixto 27 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580103385": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/body-care-talle-l-xl-WS3095892",
+          "ean": "7798082441745",
+          "eans_asociados": [
+            "7798082441745"
+          ],
+          "producto": "Codera Elastica T4",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798082441745": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/always-protectores-diarios-40-unidades-WS2241351",
+          "ean": "7500435167550",
+          "eans_asociados": [
+            "7500435167550"
+          ],
+          "producto": "Protectores Diarios Always Con Perfume 40 Un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435167550": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790990003381",
+          "nombre": "MAGISTRAL PLATINUM LIMON AMARI X500ML",
+          "marca": "Magistral",
+          "precio": "4505.38",
+          "cat1": "Hogar",
+          "cat2": "Limpieza de Hogar",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_5b2779b5ae9d47d4aae2cc1ca1a733b2_638702949304661113_0_m.png"
+        },
+        "urls_categorias_muestra": [
+          "/shop/perfumes-fragancias-PC36557",
+          "/shop/maquillaje-PC36572",
+          "/shop/cuidado-de-la-piel-PC36550",
+          "/shop/cuidado-personal-PC36549",
+          "/shop/cuidado-de-la-salud-PC36561",
+          "/shop/bebe-maternidad-PC36559",
+          "/shop/electro-PC36600",
+          "/shop/hogar-PC36598",
+          "/shop/suplemento-deportivo-PC36614",
+          "/shop/limpieza-PC36582"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "unipel.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 7,
@@ -52635,150 +52888,6 @@
           "/collections/spices",
           "/collections/sauces",
           "/collections/all"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "redcolon.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 7,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/magistral-platinum-limon-amari-x500ml-WS3095490",
-          "ean": "7790990003381",
-          "producto": "Detergente Magistral Platinum Limón Amarillo Botella 500 ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/trix-cereal-230-g-WS2521269",
-          "ean": "8445290270184",
-          "producto": "Cereal Trix® X 230gr",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS2018571",
-          "ean": "7790010540254",
-          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/sun-abrillantador-liquido-triple-a-p-lavavajillas-500ml-WS2329429",
-          "ean": "7791290791954",
-          "producto": "Abrillantador para Lavavajillas Triple Acción 500 Ml Sun Abrillantador Para Maquina Lavavajilla Sun Triple 500ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/carefree-protectores-diarios-tanga-sin-perfume-neutraliza-olores-x-20-un-WS2017871",
-          "ean": "7790010002851",
-          "eans_asociados": [
-            "7790010002851"
-          ],
-          "producto": "Protector Diario Tanga Sin Perfume x 20 Un Carefree",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010002851": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/chocolate-cofler-air-mixto-blancoleche-x-27-g-WS3404140",
-          "ean": "7790580103385",
-          "eans_asociados": [
-            "7790580103385"
-          ],
-          "producto": "Chocolate Cofler Air mixto 27 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580103385": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/body-care-talle-l-xl-WS3095892",
-          "ean": "7798082441745",
-          "eans_asociados": [
-            "7798082441745"
-          ],
-          "producto": "Codera Elastica T4",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798082441745": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790990003381",
-          "nombre": "MAGISTRAL PLATINUM LIMON AMARI X500ML",
-          "marca": "Magistral",
-          "precio": "4505.38",
-          "cat1": "Hogar",
-          "cat2": "Limpieza de Hogar",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_5b2779b5ae9d47d4aae2cc1ca1a733b2_638702949304661113_0_m.png"
-        },
-        "urls_categorias_muestra": [
-          "/shop/perfumes-fragancias-PC36557",
-          "/shop/maquillaje-PC36572",
-          "/shop/cuidado-de-la-piel-PC36550",
-          "/shop/cuidado-personal-PC36549",
-          "/shop/cuidado-de-la-salud-PC36561",
-          "/shop/bebe-maternidad-PC36559",
-          "/shop/electro-PC36600",
-          "/shop/hogar-PC36598",
-          "/shop/suplemento-deportivo-PC36614",
-          "/shop/limpieza-PC36582"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -61831,6 +61940,129 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "perfulook.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.perfulook.com.ar/productos/alfaparf-milano-semi-di-lino-moisture-shampoo-250-ml-8022297064253/",
+          "ean": "8022297064253",
+          "producto": "Shampoo Alfaparf Mousture 250 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfulook.com.ar/productos/karseell-combo-completo-de-reparacion-mascara-500ml-aceite-50ml-shampoo-500ml-acondicionador-500ml-62fxw/",
+          "ean": "4897110030357",
+          "producto": "Karseell Acondicionador",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfulook.com.ar/productos/loreal-revitalift-agua-micelar-acido-hialuronico-200ml-7509552843705/",
+          "ean": "7509552843705",
+          "eans_asociados": [
+            "7509552843705"
+          ],
+          "producto": "Agua Micelar L'Oreal Paris Revitalift Acido Hialuronico 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552843705": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfulook.com.ar/productos/allure-corta-pelo-clipper-hc9010an-7796962987963/",
+          "ean": "7796962987963",
+          "eans_asociados": [
+            "7796962987963"
+          ],
+          "producto": "Cortapelo Allure Profesional High Performance HC9010AN",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796962987963": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfulook.com.ar/productos/depimiel-cera-en-banda-para-el-rostro-sensitive-x-12unid-7794728012553/",
+          "ean": "7794728012553",
+          "eans_asociados": [
+            "7794728012553"
+          ],
+          "producto": "Banda Depilatoria De Rostro Sensitive",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794728012553": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "8022297064253",
+          "nombre": "Alfaparf Milano Semi di Lino Moisture Shampoo 250 ml",
+          "marca": "Alfaparf Milano",
+          "precio": "54600",
+          "cat1": "COSMETICA CAPILAR",
+          "cat2": "Shampoo",
+          "imagen": "http://acdn-us.mitiendanube.com/stores/001/174/513/products/c2a063c6-3090-4835-b49b-8059c5621588-2030a55fd14bb45b4217907076465874-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.perfulook.com.ar/cosmetica-capilar/",
+          "https://www.perfulook.com.ar/cosmetica-capilar/shampoo/",
+          "https://www.perfulook.com.ar/cosmetica-capilar/shampoo/alfaparf/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "menorprecio.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -65129,107 +65361,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "perfulook.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.perfulook.com.ar/productos/alfaparf-milano-semi-di-lino-moisture-shampoo-250-ml-8022297064253/",
-          "ean": "8022297064253",
-          "producto": "Shampoo Alfaparf Mousture 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfulook.com.ar/productos/karseell-combo-completo-de-reparacion-mascara-500ml-aceite-50ml-shampoo-500ml-acondicionador-500ml-62fxw/",
-          "ean": "4897110030357",
-          "producto": "Karseell Acondicionador",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfulook.com.ar/productos/loreal-revitalift-agua-micelar-acido-hialuronico-200ml-7509552843705/",
-          "ean": "7509552843705",
-          "eans_asociados": [
-            "7509552843705"
-          ],
-          "producto": "Agua Micelar L'Oreal Paris Revitalift Acido Hialuronico 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552843705": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfulook.com.ar/productos/allure-corta-pelo-clipper-hc9010an-7796962987963/",
-          "ean": "7796962987963",
-          "eans_asociados": [
-            "7796962987963"
-          ],
-          "producto": "Cortapelo Allure Profesional High Performance HC9010AN",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796962987963": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "8022297064253",
-          "nombre": "Alfaparf Milano Semi di Lino Moisture Shampoo 250 ml",
-          "marca": "Alfaparf Milano",
-          "precio": "54600",
-          "cat1": "COSMETICA CAPILAR",
-          "cat2": "Shampoo",
-          "imagen": "http://acdn-us.mitiendanube.com/stores/001/174/513/products/c2a063c6-3090-4835-b49b-8059c5621588-2030a55fd14bb45b4217907076465874-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.perfulook.com.ar/cosmetica-capilar/",
-          "https://www.perfulook.com.ar/cosmetica-capilar/shampoo/",
-          "https://www.perfulook.com.ar/cosmetica-capilar/shampoo/alfaparf/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "superlagringa.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 4,
@@ -65801,6 +65932,328 @@
           "https://www.kespro.com/en/products?kategoria=sailyvat",
           "https://www.kespro.com/en/products?kategoria=325",
           "https://www.kespro.com/en/products?kategoria=3252"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "newcasmont.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.newcasmont.com/2541-silisur-revividor-gomas-600cm.html",
+          "ean": "7796399001591",
+          "producto": "Revividor Silisur Neumatico Tradicional X 600cc",
+          "rubro": "Automotor > Limpieza y Cuidado Automotor",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.newcasmont.com/2205-i-love-percarbonato-250g-oxigeno-activo.html",
+          "ean": "7798184582605",
+          "eans_asociados": [
+            "7798184582605"
+          ],
+          "producto": "Limpiador en polvo multiuso con percabonato I Love Percabonato 250 grs",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798184582605": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.newcasmont.com/625-brilhus-limpia-vidrios-extensible.html",
+          "ean": "7896001020528",
+          "eans_asociados": [
+            "7896001020528"
+          ],
+          "producto": "Limpia Vidrios Brilhus Extensible 2 En 1",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896001020528": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.newcasmont.com/1161-novica-mopa-plana-completa.html",
+          "ean": "7896001013322",
+          "eans_asociados": [
+            "7896001013322"
+          ],
+          "producto": "Mopa Novica Plana/cabo",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896001013322": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7796399001591",
+          "nombre": "SILISUR REVIVIDOR GOMAS 600CM",
+          "marca": "SILISUR",
+          "precio": "9500.00",
+          "cat1": "AUTOMOTOR",
+          "cat2": "",
+          "imagen": "https://www.newcasmont.com/18554-product_main_2x/silisur-revividor-gomas-600cm.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.newcasmont.com/349-productos-anticaspa",
+          "https://www.newcasmont.com/371-productos-piojos",
+          "https://www.newcasmont.com/296-productos-de-bebes",
+          "https://www.newcasmont.com/370-productos-de-adolescentes",
+          "https://www.newcasmont.com/productos-rebajados"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmaciasanchezamerica.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/q-soft-toallas-humectantes-desmaquillantes-hidratantes-25-unidades-WS804584",
+          "ean": "7790773008459",
+          "producto": "Toallitas desmaquillantes hidratantes Q-Soft 25 u",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/ptm-talle-l-m-WS802132",
+          "ean": "7798128671310",
+          "eans_asociados": [
+            "7798128671310"
+          ],
+          "producto": "Muñequera Elástica X Par Pro U M Profit",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798128671310": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/dispita-mamadera-gigante-rosa-con-accesorios-WS803214",
+          "ean": "7798038310804",
+          "eans_asociados": [
+            "7798038310804"
+          ],
+          "producto": "Kit Mamadera C/Accesorios",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798038310804": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS817459",
+          "ean": "7509546666167",
+          "eans_asociados": [
+            "7509546666167"
+          ],
+          "producto": "Pasta dental triple acción menta Colgate 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546666167": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790773008459",
+          "nombre": "Q Soft Toallas Humectantes Desmaquillantes Hidratantes (25 Unidades)",
+          "marca": "Q Soft",
+          "precio": "4403.37",
+          "cat1": "Cuidado Personal",
+          "cat2": "Cuidado de la Piel",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_ead23105b318484eaa44f70e656472fc_637859746853552913_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/accesorios-de-belleza-PC16872",
+          "/shop/bebe-maternidad-PC16877",
+          "/shop/cuidado-de-adulto-PC16883",
+          "/shop/cuidado-personal-PC16874",
+          "/shop/dermocosmetica-PC16946",
+          "/shop/electro-PC16961",
+          "/shop/hogar-PC16914",
+          "/shop/infantiles-PC16930",
+          "/shop/insumos-medicos-PC16993",
+          "/shop/maquillaje-PC16911",
+          "/shop/nutricion-PC16903",
+          "/shop/perfumes-fragancias-PC16896",
+          "/shop/uso-profesional-PC17086"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "bafarma.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.bafarma.com/shop/product/biferdil-bal-vitaminado-x-400-WS828207",
+          "ean": "7791001000290",
+          "producto": "Balsam Biferdil Vitaminizado Tipo Vitaminizado",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.bafarma.com/shop/product/lina-anatomicos-protector-diario-20-unidades-unicoWS351650",
+          "ean": "7794626995958",
+          "producto": "Protector Diario Lina 20un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.bafarma.com/shop/product/kit-tintura-nutrisse-clasico-tono-57-caramelo-WS996942",
+          "ean": "7804960026871",
+          "eans_asociados": [
+            "7804960026871"
+          ],
+          "producto": "Coloración Nutrisse X 1 Un",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804960026871": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.bafarma.com/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS348169",
+          "ean": "7509546666167",
+          "eans_asociados": [
+            "7509546666167"
+          ],
+          "producto": "Pasta dental triple acción menta Colgate 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546666167": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791001000290",
+          "nombre": "BIFERDIL BAL VITAMINADO X 400",
+          "marca": "BIFERDIL",
+          "precio": "13500.00",
+          "cat1": "Sin categoría",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "/shop/perfumes-PC7455",
+          "/shop/bebe-maternidad-PC50968",
+          "/shop/maquillaje-PC50678",
+          "/shop/nutricion-PC16784",
+          "/shop/cuidado-de-la-piel-PC59732"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -68682,93 +69135,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "newcasmont.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.newcasmont.com/2541-silisur-revividor-gomas-600cm.html",
-          "ean": "7796399001591",
-          "producto": "Revividor Silisur Neumatico Tradicional X 600cc",
-          "rubro": "Automotor > Limpieza y Cuidado Automotor",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.newcasmont.com/2205-i-love-percarbonato-250g-oxigeno-activo.html",
-          "ean": "7798184582605",
-          "eans_asociados": [
-            "7798184582605"
-          ],
-          "producto": "Limpiador en polvo multiuso con percabonato I Love Percabonato 250 grs",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798184582605": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.newcasmont.com/625-brilhus-limpia-vidrios-extensible.html",
-          "ean": "7896001020528",
-          "eans_asociados": [
-            "7896001020528"
-          ],
-          "producto": "Limpia Vidrios Brilhus Extensible 2 En 1",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896001020528": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7796399001591",
-          "nombre": "SILISUR REVIVIDOR GOMAS 600CM",
-          "marca": "SILISUR",
-          "precio": "9500.00",
-          "cat1": "AUTOMOTOR",
-          "cat2": "",
-          "imagen": "https://www.newcasmont.com/18554-product_main_2x/silisur-revividor-gomas-600cm.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.newcasmont.com/349-productos-anticaspa",
-          "https://www.newcasmont.com/371-productos-piojos",
-          "https://www.newcasmont.com/296-productos-de-bebes",
-          "https://www.newcasmont.com/370-productos-de-adolescentes",
-          "https://www.newcasmont.com/productos-rebajados"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "distrilimp.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 3,
@@ -69764,178 +70130,6 @@
         "urls_categorias_muestra": [
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/",
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/bebes-y-primera-infancia/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmaciasanchezamerica.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/q-soft-toallas-humectantes-desmaquillantes-hidratantes-25-unidades-WS804584",
-          "ean": "7790773008459",
-          "producto": "Toallitas desmaquillantes hidratantes Q-Soft 25 u",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/ptm-talle-l-m-WS802132",
-          "ean": "7798128671310",
-          "eans_asociados": [
-            "7798128671310"
-          ],
-          "producto": "Muñequera Elástica X Par Pro U M Profit",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798128671310": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/dispita-mamadera-gigante-rosa-con-accesorios-WS803214",
-          "ean": "7798038310804",
-          "eans_asociados": [
-            "7798038310804"
-          ],
-          "producto": "Kit Mamadera C/Accesorios",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798038310804": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790773008459",
-          "nombre": "Q Soft Toallas Humectantes Desmaquillantes Hidratantes (25 Unidades)",
-          "marca": "Q Soft",
-          "precio": "4403.37",
-          "cat1": "Cuidado Personal",
-          "cat2": "Cuidado de la Piel",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_ead23105b318484eaa44f70e656472fc_637859746853552913_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/accesorios-de-belleza-PC16872",
-          "/shop/bebe-maternidad-PC16877",
-          "/shop/cuidado-de-adulto-PC16883",
-          "/shop/cuidado-personal-PC16874",
-          "/shop/dermocosmetica-PC16946",
-          "/shop/electro-PC16961",
-          "/shop/hogar-PC16914",
-          "/shop/infantiles-PC16930",
-          "/shop/insumos-medicos-PC16993",
-          "/shop/maquillaje-PC16911",
-          "/shop/nutricion-PC16903",
-          "/shop/perfumes-fragancias-PC16896",
-          "/shop/uso-profesional-PC17086"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "bafarma.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.bafarma.com/shop/product/biferdil-bal-vitaminado-x-400-WS828207",
-          "ean": "7791001000290",
-          "producto": "Balsam Biferdil Vitaminizado Tipo Vitaminizado",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.bafarma.com/shop/product/lina-anatomicos-protector-diario-20-unidades-unicoWS351650",
-          "ean": "7794626995958",
-          "producto": "Protector Diario Lina 20un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.bafarma.com/shop/product/kit-tintura-nutrisse-clasico-tono-57-caramelo-WS996942",
-          "ean": "7804960026871",
-          "eans_asociados": [
-            "7804960026871"
-          ],
-          "producto": "Coloración Nutrisse X 1 Un",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7804960026871": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791001000290",
-          "nombre": "BIFERDIL BAL VITAMINADO X 400",
-          "marca": "BIFERDIL",
-          "precio": "13500.00",
-          "cat1": "Sin categoría",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "/shop/perfumes-PC7455",
-          "/shop/bebe-maternidad-PC50968",
-          "/shop/maquillaje-PC50678",
-          "/shop/nutricion-PC16784",
-          "/shop/cuidado-de-la-piel-PC59732"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -71753,6 +71947,83 @@
           "https://pwfinefoods.co.uk/products/store-cupboard/",
           "https://pwfinefoods.co.uk/products/store-cupboard/pasta/",
           "https://pwfinefoods.co.uk/products/store-cupboard/sauces/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "maxmartonline.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://maxmartonline.com/bonduelle-very-fine-green-beans-400g",
+          "ean": "3083680002561",
+          "producto": "Chauchas enteras muy finas Bonduelle lata 400 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxmartonline.com/hill-chocolate-creams-150g",
+          "ean": "5010282011231",
+          "producto": "Galletitas Sabor Chocolate 150 Grs Hill Biscuits",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxmartonline.com/paysan-breton-10-maasdam-slices-160g",
+          "ean": "3412290040982",
+          "eans_asociados": [
+            "3412290040982"
+          ],
+          "producto": "Queso Maasdam 10 Fetas 160gr Paysan Breton",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "3412290040982": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "3083680002561",
+          "nombre": "Bonduelle Very Fine Green Beans 400g",
+          "marca": "Bonduelle",
+          "precio": "37",
+          "cat1": "Beans & Vegetables",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://www.instagram.com/maxmart_shopping_center/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -73847,60 +74118,6 @@
           "https://deemyyajo.com.ar/categoria-producto/fruteria/",
           "https://deemyyajo.com.ar/categoria-producto/kiosco/",
           "https://deemyyajo.com.ar/categoria-producto/lacteos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "maxmartonline.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://maxmartonline.com/bonduelle-very-fine-green-beans-400g",
-          "ean": "3083680002561",
-          "producto": "Chauchas enteras muy finas Bonduelle lata 400 g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxmartonline.com/hill-chocolate-creams-150g",
-          "ean": "5010282011231",
-          "producto": "Galletitas Sabor Chocolate 150 Grs Hill Biscuits",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "3083680002561",
-          "nombre": "Bonduelle Very Fine Green Beans 400g",
-          "marca": "Bonduelle",
-          "precio": "37",
-          "cat1": "Beans & Vegetables",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://www.instagram.com/maxmart_shopping_center/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -81518,6 +81735,137 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciasvillegas.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasvillegas.com.ar/shop/product/pantene-acondicionador-control-caida-400-ml-WS2136072",
+          "ean": "7506339347647",
+          "producto": "Shampoo Pantene Control Caida 400ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasvillegas.com.ar/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS128043",
+          "ean": "7509546666167",
+          "eans_asociados": [
+            "7509546666167"
+          ],
+          "producto": "Pasta dental triple acción menta Colgate 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546666167": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7506339347647",
+          "nombre": "Pantene Acondicionador Control Caida 400 Ml",
+          "marca": "Pantene",
+          "precio": "7355.09",
+          "cat1": "Capilares",
+          "cat2": "",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_1672d1d3e72c47a39babf9b2439cf833_637857243996104431_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/suplementos-deportivos-villegas-PC71086",
+          "/shop/suplementos-dietario-villegas-PC71087",
+          "/shop/otc-villegas-PC77575",
+          "/shop/d-capilar-PC38452",
+          "/shop/cremas-corporales-PC38290"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cdiscount.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cdiscount.com/jardin/outillage-de-jardin/akozon-41341200653-kit-de-joint-de-bobine-d-alluma/f-1632618-ako7796962001744.html",
+          "ean": "7796962001744",
+          "producto": "Smart Tv 50\" Full Hd 9150a64n Hisense",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cdiscount.com/telephonie/accessoires-portable-gsm/coque-samsung-galaxy-a23-4g-a23-5g-adsorption-magn/f-1442013-chi4712839360533.html",
+          "ean": "4712839360533",
+          "eans_asociados": [
+            "4712839360533"
+          ],
+          "producto": "Sombrilla Playera X 1 Un",
+          "rubro": "Tiempo Libre > Aire Libre y Exterior",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4712839360533": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7796962001744",
+          "nombre": "Akozon 41341200653 Kit de joint de bobine d'allumage de carburateur pour tondeuse Stihl Fs120 Fs200 Fs250 Fs300 Fs350",
+          "marca": "Akozon",
+          "precio": "0.00",
+          "cat1": "jardin",
+          "cat2": "outillage-de-jardin",
+          "imagen": "https://www.cdiscount.com/pdt2/7/4/4/1/700x700/ako7796962001744/rw/akozon-41341200653-kit-de-joint-de-bobine-d-alluma.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.cdiscount.com/jardin/outillage-de-jardin/f-1632618.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "felcanwebshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -87882,50 +88230,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmaciasvillegas.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciasvillegas.com.ar/shop/product/pantene-acondicionador-control-caida-400-ml-WS2136072",
-          "ean": "7506339347647",
-          "producto": "Shampoo Pantene Control Caida 400ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7506339347647",
-          "nombre": "Pantene Acondicionador Control Caida 400 Ml",
-          "marca": "Pantene",
-          "precio": "7355.09",
-          "cat1": "Capilares",
-          "cat2": "",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_1672d1d3e72c47a39babf9b2439cf833_637857243996104431_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/suplementos-deportivos-villegas-PC71086",
-          "/shop/suplementos-dietario-villegas-PC71087",
-          "/shop/otc-villegas-PC77575",
-          "/shop/d-capilar-PC38452",
-          "/shop/cremas-corporales-PC38290"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "drahmedelezaby.com",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 1,
@@ -93360,48 +93664,6 @@
           "https://lapizstore.com.ar/categoria-producto/repuestos-escolares/",
           "https://lapizstore.com.ar/etiqueta-producto/papeleria-escolar/",
           "https://lapizstore.com.ar/etiqueta-producto/papeleria-comercial/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cdiscount.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.cdiscount.com/jardin/outillage-de-jardin/akozon-41341200653-kit-de-joint-de-bobine-d-alluma/f-1632618-ako7796962001744.html",
-          "ean": "7796962001744",
-          "producto": "Smart Tv 50\" Full Hd 9150a64n Hisense",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7796962001744",
-          "nombre": "Akozon 41341200653 Kit de joint de bobine d'allumage de carburateur pour tondeuse Stihl Fs120 Fs200 Fs250 Fs300 Fs350",
-          "marca": "Akozon",
-          "precio": "0.00",
-          "cat1": "jardin",
-          "cat2": "outillage-de-jardin",
-          "imagen": "https://www.cdiscount.com/pdt2/7/4/4/1/700x700/ako7796962001744/rw/akozon-41341200653-kit-de-joint-de-bobine-d-alluma.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.cdiscount.com/jardin/outillage-de-jardin/f-1632618.html"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -104016,6 +104278,115 @@
           "/collections/formas-e-assadeiras",
           "/collections/garrafas-termicas",
           "/collections/churrasco"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "news-parfums.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.news-parfums.com/en/yves-saint-laurent/40641-yves-saint-laurent-black-opium-neon-eau-de-parfum-3614272824966.html",
+          "ean": "3614272824966",
+          "eans_asociados": [
+            "3614272824966"
+          ],
+          "producto": "Perfume De Mujer Yves Saint Laurent Black Opium Neon 30 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "3614272824966": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "3614272824966",
+          "nombre": "Black Opium Neon - Eau de Parfum",
+          "marca": "YVES SAINT LAURENT",
+          "precio": "57.5",
+          "cat1": "BRANDS",
+          "cat2": "Yves Saint Laurent",
+          "imagen": "https://www.news-parfums.com/29334-large_default/yves-saint-laurent-black-opium-neon-eau-de-parfum.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.news-parfums.com/en/953-brushes-amp-applicators",
+          "https://www.news-parfums.com/en/yves-saint-laurent"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "atmiaregalos.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://atmiaregalos.com/product/allador-acero-inoxidable-c-recipiente-contenedor-y-base-antideslizante/",
+          "ean": "7798149558881",
+          "eans_asociados": [
+            "7798149558881"
+          ],
+          "producto": "Rallador Acero Con Contenedor",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798149558881": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798149558881",
+          "nombre": "RALLADOR ACERO INOXIDABLE C/ RECIPIENTE CONTENEDOR Y BASE ANTIDESLIZANTE",
+          "marca": "atmiaregalos.com",
+          "precio": "17900",
+          "cat1": "Cocina",
+          "cat2": "Hogar",
+          "imagen": "https://atmiaregalos.com/wp-content/uploads/2026/10/7798149558881.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://atmiaregalos.com/product-category/vidrio/",
+          "https://atmiaregalos.com/product-category/ceramica/",
+          "https://atmiaregalos.com/product-category/viajes/",
+          "https://atmiaregalos.com/product-category/bano/",
+          "https://atmiaregalos.com/product-category/cocina/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -225938,6 +226309,587 @@
       ],
       "evidencia_ean": {
         "7622201503963": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://superonline.ar/p/queso-maasdam-paysan-breton-10-tranches-160-grs",
+      "dominio": "superonline.ar",
+      "dominio_raiz": "superonline.ar",
+      "ean_buscado": "3412290040982",
+      "producto_referencia": "Queso Maasdam 10 Fetas 160gr Paysan Breton",
+      "rubro": "Frescos y Lácteos > Quesos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3412290040982"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3412290040982",
+          "producto": "Queso Maasdam 10 Fetas 160gr Paysan Breton",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3412290040982": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://maxmartonline.com/paysan-breton-10-maasdam-slices-160g",
+      "dominio": "maxmartonline.com",
+      "dominio_raiz": "maxmartonline.com",
+      "ean_buscado": "3412290040982",
+      "producto_referencia": "Queso Maasdam 10 Fetas 160gr Paysan Breton",
+      "rubro": "Frescos y Lácteos > Quesos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3412290040982"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3412290040982",
+          "producto": "Queso Maasdam 10 Fetas 160gr Paysan Breton",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3412290040982": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://soylola.com/depilacion/45835-bandas-dep-depimiel-rostro-sensarganx12un-7794728012553.html",
+      "dominio": "soylola.com",
+      "dominio_raiz": "soylola.com",
+      "ean_buscado": "7794728012553",
+      "producto_referencia": "Banda Depilatoria De Rostro Sensitive",
+      "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794728012553"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794728012553",
+          "producto": "Banda Depilatoria De Rostro Sensitive",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794728012553": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.perfulook.com.ar/productos/depimiel-cera-en-banda-para-el-rostro-sensitive-x-12unid-7794728012553/",
+      "dominio": "www.perfulook.com.ar",
+      "dominio_raiz": "perfulook.com.ar",
+      "ean_buscado": "7794728012553",
+      "producto_referencia": "Banda Depilatoria De Rostro Sensitive",
+      "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794728012553"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794728012553",
+          "producto": "Banda Depilatoria De Rostro Sensitive",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794728012553": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.qogita.com/products/FRmBqEy9ea/rimmel-london-moisture-renew-lipstick-780-camden-brown-lipstick/",
+      "dominio": "www.qogita.com",
+      "dominio_raiz": "qogita.com",
+      "ean_buscado": "3607349610425",
+      "producto_referencia": "Lápiz Labial Rimmel Moisture Renew&lift Lips 780-s/e",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3607349610425"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3607349610425",
+          "producto": "Lápiz Labial Rimmel Moisture Renew&lift Lips 780-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3607349610425": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.redcolon.com.ar/shop/product/always-protectores-diarios-40-unidades-WS2241351",
+      "dominio": "www.redcolon.com.ar",
+      "dominio_raiz": "redcolon.com.ar",
+      "ean_buscado": "7500435167550",
+      "producto_referencia": "Protectores Diarios Always Con Perfume 40 Un",
+      "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7500435167550"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7500435167550",
+          "producto": "Protectores Diarios Always Con Perfume 40 Un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7500435167550": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.news-parfums.com/en/yves-saint-laurent/40641-yves-saint-laurent-black-opium-neon-eau-de-parfum-3614272824966.html",
+      "dominio": "www.news-parfums.com",
+      "dominio_raiz": "news-parfums.com",
+      "ean_buscado": "3614272824966",
+      "producto_referencia": "Perfume De Mujer Yves Saint Laurent Black Opium Neon 30 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3614272824966"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3614272824966",
+          "producto": "Perfume De Mujer Yves Saint Laurent Black Opium Neon 30 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3614272824966": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS817459",
+      "dominio": "www.farmaciasanchezamerica.com.ar",
+      "dominio_raiz": "farmaciasanchezamerica.com.ar",
+      "ean_buscado": "7509546666167",
+      "producto_referencia": "Pasta dental triple acción menta Colgate 180 g",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7509546666167"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7509546666167",
+          "producto": "Pasta dental triple acción menta Colgate 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7509546666167": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasvillegas.com.ar/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS128043",
+      "dominio": "www.farmaciasvillegas.com.ar",
+      "dominio_raiz": "farmaciasvillegas.com.ar",
+      "ean_buscado": "7509546666167",
+      "producto_referencia": "Pasta dental triple acción menta Colgate 180 g",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7509546666167"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7509546666167",
+          "producto": "Pasta dental triple acción menta Colgate 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7509546666167": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.bafarma.com/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS348169",
+      "dominio": "www.bafarma.com",
+      "dominio_raiz": "bafarma.com",
+      "ean_buscado": "7509546666167",
+      "producto_referencia": "Pasta dental triple acción menta Colgate 180 g",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7509546666167"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7509546666167",
+          "producto": "Pasta dental triple acción menta Colgate 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7509546666167": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.cdiscount.com/telephonie/accessoires-portable-gsm/coque-samsung-galaxy-a23-4g-a23-5g-adsorption-magn/f-1442013-chi4712839360533.html",
+      "dominio": "www.cdiscount.com",
+      "dominio_raiz": "cdiscount.com",
+      "ean_buscado": "4712839360533",
+      "producto_referencia": "Sombrilla Playera X 1 Un",
+      "rubro": "Tiempo Libre > Aire Libre y Exterior",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4712839360533"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4712839360533",
+          "producto": "Sombrilla Playera X 1 Un",
+          "rubro": "Tiempo Libre > Aire Libre y Exterior",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4712839360533": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://atmiaregalos.com/product/allador-acero-inoxidable-c-recipiente-contenedor-y-base-antideslizante/",
+      "dominio": "atmiaregalos.com",
+      "dominio_raiz": "atmiaregalos.com",
+      "ean_buscado": "7798149558881",
+      "producto_referencia": "Rallador Acero Con Contenedor",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798149558881"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798149558881",
+          "producto": "Rallador Acero Con Contenedor",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798149558881": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/las-ratitas-1-tres-dos-uno-superpoderes/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9789507324932",
+      "producto_referencia": "Las Ratitas-super Poderes - Planeta",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789507324932"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789507324932",
+          "producto": "Las Ratitas-super Poderes - Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789507324932": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.newcasmont.com/1161-novica-mopa-plana-completa.html",
+      "dominio": "www.newcasmont.com",
+      "dominio_raiz": "newcasmont.com",
+      "ean_buscado": "7896001013322",
+      "producto_referencia": "Mopa Novica Plana/cabo",
+      "rubro": "Limpieza > Accesorios de Limpieza",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7896001013322"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7896001013322",
+          "producto": "Mopa Novica Plana/cabo",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7896001013322": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
