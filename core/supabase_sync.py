@@ -126,9 +126,15 @@ def obtener_cliente_supabase() -> Optional[Client]:
 def obtener_estadisticas_supabase() -> Dict[str, int]:
     persistidas = obtener_metricas_corrida().get("supabase", {})
     return {
-        "filas_subidas": int(persistidas.get("filas_subidas", 0)),
-        "filas_repetidas": int(persistidas.get("filas_repetidas", 0)),
-        "lotes_enviados": int(persistidas.get("lotes_enviados", 0)),
+        "filas_subidas": int(persistidas.get(
+            "filas_subidas", 0
+        )),
+        "filas_repetidas": int(persistidas.get(
+            "filas_repetidas", 0
+        )),
+        "lotes_enviados": int(persistidas.get(
+            "lotes_enviados", 0
+        )),
     }
 
 
