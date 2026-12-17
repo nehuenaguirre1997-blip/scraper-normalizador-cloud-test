@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T06:20:25.389419+00:00",
-  "total_eans_buscados": 3159,
-  "total_urls_candidatas_visitadas": 33136,
-  "total_urls_con_ean_verificado": 4478,
+  "updated_at": "2026-12-17T06:35:29.544886+00:00",
+  "total_eans_buscados": 3199,
+  "total_urls_candidatas_visitadas": 33254,
+  "total_urls_con_ean_verificado": 4490,
   "total_tiendas_distintas": 889,
   "total_urls_en_revision": 190,
   "total_urls_descartadas": 1710,
@@ -5445,7 +5445,7 @@
     {
       "dominio": "centraloeste.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 159,
+      "cantidad_urls_verificadas": 160,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -7729,6 +7729,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.centraloeste.com.ar/7798420160611-crema-corporal-cicatricure-nutricion-x400ml.html",
+          "ean": "7798420160611",
+          "eans_asociados": [
+            "7798420160611"
+          ],
+          "producto": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798420160611": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -7754,7 +7776,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 129,
+      "cantidad_urls_verificadas": 131,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -9514,6 +9536,50 @@
           ],
           "evidencia_ean": {
             "7790150580424": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/crema-cicatricure-hidratacion-nutricion-400ml",
+          "ean": "7798420160611",
+          "eans_asociados": [
+            "7798420160611"
+          ],
+          "producto": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798420160611": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/pulpa-de-tomate-arcor-520g-1",
+          "ean": "7790580650919",
+          "eans_asociados": [
+            "7790580650919"
+          ],
+          "producto": "Pulpa de tomate Arcor 520 g. sin TACC",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580650919": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -18499,7 +18565,7 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 42,
+      "cantidad_urls_verificadas": 43,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -19039,6 +19105,26 @@
           ],
           "evidencia_ean": {
             "7798128671310": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/crema-corporal-hidratacion-nutricion-x-400-ml.html",
+          "ean": "7798420160611",
+          "eans_asociados": [
+            "7798420160611"
+          ],
+          "producto": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798420160611": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -20731,458 +20817,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "saica.com.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 35,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://saica.com.ar/sedal/7235-sedal-acondicionador-190-ml-crema-balance-7791293045863.html",
-          "ean": "7791293045863",
-          "producto": "Acondicionador Sedal crema balance 190 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/aditivos-para-lavado/8257-vivere-suavizante-plancha-facil-900ml-7791290796683.html",
-          "ean": "7791290796683",
-          "producto": "Suavizante para ropa Vivere Plancha Fácil 900 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/salsas/7785-knorr-salsa-pizza-340g-apto-vegano-7794000007987.html",
-          "ean": "7794000007987",
-          "producto": "Salsa pizza Knorr 340 g",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/aditivos-para-lavado/8293-comfort-suavizante-brisa-elegante-500ml-7891150045460.html",
-          "ean": "7891150045460",
-          "producto": "Suavizante Concentrado Comfort Brisa Elegante 500 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/lavandinas/7851-lavandina-en-gel-vim-poder-desinfectante-original-700ml-7791290794955.html",
-          "ean": "7791290794955",
-          "producto": "Lavandina En Gel Vim Original Pod Des 700ml",
-          "rubro": "Limpieza > Lavandinas y Desinfectantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/dr-lemon/3956-dr-lemon-473cc-lata-vodka-7790950202823.html",
-          "ean": "7790950202823",
-          "producto": "Aperitivo Dr Lemon Vodka Con Limón 473 Ml",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/desodorantes-masculinos/8540-axe-aer-bs-dark-temptation-150ml-7791293025797.html",
-          "ean": "7791293025797",
-          "producto": "Desodorante Masculino Body Spray Axe Dark Temptation 150ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/mayonesas/7774-hellmann-s-aderezo-picante-dp-250-grs-7794000008915.html",
-          "ean": "7794000008915",
-          "producto": "Aderezo Sabor Picante 250 Grs Hellmann's",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/caldos-en-cubos/7590-knorr-caldo-carne-c-veg-12-cubos-7794000008533.html",
-          "ean": "7794000008533",
-          "producto": "Caldo de carne Knorr en cubos 12 uni Caldo Knorr de carne deshidratado 12 cubos",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/tratamiento-capilar/8146-sedal-serum-oleo-toque-de-seda-60ml-7891150101777.html",
-          "ean": "7891150101777",
-          "producto": "Sérum oleo Sedal toque de seda 60 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/gelatinas/4202-exquisita-postre-vainilla-80-grs-7790070417893.html",
-          "ean": "7790070417893",
-          "producto": "Postre Exquisita Vainilla 8 porciones 80 Gr",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/pastas-secas-favorita/4577-fideos-favorita-500-grs-dedalitos-7790070321435.html",
-          "ean": "7790070321435",
-          "producto": "Fideos Favorita Dedalitos x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/dr-lemon/4394-dr-lemon-1lts-pomelo-sin-tacc-7790950134896.html",
-          "ean": "7790950134896",
-          "producto": "Vodka Dr. Lemon con Pomelo 1 Lt",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/dove/7449-dove-shampoo-200-ml-regeneracion-extrema-7791293047003.html",
-          "ean": "7791293047003",
-          "producto": "Shampoo Dove Regeneración + Retinol 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/aditivos-para-lavado/7124-vivere-suav-exp-floral-3-l-clasico-dp-7791290796621.html",
-          "ean": "7791290796621",
-          "producto": "Suavizante para ropa Vivere Explosión Floral Doypack 3 lts",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/dr-lemon/6747-dr-lemon-473cc-lata-vodka-pomelo-7790950140859.html",
-          "ean": "7790950140859",
-          "producto": "Dr Lemon con Vodka Pomelo Lata x 473cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/lucchettinis-rellenos/4088-lucchettinis-espinaca-y-queso-500g-7790070317469.html",
-          "ean": "7790070317469",
-          "producto": "Lucchettinis Lucchetti espinaca y queso 500 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/arroz-listo/8323-knorr-risotto-cuatro-quesos-200grs-7794000009578.html",
-          "ean": "7794000009578",
-          "producto": "Risotto Cuatro Quesos X 200 Grs Knorr",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/arroz-listo/8314-knorr-risotto-hongos-200g-7794000009561.html",
-          "ean": "7794000009561",
-          "producto": "Risotto Knorr Hongos 200gr",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/gelatinas/4204-exquisita-postre-reg-ddl-vit-y-zinc-7790070417916.html",
-          "ean": "7790070417916",
-          "producto": "Postre en Polvo Dulce de Leche Exquisita 80 Gr",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/cafe-molido/7763-cafe-arlistan-suave-mas-aroma-170-grs-7790070933638.html",
-          "ean": "7790070933638",
-          "producto": "Café Suave Mas Aroma Arlistan 170 Gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/detergentes-lavavajillas/7308-cif-detergente-bioactive-lima-750-ml-7791290794122.html",
-          "ean": "7791290794122",
-          "producto": "Detergente Cif Bioactive Lima 750 ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/salsas/7784-knorr-salsa-filetto-340g-apto-vegano-7794000008052.html",
-          "ean": "7794000008052",
-          "producto": "Salsa filetto Knorr 340 g",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/pure-de-papas/6955-knorr-pure-papas-listo-nva-form-125-grs-7794000006362.html",
-          "ean": "7794000006362",
-          "producto": "Puré de papas Knorr tradicional listo 125 g",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/aditivos-para-lavado/8182-comfort-suavizante-explocion-lavanda-500ml-7891150090460.html",
-          "ean": "7891150090460",
-          "producto": "Suavizante para ropa Comfort Explosión de Lavanda Botella 500 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/desodorante-inodoro/8004-vim-rimblock-poder-citrus-50g-7791290796102.html",
-          "ean": "7791290796102",
-          "producto": "Canasta para baño Vim Citrus Poder x6 50 grs",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/fideos-listos/8322-knorr-pasta-hongos-200grs-7794000009523.html",
-          "ean": "7794000009523",
-          "producto": "Pasta Hongos X 200 Grs Knorr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/aditivos-para-lavado/8261-comfort-suavizante-brisa-elegante-dp-450ml-7791290795969.html",
-          "ean": "7791290795969",
-          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/pastas-secas-lucchetti/7360-fideo-lucchetti-500-grs-mostachol-7790070336149.html",
-          "ean": "7790070336149",
-          "producto": "Fideos mostacholes N52 Lucchetti rayado 500 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/desodorante-inodoro/7711-esponja-de-bano-calypso-junior-7794440018246.html",
-          "ean": "7794440018246",
-          "producto": "Esponja Calypso natural niños x 1uni",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/lavandinas/7800-vim-desinfeccion-av-mata-s-esfuerzo-500ml-gtl-7791290794993.html",
-          "ean": "7791290794993",
-          "producto": "Limpiador Liquido Desinfección Avanzada X 500 Ml Vim",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/detergentes-lavavajillas/7799-sun-abrillantador-liq-triple-accion-500ml-7791290791954.html",
-          "ean": "7791290791954",
-          "producto": "Abrillantador para Lavavajillas Triple Acción 500 Ml Sun Abrillantador Para Maquina Lavavajilla Sun Triple 500ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/mayonesas/7348-hellmann-s-mayonesa-liviana-118-grs-7794000007079.html",
-          "ean": "7794000007079",
-          "eans_asociados": [
-            "7794000007079"
-          ],
-          "producto": "Mayonesa liviana Hellmanns sachet 118 grs",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7794000007079": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/cepillo-dental/7865-cepillo-dental-close-up-deep-action-medio-x-1-7791293050904.html",
-          "ean": "7791293050904",
-          "eans_asociados": [
-            "7791293050904"
-          ],
-          "producto": "Cepillo Dental Action Medio X 1 U Close Up",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791293050904": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://saica.com.ar/aderezos/7772-savora-mostaza-original-250grs-7794000960435.html",
-          "ean": "7794000960435",
-          "eans_asociados": [
-            "7794000960435"
-          ],
-          "producto": "Mostaza Savora original 250 g doypack",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7794000960435": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791290795969",
-          "nombre": "COMFORT SUAVIZANTE BRISA ELEGANTE DP 450ML",
-          "marca": "Distribuidora SAICA",
-          "precio": "5855.07",
-          "cat1": "LIMPIEZA",
-          "cat2": "ROPA",
-          "imagen": "https://saica.com.ar/5807-large_default/comfort-suavizante-brisa-elegante-dp-450ml.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://saica.com.ar/20-limpieza",
-          "https://saica.com.ar/20050-ropa",
-          "https://saica.com.ar/2005000-aditivos-para-lavado",
-          "https://saica.com.ar/30070-productos-para-afeitarse",
-          "https://saica.com.ar/nuevos-productos"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "superonline.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 35,
+      "cantidad_urls_verificadas": 36,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -21689,6 +21326,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/grasa-bovina-refinada-500-grs-dona-flora",
+          "ean": "7793591040144",
+          "eans_asociados": [
+            "7793591040144"
+          ],
+          "producto": "Grasa Bovina Refinada 500 Grs Doña Flora Grasa Bovina Doña Flora Refinada 500g",
+          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793591040144": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -21707,6 +21366,455 @@
         "urls_categorias_muestra": [
           "/c/lacteos-y-productos-frescos",
           "/como-funciona#categorias"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "saica.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 35,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://saica.com.ar/sedal/7235-sedal-acondicionador-190-ml-crema-balance-7791293045863.html",
+          "ean": "7791293045863",
+          "producto": "Acondicionador Sedal crema balance 190 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/aditivos-para-lavado/8257-vivere-suavizante-plancha-facil-900ml-7791290796683.html",
+          "ean": "7791290796683",
+          "producto": "Suavizante para ropa Vivere Plancha Fácil 900 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/salsas/7785-knorr-salsa-pizza-340g-apto-vegano-7794000007987.html",
+          "ean": "7794000007987",
+          "producto": "Salsa pizza Knorr 340 g",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/aditivos-para-lavado/8293-comfort-suavizante-brisa-elegante-500ml-7891150045460.html",
+          "ean": "7891150045460",
+          "producto": "Suavizante Concentrado Comfort Brisa Elegante 500 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/lavandinas/7851-lavandina-en-gel-vim-poder-desinfectante-original-700ml-7791290794955.html",
+          "ean": "7791290794955",
+          "producto": "Lavandina En Gel Vim Original Pod Des 700ml",
+          "rubro": "Limpieza > Lavandinas y Desinfectantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/dr-lemon/3956-dr-lemon-473cc-lata-vodka-7790950202823.html",
+          "ean": "7790950202823",
+          "producto": "Aperitivo Dr Lemon Vodka Con Limón 473 Ml",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/desodorantes-masculinos/8540-axe-aer-bs-dark-temptation-150ml-7791293025797.html",
+          "ean": "7791293025797",
+          "producto": "Desodorante Masculino Body Spray Axe Dark Temptation 150ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/mayonesas/7774-hellmann-s-aderezo-picante-dp-250-grs-7794000008915.html",
+          "ean": "7794000008915",
+          "producto": "Aderezo Sabor Picante 250 Grs Hellmann's",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/caldos-en-cubos/7590-knorr-caldo-carne-c-veg-12-cubos-7794000008533.html",
+          "ean": "7794000008533",
+          "producto": "Caldo de carne Knorr en cubos 12 uni Caldo Knorr de carne deshidratado 12 cubos",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/tratamiento-capilar/8146-sedal-serum-oleo-toque-de-seda-60ml-7891150101777.html",
+          "ean": "7891150101777",
+          "producto": "Sérum oleo Sedal toque de seda 60 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/gelatinas/4202-exquisita-postre-vainilla-80-grs-7790070417893.html",
+          "ean": "7790070417893",
+          "producto": "Postre Exquisita Vainilla 8 porciones 80 Gr",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/pastas-secas-favorita/4577-fideos-favorita-500-grs-dedalitos-7790070321435.html",
+          "ean": "7790070321435",
+          "producto": "Fideos Favorita Dedalitos x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/dr-lemon/4394-dr-lemon-1lts-pomelo-sin-tacc-7790950134896.html",
+          "ean": "7790950134896",
+          "producto": "Vodka Dr. Lemon con Pomelo 1 Lt",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/dove/7449-dove-shampoo-200-ml-regeneracion-extrema-7791293047003.html",
+          "ean": "7791293047003",
+          "producto": "Shampoo Dove Regeneración + Retinol 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/aditivos-para-lavado/7124-vivere-suav-exp-floral-3-l-clasico-dp-7791290796621.html",
+          "ean": "7791290796621",
+          "producto": "Suavizante para ropa Vivere Explosión Floral Doypack 3 lts",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/dr-lemon/6747-dr-lemon-473cc-lata-vodka-pomelo-7790950140859.html",
+          "ean": "7790950140859",
+          "producto": "Dr Lemon con Vodka Pomelo Lata x 473cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/lucchettinis-rellenos/4088-lucchettinis-espinaca-y-queso-500g-7790070317469.html",
+          "ean": "7790070317469",
+          "producto": "Lucchettinis Lucchetti espinaca y queso 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/arroz-listo/8323-knorr-risotto-cuatro-quesos-200grs-7794000009578.html",
+          "ean": "7794000009578",
+          "producto": "Risotto Cuatro Quesos X 200 Grs Knorr",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/arroz-listo/8314-knorr-risotto-hongos-200g-7794000009561.html",
+          "ean": "7794000009561",
+          "producto": "Risotto Knorr Hongos 200gr",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/gelatinas/4204-exquisita-postre-reg-ddl-vit-y-zinc-7790070417916.html",
+          "ean": "7790070417916",
+          "producto": "Postre en Polvo Dulce de Leche Exquisita 80 Gr",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/cafe-molido/7763-cafe-arlistan-suave-mas-aroma-170-grs-7790070933638.html",
+          "ean": "7790070933638",
+          "producto": "Café Suave Mas Aroma Arlistan 170 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/detergentes-lavavajillas/7308-cif-detergente-bioactive-lima-750-ml-7791290794122.html",
+          "ean": "7791290794122",
+          "producto": "Detergente Cif Bioactive Lima 750 ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/salsas/7784-knorr-salsa-filetto-340g-apto-vegano-7794000008052.html",
+          "ean": "7794000008052",
+          "producto": "Salsa filetto Knorr 340 g",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/pure-de-papas/6955-knorr-pure-papas-listo-nva-form-125-grs-7794000006362.html",
+          "ean": "7794000006362",
+          "producto": "Puré de papas Knorr tradicional listo 125 g",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/aditivos-para-lavado/8182-comfort-suavizante-explocion-lavanda-500ml-7891150090460.html",
+          "ean": "7891150090460",
+          "producto": "Suavizante para ropa Comfort Explosión de Lavanda Botella 500 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/desodorante-inodoro/8004-vim-rimblock-poder-citrus-50g-7791290796102.html",
+          "ean": "7791290796102",
+          "producto": "Canasta para baño Vim Citrus Poder x6 50 grs",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/fideos-listos/8322-knorr-pasta-hongos-200grs-7794000009523.html",
+          "ean": "7794000009523",
+          "producto": "Pasta Hongos X 200 Grs Knorr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/aditivos-para-lavado/8261-comfort-suavizante-brisa-elegante-dp-450ml-7791290795969.html",
+          "ean": "7791290795969",
+          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/pastas-secas-lucchetti/7360-fideo-lucchetti-500-grs-mostachol-7790070336149.html",
+          "ean": "7790070336149",
+          "producto": "Fideos mostacholes N52 Lucchetti rayado 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/desodorante-inodoro/7711-esponja-de-bano-calypso-junior-7794440018246.html",
+          "ean": "7794440018246",
+          "producto": "Esponja Calypso natural niños x 1uni",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/lavandinas/7800-vim-desinfeccion-av-mata-s-esfuerzo-500ml-gtl-7791290794993.html",
+          "ean": "7791290794993",
+          "producto": "Limpiador Liquido Desinfección Avanzada X 500 Ml Vim",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/detergentes-lavavajillas/7799-sun-abrillantador-liq-triple-accion-500ml-7791290791954.html",
+          "ean": "7791290791954",
+          "producto": "Abrillantador para Lavavajillas Triple Acción 500 Ml Sun Abrillantador Para Maquina Lavavajilla Sun Triple 500ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/mayonesas/7348-hellmann-s-mayonesa-liviana-118-grs-7794000007079.html",
+          "ean": "7794000007079",
+          "eans_asociados": [
+            "7794000007079"
+          ],
+          "producto": "Mayonesa liviana Hellmanns sachet 118 grs",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794000007079": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/cepillo-dental/7865-cepillo-dental-close-up-deep-action-medio-x-1-7791293050904.html",
+          "ean": "7791293050904",
+          "eans_asociados": [
+            "7791293050904"
+          ],
+          "producto": "Cepillo Dental Action Medio X 1 U Close Up",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791293050904": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/aderezos/7772-savora-mostaza-original-250grs-7794000960435.html",
+          "ean": "7794000960435",
+          "eans_asociados": [
+            "7794000960435"
+          ],
+          "producto": "Mostaza Savora original 250 g doypack",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794000960435": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791290795969",
+          "nombre": "COMFORT SUAVIZANTE BRISA ELEGANTE DP 450ML",
+          "marca": "Distribuidora SAICA",
+          "precio": "5855.07",
+          "cat1": "LIMPIEZA",
+          "cat2": "ROPA",
+          "imagen": "https://saica.com.ar/5807-large_default/comfort-suavizante-brisa-elegante-dp-450ml.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://saica.com.ar/20-limpieza",
+          "https://saica.com.ar/20050-ropa",
+          "https://saica.com.ar/2005000-aditivos-para-lavado",
+          "https://saica.com.ar/30070-productos-para-afeitarse",
+          "https://saica.com.ar/nuevos-productos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -27471,7 +27579,7 @@
     {
       "dominio": "mishkaobjetos.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 22,
+      "cantidad_urls_verificadas": 23,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -27780,6 +27888,27 @@
           ],
           "evidencia_ean": {
             "7799059056955": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://mishkaobjetos.com/producto/plato-playo-camden-27-cm",
+          "ean": "7799059049582",
+          "eans_asociados": [
+            "7799059049582"
+          ],
+          "producto": "Plato playo Mishka camden 27 cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799059049582": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -37980,6 +38109,199 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "loonytoys.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 11,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-hippo-attack-hipopotamo-muerde-cod-2498/",
+          "ean": "7798310074981",
+          "producto": "Juego hippo attack",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/stumble-guys-peluche-20-cm-original-cod-sg7012-meowmer/",
+          "ean": "7290117588895",
+          "producto": "Peluches personaje stumble de 20 cm (Modelos Surtidos)",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/spiderman-fliper-marvel-pinbal-ditoys-cod-1554/",
+          "ean": "7798142965549",
+          "producto": "Juego flipper spiderman 1 u",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/rondi-cocina-con-horno-nueva-kitchen-cod-3083/",
+          "ean": "7797161030832",
+          "producto": "Cocina Rondi Kitchen",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-ludo-disney-stitch-cubilet-automatico-cod-2943/",
+          "ean": "7798310079436",
+          "producto": "Juego ludo Stitch",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/bicicleta-infanti-de-paseo-rodado-16-cod-3505-rosa/",
+          "ean": "7898322525546",
+          "producto": "Bicicleta de paseo r16 Infanti con cantimplora",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/set-elite-force-jeep-de-combate-con-figura-cod-2692/",
+          "ean": "7798310076923",
+          "producto": "Jeep de combate Elite Force",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/reloj-digital-proyector-cars-ditoys-cod-2503/",
+          "ean": "7798310075032",
+          "eans_asociados": [
+            "7798310075032"
+          ],
+          "producto": "Reloj Proyector Cars",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310075032": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/disney-toy-story-titeres-de-dedo-finger-puppet-cod-3043/",
+          "ean": "7798453520437",
+          "eans_asociados": [
+            "7798453520437"
+          ],
+          "producto": "Muñecos Ditoys Toy Story Finger Puppet 5 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798453520437": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/reloj-digital-nerf-5-funciones-cod-nerj6/",
+          "ean": "4893825030781",
+          "eans_asociados": [
+            "4893825030781"
+          ],
+          "producto": "Reloj Digital 5 Funciones Nerf Intek",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4893825030781": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/vehiculos-desarmable-co-destornillador-cod-2827-moto/",
+          "ean": "7798310078279",
+          "eans_asociados": [
+            "7798310078279"
+          ],
+          "producto": "Vehículos Desarmables Ditoys Mon Petit Surtido",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310078279": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7798310074981",
+          "nombre": "JUEGO DE MESA HIPPO ATTACK HIPOPOTAMO MUERDE COD 2498",
+          "marca": "DITOYS",
+          "precio": "22950.00",
+          "cat1": "JUGUETES Y JUEGOS",
+          "cat2": "JUEGOS DE MESA",
+          "imagen": "//acdn-us.mitiendanube.com/stores/007/302/444/products/1770988555152-fbdd44d05bd20d18bc17710357651296-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://loonytoys.com.ar/juguetes-y-juegos/",
+          "https://loonytoys.com.ar/juguetes-y-juegos/juegos-de-mesa/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "universobinario.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 10,
@@ -39729,177 +40051,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "loonytoys.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 10,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-hippo-attack-hipopotamo-muerde-cod-2498/",
-          "ean": "7798310074981",
-          "producto": "Juego hippo attack",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/stumble-guys-peluche-20-cm-original-cod-sg7012-meowmer/",
-          "ean": "7290117588895",
-          "producto": "Peluches personaje stumble de 20 cm (Modelos Surtidos)",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/spiderman-fliper-marvel-pinbal-ditoys-cod-1554/",
-          "ean": "7798142965549",
-          "producto": "Juego flipper spiderman 1 u",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/rondi-cocina-con-horno-nueva-kitchen-cod-3083/",
-          "ean": "7797161030832",
-          "producto": "Cocina Rondi Kitchen",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-ludo-disney-stitch-cubilet-automatico-cod-2943/",
-          "ean": "7798310079436",
-          "producto": "Juego ludo Stitch",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/bicicleta-infanti-de-paseo-rodado-16-cod-3505-rosa/",
-          "ean": "7898322525546",
-          "producto": "Bicicleta de paseo r16 Infanti con cantimplora",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/set-elite-force-jeep-de-combate-con-figura-cod-2692/",
-          "ean": "7798310076923",
-          "producto": "Jeep de combate Elite Force",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/reloj-digital-proyector-cars-ditoys-cod-2503/",
-          "ean": "7798310075032",
-          "eans_asociados": [
-            "7798310075032"
-          ],
-          "producto": "Reloj Proyector Cars",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798310075032": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/disney-toy-story-titeres-de-dedo-finger-puppet-cod-3043/",
-          "ean": "7798453520437",
-          "eans_asociados": [
-            "7798453520437"
-          ],
-          "producto": "Muñecos Ditoys Toy Story Finger Puppet 5 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798453520437": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/reloj-digital-nerf-5-funciones-cod-nerj6/",
-          "ean": "4893825030781",
-          "eans_asociados": [
-            "4893825030781"
-          ],
-          "producto": "Reloj Digital 5 Funciones Nerf Intek",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4893825030781": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7798310074981",
-          "nombre": "JUEGO DE MESA HIPPO ATTACK HIPOPOTAMO MUERDE COD 2498",
-          "marca": "DITOYS",
-          "precio": "22950.00",
-          "cat1": "JUGUETES Y JUEGOS",
-          "cat2": "JUEGOS DE MESA",
-          "imagen": "//acdn-us.mitiendanube.com/stores/007/302/444/products/1770988555152-fbdd44d05bd20d18bc17710357651296-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://loonytoys.com.ar/juguetes-y-juegos/",
-          "https://loonytoys.com.ar/juguetes-y-juegos/juegos-de-mesa/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -41433,6 +41584,178 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "diy.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 9,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.diy.com/departments/intex-queen-dura-beam-prestige-airbed-with-battery-pump/6941057418438_BQ.prd",
+          "ean": "6941057418438",
+          "producto": "Colchón Inflable Intex Dura-Beam 152 X 203 X 25 Cm 26120/3",
+          "rubro": "Juguetería y Tiempo Libre > Camping y Aire Libre",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.diy.com/departments/curver-cat-litter-box-antharcite/3253920615008_BQ.prd",
+          "ean": "3253920615008",
+          "producto": "Litera para gato Ketter (Modelos Surtidos)",
+          "rubro": "Mascotas > Accesorios y Cuidado para Perros",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.diy.com/departments/jbl-tune-flex-in-ear-bluetooth-headphones-water-resistant-noise-cancelling-earphones-with-32-hours-of-battery-life-white/6925281930584_BQ.prd",
+          "ean": "6925281930584",
+          "producto": "Auriculares earbud JBL tune flex blanco",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.diy.com/departments/intex-swim-center-shootin-hoops-family-pool/6941057417233_BQ.prd",
+          "ean": "6941057417233",
+          "producto": "Pileta Inflable Intex Con Aro De Basquet 257x188x130 Cm 25046/5",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.diy.com/departments/amd-ryzensets-5-7600-processor-radeon-graphics-integrated-6-cores/0730143314572_BQ.prd",
+          "ean": "0730143314572",
+          "producto": "Procesador AMD Ryzen 5 7600 AM5 Con Video Integrado y Cooler",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.diy.com/departments/reebok-level-4-power-tube-for-strength-training-and-rehabilitation-156cm-resistance-band/5055436115045_BQ.prd",
+          "ean": "5055436115045",
+          "producto": "Banda Elastica Agarre Reebok Entrenamiento Heavy",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.diy.com/departments/kitchenaid-mixing-and-measuring-bowl-with-handle-black/5057982067021_BQ.prd",
+          "ean": "5057982067021",
+          "eans_asociados": [
+            "5057982067021"
+          ],
+          "producto": "Jarra Medidora 1,9 Lts Plástico Kitchenaid",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5057982067021": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.diy.com/departments/bestway-round-3-ring-inflatable-baby-boat-float-for-toddlers-ages-0-12-months/6941607320297_BQ.prd",
+          "ean": "6941607320297",
+          "eans_asociados": [
+            "6941607320297"
+          ],
+          "producto": "Asiento Inflable Triple Anillo Para Bebés 68cm Bestway",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6941607320297": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.diy.com/departments/keter-go-bar-vintage-green-plastic-cool-stool/7290112640499_BQ.prd",
+          "ean": "7290112640499",
+          "eans_asociados": [
+            "7290112640499"
+          ],
+          "producto": "Frapera Keter cool bar",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7290112640499": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6941057418438",
+          "nombre": "Intex QUEEN DURA-BEAM PRESTIGE AIRBED WITH BATTERY PUMP",
+          "marca": "Intex",
+          "precio": "null",
+          "cat1": "Outdoor & Garden",
+          "cat2": "Camping",
+          "imagen": "https://media.diy.com/is/image/KingfisherDigital/intex-queen-dura-beam-prestige-airbed-with-battery-pump~6941057418438_01c_MP?$MOB_PREV$&amp;$width=1200&amp;$height=1200"
+        },
+        "urls_categorias_muestra": [
+          "/departments/outdoor-garden/DIY780276.cat",
+          "/outdoor-garden/camping.cat",
+          "/outdoor-garden/camping/sleeping-equipment.cat",
+          "/outdoor-garden/camping/sleeping-equipment/air-beds.cat"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "coca-cola.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 8,
@@ -42530,156 +42853,6 @@
         "urls_categorias_muestra": [
           "/categories/health-beauty/fragrance/",
           "/categories/health-beauty/makeup/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "diy.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 8,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.diy.com/departments/intex-queen-dura-beam-prestige-airbed-with-battery-pump/6941057418438_BQ.prd",
-          "ean": "6941057418438",
-          "producto": "Colchón Inflable Intex Dura-Beam 152 X 203 X 25 Cm 26120/3",
-          "rubro": "Juguetería y Tiempo Libre > Camping y Aire Libre",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.diy.com/departments/curver-cat-litter-box-antharcite/3253920615008_BQ.prd",
-          "ean": "3253920615008",
-          "producto": "Litera para gato Ketter (Modelos Surtidos)",
-          "rubro": "Mascotas > Accesorios y Cuidado para Perros",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.diy.com/departments/jbl-tune-flex-in-ear-bluetooth-headphones-water-resistant-noise-cancelling-earphones-with-32-hours-of-battery-life-white/6925281930584_BQ.prd",
-          "ean": "6925281930584",
-          "producto": "Auriculares earbud JBL tune flex blanco",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.diy.com/departments/intex-swim-center-shootin-hoops-family-pool/6941057417233_BQ.prd",
-          "ean": "6941057417233",
-          "producto": "Pileta Inflable Intex Con Aro De Basquet 257x188x130 Cm 25046/5",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.diy.com/departments/amd-ryzensets-5-7600-processor-radeon-graphics-integrated-6-cores/0730143314572_BQ.prd",
-          "ean": "0730143314572",
-          "producto": "Procesador AMD Ryzen 5 7600 AM5 Con Video Integrado y Cooler",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.diy.com/departments/reebok-level-4-power-tube-for-strength-training-and-rehabilitation-156cm-resistance-band/5055436115045_BQ.prd",
-          "ean": "5055436115045",
-          "producto": "Banda Elastica Agarre Reebok Entrenamiento Heavy",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.diy.com/departments/kitchenaid-mixing-and-measuring-bowl-with-handle-black/5057982067021_BQ.prd",
-          "ean": "5057982067021",
-          "eans_asociados": [
-            "5057982067021"
-          ],
-          "producto": "Jarra Medidora 1,9 Lts Plástico Kitchenaid",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5057982067021": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.diy.com/departments/bestway-round-3-ring-inflatable-baby-boat-float-for-toddlers-ages-0-12-months/6941607320297_BQ.prd",
-          "ean": "6941607320297",
-          "eans_asociados": [
-            "6941607320297"
-          ],
-          "producto": "Asiento Inflable Triple Anillo Para Bebés 68cm Bestway",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6941607320297": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6941057418438",
-          "nombre": "Intex QUEEN DURA-BEAM PRESTIGE AIRBED WITH BATTERY PUMP",
-          "marca": "Intex",
-          "precio": "null",
-          "cat1": "Outdoor & Garden",
-          "cat2": "Camping",
-          "imagen": "https://media.diy.com/is/image/KingfisherDigital/intex-queen-dura-beam-prestige-airbed-with-battery-pump~6941057418438_01c_MP?$MOB_PREV$&amp;$width=1200&amp;$height=1200"
-        },
-        "urls_categorias_muestra": [
-          "/departments/outdoor-garden/DIY780276.cat",
-          "/outdoor-garden/camping.cat",
-          "/outdoor-garden/camping/sleeping-equipment.cat",
-          "/outdoor-garden/camping/sleeping-equipment/air-beds.cat"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -46914,6 +47087,143 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "mitrelibreria.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mitrelibreria.com.ar/productos/flokys-heroes-de-la-ciudad-zizfj/",
+          "ean": "7797336020309",
+          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mitrelibreria.com.ar/productos/cuaderno-a5-nat-rayado/?entry_path=category",
+          "ean": "7791762002144",
+          "producto": "Cuaderno 16x21 Ledesma Nat Tapa Blanda 70h Rayadas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mitrelibreria.com.ar/productos/agenda-pocket-cosida-mooving-spring-1cc5h/",
+          "ean": "7798166461607",
+          "eans_asociados": [
+            "7798166461607"
+          ],
+          "producto": "Agenda Pocket Ink-s/e",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798166461607": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mitrelibreria.com.ar/productos/etiqueta-mooving-x-12-harry-potter-42jit/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mitrelibreria.com.ar/productos/titeres-de-dedo-toy-story-13803/",
+          "ean": "7798453520437",
+          "eans_asociados": [
+            "7798453520437"
+          ],
+          "producto": "Muñecos Ditoys Toy Story Finger Puppet 5 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798453520437": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mitrelibreria.com.ar/productos/acuarela-filgo-x12/",
+          "ean": "7795513075197",
+          "eans_asociados": [
+            "7795513075197"
+          ],
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513075197": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7797336020309",
+          "nombre": "FLOKYS HEROES DE LA CIUDAD",
+          "marca": "",
+          "precio": "25400",
+          "cat1": "JUGUETERIA",
+          "cat2": "JUGUETES POR EDADES",
+          "imagen": "//acdn-us.mitiendanube.com/stores/001/742/756/products/97-984511ad7743ec9ace17620584744406-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://mitrelibreria.com.ar/todos-los-productos/jugueteria/",
+          "https://mitrelibreria.com.ar/todos-los-productos/jugueteria/juguetes-por-edades/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -49131,122 +49441,6 @@
           "/collections/night-creams",
           "/collections/face-creams",
           "/collections/moisturizers"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "mitrelibreria.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://mitrelibreria.com.ar/productos/flokys-heroes-de-la-ciudad-zizfj/",
-          "ean": "7797336020309",
-          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mitrelibreria.com.ar/productos/cuaderno-a5-nat-rayado/?entry_path=category",
-          "ean": "7791762002144",
-          "producto": "Cuaderno 16x21 Ledesma Nat Tapa Blanda 70h Rayadas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mitrelibreria.com.ar/productos/agenda-pocket-cosida-mooving-spring-1cc5h/",
-          "ean": "7798166461607",
-          "eans_asociados": [
-            "7798166461607"
-          ],
-          "producto": "Agenda Pocket Ink-s/e",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798166461607": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mitrelibreria.com.ar/productos/etiqueta-mooving-x-12-harry-potter-42jit/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mitrelibreria.com.ar/productos/titeres-de-dedo-toy-story-13803/",
-          "ean": "7798453520437",
-          "eans_asociados": [
-            "7798453520437"
-          ],
-          "producto": "Muñecos Ditoys Toy Story Finger Puppet 5 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798453520437": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7797336020309",
-          "nombre": "FLOKYS HEROES DE LA CIUDAD",
-          "marca": "",
-          "precio": "25400",
-          "cat1": "JUGUETERIA",
-          "cat2": "JUGUETES POR EDADES",
-          "imagen": "//acdn-us.mitiendanube.com/stores/001/742/756/products/97-984511ad7743ec9ace17620584744406-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://mitrelibreria.com.ar/todos-los-productos/jugueteria/",
-          "https://mitrelibreria.com.ar/todos-los-productos/jugueteria/juguetes-por-edades/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -53349,6 +53543,198 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "rimoldimayorista.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/poett-desodorante-de-ambiente-360ml-31844.html",
+          "ean": "7793253004231",
+          "producto": "Desodorante de ambiente Poett frescura de lavanda en aerosol 360 ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/bull-dog-regaliz-acido-x-18gr-tutti-frutti-117030.html",
+          "ean": "7798186034751",
+          "producto": "Caramelos Bull Dog Sabor Tutti Frutti 18 G",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/dale-maria-galletitas-livianas-sabor-vainilla-145gr-120090.html",
+          "ean": "7798113151599",
+          "eans_asociados": [
+            "7798113151599"
+          ],
+          "producto": "Galletitas Dale María vainilla 145 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798113151599": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/filgo-acuarela-12u-27976.html",
+          "ean": "7795513075197",
+          "eans_asociados": [
+            "7795513075197"
+          ],
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513075197": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7793253004231",
+          "nombre": "Poett Desodorante de Ambiente 360ml",
+          "marca": "Poett",
+          "precio": "3153.00",
+          "cat1": "Limpieza",
+          "cat2": "Aromatizantes de Ambientes",
+          "imagen": "https://www.rimoldimayorista.com.ar/datos/uploads/poett-aer-614c9caf83887_thumbnail.png"
+        },
+        "urls_categorias_muestra": [
+          "/categorias/fiestas-2026-c5469.html",
+          "/categorias/comestibles-c4788.html",
+          "/categorias/limpieza-c4789.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "tolken.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://tolken.com.ar/categoria/58955813539207972/store/209",
+          "ean": "7795513075883",
+          "producto": "Microfibra Liner 038 0.4 Surtido Estuche 20 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tolken.com.ar/store/2867",
+          "ean": "7795513053447",
+          "producto": "Resaltadores X 4 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tolken.com.ar/store/5031",
+          "ean": "7799133025464",
+          "eans_asociados": [
+            "7799133025464"
+          ],
+          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133025464": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tolken.com.ar/store/2209",
+          "ean": "7795513075197",
+          "eans_asociados": [
+            "7795513075197"
+          ],
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513075197": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7795513075883",
+          "nombre": "Microfibras Filgo Liner 038 Surtidos x20",
+          "marca": "TOLKEN SRL",
+          "precio": "0",
+          "cat1": "",
+          "cat2": "",
+          "imagen": "https://bunny-cdn.ventasxmayor.com/public/6034119870990279/1778600260471-779551307588302.jpeg"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "mercadodelago.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 3,
@@ -55628,81 +56014,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "rimoldimayorista.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/poett-desodorante-de-ambiente-360ml-31844.html",
-          "ean": "7793253004231",
-          "producto": "Desodorante de ambiente Poett frescura de lavanda en aerosol 360 ml",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/bull-dog-regaliz-acido-x-18gr-tutti-frutti-117030.html",
-          "ean": "7798186034751",
-          "producto": "Caramelos Bull Dog Sabor Tutti Frutti 18 G",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/dale-maria-galletitas-livianas-sabor-vainilla-145gr-120090.html",
-          "ean": "7798113151599",
-          "eans_asociados": [
-            "7798113151599"
-          ],
-          "producto": "Galletitas Dale María vainilla 145 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798113151599": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7793253004231",
-          "nombre": "Poett Desodorante de Ambiente 360ml",
-          "marca": "Poett",
-          "precio": "3153.00",
-          "cat1": "Limpieza",
-          "cat2": "Aromatizantes de Ambientes",
-          "imagen": "https://www.rimoldimayorista.com.ar/datos/uploads/poett-aer-614c9caf83887_thumbnail.png"
-        },
-        "urls_categorias_muestra": [
-          "/categorias/fiestas-2026-c5469.html",
-          "/categorias/comestibles-c4788.html",
-          "/categorias/limpieza-c4789.html"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "somosmobu.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 3,
@@ -57488,80 +57799,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "tolken.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://tolken.com.ar/categoria/58955813539207972/store/209",
-          "ean": "7795513075883",
-          "producto": "Microfibra Liner 038 0.4 Surtido Estuche 20 Un Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tolken.com.ar/store/2867",
-          "ean": "7795513053447",
-          "producto": "Resaltadores X 4 Un Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tolken.com.ar/store/5031",
-          "ean": "7799133025464",
-          "eans_asociados": [
-            "7799133025464"
-          ],
-          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133025464": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7795513075883",
-          "nombre": "Microfibras Filgo Liner 038 Surtidos x20",
-          "marca": "TOLKEN SRL",
-          "precio": "0",
-          "cat1": "",
-          "cat2": "",
-          "imagen": "https://bunny-cdn.ventasxmayor.com/public/6034119870990279/1778600260471-779551307588302.jpeg"
-        },
-        "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "satelectronica.com.ar",
       "plataforma": "Next.js / React",
       "cantidad_urls_verificadas": 3,
@@ -58474,6 +58711,104 @@
           "https://emama.com.ar/categoria-producto/hora-del-bano/acondicionador/",
           "https://emama.com.ar/categoria-producto/panales/",
           "https://emama.com.ar/categoria-producto/nutricion-infantil/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "laconcepcionera.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7798100967073-tiza-escolar-blanca-filgo-x10-en-blister-z6m4o/",
+          "ean": "7798100967073",
+          "eans_asociados": [
+            "7798100967073"
+          ],
+          "producto": "Tizas escolares Filgo Pinto blancas 10 uni",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100967073": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7450077120577-muneca-tiny-pastelera-c-accesorios-en-caja-55859-9jt42/",
+          "ean": "7450077120577",
+          "eans_asociados": [
+            "7450077120577"
+          ],
+          "producto": "Muñeca Tiniy Pastelera Con Accesorios Sebigus",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077120577": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7795513075197-acuarelas-filgo-x12-a7sf0/",
+          "ean": "7795513075197",
+          "eans_asociados": [
+            "7795513075197"
+          ],
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513075197": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798100967073",
+          "nombre": "7798100967073 - TIZA ESCOLAR BLANCA FILGO X10 EN BLISTER",
+          "marca": "FILGO",
+          "precio": "587,00",
+          "cat1": "LIBRERÍA",
+          "cat2": "LÁPICES / LAPICERAS / CRAYONES",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/003/824/316/products/7798100967073-3947b6a40d69caa72f17913229316913-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.laconcepcionera.com.ar/libreria/",
+          "https://www.laconcepcionera.com.ar/libreria/lapices-y-lapiceras/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -64177,82 +64512,6 @@
           "https://www.traslospasos.com.ar/catalogo/promociones-sitio-web/promo-f/",
           "https://www.traslospasos.com.ar/catalogo/ofertas/",
           "https://www.traslospasos.com.ar/catalogo/ficcion-narrativa/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "laconcepcionera.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7798100967073-tiza-escolar-blanca-filgo-x10-en-blister-z6m4o/",
-          "ean": "7798100967073",
-          "eans_asociados": [
-            "7798100967073"
-          ],
-          "producto": "Tizas escolares Filgo Pinto blancas 10 uni",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100967073": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7450077120577-muneca-tiny-pastelera-c-accesorios-en-caja-55859-9jt42/",
-          "ean": "7450077120577",
-          "eans_asociados": [
-            "7450077120577"
-          ],
-          "producto": "Muñeca Tiniy Pastelera Con Accesorios Sebigus",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077120577": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798100967073",
-          "nombre": "7798100967073 - TIZA ESCOLAR BLANCA FILGO X10 EN BLISTER",
-          "marca": "FILGO",
-          "precio": "587,00",
-          "cat1": "LIBRERÍA",
-          "cat2": "LÁPICES / LAPICERAS / CRAYONES",
-          "imagen": "https://dcdn-us.mitiendanube.com/stores/003/824/316/products/7798100967073-3947b6a40d69caa72f17913229316913-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.laconcepcionera.com.ar/libreria/",
-          "https://www.laconcepcionera.com.ar/libreria/lapices-y-lapiceras/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -185851,6 +186110,504 @@
       ],
       "evidencia_ean": {
         "7794851001011": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.centraloeste.com.ar/7798420160611-crema-corporal-cicatricure-nutricion-x400ml.html",
+      "dominio": "www.centraloeste.com.ar",
+      "dominio_raiz": "centraloeste.com.ar",
+      "ean_buscado": "7798420160611",
+      "producto_referencia": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798420160611"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798420160611",
+          "producto": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798420160611": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/crema-cicatricure-hidratacion-nutricion-400ml",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7798420160611",
+      "producto_referencia": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798420160611"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798420160611",
+          "producto": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798420160611": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/crema-corporal-hidratacion-nutricion-x-400-ml.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7798420160611",
+      "producto_referencia": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798420160611"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798420160611",
+          "producto": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798420160611": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.diy.com/departments/keter-go-bar-vintage-green-plastic-cool-stool/7290112640499_BQ.prd",
+      "dominio": "www.diy.com",
+      "dominio_raiz": "diy.com",
+      "ean_buscado": "7290112640499",
+      "producto_referencia": "Frapera Keter cool bar",
+      "rubro": "Hogar y Bazar > Jardín y Exteriores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7290112640499"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7290112640499",
+          "producto": "Frapera Keter cool bar",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7290112640499": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.laconcepcionera.com.ar/productos/7795513075197-acuarelas-filgo-x12-a7sf0/",
+      "dominio": "www.laconcepcionera.com.ar",
+      "dominio_raiz": "laconcepcionera.com.ar",
+      "ean_buscado": "7795513075197",
+      "producto_referencia": "Acuarelas Escolares 12 Un Filgo",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7795513075197"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7795513075197",
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7795513075197": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://tolken.com.ar/store/2209",
+      "dominio": "tolken.com.ar",
+      "dominio_raiz": "tolken.com.ar",
+      "ean_buscado": "7795513075197",
+      "producto_referencia": "Acuarelas Escolares 12 Un Filgo",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7795513075197"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7795513075197",
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7795513075197": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://mitrelibreria.com.ar/productos/acuarela-filgo-x12/",
+      "dominio": "mitrelibreria.com.ar",
+      "dominio_raiz": "mitrelibreria.com.ar",
+      "ean_buscado": "7795513075197",
+      "producto_referencia": "Acuarelas Escolares 12 Un Filgo",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7795513075197"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7795513075197",
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7795513075197": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.rimoldimayorista.com.ar/categorias/filgo-acuarela-12u-27976.html",
+      "dominio": "www.rimoldimayorista.com.ar",
+      "dominio_raiz": "rimoldimayorista.com.ar",
+      "ean_buscado": "7795513075197",
+      "producto_referencia": "Acuarelas Escolares 12 Un Filgo",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7795513075197"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7795513075197",
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7795513075197": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://mishkaobjetos.com/producto/plato-playo-camden-27-cm",
+      "dominio": "mishkaobjetos.com",
+      "dominio_raiz": "mishkaobjetos.com",
+      "ean_buscado": "7799059049582",
+      "producto_referencia": "Plato playo Mishka camden 27 cm",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": false,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799059049582"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799059049582",
+          "producto": "Plato playo Mishka camden 27 cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799059049582": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://superonline.ar/p/grasa-bovina-refinada-500-grs-dona-flora",
+      "dominio": "superonline.ar",
+      "dominio_raiz": "superonline.ar",
+      "ean_buscado": "7793591040144",
+      "producto_referencia": "Grasa Bovina Refinada 500 Grs Doña Flora Grasa Bovina Doña Flora Refinada 500g",
+      "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793591040144"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793591040144",
+          "producto": "Grasa Bovina Refinada 500 Grs Doña Flora Grasa Bovina Doña Flora Refinada 500g",
+          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793591040144": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://loonytoys.com.ar/productos/vehiculos-desarmable-co-destornillador-cod-2827-moto/",
+      "dominio": "loonytoys.com.ar",
+      "dominio_raiz": "loonytoys.com.ar",
+      "ean_buscado": "7798310078279",
+      "producto_referencia": "Vehículos Desarmables Ditoys Mon Petit Surtido",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798310078279"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798310078279",
+          "producto": "Vehículos Desarmables Ditoys Mon Petit Surtido",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798310078279": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/pulpa-de-tomate-arcor-520g-1",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7790580650919",
+      "producto_referencia": "Pulpa de tomate Arcor 520 g. sin TACC",
+      "rubro": "Almacén > Salsas y Tomates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580650919"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580650919",
+          "producto": "Pulpa de tomate Arcor 520 g. sin TACC",
+          "rubro": "Almacén > Salsas y Tomates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580650919": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
         }
