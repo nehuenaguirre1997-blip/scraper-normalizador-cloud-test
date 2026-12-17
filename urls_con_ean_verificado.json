@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T20:50:28.859890+00:00",
-  "total_eans_buscados": 5155,
-  "total_urls_candidatas_visitadas": 40225,
-  "total_urls_con_ean_verificado": 5122,
+  "updated_at": "2026-12-17T21:06:21.269417+00:00",
+  "total_eans_buscados": 5195,
+  "total_urls_candidatas_visitadas": 40389,
+  "total_urls_con_ean_verificado": 5130,
   "total_tiendas_distintas": 959,
-  "total_urls_en_revision": 164,
+  "total_urls_en_revision": 165,
   "total_urls_descartadas": 1713,
   "tiendas_agrupadas": [
     {
@@ -18102,7 +18102,7 @@
     {
       "dominio": "nadirlibros.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 58,
+      "cantidad_urls_verificadas": 59,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -19160,6 +19160,28 @@
           ],
           "evidencia_ean": {
             "9789507324932": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/mexico-86-mi-mundial-mi-verdad/",
+          "ean": "9789500755399",
+          "eans_asociados": [
+            "9789500755399"
+          ],
+          "producto": "Libro Mexico 86 de Diego Armando Maradona",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500755399": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -25831,11 +25853,12 @@
     {
       "dominio": "farmanor.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 38,
+      "cantidad_urls_verificadas": 39,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
-        "Texto visible HTML"
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
       ],
       "urls_muestra": [
         {
@@ -26407,6 +26430,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmanor.com.ar/shop/product/suavizante-para-ropa-comfort-classicx-900-ml-WS1521511",
+          "ean": "7791290010444",
+          "eans_asociados": [
+            "7791290010444"
+          ],
+          "producto": "Suavizante En Cápsulas Comfort Clásico 900ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791290010444": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -26434,7 +26478,7 @@
     {
       "dominio": "saica.com.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 37,
+      "cantidad_urls_verificadas": 38,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -26892,6 +26936,27 @@
           ],
           "evidencia_ean": {
             "7791290796393": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/suave/7594-suave-acondicionador-bomba-frutal-930-ml-7791293050447.html",
+          "ean": "7791293050447",
+          "eans_asociados": [
+            "7791293050447"
+          ],
+          "producto": "Acondicionador Suave Largo y Fuerte 930 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791293050447": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -35338,7 +35403,7 @@
     {
       "dominio": "jugueteriaeltrebol.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 21,
+      "cantidad_urls_verificadas": 22,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -35643,6 +35708,27 @@
           ],
           "evidencia_ean": {
             "7796785200027": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriaeltrebol.com.ar/producto/andador-full-safari/",
+          "ean": "7798004830442",
+          "eans_asociados": [
+            "7798004830442"
+          ],
+          "producto": "Locomotora Andador",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798004830442": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -36353,7 +36439,7 @@
     {
       "dominio": "atencion24.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 20,
+      "cantidad_urls_verificadas": 21,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -36634,6 +36720,27 @@
           ],
           "evidencia_ean": {
             "7790310984208": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/vino-blanco-dulce-los-durmientes-x-750/",
+          "ean": "7798385680254",
+          "eans_asociados": [
+            "7798385680254"
+          ],
+          "producto": "vino los durmientes blanco dulce x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798385680254": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -54458,6 +54565,157 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "tiendajuma.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://tiendajuma.com.ar/product/cif-desinfectante-gatillo-x-400-ml/",
+          "ean": "7791290795747",
+          "producto": "Desinfectante para Superficies Original 400 Ml Cif Limpiador Líquido Desinfectante De Superficies Original 400 Ml Cif",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendajuma.com.ar/product/siempre-libre-ob-tampones-super-x-8-un/",
+          "ean": "7891010254780",
+          "producto": "Tampones o B Original Super x 8un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendajuma.com.ar/product/comodin-panal-para-adultos-anatomico-m-x-8-un/",
+          "ean": "7791229152917",
+          "producto": "Pañal Comodin Juvenil Anatomico M 8un",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendajuma.com.ar/product/vaita-mordillo/",
+          "ean": "7798143640476",
+          "eans_asociados": [
+            "7798143640476"
+          ],
+          "producto": "Mordillo Ts",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798143640476": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendajuma.com.ar/product/babysec-ultra-toallitas-humedas-x-150-un/",
+          "ean": "7806500730972",
+          "eans_asociados": [
+            "7806500730972"
+          ],
+          "producto": "Toallitas Húmedas Babysec Ultra X 150",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7806500730972": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendajuma.com.ar/product/disney-blister-bowl-taza-grande-cry-babies/",
+          "ean": "7798343356023",
+          "eans_asociados": [
+            "7798343356023"
+          ],
+          "producto": "Blister Bowl Taza Grande Cry Babies",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798343356023": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendajuma.com.ar/product/suave-acondicionador-bomba-frutal-x930-ml/",
+          "ean": "7791293050447",
+          "eans_asociados": [
+            "7791293050447"
+          ],
+          "producto": "Acondicionador Suave Largo y Fuerte 930 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293050447": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791290795747",
+          "nombre": "CIF DESINFECTANTE GATILLO X 400 ML.",
+          "marca": "CIF",
+          "precio": "5254",
+          "cat1": "Limpieza",
+          "cat2": "Limpiadores y desinfectantes",
+          "imagen": "https://tiendajuma.com.ar/wp-content/uploads/2026/08/10009919_1.png"
+        },
+        "urls_categorias_muestra": [
+          "https://tiendajuma.com.ar/product-category/bebes/combos/",
+          "https://tiendajuma.com.ar/product-category/perfumeria/",
+          "https://tiendajuma.com.ar/product-category/cuidado-maternal-y-lactancia/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "icbc.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 6,
@@ -57591,134 +57849,6 @@
           "https://mercadosocial.ar/categoria-producto/papel-higienico/",
           "https://mercadosocial.ar/categoria-producto/perfumeria/",
           "https://mercadosocial.ar/categoria-producto/talcos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "tiendajuma.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://tiendajuma.com.ar/product/cif-desinfectante-gatillo-x-400-ml/",
-          "ean": "7791290795747",
-          "producto": "Desinfectante para Superficies Original 400 Ml Cif Limpiador Líquido Desinfectante De Superficies Original 400 Ml Cif",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendajuma.com.ar/product/siempre-libre-ob-tampones-super-x-8-un/",
-          "ean": "7891010254780",
-          "producto": "Tampones o B Original Super x 8un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendajuma.com.ar/product/comodin-panal-para-adultos-anatomico-m-x-8-un/",
-          "ean": "7791229152917",
-          "producto": "Pañal Comodin Juvenil Anatomico M 8un",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendajuma.com.ar/product/vaita-mordillo/",
-          "ean": "7798143640476",
-          "eans_asociados": [
-            "7798143640476"
-          ],
-          "producto": "Mordillo Ts",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798143640476": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendajuma.com.ar/product/babysec-ultra-toallitas-humedas-x-150-un/",
-          "ean": "7806500730972",
-          "eans_asociados": [
-            "7806500730972"
-          ],
-          "producto": "Toallitas Húmedas Babysec Ultra X 150",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7806500730972": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendajuma.com.ar/product/disney-blister-bowl-taza-grande-cry-babies/",
-          "ean": "7798343356023",
-          "eans_asociados": [
-            "7798343356023"
-          ],
-          "producto": "Blister Bowl Taza Grande Cry Babies",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798343356023": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791290795747",
-          "nombre": "CIF DESINFECTANTE GATILLO X 400 ML.",
-          "marca": "CIF",
-          "precio": "5254",
-          "cat1": "Limpieza",
-          "cat2": "Limpiadores y desinfectantes",
-          "imagen": "https://tiendajuma.com.ar/wp-content/uploads/2026/08/10009919_1.png"
-        },
-        "urls_categorias_muestra": [
-          "https://tiendajuma.com.ar/product-category/bebes/combos/",
-          "https://tiendajuma.com.ar/product-category/perfumeria/",
-          "https://tiendajuma.com.ar/product-category/cuidado-maternal-y-lactancia/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -62411,6 +62541,137 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "gpsfarma.com",
+      "plataforma": "Magento",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://gpsfarma.com/categorias/cuidado-del-cabello/coloracion/permanente/issue-brillo-extremo-kit-coloracion-n-6-62-rojo-profundo-borgo-a.html",
+          "ean": "7793008016922",
+          "producto": "Color perm kit n6.62 brillo extremo Issue x 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://gpsfarma.com/categorias/cuidado-de-la-salud/cuidado-sexual/preservativos/x-3-unid/prime-retardante-6x3-pre.html",
+          "ean": "7791519002557",
+          "eans_asociados": [
+            "7791519002557"
+          ],
+          "producto": "Preservativo Prime retardante x 6 uni",
+          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791519002557": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://gpsfarma.com/toalla-always-maxi-proteccion-seca-x16.html",
+          "ean": "7500435167833",
+          "eans_asociados": [
+            "7500435167833"
+          ],
+          "producto": "Toalla femenina máxima protección seca Always x 16 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7500435167833": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://gransur.gpsfarma.com/toalla-always-maxi-proteccion-seca-x16.html",
+          "ean": "7500435167833",
+          "eans_asociados": [
+            "7500435167833"
+          ],
+          "producto": "Toalla femenina máxima protección seca Always x 16 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7500435167833": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://gpsfarma.com/head-shoulders-acondicionador-sensistive-aloe-x-300ml.html",
+          "ean": "7500435183710",
+          "eans_asociados": [
+            "7500435183710"
+          ],
+          "producto": "Acondicionador Head & Shoulders sensitive 300 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7500435183710": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7793008016922",
+          "nombre": "Issue Brillo Extremo Kit Coloración N°6.62 - Rojo Profundo Borgoña",
+          "marca": "Issue",
+          "precio": "6323.00",
+          "cat1": "Cuidado del Cabello",
+          "cat2": "Coloración",
+          "imagen": "https://gpsfarma.com/media/catalog/product/7/7/7793008016922_-_hero_kit_brillo_ext_-_tono_6.62_-_v1.jpg?optimize=lossy&bg-color=255,255,255&fit=bounds&height=610&width=942&canvas=942:610"
+        },
+        "urls_categorias_muestra": [
+          "https://gpsfarma.com/categorias/cuidado-de-la-piel.html",
+          "https://gpsfarma.com/categorias/cuidado-de-la-piel/corporales.html",
+          "https://gpsfarma.com/categorias/cuidado-de-la-piel/faciales.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "menorprecio.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -65194,115 +65455,6 @@
           "/shop/cuidado-personal-PC18741",
           "/shop/cuidado-del-cabello-PC18742",
           "/shop/shampoo-PC18827"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "gpsfarma.com",
-      "plataforma": "Magento",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://gpsfarma.com/categorias/cuidado-del-cabello/coloracion/permanente/issue-brillo-extremo-kit-coloracion-n-6-62-rojo-profundo-borgo-a.html",
-          "ean": "7793008016922",
-          "producto": "Color perm kit n6.62 brillo extremo Issue x 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://gpsfarma.com/categorias/cuidado-de-la-salud/cuidado-sexual/preservativos/x-3-unid/prime-retardante-6x3-pre.html",
-          "ean": "7791519002557",
-          "eans_asociados": [
-            "7791519002557"
-          ],
-          "producto": "Preservativo Prime retardante x 6 uni",
-          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791519002557": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://gpsfarma.com/toalla-always-maxi-proteccion-seca-x16.html",
-          "ean": "7500435167833",
-          "eans_asociados": [
-            "7500435167833"
-          ],
-          "producto": "Toalla femenina máxima protección seca Always x 16 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7500435167833": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://gransur.gpsfarma.com/toalla-always-maxi-proteccion-seca-x16.html",
-          "ean": "7500435167833",
-          "eans_asociados": [
-            "7500435167833"
-          ],
-          "producto": "Toalla femenina máxima protección seca Always x 16 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7500435167833": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7793008016922",
-          "nombre": "Issue Brillo Extremo Kit Coloración N°6.62 - Rojo Profundo Borgoña",
-          "marca": "Issue",
-          "precio": "6323.00",
-          "cat1": "Cuidado del Cabello",
-          "cat2": "Coloración",
-          "imagen": "https://gpsfarma.com/media/catalog/product/7/7/7793008016922_-_hero_kit_brillo_ext_-_tono_6.62_-_v1.jpg?optimize=lossy&bg-color=255,255,255&fit=bounds&height=610&width=942&canvas=942:610"
-        },
-        "urls_categorias_muestra": [
-          "https://gpsfarma.com/categorias/cuidado-de-la-piel.html",
-          "https://gpsfarma.com/categorias/cuidado-de-la-piel/corporales.html",
-          "https://gpsfarma.com/categorias/cuidado-de-la-piel/faciales.html"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -72287,6 +72439,95 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "visanta.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://visanta.com/estabilizadores/33354-estabilizador-hohem-isteady-mt3-pro-6971071554874.html",
+          "ean": "6971071554874",
+          "producto": "Estabilizador Gimbal Hohem iSteady MT3 Pro IA Cámaras 25 Control Remoto Desmontable",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://visanta.com/smartwatch/24218-watch-xiaomi-s1-active-azul-6934177756375.html",
+          "ean": "6934177756375",
+          "eans_asociados": [
+            "6934177756375"
+          ],
+          "producto": "Smartwatch Xiaomi S1 Active Gl Azul",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6934177756375": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://visanta.com/altavoces-portatiles/2896-altavoces-philips-bt100-negro-8712581714512.html",
+          "ean": "8712581714512",
+          "eans_asociados": [
+            "8712581714512"
+          ],
+          "producto": "Parlantes Inalámbrico Philips Bluetooth Bt100b/00-bluetooth Bt100b/00-cja",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8712581714512": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6971071554874",
+          "nombre": "Estabilizador Hohem iSteady MT3 Pro",
+          "marca": "Hohem",
+          "precio": "288",
+          "cat1": "Fotografía",
+          "cat2": "Accesorios de fotografía",
+          "imagen": "https://visanta.com/103011-large_default/estabilizador-hohem-isteady-mt3-pro.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://visanta.com/6-fotografia",
+          "https://visanta.com/21-accesorios-de-fotografia",
+          "https://visanta.com/122-estabilizadores"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -76104,73 +76345,6 @@
         "urls_categorias_muestra": [
           "https://crosshairgaming.com.ar/memorias-pc/",
           "https://crosshairgaming.com.ar/memorias-pc/memoria-ram/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "visanta.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://visanta.com/estabilizadores/33354-estabilizador-hohem-isteady-mt3-pro-6971071554874.html",
-          "ean": "6971071554874",
-          "producto": "Estabilizador Gimbal Hohem iSteady MT3 Pro IA Cámaras 25 Control Remoto Desmontable",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://visanta.com/smartwatch/24218-watch-xiaomi-s1-active-azul-6934177756375.html",
-          "ean": "6934177756375",
-          "eans_asociados": [
-            "6934177756375"
-          ],
-          "producto": "Smartwatch Xiaomi S1 Active Gl Azul",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6934177756375": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6971071554874",
-          "nombre": "Estabilizador Hohem iSteady MT3 Pro",
-          "marca": "Hohem",
-          "precio": "288",
-          "cat1": "Fotografía",
-          "cat2": "Accesorios de fotografía",
-          "imagen": "https://visanta.com/103011-large_default/estabilizador-hohem-isteady-mt3-pro.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://visanta.com/6-fotografia",
-          "https://visanta.com/21-accesorios-de-fotografia",
-          "https://visanta.com/122-estabilizadores"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -227963,6 +228137,338 @@
         "7792435006506": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://atencion24.ar/producto/vino-blanco-dulce-los-durmientes-x-750/",
+      "dominio": "atencion24.ar",
+      "dominio_raiz": "atencion24.ar",
+      "ean_buscado": "7798385680254",
+      "producto_referencia": "vino los durmientes blanco dulce x 750cc",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798385680254"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798385680254",
+          "producto": "vino los durmientes blanco dulce x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798385680254": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://visanta.com/altavoces-portatiles/2896-altavoces-philips-bt100-negro-8712581714512.html",
+      "dominio": "visanta.com",
+      "dominio_raiz": "visanta.com",
+      "ean_buscado": "8712581714512",
+      "producto_referencia": "Parlantes Inalámbrico Philips Bluetooth Bt100b/00-bluetooth Bt100b/00-cja",
+      "rubro": "Electro y Tecnología > Audio y Video",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8712581714512"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8712581714512",
+          "producto": "Parlantes Inalámbrico Philips Bluetooth Bt100b/00-bluetooth Bt100b/00-cja",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8712581714512": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://jugueteriaeltrebol.com.ar/producto/andador-full-safari/",
+      "dominio": "jugueteriaeltrebol.com.ar",
+      "dominio_raiz": "jugueteriaeltrebol.com.ar",
+      "ean_buscado": "7798004830442",
+      "producto_referencia": "Locomotora Andador",
+      "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798004830442"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798004830442",
+          "producto": "Locomotora Andador",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798004830442": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/mexico-86-mi-mundial-mi-verdad/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9789500755399",
+      "producto_referencia": "Libro Mexico 86 de Diego Armando Maradona",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789500755399"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789500755399",
+          "producto": "Libro Mexico 86 de Diego Armando Maradona",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789500755399": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://gpsfarma.com/head-shoulders-acondicionador-sensistive-aloe-x-300ml.html",
+      "dominio": "gpsfarma.com",
+      "dominio_raiz": "gpsfarma.com",
+      "ean_buscado": "7500435183710",
+      "producto_referencia": "Acondicionador Head & Shoulders sensitive 300 cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7500435183710"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7500435183710",
+          "producto": "Acondicionador Head & Shoulders sensitive 300 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7500435183710": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmanor.com.ar/shop/product/suavizante-para-ropa-comfort-classicx-900-ml-WS1521511",
+      "dominio": "www.farmanor.com.ar",
+      "dominio_raiz": "farmanor.com.ar",
+      "ean_buscado": "7791290010444",
+      "producto_referencia": "Suavizante En Cápsulas Comfort Clásico 900ml",
+      "rubro": "Limpieza > Cuidado de la Ropa",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791290010444"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791290010444",
+          "producto": "Suavizante En Cápsulas Comfort Clásico 900ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791290010444": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://saica.com.ar/suave/7594-suave-acondicionador-bomba-frutal-930-ml-7791293050447.html",
+      "dominio": "saica.com.ar",
+      "dominio_raiz": "saica.com.ar",
+      "ean_buscado": "7791293050447",
+      "producto_referencia": "Acondicionador Suave Largo y Fuerte 930 ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293050447"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293050447",
+          "producto": "Acondicionador Suave Largo y Fuerte 930 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293050447": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://tiendajuma.com.ar/product/suave-acondicionador-bomba-frutal-x930-ml/",
+      "dominio": "tiendajuma.com.ar",
+      "dominio_raiz": "tiendajuma.com.ar",
+      "ean_buscado": "7791293050447",
+      "producto_referencia": "Acondicionador Suave Largo y Fuerte 930 ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293050447"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293050447",
+          "producto": "Acondicionador Suave Largo y Fuerte 930 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293050447": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
