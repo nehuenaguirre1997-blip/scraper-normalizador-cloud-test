@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T19:21:46.458302+00:00",
-  "total_eans_buscados": 4917,
-  "total_urls_candidatas_visitadas": 39376,
-  "total_urls_con_ean_verificado": 5060,
+  "updated_at": "2026-12-17T19:35:25.305007+00:00",
+  "total_eans_buscados": 4956,
+  "total_urls_candidatas_visitadas": 39522,
+  "total_urls_con_ean_verificado": 5069,
   "total_tiendas_distintas": 953,
   "total_urls_en_revision": 164,
   "total_urls_descartadas": 1713,
@@ -5445,7 +5445,7 @@
     {
       "dominio": "centraloeste.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 183,
+      "cantidad_urls_verificadas": 184,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -8257,6 +8257,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.centraloeste.com.ar/8411061083482-c-herrera-212-vip-rose-elixir-edp-x80.html",
+          "ean": "8411061083482",
+          "eans_asociados": [
+            "8411061083482"
+          ],
+          "producto": "Perfume Carolina Herrera 212 Vip Rosé Elixir Edp 80ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8411061083482": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -8282,7 +8304,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 141,
+      "cantidad_urls_verificadas": 142,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -10306,6 +10328,28 @@
           ],
           "evidencia_ean": {
             "7791130962629": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/atun-la-campagnola-al-natural-300g",
+          "ean": "7793360005169",
+          "eans_asociados": [
+            "7793360005169"
+          ],
+          "producto": "Atún La Campagnola al natural 300 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793360005169": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -17970,7 +18014,7 @@
     {
       "dominio": "nadirlibros.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 56,
+      "cantidad_urls_verificadas": 57,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -18984,6 +19028,28 @@
           ],
           "evidencia_ean": {
             "9789873952890": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/gaturro-y-el-rubi-de-los-mil-millones-gaturro-16-nik-sudam/",
+          "ean": "9789500759458",
+          "eans_asociados": [
+            "9789500759458"
+          ],
+          "producto": "Gaturro Y El Rubi De Los Millones - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500759458": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -21788,7 +21854,7 @@
     {
       "dominio": "cuspide.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 41,
+      "cantidad_urls_verificadas": 42,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -22510,6 +22576,27 @@
           ],
           "evidencia_ean": {
             "9789873952890": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cuspide.com/producto/16-gaturro-y-el-rubi-de-los-mil-millones/",
+          "ean": "9789500759458",
+          "eans_asociados": [
+            "9789500759458"
+          ],
+          "producto": "Gaturro Y El Rubi De Los Millones - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500759458": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -33411,6 +33498,429 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "franpapel.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 23,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://franpapel.com/producto/cuaderno-mis-apuntes-style-29-7-t-dura-150-hojas-rayadas/",
+          "ean": "7792216857198",
+          "producto": "Cuaderno Mis Apuntes Style Rayadas A4 Tapa Dura 150 Hojas Surtido",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/juego-de-mesa-jumanji/",
+          "ean": "7796785180022",
+          "producto": "Juego De Mesa Jumanji Popular",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/vertice-super-colorea-barbie-6053/",
+          "ean": "9786313032396",
+          "producto": "Libro Super Colorea Barbie Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/plastilina-pelikan-barra-blanca/",
+          "ean": "7501015211144",
+          "producto": "Plastilina Blanco 180 Gr Pelikan",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/bolsa-rp-estilo-barras-22x10x30/",
+          "ean": "7798306911986",
+          "producto": "Bolsa Luna 22x10x30 Estilo Barras",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/bolsa-rp-love-colours-22x10x24/",
+          "ean": "7798306914994",
+          "producto": "Bolsa Love Colors 22X10 Cm X1 Un Market Self",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-simball-sketch-microfibra-04mm-x-5/",
+          "ean": "7798314121377",
+          "producto": "Microfibra Simball Sketch 5 Colores",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/sobre-color-medoro-1001-rojo-x10/",
+          "ean": "7793876100129",
+          "eans_asociados": [
+            "7793876100129"
+          ],
+          "producto": "Sobres Retrato Nº1color Rojo-s/e",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793876100129": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-pizzini-mio-maximarcador-surtido-x-10/",
+          "ean": "7793198811024",
+          "eans_asociados": [
+            "7793198811024"
+          ],
+          "producto": "Maximarcadores Escolares 10 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793198811024": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/etiqueta-mooving-harry-potter-1301222-2/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-trabi-junior-x-20/",
+          "ean": "7790578051520",
+          "eans_asociados": [
+            "7790578051520"
+          ],
+          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790578051520": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/lapiz-color-filgo-pinto-x-12-largo-2-grafito/",
+          "ean": "7798100967868",
+          "eans_asociados": [
+            "7798100967868"
+          ],
+          "producto": "Lápices Colores De Resina Pinto Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100967868": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/block-exito-dibujo-blanco-10-60-100009/",
+          "ean": "7791762319426",
+          "eans_asociados": [
+            "7791762319426"
+          ],
+          "producto": "Block Blanco éxito Oficio 24 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762319426": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/repuesto-luma-canson-3-pastel-pq-x-25/",
+          "ean": "7796893102596",
+          "eans_asociados": [
+            "7796893102596"
+          ],
+          "producto": "Repuesto Para Dibujo Luma Color Pastel N3",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796893102596": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/vertice-super-colorea-mega-peppa-pig-6290/",
+          "ean": "9789877769364",
+          "eans_asociados": [
+            "9789877769364"
+          ],
+          "producto": "Libro Colección Hagalo Usted Misma - Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877769364": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/vertice-super-colorea-mega-paw-patrol-6291/",
+          "ean": "9789877769364",
+          "eans_asociados": [
+            "9789877769364"
+          ],
+          "producto": "Libro Colección Hagalo Usted Misma - Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877769364": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-mooving-doble-punta-pincel-x-12-3032312/",
+          "ean": "7799133025464",
+          "eans_asociados": [
+            "7799133025464"
+          ],
+          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133025464": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/adhesivo-plasticola-500grs/",
+          "ean": "7794851001011",
+          "eans_asociados": [
+            "7794851001011"
+          ],
+          "producto": "Adhesivo Plasticola X 1 Un Adhesivo Plasticola X 500 Gr",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794851001011": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/crayon-alba-fantasy-c-glitter-x6/",
+          "ean": "7798093917680",
+          "eans_asociados": [
+            "7798093917680"
+          ],
+          "producto": "Crayones Alba Fantasia 6 U",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798093917680": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/marcador-filgo-permanente-fino-negro-cjx12/",
+          "ean": "7798100960593",
+          "eans_asociados": [
+            "7798100960593"
+          ],
+          "producto": "Rolling Ball Benny Pen Rojo X Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100960593": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/cuaderno-rivadavia-abc-c-espiral-azul-raya-60hj-359401/",
+          "ean": "7792216050421",
+          "eans_asociados": [
+            "7792216050421"
+          ],
+          "producto": "Cuaderno rayado Rivadavia ABC 21x27 azul 60 hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216050421": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/cuaderno-caligrafia-exito-8-96-103614/",
+          "ean": "7791762001123",
+          "eans_asociados": [
+            "7791762001123"
+          ],
+          "producto": "Cuaderno Exito N3 Caligrafia x 24Hj",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762001123": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/carpeta-mooving-3x40-marvel-1001208/",
+          "ean": "7798302935351",
+          "eans_asociados": [
+            "7798302935351"
+          ],
+          "producto": "Carpeta Escolar 3x40marvel",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798302935351": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7792216857198",
+          "nombre": "h1.product_title",
+          "marca": ".woocommerce-product-attributes-item--attribute_pa_marca",
+          "precio": ".price .amount",
+          "cat1": ".posted_in a",
+          "cat2": ".posted_in a:nth-child(2)",
+          "imagen": ".wp-post-image"
+        },
+        "urls_categorias_muestra": [
+          "https://franpapel.com/categoria-producto/escolar/",
+          "https://franpapel.com/categoria-producto/comercial/",
+          "https://franpapel.com/categoria-producto/artistica/",
+          "https://franpapel.com/categoria-producto/tecnica/",
+          "https://franpapel.com/categoria-producto/agendas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "silbermarket.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 22,
@@ -34538,409 +35048,6 @@
           "https://tienda.jugueteriaploppy.com.ar/278-educativos-didacticos",
           "https://tienda.jugueteriaploppy.com.ar/2042-camas-catres-para-perros",
           "https://tienda.jugueteriaploppy.com.ar/2002-varios-sin-categorizar"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "franpapel.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 22,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://franpapel.com/producto/cuaderno-mis-apuntes-style-29-7-t-dura-150-hojas-rayadas/",
-          "ean": "7792216857198",
-          "producto": "Cuaderno Mis Apuntes Style Rayadas A4 Tapa Dura 150 Hojas Surtido",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/juego-de-mesa-jumanji/",
-          "ean": "7796785180022",
-          "producto": "Juego De Mesa Jumanji Popular",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/vertice-super-colorea-barbie-6053/",
-          "ean": "9786313032396",
-          "producto": "Libro Super Colorea Barbie Vertice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/plastilina-pelikan-barra-blanca/",
-          "ean": "7501015211144",
-          "producto": "Plastilina Blanco 180 Gr Pelikan",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/bolsa-rp-estilo-barras-22x10x30/",
-          "ean": "7798306911986",
-          "producto": "Bolsa Luna 22x10x30 Estilo Barras",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/bolsa-rp-love-colours-22x10x24/",
-          "ean": "7798306914994",
-          "producto": "Bolsa Love Colors 22X10 Cm X1 Un Market Self",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-simball-sketch-microfibra-04mm-x-5/",
-          "ean": "7798314121377",
-          "producto": "Microfibra Simball Sketch 5 Colores",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/sobre-color-medoro-1001-rojo-x10/",
-          "ean": "7793876100129",
-          "eans_asociados": [
-            "7793876100129"
-          ],
-          "producto": "Sobres Retrato Nº1color Rojo-s/e",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793876100129": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-pizzini-mio-maximarcador-surtido-x-10/",
-          "ean": "7793198811024",
-          "eans_asociados": [
-            "7793198811024"
-          ],
-          "producto": "Maximarcadores Escolares 10 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793198811024": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/etiqueta-mooving-harry-potter-1301222-2/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-trabi-junior-x-20/",
-          "ean": "7790578051520",
-          "eans_asociados": [
-            "7790578051520"
-          ],
-          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790578051520": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/lapiz-color-filgo-pinto-x-12-largo-2-grafito/",
-          "ean": "7798100967868",
-          "eans_asociados": [
-            "7798100967868"
-          ],
-          "producto": "Lápices Colores De Resina Pinto Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100967868": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/block-exito-dibujo-blanco-10-60-100009/",
-          "ean": "7791762319426",
-          "eans_asociados": [
-            "7791762319426"
-          ],
-          "producto": "Block Blanco éxito Oficio 24 Hojas",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762319426": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/repuesto-luma-canson-3-pastel-pq-x-25/",
-          "ean": "7796893102596",
-          "eans_asociados": [
-            "7796893102596"
-          ],
-          "producto": "Repuesto Para Dibujo Luma Color Pastel N3",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796893102596": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/vertice-super-colorea-mega-peppa-pig-6290/",
-          "ean": "9789877769364",
-          "eans_asociados": [
-            "9789877769364"
-          ],
-          "producto": "Libro Colección Hagalo Usted Misma - Vertice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789877769364": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/vertice-super-colorea-mega-paw-patrol-6291/",
-          "ean": "9789877769364",
-          "eans_asociados": [
-            "9789877769364"
-          ],
-          "producto": "Libro Colección Hagalo Usted Misma - Vertice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789877769364": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-mooving-doble-punta-pincel-x-12-3032312/",
-          "ean": "7799133025464",
-          "eans_asociados": [
-            "7799133025464"
-          ],
-          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133025464": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/adhesivo-plasticola-500grs/",
-          "ean": "7794851001011",
-          "eans_asociados": [
-            "7794851001011"
-          ],
-          "producto": "Adhesivo Plasticola X 1 Un Adhesivo Plasticola X 500 Gr",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794851001011": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/crayon-alba-fantasy-c-glitter-x6/",
-          "ean": "7798093917680",
-          "eans_asociados": [
-            "7798093917680"
-          ],
-          "producto": "Crayones Alba Fantasia 6 U",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798093917680": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/marcador-filgo-permanente-fino-negro-cjx12/",
-          "ean": "7798100960593",
-          "eans_asociados": [
-            "7798100960593"
-          ],
-          "producto": "Rolling Ball Benny Pen Rojo X Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100960593": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/cuaderno-rivadavia-abc-c-espiral-azul-raya-60hj-359401/",
-          "ean": "7792216050421",
-          "eans_asociados": [
-            "7792216050421"
-          ],
-          "producto": "Cuaderno rayado Rivadavia ABC 21x27 azul 60 hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216050421": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://franpapel.com/producto/cuaderno-caligrafia-exito-8-96-103614/",
-          "ean": "7791762001123",
-          "eans_asociados": [
-            "7791762001123"
-          ],
-          "producto": "Cuaderno Exito N3 Caligrafia x 24Hj",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762001123": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7792216857198",
-          "nombre": "h1.product_title",
-          "marca": ".woocommerce-product-attributes-item--attribute_pa_marca",
-          "precio": ".price .amount",
-          "cat1": ".posted_in a",
-          "cat2": ".posted_in a:nth-child(2)",
-          "imagen": ".wp-post-image"
-        },
-        "urls_categorias_muestra": [
-          "https://franpapel.com/categoria-producto/escolar/",
-          "https://franpapel.com/categoria-producto/comercial/",
-          "https://franpapel.com/categoria-producto/artistica/",
-          "https://franpapel.com/categoria-producto/tecnica/",
-          "https://franpapel.com/categoria-producto/agendas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -47027,150 +47134,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "universobinario.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 10,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://universobinario.com/catalogo/cafe-nescafe-tostado-y-molido-puro-190gr_8445291583719_001",
-          "ean": "8445291583719",
-          "producto": "Café Molido Nescafe® Tostado Y Molido Puro 190 G",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/cafe-nescafe-gold-tostado-molido-intenso-250g_8445290114174_001",
-          "ean": "8445290114174",
-          "producto": "Café Molido Intenso Tostado Oscuro 250 Grs Nescafé Gold",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/galleta-con-chocolate-nestle-choco-trio-almendra-vainilla_7891000377642_001",
-          "ean": "7891000377642",
-          "producto": "Chocolate Choco Trio Maní 90 Grs Nestlé®",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/depiladora-philips-bre720-00-series-8000_8710103936589_001",
-          "ean": "8710103936589",
-          "producto": "Depiladora Philips Serie 8000 Bre720/00 Uso En Seco Y Húmedo",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/set-x2-paletas-mor-aloha-de-madera-revestida-en-eva-azul_7896020637004_001",
-          "ean": "7896020637004",
-          "producto": "Juego De Tenis De Playa Revest Mor",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/kit-aromatizador-harper-s-difusor-recarga-acqua_7791905004165_001",
-          "ean": "7791905004165",
-          "producto": "Kit Aparato + Aromatizador Harper's",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/exprimidor-peabody-ec402-100w-antigoteo-brazo-presionador_7798111677084_001",
-          "ean": "7798111677084",
-          "producto": "Exprimidor de Citricos Peabody PE-EC402R Rojo",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/capsulas-dolce-gusto-chococino-nescafe_7891000357491_001",
-          "ean": "7891000357491",
-          "producto": "Cápsulas de café nescafé Dolce Gusto chococino x 16 cápsulas",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/juego-de-cubiertos-polywood-tramontina-de-12-piezas_7891112005969_001",
-          "ean": "7891112005969",
-          "producto": "Set de cubiertos Tramontina polywood x 12",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/barritas-de-mozzarella-artico-300-grs_7794058701769_001",
-          "ean": "7794058701769",
-          "producto": "Barritas de muzzarela Congelados artico con finas hierbas 300 g",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "8445291583719",
-          "nombre": "Café Nescafé Tostado y Molido Puro 190GR",
-          "marca": "Nescafé",
-          "precio": "No detectado en fragmentos",
-          "cat1": "Alimentos",
-          "cat2": "Café",
-          "imagen": "https://f.fcdn.app/imgs/509ddc/universobinario.com/ubinuy/71d6/original/catalogo/8445291583719-001_1/460x460/cafe-nescafe-tostado-y-molido-puro-190gr-001.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://universobinario.com/mas-categorias/alimentos",
-          "https://universobinario.com/mas-categorias/alimentos/cafe",
-          "https://universobinario.com/mas-categorias/alimentos/chocolate"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "jugueteriascarrousel.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 10,
+      "cantidad_urls_verificadas": 11,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -47326,6 +47292,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriascarrousel.com.ar/p/mochila-infantil-hello-kitty-rosa-y-roja-mis-dias-favoritos-rosa-personajes/9c67ba22-8e27-448d-9608-6e82be421777?variant=98f30382-eab8-4355-b773-74363f6130a0",
+          "ean": "7453002812394",
+          "eans_asociados": [
+            "7453002812394"
+          ],
+          "producto": "Mochila Hello Kitty 30,5 Cm",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453002812394": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -47345,6 +47332,147 @@
           "/bebes-y-primera-infancia/productos-para-el-bano",
           "/shop",
           "/shop/brand-paloma"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "universobinario.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://universobinario.com/catalogo/cafe-nescafe-tostado-y-molido-puro-190gr_8445291583719_001",
+          "ean": "8445291583719",
+          "producto": "Café Molido Nescafe® Tostado Y Molido Puro 190 G",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/cafe-nescafe-gold-tostado-molido-intenso-250g_8445290114174_001",
+          "ean": "8445290114174",
+          "producto": "Café Molido Intenso Tostado Oscuro 250 Grs Nescafé Gold",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/galleta-con-chocolate-nestle-choco-trio-almendra-vainilla_7891000377642_001",
+          "ean": "7891000377642",
+          "producto": "Chocolate Choco Trio Maní 90 Grs Nestlé®",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/depiladora-philips-bre720-00-series-8000_8710103936589_001",
+          "ean": "8710103936589",
+          "producto": "Depiladora Philips Serie 8000 Bre720/00 Uso En Seco Y Húmedo",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/set-x2-paletas-mor-aloha-de-madera-revestida-en-eva-azul_7896020637004_001",
+          "ean": "7896020637004",
+          "producto": "Juego De Tenis De Playa Revest Mor",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/kit-aromatizador-harper-s-difusor-recarga-acqua_7791905004165_001",
+          "ean": "7791905004165",
+          "producto": "Kit Aparato + Aromatizador Harper's",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/exprimidor-peabody-ec402-100w-antigoteo-brazo-presionador_7798111677084_001",
+          "ean": "7798111677084",
+          "producto": "Exprimidor de Citricos Peabody PE-EC402R Rojo",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/capsulas-dolce-gusto-chococino-nescafe_7891000357491_001",
+          "ean": "7891000357491",
+          "producto": "Cápsulas de café nescafé Dolce Gusto chococino x 16 cápsulas",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/juego-de-cubiertos-polywood-tramontina-de-12-piezas_7891112005969_001",
+          "ean": "7891112005969",
+          "producto": "Set de cubiertos Tramontina polywood x 12",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/barritas-de-mozzarella-artico-300-grs_7794058701769_001",
+          "ean": "7794058701769",
+          "producto": "Barritas de muzzarela Congelados artico con finas hierbas 300 g",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "8445291583719",
+          "nombre": "Café Nescafé Tostado y Molido Puro 190GR",
+          "marca": "Nescafé",
+          "precio": "No detectado en fragmentos",
+          "cat1": "Alimentos",
+          "cat2": "Café",
+          "imagen": "https://f.fcdn.app/imgs/509ddc/universobinario.com/ubinuy/71d6/original/catalogo/8445291583719-001_1/460x460/cafe-nescafe-tostado-y-molido-puro-190gr-001.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://universobinario.com/mas-categorias/alimentos",
+          "https://universobinario.com/mas-categorias/alimentos/cafe",
+          "https://universobinario.com/mas-categorias/alimentos/chocolate"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -51282,6 +51410,205 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "libreriapincelada.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 8,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://libreriapincelada.com.ar/productos/cartuchera-1-piso-eva-hello-kitty-mooving-7799133019975-k54ul/",
+          "ean": "7799133019975",
+          "producto": "Cartuchera Eva Hello Kitty Mooving",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://libreriapincelada.com.ar/productos/etiquetas-escolares-harry-potter-x-12-mooving-7799133000713/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://libreriapincelada.com.ar/productos/muneco-stitch-24-cm-con-comiditas-divertidas-tapimovil-7794008128806/",
+          "ean": "7794008128806",
+          "eans_asociados": [
+            "7794008128806"
+          ],
+          "producto": "Muñeco Stitch 24cm Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008128806": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://libreriapincelada.com.ar/productos/agenda-storybook-celeste-2027-dia-x-hoja-15-x-21-mooving-7799133037597-18mdz/",
+          "ean": "7799133037597",
+          "eans_asociados": [
+            "7799133037597"
+          ],
+          "producto": "Agenda 2027 Mooving 15cmx21cm Story 1u Surtido",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133037597": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://libreriapincelada.com.ar/productos/dura-masa-individual-duravit-012669/",
+          "ean": "7792435007046",
+          "eans_asociados": [
+            "7792435007046"
+          ],
+          "producto": "Masa Duravit 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435007046": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://libreriapincelada.com.ar/productos/cuaderno-abc-espiralado-x-60-hojas-rivadavia-7792216050421-mqyfw/",
+          "ean": "7792216050421",
+          "eans_asociados": [
+            "7792216050421"
+          ],
+          "producto": "Cuaderno rayado Rivadavia ABC 21x27 azul 60 hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216050421": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://libreriapincelada.com.ar/productos/marcadores-alloy-tonos-calidos-x-12-filgo-7798100965802-xd9y6/",
+          "ean": "7798100965802",
+          "eans_asociados": [
+            "7798100965802"
+          ],
+          "producto": "Marcadores Artísticos Cálidos Estuche X 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100965802": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://libreriapincelada.com.ar/productos/carpeta-escolar-capitan-america-de-mooving/",
+          "ean": "7798302935351",
+          "eans_asociados": [
+            "7798302935351"
+          ],
+          "producto": "Carpeta Escolar 3x40marvel",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798302935351": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7799133019975",
+          "nombre": "Cartuchera 1 piso EVA HELLO KITTY - MOOVING - 7799133019975",
+          "marca": "MOOVING",
+          "precio": "37300",
+          "cat1": "ESCOLAR",
+          "cat2": "Cartucheras",
+          "imagen": "http://acdn-us.mitiendanube.com/stores/001/059/540/products/sin-titulo-25-54-b0efb978d9f96d961517753111"
+        },
+        "urls_categorias_muestra": [
+          "https://libreriapincelada.com.ar/escolar1/",
+          "https://libreriapincelada.com.ar/escolar1/cartucheras/",
+          "https://libreriapincelada.com.ar/libros/libros-educativos1/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "unipel.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 7,
@@ -52984,183 +53311,6 @@
         "urls_categorias_muestra": [
           "https://librosactivos.com.ar/product-category/novela/",
           "https://librosactivos.com.ar/product-category/infantil/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "libreriapincelada.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 7,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://libreriapincelada.com.ar/productos/cartuchera-1-piso-eva-hello-kitty-mooving-7799133019975-k54ul/",
-          "ean": "7799133019975",
-          "producto": "Cartuchera Eva Hello Kitty Mooving",
-          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://libreriapincelada.com.ar/productos/etiquetas-escolares-harry-potter-x-12-mooving-7799133000713/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://libreriapincelada.com.ar/productos/muneco-stitch-24-cm-con-comiditas-divertidas-tapimovil-7794008128806/",
-          "ean": "7794008128806",
-          "eans_asociados": [
-            "7794008128806"
-          ],
-          "producto": "Muñeco Stitch 24cm Tapimovil",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008128806": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://libreriapincelada.com.ar/productos/agenda-storybook-celeste-2027-dia-x-hoja-15-x-21-mooving-7799133037597-18mdz/",
-          "ean": "7799133037597",
-          "eans_asociados": [
-            "7799133037597"
-          ],
-          "producto": "Agenda 2027 Mooving 15cmx21cm Story 1u Surtido",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133037597": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://libreriapincelada.com.ar/productos/dura-masa-individual-duravit-012669/",
-          "ean": "7792435007046",
-          "eans_asociados": [
-            "7792435007046"
-          ],
-          "producto": "Masa Duravit 1 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435007046": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://libreriapincelada.com.ar/productos/cuaderno-abc-espiralado-x-60-hojas-rivadavia-7792216050421-mqyfw/",
-          "ean": "7792216050421",
-          "eans_asociados": [
-            "7792216050421"
-          ],
-          "producto": "Cuaderno rayado Rivadavia ABC 21x27 azul 60 hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216050421": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://libreriapincelada.com.ar/productos/marcadores-alloy-tonos-calidos-x-12-filgo-7798100965802-xd9y6/",
-          "ean": "7798100965802",
-          "eans_asociados": [
-            "7798100965802"
-          ],
-          "producto": "Marcadores Artísticos Cálidos Estuche X 12 Un Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100965802": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7799133019975",
-          "nombre": "Cartuchera 1 piso EVA HELLO KITTY - MOOVING - 7799133019975",
-          "marca": "MOOVING",
-          "precio": "37300",
-          "cat1": "ESCOLAR",
-          "cat2": "Cartucheras",
-          "imagen": "http://acdn-us.mitiendanube.com/stores/001/059/540/products/sin-titulo-25-54-b0efb978d9f96d961517753111"
-        },
-        "urls_categorias_muestra": [
-          "https://libreriapincelada.com.ar/escolar1/",
-          "https://libreriapincelada.com.ar/escolar1/cartucheras/",
-          "https://libreriapincelada.com.ar/libros/libros-educativos1/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -60887,6 +61037,116 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "rarewaves.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.rarewaves.com/products/6932391932377-marvo-g803-wh-wireless-mouse-white",
+          "ean": "6932391932377",
+          "producto": "Mouse inalambrico Gamer Marvo g803 2.4hgz blanco",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rarewaves.com/products/8720169229754-philips-hue-white-color-ambiance-gu10-led-spot-1er-pack-400-lm-dimmbare-led-lampe-fur-das-hue-lichtsystem-mit-16-mio-farben-smarte-lichtsteuerung-uber-sprache-und-app",
+          "ean": "8720169229754",
+          "producto": "Lámpara Individual Gu10 Philips Hue Bluetooth Color Gen 5",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rarewaves.com/products/4711085931481-adata-premier-16gb-ddr4-3200mhz-pc4-25600-cl22-sodimm-memory-2048x8",
+          "ean": "4711085931481",
+          "producto": "Memoria RAM Adata 16GB 3200Mhz DDR4 SODIMM",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rarewaves.com/products/4893993568017-f1-ferrari-sf-25-charles-leclerc-16-blister-scala-164",
+          "ean": "4893993568017",
+          "producto": "Vehiculo F1 Ferrari 1:64",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rarewaves.com/products/4892401168450-playgo-bumpie-sensorische-bal",
+          "ean": "4892401168450",
+          "eans_asociados": [
+            "4892401168450"
+          ],
+          "producto": "Juego bola bumpie",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401168450": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "6932391932377",
+          "nombre": "Marvo G803 Wh Wireless Mouse White",
+          "marca": "Rarewaves",
+          "precio": "52.99",
+          "cat1": "Accessories",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "/collections/filmtv-box",
+          "/collections/anime-offer",
+          "/collections/bestsellers",
+          "/collections/best-of-the-year",
+          "/collections/yearly-calendars",
+          "/collections/pre-orders",
+          "/collections/limited-edition",
+          "/collections/music-dvd",
+          "/collections/christmas-films-tv",
+          "/collections/christmas-music"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "menorprecio.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -61502,93 +61762,6 @@
           "imagen": "./post/7792610006826.jpg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "rarewaves.com",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.rarewaves.com/products/6932391932377-marvo-g803-wh-wireless-mouse-white",
-          "ean": "6932391932377",
-          "producto": "Mouse inalambrico Gamer Marvo g803 2.4hgz blanco",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rarewaves.com/products/8720169229754-philips-hue-white-color-ambiance-gu10-led-spot-1er-pack-400-lm-dimmbare-led-lampe-fur-das-hue-lichtsystem-mit-16-mio-farben-smarte-lichtsteuerung-uber-sprache-und-app",
-          "ean": "8720169229754",
-          "producto": "Lámpara Individual Gu10 Philips Hue Bluetooth Color Gen 5",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rarewaves.com/products/4711085931481-adata-premier-16gb-ddr4-3200mhz-pc4-25600-cl22-sodimm-memory-2048x8",
-          "ean": "4711085931481",
-          "producto": "Memoria RAM Adata 16GB 3200Mhz DDR4 SODIMM",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rarewaves.com/products/4893993568017-f1-ferrari-sf-25-charles-leclerc-16-blister-scala-164",
-          "ean": "4893993568017",
-          "producto": "Vehiculo F1 Ferrari 1:64",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_shopify",
-        "campos_detectados": {
-          "ean": "6932391932377",
-          "nombre": "Marvo G803 Wh Wireless Mouse White",
-          "marca": "Rarewaves",
-          "precio": "52.99",
-          "cat1": "Accessories",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "/collections/filmtv-box",
-          "/collections/anime-offer",
-          "/collections/bestsellers",
-          "/collections/best-of-the-year",
-          "/collections/yearly-calendars",
-          "/collections/pre-orders",
-          "/collections/limited-edition",
-          "/collections/music-dvd",
-          "/collections/christmas-films-tv",
-          "/collections/christmas-music"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -80716,6 +80889,84 @@
         },
         "urls_categorias_muestra": [
           "https://insumosmc.com.ar/productos-rebajados"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cubiko.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cubiko.com.ar/productos/carpeta-mooving-escolar-340-simones/",
+          "ean": "7798166465063",
+          "eans_asociados": [
+            "7798166465063"
+          ],
+          "producto": "Carpeta Escolar Simones 3x40",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798166465063": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cubiko.com.ar/productos/carpeta-escolar-3a-x-40-mooving-marvel/",
+          "ean": "7798302935351",
+          "eans_asociados": [
+            "7798302935351"
+          ],
+          "producto": "Carpeta Escolar 3x40marvel",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798302935351": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798166465063",
+          "nombre": "Carpeta Mooving Escolar 3×40 Simones",
+          "marca": "MOOVING",
+          "precio": "17790",
+          "cat1": "Artículos De Librería",
+          "cat2": "Cuadernos & Agendas",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/006/700/611/products/7798166465063-24a0978027933c2db617854542538176-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.cubiko.com.ar/catalogo/libros/",
+          "https://www.cubiko.com.ar/catalogo/lifestyle-diseno1/",
+          "https://www.cubiko.com.ar/catalogo/juegos/",
+          "https://www.cubiko.com.ar/catalogo/articulos-de-libreria1/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -100369,62 +100620,6 @@
         },
         "urls_categorias_muestra": [
           "https://kosmocompras.com/product-category/limpieza/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cubiko.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.cubiko.com.ar/productos/carpeta-mooving-escolar-340-simones/",
-          "ean": "7798166465063",
-          "eans_asociados": [
-            "7798166465063"
-          ],
-          "producto": "Carpeta Escolar Simones 3x40",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798166465063": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798166465063",
-          "nombre": "Carpeta Mooving Escolar 3×40 Simones",
-          "marca": "MOOVING",
-          "precio": "17790",
-          "cat1": "Artículos De Librería",
-          "cat2": "Cuadernos & Agendas",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/006/700/611/products/7798166465063-24a0978027933c2db617854542538176-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.cubiko.com.ar/catalogo/libros/",
-          "https://www.cubiko.com.ar/catalogo/lifestyle-diseno1/",
-          "https://www.cubiko.com.ar/catalogo/juegos/",
-          "https://www.cubiko.com.ar/catalogo/articulos-de-libreria1/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -223832,6 +224027,380 @@
       ],
       "evidencia_ean": {
         "9789871713530": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.rarewaves.com/products/4892401168450-playgo-bumpie-sensorische-bal",
+      "dominio": "www.rarewaves.com",
+      "dominio_raiz": "rarewaves.com",
+      "ean_buscado": "4892401168450",
+      "producto_referencia": "Juego bola bumpie",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4892401168450"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4892401168450",
+          "producto": "Juego bola bumpie",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4892401168450": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://libreriapincelada.com.ar/productos/carpeta-escolar-capitan-america-de-mooving/",
+      "dominio": "libreriapincelada.com.ar",
+      "dominio_raiz": "libreriapincelada.com.ar",
+      "ean_buscado": "7798302935351",
+      "producto_referencia": "Carpeta Escolar 3x40marvel",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798302935351"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798302935351",
+          "producto": "Carpeta Escolar 3x40marvel",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798302935351": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.cubiko.com.ar/productos/carpeta-escolar-3a-x-40-mooving-marvel/",
+      "dominio": "www.cubiko.com.ar",
+      "dominio_raiz": "cubiko.com.ar",
+      "ean_buscado": "7798302935351",
+      "producto_referencia": "Carpeta Escolar 3x40marvel",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798302935351"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798302935351",
+          "producto": "Carpeta Escolar 3x40marvel",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798302935351": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://franpapel.com/producto/carpeta-mooving-3x40-marvel-1001208/",
+      "dominio": "franpapel.com",
+      "dominio_raiz": "franpapel.com",
+      "ean_buscado": "7798302935351",
+      "producto_referencia": "Carpeta Escolar 3x40marvel",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798302935351"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798302935351",
+          "producto": "Carpeta Escolar 3x40marvel",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798302935351": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.centraloeste.com.ar/8411061083482-c-herrera-212-vip-rose-elixir-edp-x80.html",
+      "dominio": "www.centraloeste.com.ar",
+      "dominio_raiz": "centraloeste.com.ar",
+      "ean_buscado": "8411061083482",
+      "producto_referencia": "Perfume Carolina Herrera 212 Vip Rosé Elixir Edp 80ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8411061083482"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8411061083482",
+          "producto": "Perfume Carolina Herrera 212 Vip Rosé Elixir Edp 80ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8411061083482": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/atun-la-campagnola-al-natural-300g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7793360005169",
+      "producto_referencia": "Atún La Campagnola al natural 300 g",
+      "rubro": "Almacén > Conservas y Encurtidos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793360005169"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793360005169",
+          "producto": "Atún La Campagnola al natural 300 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793360005169": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/gaturro-y-el-rubi-de-los-mil-millones-gaturro-16-nik-sudam/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9789500759458",
+      "producto_referencia": "Gaturro Y El Rubi De Los Millones - Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789500759458"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789500759458",
+          "producto": "Gaturro Y El Rubi De Los Millones - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789500759458": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cuspide.com/producto/16-gaturro-y-el-rubi-de-los-mil-millones/",
+      "dominio": "cuspide.com",
+      "dominio_raiz": "cuspide.com",
+      "ean_buscado": "9789500759458",
+      "producto_referencia": "Gaturro Y El Rubi De Los Millones - Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789500759458"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789500759458",
+          "producto": "Gaturro Y El Rubi De Los Millones - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789500759458": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://jugueteriascarrousel.com.ar/p/mochila-infantil-hello-kitty-rosa-y-roja-mis-dias-favoritos-rosa-personajes/9c67ba22-8e27-448d-9608-6e82be421777?variant=98f30382-eab8-4355-b773-74363f6130a0",
+      "dominio": "jugueteriascarrousel.com.ar",
+      "dominio_raiz": "jugueteriascarrousel.com.ar",
+      "ean_buscado": "7453002812394",
+      "producto_referencia": "Mochila Hello Kitty 30,5 Cm",
+      "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7453002812394"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7453002812394",
+          "producto": "Mochila Hello Kitty 30,5 Cm",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7453002812394": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
