@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T21:21:25.220210+00:00",
-  "total": 1713,
+  "updated_at": "2026-12-17T21:36:12.500438+00:00",
+  "total": 1715,
   "urls": [
     {
       "url": "https://pricely.ar/product/7790895000270",
@@ -32376,6 +32376,65 @@
       },
       "clasificacion": "NON_RETAIL",
       "motivo_clasificacion": "Es un sitio comparador y agregador de precios de libros que redirige a otras librerías para realizar la compra."
+    },
+    {
+      "url": "https://www.toptoys.com.ar/tt/project/viaje-al-centro-de-la-tierra/",
+      "dominio": "www.toptoys.com.ar",
+      "dominio_raiz": "toptoys.com.ar",
+      "ean_buscado": "7796819024032",
+      "producto_referencia": "Juego Viaje Al Centro De La Tierra- Top Toys",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": false,
+      "http_status": 200,
+      "clasificacion": "NON_RETAIL",
+      "motivo_clasificacion": "El sitio funciona como un catálogo informativo o sitio corporativo de la marca Top Toys. No posee carrito de compras, pasarela de pagos ni botones de 'agregar al carrito' visibles en el HTML proporcionado."
+    },
+    {
+      "url": "https://www.rribaceta.com.ar/heladeras-familiares/23484-heladera-samsung-no-frost-rt29-308-litros-rt29k507js8.html",
+      "dominio": "www.rribaceta.com.ar",
+      "dominio_raiz": "rribaceta.com.ar",
+      "ean_buscado": "8806090549731",
+      "producto_referencia": "Heladera Con Freezer 299 Lts Samsung",
+      "rubro": "Electro y Tecnología > Heladeras y Freezers",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8806090549731"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8806090549731",
+          "producto": "Heladera Con Freezer 299 Lts Samsung",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8806090549731": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      },
+      "clasificacion": "NON_RETAIL",
+      "motivo_clasificacion": "El sitio no cuenta con un carrito de compras ni pasarela de pagos; funciona como un catálogo informativo que redirige a un archivo PDF estático."
     }
   ]
 }
