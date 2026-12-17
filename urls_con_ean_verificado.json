@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T21:36:12.318815+00:00",
-  "total_eans_buscados": 5275,
-  "total_urls_candidatas_visitadas": 40696,
-  "total_urls_con_ean_verificado": 5150,
+  "updated_at": "2026-12-17T21:50:23.744646+00:00",
+  "total_eans_buscados": 5315,
+  "total_urls_candidatas_visitadas": 40848,
+  "total_urls_con_ean_verificado": 5157,
   "total_tiendas_distintas": 961,
   "total_urls_en_revision": 162,
   "total_urls_descartadas": 1715,
@@ -8348,7 +8348,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 143,
+      "cantidad_urls_verificadas": 144,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -10416,6 +10416,28 @@
           ],
           "evidencia_ean": {
             "7794068001064": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/gin-beefeater-700ml",
+          "ean": "5000299618417",
+          "eans_asociados": [
+            "5000299618417"
+          ],
+          "producto": "Gin Beefeater 700 cc",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5000299618417": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -14399,7 +14421,7 @@
     {
       "dominio": "dipa.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 80,
+      "cantidad_urls_verificadas": 81,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -15511,6 +15533,28 @@
           ],
           "evidencia_ean": {
             "7793253006808": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://dipa.ar/pastas-secas/49366-deocuritas-p-pies-foot-defense-150cc-7794000009646.html",
+          "ean": "7794000009646",
+          "eans_asociados": [
+            "7794000009646"
+          ],
+          "producto": "Noodles coreano sabor picante Knorr K Pop 67 grs",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794000009646": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -23595,6 +23639,617 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "masivos.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 42,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.masivos.com/producto/milkaut-yogur-cremoso-natural-300g-8656",
+          "ean": "7794820903612",
+          "producto": "Yogurt Cremoso Natural 300g Milkaut",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/paladini-jamon-cocido-feteado-200g-u-24216",
+          "ean": "7790079022593",
+          "producto": "Jamon Cocido Fetas Finas 200 Grs Paladini",
+          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/go-fibra-esponja-max-multiuso-u-16102",
+          "ean": "7792459161021",
+          "producto": "Esponja Go max multiuso 1 u",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/hileret-edulcorante-sobre-clasico-100u-26899",
+          "ean": "7790490998064",
+          "producto": "Edulcorante sobres c sacarina 1a10 Hileret x 100 uni",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/gallo-risoto-primavera-240g-36806",
+          "ean": "7790070431745",
+          "producto": "Arroz Gallo Risotto Primavera x 240gr",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/exquisita-bizcochuelo-naranja-540g-35607",
+          "ean": "7790070432988",
+          "producto": "Bizcochuelo Naranja Fortificado Exquisita 540 Gr",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/campari-aperitivo-750c-15190",
+          "ean": "7791200200781",
+          "producto": "Aperitivo Campari Bitter 750 ml",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/tonadita-queso-untable-jamon-190g-91092",
+          "ean": "7798060852990",
+          "producto": "Queso Untable Tonadita Jamón 180 G",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/campagnola-mermelada-frutilla-454g-27386",
+          "ean": "7793360131417",
+          "producto": "Mermelada Sabor Frutilla 454 Grs La Campagnola",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/gallo-arroz-doble-est-1k-17317",
+          "ean": "7790070431578",
+          "producto": "Arroz Doble Carolina Selección 1 Kg Gallo",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/las-tres-ni-as-leche-liquida-protein-botella-1l-90738",
+          "ean": "7798338291803",
+          "producto": "Leche Descremada Las Tres Niñas Con Proteína 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/tres-torres-amargo-serrano-1-5l-38080",
+          "ean": "7790950003420",
+          "producto": "Amargo Tres Torres Serrano 1,5 L Bebida de Hierbas Sabor Serrano 1,5 Lts Tres Torres",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/playadito-yerba-mate-desp-500g-26774",
+          "ean": "7793704000881",
+          "producto": "Yerba Mate Playadito Sin Palo X 500g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/natura-barbacoa-barbacoa-d-p-500g-45003",
+          "ean": "7791866004488",
+          "producto": "Salsa Natura Barbacoa 500gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/campagnola-mermelada-frambueza-frutilla-220g-14980",
+          "ean": "7790580148850",
+          "producto": "Mermelada La Campagnola de frambuesa frutilla 220 grs",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/gentleman-durazno-800g-27239",
+          "ean": "7790645001120",
+          "producto": "Duraznos Gentleman Al Natural X 820 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/task-bolsa-residuos-consorcio-plana-80x110-10u-55003",
+          "ean": "7794321550032",
+          "producto": "Bolsa Plana Task 80x110 10u",
+          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/orali-tortillas-6u-220g-10150",
+          "ean": "7791218123799",
+          "producto": "Tortillas Trigo Blanco x 6 Un 220 Grs Oralí",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/citric-jugos-liquidos-kids-naranja-200c-82091",
+          "ean": "7798085682091",
+          "producto": "Jugo natural de naranja Citric Kids tetra 200 ml",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/pinoluz-limpiador-pisos-aceite-de-pino-4l-53567",
+          "ean": "7793253000929",
+          "producto": "Limpiador Líquido Pinoluz Aceite De Pino 4 L",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/bora-lavavajilla-glicerina-750c-10866",
+          "ean": "7792389080270",
+          "producto": "Detergente Lavavajillas Bora 750 Ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/ilko-cacerola-roja-18cm-u-23882",
+          "ean": "7806810238823",
+          "producto": "Cacerola 18 Cm Con Tapa De Vidrio Y Mango Design-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/pampers-pa-al-bebe-prem-care-xg-18u-94554",
+          "ean": "7500435188807",
+          "producto": "Pañales Pampers Premium Care Extra Grande X18",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/ilko-bolsa-hermetica-sandwich-16x15cm-20u-11004",
+          "ean": "7806810004558",
+          "producto": "Bolsa Hermética 16 x 15 Cm x 20 Un Ilko",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/villeneuve-post-solar-gel-aloe-150g-38877",
+          "ean": "7793008018131",
+          "producto": "Gel post solar Villeneuve con aloe 150 g",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/ledvance-lampara-led-10w-reflector-u-12353",
+          "ean": "4058075426634",
+          "producto": "Reflector Ledvance floodlight 10w/850 frío",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/suave-crema-de-enjuague-ceramidas-930c-20409",
+          "ean": "7791293052281",
+          "eans_asociados": [
+            "7791293052281"
+          ],
+          "producto": "acondicionador suave fuerza reparadora x 930cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293052281": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/candela-timbre-electrico-u-50832",
+          "ean": "7798347082898",
+          "eans_asociados": [
+            "7798347082898"
+          ],
+          "producto": "Timbre Electrico Inalambrico Red B/60 Candela",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798347082898": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/citric-jugos-liquidos-kids-manzana-200c-26287",
+          "ean": "7798085682121",
+          "eans_asociados": [
+            "7798085682121"
+          ],
+          "producto": "Jugo natural de manzana Citric Kids tetra 200 ml",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798085682121": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/pasta-veloce-sopa-carne-85g-4328",
+          "ean": "8500549432864",
+          "eans_asociados": [
+            "8500549432864"
+          ],
+          "producto": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8500549432864": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/hellmanns-mayonesa-liviana-sachet-118g-58511",
+          "ean": "7794000007079",
+          "eans_asociados": [
+            "7794000007079"
+          ],
+          "producto": "Mayonesa liviana Hellmanns sachet 118 grs",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794000007079": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/ls-crema-de-leche-batir-vitam-200c-77011",
+          "ean": "7790742770103",
+          "eans_asociados": [
+            "7790742770103"
+          ],
+          "producto": "Crema De Leche La Serenisima U.a.t. 200 Ml",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790742770103": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/ilko-molde-rectangular-30cm-u-11209",
+          "ean": "7806810200097",
+          "eans_asociados": [
+            "7806810200097"
+          ],
+          "producto": "Molde Rectangular Ilko - 30 Cm – Plateado",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7806810200097": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/hileret-azucar-light-250g-39610",
+          "ean": "7794940000550",
+          "eans_asociados": [
+            "7794940000550"
+          ],
+          "producto": "Azúcar Light Hileret 250 Gr",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794940000550": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/gentleman-tomate-triturado-botella-950g-51328",
+          "ean": "7790645000352",
+          "eans_asociados": [
+            "7790645000352"
+          ],
+          "producto": "Tomate Triturado En Botella Gentleman X950",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790645000352": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/hellmanns-aderezo-bacon-dp-250g-79164",
+          "ean": "7794000009417",
+          "eans_asociados": [
+            "7794000009417"
+          ],
+          "producto": "Aderezo bacon Hellmanns Stranger Things 250 grs",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794000009417": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/d-anclas-sal-light-paq-500g-40041",
+          "ean": "7792900990965",
+          "eans_asociados": [
+            "7792900990965"
+          ],
+          "producto": "Sal fina light Dos Anclas paquete 500 grsdo Sal fina light Dos Anclas paquete 500 grs",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792900990965": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/la-serenisima-manteca-pan-200g-33054",
+          "ean": "7790742345806",
+          "eans_asociados": [
+            "7790742345806"
+          ],
+          "producto": "Manteca La Serenisima Multivitaminas 200gr",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790742345806": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/noel-mermelada-ciruela-454g-27301",
+          "ean": "7795184119787",
+          "eans_asociados": [
+            "7795184119787"
+          ],
+          "producto": "Mermelada de ciruela Noel 454 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795184119787": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/dos-anclas-ajo-polvo-20g-60420",
+          "ean": "7792900990859",
+          "eans_asociados": [
+            "7792900990859"
+          ],
+          "producto": "Ajo en polvo Dos Anclas sobre 20 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792900990859": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/selton-repelente-extra-duracion-165ml-36008",
+          "ean": "7793253006808",
+          "eans_asociados": [
+            "7793253006808"
+          ],
+          "producto": "Repelente en aerosol Selton extra duración 165 ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793253006808": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/knorr-fideos-sabor-picante-62g-71296",
+          "ean": "7794000009646",
+          "eans_asociados": [
+            "7794000009646"
+          ],
+          "producto": "Noodles coreano sabor picante Knorr K Pop 67 grs",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794000009646": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790580148850",
+          "nombre": "CAMPAGNOLA",
+          "marca": "CAMPAGNOLA",
+          "precio": "null",
+          "cat1": "COMESTIBLES",
+          "cat2": "DULCES-MERMELADAS",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "/productos?familia=COMESTIBLES",
+          "/productos?departamento=DULCES-MERMELADAS",
+          "/productos?marca=CAMPAGNOLA"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "angelitagolosinas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 41,
@@ -24273,597 +24928,6 @@
         },
         "urls_categorias_muestra": [
           "/golosinas_golosinas_productos_regionales_____________0-1-17-29-0.htm"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "masivos.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 41,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.masivos.com/producto/milkaut-yogur-cremoso-natural-300g-8656",
-          "ean": "7794820903612",
-          "producto": "Yogurt Cremoso Natural 300g Milkaut",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/paladini-jamon-cocido-feteado-200g-u-24216",
-          "ean": "7790079022593",
-          "producto": "Jamon Cocido Fetas Finas 200 Grs Paladini",
-          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/go-fibra-esponja-max-multiuso-u-16102",
-          "ean": "7792459161021",
-          "producto": "Esponja Go max multiuso 1 u",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/hileret-edulcorante-sobre-clasico-100u-26899",
-          "ean": "7790490998064",
-          "producto": "Edulcorante sobres c sacarina 1a10 Hileret x 100 uni",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/gallo-risoto-primavera-240g-36806",
-          "ean": "7790070431745",
-          "producto": "Arroz Gallo Risotto Primavera x 240gr",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/exquisita-bizcochuelo-naranja-540g-35607",
-          "ean": "7790070432988",
-          "producto": "Bizcochuelo Naranja Fortificado Exquisita 540 Gr",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/campari-aperitivo-750c-15190",
-          "ean": "7791200200781",
-          "producto": "Aperitivo Campari Bitter 750 ml",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/tonadita-queso-untable-jamon-190g-91092",
-          "ean": "7798060852990",
-          "producto": "Queso Untable Tonadita Jamón 180 G",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/campagnola-mermelada-frutilla-454g-27386",
-          "ean": "7793360131417",
-          "producto": "Mermelada Sabor Frutilla 454 Grs La Campagnola",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/gallo-arroz-doble-est-1k-17317",
-          "ean": "7790070431578",
-          "producto": "Arroz Doble Carolina Selección 1 Kg Gallo",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/las-tres-ni-as-leche-liquida-protein-botella-1l-90738",
-          "ean": "7798338291803",
-          "producto": "Leche Descremada Las Tres Niñas Con Proteína 1l",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/tres-torres-amargo-serrano-1-5l-38080",
-          "ean": "7790950003420",
-          "producto": "Amargo Tres Torres Serrano 1,5 L Bebida de Hierbas Sabor Serrano 1,5 Lts Tres Torres",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/playadito-yerba-mate-desp-500g-26774",
-          "ean": "7793704000881",
-          "producto": "Yerba Mate Playadito Sin Palo X 500g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/natura-barbacoa-barbacoa-d-p-500g-45003",
-          "ean": "7791866004488",
-          "producto": "Salsa Natura Barbacoa 500gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/campagnola-mermelada-frambueza-frutilla-220g-14980",
-          "ean": "7790580148850",
-          "producto": "Mermelada La Campagnola de frambuesa frutilla 220 grs",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/gentleman-durazno-800g-27239",
-          "ean": "7790645001120",
-          "producto": "Duraznos Gentleman Al Natural X 820 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/task-bolsa-residuos-consorcio-plana-80x110-10u-55003",
-          "ean": "7794321550032",
-          "producto": "Bolsa Plana Task 80x110 10u",
-          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/orali-tortillas-6u-220g-10150",
-          "ean": "7791218123799",
-          "producto": "Tortillas Trigo Blanco x 6 Un 220 Grs Oralí",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/citric-jugos-liquidos-kids-naranja-200c-82091",
-          "ean": "7798085682091",
-          "producto": "Jugo natural de naranja Citric Kids tetra 200 ml",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/pinoluz-limpiador-pisos-aceite-de-pino-4l-53567",
-          "ean": "7793253000929",
-          "producto": "Limpiador Líquido Pinoluz Aceite De Pino 4 L",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/bora-lavavajilla-glicerina-750c-10866",
-          "ean": "7792389080270",
-          "producto": "Detergente Lavavajillas Bora 750 Ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/ilko-cacerola-roja-18cm-u-23882",
-          "ean": "7806810238823",
-          "producto": "Cacerola 18 Cm Con Tapa De Vidrio Y Mango Design-s/e",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/pampers-pa-al-bebe-prem-care-xg-18u-94554",
-          "ean": "7500435188807",
-          "producto": "Pañales Pampers Premium Care Extra Grande X18",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/ilko-bolsa-hermetica-sandwich-16x15cm-20u-11004",
-          "ean": "7806810004558",
-          "producto": "Bolsa Hermética 16 x 15 Cm x 20 Un Ilko",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/villeneuve-post-solar-gel-aloe-150g-38877",
-          "ean": "7793008018131",
-          "producto": "Gel post solar Villeneuve con aloe 150 g",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/ledvance-lampara-led-10w-reflector-u-12353",
-          "ean": "4058075426634",
-          "producto": "Reflector Ledvance floodlight 10w/850 frío",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/suave-crema-de-enjuague-ceramidas-930c-20409",
-          "ean": "7791293052281",
-          "eans_asociados": [
-            "7791293052281"
-          ],
-          "producto": "acondicionador suave fuerza reparadora x 930cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293052281": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/candela-timbre-electrico-u-50832",
-          "ean": "7798347082898",
-          "eans_asociados": [
-            "7798347082898"
-          ],
-          "producto": "Timbre Electrico Inalambrico Red B/60 Candela",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798347082898": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/citric-jugos-liquidos-kids-manzana-200c-26287",
-          "ean": "7798085682121",
-          "eans_asociados": [
-            "7798085682121"
-          ],
-          "producto": "Jugo natural de manzana Citric Kids tetra 200 ml",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798085682121": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/pasta-veloce-sopa-carne-85g-4328",
-          "ean": "8500549432864",
-          "eans_asociados": [
-            "8500549432864"
-          ],
-          "producto": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8500549432864": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/hellmanns-mayonesa-liviana-sachet-118g-58511",
-          "ean": "7794000007079",
-          "eans_asociados": [
-            "7794000007079"
-          ],
-          "producto": "Mayonesa liviana Hellmanns sachet 118 grs",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794000007079": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/ls-crema-de-leche-batir-vitam-200c-77011",
-          "ean": "7790742770103",
-          "eans_asociados": [
-            "7790742770103"
-          ],
-          "producto": "Crema De Leche La Serenisima U.a.t. 200 Ml",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790742770103": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/ilko-molde-rectangular-30cm-u-11209",
-          "ean": "7806810200097",
-          "eans_asociados": [
-            "7806810200097"
-          ],
-          "producto": "Molde Rectangular Ilko - 30 Cm – Plateado",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7806810200097": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/hileret-azucar-light-250g-39610",
-          "ean": "7794940000550",
-          "eans_asociados": [
-            "7794940000550"
-          ],
-          "producto": "Azúcar Light Hileret 250 Gr",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794940000550": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/gentleman-tomate-triturado-botella-950g-51328",
-          "ean": "7790645000352",
-          "eans_asociados": [
-            "7790645000352"
-          ],
-          "producto": "Tomate Triturado En Botella Gentleman X950",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790645000352": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/hellmanns-aderezo-bacon-dp-250g-79164",
-          "ean": "7794000009417",
-          "eans_asociados": [
-            "7794000009417"
-          ],
-          "producto": "Aderezo bacon Hellmanns Stranger Things 250 grs",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794000009417": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/d-anclas-sal-light-paq-500g-40041",
-          "ean": "7792900990965",
-          "eans_asociados": [
-            "7792900990965"
-          ],
-          "producto": "Sal fina light Dos Anclas paquete 500 grsdo Sal fina light Dos Anclas paquete 500 grs",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792900990965": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/la-serenisima-manteca-pan-200g-33054",
-          "ean": "7790742345806",
-          "eans_asociados": [
-            "7790742345806"
-          ],
-          "producto": "Manteca La Serenisima Multivitaminas 200gr",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790742345806": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/noel-mermelada-ciruela-454g-27301",
-          "ean": "7795184119787",
-          "eans_asociados": [
-            "7795184119787"
-          ],
-          "producto": "Mermelada de ciruela Noel 454 g",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795184119787": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/dos-anclas-ajo-polvo-20g-60420",
-          "ean": "7792900990859",
-          "eans_asociados": [
-            "7792900990859"
-          ],
-          "producto": "Ajo en polvo Dos Anclas sobre 20 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792900990859": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.masivos.com/producto/selton-repelente-extra-duracion-165ml-36008",
-          "ean": "7793253006808",
-          "eans_asociados": [
-            "7793253006808"
-          ],
-          "producto": "Repelente en aerosol Selton extra duración 165 ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793253006808": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790580148850",
-          "nombre": "CAMPAGNOLA",
-          "marca": "CAMPAGNOLA",
-          "precio": "null",
-          "cat1": "COMESTIBLES",
-          "cat2": "DULCES-MERMELADAS",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "/productos?familia=COMESTIBLES",
-          "/productos?departamento=DULCES-MERMELADAS",
-          "/productos?marca=CAMPAGNOLA"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -46024,6 +46088,251 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "ecomodico.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 13,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://ecomodico.com/p/arroz-gallo-risotto-primavera-240-gr/5fc81d3f-0749-413d-9db8-7c060bf991d4",
+          "ean": "7790070431745",
+          "producto": "Arroz Gallo Risotto Primavera x 240gr",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/aperitivo-campari-bitter-milano-750-m-l/a069c74f-5b09-43be-994f-cc8a1ffb6646",
+          "ean": "7791200200781",
+          "producto": "Aperitivo Campari Bitter 750 ml",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/aceto-balsamico-glaze-aji-picante-casalta-250-ml/fb66513c-b8c6-4827-92a9-3ef3035991da",
+          "ean": "7790139101961",
+          "producto": "Aceto Glaze Aji Picante Casalta 250 Ml Aceto Glaze Aji Picante Casalta X 250 Ml",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/espumante-cuvee-extra-brut-cruzat-750-ml/42505edf-e77f-4615-86e1-8e0016456dfd",
+          "ean": "7798172810017",
+          "producto": "Espumante Cruzat cuvée extra brut 750 cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/cafe-molido-torrado-5-hispanos-250-gr/9c50a6bd-297b-4d37-99b1-cec7776b5110",
+          "ean": "7794520025638",
+          "producto": "Café molido 5 Hispanos torrado 250 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/maquina-de-afeitar-gillette-prestobarba3-sensitive-8-un/f74893ff-ee50-42e9-ab55-733d618e99fc",
+          "ean": "7506339337549",
+          "producto": "Máquina de afeitar Gillette Sense Care 8 uni",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/aceite-de-maiz-arcor-900-ml/c043bac8-24e7-4e0b-a6be-ba552b091ddd",
+          "ean": "7790580160807",
+          "eans_asociados": [
+            "7790580160807"
+          ],
+          "producto": "Aceite de maíz Arcor 900 cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580160807": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/cereal-de-manzana-y-pasas-musli-kelloggs-255-gr/d2c51295-c5dd-4fa4-9e2c-35c57aeaa93d",
+          "ean": "7896004005010",
+          "eans_asociados": [
+            "7896004005010"
+          ],
+          "producto": "Cereal de manzana y pasas Kellogs Muesli 255 g",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896004005010": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/parrilla-bram-metal-a-carbon-paraiso-color-negro/9a9c82d5-f867-433e-bbb9-1435f9d1d812",
+          "ean": "7791073881667",
+          "eans_asociados": [
+            "7791073881667"
+          ],
+          "producto": "Parrilla A Carbon Bram-Metal Paraiso 23586/4",
+          "rubro": "Hogar y Bazar > Parrilla, Carbón y Leña",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791073881667": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/abridor-de-vino-atma-negro/585284c9-e2f2-4836-acde-1cdfe0a1f1eb",
+          "ean": "7799111677128",
+          "eans_asociados": [
+            "7799111677128"
+          ],
+          "producto": "Abridor De Vino Atma",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111677128": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/alicante-sopa-natural-crema-de-legumbres-y-vegetales-x-68-gr/06c0ae6a-3c01-4cbb-8394-78a40411c38f",
+          "ean": "7790150441626",
+          "eans_asociados": [
+            "7790150441626"
+          ],
+          "producto": "Sopa crema Alicante legumbres caja 68 g",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790150441626": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/aceite-lira-oliva-extra-virgen-clasico-1-lt-en-lata/a9c8604d-d3b3-4e1a-8933-263a70fd505f",
+          "ean": "7790070265166",
+          "eans_asociados": [
+            "7790070265166"
+          ],
+          "producto": "Aceite de oliva Lira en lata 1 lt",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070265166": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ecomodico.com/p/fideos-knorr-k-pop-noodles-coreano-ramen-sabor-picante-62-gr/aaf131c7-0be0-4071-93bd-55cfa0e337c8",
+          "ean": "7794000009646",
+          "eans_asociados": [
+            "7794000009646"
+          ],
+          "producto": "Noodles coreano sabor picante Knorr K Pop 67 grs",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794000009646": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790070431745",
+          "nombre": "Arroz Gallo Risotto Primavera 240 Gr",
+          "marca": "Gallo",
+          "precio": "3269.00",
+          "cat1": "Supermercado",
+          "cat2": "Almacén",
+          "imagen": "https://d2eebw31vcx88p.cloudfront.net/ecomodico/uploads/e507727d47eb6fb3dbb7a0063f5cf38e1613d211.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/supermercado/cuidado-del-hogar/limpiadores-para-cocina/productos-para-lavavajillas",
+          "/shop",
+          "/shop/brand-gallo"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pedidomarcas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 12,
@@ -46587,230 +46896,6 @@
           "https://aptomarket.com.ar/productos/cat/151/deshidratados",
           "https://aptomarket.com.ar/productos/cat/1/barras-de-cereal",
           "https://aptomarket.com.ar/productos/cat/144/mermeladas-y-dulces"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "ecomodico.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 12,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://ecomodico.com/p/arroz-gallo-risotto-primavera-240-gr/5fc81d3f-0749-413d-9db8-7c060bf991d4",
-          "ean": "7790070431745",
-          "producto": "Arroz Gallo Risotto Primavera x 240gr",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/aperitivo-campari-bitter-milano-750-m-l/a069c74f-5b09-43be-994f-cc8a1ffb6646",
-          "ean": "7791200200781",
-          "producto": "Aperitivo Campari Bitter 750 ml",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/aceto-balsamico-glaze-aji-picante-casalta-250-ml/fb66513c-b8c6-4827-92a9-3ef3035991da",
-          "ean": "7790139101961",
-          "producto": "Aceto Glaze Aji Picante Casalta 250 Ml Aceto Glaze Aji Picante Casalta X 250 Ml",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/espumante-cuvee-extra-brut-cruzat-750-ml/42505edf-e77f-4615-86e1-8e0016456dfd",
-          "ean": "7798172810017",
-          "producto": "Espumante Cruzat cuvée extra brut 750 cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/cafe-molido-torrado-5-hispanos-250-gr/9c50a6bd-297b-4d37-99b1-cec7776b5110",
-          "ean": "7794520025638",
-          "producto": "Café molido 5 Hispanos torrado 250 g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/maquina-de-afeitar-gillette-prestobarba3-sensitive-8-un/f74893ff-ee50-42e9-ab55-733d618e99fc",
-          "ean": "7506339337549",
-          "producto": "Máquina de afeitar Gillette Sense Care 8 uni",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/aceite-de-maiz-arcor-900-ml/c043bac8-24e7-4e0b-a6be-ba552b091ddd",
-          "ean": "7790580160807",
-          "eans_asociados": [
-            "7790580160807"
-          ],
-          "producto": "Aceite de maíz Arcor 900 cc",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580160807": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/cereal-de-manzana-y-pasas-musli-kelloggs-255-gr/d2c51295-c5dd-4fa4-9e2c-35c57aeaa93d",
-          "ean": "7896004005010",
-          "eans_asociados": [
-            "7896004005010"
-          ],
-          "producto": "Cereal de manzana y pasas Kellogs Muesli 255 g",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896004005010": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/parrilla-bram-metal-a-carbon-paraiso-color-negro/9a9c82d5-f867-433e-bbb9-1435f9d1d812",
-          "ean": "7791073881667",
-          "eans_asociados": [
-            "7791073881667"
-          ],
-          "producto": "Parrilla A Carbon Bram-Metal Paraiso 23586/4",
-          "rubro": "Hogar y Bazar > Parrilla, Carbón y Leña",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791073881667": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/abridor-de-vino-atma-negro/585284c9-e2f2-4836-acde-1cdfe0a1f1eb",
-          "ean": "7799111677128",
-          "eans_asociados": [
-            "7799111677128"
-          ],
-          "producto": "Abridor De Vino Atma",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111677128": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/alicante-sopa-natural-crema-de-legumbres-y-vegetales-x-68-gr/06c0ae6a-3c01-4cbb-8394-78a40411c38f",
-          "ean": "7790150441626",
-          "eans_asociados": [
-            "7790150441626"
-          ],
-          "producto": "Sopa crema Alicante legumbres caja 68 g",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790150441626": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://ecomodico.com/p/aceite-lira-oliva-extra-virgen-clasico-1-lt-en-lata/a9c8604d-d3b3-4e1a-8933-263a70fd505f",
-          "ean": "7790070265166",
-          "eans_asociados": [
-            "7790070265166"
-          ],
-          "producto": "Aceite de oliva Lira en lata 1 lt",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070265166": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790070431745",
-          "nombre": "Arroz Gallo Risotto Primavera 240 Gr",
-          "marca": "Gallo",
-          "precio": "3269.00",
-          "cat1": "Supermercado",
-          "cat2": "Almacén",
-          "imagen": "https://d2eebw31vcx88p.cloudfront.net/ecomodico/uploads/e507727d47eb6fb3dbb7a0063f5cf38e1613d211.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/supermercado/cuidado-del-hogar/limpiadores-para-cocina/productos-para-lavavajillas",
-          "/shop",
-          "/shop/brand-gallo"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -59092,6 +59177,156 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "distribuidorapop.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.distribuidorapop.com.ar/producto/perfumeria/papel-higienico-elegante-hoja-simple-4x80mts/",
+          "ean": "7793344904228",
+          "producto": "Papel higiénico hoja simple Elegante 4 x 80 m",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.distribuidorapop.com.ar/producto/chupetines/chupetin-mr-pop-evolution-extreme-duo-432g-x12u/",
+          "ean": "7790580123857",
+          "producto": "Chupetin Mr Pops Evolution Extreme Duo Acido X432g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.distribuidorapop.com.ar/producto/golosinas/chocolates/chocolate-cofler-graffiti-45g-x12u/",
+          "ean": "7790580111755",
+          "eans_asociados": [
+            "7790580111755"
+          ],
+          "producto": "Oblea Cofler Graffiti 45 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580111755": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.distribuidorapop.com.ar/producto/golosinas/gomitas-mogul-tutti-frutti-50gr-x10u/",
+          "ean": "7790580129354",
+          "eans_asociados": [
+            "7790580129354"
+          ],
+          "producto": "Gomitas tutti frutti Mogul bolsa 50 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580129354": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.distribuidorapop.com.ar/producto/almacen/mermeladas-y-dulces/mermelada-noel-ciruela-454gr-x12u/",
+          "ean": "7795184119787",
+          "eans_asociados": [
+            "7795184119787"
+          ],
+          "producto": "Mermelada de ciruela Noel 454 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795184119787": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.distribuidorapop.com.ar/producto/bebidas/gin/gin-beefeter-70cl/",
+          "ean": "5000299618417",
+          "eans_asociados": [
+            "5000299618417"
+          ],
+          "producto": "Gin Beefeater 700 cc",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5000299618417": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7793344904228",
+          "nombre": "Papel Higiénico Elegante Hoja Simple 4×80 mts.",
+          "marca": "Elegante",
+          "precio": "46038.00",
+          "cat1": "perfumeria",
+          "cat2": "",
+          "imagen": "https://www.distribuidorapop.com.ar/wp-content/uploads/2024/04/Papel-Higienico-Elegante-Doble-Hoja-4x80m-POP-ARGENTINA.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.distribuidorapop.com.ar/producto-categoria/tabaco/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/papeles/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/cigarrillos/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/filtros/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/armadores/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/picadores/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/cigarros/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/cigarros/habanos/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/bongs/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/conos/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/encendedores/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/narguile/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/tubos-para-rellenar/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/pipas/",
+          "https://www.distribuidorapop.com.ar/producto-categoria/parafernalia/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -61446,135 +61681,6 @@
         "urls_categorias_muestra": [
           "https://puntodesalud.com.ar/categoria-producto/bazar-y-hogar/",
           "https://puntodesalud.com.ar/categoria-producto/medicamentos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "distribuidorapop.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.distribuidorapop.com.ar/producto/perfumeria/papel-higienico-elegante-hoja-simple-4x80mts/",
-          "ean": "7793344904228",
-          "producto": "Papel higiénico hoja simple Elegante 4 x 80 m",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.distribuidorapop.com.ar/producto/chupetines/chupetin-mr-pop-evolution-extreme-duo-432g-x12u/",
-          "ean": "7790580123857",
-          "producto": "Chupetin Mr Pops Evolution Extreme Duo Acido X432g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.distribuidorapop.com.ar/producto/golosinas/chocolates/chocolate-cofler-graffiti-45g-x12u/",
-          "ean": "7790580111755",
-          "eans_asociados": [
-            "7790580111755"
-          ],
-          "producto": "Oblea Cofler Graffiti 45 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580111755": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.distribuidorapop.com.ar/producto/golosinas/gomitas-mogul-tutti-frutti-50gr-x10u/",
-          "ean": "7790580129354",
-          "eans_asociados": [
-            "7790580129354"
-          ],
-          "producto": "Gomitas tutti frutti Mogul bolsa 50 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580129354": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.distribuidorapop.com.ar/producto/almacen/mermeladas-y-dulces/mermelada-noel-ciruela-454gr-x12u/",
-          "ean": "7795184119787",
-          "eans_asociados": [
-            "7795184119787"
-          ],
-          "producto": "Mermelada de ciruela Noel 454 g",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795184119787": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7793344904228",
-          "nombre": "Papel Higiénico Elegante Hoja Simple 4×80 mts.",
-          "marca": "Elegante",
-          "precio": "46038.00",
-          "cat1": "perfumeria",
-          "cat2": "",
-          "imagen": "https://www.distribuidorapop.com.ar/wp-content/uploads/2024/04/Papel-Higienico-Elegante-Doble-Hoja-4x80m-POP-ARGENTINA.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.distribuidorapop.com.ar/producto-categoria/tabaco/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/papeles/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/cigarrillos/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/filtros/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/armadores/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/picadores/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/cigarros/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/cigarros/habanos/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/bongs/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/conos/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/encendedores/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/narguile/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/tubos-para-rellenar/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/pipas/",
-          "https://www.distribuidorapop.com.ar/producto-categoria/parafernalia/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -72912,6 +73018,172 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "revisterianippur.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://revisterianippur.com/product/el-jardin-secreto-edicion-ilustrada/",
+          "ean": "9789877389524",
+          "producto": "Jardin Secreto, El-clasicos Ilustrados - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://revisterianippur.com/product/cien-anos-de-soledad-2/",
+          "ean": "9789877257540",
+          "producto": "Libro Cien Años de Soledad Gabriel García Márquez",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://revisterianippur.com/product/uno-mas-uno-coleccion-jojo-moyes-04/",
+          "ean": "9789877255621",
+          "eans_asociados": [
+            "9789877255621"
+          ],
+          "producto": "Libro Uno Mas Uno - Bolsillo Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877255621": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "9789877389524",
+          "nombre": "El Jardín Secreto (edición ilustrada)",
+          "marca": "Alfaguara",
+          "precio": "60000",
+          "cat1": "Editoriales de libros",
+          "cat2": "Alfaguara",
+          "imagen": "https://revisterianippur.com/wp-content/uploads/2024/02/el-jardin-secreto.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://revisterianippur.com/product-category/editoriales/",
+          "https://revisterianippur.com/product-category/editoriales/alfaguara/",
+          "https://revisterianippur.com/shop/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cdiscount.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cdiscount.com/jardin/outillage-de-jardin/akozon-41341200653-kit-de-joint-de-bobine-d-alluma/f-1632618-ako7796962001744.html",
+          "ean": "7796962001744",
+          "producto": "Smart Tv 50\" Full Hd 9150a64n Hisense",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cdiscount.com/telephonie/accessoires-portable-gsm/coque-samsung-galaxy-a23-4g-a23-5g-adsorption-magn/f-1442013-chi4712839360533.html",
+          "ean": "4712839360533",
+          "eans_asociados": [
+            "4712839360533"
+          ],
+          "producto": "Sombrilla Playera X 1 Un",
+          "rubro": "Tiempo Libre > Aire Libre y Exterior",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4712839360533": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cdiscount.com/bagages/bagages/kimiss-housse-de-bagages-housse-de-valise-anti-ray/f-143221004-kim7796962426592.html",
+          "ean": "7796962426592",
+          "eans_asociados": [
+            "7796962426592"
+          ],
+          "producto": "Aire Noblex Nbx32h18n 3220 W Fc",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796962426592": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7796962001744",
+          "nombre": "Akozon 41341200653 Kit de joint de bobine d'allumage de carburateur pour tondeuse Stihl Fs120 Fs200 Fs250 Fs300 Fs350",
+          "marca": "Akozon",
+          "precio": "0.00",
+          "cat1": "jardin",
+          "cat2": "outillage-de-jardin",
+          "imagen": "https://www.cdiscount.com/pdt2/7/4/4/1/700x700/ako7796962001744/rw/akozon-41341200653-kit-de-joint-de-bobine-d-alluma.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.cdiscount.com/jardin/outillage-de-jardin/f-1632618.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -74096,62 +74368,6 @@
         },
         "urls_categorias_muestra": [
           "https://mundolibrero.jumpseller.com/tortillas-fritas-y-al-horno"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "revisterianippur.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://revisterianippur.com/product/el-jardin-secreto-edicion-ilustrada/",
-          "ean": "9789877389524",
-          "producto": "Jardin Secreto, El-clasicos Ilustrados - Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://revisterianippur.com/product/cien-anos-de-soledad-2/",
-          "ean": "9789877257540",
-          "producto": "Libro Cien Años de Soledad Gabriel García Márquez",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "9789877389524",
-          "nombre": "El Jardín Secreto (edición ilustrada)",
-          "marca": "Alfaguara",
-          "precio": "60000",
-          "cat1": "Editoriales de libros",
-          "cat2": "Alfaguara",
-          "imagen": "https://revisterianippur.com/wp-content/uploads/2024/02/el-jardin-secreto.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://revisterianippur.com/product-category/editoriales/",
-          "https://revisterianippur.com/product-category/editoriales/alfaguara/",
-          "https://revisterianippur.com/shop/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -82612,71 +82828,6 @@
           "/shop/otc-villegas-PC77575",
           "/shop/d-capilar-PC38452",
           "/shop/cremas-corporales-PC38290"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cdiscount.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.cdiscount.com/jardin/outillage-de-jardin/akozon-41341200653-kit-de-joint-de-bobine-d-alluma/f-1632618-ako7796962001744.html",
-          "ean": "7796962001744",
-          "producto": "Smart Tv 50\" Full Hd 9150a64n Hisense",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cdiscount.com/telephonie/accessoires-portable-gsm/coque-samsung-galaxy-a23-4g-a23-5g-adsorption-magn/f-1442013-chi4712839360533.html",
-          "ean": "4712839360533",
-          "eans_asociados": [
-            "4712839360533"
-          ],
-          "producto": "Sombrilla Playera X 1 Un",
-          "rubro": "Tiempo Libre > Aire Libre y Exterior",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4712839360533": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7796962001744",
-          "nombre": "Akozon 41341200653 Kit de joint de bobine d'allumage de carburateur pour tondeuse Stihl Fs120 Fs200 Fs250 Fs300 Fs350",
-          "marca": "Akozon",
-          "precio": "0.00",
-          "cat1": "jardin",
-          "cat2": "outillage-de-jardin",
-          "imagen": "https://www.cdiscount.com/pdt2/7/4/4/1/700x700/ako7796962001744/rw/akozon-41341200653-kit-de-joint-de-bobine-d-alluma.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.cdiscount.com/jardin/outillage-de-jardin/f-1632618.html"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -229753,6 +229904,296 @@
       "plataforma": "WooCommerce",
       "tiene_precio_visible": true,
       "http_status": 200
+    },
+    {
+      "url": "https://www.masivos.com/producto/knorr-fideos-sabor-picante-62g-71296",
+      "dominio": "www.masivos.com",
+      "dominio_raiz": "masivos.com",
+      "ean_buscado": "7794000009646",
+      "producto_referencia": "Noodles coreano sabor picante Knorr K Pop 67 grs",
+      "rubro": "Almacén > Comidas Listas y Caldos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794000009646"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794000009646",
+          "producto": "Noodles coreano sabor picante Knorr K Pop 67 grs",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794000009646": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://ecomodico.com/p/fideos-knorr-k-pop-noodles-coreano-ramen-sabor-picante-62-gr/aaf131c7-0be0-4071-93bd-55cfa0e337c8",
+      "dominio": "ecomodico.com",
+      "dominio_raiz": "ecomodico.com",
+      "ean_buscado": "7794000009646",
+      "producto_referencia": "Noodles coreano sabor picante Knorr K Pop 67 grs",
+      "rubro": "Almacén > Comidas Listas y Caldos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794000009646"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794000009646",
+          "producto": "Noodles coreano sabor picante Knorr K Pop 67 grs",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794000009646": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://dipa.ar/pastas-secas/49366-deocuritas-p-pies-foot-defense-150cc-7794000009646.html",
+      "dominio": "dipa.ar",
+      "dominio_raiz": "dipa.ar",
+      "ean_buscado": "7794000009646",
+      "producto_referencia": "Noodles coreano sabor picante Knorr K Pop 67 grs",
+      "rubro": "Almacén > Comidas Listas y Caldos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794000009646"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794000009646",
+          "producto": "Noodles coreano sabor picante Knorr K Pop 67 grs",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794000009646": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://revisterianippur.com/product/uno-mas-uno-coleccion-jojo-moyes-04/",
+      "dominio": "revisterianippur.com",
+      "dominio_raiz": "revisterianippur.com",
+      "ean_buscado": "9789877255621",
+      "producto_referencia": "Libro Uno Mas Uno - Bolsillo Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789877255621"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789877255621",
+          "producto": "Libro Uno Mas Uno - Bolsillo Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789877255621": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/gin-beefeater-700ml",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "5000299618417",
+      "producto_referencia": "Gin Beefeater 700 cc",
+      "rubro": "Bebidas > Bebidas Blancas y Destilados",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "5000299618417"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "5000299618417",
+          "producto": "Gin Beefeater 700 cc",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "5000299618417": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.distribuidorapop.com.ar/producto/bebidas/gin/gin-beefeter-70cl/",
+      "dominio": "www.distribuidorapop.com.ar",
+      "dominio_raiz": "distribuidorapop.com.ar",
+      "ean_buscado": "5000299618417",
+      "producto_referencia": "Gin Beefeater 700 cc",
+      "rubro": "Bebidas > Bebidas Blancas y Destilados",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "5000299618417"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "5000299618417",
+          "producto": "Gin Beefeater 700 cc",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "5000299618417": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.cdiscount.com/bagages/bagages/kimiss-housse-de-bagages-housse-de-valise-anti-ray/f-143221004-kim7796962426592.html",
+      "dominio": "www.cdiscount.com",
+      "dominio_raiz": "cdiscount.com",
+      "ean_buscado": "7796962426592",
+      "producto_referencia": "Aire Noblex Nbx32h18n 3220 W Fc",
+      "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796962426592"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796962426592",
+          "producto": "Aire Noblex Nbx32h18n 3220 W Fc",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796962426592": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
     }
   ]
 }
