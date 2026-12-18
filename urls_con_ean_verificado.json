@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T17:06:40.476349+00:00",
-  "total_eans_buscados": 8348,
-  "total_urls_candidatas_visitadas": 50370,
-  "total_urls_con_ean_verificado": 5826,
+  "updated_at": "2026-12-18T17:21:49.002500+00:00",
+  "total_eans_buscados": 8388,
+  "total_urls_candidatas_visitadas": 50513,
+  "total_urls_con_ean_verificado": 5830,
   "total_tiendas_distintas": 1027,
   "total_urls_en_revision": 159,
   "total_urls_descartadas": 1719,
@@ -3212,7 +3212,7 @@
     {
       "dominio": "centraloeste.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 212,
+      "cantidad_urls_verificadas": 213,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -6657,6 +6657,28 @@
           ],
           "evidencia_ean": {
             "7798008191617": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.centraloeste.com.ar/6902395844914-delineador-de-ojos-liquido-maybelline-delineador-de-ojos-liquido-myb.html",
+          "ean": "6902395844914",
+          "eans_asociados": [
+            "6902395844914"
+          ],
+          "producto": "Delineador De Ojos Liquido Maybelline Tattoo Pen 48h",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6902395844914": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -18725,7 +18747,7 @@
     {
       "dominio": "farmamix.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 77,
+      "cantidad_urls_verificadas": 78,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -20025,6 +20047,27 @@
           ],
           "evidencia_ean": {
             "7794626015564": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmamix.com.ar/productos/maybelline-delineador-tattoo-liner-liquid-48hs-pen-black/",
+          "ean": "6902395844914",
+          "eans_asociados": [
+            "6902395844914"
+          ],
+          "producto": "Delineador De Ojos Liquido Maybelline Tattoo Pen 48h",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6902395844914": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -36811,7 +36854,7 @@
     {
       "dominio": "farmacorp.com",
       "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 32,
+      "cantidad_urls_verificadas": 33,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -37382,6 +37425,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmacorp.com/products/6902395844914",
+          "ean": "6902395844914",
+          "eans_asociados": [
+            "6902395844914"
+          ],
+          "producto": "Delineador De Ojos Liquido Maybelline Tattoo Pen 48h",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6902395844914": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -37408,7 +37473,7 @@
     {
       "dominio": "royi.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 30,
+      "cantidad_urls_verificadas": 31,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -37808,6 +37873,26 @@
           ],
           "evidencia_ean": {
             "7891150041707": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/GGA198CAJ1",
+          "ean": "7793123013226",
+          "eans_asociados": [
+            "7793123013226"
+          ],
+          "producto": "Obleas Oblita Chocolate 4u 50g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793123013226": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -274183,6 +274268,171 @@
       ],
       "evidencia_ean": {
         "7795513091173": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://royi.com.ar/product/GGA198CAJ1",
+      "dominio": "royi.com.ar",
+      "dominio_raiz": "royi.com.ar",
+      "ean_buscado": "7793123013226",
+      "producto_referencia": "Obleas Oblita Chocolate 4u 50g",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793123013226"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793123013226",
+          "producto": "Obleas Oblita Chocolate 4u 50g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793123013226": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmamix.com.ar/productos/maybelline-delineador-tattoo-liner-liquid-48hs-pen-black/",
+      "dominio": "www.farmamix.com.ar",
+      "dominio_raiz": "farmamix.com.ar",
+      "ean_buscado": "6902395844914",
+      "producto_referencia": "Delineador De Ojos Liquido Maybelline Tattoo Pen 48h",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6902395844914"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6902395844914",
+          "producto": "Delineador De Ojos Liquido Maybelline Tattoo Pen 48h",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6902395844914": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://farmacorp.com/products/6902395844914",
+      "dominio": "farmacorp.com",
+      "dominio_raiz": "farmacorp.com",
+      "ean_buscado": "6902395844914",
+      "producto_referencia": "Delineador De Ojos Liquido Maybelline Tattoo Pen 48h",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6902395844914"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6902395844914",
+          "producto": "Delineador De Ojos Liquido Maybelline Tattoo Pen 48h",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6902395844914": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.centraloeste.com.ar/6902395844914-delineador-de-ojos-liquido-maybelline-delineador-de-ojos-liquido-myb.html",
+      "dominio": "www.centraloeste.com.ar",
+      "dominio_raiz": "centraloeste.com.ar",
+      "ean_buscado": "6902395844914",
+      "producto_referencia": "Delineador De Ojos Liquido Maybelline Tattoo Pen 48h",
+      "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6902395844914"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6902395844914",
+          "producto": "Delineador De Ojos Liquido Maybelline Tattoo Pen 48h",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6902395844914": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
