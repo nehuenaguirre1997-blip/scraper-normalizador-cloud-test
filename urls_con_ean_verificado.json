@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T19:50:49.610029+00:00",
-  "total_eans_buscados": 8787,
-  "total_urls_candidatas_visitadas": 51921,
-  "total_urls_con_ean_verificado": 5945,
+  "updated_at": "2026-12-18T20:05:58.069000+00:00",
+  "total_eans_buscados": 8827,
+  "total_urls_candidatas_visitadas": 52076,
+  "total_urls_con_ean_verificado": 5951,
   "total_tiendas_distintas": 1036,
   "total_urls_en_revision": 159,
   "total_urls_descartadas": 1719,
@@ -9008,7 +9008,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 160,
+      "cantidad_urls_verificadas": 161,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -11450,6 +11450,28 @@
           ],
           "evidencia_ean": {
             "7790520009333": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/oregano-alicante-50g",
+          "ean": "7790150540350",
+          "eans_asociados": [
+            "7790150540350"
+          ],
+          "producto": "Orégano Alicante 50 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790150540350": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -26731,501 +26753,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "lareinaonline.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 46,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791337010574&P=1&producto=postre-cr.americana-x-2u-danette--190-gr",
-          "ean": "7791337010574",
-          "producto": "Postre Crema Americana X 190 Grs Danette",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070621870&P=1&producto=RAVIOLES%20%20JAMON%20Y%20MOZARELLA%20LA%20SALTENA%20%20450%20GR",
-          "ean": "7790070621870",
-          "producto": "Ravioles de Jamón y Mozzarella 450 Grs La Salteña",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791866000510&P=1&producto=mostaza-d/pack-natura--500-gr",
-          "ean": "7791866000510",
-          "producto": "Mostaza 500 Gr Natura",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790310984734&producto=papas-clasicas-lays--230-gr",
-          "ean": "7790310984734",
-          "producto": "Papas Fritas Lays Clásicas 230 G",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891024134702&P=1&producto=cr.dental-anticaries-colgate---90-gr",
-          "ean": "7891024134702",
-          "producto": "Pasta Dental Máxima Protección Anticaries 90 Grs Colgate",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=8445292042543&P=1&producto=bolsa-p/horno-jugoso-pollo-hierbas-maggi---24-gr",
-          "ean": "8445292042543",
-          "producto": "Bolsa para Horno Maggi Finas Hierbas 24 Gr",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793890262407&P=1&producto=pan-blanco-brioche-artesano--500-gr",
-          "ean": "7793890262407",
-          "producto": "pan bimbo brioche artesano x 500gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790580141516&P=1&producto=jugo-e/polvo-anana-arcor---15-gr",
-          "ean": "7790580141516",
-          "producto": "Jugo En Polvo Arcor Anana X 15 Gr Jugo en Polvo Sabor Ananá 15 Grs Arcor",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070432346&P=1&producto=mousse-chocolate-exquisita---95-gr",
-          "ean": "7790070432346",
-          "producto": "Mousse de chocolate Exquisita en sobre 95 g",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790740001421&P=1&producto=acond.hidratante.plusbelle.esen..970.ml",
-          "ean": "7790740001421",
-          "producto": "Plusbelle Esencia Acondicionador Hidratación Intensa 970 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070417916&P=1",
-          "ean": "7790070417916",
-          "producto": "Postre en Polvo Dulce de Leche Exquisita 80 Gr",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7501014501390&P=1&producto=maq.afeitar-soleil-lavanda-eucalip-bic----1-un",
-          "ean": "7501014501390",
-          "producto": "Maquina de afeitar femenina Bic comfort 2 3 uni Maquina de afeitar femenina Bic comfort 2 3 uni",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790240017045&producto=vino-malbec-alaris--750-ml",
-          "ean": "7790240017045",
-          "producto": "Vino Alaris Malbec x 750cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791866004488&P=1&producto=barbacoa.dp..natura..500.gr",
-          "ean": "7791866004488",
-          "producto": "Salsa Natura Barbacoa 500gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070040015&P=4&producto=pizza.mozzarella.clasica.sibarita..470.gr",
-          "ean": "7790070040015",
-          "producto": "Pizza A La Piedra Sibarita Mozzarella 470g",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791826000086&P=1",
-          "ean": "7791826000086",
-          "producto": "Copos de maíz Pedrin en bolsa 80 grs",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791290795969&P=1&producto=SUAVIZANTE%20BRISA%20ELEGANTE%20COMFORT%20%20450%20ML",
-          "ean": "7791290795969",
-          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7790150413005&P=1&producto=ALBAHACA%20S/%20TACC%20ALICANTE%20%20%2020%20GR",
-          "ean": "7790150413005",
-          "producto": "Albahaca Alicante en sobre 20 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7795933000496&P=1&producto=atun.lomito.aceite-agua.bahia..170.gr",
-          "ean": "7795933000496",
-          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790520996022&P=1&producto=autom.rto.paraiso.azul.glade..270.ml",
-          "ean": "7790520996022",
-          "producto": "Aromatizante Ambiental Glade Paraiso Azul 270ml",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791540045738&P=1&producto=vino-blend-blanco-alma-mora--750-ml",
-          "ean": "7791540045738",
-          "producto": "Vino Blanco Alma Mora Blend 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7792610001319&P=1",
-          "ean": "7792610001319",
-          "producto": "Balde Nuva",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791664000279&P=1&producto=discos-d/empanadas-freir-la-italiana--330-gr",
-          "ean": "7791664000279",
-          "producto": "Tapas Para Empanadas La Italiana Para Freir 350 Gr",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793890259179&P=1&producto=budin-de-chocolate-bimbo--170-gr",
-          "ean": "7793890259179",
-          "producto": "Budín Chocolate Bimbo 170 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790079019616&producto=hamburguesas-+-finas-x2u-paladini----1-un",
-          "ean": "7790079019616",
-          "producto": "Hamburguesa Paladini más finas 2 u",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7792180143785&P=1&producto=dona-choc.rellenas-ddl-+-granas-x-donatella--150-gr",
-          "ean": "7792180143785",
-          "producto": "Donuts Bañadas",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7798036610579&P=1&producto=papas-fritas-acanaladas-craket---70-gr",
-          "ean": "7798036610579",
-          "producto": "Papas fritas acanaladas Craket 70 grs",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7791100000214&P=1&producto=AZUCAR%20IMPALPABLE%20CHANGO%20%20250%20GR",
-          "ean": "7791100000214",
-          "producto": "Azúcar impalpable Chango 250 g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070432476&P=1&producto=gelatina-durazno-light-exquisita---25-gr",
-          "ean": "7790070432476",
-          "producto": "Gelatina light Exquisita de durazno 25 g",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791058004159&P=1",
-          "ean": "7791058004159",
-          "producto": "Yogur entero Manfrey frutilla 150 g",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7790199604594&P=1&producto=avena-instantanea-morixe--400-gr",
-          "ean": "7790199604594",
-          "producto": "Avena instantanea Morixe 400 g",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000474303&P=1&producto=latte.nescafe..270.ml",
-          "ean": "7891000474303",
-          "producto": "Café listo para tomar Nescafé Latte 270 ml",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791293052038&P=1&producto=acond.reconst.+aminoacidos-dove--650-ml",
-          "ean": "7791293052038",
-          "producto": "Acondicionador Reconstrucción Aminoácidos 650 Ml Dove",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791813423386&P=1&producto=GASEOSA%20POMELO%20PASO%20DE%20LOS%20TO%202250%20CC",
-          "ean": "7791813423386",
-          "producto": "Gaseosa pomelo Paso de los Toros 2,25 lts",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790260013218&P=1&producto=licor-durazno-tres-plumas--700-ml",
-          "ean": "7790260013218",
-          "producto": "Licor Tres Plumas de durazno 700 cc",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790411000784&P=1&producto=mate.cocido.e/saquitos.x.25u.rosamonte....1.un",
-          "ean": "7790411000784",
-          "producto": "Yerba Mate En Saquitos Rosamonte X 25 Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7793350993049&P=1&producto=pomada-lata-incolora-wassington---32-gr",
-          "ean": "7793350993049",
-          "producto": "Pomada Para Calzado Wassington Incolora 32 Gr",
-          "rubro": "Limpieza > Limpieza de Calzado",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791290794320&P=1&producto=DETERGENTE%20CONCENTR.OCEANO%20ALA%20%20500%20ML",
-          "ean": "7791290794320",
-          "producto": "Detergente para Lavavajillas Concentrado Océano 500 Ml Ala",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7795587005014&P=1&producto=abrelatas-manija-loekemeyer----1-un",
-          "ean": "7795587005014",
-          "producto": "Abrelatas con Manija Acero Inoxidable 7 Cm x 16 Cm x 1 Un Loekemeyer",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000345344&P=1",
-          "ean": "7891000345344",
-          "producto": "Caldo De Gallina En Cubos 9.5 Grs 6 Un Maggi",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790310985380&P=1&producto=PALISAL%20PEHUAMAR%20%20165%20GR",
-          "ean": "7790310985380",
-          "producto": "Palitos Pehuamar con Sal x 165gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790117061836&P=1&producto=bolsa-residuos-asurin---20-un",
-          "ean": "7790117061836",
-          "producto": "Bolsa residuos Asurin cierre fácil normal limón 45 x 55 x 20 u",
-          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070431530&P=1&producto=ARROZ%20RISOTTO%20TRATTORIA%20GALLO%20%20240%20GR",
-          "ean": "7790070431530",
-          "producto": "Risotto parmesano azafran Gallo en caja 240 g",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7797942007718&P=1&producto=vino-gran-malbec-toia--750-ml",
-          "ean": "7797942007718",
-          "producto": "Vino Putruele Toia Gran Malbec 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000360552&P=1&producto=alim.cereal.nesquik..400.gr",
-          "ean": "7891000360552",
-          "producto": "Nesquik cereal 400 grs",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793551001963&P=1",
-          "ean": "7793551001963",
-          "producto": "Aceitunas en trozos con pimientos Marvavic 80 grs",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791826000086",
-          "nombre": "COPOS D/MAIZ PEDRIN   80 GR",
-          "marca": "PEDRIN",
-          "precio": "2123.00",
-          "cat1": "almacen",
-          "cat2": "palitos de maiz",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "productosnl.asp?nl=01010100&TM=cx&categoria=almacen/aderezos/mayonesas",
-          "productosnl.asp?nl=01010200&TM=cx&categoria=almacen/aderezos/mostazas",
-          "productosnl.asp?nl=01010300&TM=cx&categoria=almacen/aderezos/ketchup",
-          "productosnl.asp?nl=01010400&TM=cx&categoria=almacen/aderezos/salsa.golf",
-          "productosnl.asp?nl=01010500&TM=cx&categoria=almacen/aderezos/aderezos.varios"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "superonline.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 46,
+      "cantidad_urls_verificadas": 47,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -27974,6 +27504,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/galletitas-chalitas-sabor-parmesano-100-grs-viavita",
+          "ean": "7798195940173",
+          "eans_asociados": [
+            "7798195940173"
+          ],
+          "producto": "Galletitas Viavita sin TACC chalitas queso 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798195940173": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -27992,6 +27544,498 @@
         "urls_categorias_muestra": [
           "/c/lacteos-y-productos-frescos",
           "/como-funciona#categorias"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "lareinaonline.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 46,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791337010574&P=1&producto=postre-cr.americana-x-2u-danette--190-gr",
+          "ean": "7791337010574",
+          "producto": "Postre Crema Americana X 190 Grs Danette",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070621870&P=1&producto=RAVIOLES%20%20JAMON%20Y%20MOZARELLA%20LA%20SALTENA%20%20450%20GR",
+          "ean": "7790070621870",
+          "producto": "Ravioles de Jamón y Mozzarella 450 Grs La Salteña",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791866000510&P=1&producto=mostaza-d/pack-natura--500-gr",
+          "ean": "7791866000510",
+          "producto": "Mostaza 500 Gr Natura",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790310984734&producto=papas-clasicas-lays--230-gr",
+          "ean": "7790310984734",
+          "producto": "Papas Fritas Lays Clásicas 230 G",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891024134702&P=1&producto=cr.dental-anticaries-colgate---90-gr",
+          "ean": "7891024134702",
+          "producto": "Pasta Dental Máxima Protección Anticaries 90 Grs Colgate",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=8445292042543&P=1&producto=bolsa-p/horno-jugoso-pollo-hierbas-maggi---24-gr",
+          "ean": "8445292042543",
+          "producto": "Bolsa para Horno Maggi Finas Hierbas 24 Gr",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793890262407&P=1&producto=pan-blanco-brioche-artesano--500-gr",
+          "ean": "7793890262407",
+          "producto": "pan bimbo brioche artesano x 500gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790580141516&P=1&producto=jugo-e/polvo-anana-arcor---15-gr",
+          "ean": "7790580141516",
+          "producto": "Jugo En Polvo Arcor Anana X 15 Gr Jugo en Polvo Sabor Ananá 15 Grs Arcor",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070432346&P=1&producto=mousse-chocolate-exquisita---95-gr",
+          "ean": "7790070432346",
+          "producto": "Mousse de chocolate Exquisita en sobre 95 g",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790740001421&P=1&producto=acond.hidratante.plusbelle.esen..970.ml",
+          "ean": "7790740001421",
+          "producto": "Plusbelle Esencia Acondicionador Hidratación Intensa 970 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070417916&P=1",
+          "ean": "7790070417916",
+          "producto": "Postre en Polvo Dulce de Leche Exquisita 80 Gr",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7501014501390&P=1&producto=maq.afeitar-soleil-lavanda-eucalip-bic----1-un",
+          "ean": "7501014501390",
+          "producto": "Maquina de afeitar femenina Bic comfort 2 3 uni Maquina de afeitar femenina Bic comfort 2 3 uni",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790240017045&producto=vino-malbec-alaris--750-ml",
+          "ean": "7790240017045",
+          "producto": "Vino Alaris Malbec x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791866004488&P=1&producto=barbacoa.dp..natura..500.gr",
+          "ean": "7791866004488",
+          "producto": "Salsa Natura Barbacoa 500gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070040015&P=4&producto=pizza.mozzarella.clasica.sibarita..470.gr",
+          "ean": "7790070040015",
+          "producto": "Pizza A La Piedra Sibarita Mozzarella 470g",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791826000086&P=1",
+          "ean": "7791826000086",
+          "producto": "Copos de maíz Pedrin en bolsa 80 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791290795969&P=1&producto=SUAVIZANTE%20BRISA%20ELEGANTE%20COMFORT%20%20450%20ML",
+          "ean": "7791290795969",
+          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7790150413005&P=1&producto=ALBAHACA%20S/%20TACC%20ALICANTE%20%20%2020%20GR",
+          "ean": "7790150413005",
+          "producto": "Albahaca Alicante en sobre 20 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7795933000496&P=1&producto=atun.lomito.aceite-agua.bahia..170.gr",
+          "ean": "7795933000496",
+          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790520996022&P=1&producto=autom.rto.paraiso.azul.glade..270.ml",
+          "ean": "7790520996022",
+          "producto": "Aromatizante Ambiental Glade Paraiso Azul 270ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791540045738&P=1&producto=vino-blend-blanco-alma-mora--750-ml",
+          "ean": "7791540045738",
+          "producto": "Vino Blanco Alma Mora Blend 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7792610001319&P=1",
+          "ean": "7792610001319",
+          "producto": "Balde Nuva",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791664000279&P=1&producto=discos-d/empanadas-freir-la-italiana--330-gr",
+          "ean": "7791664000279",
+          "producto": "Tapas Para Empanadas La Italiana Para Freir 350 Gr",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793890259179&P=1&producto=budin-de-chocolate-bimbo--170-gr",
+          "ean": "7793890259179",
+          "producto": "Budín Chocolate Bimbo 170 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790079019616&producto=hamburguesas-+-finas-x2u-paladini----1-un",
+          "ean": "7790079019616",
+          "producto": "Hamburguesa Paladini más finas 2 u",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7792180143785&P=1&producto=dona-choc.rellenas-ddl-+-granas-x-donatella--150-gr",
+          "ean": "7792180143785",
+          "producto": "Donuts Bañadas",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7798036610579&P=1&producto=papas-fritas-acanaladas-craket---70-gr",
+          "ean": "7798036610579",
+          "producto": "Papas fritas acanaladas Craket 70 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7791100000214&P=1&producto=AZUCAR%20IMPALPABLE%20CHANGO%20%20250%20GR",
+          "ean": "7791100000214",
+          "producto": "Azúcar impalpable Chango 250 g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070432476&P=1&producto=gelatina-durazno-light-exquisita---25-gr",
+          "ean": "7790070432476",
+          "producto": "Gelatina light Exquisita de durazno 25 g",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791058004159&P=1",
+          "ean": "7791058004159",
+          "producto": "Yogur entero Manfrey frutilla 150 g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7790199604594&P=1&producto=avena-instantanea-morixe--400-gr",
+          "ean": "7790199604594",
+          "producto": "Avena instantanea Morixe 400 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000474303&P=1&producto=latte.nescafe..270.ml",
+          "ean": "7891000474303",
+          "producto": "Café listo para tomar Nescafé Latte 270 ml",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791293052038&P=1&producto=acond.reconst.+aminoacidos-dove--650-ml",
+          "ean": "7791293052038",
+          "producto": "Acondicionador Reconstrucción Aminoácidos 650 Ml Dove",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791813423386&P=1&producto=GASEOSA%20POMELO%20PASO%20DE%20LOS%20TO%202250%20CC",
+          "ean": "7791813423386",
+          "producto": "Gaseosa pomelo Paso de los Toros 2,25 lts",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790260013218&P=1&producto=licor-durazno-tres-plumas--700-ml",
+          "ean": "7790260013218",
+          "producto": "Licor Tres Plumas de durazno 700 cc",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790411000784&P=1&producto=mate.cocido.e/saquitos.x.25u.rosamonte....1.un",
+          "ean": "7790411000784",
+          "producto": "Yerba Mate En Saquitos Rosamonte X 25 Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7793350993049&P=1&producto=pomada-lata-incolora-wassington---32-gr",
+          "ean": "7793350993049",
+          "producto": "Pomada Para Calzado Wassington Incolora 32 Gr",
+          "rubro": "Limpieza > Limpieza de Calzado",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791290794320&P=1&producto=DETERGENTE%20CONCENTR.OCEANO%20ALA%20%20500%20ML",
+          "ean": "7791290794320",
+          "producto": "Detergente para Lavavajillas Concentrado Océano 500 Ml Ala",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7795587005014&P=1&producto=abrelatas-manija-loekemeyer----1-un",
+          "ean": "7795587005014",
+          "producto": "Abrelatas con Manija Acero Inoxidable 7 Cm x 16 Cm x 1 Un Loekemeyer",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000345344&P=1",
+          "ean": "7891000345344",
+          "producto": "Caldo De Gallina En Cubos 9.5 Grs 6 Un Maggi",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790310985380&P=1&producto=PALISAL%20PEHUAMAR%20%20165%20GR",
+          "ean": "7790310985380",
+          "producto": "Palitos Pehuamar con Sal x 165gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790117061836&P=1&producto=bolsa-residuos-asurin---20-un",
+          "ean": "7790117061836",
+          "producto": "Bolsa residuos Asurin cierre fácil normal limón 45 x 55 x 20 u",
+          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070431530&P=1&producto=ARROZ%20RISOTTO%20TRATTORIA%20GALLO%20%20240%20GR",
+          "ean": "7790070431530",
+          "producto": "Risotto parmesano azafran Gallo en caja 240 g",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7797942007718&P=1&producto=vino-gran-malbec-toia--750-ml",
+          "ean": "7797942007718",
+          "producto": "Vino Putruele Toia Gran Malbec 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000360552&P=1&producto=alim.cereal.nesquik..400.gr",
+          "ean": "7891000360552",
+          "producto": "Nesquik cereal 400 grs",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793551001963&P=1",
+          "ean": "7793551001963",
+          "producto": "Aceitunas en trozos con pimientos Marvavic 80 grs",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791826000086",
+          "nombre": "COPOS D/MAIZ PEDRIN   80 GR",
+          "marca": "PEDRIN",
+          "precio": "2123.00",
+          "cat1": "almacen",
+          "cat2": "palitos de maiz",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "productosnl.asp?nl=01010100&TM=cx&categoria=almacen/aderezos/mayonesas",
+          "productosnl.asp?nl=01010200&TM=cx&categoria=almacen/aderezos/mostazas",
+          "productosnl.asp?nl=01010300&TM=cx&categoria=almacen/aderezos/ketchup",
+          "productosnl.asp?nl=01010400&TM=cx&categoria=almacen/aderezos/salsa.golf",
+          "productosnl.asp?nl=01010500&TM=cx&categoria=almacen/aderezos/aderezos.varios"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -45522,6 +45566,471 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "karukinkaushuaia.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 23,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/6939236352918/",
+          "ean": "6939236352918",
+          "producto": "Botella Para Liquido Verde 740ml Stanley",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7791203000791/",
+          "ean": "7791203000791",
+          "producto": "Vino Luigi Bosca Gewurztraiminer Botella 500 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133019975/",
+          "ean": "7799133019975",
+          "producto": "Cartuchera Eva Hello Kitty Mooving",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7792756200744/",
+          "ean": "7792756200744",
+          "producto": "Vino Henry Bot-750-cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198931210/",
+          "ean": "7793198931210",
+          "producto": "Crayones De Cera 12 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198811024/",
+          "ean": "7793198811024",
+          "eans_asociados": [
+            "7793198811024"
+          ],
+          "producto": "Maximarcadores Escolares 10 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7793198811024": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133000713/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7754111029766/",
+          "ean": "7754111029766",
+          "eans_asociados": [
+            "7754111029766"
+          ],
+          "producto": "Marcador Faber Castell supersoft x 20 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7754111029766": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133025464/",
+          "ean": "7799133025464",
+          "eans_asociados": [
+            "7799133025464"
+          ],
+          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133025464": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7794008128806/",
+          "ean": "7794008128806",
+          "eans_asociados": [
+            "7794008128806"
+          ],
+          "producto": "Muñeco Stitch 24cm Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794008128806": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/4710268260653/",
+          "ean": "4710268260653",
+          "eans_asociados": [
+            "4710268260653"
+          ],
+          "producto": "Mouse Bluetooth GENIUS NX-8000S Blanco",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "4710268260653": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7794635012424/",
+          "ean": "7794635012424",
+          "eans_asociados": [
+            "7794635012424"
+          ],
+          "producto": "Juego Didactico Ruibal Infantil Trabado Caja X 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794635012424": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133037368/",
+          "ean": "7799133037368",
+          "eans_asociados": [
+            "7799133037368"
+          ],
+          "producto": "Sobre A4 Con Botón 1u Surtido",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133037368": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133008641/",
+          "ean": "7799133008641",
+          "eans_asociados": [
+            "7799133008641"
+          ],
+          "producto": "Cartuchera Eva Afa Mooving",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133008641": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7798179251509/",
+          "ean": "7798179251509",
+          "eans_asociados": [
+            "7798179251509"
+          ],
+          "producto": "Etiquetas Avery Futbol Mundial 3 Und-s/e",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798179251509": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7792564019026/",
+          "ean": "7792564019026",
+          "eans_asociados": [
+            "7792564019026"
+          ],
+          "producto": "Talonario Husares Ch Recibí",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792564019026": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133017308/",
+          "ean": "7799133017308",
+          "eans_asociados": [
+            "7799133017308"
+          ],
+          "producto": "Separador Mooving N° 3 6 U Garden",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133017308": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/3154148610137/",
+          "ean": "3154148610137",
+          "eans_asociados": [
+            "3154148610137"
+          ],
+          "producto": "Crayones de Cera Maped Color'Peps Triangulares x 24 Un Crayones Cera X 24 Maped Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "3154148610137": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7798445702070/",
+          "ean": "7798445702070",
+          "eans_asociados": [
+            "7798445702070"
+          ],
+          "producto": "Set Colección Stikers Wero Minions 2piezas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798445702070": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/8003299490202/",
+          "ean": "8003299490202",
+          "eans_asociados": [
+            "8003299490202"
+          ],
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8003299490202": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7791911100561/",
+          "ean": "7791911100561",
+          "eans_asociados": [
+            "7791911100561"
+          ],
+          "producto": "Repuesto Muresco X Un Dibujo Color Nº5 Tu 11005/6 S/e 1 Un",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791911100561": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133016400/",
+          "ean": "7799133016400",
+          "eans_asociados": [
+            "7799133016400"
+          ],
+          "producto": "Cartuchera Open Mooving Fresh",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133016400": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/5010996136954/",
+          "ean": "5010996136954",
+          "eans_asociados": [
+            "5010996136954"
+          ],
+          "producto": "Muñeco Figura De Acción Hasbro Wolverine 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "5010996136954": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6939236352918",
+          "nombre": "BOTELLA STANLEY P/LIQUIDO VERDE 740ML",
+          "marca": "STANLEY",
+          "precio": "96600",
+          "cat1": "Regalería",
+          "cat2": "Bazar",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/005/884/567/products/verde-1-0b2452aad5769ca93217443804543405-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.karukinkaushuaia.com.ar/regaleria/",
+          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/",
+          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/stanley/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "autoserviciosantaana.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 22,
@@ -48025,450 +48534,6 @@
           "/shop/maquillaje-PC37749",
           "/shop/bebe-maternidad-PC22724",
           "/shop/cuidado-personal-PC37734"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "karukinkaushuaia.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 22,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/6939236352918/",
-          "ean": "6939236352918",
-          "producto": "Botella Para Liquido Verde 740ml Stanley",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7791203000791/",
-          "ean": "7791203000791",
-          "producto": "Vino Luigi Bosca Gewurztraiminer Botella 500 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133019975/",
-          "ean": "7799133019975",
-          "producto": "Cartuchera Eva Hello Kitty Mooving",
-          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7792756200744/",
-          "ean": "7792756200744",
-          "producto": "Vino Henry Bot-750-cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198931210/",
-          "ean": "7793198931210",
-          "producto": "Crayones De Cera 12 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198811024/",
-          "ean": "7793198811024",
-          "eans_asociados": [
-            "7793198811024"
-          ],
-          "producto": "Maximarcadores Escolares 10 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7793198811024": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133000713/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7754111029766/",
-          "ean": "7754111029766",
-          "eans_asociados": [
-            "7754111029766"
-          ],
-          "producto": "Marcador Faber Castell supersoft x 20 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7754111029766": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133025464/",
-          "ean": "7799133025464",
-          "eans_asociados": [
-            "7799133025464"
-          ],
-          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133025464": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7794008128806/",
-          "ean": "7794008128806",
-          "eans_asociados": [
-            "7794008128806"
-          ],
-          "producto": "Muñeco Stitch 24cm Tapimovil",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7794008128806": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/4710268260653/",
-          "ean": "4710268260653",
-          "eans_asociados": [
-            "4710268260653"
-          ],
-          "producto": "Mouse Bluetooth GENIUS NX-8000S Blanco",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "4710268260653": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7794635012424/",
-          "ean": "7794635012424",
-          "eans_asociados": [
-            "7794635012424"
-          ],
-          "producto": "Juego Didactico Ruibal Infantil Trabado Caja X 1 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7794635012424": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133037368/",
-          "ean": "7799133037368",
-          "eans_asociados": [
-            "7799133037368"
-          ],
-          "producto": "Sobre A4 Con Botón 1u Surtido",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133037368": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133008641/",
-          "ean": "7799133008641",
-          "eans_asociados": [
-            "7799133008641"
-          ],
-          "producto": "Cartuchera Eva Afa Mooving",
-          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133008641": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7798179251509/",
-          "ean": "7798179251509",
-          "eans_asociados": [
-            "7798179251509"
-          ],
-          "producto": "Etiquetas Avery Futbol Mundial 3 Und-s/e",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798179251509": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7792564019026/",
-          "ean": "7792564019026",
-          "eans_asociados": [
-            "7792564019026"
-          ],
-          "producto": "Talonario Husares Ch Recibí",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7792564019026": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133017308/",
-          "ean": "7799133017308",
-          "eans_asociados": [
-            "7799133017308"
-          ],
-          "producto": "Separador Mooving N° 3 6 U Garden",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133017308": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/3154148610137/",
-          "ean": "3154148610137",
-          "eans_asociados": [
-            "3154148610137"
-          ],
-          "producto": "Crayones de Cera Maped Color'Peps Triangulares x 24 Un Crayones Cera X 24 Maped Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "3154148610137": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7798445702070/",
-          "ean": "7798445702070",
-          "eans_asociados": [
-            "7798445702070"
-          ],
-          "producto": "Set Colección Stikers Wero Minions 2piezas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798445702070": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/8003299490202/",
-          "ean": "8003299490202",
-          "eans_asociados": [
-            "8003299490202"
-          ],
-          "producto": "Set Té Alessi Big Love Porcelana Blanco",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "8003299490202": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7791911100561/",
-          "ean": "7791911100561",
-          "eans_asociados": [
-            "7791911100561"
-          ],
-          "producto": "Repuesto Muresco X Un Dibujo Color Nº5 Tu 11005/6 S/e 1 Un",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791911100561": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133016400/",
-          "ean": "7799133016400",
-          "eans_asociados": [
-            "7799133016400"
-          ],
-          "producto": "Cartuchera Open Mooving Fresh",
-          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133016400": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6939236352918",
-          "nombre": "BOTELLA STANLEY P/LIQUIDO VERDE 740ML",
-          "marca": "STANLEY",
-          "precio": "96600",
-          "cat1": "Regalería",
-          "cat2": "Bazar",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/005/884/567/products/verde-1-0b2452aad5769ca93217443804543405-480-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.karukinkaushuaia.com.ar/regaleria/",
-          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/",
-          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/stanley/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -53992,6 +54057,304 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "loonytoys.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-hippo-attack-hipopotamo-muerde-cod-2498/",
+          "ean": "7798310074981",
+          "producto": "Juego hippo attack",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/stumble-guys-peluche-20-cm-original-cod-sg7012-meowmer/",
+          "ean": "7290117588895",
+          "producto": "Peluches personaje stumble de 20 cm (Modelos Surtidos)",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/spiderman-fliper-marvel-pinbal-ditoys-cod-1554/",
+          "ean": "7798142965549",
+          "producto": "Juego flipper spiderman 1 u",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/rondi-cocina-con-horno-nueva-kitchen-cod-3083/",
+          "ean": "7797161030832",
+          "producto": "Cocina Rondi Kitchen",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-ludo-disney-stitch-cubilet-automatico-cod-2943/",
+          "ean": "7798310079436",
+          "producto": "Juego ludo Stitch",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/bicicleta-infanti-de-paseo-rodado-16-cod-3505-rosa/",
+          "ean": "7898322525546",
+          "producto": "Bicicleta de paseo r16 Infanti con cantimplora",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/set-elite-force-jeep-de-combate-con-figura-cod-2692/",
+          "ean": "7798310076923",
+          "producto": "Jeep de combate Elite Force",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/reloj-digital-proyector-cars-ditoys-cod-2503/",
+          "ean": "7798310075032",
+          "eans_asociados": [
+            "7798310075032"
+          ],
+          "producto": "Reloj Proyector Cars",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310075032": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/disney-toy-story-titeres-de-dedo-finger-puppet-cod-3043/",
+          "ean": "7798453520437",
+          "eans_asociados": [
+            "7798453520437"
+          ],
+          "producto": "Muñecos Ditoys Toy Story Finger Puppet 5 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798453520437": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/reloj-digital-nerf-5-funciones-cod-nerj6/",
+          "ean": "4893825030781",
+          "eans_asociados": [
+            "4893825030781"
+          ],
+          "producto": "Reloj Digital 5 Funciones Nerf Intek",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4893825030781": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/vehiculos-desarmable-co-destornillador-cod-2827-moto/",
+          "ean": "7798310078279",
+          "eans_asociados": [
+            "7798310078279"
+          ],
+          "producto": "Vehículos Desarmables Ditoys Mon Petit Surtido",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310078279": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/set-de-snorkel-clasico-para-buceo-3-bestway-vr2-25039-amarillo/",
+          "ean": "6942138966954",
+          "eans_asociados": [
+            "6942138966954"
+          ],
+          "producto": "Mascara De Buceo Bestway Clásico Surtido",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942138966954": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/disfraz-marvel-spiderman-cod-8202-talle-2-1dz62/",
+          "ean": "7798240795932",
+          "eans_asociados": [
+            "7798240795932"
+          ],
+          "producto": "Disfraz Spiderman Talle 2",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798240795932": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-enredados-cartas-de-viaje-bontus-cod-510/",
+          "ean": "7798155600130",
+          "eans_asociados": [
+            "7798155600130"
+          ],
+          "producto": "Juego de mesa Enredados",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798155600130": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/disfraz-disney-princesa-frozen-ana-cod-8226-talle-2-1htn2/",
+          "ean": "7798240796083",
+          "eans_asociados": [
+            "7798240796083"
+          ],
+          "producto": "Disfraz Economico Anna 110 Cm Ng/Az T2",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798240796083": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://loonytoys.com.ar/productos/figura-wolverine-x-men-97-titan-hero-series-30-cm-cod-f7972/",
+          "ean": "5010996136954",
+          "eans_asociados": [
+            "5010996136954"
+          ],
+          "producto": "Muñeco Figura De Acción Hasbro Wolverine 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5010996136954": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7798310074981",
+          "nombre": "JUEGO DE MESA HIPPO ATTACK HIPOPOTAMO MUERDE COD 2498",
+          "marca": "DITOYS",
+          "precio": "22950.00",
+          "cat1": "JUGUETES Y JUEGOS",
+          "cat2": "JUEGOS DE MESA",
+          "imagen": "//acdn-us.mitiendanube.com/stores/007/302/444/products/1770988555152-fbdd44d05bd20d18bc17710357651296-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://loonytoys.com.ar/juguetes-y-juegos/",
+          "https://loonytoys.com.ar/juguetes-y-juegos/juegos-de-mesa/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "padano.com.ar",
       "plataforma": "Next.js / React",
       "cantidad_urls_verificadas": 15,
@@ -54283,283 +54646,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.padano.com.ar/rubro/bebidas"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "loonytoys.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 15,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-hippo-attack-hipopotamo-muerde-cod-2498/",
-          "ean": "7798310074981",
-          "producto": "Juego hippo attack",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/stumble-guys-peluche-20-cm-original-cod-sg7012-meowmer/",
-          "ean": "7290117588895",
-          "producto": "Peluches personaje stumble de 20 cm (Modelos Surtidos)",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/spiderman-fliper-marvel-pinbal-ditoys-cod-1554/",
-          "ean": "7798142965549",
-          "producto": "Juego flipper spiderman 1 u",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/rondi-cocina-con-horno-nueva-kitchen-cod-3083/",
-          "ean": "7797161030832",
-          "producto": "Cocina Rondi Kitchen",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-ludo-disney-stitch-cubilet-automatico-cod-2943/",
-          "ean": "7798310079436",
-          "producto": "Juego ludo Stitch",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/bicicleta-infanti-de-paseo-rodado-16-cod-3505-rosa/",
-          "ean": "7898322525546",
-          "producto": "Bicicleta de paseo r16 Infanti con cantimplora",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/set-elite-force-jeep-de-combate-con-figura-cod-2692/",
-          "ean": "7798310076923",
-          "producto": "Jeep de combate Elite Force",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/reloj-digital-proyector-cars-ditoys-cod-2503/",
-          "ean": "7798310075032",
-          "eans_asociados": [
-            "7798310075032"
-          ],
-          "producto": "Reloj Proyector Cars",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798310075032": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/disney-toy-story-titeres-de-dedo-finger-puppet-cod-3043/",
-          "ean": "7798453520437",
-          "eans_asociados": [
-            "7798453520437"
-          ],
-          "producto": "Muñecos Ditoys Toy Story Finger Puppet 5 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798453520437": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/reloj-digital-nerf-5-funciones-cod-nerj6/",
-          "ean": "4893825030781",
-          "eans_asociados": [
-            "4893825030781"
-          ],
-          "producto": "Reloj Digital 5 Funciones Nerf Intek",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4893825030781": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/vehiculos-desarmable-co-destornillador-cod-2827-moto/",
-          "ean": "7798310078279",
-          "eans_asociados": [
-            "7798310078279"
-          ],
-          "producto": "Vehículos Desarmables Ditoys Mon Petit Surtido",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798310078279": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/set-de-snorkel-clasico-para-buceo-3-bestway-vr2-25039-amarillo/",
-          "ean": "6942138966954",
-          "eans_asociados": [
-            "6942138966954"
-          ],
-          "producto": "Mascara De Buceo Bestway Clásico Surtido",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6942138966954": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/disfraz-marvel-spiderman-cod-8202-talle-2-1dz62/",
-          "ean": "7798240795932",
-          "eans_asociados": [
-            "7798240795932"
-          ],
-          "producto": "Disfraz Spiderman Talle 2",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798240795932": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/juego-de-mesa-enredados-cartas-de-viaje-bontus-cod-510/",
-          "ean": "7798155600130",
-          "eans_asociados": [
-            "7798155600130"
-          ],
-          "producto": "Juego de mesa Enredados",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798155600130": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://loonytoys.com.ar/productos/disfraz-disney-princesa-frozen-ana-cod-8226-talle-2-1htn2/",
-          "ean": "7798240796083",
-          "eans_asociados": [
-            "7798240796083"
-          ],
-          "producto": "Disfraz Economico Anna 110 Cm Ng/Az T2",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798240796083": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7798310074981",
-          "nombre": "JUEGO DE MESA HIPPO ATTACK HIPOPOTAMO MUERDE COD 2498",
-          "marca": "DITOYS",
-          "precio": "22950.00",
-          "cat1": "JUGUETES Y JUEGOS",
-          "cat2": "JUEGOS DE MESA",
-          "imagen": "//acdn-us.mitiendanube.com/stores/007/302/444/products/1770988555152-fbdd44d05bd20d18bc17710357651296-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://loonytoys.com.ar/juguetes-y-juegos/",
-          "https://loonytoys.com.ar/juguetes-y-juegos/juegos-de-mesa/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -64969,6 +65055,195 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "amazonasfoods.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 9,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://amazonasfoods.com/products/la-virginia-classic-balanced-blend-ground-coffee-500g-1-1-lb",
+          "ean": "7790150006351",
+          "producto": "Café Molido La Virginia 500 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/alicante-salsa-blanca",
+          "ean": "7790150067062",
+          "producto": "Salsa blanca Alicante 40 g",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/taragui-en-lata-con-pico-vertedor",
+          "ean": "7790387009026",
+          "producto": "Yerba mate con palo Taragüi lata 500 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/amanda-mate-kit-1-ceramica-1-bombilla-de-acero-inoxidable-white",
+          "ean": "7792710000144",
+          "producto": "Kits Amanda Con Mate Y Bomba Ceramica",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/cachamate-mate-en-saquitos-25x-3-grs",
+          "ean": "7792280000582",
+          "eans_asociados": [
+            "7792280000582"
+          ],
+          "producto": "Yerba Mate En Squitos Cachamai X 25 Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792280000582": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/ar/products/cachamate-mate-en-saquitos-25x-3-grs",
+          "ean": "7792280000582",
+          "eans_asociados": [
+            "7792280000582"
+          ],
+          "producto": "Yerba Mate En Squitos Cachamai X 25 Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792280000582": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/la-parmesana-chimichurri-sauce-hot-300ml",
+          "ean": "7796373003160",
+          "eans_asociados": [
+            "7796373003160"
+          ],
+          "producto": "Salsa chimichurri La Parmesana picante 300 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796373003160": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/preferido-pan-rallado-500g",
+          "ean": "7790070411488",
+          "eans_asociados": [
+            "7790070411488"
+          ],
+          "producto": "Pan rallado Preferido con harina 500 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070411488": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/alicante-oregano-oregano",
+          "ean": "7790150540350",
+          "eans_asociados": [
+            "7790150540350"
+          ],
+          "producto": "Orégano Alicante 50 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790150540350": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790150006351",
+          "nombre": "La Virginia Classic balanced blend Ground Coffee - Torrado Equilibrado Cafe Molido (500g /1.1 lb)",
+          "marca": "La Virginia",
+          "precio": "9.99",
+          "cat1": "Coffee & Tea",
+          "cat2": "",
+          "imagen": "//amazonasfoods.com/cdn/shop/files/equilibrado_-_molido-torrado-500.jpg?crop=center&height=500&v=1734031438&width=600"
+        },
+        "urls_categorias_muestra": [
+          "/collections/sale",
+          "/collections/amazonas",
+          "/collections/alfajores",
+          "/collections/yerba-mate",
+          "/collections/mate-accessories",
+          "/collections/dulce-de-leche",
+          "/collections/coffee",
+          "/collections/chimichurri",
+          "/collections/spices",
+          "/collections/sauces",
+          "/collections/all"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "coca-cola.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 8,
@@ -65657,174 +65932,6 @@
           "https://pointlaventanita.com/product-category/bebidas/",
           "https://pointlaventanita.com/product-category/snacks/",
           "https://pointlaventanita.com/product-category/quesos-y-fiambres/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "amazonasfoods.com",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 8,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://amazonasfoods.com/products/la-virginia-classic-balanced-blend-ground-coffee-500g-1-1-lb",
-          "ean": "7790150006351",
-          "producto": "Café Molido La Virginia 500 Gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/alicante-salsa-blanca",
-          "ean": "7790150067062",
-          "producto": "Salsa blanca Alicante 40 g",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/taragui-en-lata-con-pico-vertedor",
-          "ean": "7790387009026",
-          "producto": "Yerba mate con palo Taragüi lata 500 g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/amanda-mate-kit-1-ceramica-1-bombilla-de-acero-inoxidable-white",
-          "ean": "7792710000144",
-          "producto": "Kits Amanda Con Mate Y Bomba Ceramica",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/cachamate-mate-en-saquitos-25x-3-grs",
-          "ean": "7792280000582",
-          "eans_asociados": [
-            "7792280000582"
-          ],
-          "producto": "Yerba Mate En Squitos Cachamai X 25 Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792280000582": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/ar/products/cachamate-mate-en-saquitos-25x-3-grs",
-          "ean": "7792280000582",
-          "eans_asociados": [
-            "7792280000582"
-          ],
-          "producto": "Yerba Mate En Squitos Cachamai X 25 Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792280000582": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/la-parmesana-chimichurri-sauce-hot-300ml",
-          "ean": "7796373003160",
-          "eans_asociados": [
-            "7796373003160"
-          ],
-          "producto": "Salsa chimichurri La Parmesana picante 300 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796373003160": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/preferido-pan-rallado-500g",
-          "ean": "7790070411488",
-          "eans_asociados": [
-            "7790070411488"
-          ],
-          "producto": "Pan rallado Preferido con harina 500 g",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070411488": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790150006351",
-          "nombre": "La Virginia Classic balanced blend Ground Coffee - Torrado Equilibrado Cafe Molido (500g /1.1 lb)",
-          "marca": "La Virginia",
-          "precio": "9.99",
-          "cat1": "Coffee & Tea",
-          "cat2": "",
-          "imagen": "//amazonasfoods.com/cdn/shop/files/equilibrado_-_molido-torrado-500.jpg?crop=center&height=500&v=1734031438&width=600"
-        },
-        "urls_categorias_muestra": [
-          "/collections/sale",
-          "/collections/amazonas",
-          "/collections/alfajores",
-          "/collections/yerba-mate",
-          "/collections/mate-accessories",
-          "/collections/dulce-de-leche",
-          "/collections/coffee",
-          "/collections/chimichurri",
-          "/collections/spices",
-          "/collections/sauces",
-          "/collections/all"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -100675,6 +100782,79 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "ligamayorista.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://ligamayorista.com/producto/samsung-celular-sm-a075mzkaaro-galaxy-a07-sm-a075mzkvaro",
+          "ean": "8806099122164",
+          "eans_asociados": [
+            "8806099122164"
+          ],
+          "producto": "Celular Samsung Galaxy A07 64gb Black Sm-a075m",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806099122164": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://ligamayorista.com/producto/microondas-wcollection-con-air-fry-29-lts-silver-wmc29asdim",
+          "ean": "7797750980340",
+          "eans_asociados": [
+            "7797750980340"
+          ],
+          "producto": "Microondas Con Air Fry 29L Silver WMC29ASDIM Whirpool Microondas Whirlpool C/air Fry 29l Silver Wmc2",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797750980340": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": false
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8806099122164",
+          "nombre": "Celular Samsung Galaxy A07 64GB 4GB RAM Black",
+          "marca": "Samsung",
+          "precio": "No disponible en fragmento",
+          "cat1": "Tecnología",
+          "cat2": "Celulares y Teléfonos",
+          "imagen": "https://img.ligamayorista.com/stores/cmmukavik0000yrtp6x8f53ih/imports/9abbbb7c-f6b8-4122-9ee8-14173b115c6e/producto-0-0.jpeg"
+        },
+        "urls_categorias_muestra": [
+          "https://ligamayorista.com/productos?categories.some.id=1&source=breadcrumb",
+          "https://ligamayorista.com/productos?categories.some.id=4&source=product_detail"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "felcanwebshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -123257,58 +123437,6 @@
         },
         "urls_categorias_muestra": [
           "https://amecro.com.ar/categoria-producto/lavarropas/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "ligamayorista.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://ligamayorista.com/producto/samsung-celular-sm-a075mzkaaro-galaxy-a07-sm-a075mzkvaro",
-          "ean": "8806099122164",
-          "eans_asociados": [
-            "8806099122164"
-          ],
-          "producto": "Celular Samsung Galaxy A07 64gb Black Sm-a075m",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806099122164": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": false
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8806099122164",
-          "nombre": "Celular Samsung Galaxy A07 64GB 4GB RAM Black",
-          "marca": "Samsung",
-          "precio": "No disponible en fragmento",
-          "cat1": "Tecnología",
-          "cat2": "Celulares y Teléfonos",
-          "imagen": "https://img.ligamayorista.com/stores/cmmukavik0000yrtp6x8f53ih/imports/9abbbb7c-f6b8-4122-9ee8-14173b115c6e/producto-0-0.jpeg"
-        },
-        "urls_categorias_muestra": [
-          "https://ligamayorista.com/productos?categories.some.id=1&source=breadcrumb",
-          "https://ligamayorista.com/productos?categories.some.id=4&source=product_detail"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -281907,6 +282035,254 @@
       ],
       "evidencia_ean": {
         "7891155042600": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://ligamayorista.com/producto/microondas-wcollection-con-air-fry-29-lts-silver-wmc29asdim",
+      "dominio": "ligamayorista.com",
+      "dominio_raiz": "ligamayorista.com",
+      "ean_buscado": "7797750980340",
+      "producto_referencia": "Microondas Con Air Fry 29L Silver WMC29ASDIM Whirpool Microondas Whirlpool C/air Fry 29l Silver Wmc2",
+      "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": false,
+      "http_status": 200,
+      "eans_asociados": [
+        "7797750980340"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7797750980340",
+          "producto": "Microondas Con Air Fry 29L Silver WMC29ASDIM Whirpool Microondas Whirlpool C/air Fry 29l Silver Wmc2",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7797750980340": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://loonytoys.com.ar/productos/figura-wolverine-x-men-97-titan-hero-series-30-cm-cod-f7972/",
+      "dominio": "loonytoys.com.ar",
+      "dominio_raiz": "loonytoys.com.ar",
+      "ean_buscado": "5010996136954",
+      "producto_referencia": "Muñeco Figura De Acción Hasbro Wolverine 1 U",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "5010996136954"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "5010996136954",
+          "producto": "Muñeco Figura De Acción Hasbro Wolverine 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "5010996136954": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.karukinkaushuaia.com.ar/productos/5010996136954/",
+      "dominio": "www.karukinkaushuaia.com.ar",
+      "dominio_raiz": "karukinkaushuaia.com.ar",
+      "ean_buscado": "5010996136954",
+      "producto_referencia": "Muñeco Figura De Acción Hasbro Wolverine 1 U",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "5010996136954"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "5010996136954",
+          "producto": "Muñeco Figura De Acción Hasbro Wolverine 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "5010996136954": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://amazonasfoods.com/products/alicante-oregano-oregano",
+      "dominio": "amazonasfoods.com",
+      "dominio_raiz": "amazonasfoods.com",
+      "ean_buscado": "7790150540350",
+      "producto_referencia": "Orégano Alicante 50 Gr",
+      "rubro": "Almacén > Aderezos y Condimentos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790150540350"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790150540350",
+          "producto": "Orégano Alicante 50 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790150540350": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/oregano-alicante-50g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7790150540350",
+      "producto_referencia": "Orégano Alicante 50 Gr",
+      "rubro": "Almacén > Aderezos y Condimentos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790150540350"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790150540350",
+          "producto": "Orégano Alicante 50 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790150540350": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://superonline.ar/p/galletitas-chalitas-sabor-parmesano-100-grs-viavita",
+      "dominio": "superonline.ar",
+      "dominio_raiz": "superonline.ar",
+      "ean_buscado": "7798195940173",
+      "producto_referencia": "Galletitas Viavita sin TACC chalitas queso 100 g",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798195940173"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798195940173",
+          "producto": "Galletitas Viavita sin TACC chalitas queso 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798195940173": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
