@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T16:06:04.732470+00:00",
-  "total_eans_buscados": 8188,
-  "total_urls_candidatas_visitadas": 49933,
-  "total_urls_con_ean_verificado": 5793,
-  "total_tiendas_distintas": 1022,
+  "updated_at": "2026-12-18T16:20:20.694580+00:00",
+  "total_eans_buscados": 8228,
+  "total_urls_candidatas_visitadas": 50085,
+  "total_urls_con_ean_verificado": 5799,
+  "total_tiendas_distintas": 1023,
   "total_urls_en_revision": 159,
   "total_urls_descartadas": 1719,
   "tiendas_agrupadas": [
@@ -30799,7 +30799,7 @@
     {
       "dominio": "supermaxi.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 41,
+      "cantidad_urls_verificadas": 42,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -31552,6 +31552,28 @@
           ],
           "evidencia_ean": {
             "7798085681445": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/mani-sabor-a-crema-y-cebolla-croppers-85-g-1908722",
+          "ean": "7790524324500",
+          "eans_asociados": [
+            "7790524324500"
+          ],
+          "producto": "Maní saborizado Croppers crema y cebolla 85 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790524324500": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -33685,7 +33707,7 @@
     {
       "dominio": "superguarani.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 37,
+      "cantidad_urls_verificadas": 38,
       "ubicaciones_ean_detectadas": [
         "Script / Variable JS",
         "Texto visible HTML",
@@ -34263,6 +34285,27 @@
           ],
           "evidencia_ean": {
             "7790040141278": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://app.superguarani.com.ar/product/fideos-luchetti-bucattini",
+          "ean": "7790070318305",
+          "eans_asociados": [
+            "7790070318305"
+          ],
+          "producto": "Fideos bucattini Lucchetti 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790070318305": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -36576,7 +36619,7 @@
     {
       "dominio": "farmacorp.com",
       "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 31,
+      "cantidad_urls_verificadas": 32,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -37120,6 +37163,28 @@
           ],
           "evidencia_ean": {
             "6902395830542": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmacorp.com/products/7790524324500",
+          "ean": "7790524324500",
+          "eans_asociados": [
+            "7790524324500"
+          ],
+          "producto": "Maní saborizado Croppers crema y cebolla 85 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790524324500": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -47754,9 +47819,10 @@
     {
       "dominio": "californiasa.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 19,
+      "cantidad_urls_verificadas": 20,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
         "Meta tag",
         "Texto visible HTML"
       ],
@@ -47987,6 +48053,28 @@
             "Texto visible HTML"
           ],
           "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/ravioles-mendia-4queso-500gr/",
+          "ean": "7790522002493",
+          "eans_asociados": [
+            "7790522002493"
+          ],
+          "producto": "Ravioles Mendia 4 Quesos X500g",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790522002493": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -97273,6 +97361,79 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "drinkstuff.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.drinkstuff.com/p/32666/napa-wine-glasses-1275oz-360ml",
+          "ean": "8693357500198",
+          "eans_asociados": [
+            "8693357500198"
+          ],
+          "producto": "Copa Vidrio 360 Cc Linea Napa",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8693357500198": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drinkstuff.com/p/46691/du-vin-lined-double-old-fashioned-tumbler-115oz-330ml",
+          "ean": "6942469401827",
+          "eans_asociados": [
+            "6942469401827"
+          ],
+          "producto": "Vaso Espresso Libbey Outer 330 Ml",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942469401827": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8693357500198",
+          "nombre": "Napa Wine Glasses 12.75oz / 360ml - Pack of 6",
+          "marca": "Utopia",
+          "precio": "28.8",
+          "cat1": "Barware",
+          "cat2": "Glassware",
+          "imagen": "https://images.drinkstuff.com/productImg/221182_large.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.drinkstuff.com/barware/store-pour-bottles/",
+          "https://www.drinkstuff.com/glassware/shop-by-glassware-range/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "felcanwebshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -117490,58 +117651,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "drinkstuff.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.drinkstuff.com/p/32666/napa-wine-glasses-1275oz-360ml",
-          "ean": "8693357500198",
-          "eans_asociados": [
-            "8693357500198"
-          ],
-          "producto": "Copa Vidrio 360 Cc Linea Napa",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8693357500198": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8693357500198",
-          "nombre": "Napa Wine Glasses 12.75oz / 360ml - Pack of 6",
-          "marca": "Utopia",
-          "precio": "28.8",
-          "cat1": "Barware",
-          "cat2": "Glassware",
-          "imagen": "https://images.drinkstuff.com/productImg/221182_large.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.drinkstuff.com/barware/store-pour-bottles/",
-          "https://www.drinkstuff.com/glassware/shop-by-glassware-range/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "lingsik.com",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 1,
@@ -121112,6 +121221,60 @@
         "urls_categorias_muestra": [
           "https://www.365rider.com/en/22-swimming",
           "https://www.365rider.com/en/124-maintenance-workshop"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "chefstuff.co.uk",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://chefstuff.co.uk/collections/libbey/products/libbey-du-vin-lined-dof-glasses-330ml-12-pack",
+          "ean": "6942469401827",
+          "eans_asociados": [
+            "6942469401827"
+          ],
+          "producto": "Vaso Espresso Libbey Outer 330 Ml",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942469401827": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "6942469401827",
+          "nombre": "Libbey Du Vin Lined DOF Glasses 330ml (12 Pack) - JF805",
+          "marca": "Libbey",
+          "precio": "33.03",
+          "cat1": "Glassware",
+          "cat2": "Hi Balls and Tumblers",
+          "imagen": "https://chefstuff.co.uk/cdn/shop/files/jf805_npi25.jpg?v=1769650430"
+        },
+        "urls_categorias_muestra": [
+          "https://chefstuff.co.uk/collections/plates",
+          "https://chefstuff.co.uk/collections/bowls",
+          "https://chefstuff.co.uk/collections/wine-glasses",
+          "https://chefstuff.co.uk/collections/cocktail-glasses"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -271955,6 +272118,255 @@
         "7793360129889": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.californiasa.com.ar/producto/ravioles-mendia-4queso-500gr/",
+      "dominio": "www.californiasa.com.ar",
+      "dominio_raiz": "californiasa.com.ar",
+      "ean_buscado": "7790522002493",
+      "producto_referencia": "Ravioles Mendia 4 Quesos X500g",
+      "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790522002493"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790522002493",
+          "producto": "Ravioles Mendia 4 Quesos X500g",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790522002493": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://app.superguarani.com.ar/product/fideos-luchetti-bucattini",
+      "dominio": "app.superguarani.com.ar",
+      "dominio_raiz": "superguarani.com.ar",
+      "ean_buscado": "7790070318305",
+      "producto_referencia": "Fideos bucattini Lucchetti 500 g",
+      "rubro": "Almacén > Pastas Secas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790070318305"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790070318305",
+          "producto": "Fideos bucattini Lucchetti 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790070318305": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://farmacorp.com/products/7790524324500",
+      "dominio": "farmacorp.com",
+      "dominio_raiz": "farmacorp.com",
+      "ean_buscado": "7790524324500",
+      "producto_referencia": "Maní saborizado Croppers crema y cebolla 85 g",
+      "rubro": "Almacén > Snacks y Picadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790524324500"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790524324500",
+          "producto": "Maní saborizado Croppers crema y cebolla 85 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790524324500": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/mani-sabor-a-crema-y-cebolla-croppers-85-g-1908722",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "7790524324500",
+      "producto_referencia": "Maní saborizado Croppers crema y cebolla 85 g",
+      "rubro": "Almacén > Snacks y Picadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790524324500"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790524324500",
+          "producto": "Maní saborizado Croppers crema y cebolla 85 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790524324500": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://chefstuff.co.uk/collections/libbey/products/libbey-du-vin-lined-dof-glasses-330ml-12-pack",
+      "dominio": "chefstuff.co.uk",
+      "dominio_raiz": "chefstuff.co.uk",
+      "ean_buscado": "6942469401827",
+      "producto_referencia": "Vaso Espresso Libbey Outer 330 Ml",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6942469401827"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6942469401827",
+          "producto": "Vaso Espresso Libbey Outer 330 Ml",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6942469401827": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.drinkstuff.com/p/46691/du-vin-lined-double-old-fashioned-tumbler-115oz-330ml",
+      "dominio": "www.drinkstuff.com",
+      "dominio_raiz": "drinkstuff.com",
+      "ean_buscado": "6942469401827",
+      "producto_referencia": "Vaso Espresso Libbey Outer 330 Ml",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6942469401827"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6942469401827",
+          "producto": "Vaso Espresso Libbey Outer 330 Ml",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6942469401827": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
