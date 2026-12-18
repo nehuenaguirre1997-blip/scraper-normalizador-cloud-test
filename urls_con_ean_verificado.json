@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T07:21:02.271511+00:00",
-  "total_eans_buscados": 6829,
-  "total_urls_candidatas_visitadas": 45651,
-  "total_urls_con_ean_verificado": 5494,
+  "updated_at": "2026-12-18T07:36:33.140192+00:00",
+  "total_eans_buscados": 6869,
+  "total_urls_candidatas_visitadas": 45696,
+  "total_urls_con_ean_verificado": 5495,
   "total_tiendas_distintas": 1000,
   "total_urls_en_revision": 159,
   "total_urls_descartadas": 1715,
@@ -58752,6 +58752,174 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "amazonasfoods.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 8,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://amazonasfoods.com/products/la-virginia-classic-balanced-blend-ground-coffee-500g-1-1-lb",
+          "ean": "7790150006351",
+          "producto": "Café Molido La Virginia 500 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/alicante-salsa-blanca",
+          "ean": "7790150067062",
+          "producto": "Salsa blanca Alicante 40 g",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/taragui-en-lata-con-pico-vertedor",
+          "ean": "7790387009026",
+          "producto": "Yerba mate con palo Taragüi lata 500 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/amanda-mate-kit-1-ceramica-1-bombilla-de-acero-inoxidable-white",
+          "ean": "7792710000144",
+          "producto": "Kits Amanda Con Mate Y Bomba Ceramica",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/cachamate-mate-en-saquitos-25x-3-grs",
+          "ean": "7792280000582",
+          "eans_asociados": [
+            "7792280000582"
+          ],
+          "producto": "Yerba Mate En Squitos Cachamai X 25 Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792280000582": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/ar/products/cachamate-mate-en-saquitos-25x-3-grs",
+          "ean": "7792280000582",
+          "eans_asociados": [
+            "7792280000582"
+          ],
+          "producto": "Yerba Mate En Squitos Cachamai X 25 Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792280000582": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/la-parmesana-chimichurri-sauce-hot-300ml",
+          "ean": "7796373003160",
+          "eans_asociados": [
+            "7796373003160"
+          ],
+          "producto": "Salsa chimichurri La Parmesana picante 300 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796373003160": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://amazonasfoods.com/products/preferido-pan-rallado-500g",
+          "ean": "7790070411488",
+          "eans_asociados": [
+            "7790070411488"
+          ],
+          "producto": "Pan rallado Preferido con harina 500 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070411488": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790150006351",
+          "nombre": "La Virginia Classic balanced blend Ground Coffee - Torrado Equilibrado Cafe Molido (500g /1.1 lb)",
+          "marca": "La Virginia",
+          "precio": "9.99",
+          "cat1": "Coffee & Tea",
+          "cat2": "",
+          "imagen": "//amazonasfoods.com/cdn/shop/files/equilibrado_-_molido-torrado-500.jpg?crop=center&height=500&v=1734031438&width=600"
+        },
+        "urls_categorias_muestra": [
+          "/collections/sale",
+          "/collections/amazonas",
+          "/collections/alfajores",
+          "/collections/yerba-mate",
+          "/collections/mate-accessories",
+          "/collections/dulce-de-leche",
+          "/collections/coffee",
+          "/collections/chimichurri",
+          "/collections/spices",
+          "/collections/sauces",
+          "/collections/all"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "unipel.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 7,
@@ -59351,153 +59519,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.supermercadolibero.com.ar/frescos"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "amazonasfoods.com",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 7,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://amazonasfoods.com/products/la-virginia-classic-balanced-blend-ground-coffee-500g-1-1-lb",
-          "ean": "7790150006351",
-          "producto": "Café Molido La Virginia 500 Gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/alicante-salsa-blanca",
-          "ean": "7790150067062",
-          "producto": "Salsa blanca Alicante 40 g",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/taragui-en-lata-con-pico-vertedor",
-          "ean": "7790387009026",
-          "producto": "Yerba mate con palo Taragüi lata 500 g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/amanda-mate-kit-1-ceramica-1-bombilla-de-acero-inoxidable-white",
-          "ean": "7792710000144",
-          "producto": "Kits Amanda Con Mate Y Bomba Ceramica",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/cachamate-mate-en-saquitos-25x-3-grs",
-          "ean": "7792280000582",
-          "eans_asociados": [
-            "7792280000582"
-          ],
-          "producto": "Yerba Mate En Squitos Cachamai X 25 Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792280000582": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/ar/products/cachamate-mate-en-saquitos-25x-3-grs",
-          "ean": "7792280000582",
-          "eans_asociados": [
-            "7792280000582"
-          ],
-          "producto": "Yerba Mate En Squitos Cachamai X 25 Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792280000582": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://amazonasfoods.com/products/la-parmesana-chimichurri-sauce-hot-300ml",
-          "ean": "7796373003160",
-          "eans_asociados": [
-            "7796373003160"
-          ],
-          "producto": "Salsa chimichurri La Parmesana picante 300 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796373003160": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790150006351",
-          "nombre": "La Virginia Classic balanced blend Ground Coffee - Torrado Equilibrado Cafe Molido (500g /1.1 lb)",
-          "marca": "La Virginia",
-          "precio": "9.99",
-          "cat1": "Coffee & Tea",
-          "cat2": "",
-          "imagen": "//amazonasfoods.com/cdn/shop/files/equilibrado_-_molido-torrado-500.jpg?crop=center&height=500&v=1734031438&width=600"
-        },
-        "urls_categorias_muestra": [
-          "/collections/sale",
-          "/collections/amazonas",
-          "/collections/alfajores",
-          "/collections/yerba-mate",
-          "/collections/mate-accessories",
-          "/collections/dulce-de-leche",
-          "/collections/coffee",
-          "/collections/chimichurri",
-          "/collections/spices",
-          "/collections/sauces",
-          "/collections/all"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -252536,6 +252557,47 @@
         "7798056303512": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://amazonasfoods.com/products/preferido-pan-rallado-500g",
+      "dominio": "amazonasfoods.com",
+      "dominio_raiz": "amazonasfoods.com",
+      "ean_buscado": "7790070411488",
+      "producto_referencia": "Pan rallado Preferido con harina 500 g",
+      "rubro": "Almacén > Harinas y Rebozadores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790070411488"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790070411488",
+          "producto": "Pan rallado Preferido con harina 500 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790070411488": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
