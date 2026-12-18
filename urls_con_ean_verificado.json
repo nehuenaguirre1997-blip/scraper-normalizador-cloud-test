@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T23:06:43.308350+00:00",
-  "total_eans_buscados": 9302,
-  "total_urls_candidatas_visitadas": 53902,
-  "total_urls_con_ean_verificado": 6101,
+  "updated_at": "2026-12-18T23:21:06.960131+00:00",
+  "total_eans_buscados": 9341,
+  "total_urls_candidatas_visitadas": 54014,
+  "total_urls_con_ean_verificado": 6109,
   "total_tiendas_distintas": 1047,
   "total_urls_en_revision": 160,
   "total_urls_descartadas": 1719,
@@ -3212,7 +3212,7 @@
     {
       "dominio": "centraloeste.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 222,
+      "cantidad_urls_verificadas": 223,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -6877,6 +6877,28 @@
           ],
           "evidencia_ean": {
             "7791293050355": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.centraloeste.com.ar/7791293047492-acondicionador-dove-ritual-de-reparacion-x400ml.html",
+          "ean": "7791293047492",
+          "eans_asociados": [
+            "7791293047492"
+          ],
+          "producto": "Acondicionador Dove Humectación + Coco Antioxi 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293047492": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -26644,7 +26666,7 @@
     {
       "dominio": "farmar.com.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 52,
+      "cantidad_urls_verificadas": 53,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -27518,6 +27540,28 @@
           ],
           "evidencia_ean": {
             "7500435140966": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmar.com.ar/producto/808530-acondicionador-dove-ritual-de-reparacion-coco-y-curcuma-x-400-ml",
+          "ean": "7791293047492",
+          "eans_asociados": [
+            "7791293047492"
+          ],
+          "producto": "Acondicionador Dove Humectación + Coco Antioxi 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293047492": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -29120,501 +29164,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "lareinaonline.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 46,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791337010574&P=1&producto=postre-cr.americana-x-2u-danette--190-gr",
-          "ean": "7791337010574",
-          "producto": "Postre Crema Americana X 190 Grs Danette",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070621870&P=1&producto=RAVIOLES%20%20JAMON%20Y%20MOZARELLA%20LA%20SALTENA%20%20450%20GR",
-          "ean": "7790070621870",
-          "producto": "Ravioles de Jamón y Mozzarella 450 Grs La Salteña",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791866000510&P=1&producto=mostaza-d/pack-natura--500-gr",
-          "ean": "7791866000510",
-          "producto": "Mostaza 500 Gr Natura",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790310984734&producto=papas-clasicas-lays--230-gr",
-          "ean": "7790310984734",
-          "producto": "Papas Fritas Lays Clásicas 230 G",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891024134702&P=1&producto=cr.dental-anticaries-colgate---90-gr",
-          "ean": "7891024134702",
-          "producto": "Pasta Dental Máxima Protección Anticaries 90 Grs Colgate",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=8445292042543&P=1&producto=bolsa-p/horno-jugoso-pollo-hierbas-maggi---24-gr",
-          "ean": "8445292042543",
-          "producto": "Bolsa para Horno Maggi Finas Hierbas 24 Gr",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793890262407&P=1&producto=pan-blanco-brioche-artesano--500-gr",
-          "ean": "7793890262407",
-          "producto": "pan bimbo brioche artesano x 500gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790580141516&P=1&producto=jugo-e/polvo-anana-arcor---15-gr",
-          "ean": "7790580141516",
-          "producto": "Jugo En Polvo Arcor Anana X 15 Gr Jugo en Polvo Sabor Ananá 15 Grs Arcor",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070432346&P=1&producto=mousse-chocolate-exquisita---95-gr",
-          "ean": "7790070432346",
-          "producto": "Mousse de chocolate Exquisita en sobre 95 g",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790740001421&P=1&producto=acond.hidratante.plusbelle.esen..970.ml",
-          "ean": "7790740001421",
-          "producto": "Plusbelle Esencia Acondicionador Hidratación Intensa 970 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070417916&P=1",
-          "ean": "7790070417916",
-          "producto": "Postre en Polvo Dulce de Leche Exquisita 80 Gr",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7501014501390&P=1&producto=maq.afeitar-soleil-lavanda-eucalip-bic----1-un",
-          "ean": "7501014501390",
-          "producto": "Maquina de afeitar femenina Bic comfort 2 3 uni Maquina de afeitar femenina Bic comfort 2 3 uni",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790240017045&producto=vino-malbec-alaris--750-ml",
-          "ean": "7790240017045",
-          "producto": "Vino Alaris Malbec x 750cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791866004488&P=1&producto=barbacoa.dp..natura..500.gr",
-          "ean": "7791866004488",
-          "producto": "Salsa Natura Barbacoa 500gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070040015&P=4&producto=pizza.mozzarella.clasica.sibarita..470.gr",
-          "ean": "7790070040015",
-          "producto": "Pizza A La Piedra Sibarita Mozzarella 470g",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791826000086&P=1",
-          "ean": "7791826000086",
-          "producto": "Copos de maíz Pedrin en bolsa 80 grs",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791290795969&P=1&producto=SUAVIZANTE%20BRISA%20ELEGANTE%20COMFORT%20%20450%20ML",
-          "ean": "7791290795969",
-          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7790150413005&P=1&producto=ALBAHACA%20S/%20TACC%20ALICANTE%20%20%2020%20GR",
-          "ean": "7790150413005",
-          "producto": "Albahaca Alicante en sobre 20 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7795933000496&P=1&producto=atun.lomito.aceite-agua.bahia..170.gr",
-          "ean": "7795933000496",
-          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790520996022&P=1&producto=autom.rto.paraiso.azul.glade..270.ml",
-          "ean": "7790520996022",
-          "producto": "Aromatizante Ambiental Glade Paraiso Azul 270ml",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791540045738&P=1&producto=vino-blend-blanco-alma-mora--750-ml",
-          "ean": "7791540045738",
-          "producto": "Vino Blanco Alma Mora Blend 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7792610001319&P=1",
-          "ean": "7792610001319",
-          "producto": "Balde Nuva",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791664000279&P=1&producto=discos-d/empanadas-freir-la-italiana--330-gr",
-          "ean": "7791664000279",
-          "producto": "Tapas Para Empanadas La Italiana Para Freir 350 Gr",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793890259179&P=1&producto=budin-de-chocolate-bimbo--170-gr",
-          "ean": "7793890259179",
-          "producto": "Budín Chocolate Bimbo 170 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790079019616&producto=hamburguesas-+-finas-x2u-paladini----1-un",
-          "ean": "7790079019616",
-          "producto": "Hamburguesa Paladini más finas 2 u",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7792180143785&P=1&producto=dona-choc.rellenas-ddl-+-granas-x-donatella--150-gr",
-          "ean": "7792180143785",
-          "producto": "Donuts Bañadas",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7798036610579&P=1&producto=papas-fritas-acanaladas-craket---70-gr",
-          "ean": "7798036610579",
-          "producto": "Papas fritas acanaladas Craket 70 grs",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7791100000214&P=1&producto=AZUCAR%20IMPALPABLE%20CHANGO%20%20250%20GR",
-          "ean": "7791100000214",
-          "producto": "Azúcar impalpable Chango 250 g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070432476&P=1&producto=gelatina-durazno-light-exquisita---25-gr",
-          "ean": "7790070432476",
-          "producto": "Gelatina light Exquisita de durazno 25 g",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791058004159&P=1",
-          "ean": "7791058004159",
-          "producto": "Yogur entero Manfrey frutilla 150 g",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7790199604594&P=1&producto=avena-instantanea-morixe--400-gr",
-          "ean": "7790199604594",
-          "producto": "Avena instantanea Morixe 400 g",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000474303&P=1&producto=latte.nescafe..270.ml",
-          "ean": "7891000474303",
-          "producto": "Café listo para tomar Nescafé Latte 270 ml",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791293052038&P=1&producto=acond.reconst.+aminoacidos-dove--650-ml",
-          "ean": "7791293052038",
-          "producto": "Acondicionador Reconstrucción Aminoácidos 650 Ml Dove",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791813423386&P=1&producto=GASEOSA%20POMELO%20PASO%20DE%20LOS%20TO%202250%20CC",
-          "ean": "7791813423386",
-          "producto": "Gaseosa pomelo Paso de los Toros 2,25 lts",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790260013218&P=1&producto=licor-durazno-tres-plumas--700-ml",
-          "ean": "7790260013218",
-          "producto": "Licor Tres Plumas de durazno 700 cc",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790411000784&P=1&producto=mate.cocido.e/saquitos.x.25u.rosamonte....1.un",
-          "ean": "7790411000784",
-          "producto": "Yerba Mate En Saquitos Rosamonte X 25 Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7793350993049&P=1&producto=pomada-lata-incolora-wassington---32-gr",
-          "ean": "7793350993049",
-          "producto": "Pomada Para Calzado Wassington Incolora 32 Gr",
-          "rubro": "Limpieza > Limpieza de Calzado",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791290794320&P=1&producto=DETERGENTE%20CONCENTR.OCEANO%20ALA%20%20500%20ML",
-          "ean": "7791290794320",
-          "producto": "Detergente para Lavavajillas Concentrado Océano 500 Ml Ala",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7795587005014&P=1&producto=abrelatas-manija-loekemeyer----1-un",
-          "ean": "7795587005014",
-          "producto": "Abrelatas con Manija Acero Inoxidable 7 Cm x 16 Cm x 1 Un Loekemeyer",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000345344&P=1",
-          "ean": "7891000345344",
-          "producto": "Caldo De Gallina En Cubos 9.5 Grs 6 Un Maggi",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790310985380&P=1&producto=PALISAL%20PEHUAMAR%20%20165%20GR",
-          "ean": "7790310985380",
-          "producto": "Palitos Pehuamar con Sal x 165gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790117061836&P=1&producto=bolsa-residuos-asurin---20-un",
-          "ean": "7790117061836",
-          "producto": "Bolsa residuos Asurin cierre fácil normal limón 45 x 55 x 20 u",
-          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070431530&P=1&producto=ARROZ%20RISOTTO%20TRATTORIA%20GALLO%20%20240%20GR",
-          "ean": "7790070431530",
-          "producto": "Risotto parmesano azafran Gallo en caja 240 g",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7797942007718&P=1&producto=vino-gran-malbec-toia--750-ml",
-          "ean": "7797942007718",
-          "producto": "Vino Putruele Toia Gran Malbec 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000360552&P=1&producto=alim.cereal.nesquik..400.gr",
-          "ean": "7891000360552",
-          "producto": "Nesquik cereal 400 grs",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793551001963&P=1",
-          "ean": "7793551001963",
-          "producto": "Aceitunas en trozos con pimientos Marvavic 80 grs",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791826000086",
-          "nombre": "COPOS D/MAIZ PEDRIN   80 GR",
-          "marca": "PEDRIN",
-          "precio": "2123.00",
-          "cat1": "almacen",
-          "cat2": "palitos de maiz",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "productosnl.asp?nl=01010100&TM=cx&categoria=almacen/aderezos/mayonesas",
-          "productosnl.asp?nl=01010200&TM=cx&categoria=almacen/aderezos/mostazas",
-          "productosnl.asp?nl=01010300&TM=cx&categoria=almacen/aderezos/ketchup",
-          "productosnl.asp?nl=01010400&TM=cx&categoria=almacen/aderezos/salsa.golf",
-          "productosnl.asp?nl=01010500&TM=cx&categoria=almacen/aderezos/aderezos.varios"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "saica.com.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 46,
+      "cantidad_urls_verificadas": 47,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -30266,6 +29818,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/dove/7658-dove-acondicionador-400-ml-ritual-de-repar-coco-7791293047492.html",
+          "ean": "7791293047492",
+          "eans_asociados": [
+            "7791293047492"
+          ],
+          "producto": "Acondicionador Dove Humectación + Coco Antioxi 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791293047492": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -30287,6 +29860,498 @@
           "https://saica.com.ar/2005000-aditivos-para-lavado",
           "https://saica.com.ar/30070-productos-para-afeitarse",
           "https://saica.com.ar/nuevos-productos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "lareinaonline.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 46,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791337010574&P=1&producto=postre-cr.americana-x-2u-danette--190-gr",
+          "ean": "7791337010574",
+          "producto": "Postre Crema Americana X 190 Grs Danette",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070621870&P=1&producto=RAVIOLES%20%20JAMON%20Y%20MOZARELLA%20LA%20SALTENA%20%20450%20GR",
+          "ean": "7790070621870",
+          "producto": "Ravioles de Jamón y Mozzarella 450 Grs La Salteña",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791866000510&P=1&producto=mostaza-d/pack-natura--500-gr",
+          "ean": "7791866000510",
+          "producto": "Mostaza 500 Gr Natura",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790310984734&producto=papas-clasicas-lays--230-gr",
+          "ean": "7790310984734",
+          "producto": "Papas Fritas Lays Clásicas 230 G",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891024134702&P=1&producto=cr.dental-anticaries-colgate---90-gr",
+          "ean": "7891024134702",
+          "producto": "Pasta Dental Máxima Protección Anticaries 90 Grs Colgate",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=8445292042543&P=1&producto=bolsa-p/horno-jugoso-pollo-hierbas-maggi---24-gr",
+          "ean": "8445292042543",
+          "producto": "Bolsa para Horno Maggi Finas Hierbas 24 Gr",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793890262407&P=1&producto=pan-blanco-brioche-artesano--500-gr",
+          "ean": "7793890262407",
+          "producto": "pan bimbo brioche artesano x 500gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790580141516&P=1&producto=jugo-e/polvo-anana-arcor---15-gr",
+          "ean": "7790580141516",
+          "producto": "Jugo En Polvo Arcor Anana X 15 Gr Jugo en Polvo Sabor Ananá 15 Grs Arcor",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070432346&P=1&producto=mousse-chocolate-exquisita---95-gr",
+          "ean": "7790070432346",
+          "producto": "Mousse de chocolate Exquisita en sobre 95 g",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790740001421&P=1&producto=acond.hidratante.plusbelle.esen..970.ml",
+          "ean": "7790740001421",
+          "producto": "Plusbelle Esencia Acondicionador Hidratación Intensa 970 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070417916&P=1",
+          "ean": "7790070417916",
+          "producto": "Postre en Polvo Dulce de Leche Exquisita 80 Gr",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7501014501390&P=1&producto=maq.afeitar-soleil-lavanda-eucalip-bic----1-un",
+          "ean": "7501014501390",
+          "producto": "Maquina de afeitar femenina Bic comfort 2 3 uni Maquina de afeitar femenina Bic comfort 2 3 uni",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790240017045&producto=vino-malbec-alaris--750-ml",
+          "ean": "7790240017045",
+          "producto": "Vino Alaris Malbec x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791866004488&P=1&producto=barbacoa.dp..natura..500.gr",
+          "ean": "7791866004488",
+          "producto": "Salsa Natura Barbacoa 500gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070040015&P=4&producto=pizza.mozzarella.clasica.sibarita..470.gr",
+          "ean": "7790070040015",
+          "producto": "Pizza A La Piedra Sibarita Mozzarella 470g",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791826000086&P=1",
+          "ean": "7791826000086",
+          "producto": "Copos de maíz Pedrin en bolsa 80 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791290795969&P=1&producto=SUAVIZANTE%20BRISA%20ELEGANTE%20COMFORT%20%20450%20ML",
+          "ean": "7791290795969",
+          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7790150413005&P=1&producto=ALBAHACA%20S/%20TACC%20ALICANTE%20%20%2020%20GR",
+          "ean": "7790150413005",
+          "producto": "Albahaca Alicante en sobre 20 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7795933000496&P=1&producto=atun.lomito.aceite-agua.bahia..170.gr",
+          "ean": "7795933000496",
+          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790520996022&P=1&producto=autom.rto.paraiso.azul.glade..270.ml",
+          "ean": "7790520996022",
+          "producto": "Aromatizante Ambiental Glade Paraiso Azul 270ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791540045738&P=1&producto=vino-blend-blanco-alma-mora--750-ml",
+          "ean": "7791540045738",
+          "producto": "Vino Blanco Alma Mora Blend 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7792610001319&P=1",
+          "ean": "7792610001319",
+          "producto": "Balde Nuva",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791664000279&P=1&producto=discos-d/empanadas-freir-la-italiana--330-gr",
+          "ean": "7791664000279",
+          "producto": "Tapas Para Empanadas La Italiana Para Freir 350 Gr",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793890259179&P=1&producto=budin-de-chocolate-bimbo--170-gr",
+          "ean": "7793890259179",
+          "producto": "Budín Chocolate Bimbo 170 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790079019616&producto=hamburguesas-+-finas-x2u-paladini----1-un",
+          "ean": "7790079019616",
+          "producto": "Hamburguesa Paladini más finas 2 u",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7792180143785&P=1&producto=dona-choc.rellenas-ddl-+-granas-x-donatella--150-gr",
+          "ean": "7792180143785",
+          "producto": "Donuts Bañadas",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7798036610579&P=1&producto=papas-fritas-acanaladas-craket---70-gr",
+          "ean": "7798036610579",
+          "producto": "Papas fritas acanaladas Craket 70 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7791100000214&P=1&producto=AZUCAR%20IMPALPABLE%20CHANGO%20%20250%20GR",
+          "ean": "7791100000214",
+          "producto": "Azúcar impalpable Chango 250 g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070432476&P=1&producto=gelatina-durazno-light-exquisita---25-gr",
+          "ean": "7790070432476",
+          "producto": "Gelatina light Exquisita de durazno 25 g",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791058004159&P=1",
+          "ean": "7791058004159",
+          "producto": "Yogur entero Manfrey frutilla 150 g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7790199604594&P=1&producto=avena-instantanea-morixe--400-gr",
+          "ean": "7790199604594",
+          "producto": "Avena instantanea Morixe 400 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000474303&P=1&producto=latte.nescafe..270.ml",
+          "ean": "7891000474303",
+          "producto": "Café listo para tomar Nescafé Latte 270 ml",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791293052038&P=1&producto=acond.reconst.+aminoacidos-dove--650-ml",
+          "ean": "7791293052038",
+          "producto": "Acondicionador Reconstrucción Aminoácidos 650 Ml Dove",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791813423386&P=1&producto=GASEOSA%20POMELO%20PASO%20DE%20LOS%20TO%202250%20CC",
+          "ean": "7791813423386",
+          "producto": "Gaseosa pomelo Paso de los Toros 2,25 lts",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790260013218&P=1&producto=licor-durazno-tres-plumas--700-ml",
+          "ean": "7790260013218",
+          "producto": "Licor Tres Plumas de durazno 700 cc",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790411000784&P=1&producto=mate.cocido.e/saquitos.x.25u.rosamonte....1.un",
+          "ean": "7790411000784",
+          "producto": "Yerba Mate En Saquitos Rosamonte X 25 Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7793350993049&P=1&producto=pomada-lata-incolora-wassington---32-gr",
+          "ean": "7793350993049",
+          "producto": "Pomada Para Calzado Wassington Incolora 32 Gr",
+          "rubro": "Limpieza > Limpieza de Calzado",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7791290794320&P=1&producto=DETERGENTE%20CONCENTR.OCEANO%20ALA%20%20500%20ML",
+          "ean": "7791290794320",
+          "producto": "Detergente para Lavavajillas Concentrado Océano 500 Ml Ala",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7795587005014&P=1&producto=abrelatas-manija-loekemeyer----1-un",
+          "ean": "7795587005014",
+          "producto": "Abrelatas con Manija Acero Inoxidable 7 Cm x 16 Cm x 1 Un Loekemeyer",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000345344&P=1",
+          "ean": "7891000345344",
+          "producto": "Caldo De Gallina En Cubos 9.5 Grs 6 Un Maggi",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790310985380&P=1&producto=PALISAL%20PEHUAMAR%20%20165%20GR",
+          "ean": "7790310985380",
+          "producto": "Palitos Pehuamar con Sal x 165gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790117061836&P=1&producto=bolsa-residuos-asurin---20-un",
+          "ean": "7790117061836",
+          "producto": "Bolsa residuos Asurin cierre fácil normal limón 45 x 55 x 20 u",
+          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7790070431530&P=1&producto=ARROZ%20RISOTTO%20TRATTORIA%20GALLO%20%20240%20GR",
+          "ean": "7790070431530",
+          "producto": "Risotto parmesano azafran Gallo en caja 240 g",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://lareinaonline.com.ar/productosdet.asp?Pr=7797942007718&P=1&producto=vino-gran-malbec-toia--750-ml",
+          "ean": "7797942007718",
+          "producto": "Vino Putruele Toia Gran Malbec 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7891000360552&P=1&producto=alim.cereal.nesquik..400.gr",
+          "ean": "7891000360552",
+          "producto": "Nesquik cereal 400 grs",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.lareinaonline.com.ar/productosdet.asp?Pr=7793551001963&P=1",
+          "ean": "7793551001963",
+          "producto": "Aceitunas en trozos con pimientos Marvavic 80 grs",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791826000086",
+          "nombre": "COPOS D/MAIZ PEDRIN   80 GR",
+          "marca": "PEDRIN",
+          "precio": "2123.00",
+          "cat1": "almacen",
+          "cat2": "palitos de maiz",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "productosnl.asp?nl=01010100&TM=cx&categoria=almacen/aderezos/mayonesas",
+          "productosnl.asp?nl=01010200&TM=cx&categoria=almacen/aderezos/mostazas",
+          "productosnl.asp?nl=01010300&TM=cx&categoria=almacen/aderezos/ketchup",
+          "productosnl.asp?nl=01010400&TM=cx&categoria=almacen/aderezos/salsa.golf",
+          "productosnl.asp?nl=01010500&TM=cx&categoria=almacen/aderezos/aderezos.varios"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -32688,7 +32753,7 @@
     {
       "dominio": "acsipos.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 43,
+      "cantidad_urls_verificadas": 44,
       "ubicaciones_ean_detectadas": [
         "Meta tag",
         "Script / Variable JS",
@@ -33305,6 +33370,28 @@
           ],
           "evidencia_ean": {
             "7500810034460": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://luna.acsipos.com.ar/product/7790150160657",
+          "ean": "7790150160657",
+          "eans_asociados": [
+            "7790150160657"
+          ],
+          "producto": "Cappuccino La Virginia instantáneo en sobre 12.5 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790150160657": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -67722,6 +67809,185 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "maxcleanlaplata.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 9,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7501058753458",
+          "ean": "7501058753458",
+          "producto": "Quitamanchas Vanish polvo blanco 120 g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxcleanlaplata.com.ar/producto/7793253007591",
+          "ean": "7793253007591",
+          "producto": "Limpiador desinfectante Poett Huellitas de Frescura 900 ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790047001148",
+          "ean": "7790047001148",
+          "producto": "Antitranspirante en aerosol men Mac Gregor neutral 160 cc",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790047000035/escudo-mmm-azul-360cc",
+          "ean": "7790047000035",
+          "producto": "Insecticida Mata Moscas Y Mosquitos Escudo 360 Ml",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7796988004484",
+          "ean": "7796988004484",
+          "producto": "Mate Beruplast Decorados Con Caja",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7798322403342",
+          "ean": "7798322403342",
+          "eans_asociados": [
+            "7798322403342"
+          ],
+          "producto": "Encendedor Cocina Candela 1 Ud",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798322403342": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7798081193706",
+          "ean": "7798081193706",
+          "eans_asociados": [
+            "7798081193706"
+          ],
+          "producto": "Contenedor Hermético Con Divisiones 1600 Ml",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798081193706": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790250913313/higienol-max-4-x-80-mts-tec-panal",
+          "ean": "7790250913313",
+          "eans_asociados": [
+            "7790250913313"
+          ],
+          "producto": "Papel Higiénico Higienol Max, Hoja Simple, Paq 4 Unid X 80 Mts C/u",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790250913313": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxcleanlaplata.com.ar/producto/7798238110884",
+          "ean": "7798238110884",
+          "eans_asociados": [
+            "7798238110884"
+          ],
+          "producto": "Lavandina en Gel Citrus 1 Lts Limpialin",
+          "rubro": "Limpieza > Lavandinas y Desinfectantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798238110884": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7501058753458",
+          "nombre": "VANISH BLANCO TOTAL EN POLVO 120 GR.",
+          "marca": "VANISH BLANCO TOTAL EN POLVO 120 GR.",
+          "precio": "5776",
+          "cat1": "PRODUCTOS",
+          "cat2": "",
+          "imagen": "https://cdn.v2.tiendanegocio.com/gallery/18984/img_18984_18ed3b9edd7.jpeg"
+        },
+        "urls_categorias_muestra": [
+          "productos/accesoriosdelimpieza",
+          "productos/cabos-y-palos",
+          "productos/cepillos",
+          "productos/esponjas",
+          "productos/guantes",
+          "productos/lampazos-y-baldes-escurridores",
+          "productos/limpia-vidrio-y-pasa-cera",
+          "productos/palas",
+          "productos/plumeros",
+          "productos/secadores-y-sopapas",
+          "productos/trapos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "coca-cola.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 8,
@@ -68591,164 +68857,6 @@
         "urls_categorias_muestra": [
           "https://pintureriasmm.com.ar/construccion/",
           "https://pintureriasmm.com.ar/construccion/pintureria/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "maxcleanlaplata.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 8,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7501058753458",
-          "ean": "7501058753458",
-          "producto": "Quitamanchas Vanish polvo blanco 120 g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxcleanlaplata.com.ar/producto/7793253007591",
-          "ean": "7793253007591",
-          "producto": "Limpiador desinfectante Poett Huellitas de Frescura 900 ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790047001148",
-          "ean": "7790047001148",
-          "producto": "Antitranspirante en aerosol men Mac Gregor neutral 160 cc",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790047000035/escudo-mmm-azul-360cc",
-          "ean": "7790047000035",
-          "producto": "Insecticida Mata Moscas Y Mosquitos Escudo 360 Ml",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7796988004484",
-          "ean": "7796988004484",
-          "producto": "Mate Beruplast Decorados Con Caja",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7798322403342",
-          "ean": "7798322403342",
-          "eans_asociados": [
-            "7798322403342"
-          ],
-          "producto": "Encendedor Cocina Candela 1 Ud",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798322403342": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7798081193706",
-          "ean": "7798081193706",
-          "eans_asociados": [
-            "7798081193706"
-          ],
-          "producto": "Contenedor Hermético Con Divisiones 1600 Ml",
-          "rubro": "Hogar y Bazar > Organización del Hogar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798081193706": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790250913313/higienol-max-4-x-80-mts-tec-panal",
-          "ean": "7790250913313",
-          "eans_asociados": [
-            "7790250913313"
-          ],
-          "producto": "Papel Higiénico Higienol Max, Hoja Simple, Paq 4 Unid X 80 Mts C/u",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790250913313": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7501058753458",
-          "nombre": "VANISH BLANCO TOTAL EN POLVO 120 GR.",
-          "marca": "VANISH BLANCO TOTAL EN POLVO 120 GR.",
-          "precio": "5776",
-          "cat1": "PRODUCTOS",
-          "cat2": "",
-          "imagen": "https://cdn.v2.tiendanegocio.com/gallery/18984/img_18984_18ed3b9edd7.jpeg"
-        },
-        "urls_categorias_muestra": [
-          "productos/accesoriosdelimpieza",
-          "productos/cabos-y-palos",
-          "productos/cepillos",
-          "productos/esponjas",
-          "productos/guantes",
-          "productos/lampazos-y-baldes-escurridores",
-          "productos/limpia-vidrio-y-pasa-cera",
-          "productos/palas",
-          "productos/plumeros",
-          "productos/secadores-y-sopapas",
-          "productos/trapos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -80880,6 +80988,121 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "casamartinezsa.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.casamartinezsa.com.ar/productos/smart-tv-de-32-pulgadas/",
+          "ean": "7796962000594",
+          "producto": "Smart Tv Led Noblex 32\" Hd Dr32x7080",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.casamartinezsa.com.ar/productos/aire-acondicionado-portatil-frio-calor/",
+          "ean": "7799111681781",
+          "producto": "Aire Acondicionado Portatil Philco 3500 Watt Frio Calor Php35hc7api",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.casamartinezsa.com.ar/productos/sopera-soup-maker/",
+          "ean": "7799111693340",
+          "eans_asociados": [
+            "7799111693340"
+          ],
+          "producto": "Licuadora Y Sopera 800w 1,2 L Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7799111693340": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.casamartinezsa.com.ar/productos/rallador-atma-electrico-200w-5-cuchillas/",
+          "ean": "7796962038740",
+          "eans_asociados": [
+            "7796962038740"
+          ],
+          "producto": "Rallador Eléctrico 200w Atma 94reate50n",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7796962038740": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.casamartinezsa.com.ar/productos/parlante-torre-de-sonido-grande/",
+          "ean": "7796962016915",
+          "eans_asociados": [
+            "7796962016915"
+          ],
+          "producto": "Torre De Sonido Tower Philco Tp8500",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7796962016915": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7796962000594",
+          "nombre": "Smart TV de 32 pulgadas",
+          "marca": "Noblex",
+          "precio": "699.900",
+          "cat1": "Tecnología",
+          "cat2": "Televisor",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/001/076/706/products/smart-tv-32-pulgadas-noblex-dk32x70001-ae53f5185b1bff142716841020820645-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.casamartinezsa.com.ar/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "warehousesoverstock.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -84475,100 +84698,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "casamartinezsa.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.casamartinezsa.com.ar/productos/smart-tv-de-32-pulgadas/",
-          "ean": "7796962000594",
-          "producto": "Smart Tv Led Noblex 32\" Hd Dr32x7080",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.casamartinezsa.com.ar/productos/aire-acondicionado-portatil-frio-calor/",
-          "ean": "7799111681781",
-          "producto": "Aire Acondicionado Portatil Philco 3500 Watt Frio Calor Php35hc7api",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.casamartinezsa.com.ar/productos/sopera-soup-maker/",
-          "ean": "7799111693340",
-          "eans_asociados": [
-            "7799111693340"
-          ],
-          "producto": "Licuadora Y Sopera 800w 1,2 L Atma",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7799111693340": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.casamartinezsa.com.ar/productos/rallador-atma-electrico-200w-5-cuchillas/",
-          "ean": "7796962038740",
-          "eans_asociados": [
-            "7796962038740"
-          ],
-          "producto": "Rallador Eléctrico 200w Atma 94reate50n",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7796962038740": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7796962000594",
-          "nombre": "Smart TV de 32 pulgadas",
-          "marca": "Noblex",
-          "precio": "699.900",
-          "cat1": "Tecnología",
-          "cat2": "Televisor",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/001/076/706/products/smart-tv-32-pulgadas-noblex-dk32x70001-ae53f5185b1bff142716841020820645-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.casamartinezsa.com.ar/productos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "fahorro.com",
       "plataforma": "Magento",
       "cantidad_urls_verificadas": 4,
@@ -85625,6 +85754,115 @@
         "urls_categorias_muestra": [
           "https://bixoto.com/es/c/hogar",
           "https://bixoto.com/es/c/cocina"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cdiscount.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cdiscount.com/jardin/outillage-de-jardin/akozon-41341200653-kit-de-joint-de-bobine-d-alluma/f-1632618-ako7796962001744.html",
+          "ean": "7796962001744",
+          "producto": "Smart Tv 50\" Full Hd 9150a64n Hisense",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cdiscount.com/telephonie/accessoires-portable-gsm/coque-samsung-galaxy-a23-4g-a23-5g-adsorption-magn/f-1442013-chi4712839360533.html",
+          "ean": "4712839360533",
+          "eans_asociados": [
+            "4712839360533"
+          ],
+          "producto": "Sombrilla Playera X 1 Un",
+          "rubro": "Tiempo Libre > Aire Libre y Exterior",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4712839360533": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cdiscount.com/bagages/bagages/kimiss-housse-de-bagages-housse-de-valise-anti-ray/f-143221004-kim7796962426592.html",
+          "ean": "7796962426592",
+          "eans_asociados": [
+            "7796962426592"
+          ],
+          "producto": "Aire Noblex Nbx32h18n 3220 W Fc",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796962426592": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cdiscount.com/informatique/clavier-souris-webcam/fdit-clavier-d-ordinateur-portable-touches-de-clav/f-1070210-fdi7796962016915.html",
+          "ean": "7796962016915",
+          "eans_asociados": [
+            "7796962016915"
+          ],
+          "producto": "Torre De Sonido Tower Philco Tp8500",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796962016915": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7796962001744",
+          "nombre": "Akozon 41341200653 Kit de joint de bobine d'allumage de carburateur pour tondeuse Stihl Fs120 Fs200 Fs250 Fs300 Fs350",
+          "marca": "Akozon",
+          "precio": "0.00",
+          "cat1": "jardin",
+          "cat2": "outillage-de-jardin",
+          "imagen": "https://www.cdiscount.com/pdt2/7/4/4/1/700x700/ako7796962001744/rw/akozon-41341200653-kit-de-joint-de-bobine-d-alluma.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.cdiscount.com/jardin/outillage-de-jardin/f-1632618.html"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -89627,93 +89865,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "cdiscount.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.cdiscount.com/jardin/outillage-de-jardin/akozon-41341200653-kit-de-joint-de-bobine-d-alluma/f-1632618-ako7796962001744.html",
-          "ean": "7796962001744",
-          "producto": "Smart Tv 50\" Full Hd 9150a64n Hisense",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cdiscount.com/telephonie/accessoires-portable-gsm/coque-samsung-galaxy-a23-4g-a23-5g-adsorption-magn/f-1442013-chi4712839360533.html",
-          "ean": "4712839360533",
-          "eans_asociados": [
-            "4712839360533"
-          ],
-          "producto": "Sombrilla Playera X 1 Un",
-          "rubro": "Tiempo Libre > Aire Libre y Exterior",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4712839360533": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cdiscount.com/bagages/bagages/kimiss-housse-de-bagages-housse-de-valise-anti-ray/f-143221004-kim7796962426592.html",
-          "ean": "7796962426592",
-          "eans_asociados": [
-            "7796962426592"
-          ],
-          "producto": "Aire Noblex Nbx32h18n 3220 W Fc",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796962426592": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7796962001744",
-          "nombre": "Akozon 41341200653 Kit de joint de bobine d'allumage de carburateur pour tondeuse Stihl Fs120 Fs200 Fs250 Fs300 Fs350",
-          "marca": "Akozon",
-          "precio": "0.00",
-          "cat1": "jardin",
-          "cat2": "outillage-de-jardin",
-          "imagen": "https://www.cdiscount.com/pdt2/7/4/4/1/700x700/ako7796962001744/rw/akozon-41341200653-kit-de-joint-de-bobine-d-alluma.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.cdiscount.com/jardin/outillage-de-jardin/f-1632618.html"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "giftexpress.com",
       "plataforma": "Magento",
       "cantidad_urls_verificadas": 3,
@@ -93550,6 +93701,95 @@
           "https://www.mundolectura.com.ar/productos/",
           "https://www.mundolectura.com.ar/cuentos-y-literatura-infantil/libros-educativos/",
           "https://www.mundolectura.com.ar/cuentos-y-literatura-infantil/libros-educativos/metodos-pedagogicos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "tiendalavirginia.com.ar",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://tiendalavirginia.com.ar/products/pimenton-alicante-200-g",
+          "ean": "7790150565469",
+          "producto": "Pimentón dulce Alicante sobre 200 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendalavirginia.com.ar/products/sopa-natural-de-legumbres-y-vegetales-alicante-68-g",
+          "ean": "7790150441626",
+          "eans_asociados": [
+            "7790150441626"
+          ],
+          "producto": "Sopa crema Alicante legumbres caja 68 g",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790150441626": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendalavirginia.com.ar/products/mix-cappuccino-la-virginia-tradicional-en-sobres-12-5-g-x-10-unidades",
+          "ean": "7790150160657",
+          "eans_asociados": [
+            "7790150160657"
+          ],
+          "producto": "Cappuccino La Virginia instantáneo en sobre 12.5 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790150160657": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "7790150565469",
+          "nombre": "Pimentón Alicante 200 g",
+          "marca": "ALICANTE",
+          "precio": "5881.04",
+          "cat1": "Saborización",
+          "cat2": "Alimentos",
+          "imagen": "https://tiendalavirginia.com.ar/cdn/shop/files/7790150565469_1.jpg?v=1793971488"
+        },
+        "urls_categorias_muestra": [
+          "/collections/infusiones",
+          "/collections/saborizacion",
+          "/collections/alimentos",
+          "/collections/sin-gluten"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -99698,74 +99938,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.fervis.com.ar/productos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "tiendalavirginia.com.ar",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://tiendalavirginia.com.ar/products/pimenton-alicante-200-g",
-          "ean": "7790150565469",
-          "producto": "Pimentón dulce Alicante sobre 200 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendalavirginia.com.ar/products/sopa-natural-de-legumbres-y-vegetales-alicante-68-g",
-          "ean": "7790150441626",
-          "eans_asociados": [
-            "7790150441626"
-          ],
-          "producto": "Sopa crema Alicante legumbres caja 68 g",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790150441626": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_shopify",
-        "campos_detectados": {
-          "ean": "7790150565469",
-          "nombre": "Pimentón Alicante 200 g",
-          "marca": "ALICANTE",
-          "precio": "5881.04",
-          "cat1": "Saborización",
-          "cat2": "Alimentos",
-          "imagen": "https://tiendalavirginia.com.ar/cdn/shop/files/7790150565469_1.jpg?v=1793971488"
-        },
-        "urls_categorias_muestra": [
-          "/collections/infusiones",
-          "/collections/saborizacion",
-          "/collections/alimentos",
-          "/collections/sin-gluten"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -292036,6 +292208,338 @@
       ],
       "evidencia_ean": {
         "7796448106987": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.casamartinezsa.com.ar/productos/parlante-torre-de-sonido-grande/",
+      "dominio": "www.casamartinezsa.com.ar",
+      "dominio_raiz": "casamartinezsa.com.ar",
+      "ean_buscado": "7796962016915",
+      "producto_referencia": "Torre De Sonido Tower Philco Tp8500",
+      "rubro": "Electro y Tecnología > Audio y Video",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796962016915"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796962016915",
+          "producto": "Torre De Sonido Tower Philco Tp8500",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796962016915": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.cdiscount.com/informatique/clavier-souris-webcam/fdit-clavier-d-ordinateur-portable-touches-de-clav/f-1070210-fdi7796962016915.html",
+      "dominio": "www.cdiscount.com",
+      "dominio_raiz": "cdiscount.com",
+      "ean_buscado": "7796962016915",
+      "producto_referencia": "Torre De Sonido Tower Philco Tp8500",
+      "rubro": "Electro y Tecnología > Audio y Video",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796962016915"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796962016915",
+          "producto": "Torre De Sonido Tower Philco Tp8500",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796962016915": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmar.com.ar/producto/808530-acondicionador-dove-ritual-de-reparacion-coco-y-curcuma-x-400-ml",
+      "dominio": "www.farmar.com.ar",
+      "dominio_raiz": "farmar.com.ar",
+      "ean_buscado": "7791293047492",
+      "producto_referencia": "Acondicionador Dove Humectación + Coco Antioxi 400 ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293047492"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293047492",
+          "producto": "Acondicionador Dove Humectación + Coco Antioxi 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293047492": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://saica.com.ar/dove/7658-dove-acondicionador-400-ml-ritual-de-repar-coco-7791293047492.html",
+      "dominio": "saica.com.ar",
+      "dominio_raiz": "saica.com.ar",
+      "ean_buscado": "7791293047492",
+      "producto_referencia": "Acondicionador Dove Humectación + Coco Antioxi 400 ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293047492"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293047492",
+          "producto": "Acondicionador Dove Humectación + Coco Antioxi 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293047492": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.centraloeste.com.ar/7791293047492-acondicionador-dove-ritual-de-reparacion-x400ml.html",
+      "dominio": "www.centraloeste.com.ar",
+      "dominio_raiz": "centraloeste.com.ar",
+      "ean_buscado": "7791293047492",
+      "producto_referencia": "Acondicionador Dove Humectación + Coco Antioxi 400 ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293047492"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293047492",
+          "producto": "Acondicionador Dove Humectación + Coco Antioxi 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293047492": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://tiendalavirginia.com.ar/products/mix-cappuccino-la-virginia-tradicional-en-sobres-12-5-g-x-10-unidades",
+      "dominio": "tiendalavirginia.com.ar",
+      "dominio_raiz": "tiendalavirginia.com.ar",
+      "ean_buscado": "7790150160657",
+      "producto_referencia": "Cappuccino La Virginia instantáneo en sobre 12.5 g",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790150160657"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790150160657",
+          "producto": "Cappuccino La Virginia instantáneo en sobre 12.5 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790150160657": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://luna.acsipos.com.ar/product/7790150160657",
+      "dominio": "luna.acsipos.com.ar",
+      "dominio_raiz": "acsipos.com.ar",
+      "ean_buscado": "7790150160657",
+      "producto_referencia": "Cappuccino La Virginia instantáneo en sobre 12.5 g",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790150160657"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790150160657",
+          "producto": "Cappuccino La Virginia instantáneo en sobre 12.5 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790150160657": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://maxcleanlaplata.com.ar/producto/7798238110884",
+      "dominio": "maxcleanlaplata.com.ar",
+      "dominio_raiz": "maxcleanlaplata.com.ar",
+      "ean_buscado": "7798238110884",
+      "producto_referencia": "Lavandina en Gel Citrus 1 Lts Limpialin",
+      "rubro": "Limpieza > Lavandinas y Desinfectantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798238110884"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798238110884",
+          "producto": "Lavandina en Gel Citrus 1 Lts Limpialin",
+          "rubro": "Limpieza > Lavandinas y Desinfectantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798238110884": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
