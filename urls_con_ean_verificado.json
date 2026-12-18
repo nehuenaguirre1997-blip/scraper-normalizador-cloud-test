@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T04:06:09.472780+00:00",
-  "total_eans_buscados": 6310,
-  "total_urls_candidatas_visitadas": 44434,
-  "total_urls_con_ean_verificado": 5403,
-  "total_tiendas_distintas": 986,
+  "updated_at": "2026-12-18T04:20:48.291742+00:00",
+  "total_eans_buscados": 6350,
+  "total_urls_candidatas_visitadas": 44575,
+  "total_urls_con_ean_verificado": 5416,
+  "total_tiendas_distintas": 988,
   "total_urls_en_revision": 162,
   "total_urls_descartadas": 1715,
   "tiendas_agrupadas": [
@@ -8634,7 +8634,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 147,
+      "cantidad_urls_verificadas": 148,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -10790,6 +10790,28 @@
           ],
           "evidencia_ean": {
             "7790150430392": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/tintura-nutrisse-kit-80-nectar-rubio-claro",
+          "ean": "7899706115391",
+          "eans_asociados": [
+            "7899706115391"
+          ],
+          "producto": "Tintura permanente Garnier Nutrisse tono 80 1 u",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899706115391": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -16108,7 +16130,7 @@
     {
       "dominio": "nadirlibros.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 73,
+      "cantidad_urls_verificadas": 74,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -17496,6 +17518,28 @@
           ],
           "evidencia_ean": {
             "9789877254044": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/el-libro-negro-deep-web-y-horror-cosmico-dross/",
+          "ean": "9789508701534",
+          "eans_asociados": [
+            "9789508701534"
+          ],
+          "producto": "Libro El Libro Negro - Ángel David Revilla",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789508701534": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -33249,426 +33293,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "royi.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 29,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "http://www.royi.com.ar/product/BBE153CAJ1",
-          "ean": "7791200200835",
-          "producto": "Vodka Infusions Cosmic Skyy 700 Ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BBE160CAJ1",
-          "ean": "7791200200880",
-          "producto": "Vodka Skyy Jungle",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/CED001CAJ1",
-          "ean": "7794940000833",
-          "producto": "Edulcorante Sweet 200 Ml Hileret Endulzante Sweet Hileret 200 Ml",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/CBI005CAJ1",
-          "ean": "7790070432988",
-          "producto": "Bizcochuelo Naranja Fortificado Exquisita 540 Gr",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/GGA049CAJ1",
-          "ean": "7622202839962",
-          "producto": "Galletitas Dulces Terrabusi Variedad 390 G",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/BCH017CAJ1",
-          "ean": "7790070761033",
-          "producto": "Espumante Nieto Senetiner Extra Brut 750 Ml",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/LCE009CAJ1",
-          "ean": "7790520031952",
-          "producto": "Autobrillo Ceramicol incoloro en botella 800 ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BVI723CAJ1",
-          "ean": "7790577002400",
-          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/FFI126CAJ1",
-          "ean": "7792180005052",
-          "producto": "Fideos San Agustin Rigatti x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/CHA035CAJ1",
-          "ean": "7798139291033",
-          "producto": "Harina De Grabanzo Molino Fainax X200gr cja",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/HPL003CAJ1",
-          "ean": "7798118410080",
-          "producto": "Plato De Postre Línea Forjada",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/BLI032CAJ1",
-          "ean": "7790260013218",
-          "producto": "Licor Tres Plumas de durazno 700 cc",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BSI025CAJ1",
-          "ean": "7790154008641",
-          "producto": "Sidra Pyrus cider en botela 750 cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/CCR008CAJ1",
-          "ean": "7791019171890",
-          "producto": "Aritos de cereal 3 Arroyos frutado bolsa 160 g",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/LDS170CAJ1",
-          "ean": "7791905004165",
-          "producto": "Kit Aparato + Aromatizador Harper's",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BVI422CAJ1",
-          "ean": "7790703199172",
-          "producto": "Vino Famiglia Bianchi Red Blend 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/BEN015CAJ1",
-          "ean": "1007084702751",
-          "producto": "Energizante Monster Rossi 473 Cc",
-          "rubro": "Bebidas > Energizantes e Isotónicas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/CYE008CAJ1",
-          "ean": "7790387013634",
-          "producto": "Yerba Mate Taragui 250 G",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/CSO019CAJ1",
-          "ean": "7794000999398",
-          "producto": "Sopa Knorr Caserisimo Verduras Con Arroz 98 Gr",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/GGA139CAJ1",
-          "ean": "7792180004130",
-          "producto": "Grisines clásicos Paseo tipo italiano 180 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/BCE010CAJ1",
-          "ean": "7793147572952",
-          "eans_asociados": [
-            "7793147572952"
-          ],
-          "producto": "Cerveza rubia liviana Palermo 473 ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793147572952": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/BVI316CAJ1",
-          "ean": "7791540070129",
-          "eans_asociados": [
-            "7791540070129"
-          ],
-          "producto": "Vino De Mesa Termidor Blanco Brick 1 Lt",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791540070129": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/CEN052CAJ1",
-          "ean": "7791675908779",
-          "eans_asociados": [
-            "7791675908779"
-          ],
-          "producto": "Aceitunas Castell Verdes Rellenas Premium X185gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791675908779": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://royi.com.ar/product/PAT014CAJ1",
-          "ean": "7790645003155",
-          "eans_asociados": [
-            "7790645003155"
-          ],
-          "producto": "Atun Caracas Ent. Al Natural x 170 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790645003155": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/LDE023CAJ1",
-          "ean": "7791290792654",
-          "eans_asociados": [
-            "7791290792654"
-          ],
-          "producto": "Detergente Ala Ultra Glicerina Y Colágeno 300 Ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791290792654": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/GGA305CAJ1",
-          "ean": "7792180138613",
-          "eans_asociados": [
-            "7792180138613"
-          ],
-          "producto": "Pepas Dulce mamá de membrillo 350 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792180138613": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/CED025CAJ1",
-          "ean": "7792180141866",
-          "eans_asociados": [
-            "7792180141866"
-          ],
-          "producto": "Edulcorante líquido Cañuelas stevia 200 cc",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792180141866": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.royi.com.ar/product/GGA137CAJ1",
-          "ean": "7792180145437",
-          "eans_asociados": [
-            "7792180145437"
-          ],
-          "producto": "Galletitas cracker Paseo sabor pizza 250 grs",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792180145437": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.royi.com.ar/product/FFI124CAJ1",
-          "ean": "7792180005021",
-          "eans_asociados": [
-            "7792180005021"
-          ],
-          "producto": "Fideos San Agustin Ave Maria x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792180005021": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790577002400",
-          "nombre": "null",
-          "marca": "null",
-          "precio": "null",
-          "cat1": "Bebidas",
-          "cat2": "Vinos Tintos",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "https://www.royi.com.ar/shop/almace",
-          "https://www.royi.com.ar/shop/bebida",
-          "https://www.royi.com.ar/shop/bellez",
-          "https://www.royi.com.ar/shop/golosi",
-          "https://www.royi.com.ar/shop/higien",
-          "https://www.royi.com.ar/shop/hogar",
-          "https://www.royi.com.ar/shop/limpie",
-          "https://www.royi.com.ar/shop/navida",
-          "https://www.royi.com.ar/shop/pascua"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "atomoconviene.com",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 28,
+      "cantidad_urls_verificadas": 30,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -34132,6 +33759,48 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/vino-blanco/54165-vino-varietal-dante-robino-chardonay-750-cc---7790717151104.html",
+          "ean": "7790717151104",
+          "eans_asociados": [
+            "7790717151104"
+          ],
+          "producto": "Vino Dante Robino Chardonnay X 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790717151104": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/te-y-mate-cocido-/42578-te-saint-gottard-manzanilla-sg-10-saquitos--7798008296756.html",
+          "ean": "7798008296756",
+          "eans_asociados": [
+            "7798008296756"
+          ],
+          "producto": "Te De Manzanilla Saint Gottard 10 Ud",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798008296756": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -34150,6 +33819,423 @@
         "urls_categorias_muestra": [
           "https://atomoconviene.com/atomo-ecommerce/152-productos-de-afeitar",
           "https://atomoconviene.com/atomo-ecommerce/208-productos-para-lavavajillas"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "royi.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 29,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "http://www.royi.com.ar/product/BBE153CAJ1",
+          "ean": "7791200200835",
+          "producto": "Vodka Infusions Cosmic Skyy 700 Ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BBE160CAJ1",
+          "ean": "7791200200880",
+          "producto": "Vodka Skyy Jungle",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/CED001CAJ1",
+          "ean": "7794940000833",
+          "producto": "Edulcorante Sweet 200 Ml Hileret Endulzante Sweet Hileret 200 Ml",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/CBI005CAJ1",
+          "ean": "7790070432988",
+          "producto": "Bizcochuelo Naranja Fortificado Exquisita 540 Gr",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/GGA049CAJ1",
+          "ean": "7622202839962",
+          "producto": "Galletitas Dulces Terrabusi Variedad 390 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/BCH017CAJ1",
+          "ean": "7790070761033",
+          "producto": "Espumante Nieto Senetiner Extra Brut 750 Ml",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/LCE009CAJ1",
+          "ean": "7790520031952",
+          "producto": "Autobrillo Ceramicol incoloro en botella 800 ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BVI723CAJ1",
+          "ean": "7790577002400",
+          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/FFI126CAJ1",
+          "ean": "7792180005052",
+          "producto": "Fideos San Agustin Rigatti x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/CHA035CAJ1",
+          "ean": "7798139291033",
+          "producto": "Harina De Grabanzo Molino Fainax X200gr cja",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/HPL003CAJ1",
+          "ean": "7798118410080",
+          "producto": "Plato De Postre Línea Forjada",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/BLI032CAJ1",
+          "ean": "7790260013218",
+          "producto": "Licor Tres Plumas de durazno 700 cc",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BSI025CAJ1",
+          "ean": "7790154008641",
+          "producto": "Sidra Pyrus cider en botela 750 cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/CCR008CAJ1",
+          "ean": "7791019171890",
+          "producto": "Aritos de cereal 3 Arroyos frutado bolsa 160 g",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/LDS170CAJ1",
+          "ean": "7791905004165",
+          "producto": "Kit Aparato + Aromatizador Harper's",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BVI422CAJ1",
+          "ean": "7790703199172",
+          "producto": "Vino Famiglia Bianchi Red Blend 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/BEN015CAJ1",
+          "ean": "1007084702751",
+          "producto": "Energizante Monster Rossi 473 Cc",
+          "rubro": "Bebidas > Energizantes e Isotónicas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/CYE008CAJ1",
+          "ean": "7790387013634",
+          "producto": "Yerba Mate Taragui 250 G",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/CSO019CAJ1",
+          "ean": "7794000999398",
+          "producto": "Sopa Knorr Caserisimo Verduras Con Arroz 98 Gr",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/GGA139CAJ1",
+          "ean": "7792180004130",
+          "producto": "Grisines clásicos Paseo tipo italiano 180 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/BCE010CAJ1",
+          "ean": "7793147572952",
+          "eans_asociados": [
+            "7793147572952"
+          ],
+          "producto": "Cerveza rubia liviana Palermo 473 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793147572952": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/BVI316CAJ1",
+          "ean": "7791540070129",
+          "eans_asociados": [
+            "7791540070129"
+          ],
+          "producto": "Vino De Mesa Termidor Blanco Brick 1 Lt",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791540070129": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/CEN052CAJ1",
+          "ean": "7791675908779",
+          "eans_asociados": [
+            "7791675908779"
+          ],
+          "producto": "Aceitunas Castell Verdes Rellenas Premium X185gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791675908779": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://royi.com.ar/product/PAT014CAJ1",
+          "ean": "7790645003155",
+          "eans_asociados": [
+            "7790645003155"
+          ],
+          "producto": "Atun Caracas Ent. Al Natural x 170 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790645003155": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/LDE023CAJ1",
+          "ean": "7791290792654",
+          "eans_asociados": [
+            "7791290792654"
+          ],
+          "producto": "Detergente Ala Ultra Glicerina Y Colágeno 300 Ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791290792654": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/GGA305CAJ1",
+          "ean": "7792180138613",
+          "eans_asociados": [
+            "7792180138613"
+          ],
+          "producto": "Pepas Dulce mamá de membrillo 350 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792180138613": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/CED025CAJ1",
+          "ean": "7792180141866",
+          "eans_asociados": [
+            "7792180141866"
+          ],
+          "producto": "Edulcorante líquido Cañuelas stevia 200 cc",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792180141866": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.royi.com.ar/product/GGA137CAJ1",
+          "ean": "7792180145437",
+          "eans_asociados": [
+            "7792180145437"
+          ],
+          "producto": "Galletitas cracker Paseo sabor pizza 250 grs",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792180145437": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.royi.com.ar/product/FFI124CAJ1",
+          "ean": "7792180005021",
+          "eans_asociados": [
+            "7792180005021"
+          ],
+          "producto": "Fideos San Agustin Ave Maria x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792180005021": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790577002400",
+          "nombre": "null",
+          "marca": "null",
+          "precio": "null",
+          "cat1": "Bebidas",
+          "cat2": "Vinos Tintos",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "https://www.royi.com.ar/shop/almace",
+          "https://www.royi.com.ar/shop/bebida",
+          "https://www.royi.com.ar/shop/bellez",
+          "https://www.royi.com.ar/shop/golosi",
+          "https://www.royi.com.ar/shop/higien",
+          "https://www.royi.com.ar/shop/hogar",
+          "https://www.royi.com.ar/shop/limpie",
+          "https://www.royi.com.ar/shop/navida",
+          "https://www.royi.com.ar/shop/pascua"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -37601,6 +37687,377 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "jugueteriaploppy.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 23,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/recreacion/692498-2498-hippo-attack-game.html",
+          "ean": "7798310074981",
+          "producto": "Juego hippo attack",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/puzzles-de-25-a-149-piezas/185017-17-puzzle-arca-de-noe-bolsa.html",
+          "ean": "7792435000177",
+          "producto": "Puzzle Arca de Noé 25 Un Duravit",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/banaderas/980160-160-banando-mi-bebe-con-duchador-en-caja.html",
+          "ean": "7793602001607",
+          "producto": "Mi Bebe Chico",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/ladrillos-varios/156030-01-2030-flokys-heroes-de-la-ciudad.html",
+          "ean": "7797336020309",
+          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/letras-palabras-numeros/860033-3033-bucanero-toyco.html",
+          "ean": "7796785030334",
+          "producto": "Juego Toyco Bucanero Didáctico Infantil Bucanero",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/preguntas-y-respuestas/175444-la-informacion-bontus-602.html",
+          "ean": "7798155600444",
+          "producto": "Juego De Mesa La Informaci«n-s/e-un.-1 Juego De Mesa La Información-s/e",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/lanzadores-auto-avion-moto-disco-trompo/692133-2133-spin-blade-duo-spiner-tv.html",
+          "ean": "7798310071331",
+          "producto": "Spin Blade Duo Spiner",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/con-licencia/691554-1554-flipper-spiderman-dytoys.html",
+          "ean": "7798142965549",
+          "producto": "Juego flipper spiderman 1 u",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/puzzles-menos-de-25-piezas/808999-ugd00999-2-puzzle-6y9-piezas-blister-gabby.html",
+          "ean": "7794008009990",
+          "producto": "2 Puzzle Tapimovil 6 Y 9 Piezas En Blíster Para Colgar",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/cocinas-y-alacenas/775083-3083-cocina-nueva-kitchen.html",
+          "ean": "7797161030832",
+          "producto": "Cocina Rondi Kitchen",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/puzzles-menos-de-25-piezas/185005-5-puzzle-transportes.html",
+          "ean": "7792435000054",
+          "producto": "Puzzle Duravit X 1 Un Transportes 5 Cja 1 Un",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/educativos-didacticos/790152-h502-puzzle-don-rastrillo-en-el-mar.html",
+          "ean": "7794635005020",
+          "producto": "Rompecabeza Ruibal X 1 Un Rompecabeza Ruibal X Un",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/recreacion/691192-1192-froggy-game-tv.html",
+          "ean": "7798142961923",
+          "eans_asociados": [
+            "7798142961923"
+          ],
+          "producto": "Froggy Game-1192-cja",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798142961923": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/participativos/175918-902-laberinto-extremo.html",
+          "ean": "7798155600918",
+          "eans_asociados": [
+            "7798155600918"
+          ],
+          "producto": "Juego Bontus Laberinto Extremo",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798155600918": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/disfraces-varones/591495-cad-7717-disfraz-buzz-pelicula-talle-1.html",
+          "ean": "7798377700960",
+          "eans_asociados": [
+            "7798377700960"
+          ],
+          "producto": "Disfraz Buzz Pelicula 110 Cm Vde/Bl T1",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798377700960": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/peluches-chicos/390166-2621-animales-luminosos-de-noche-4-disenos-15-cm.html",
+          "ean": "7799035014511",
+          "eans_asociados": [
+            "7799035014511"
+          ],
+          "producto": "Peluche Phi Toys Monstruo 15cm 1u Surtido",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799035014511": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/jardin-playa-pata-rana-mascaras-agua/380890-25039-kit-de-buceo-clasico-surtido-3-anos.html",
+          "ean": "6942138966954",
+          "eans_asociados": [
+            "6942138966954"
+          ],
+          "producto": "Mascara De Buceo Bestway Clásico Surtido",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942138966954": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/futbol-basket-box-hockey-golf-voley/775600-3600-basket-94-cm-de-alto-en-caja.html",
+          "ean": "7797161036001",
+          "eans_asociados": [
+            "7797161036001"
+          ],
+          "producto": "Basketball Set",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797161036001": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/masas-varias/185718-718-pote-de-masas.html",
+          "ean": "7792435007183",
+          "eans_asociados": [
+            "7792435007183"
+          ],
+          "producto": "Pote Masas Duravit",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435007183": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/participativos/861831-20002-monopoly-river-plate.html",
+          "ean": "7796785200027",
+          "eans_asociados": [
+            "7796785200027"
+          ],
+          "producto": "Juego Monopoly River Plate Toyco",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796785200027": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/masas-varias/185704-704-masas-x-1.html",
+          "ean": "7792435007046",
+          "eans_asociados": [
+            "7792435007046"
+          ],
+          "producto": "Masa Duravit 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435007046": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/walkie-talkie/692641-2641-walkie-talkie-fun-spiderman.html",
+          "ean": "7798310076411",
+          "eans_asociados": [
+            "7798310076411"
+          ],
+          "producto": "Juego walkie talkie fun spiderman",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310076411": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/bloques-varios-y-bloques-madera/156753-01-0753-armatron-nro-1-transformable.html",
+          "ean": "7797336007539",
+          "eans_asociados": [
+            "7797336007539"
+          ],
+          "producto": "Juego de bloques Armatron transformable 1 colono",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797336007539": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798310074981",
+          "nombre": "",
+          "marca": "Ditoys",
+          "precio": "",
+          "cat1": "",
+          "cat2": "",
+          "imagen": "https://tienda.jugueteriaploppy.com.ar/img/su/22-medium_default.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://tienda.jugueteriaploppy.com.ar/278-educativos-didacticos",
+          "https://tienda.jugueteriaploppy.com.ar/2042-camas-catres-para-perros",
+          "https://tienda.jugueteriaploppy.com.ar/2002-varios-sin-categorizar"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puntofarma.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 22,
@@ -37994,357 +38451,6 @@
           "/shop/cremas-faciales-PC14984",
           "/shop/cuidado-del-bb-PC15024",
           "/shop/desodorantes-PC15043"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "jugueteriaploppy.com.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 22,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/recreacion/692498-2498-hippo-attack-game.html",
-          "ean": "7798310074981",
-          "producto": "Juego hippo attack",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/puzzles-de-25-a-149-piezas/185017-17-puzzle-arca-de-noe-bolsa.html",
-          "ean": "7792435000177",
-          "producto": "Puzzle Arca de Noé 25 Un Duravit",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/banaderas/980160-160-banando-mi-bebe-con-duchador-en-caja.html",
-          "ean": "7793602001607",
-          "producto": "Mi Bebe Chico",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/ladrillos-varios/156030-01-2030-flokys-heroes-de-la-ciudad.html",
-          "ean": "7797336020309",
-          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/letras-palabras-numeros/860033-3033-bucanero-toyco.html",
-          "ean": "7796785030334",
-          "producto": "Juego Toyco Bucanero Didáctico Infantil Bucanero",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/preguntas-y-respuestas/175444-la-informacion-bontus-602.html",
-          "ean": "7798155600444",
-          "producto": "Juego De Mesa La Informaci«n-s/e-un.-1 Juego De Mesa La Información-s/e",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/lanzadores-auto-avion-moto-disco-trompo/692133-2133-spin-blade-duo-spiner-tv.html",
-          "ean": "7798310071331",
-          "producto": "Spin Blade Duo Spiner",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/con-licencia/691554-1554-flipper-spiderman-dytoys.html",
-          "ean": "7798142965549",
-          "producto": "Juego flipper spiderman 1 u",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/puzzles-menos-de-25-piezas/808999-ugd00999-2-puzzle-6y9-piezas-blister-gabby.html",
-          "ean": "7794008009990",
-          "producto": "2 Puzzle Tapimovil 6 Y 9 Piezas En Blíster Para Colgar",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/cocinas-y-alacenas/775083-3083-cocina-nueva-kitchen.html",
-          "ean": "7797161030832",
-          "producto": "Cocina Rondi Kitchen",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/puzzles-menos-de-25-piezas/185005-5-puzzle-transportes.html",
-          "ean": "7792435000054",
-          "producto": "Puzzle Duravit X 1 Un Transportes 5 Cja 1 Un",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/educativos-didacticos/790152-h502-puzzle-don-rastrillo-en-el-mar.html",
-          "ean": "7794635005020",
-          "producto": "Rompecabeza Ruibal X 1 Un Rompecabeza Ruibal X Un",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/recreacion/691192-1192-froggy-game-tv.html",
-          "ean": "7798142961923",
-          "eans_asociados": [
-            "7798142961923"
-          ],
-          "producto": "Froggy Game-1192-cja",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798142961923": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/participativos/175918-902-laberinto-extremo.html",
-          "ean": "7798155600918",
-          "eans_asociados": [
-            "7798155600918"
-          ],
-          "producto": "Juego Bontus Laberinto Extremo",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798155600918": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/disfraces-varones/591495-cad-7717-disfraz-buzz-pelicula-talle-1.html",
-          "ean": "7798377700960",
-          "eans_asociados": [
-            "7798377700960"
-          ],
-          "producto": "Disfraz Buzz Pelicula 110 Cm Vde/Bl T1",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798377700960": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/peluches-chicos/390166-2621-animales-luminosos-de-noche-4-disenos-15-cm.html",
-          "ean": "7799035014511",
-          "eans_asociados": [
-            "7799035014511"
-          ],
-          "producto": "Peluche Phi Toys Monstruo 15cm 1u Surtido",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799035014511": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/jardin-playa-pata-rana-mascaras-agua/380890-25039-kit-de-buceo-clasico-surtido-3-anos.html",
-          "ean": "6942138966954",
-          "eans_asociados": [
-            "6942138966954"
-          ],
-          "producto": "Mascara De Buceo Bestway Clásico Surtido",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6942138966954": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/futbol-basket-box-hockey-golf-voley/775600-3600-basket-94-cm-de-alto-en-caja.html",
-          "ean": "7797161036001",
-          "eans_asociados": [
-            "7797161036001"
-          ],
-          "producto": "Basketball Set",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797161036001": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/masas-varias/185718-718-pote-de-masas.html",
-          "ean": "7792435007183",
-          "eans_asociados": [
-            "7792435007183"
-          ],
-          "producto": "Pote Masas Duravit",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435007183": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/participativos/861831-20002-monopoly-river-plate.html",
-          "ean": "7796785200027",
-          "eans_asociados": [
-            "7796785200027"
-          ],
-          "producto": "Juego Monopoly River Plate Toyco",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796785200027": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/masas-varias/185704-704-masas-x-1.html",
-          "ean": "7792435007046",
-          "eans_asociados": [
-            "7792435007046"
-          ],
-          "producto": "Masa Duravit 1 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435007046": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.jugueteriaploppy.com.ar/walkie-talkie/692641-2641-walkie-talkie-fun-spiderman.html",
-          "ean": "7798310076411",
-          "eans_asociados": [
-            "7798310076411"
-          ],
-          "producto": "Juego walkie talkie fun spiderman",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798310076411": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798310074981",
-          "nombre": "",
-          "marca": "Ditoys",
-          "precio": "",
-          "cat1": "",
-          "cat2": "",
-          "imagen": "https://tienda.jugueteriaploppy.com.ar/img/su/22-medium_default.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://tienda.jugueteriaploppy.com.ar/278-educativos-didacticos",
-          "https://tienda.jugueteriaploppy.com.ar/2042-camas-catres-para-perros",
-          "https://tienda.jugueteriaploppy.com.ar/2002-varios-sin-categorizar"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -41788,6 +41894,373 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "unmundodecosas.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 20,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://unmundodecosas.com.ar/productos/afa-argentina-licencia-oficial-pelotas/",
+          "ean": "7751079253264",
+          "producto": "Pelotas soft AFA Modelos surtidos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/flokys-heroes-de-la-ciudad/",
+          "ean": "7797336020309",
+          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/block-con-espiral-a5-80-hojas-cuadriculadas-ledesma-art-5679/",
+          "ean": "7791762426285",
+          "producto": "Block Classic X 80 Hjas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/juego-de-mesa-flipper-grande-spiderman-ditoys/",
+          "ean": "7798142965549",
+          "producto": "Juego flipper spiderman 1 u",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/carpeta-escolar-n-3-rugby-inkdrop/",
+          "ean": "7798280732249",
+          "producto": "Carpeta Escolar 3x40 Artentino Unicorn",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/crayones-clasicos-x-12-colores-pizzini/",
+          "ean": "7793198931210",
+          "producto": "Crayones De Cera 12 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/cuaderno-universitario-rayado-pusheen-mooving/",
+          "ean": "7798302935726",
+          "producto": "Cuaderno Universitario Rayado Tapa Dura Pusheen Negro Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/jeep-de-combate-elite-force-ditoys/",
+          "ean": "7798310076923",
+          "producto": "Jeep de combate Elite Force",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/muneco-dig-monsters-descubrilo-en-paleta-helado-coleccionable-rosa-art-75535/",
+          "ean": "7790752755350",
+          "producto": "Coleccionable i dig monsters popsicle 12",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/marcadores-maxi-punta-gruesaconica-x-10-colores-pizzini/",
+          "ean": "7793198811024",
+          "eans_asociados": [
+            "7793198811024"
+          ],
+          "producto": "Maximarcadores Escolares 10 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793198811024": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/etiquetas-harry-potter-mooving/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/micro-simball-microfibra-king-300-x-5-unidades/",
+          "ean": "7798000082449",
+          "eans_asociados": [
+            "7798000082449"
+          ],
+          "producto": "Microfibra King 5 Unidades",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798000082449": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/coloring-marcadores-pincel-punta-caligrafica-x-12-colores-mooving/",
+          "ean": "7799133025464",
+          "eans_asociados": [
+            "7799133025464"
+          ],
+          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133025464": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/kit-de-buceo-child-snorkel-patas-de-rana-azul-bestway-art-25039/",
+          "ean": "6942138966954",
+          "eans_asociados": [
+            "6942138966954"
+          ],
+          "producto": "Mascara De Buceo Bestway Clásico Surtido",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942138966954": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/fw-sobre-a4-holografico-con-cierre-rosa-art-7410/",
+          "ean": "7799000074106",
+          "eans_asociados": [
+            "7799000074106"
+          ],
+          "producto": "Sobre A4 Con Cierre Holográfico - S/m X 1un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799000074106": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/tupper-de-vidrio-glass-lunch-azul-picnik-maped/",
+          "ean": "3154148706038",
+          "eans_asociados": [
+            "3154148706038"
+          ],
+          "producto": "Hermetico Adulto Maped Plato Vidrio Azul",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154148706038": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/juego-de-mesa-frogy-pit-ditoys/",
+          "ean": "7798310073618",
+          "eans_asociados": [
+            "7798310073618"
+          ],
+          "producto": "Juego froggy pit ditoys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310073618": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/spiderman-6-weels-a-friccion-ditoys/",
+          "ean": "7798310079627",
+          "eans_asociados": [
+            "7798310079627"
+          ],
+          "producto": "Auto a Fricción Spider-Man 6x Wheel Ditoys Vehículo 6 Ruedas Spider-man Ditoys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310079627": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/resaltadores-lighter-fine-candy-x-4-colores-filgo-art-slf-e4-cdy/",
+          "ean": "7798100960012",
+          "eans_asociados": [
+            "7798100960012"
+          ],
+          "producto": "Resaltador X 4 Candy Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100960012": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/armatron-n-1-transformable-x-31-piezas/",
+          "ean": "7797336007539",
+          "eans_asociados": [
+            "7797336007539"
+          ],
+          "producto": "Juego de bloques Armatron transformable 1 colono",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797336007539": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7751079253264",
+          "nombre": "Afa Argentina Licencia Oficial Pelotas",
+          "marca": "",
+          "precio": "13700",
+          "cat1": "Juguetería",
+          "cat2": "ARGENTINA",
+          "imagen": "//acdn-us.mitiendanube.com/stores/001/151/927/products/4499-32-acea8144e35f2b359417830004491297-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://unmundodecosas.com.ar/jugueteria/",
+          "https://unmundodecosas.com.ar/jugueteria/mundial1/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "californiasa.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 19,
@@ -42324,352 +42797,6 @@
           "https://distribuidoranimax.com.ar/categorias/2/2_71/",
           "https://distribuidoranimax.com.ar/categorias/4/",
           "https://distribuidoranimax.com.ar/categorias/11/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "unmundodecosas.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 19,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://unmundodecosas.com.ar/productos/afa-argentina-licencia-oficial-pelotas/",
-          "ean": "7751079253264",
-          "producto": "Pelotas soft AFA Modelos surtidos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/flokys-heroes-de-la-ciudad/",
-          "ean": "7797336020309",
-          "producto": "Bloques De Ensamble Heroes De La Ciudad Flokys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/block-con-espiral-a5-80-hojas-cuadriculadas-ledesma-art-5679/",
-          "ean": "7791762426285",
-          "producto": "Block Classic X 80 Hjas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/juego-de-mesa-flipper-grande-spiderman-ditoys/",
-          "ean": "7798142965549",
-          "producto": "Juego flipper spiderman 1 u",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/carpeta-escolar-n-3-rugby-inkdrop/",
-          "ean": "7798280732249",
-          "producto": "Carpeta Escolar 3x40 Artentino Unicorn",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/crayones-clasicos-x-12-colores-pizzini/",
-          "ean": "7793198931210",
-          "producto": "Crayones De Cera 12 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/cuaderno-universitario-rayado-pusheen-mooving/",
-          "ean": "7798302935726",
-          "producto": "Cuaderno Universitario Rayado Tapa Dura Pusheen Negro Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/jeep-de-combate-elite-force-ditoys/",
-          "ean": "7798310076923",
-          "producto": "Jeep de combate Elite Force",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/muneco-dig-monsters-descubrilo-en-paleta-helado-coleccionable-rosa-art-75535/",
-          "ean": "7790752755350",
-          "producto": "Coleccionable i dig monsters popsicle 12",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/marcadores-maxi-punta-gruesaconica-x-10-colores-pizzini/",
-          "ean": "7793198811024",
-          "eans_asociados": [
-            "7793198811024"
-          ],
-          "producto": "Maximarcadores Escolares 10 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793198811024": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/etiquetas-harry-potter-mooving/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/micro-simball-microfibra-king-300-x-5-unidades/",
-          "ean": "7798000082449",
-          "eans_asociados": [
-            "7798000082449"
-          ],
-          "producto": "Microfibra King 5 Unidades",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798000082449": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/coloring-marcadores-pincel-punta-caligrafica-x-12-colores-mooving/",
-          "ean": "7799133025464",
-          "eans_asociados": [
-            "7799133025464"
-          ],
-          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133025464": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/kit-de-buceo-child-snorkel-patas-de-rana-azul-bestway-art-25039/",
-          "ean": "6942138966954",
-          "eans_asociados": [
-            "6942138966954"
-          ],
-          "producto": "Mascara De Buceo Bestway Clásico Surtido",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6942138966954": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/fw-sobre-a4-holografico-con-cierre-rosa-art-7410/",
-          "ean": "7799000074106",
-          "eans_asociados": [
-            "7799000074106"
-          ],
-          "producto": "Sobre A4 Con Cierre Holográfico - S/m X 1un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799000074106": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/tupper-de-vidrio-glass-lunch-azul-picnik-maped/",
-          "ean": "3154148706038",
-          "eans_asociados": [
-            "3154148706038"
-          ],
-          "producto": "Hermetico Adulto Maped Plato Vidrio Azul",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154148706038": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/juego-de-mesa-frogy-pit-ditoys/",
-          "ean": "7798310073618",
-          "eans_asociados": [
-            "7798310073618"
-          ],
-          "producto": "Juego froggy pit ditoys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798310073618": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/spiderman-6-weels-a-friccion-ditoys/",
-          "ean": "7798310079627",
-          "eans_asociados": [
-            "7798310079627"
-          ],
-          "producto": "Auto a Fricción Spider-Man 6x Wheel Ditoys Vehículo 6 Ruedas Spider-man Ditoys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798310079627": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://unmundodecosas.com.ar/productos/resaltadores-lighter-fine-candy-x-4-colores-filgo-art-slf-e4-cdy/",
-          "ean": "7798100960012",
-          "eans_asociados": [
-            "7798100960012"
-          ],
-          "producto": "Resaltador X 4 Candy Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100960012": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7751079253264",
-          "nombre": "Afa Argentina Licencia Oficial Pelotas",
-          "marca": "",
-          "precio": "13700",
-          "cat1": "Juguetería",
-          "cat2": "ARGENTINA",
-          "imagen": "//acdn-us.mitiendanube.com/stores/001/151/927/products/4499-32-acea8144e35f2b359417830004491297-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://unmundodecosas.com.ar/jugueteria/",
-          "https://unmundodecosas.com.ar/jugueteria/mundial1/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -43891,6 +44018,339 @@
           "/Cuidado Personal/Cabello/Champú/",
           "/Cuidado Personal/Cabello/",
           "/Cuidado Personal/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "grupofarma.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 18,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/veganis-serum-facial-acido-hialuronico-30-gr-WS3542259",
+          "ean": "7798216220390",
+          "producto": "Serum Acido Hialuronico 30ml Veganis",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/nivea-sun-ultra-light-daily-fluid-tono-medio-fps-50-x-40-ml-WS3913184",
+          "ean": "4006000172521",
+          "producto": "Protector Solar Facial Nivea Sun Medio F50 + 40ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/pantene-acondicionador-hidratacion-extrema-200-ml-WS3308193",
+          "ean": "7500435013048",
+          "producto": "Acondicionador Pantene Pro V hidratación extrema 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/nosotras-protectores-diarios-largos-50-unidades-WS3545086",
+          "ean": "7790770601387",
+          "producto": "Protector diario Nosotras largos x 50 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/la-martina-bravo-deo-spray-presentacion-150-ml-WS3543739",
+          "ean": "7791600778132",
+          "producto": "Desodorante En Aerosol La Martina Bravo X 150 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/body-care-munequera-elastica-sin-costura-large-WS3823682",
+          "ean": "7798082446337",
+          "producto": "Muñequera Elasticflex Talle L Body Care",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/pantene-acondicionador-hidratacion-intensa-200-ml-WS3541658",
+          "ean": "7500435181556",
+          "producto": "Acondicionador Pantene Pro-v Miracles Hidratación 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/lina-protectores-diarios-anatomicos-20-un-WS3540940",
+          "ean": "7794626995958",
+          "producto": "Protector Diario Lina 20un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://grupofarma.com.ar/shop/product/banderas-blue-seduction-men-cofre-edt-presentacion-100-ml-WS3544197",
+          "ean": "8411061106792",
+          "eans_asociados": [
+            "8411061106792"
+          ],
+          "producto": "Perfume De Hombre Antonio Banderas Blue Seduction Eau De Toilette 100 Ml Y Desodorante 150 Ml)",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8411061106792": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/rexona-jabon-pastilla-glicerina-granada-90-gr-3-unidades-WS3547597",
+          "ean": "7791293046099",
+          "eans_asociados": [
+            "7791293046099"
+          ],
+          "producto": "Jabon Glicerina Rexona Frutos Rojos 3u 270g",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293046099": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/gillette-cartuchos-para-afeitar-3-mach-sensitive-4-unidades-WS3198861",
+          "ean": "7702018037896",
+          "eans_asociados": [
+            "7702018037896"
+          ],
+          "producto": "Cartucho Gillette Mach3 Sensitive x 4un",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7702018037896": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/body-care-talle-l-xl-WS3542145",
+          "ean": "7798082441745",
+          "eans_asociados": [
+            "7798082441745"
+          ],
+          "producto": "Codera Elastica T4",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798082441745": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/excellence-kit-coloracion-67-chocolate-puro-WS3308136",
+          "ean": "7896014195213",
+          "eans_asociados": [
+            "7896014195213"
+          ],
+          "producto": "Coloracion Excellence Keratina-chocolate Puro 6,7-cja",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896014195213": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/nivea-jabon-antibacterial-herbal-flow-pack-3-unidades-90-grs-WS3541762",
+          "ean": "4005900898333",
+          "eans_asociados": [
+            "4005900898333"
+          ],
+          "producto": "Jabón antibacterial herbal Nivea flow pack para todo tipo de piel 90 g. x 3 uni",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4005900898333": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/cif-detergente-active-gel-limon-500-ml-WS3542029",
+          "ean": "7791290792609",
+          "eans_asociados": [
+            "7791290792609"
+          ],
+          "producto": "Detergente Cif Bioactive Limón 500 Ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791290792609": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/veritas-jabon-liquido-con-glicerina-te-verde-doypack-250-ml-WS3542412",
+          "ean": "7791520019070",
+          "eans_asociados": [
+            "7791520019070"
+          ],
+          "producto": "Jabón líquido Veritas flor blanca y té verde 250 cc",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791520019070": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/just-for-men-tintura-en-shampoo-color-castano-claro-WS3542367",
+          "ean": "7501080111028",
+          "eans_asociados": [
+            "7501080111028"
+          ],
+          "producto": "Tinte colorante en shampoo Just For Men castaño claro 60 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501080111028": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.grupofarma.com.ar/shop/product/garnier-nutrisse-coloracion-en-crema-80-nectar-WS3540733",
+          "ean": "7899706115391",
+          "eans_asociados": [
+            "7899706115391"
+          ],
+          "producto": "Tintura permanente Garnier Nutrisse tono 80 1 u",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899706115391": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798216220390",
+          "nombre": "Veganis Serum Facial Acido Hialuronico 30 gr",
+          "marca": "Veganis",
+          "precio": "15082.20",
+          "cat1": "Dermocosmética",
+          "cat2": "Cremas Faciales",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_606874ba5bef4da3b2fc5fbaee2e2274_637873414978483753_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/alimentos-y-snacks-PC52391",
+          "/shop/bebe-maternidad-PC52365",
+          "/shop/cuidado-de-salud-PC52394",
+          "/shop/cuidado-personal-PC52367",
+          "/shop/dermocosmetica-PC52378"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -45217,297 +45677,6 @@
         "urls_categorias_muestra": [
           "https://doan.com.ar/index.php?route=product/search&search=&category_id=3&sub_category=true",
           "https://doan.com.ar/index.php?route=product/search&search=&category_id=4&sub_category=true"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "grupofarma.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/veganis-serum-facial-acido-hialuronico-30-gr-WS3542259",
-          "ean": "7798216220390",
-          "producto": "Serum Acido Hialuronico 30ml Veganis",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/nivea-sun-ultra-light-daily-fluid-tono-medio-fps-50-x-40-ml-WS3913184",
-          "ean": "4006000172521",
-          "producto": "Protector Solar Facial Nivea Sun Medio F50 + 40ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/pantene-acondicionador-hidratacion-extrema-200-ml-WS3308193",
-          "ean": "7500435013048",
-          "producto": "Acondicionador Pantene Pro V hidratación extrema 200 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/nosotras-protectores-diarios-largos-50-unidades-WS3545086",
-          "ean": "7790770601387",
-          "producto": "Protector diario Nosotras largos x 50 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/la-martina-bravo-deo-spray-presentacion-150-ml-WS3543739",
-          "ean": "7791600778132",
-          "producto": "Desodorante En Aerosol La Martina Bravo X 150 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/body-care-munequera-elastica-sin-costura-large-WS3823682",
-          "ean": "7798082446337",
-          "producto": "Muñequera Elasticflex Talle L Body Care",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/pantene-acondicionador-hidratacion-intensa-200-ml-WS3541658",
-          "ean": "7500435181556",
-          "producto": "Acondicionador Pantene Pro-v Miracles Hidratación 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/lina-protectores-diarios-anatomicos-20-un-WS3540940",
-          "ean": "7794626995958",
-          "producto": "Protector Diario Lina 20un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://grupofarma.com.ar/shop/product/banderas-blue-seduction-men-cofre-edt-presentacion-100-ml-WS3544197",
-          "ean": "8411061106792",
-          "eans_asociados": [
-            "8411061106792"
-          ],
-          "producto": "Perfume De Hombre Antonio Banderas Blue Seduction Eau De Toilette 100 Ml Y Desodorante 150 Ml)",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8411061106792": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/rexona-jabon-pastilla-glicerina-granada-90-gr-3-unidades-WS3547597",
-          "ean": "7791293046099",
-          "eans_asociados": [
-            "7791293046099"
-          ],
-          "producto": "Jabon Glicerina Rexona Frutos Rojos 3u 270g",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293046099": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/gillette-cartuchos-para-afeitar-3-mach-sensitive-4-unidades-WS3198861",
-          "ean": "7702018037896",
-          "eans_asociados": [
-            "7702018037896"
-          ],
-          "producto": "Cartucho Gillette Mach3 Sensitive x 4un",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7702018037896": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/body-care-talle-l-xl-WS3542145",
-          "ean": "7798082441745",
-          "eans_asociados": [
-            "7798082441745"
-          ],
-          "producto": "Codera Elastica T4",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798082441745": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/excellence-kit-coloracion-67-chocolate-puro-WS3308136",
-          "ean": "7896014195213",
-          "eans_asociados": [
-            "7896014195213"
-          ],
-          "producto": "Coloracion Excellence Keratina-chocolate Puro 6,7-cja",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896014195213": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/nivea-jabon-antibacterial-herbal-flow-pack-3-unidades-90-grs-WS3541762",
-          "ean": "4005900898333",
-          "eans_asociados": [
-            "4005900898333"
-          ],
-          "producto": "Jabón antibacterial herbal Nivea flow pack para todo tipo de piel 90 g. x 3 uni",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4005900898333": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/cif-detergente-active-gel-limon-500-ml-WS3542029",
-          "ean": "7791290792609",
-          "eans_asociados": [
-            "7791290792609"
-          ],
-          "producto": "Detergente Cif Bioactive Limón 500 Ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791290792609": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.grupofarma.com.ar/shop/product/veritas-jabon-liquido-con-glicerina-te-verde-doypack-250-ml-WS3542412",
-          "ean": "7791520019070",
-          "eans_asociados": [
-            "7791520019070"
-          ],
-          "producto": "Jabón líquido Veritas flor blanca y té verde 250 cc",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791520019070": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798216220390",
-          "nombre": "Veganis Serum Facial Acido Hialuronico 30 gr",
-          "marca": "Veganis",
-          "precio": "15082.20",
-          "cat1": "Dermocosmética",
-          "cat2": "Cremas Faciales",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_606874ba5bef4da3b2fc5fbaee2e2274_637873414978483753_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/alimentos-y-snacks-PC52391",
-          "/shop/bebe-maternidad-PC52365",
-          "/shop/cuidado-de-salud-PC52394",
-          "/shop/cuidado-personal-PC52367",
-          "/shop/dermocosmetica-PC52378"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -50052,6 +50221,243 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "solymarhogar.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 13,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://solymarhogar.com.ar/product/cafetera-dolce-gusto-mini-me-negra-capsulas-negro/",
+          "ean": "8445291183582",
+          "producto": "Cafetera Automatica Nescafe Dolce Gusto Mini Me Negra",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/pava-electrica-electrolux-efficient-corte-para-mate-eka10-color-negro/",
+          "ean": "7896347193849",
+          "producto": "Jarra Eléctrica 1,7 Lts 1850 W Negra EKA10 Electrolux Jarra Eléctrica Mate Eka10 Electrolux",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/cafetera-volturno-clasica-12-pocillos-aluminio-italiana/",
+          "ean": "7793414000034",
+          "producto": "Cafetera Con 9 Posillos X Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/nebulizador-philco-ultrasonico-portatil-mesh-h100r-color-blanco/",
+          "ean": "7796962998174",
+          "producto": "Nebulizador Ultrasonico Portatil Mesh Philco",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/juego-sabanas-pinata-1-1-2-gabbys-dollhouse-ultra-soft-azul-gabbys-dollhouse/",
+          "ean": "7796384058371",
+          "producto": "Juego de Sábanas 1 1/2 plaza Gabby DollHouse",
+          "rubro": "Textil y Blanco > Blanco de Dormitorio",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/juego-de-sabanas-pinata-twin-1-1-2-colchon-mickey-gray-gris-mickey-gris/",
+          "ean": "7796384058517",
+          "eans_asociados": [
+            "7796384058517"
+          ],
+          "producto": "Sabana 1½ Plazas T180 Mickey Piñata",
+          "rubro": "Textil y Blanco > Blanco de Dormitorio",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796384058517": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/toallon-de-microfibra-60x120-pinata-original-paw-patrol-paw-patrol/",
+          "ean": "7796384054830",
+          "eans_asociados": [
+            "7796384054830"
+          ],
+          "producto": "Toallon Microfib 60x120 Patrol - Piñata",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796384054830": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/toallon-microfibra-secado-rapido-pinata-los-personajes-paw-patrol/",
+          "ean": "7796384054830",
+          "eans_asociados": [
+            "7796384054830"
+          ],
+          "producto": "Toallon Microfib 60x120 Patrol - Piñata",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796384054830": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/linga-de-seguridad-philco-combinacion-numerica-4-digitos-negro/",
+          "ean": "7799111689244",
+          "eans_asociados": [
+            "7799111689244"
+          ],
+          "producto": "Linga de Seguridad Philco Candado Moto Bicicleta Compacta Resistente PLS45VE1-NS",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111689244": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/botella-termica-acero-lumilagro-disney-minnie-530ml-blanco/",
+          "ean": "7793015526957",
+          "eans_asociados": [
+            "7793015526957"
+          ],
+          "producto": "Botella Termica Disney Minnie 530 Ml Lumilagro",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793015526957": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/taladro-percutor-650-w-en-kit-10mm-gamma-g1905kar-color-celeste-frecuencia-50-hz/",
+          "ean": "7797506015999",
+          "eans_asociados": [
+            "7797506015999"
+          ],
+          "producto": "Taladro Gamma 10mm 650W en kit",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797506015999": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/soup-maker-atma-sm025ap-6-funciones-predeterminadas/",
+          "ean": "7799111693340",
+          "eans_asociados": [
+            "7799111693340"
+          ],
+          "producto": "Licuadora Y Sopera 800w 1,2 L Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111693340": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/parlante-auto-philco-spo2765-redondo-6-5-2-vias-250w-negro-negro/",
+          "ean": "7799111679801",
+          "eans_asociados": [
+            "7799111679801"
+          ],
+          "producto": "Parlante Para Auto Car Speakers Philco Spo2765",
+          "rubro": "Automotor > Accesorios Automotor",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111679801": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "8445291183582",
+          "nombre": "No disponible en fragmento",
+          "marca": "No disponible en fragmento",
+          "precio": "No disponible en fragmento",
+          "cat1": "No disponible en fragmento",
+          "cat2": "No disponible en fragmento",
+          "imagen": "No disponible en fragmento"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pedidomarcas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 12,
@@ -50424,223 +50830,6 @@
           "/shop/cuidado-de-adulto-PC18902",
           "/shop/cuidado-de-salud-PC18897"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "solymarhogar.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 12,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://solymarhogar.com.ar/product/cafetera-dolce-gusto-mini-me-negra-capsulas-negro/",
-          "ean": "8445291183582",
-          "producto": "Cafetera Automatica Nescafe Dolce Gusto Mini Me Negra",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/pava-electrica-electrolux-efficient-corte-para-mate-eka10-color-negro/",
-          "ean": "7896347193849",
-          "producto": "Jarra Eléctrica 1,7 Lts 1850 W Negra EKA10 Electrolux Jarra Eléctrica Mate Eka10 Electrolux",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/cafetera-volturno-clasica-12-pocillos-aluminio-italiana/",
-          "ean": "7793414000034",
-          "producto": "Cafetera Con 9 Posillos X Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/nebulizador-philco-ultrasonico-portatil-mesh-h100r-color-blanco/",
-          "ean": "7796962998174",
-          "producto": "Nebulizador Ultrasonico Portatil Mesh Philco",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/juego-sabanas-pinata-1-1-2-gabbys-dollhouse-ultra-soft-azul-gabbys-dollhouse/",
-          "ean": "7796384058371",
-          "producto": "Juego de Sábanas 1 1/2 plaza Gabby DollHouse",
-          "rubro": "Textil y Blanco > Blanco de Dormitorio",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/juego-de-sabanas-pinata-twin-1-1-2-colchon-mickey-gray-gris-mickey-gris/",
-          "ean": "7796384058517",
-          "eans_asociados": [
-            "7796384058517"
-          ],
-          "producto": "Sabana 1½ Plazas T180 Mickey Piñata",
-          "rubro": "Textil y Blanco > Blanco de Dormitorio",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796384058517": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/toallon-de-microfibra-60x120-pinata-original-paw-patrol-paw-patrol/",
-          "ean": "7796384054830",
-          "eans_asociados": [
-            "7796384054830"
-          ],
-          "producto": "Toallon Microfib 60x120 Patrol - Piñata",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796384054830": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/toallon-microfibra-secado-rapido-pinata-los-personajes-paw-patrol/",
-          "ean": "7796384054830",
-          "eans_asociados": [
-            "7796384054830"
-          ],
-          "producto": "Toallon Microfib 60x120 Patrol - Piñata",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796384054830": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/linga-de-seguridad-philco-combinacion-numerica-4-digitos-negro/",
-          "ean": "7799111689244",
-          "eans_asociados": [
-            "7799111689244"
-          ],
-          "producto": "Linga de Seguridad Philco Candado Moto Bicicleta Compacta Resistente PLS45VE1-NS",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111689244": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/botella-termica-acero-lumilagro-disney-minnie-530ml-blanco/",
-          "ean": "7793015526957",
-          "eans_asociados": [
-            "7793015526957"
-          ],
-          "producto": "Botella Termica Disney Minnie 530 Ml Lumilagro",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793015526957": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/taladro-percutor-650-w-en-kit-10mm-gamma-g1905kar-color-celeste-frecuencia-50-hz/",
-          "ean": "7797506015999",
-          "eans_asociados": [
-            "7797506015999"
-          ],
-          "producto": "Taladro Gamma 10mm 650W en kit",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797506015999": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/soup-maker-atma-sm025ap-6-funciones-predeterminadas/",
-          "ean": "7799111693340",
-          "eans_asociados": [
-            "7799111693340"
-          ],
-          "producto": "Licuadora Y Sopera 800w 1,2 L Atma",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111693340": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "8445291183582",
-          "nombre": "No disponible en fragmento",
-          "marca": "No disponible en fragmento",
-          "precio": "No disponible en fragmento",
-          "cat1": "No disponible en fragmento",
-          "cat2": "No disponible en fragmento",
-          "imagen": "No disponible en fragmento"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -53656,6 +53845,214 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "redcolon.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/magistral-platinum-limon-amari-x500ml-WS3095490",
+          "ean": "7790990003381",
+          "producto": "Detergente Magistral Platinum Limón Amarillo Botella 500 ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/trix-cereal-230-g-WS2521269",
+          "ean": "8445290270184",
+          "producto": "Cereal Trix® X 230gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS2018571",
+          "ean": "7790010540254",
+          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/sun-abrillantador-liquido-triple-a-p-lavavajillas-500ml-WS2329429",
+          "ean": "7791290791954",
+          "producto": "Abrillantador para Lavavajillas Triple Acción 500 Ml Sun Abrillantador Para Maquina Lavavajilla Sun Triple 500ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/carefree-protectores-diarios-tanga-sin-perfume-neutraliza-olores-x-20-un-WS2017871",
+          "ean": "7790010002851",
+          "eans_asociados": [
+            "7790010002851"
+          ],
+          "producto": "Protector Diario Tanga Sin Perfume x 20 Un Carefree",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010002851": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/chocolate-cofler-air-mixto-blancoleche-x-27-g-WS3404140",
+          "ean": "7790580103385",
+          "eans_asociados": [
+            "7790580103385"
+          ],
+          "producto": "Chocolate Cofler Air mixto 27 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580103385": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/body-care-talle-l-xl-WS3095892",
+          "ean": "7798082441745",
+          "eans_asociados": [
+            "7798082441745"
+          ],
+          "producto": "Codera Elastica T4",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798082441745": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/always-protectores-diarios-40-unidades-WS2241351",
+          "ean": "7500435167550",
+          "eans_asociados": [
+            "7500435167550"
+          ],
+          "producto": "Protectores Diarios Always Con Perfume 40 Un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435167550": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/zorro-suavizante-elegante-dp-x900ml-WS3096183",
+          "ean": "7790990002681",
+          "eans_asociados": [
+            "7790990002681"
+          ],
+          "producto": "Suavizante para Ropa Elegante 900 Ml Zorro",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790990002681": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.redcolon.com.ar/shop/product/just-for-men-tintura-en-shampoo-color-castano-claro-WS2732246",
+          "ean": "7501080111028",
+          "eans_asociados": [
+            "7501080111028"
+          ],
+          "producto": "Tinte colorante en shampoo Just For Men castaño claro 60 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501080111028": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790990003381",
+          "nombre": "MAGISTRAL PLATINUM LIMON AMARI X500ML",
+          "marca": "Magistral",
+          "precio": "4505.38",
+          "cat1": "Hogar",
+          "cat2": "Limpieza de Hogar",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_5b2779b5ae9d47d4aae2cc1ca1a733b2_638702949304661113_0_m.png"
+        },
+        "urls_categorias_muestra": [
+          "/shop/perfumes-fragancias-PC36557",
+          "/shop/maquillaje-PC36572",
+          "/shop/cuidado-de-la-piel-PC36550",
+          "/shop/cuidado-personal-PC36549",
+          "/shop/cuidado-de-la-salud-PC36561",
+          "/shop/bebe-maternidad-PC36559",
+          "/shop/electro-PC36600",
+          "/shop/hogar-PC36598",
+          "/shop/suplemento-deportivo-PC36614",
+          "/shop/limpieza-PC36582"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -54518,193 +54915,6 @@
           "https://www.rodo.com.ar/productos/ofertas/televisores.html",
           "https://www.rodo.com.ar/productos/celulares.html",
           "https://www.rodo.com.ar/catalog/category/view/s/televisores/id/207/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "redcolon.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 9,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/magistral-platinum-limon-amari-x500ml-WS3095490",
-          "ean": "7790990003381",
-          "producto": "Detergente Magistral Platinum Limón Amarillo Botella 500 ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/trix-cereal-230-g-WS2521269",
-          "ean": "8445290270184",
-          "producto": "Cereal Trix® X 230gr",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS2018571",
-          "ean": "7790010540254",
-          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/sun-abrillantador-liquido-triple-a-p-lavavajillas-500ml-WS2329429",
-          "ean": "7791290791954",
-          "producto": "Abrillantador para Lavavajillas Triple Acción 500 Ml Sun Abrillantador Para Maquina Lavavajilla Sun Triple 500ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/carefree-protectores-diarios-tanga-sin-perfume-neutraliza-olores-x-20-un-WS2017871",
-          "ean": "7790010002851",
-          "eans_asociados": [
-            "7790010002851"
-          ],
-          "producto": "Protector Diario Tanga Sin Perfume x 20 Un Carefree",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010002851": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/chocolate-cofler-air-mixto-blancoleche-x-27-g-WS3404140",
-          "ean": "7790580103385",
-          "eans_asociados": [
-            "7790580103385"
-          ],
-          "producto": "Chocolate Cofler Air mixto 27 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580103385": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/body-care-talle-l-xl-WS3095892",
-          "ean": "7798082441745",
-          "eans_asociados": [
-            "7798082441745"
-          ],
-          "producto": "Codera Elastica T4",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798082441745": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/always-protectores-diarios-40-unidades-WS2241351",
-          "ean": "7500435167550",
-          "eans_asociados": [
-            "7500435167550"
-          ],
-          "producto": "Protectores Diarios Always Con Perfume 40 Un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435167550": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.redcolon.com.ar/shop/product/zorro-suavizante-elegante-dp-x900ml-WS3096183",
-          "ean": "7790990002681",
-          "eans_asociados": [
-            "7790990002681"
-          ],
-          "producto": "Suavizante para Ropa Elegante 900 Ml Zorro",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790990002681": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790990003381",
-          "nombre": "MAGISTRAL PLATINUM LIMON AMARI X500ML",
-          "marca": "Magistral",
-          "precio": "4505.38",
-          "cat1": "Hogar",
-          "cat2": "Limpieza de Hogar",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_5b2779b5ae9d47d4aae2cc1ca1a733b2_638702949304661113_0_m.png"
-        },
-        "urls_categorias_muestra": [
-          "/shop/perfumes-fragancias-PC36557",
-          "/shop/maquillaje-PC36572",
-          "/shop/cuidado-de-la-piel-PC36550",
-          "/shop/cuidado-personal-PC36549",
-          "/shop/cuidado-de-la-salud-PC36561",
-          "/shop/bebe-maternidad-PC36559",
-          "/shop/electro-PC36600",
-          "/shop/hogar-PC36598",
-          "/shop/suplemento-deportivo-PC36614",
-          "/shop/limpieza-PC36582"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -67707,6 +67917,128 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "libreriadonquijote.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.libreriadonquijote.com.ar/productos/imp-jumbo-coloring-edicion-especial-n4-jurassic-world-explorers-hqnba/",
+          "ean": "9786313034314",
+          "producto": "Libro para Pintar Jurassic World 96 Páginas Vértice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriadonquijote.com.ar/productos/viaje-al-centro-de-la-tierra-juego-de-mesa/",
+          "ean": "7796819024032",
+          "producto": "Juego Viaje Al Centro De La Tierra- Top Toys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriadonquijote.com.ar/productos/linea-de-fuego/",
+          "ean": "9789877387315",
+          "eans_asociados": [
+            "9789877387315"
+          ],
+          "producto": "Libro Linea De Fuego Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877387315": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriadonquijote.com.ar/productos/cute-book-un-viaje-por-el-mundo-1sysq/",
+          "ean": "9786316718891",
+          "eans_asociados": [
+            "9786316718891"
+          ],
+          "producto": "Libro Cute Book - Un Viaje Por El Mundo Prh N",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316718891": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriadonquijote.com.ar/productos/yu-gi-oh-20/",
+          "ean": "9786075780719",
+          "eans_asociados": [
+            "9786075780719"
+          ],
+          "producto": "Manga Yu-Gi-Oh 20",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786075780719": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "9786313034314",
+          "nombre": "IMP JUMBO COLORING EDICION ESPECIAL N°4 - JURASSIC WORLD EXPLORERS",
+          "marca": "VERTICE EDITORIAL",
+          "precio": "No disponible en fragmentos",
+          "cat1": "Infantiles -Juvenil",
+          "cat2": "Infantiles A Partir De 4 Años",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/001/315/129/products/9786313034314-da985f5b41bb82d2bd17972999602981-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.libreriadonquijote.com.ar/catalogo/infantiles-juvenil/",
+          "https://www.libreriadonquijote.com.ar/catalogo/mandalas-libros-para-colorear/mandalas-para-ninos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "menorprecio.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -69340,106 +69672,6 @@
         "urls_categorias_muestra": [
           "https://www.bartola.com.ar/10-pinturas-y-accesorios",
           "https://www.bartola.com.ar/136-auxiliares-generales"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "libreriadonquijote.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.libreriadonquijote.com.ar/productos/imp-jumbo-coloring-edicion-especial-n4-jurassic-world-explorers-hqnba/",
-          "ean": "9786313034314",
-          "producto": "Libro para Pintar Jurassic World 96 Páginas Vértice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriadonquijote.com.ar/productos/viaje-al-centro-de-la-tierra-juego-de-mesa/",
-          "ean": "7796819024032",
-          "producto": "Juego Viaje Al Centro De La Tierra- Top Toys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriadonquijote.com.ar/productos/linea-de-fuego/",
-          "ean": "9789877387315",
-          "eans_asociados": [
-            "9789877387315"
-          ],
-          "producto": "Libro Linea De Fuego Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789877387315": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriadonquijote.com.ar/productos/cute-book-un-viaje-por-el-mundo-1sysq/",
-          "ean": "9786316718891",
-          "eans_asociados": [
-            "9786316718891"
-          ],
-          "producto": "Libro Cute Book - Un Viaje Por El Mundo Prh N",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786316718891": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "9786313034314",
-          "nombre": "IMP JUMBO COLORING EDICION ESPECIAL N°4 - JURASSIC WORLD EXPLORERS",
-          "marca": "VERTICE EDITORIAL",
-          "precio": "No disponible en fragmentos",
-          "cat1": "Infantiles -Juvenil",
-          "cat2": "Infantiles A Partir De 4 Años",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/001/315/129/products/9786313034314-da985f5b41bb82d2bd17972999602981-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.libreriadonquijote.com.ar/catalogo/infantiles-juvenil/",
-          "https://www.libreriadonquijote.com.ar/catalogo/mandalas-libros-para-colorear/mandalas-para-ninos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -111654,6 +111886,120 @@
           "https://cotillonpartyexpres.com.ar/categoria-producto/decoracion/",
           "https://cotillonpartyexpres.com.ar/categoria-producto/descartables/",
           "https://cotillonpartyexpres.com.ar/categoria-producto/globos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "tsmxsupermarket.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://tsmxsupermarket.com/products/mlm-1426253901-shampoo-con-tinte-just-for-men-formula-original-larga-duracion-castano-claro-h25-66ml-jm",
+          "ean": "7501080111028",
+          "eans_asociados": [
+            "7501080111028"
+          ],
+          "producto": "Tinte colorante en shampoo Just For Men castaño claro 60 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501080111028": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "7501080111028",
+          "nombre": "Shampoo Con Tinte Just For Men Fórmula Original Larga Duración Castaño Claro H25 66ml",
+          "marca": "Just For Men",
+          "precio": "null",
+          "cat1": "Nuevo",
+          "cat2": "null",
+          "imagen": "https://tsmxsupermarket.com/cdn/shop/files/D_623678-MLA95402429946_102025-B.jpg?v=1763394442&width=1920"
+        },
+        "urls_categorias_muestra": [
+          "/collections/all"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "pjdistributors.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.pjdistributors.com/es/shop/7798008296756-tea-chamomile-10g-0-35oz-10pk-exp-7-28-15030",
+          "ean": "7798008296756",
+          "eans_asociados": [
+            "7798008296756"
+          ],
+          "producto": "Te De Manzanilla Saint Gottard 10 Ud",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798008296756": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798008296756",
+          "nombre": "TEA CHAMOMILE 10g-0.35oz /10pk EXP 7/28",
+          "marca": "N/A",
+          "precio": "1.8",
+          "cat1": "Alimentos y Bebidas",
+          "cat2": "N/A",
+          "imagen": "https://www.pjdistributors.com/web/image/product.product/11773/image_1920?unique=da301b2"
+        },
+        "urls_categorias_muestra": [
+          "https://www.pjdistributors.com/es/shop/category/alimentos-y-bebidas-143",
+          "https://www.pjdistributors.com/es/shop/category/candles-incense-more-136",
+          "https://www.pjdistributors.com/es/shop/category/cleaning-laundry-137",
+          "https://www.pjdistributors.com/es/shop/category/personal-care-114",
+          "https://www.pjdistributors.com/es/shop/category/perfumes-111",
+          "https://www.pjdistributors.com/es/shop/category/houseware-133",
+          "https://www.pjdistributors.com/es/shop/category/medicine-135",
+          "https://www.pjdistributors.com/es/shop/category/pest-control-125",
+          "https://www.pjdistributors.com/es/shop/category/general-merchandise-134"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -246403,6 +246749,542 @@
         "7799059011497": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://unmundodecosas.com.ar/productos/armatron-n-1-transformable-x-31-piezas/",
+      "dominio": "unmundodecosas.com.ar",
+      "dominio_raiz": "unmundodecosas.com.ar",
+      "ean_buscado": "7797336007539",
+      "producto_referencia": "Juego de bloques Armatron transformable 1 colono",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7797336007539"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7797336007539",
+          "producto": "Juego de bloques Armatron transformable 1 colono",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7797336007539": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://tienda.jugueteriaploppy.com.ar/bloques-varios-y-bloques-madera/156753-01-0753-armatron-nro-1-transformable.html",
+      "dominio": "tienda.jugueteriaploppy.com.ar",
+      "dominio_raiz": "jugueteriaploppy.com.ar",
+      "ean_buscado": "7797336007539",
+      "producto_referencia": "Juego de bloques Armatron transformable 1 colono",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7797336007539"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7797336007539",
+          "producto": "Juego de bloques Armatron transformable 1 colono",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7797336007539": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://tsmxsupermarket.com/products/mlm-1426253901-shampoo-con-tinte-just-for-men-formula-original-larga-duracion-castano-claro-h25-66ml-jm",
+      "dominio": "tsmxsupermarket.com",
+      "dominio_raiz": "tsmxsupermarket.com",
+      "ean_buscado": "7501080111028",
+      "producto_referencia": "Tinte colorante en shampoo Just For Men castaño claro 60 cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7501080111028"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7501080111028",
+          "producto": "Tinte colorante en shampoo Just For Men castaño claro 60 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7501080111028": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.grupofarma.com.ar/shop/product/just-for-men-tintura-en-shampoo-color-castano-claro-WS3542367",
+      "dominio": "www.grupofarma.com.ar",
+      "dominio_raiz": "grupofarma.com.ar",
+      "ean_buscado": "7501080111028",
+      "producto_referencia": "Tinte colorante en shampoo Just For Men castaño claro 60 cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7501080111028"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7501080111028",
+          "producto": "Tinte colorante en shampoo Just For Men castaño claro 60 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7501080111028": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.redcolon.com.ar/shop/product/just-for-men-tintura-en-shampoo-color-castano-claro-WS2732246",
+      "dominio": "www.redcolon.com.ar",
+      "dominio_raiz": "redcolon.com.ar",
+      "ean_buscado": "7501080111028",
+      "producto_referencia": "Tinte colorante en shampoo Just For Men castaño claro 60 cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7501080111028"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7501080111028",
+          "producto": "Tinte colorante en shampoo Just For Men castaño claro 60 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7501080111028": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://atomoconviene.com/atomo-ecommerce/vino-blanco/54165-vino-varietal-dante-robino-chardonay-750-cc---7790717151104.html",
+      "dominio": "atomoconviene.com",
+      "dominio_raiz": "atomoconviene.com",
+      "ean_buscado": "7790717151104",
+      "producto_referencia": "Vino Dante Robino Chardonnay X 750 Cc",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790717151104"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790717151104",
+          "producto": "Vino Dante Robino Chardonnay X 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790717151104": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/tintura-nutrisse-kit-80-nectar-rubio-claro",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7899706115391",
+      "producto_referencia": "Tintura permanente Garnier Nutrisse tono 80 1 u",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7899706115391"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7899706115391",
+          "producto": "Tintura permanente Garnier Nutrisse tono 80 1 u",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7899706115391": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.grupofarma.com.ar/shop/product/garnier-nutrisse-coloracion-en-crema-80-nectar-WS3540733",
+      "dominio": "www.grupofarma.com.ar",
+      "dominio_raiz": "grupofarma.com.ar",
+      "ean_buscado": "7899706115391",
+      "producto_referencia": "Tintura permanente Garnier Nutrisse tono 80 1 u",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7899706115391"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7899706115391",
+          "producto": "Tintura permanente Garnier Nutrisse tono 80 1 u",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7899706115391": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.libreriadonquijote.com.ar/productos/yu-gi-oh-20/",
+      "dominio": "www.libreriadonquijote.com.ar",
+      "dominio_raiz": "libreriadonquijote.com.ar",
+      "ean_buscado": "9786075780719",
+      "producto_referencia": "Manga Yu-Gi-Oh 20",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786075780719"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786075780719",
+          "producto": "Manga Yu-Gi-Oh 20",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786075780719": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/el-libro-negro-deep-web-y-horror-cosmico-dross/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9789508701534",
+      "producto_referencia": "Libro El Libro Negro - Ángel David Revilla",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789508701534"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789508701534",
+          "producto": "Libro El Libro Negro - Ángel David Revilla",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789508701534": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.pjdistributors.com/es/shop/7798008296756-tea-chamomile-10g-0-35oz-10pk-exp-7-28-15030",
+      "dominio": "www.pjdistributors.com",
+      "dominio_raiz": "pjdistributors.com",
+      "ean_buscado": "7798008296756",
+      "producto_referencia": "Te De Manzanilla Saint Gottard 10 Ud",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798008296756"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798008296756",
+          "producto": "Te De Manzanilla Saint Gottard 10 Ud",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798008296756": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://atomoconviene.com/atomo-ecommerce/te-y-mate-cocido-/42578-te-saint-gottard-manzanilla-sg-10-saquitos--7798008296756.html",
+      "dominio": "atomoconviene.com",
+      "dominio_raiz": "atomoconviene.com",
+      "ean_buscado": "7798008296756",
+      "producto_referencia": "Te De Manzanilla Saint Gottard 10 Ud",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798008296756"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798008296756",
+          "producto": "Te De Manzanilla Saint Gottard 10 Ud",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798008296756": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://solymarhogar.com.ar/product/parlante-auto-philco-spo2765-redondo-6-5-2-vias-250w-negro-negro/",
+      "dominio": "solymarhogar.com.ar",
+      "dominio_raiz": "solymarhogar.com.ar",
+      "ean_buscado": "7799111679801",
+      "producto_referencia": "Parlante Para Auto Car Speakers Philco Spo2765",
+      "rubro": "Automotor > Accesorios Automotor",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799111679801"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799111679801",
+          "producto": "Parlante Para Auto Car Speakers Philco Spo2765",
+          "rubro": "Automotor > Accesorios Automotor",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799111679801": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
