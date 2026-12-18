@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T14:51:33.341056+00:00",
-  "total_eans_buscados": 7988,
-  "total_urls_candidatas_visitadas": 49323,
-  "total_urls_con_ean_verificado": 5748,
+  "updated_at": "2026-12-18T15:07:09.074370+00:00",
+  "total_eans_buscados": 8028,
+  "total_urls_candidatas_visitadas": 49382,
+  "total_urls_con_ean_verificado": 5751,
   "total_tiendas_distintas": 1018,
   "total_urls_en_revision": 159,
   "total_urls_descartadas": 1719,
@@ -8898,7 +8898,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 154,
+      "cantidad_urls_verificadas": 155,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -11208,6 +11208,28 @@
           ],
           "evidencia_ean": {
             "7790130000225": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/anana-molto-en-rodajas-565g",
+          "ean": "7798138551664",
+          "eans_asociados": [
+            "7798138551664"
+          ],
+          "producto": "Ananá en rodajas Molto 565 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798138551664": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -27855,7 +27877,7 @@
     {
       "dominio": "superonline.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 44,
+      "cantidad_urls_verificadas": 45,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -28555,6 +28577,28 @@
           ],
           "evidencia_ean": {
             "7793147572808": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/salsa-oliva-premium-x-350-gr-la-campagnola",
+          "ean": "7790580144180",
+          "eans_asociados": [
+            "7790580144180"
+          ],
+          "producto": "Salsa la Campagnola Premium Oliva x 350gr",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580144180": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -41741,7 +41785,7 @@
     {
       "dominio": "puntodeventa.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 24,
+      "cantidad_urls_verificadas": 25,
       "ubicaciones_ean_detectadas": [
         "Atributo HTML",
         "JSON-LD (Schema.org)",
@@ -42105,6 +42149,27 @@
           ],
           "evidencia_ean": {
             "7791620187822": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://puntodeventa.ar/producto/salsa-lista-de-oliva-la-campagnola-350g/",
+          "ean": "7790580144180",
+          "eans_asociados": [
+            "7790580144180"
+          ],
+          "producto": "Salsa la Campagnola Premium Oliva x 350gr",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580144180": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -269006,6 +269071,131 @@
         "7791973017531": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://superonline.ar/p/salsa-oliva-premium-x-350-gr-la-campagnola",
+      "dominio": "superonline.ar",
+      "dominio_raiz": "superonline.ar",
+      "ean_buscado": "7790580144180",
+      "producto_referencia": "Salsa la Campagnola Premium Oliva x 350gr",
+      "rubro": "Almacén > Salsas y Tomates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580144180"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580144180",
+          "producto": "Salsa la Campagnola Premium Oliva x 350gr",
+          "rubro": "Almacén > Salsas y Tomates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580144180": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://puntodeventa.ar/producto/salsa-lista-de-oliva-la-campagnola-350g/",
+      "dominio": "puntodeventa.ar",
+      "dominio_raiz": "puntodeventa.ar",
+      "ean_buscado": "7790580144180",
+      "producto_referencia": "Salsa la Campagnola Premium Oliva x 350gr",
+      "rubro": "Almacén > Salsas y Tomates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580144180"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580144180",
+          "producto": "Salsa la Campagnola Premium Oliva x 350gr",
+          "rubro": "Almacén > Salsas y Tomates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580144180": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/anana-molto-en-rodajas-565g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7798138551664",
+      "producto_referencia": "Ananá en rodajas Molto 565 g",
+      "rubro": "Almacén > Conservas y Encurtidos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798138551664"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798138551664",
+          "producto": "Ananá en rodajas Molto 565 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798138551664": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
