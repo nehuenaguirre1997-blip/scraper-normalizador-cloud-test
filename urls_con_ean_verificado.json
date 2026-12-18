@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T10:13:39.942554+00:00",
-  "total_eans_buscados": 7268,
-  "total_urls_candidatas_visitadas": 47107,
-  "total_urls_con_ean_verificado": 5584,
-  "total_tiendas_distintas": 1006,
+  "updated_at": "2026-12-18T10:36:13.919275+00:00",
+  "total_eans_buscados": 7308,
+  "total_urls_candidatas_visitadas": 47258,
+  "total_urls_con_ean_verificado": 5595,
+  "total_tiendas_distintas": 1007,
   "total_urls_en_revision": 159,
-  "total_urls_descartadas": 1716,
+  "total_urls_descartadas": 1717,
   "tiendas_agrupadas": [
     {
       "dominio": "super-uno.com.ar",
@@ -8722,7 +8722,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 150,
+      "cantidad_urls_verificadas": 151,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -10944,6 +10944,28 @@
           ],
           "evidencia_ean": {
             "7798138552340": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/gaseosa-manaos-guarana-2-25l",
+          "ean": "7798113301345",
+          "eans_asociados": [
+            "7798113301345"
+          ],
+          "producto": "Gaseosa granadina Guaraná 2,25 lts",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798113301345": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -43067,331 +43089,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "borrachines.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 20,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://borrachines.com.ar/producto/santa-julia-reserva-malbec-750ml/",
-          "ean": "7791728247671",
-          "producto": "Vino Tinto Santa Julia Reserva Malbec 750ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/havana-club-3-anos-750ml/",
-          "ean": "7792410532433",
-          "producto": "Ron Havana Club Blanco 750cc",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/saint-felicien-malbec-750ml/",
-          "ean": "7794450088581",
-          "producto": "Vino Tinto Saint Felicien Malbec 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/nieto-senetiner-extra-brut-750ml/",
-          "ean": "7790070761033",
-          "producto": "Espumante Nieto Senetiner Extra Brut 750 Ml",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/emilia-dulce-natural-rose-malbec-750ml/",
-          "ean": "7790070760739",
-          "producto": "Vino Malbec Rose Emilia 750 Ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/smirnoff-clasico-n21-triple-destilled-700ml/",
-          "ean": "7791250001345",
-          "producto": "Vodka Smirnoff 700 Ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/vino-tinto-alma-mora-syrah-750ml-finca-las-moras/",
-          "ean": "7790240042092",
-          "producto": "Vino Tinto Alma Mora Syrah 750 Ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/smirnoff-raspberry-700ml/",
-          "ean": "7791250001871",
-          "producto": "Vodka Smirnoff Raspberry 700 Ml Vodka Sabor Raspberry 700 Ml Smirnoff",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/carpano-rosso-classico-950ml/",
-          "ean": "7790290008192",
-          "producto": "Vermouth Rosso 950 Ml Carpano Vermouth Carpano Rosso 950 Ml",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/vino-tinto-san-felipe-roble-cabernet-sauvignon-750ml-mendoza/",
-          "ean": "7790577002400",
-          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/estiba-malbec-750ml/",
-          "ean": "7794450090959",
-          "producto": "Vino Tinto Estiba I Malbec 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/martini-rosso-l-1000ml/",
-          "ean": "7790950134810",
-          "producto": "Aperitivo Martini rosso 1 l",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/paz-vinedos-antiguos-malbec-750ml/",
-          "ean": "7790240093780",
-          "producto": "Vino tinto Malbec Paz 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/la-linda-malbec-750ml/",
-          "ean": "7791203003341",
-          "eans_asociados": [
-            "7791203003341"
-          ],
-          "producto": "Vino tinto Malbec La Linda en botella 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791203003341": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/gran-oporto-crotta-750ml/",
-          "ean": "7794068001057",
-          "eans_asociados": [
-            "7794068001057"
-          ],
-          "producto": "Vino oporto Crotta 750 cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794068001057": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/sottano-reserva-malbec-750ml/",
-          "ean": "7798127630134",
-          "eans_asociados": [
-            "7798127630134"
-          ],
-          "producto": "Vino Tinto Malbec 750 Ml Sottano",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798127630134": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/alamos-vino-cabernet-sauvignon-750ml/",
-          "ean": "7794450000798",
-          "eans_asociados": [
-            "7794450000798"
-          ],
-          "producto": "Vino tinto Cabernet Sauvignon Álamos Selección de Viñedos 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794450000798": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/salentein-reserva-chardonnay-750ml/",
-          "ean": "7798074865252",
-          "eans_asociados": [
-            "7798074865252"
-          ],
-          "producto": "Vino blanco Chardonnay Salentein reserva 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798074865252": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/montchenot-gran-reserva-blend-5-anos-750ml/",
-          "ean": "7790336034192",
-          "eans_asociados": [
-            "7790336034192"
-          ],
-          "producto": "Vino Tto. Montchenot 5 Años",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790336034192": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://borrachines.com.ar/producto/mingo-hard-seltzer-coctel-maracuya-guayaba-y-coriandro-355ml/",
-          "ean": "7791540053955",
-          "eans_asociados": [
-            "7791540053955"
-          ],
-          "producto": "Hard seltzer Mingo maracuya gua. y coria. 355 cc",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791540053955": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790577002400",
-          "nombre": "Vino Tinto San Felipe Roble Cabernet Sauvignon 750ml Mendoza",
-          "marca": "San Felipe",
-          "precio": "6300.63",
-          "cat1": "CEPAS",
-          "cat2": "Cabernet Sauvignon",
-          "imagen": "https://borrachines.com.ar/wp-content/uploads/Vino-Tinto-San-Felipe-Roble-Cabernet-Sauvignon-750ml-WEB-jpg.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://borrachines.com.ar/categoria-producto/aguas/",
-          "https://borrachines.com.ar/categoria-producto/combos/",
-          "https://borrachines.com.ar/categoria-producto/vinos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "unmundodecosas.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 20,
+      "cantidad_urls_verificadas": 21,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -43733,6 +43433,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/simball-goma-de-borrar-ollie-x-2-unidades/",
+          "ean": "7798184712651",
+          "eans_asociados": [
+            "7798184712651"
+          ],
+          "producto": "Goma Simball",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798184712651": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -43758,7 +43479,7 @@
     {
       "dominio": "supercrazy.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 20,
+      "cantidad_urls_verificadas": 21,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -44023,6 +43744,26 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercrazy.com.ar/product/contenedor-de-vidrio-hermetico-hudson-1520ml/",
+          "ean": "7798319217372",
+          "eans_asociados": [
+            "7798319217372"
+          ],
+          "producto": "Contenedor Hermético Vidrio 1520 Ml 22 x 16.4 x 6.6 Cm 1 Un Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798319217372": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -44042,6 +43783,730 @@
           "https://supercrazy.com.ar/product-category/quesos-y-fiambres/",
           "https://supercrazy.com.ar/product-category/quesos-y-fiambres/quesos/",
           "https://supercrazy.com.ar/product-category/quesos-y-fiambres/quesos/quesos-untables/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "borrachines.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 20,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://borrachines.com.ar/producto/santa-julia-reserva-malbec-750ml/",
+          "ean": "7791728247671",
+          "producto": "Vino Tinto Santa Julia Reserva Malbec 750ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/havana-club-3-anos-750ml/",
+          "ean": "7792410532433",
+          "producto": "Ron Havana Club Blanco 750cc",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/saint-felicien-malbec-750ml/",
+          "ean": "7794450088581",
+          "producto": "Vino Tinto Saint Felicien Malbec 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/nieto-senetiner-extra-brut-750ml/",
+          "ean": "7790070761033",
+          "producto": "Espumante Nieto Senetiner Extra Brut 750 Ml",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/emilia-dulce-natural-rose-malbec-750ml/",
+          "ean": "7790070760739",
+          "producto": "Vino Malbec Rose Emilia 750 Ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/smirnoff-clasico-n21-triple-destilled-700ml/",
+          "ean": "7791250001345",
+          "producto": "Vodka Smirnoff 700 Ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/vino-tinto-alma-mora-syrah-750ml-finca-las-moras/",
+          "ean": "7790240042092",
+          "producto": "Vino Tinto Alma Mora Syrah 750 Ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/smirnoff-raspberry-700ml/",
+          "ean": "7791250001871",
+          "producto": "Vodka Smirnoff Raspberry 700 Ml Vodka Sabor Raspberry 700 Ml Smirnoff",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/carpano-rosso-classico-950ml/",
+          "ean": "7790290008192",
+          "producto": "Vermouth Rosso 950 Ml Carpano Vermouth Carpano Rosso 950 Ml",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/vino-tinto-san-felipe-roble-cabernet-sauvignon-750ml-mendoza/",
+          "ean": "7790577002400",
+          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/estiba-malbec-750ml/",
+          "ean": "7794450090959",
+          "producto": "Vino Tinto Estiba I Malbec 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/martini-rosso-l-1000ml/",
+          "ean": "7790950134810",
+          "producto": "Aperitivo Martini rosso 1 l",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/paz-vinedos-antiguos-malbec-750ml/",
+          "ean": "7790240093780",
+          "producto": "Vino tinto Malbec Paz 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/la-linda-malbec-750ml/",
+          "ean": "7791203003341",
+          "eans_asociados": [
+            "7791203003341"
+          ],
+          "producto": "Vino tinto Malbec La Linda en botella 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791203003341": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/gran-oporto-crotta-750ml/",
+          "ean": "7794068001057",
+          "eans_asociados": [
+            "7794068001057"
+          ],
+          "producto": "Vino oporto Crotta 750 cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794068001057": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/sottano-reserva-malbec-750ml/",
+          "ean": "7798127630134",
+          "eans_asociados": [
+            "7798127630134"
+          ],
+          "producto": "Vino Tinto Malbec 750 Ml Sottano",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798127630134": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/alamos-vino-cabernet-sauvignon-750ml/",
+          "ean": "7794450000798",
+          "eans_asociados": [
+            "7794450000798"
+          ],
+          "producto": "Vino tinto Cabernet Sauvignon Álamos Selección de Viñedos 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794450000798": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/salentein-reserva-chardonnay-750ml/",
+          "ean": "7798074865252",
+          "eans_asociados": [
+            "7798074865252"
+          ],
+          "producto": "Vino blanco Chardonnay Salentein reserva 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798074865252": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/montchenot-gran-reserva-blend-5-anos-750ml/",
+          "ean": "7790336034192",
+          "eans_asociados": [
+            "7790336034192"
+          ],
+          "producto": "Vino Tto. Montchenot 5 Años",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790336034192": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/mingo-hard-seltzer-coctel-maracuya-guayaba-y-coriandro-355ml/",
+          "ean": "7791540053955",
+          "eans_asociados": [
+            "7791540053955"
+          ],
+          "producto": "Hard seltzer Mingo maracuya gua. y coria. 355 cc",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791540053955": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790577002400",
+          "nombre": "Vino Tinto San Felipe Roble Cabernet Sauvignon 750ml Mendoza",
+          "marca": "San Felipe",
+          "precio": "6300.63",
+          "cat1": "CEPAS",
+          "cat2": "Cabernet Sauvignon",
+          "imagen": "https://borrachines.com.ar/wp-content/uploads/Vino-Tinto-San-Felipe-Roble-Cabernet-Sauvignon-750ml-WEB-jpg.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://borrachines.com.ar/categoria-producto/aguas/",
+          "https://borrachines.com.ar/categoria-producto/combos/",
+          "https://borrachines.com.ar/categoria-producto/vinos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "karukinkaushuaia.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 20,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/6939236352918/",
+          "ean": "6939236352918",
+          "producto": "Botella Para Liquido Verde 740ml Stanley",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7791203000791/",
+          "ean": "7791203000791",
+          "producto": "Vino Luigi Bosca Gewurztraiminer Botella 500 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133019975/",
+          "ean": "7799133019975",
+          "producto": "Cartuchera Eva Hello Kitty Mooving",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7792756200744/",
+          "ean": "7792756200744",
+          "producto": "Vino Henry Bot-750-cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198931210/",
+          "ean": "7793198931210",
+          "producto": "Crayones De Cera 12 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198811024/",
+          "ean": "7793198811024",
+          "eans_asociados": [
+            "7793198811024"
+          ],
+          "producto": "Maximarcadores Escolares 10 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7793198811024": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133000713/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7754111029766/",
+          "ean": "7754111029766",
+          "eans_asociados": [
+            "7754111029766"
+          ],
+          "producto": "Marcador Faber Castell supersoft x 20 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7754111029766": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133025464/",
+          "ean": "7799133025464",
+          "eans_asociados": [
+            "7799133025464"
+          ],
+          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133025464": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7794008128806/",
+          "ean": "7794008128806",
+          "eans_asociados": [
+            "7794008128806"
+          ],
+          "producto": "Muñeco Stitch 24cm Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794008128806": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/4710268260653/",
+          "ean": "4710268260653",
+          "eans_asociados": [
+            "4710268260653"
+          ],
+          "producto": "Mouse Bluetooth GENIUS NX-8000S Blanco",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "4710268260653": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7794635012424/",
+          "ean": "7794635012424",
+          "eans_asociados": [
+            "7794635012424"
+          ],
+          "producto": "Juego Didactico Ruibal Infantil Trabado Caja X 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794635012424": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133037368/",
+          "ean": "7799133037368",
+          "eans_asociados": [
+            "7799133037368"
+          ],
+          "producto": "Sobre A4 Con Botón 1u Surtido",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133037368": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133008641/",
+          "ean": "7799133008641",
+          "eans_asociados": [
+            "7799133008641"
+          ],
+          "producto": "Cartuchera Eva Afa Mooving",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133008641": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7798179251509/",
+          "ean": "7798179251509",
+          "eans_asociados": [
+            "7798179251509"
+          ],
+          "producto": "Etiquetas Avery Futbol Mundial 3 Und-s/e",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798179251509": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7792564019026/",
+          "ean": "7792564019026",
+          "eans_asociados": [
+            "7792564019026"
+          ],
+          "producto": "Talonario Husares Ch Recibí",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792564019026": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133017308/",
+          "ean": "7799133017308",
+          "eans_asociados": [
+            "7799133017308"
+          ],
+          "producto": "Separador Mooving N° 3 6 U Garden",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133017308": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/3154148610137/",
+          "ean": "3154148610137",
+          "eans_asociados": [
+            "3154148610137"
+          ],
+          "producto": "Crayones de Cera Maped Color'Peps Triangulares x 24 Un Crayones Cera X 24 Maped Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "3154148610137": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7798445702070/",
+          "ean": "7798445702070",
+          "eans_asociados": [
+            "7798445702070"
+          ],
+          "producto": "Set Colección Stikers Wero Minions 2piezas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798445702070": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/8003299490202/",
+          "ean": "8003299490202",
+          "eans_asociados": [
+            "8003299490202"
+          ],
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8003299490202": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6939236352918",
+          "nombre": "BOTELLA STANLEY P/LIQUIDO VERDE 740ML",
+          "marca": "STANLEY",
+          "precio": "96600",
+          "cat1": "Regalería",
+          "cat2": "Bazar",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/005/884/567/products/verde-1-0b2452aad5769ca93217443804543405-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.karukinkaushuaia.com.ar/regaleria/",
+          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/",
+          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/stanley/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -45631,85 +46096,116 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "karukinkaushuaia.com.ar",
-      "plataforma": "Tienda Nube",
+      "dominio": "bazartotal.com.ar",
+      "plataforma": "Next.js / React",
       "cantidad_urls_verificadas": 19,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
-        "Meta tag"
+        "Meta tag",
+        "Texto visible HTML"
       ],
       "urls_muestra": [
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/6939236352918/",
-          "ean": "6939236352918",
-          "producto": "Botella Para Liquido Verde 740ml Stanley",
+          "url": "https://bazartotal.com.ar/p/chef-sacacorcho-doble-aleta-723-cx12-4260",
+          "ean": "7798005437237",
+          "producto": "Sacacorcho Chef Doble Aleta",
           "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7791203000791/",
-          "ean": "7791203000791",
-          "producto": "Vino Luigi Bosca Gewurztraiminer Botella 500 Cc",
-          "rubro": "Bebidas > Vinos",
+          "url": "https://bazartotal.com.ar/p/yoly-bell-bebe-33cm-banando-160-c-c-x4-728",
+          "ean": "7793602001607",
+          "producto": "Mi Bebe Chico",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133019975/",
-          "ean": "7799133019975",
-          "producto": "Cartuchera Eva Hello Kitty Mooving",
-          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "url": "https://bazartotal.com.ar/p/crom-vertedor-despolvillador-doble-4564",
+          "ean": "7797232098365",
+          "producto": "Vertedor Despolvillador Doble Surtido x 1 Un Crom",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7792756200744/",
-          "ean": "7792756200744",
-          "producto": "Vino Henry Bot-750-cc",
-          "rubro": "Bebidas > Vinos",
+          "url": "https://bazartotal.com.ar/p/loekemeyer-abrelatas-a-manija-cx6-4232",
+          "ean": "7795587005014",
+          "producto": "Abrelatas con Manija Acero Inoxidable 7 Cm x 16 Cm x 1 Un Loekemeyer",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198931210/",
-          "ean": "7793198931210",
-          "producto": "Crayones De Cera 12 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "url": "https://bazartotal.com.ar/p/hudson-design-cuchillo-para-pan-8-20cm-41324",
+          "ean": "7798319216320",
+          "producto": "Cuchillo Pan Línea Design X1 U Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198811024/",
-          "ean": "7793198811024",
+          "url": "https://bazartotal.com.ar/p/volturno-cafetera-clasica-9-pocillos-3982",
+          "ean": "7793414000034",
+          "producto": "Cafetera Con 9 Posillos X Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/days-vertedor-antigoteo-170cc-cx36-2888",
+          "ean": "7798441204714",
+          "producto": "Vertedor Anti Goteo 170 Cc",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/carol-set-olla-7-6l-colapasta-vaporiera-5040",
+          "ean": "7792281800044",
           "eans_asociados": [
-            "7793198811024"
+            "7792281800044"
           ],
-          "producto": "Maximarcadores Escolares 10 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "producto": "Olla Carol Acero Inoxidable 23.5 Cm. X 3 Un",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7793198811024": {
+            "7792281800044": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45717,20 +46213,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133000713/",
-          "ean": "7799133000713",
+          "url": "https://bazartotal.com.ar/p/jovifel-parrilla-pleg-gde-56x48-c-grase-862",
+          "ean": "7795722021022",
           "eans_asociados": [
-            "7799133000713"
+            "7795722021022"
           ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "producto": "Parrilla Jovifel Gde.plegable Enlozado Tipo Plegable Grande Articulo Ii 2102",
+          "rubro": "Hogar y Bazar > Parrilla, Carbón y Leña",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7799133000713": {
+            "7795722021022": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45738,20 +46235,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7754111029766/",
-          "ean": "7754111029766",
+          "url": "https://bazartotal.com.ar/p/nadir-brunello-copa-champagne-200ml-cx12-30160",
+          "ean": "7891155047155",
           "eans_asociados": [
-            "7754111029766"
+            "7891155047155"
           ],
-          "producto": "Marcador Faber Castell supersoft x 20 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "producto": "Copa Champagne Brunello Transparente Vidrio 225 Ml 23,5 Cm Nadir",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7754111029766": {
+            "7891155047155": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45759,20 +46257,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133025464/",
-          "ean": "7799133025464",
+          "url": "https://bazartotal.com.ar/p/tramontina-turim-negro-bateria-7pzas-5585",
+          "ean": "7891112203266",
           "eans_asociados": [
-            "7799133025464"
+            "7891112203266"
           ],
-          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "producto": "Juego De Ollas Tramontina X1",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7799133025464": {
+            "7891112203266": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45780,20 +46279,65 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7794008128806/",
-          "ean": "7794008128806",
+          "url": "https://bazartotal.com.ar/p/hudson-design-cuchillo-cheff-7-18cm-41318",
+          "ean": "7798319216290",
           "eans_asociados": [
-            "7794008128806"
+            "7798319216290"
           ],
-          "producto": "Muñeco Stitch 24cm Tapimovil",
+          "producto": "Cuchillo Cheff Línea Design 7 X1 U Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798319216290": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/hudson-daily-panquequera-antiadher-22cm-41481",
+          "ean": "7798319218072",
+          "eans_asociados": [
+            "7798319218072"
+          ],
+          "producto": "Panquequera Antiadherente 22 Cm x 1 Un Daily Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798319218072": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/duravit-masas-x-1-704-cx48-488",
+          "ean": "7792435007046",
+          "eans_asociados": [
+            "7792435007046"
+          ],
+          "producto": "Masa Duravit 1 U",
           "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7794008128806": {
+            "7792435007046": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45801,41 +46345,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/4710268260653/",
-          "ean": "4710268260653",
+          "url": "https://bazartotal.com.ar/p/duravit-camion-bombero-28cm-650-cx12-442",
+          "ean": "7792435006506",
           "eans_asociados": [
-            "4710268260653"
+            "7792435006506"
           ],
-          "producto": "Mouse Bluetooth GENIUS NX-8000S Blanco",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "4710268260653": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7794635012424/",
-          "ean": "7794635012424",
-          "eans_asociados": [
-            "7794635012424"
-          ],
-          "producto": "Juego Didactico Ruibal Infantil Trabado Caja X 1 U",
+          "producto": "Camión bombero Duravit",
           "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7794635012424": {
+            "7792435006506": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45843,20 +46367,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133037368/",
-          "ean": "7799133037368",
+          "url": "https://bazartotal.com.ar/p/crom-campana-translucida-red-30cm-cx10-1182",
+          "ean": "7797232002058",
           "eans_asociados": [
-            "7799133037368"
+            "7797232002058"
           ],
-          "producto": "Sobre A4 Con Botón 1u Surtido",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "producto": "Campana Translúcida ø 30 Cm Crom Campana Translúcida ø 30 Cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7799133037368": {
+            "7797232002058": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45864,20 +46389,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133008641/",
-          "ean": "7799133008641",
+          "url": "https://bazartotal.com.ar/p/hudson-pava-acero-inox-2-5lts-negra-41273",
+          "ean": "7798459291867",
           "eans_asociados": [
-            "7799133008641"
+            "7798459291867"
           ],
-          "producto": "Cartuchera Eva Afa Mooving",
-          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "producto": "Pava Negra 2,5 Lts Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7799133008641": {
+            "7798459291867": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45885,20 +46411,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7798179251509/",
-          "ean": "7798179251509",
+          "url": "https://bazartotal.com.ar/p/hudson-cont-vid-t-herm-145x104x47-370ml-41430",
+          "ean": "7798319217341",
           "eans_asociados": [
-            "7798179251509"
+            "7798319217341"
           ],
-          "producto": "Etiquetas Avery Futbol Mundial 3 Und-s/e",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "producto": "Contenedor Hermético Vidrio 370 Ml 14.5 x 10.4 x 4.7 Cm x 1 Un Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7798179251509": {
+            "7798319217341": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45906,83 +46433,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7792564019026/",
-          "ean": "7792564019026",
+          "url": "https://bazartotal.com.ar/p/hudson-cont-vid-t-herm-220x164x66-1520ml-41433",
+          "ean": "7798319217372",
           "eans_asociados": [
-            "7792564019026"
+            "7798319217372"
           ],
-          "producto": "Talonario Husares Ch Recibí",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "producto": "Contenedor Hermético Vidrio 1520 Ml 22 x 16.4 x 6.6 Cm 1 Un Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7792564019026": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133017308/",
-          "ean": "7799133017308",
-          "eans_asociados": [
-            "7799133017308"
-          ],
-          "producto": "Separador Mooving N° 3 6 U Garden",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133017308": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/3154148610137/",
-          "ean": "3154148610137",
-          "eans_asociados": [
-            "3154148610137"
-          ],
-          "producto": "Crayones de Cera Maped Color'Peps Triangulares x 24 Un Crayones Cera X 24 Maped Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "3154148610137": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7798445702070/",
-          "ean": "7798445702070",
-          "eans_asociados": [
-            "7798445702070"
-          ],
-          "producto": "Set Colección Stikers Wero Minions 2piezas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798445702070": {
+            "7798319217372": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -45995,18 +46460,17 @@
         "motivo_descarte": "",
         "estrategia_recomendada": "json_ld",
         "campos_detectados": {
-          "ean": "6939236352918",
-          "nombre": "BOTELLA STANLEY P/LIQUIDO VERDE 740ML",
-          "marca": "STANLEY",
-          "precio": "96600",
-          "cat1": "Regalería",
-          "cat2": "Bazar",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/005/884/567/products/verde-1-0b2452aad5769ca93217443804543405-480-0.webp"
+          "ean": "7798005437237",
+          "nombre": "Chef Sacacorcho Doble Aleta (723) CX12",
+          "marca": "Chef",
+          "precio": "9496.00",
+          "cat1": "Sacacorchos",
+          "cat2": "Vasos, copas",
+          "imagen": "https://fotos.bazartotal.com.ar/products/4260/1200.webp?v=mx3l13wu"
         },
         "urls_categorias_muestra": [
-          "https://www.karukinkaushuaia.com.ar/regaleria/",
-          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/",
-          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/stanley/"
+          "/catalogo",
+          "/c/vasos-copas-y-bar"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -46669,364 +47133,6 @@
           "/shop/cuidado-de-salud-PC52394",
           "/shop/cuidado-personal-PC52367",
           "/shop/dermocosmetica-PC52378"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "bazartotal.com.ar",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 18,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://bazartotal.com.ar/p/chef-sacacorcho-doble-aleta-723-cx12-4260",
-          "ean": "7798005437237",
-          "producto": "Sacacorcho Chef Doble Aleta",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/yoly-bell-bebe-33cm-banando-160-c-c-x4-728",
-          "ean": "7793602001607",
-          "producto": "Mi Bebe Chico",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/crom-vertedor-despolvillador-doble-4564",
-          "ean": "7797232098365",
-          "producto": "Vertedor Despolvillador Doble Surtido x 1 Un Crom",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/loekemeyer-abrelatas-a-manija-cx6-4232",
-          "ean": "7795587005014",
-          "producto": "Abrelatas con Manija Acero Inoxidable 7 Cm x 16 Cm x 1 Un Loekemeyer",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-design-cuchillo-para-pan-8-20cm-41324",
-          "ean": "7798319216320",
-          "producto": "Cuchillo Pan Línea Design X1 U Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/volturno-cafetera-clasica-9-pocillos-3982",
-          "ean": "7793414000034",
-          "producto": "Cafetera Con 9 Posillos X Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/days-vertedor-antigoteo-170cc-cx36-2888",
-          "ean": "7798441204714",
-          "producto": "Vertedor Anti Goteo 170 Cc",
-          "rubro": "Hogar y Bazar > Organización del Hogar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/carol-set-olla-7-6l-colapasta-vaporiera-5040",
-          "ean": "7792281800044",
-          "eans_asociados": [
-            "7792281800044"
-          ],
-          "producto": "Olla Carol Acero Inoxidable 23.5 Cm. X 3 Un",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792281800044": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/jovifel-parrilla-pleg-gde-56x48-c-grase-862",
-          "ean": "7795722021022",
-          "eans_asociados": [
-            "7795722021022"
-          ],
-          "producto": "Parrilla Jovifel Gde.plegable Enlozado Tipo Plegable Grande Articulo Ii 2102",
-          "rubro": "Hogar y Bazar > Parrilla, Carbón y Leña",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795722021022": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/nadir-brunello-copa-champagne-200ml-cx12-30160",
-          "ean": "7891155047155",
-          "eans_asociados": [
-            "7891155047155"
-          ],
-          "producto": "Copa Champagne Brunello Transparente Vidrio 225 Ml 23,5 Cm Nadir",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891155047155": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/tramontina-turim-negro-bateria-7pzas-5585",
-          "ean": "7891112203266",
-          "eans_asociados": [
-            "7891112203266"
-          ],
-          "producto": "Juego De Ollas Tramontina X1",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891112203266": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-design-cuchillo-cheff-7-18cm-41318",
-          "ean": "7798319216290",
-          "eans_asociados": [
-            "7798319216290"
-          ],
-          "producto": "Cuchillo Cheff Línea Design 7 X1 U Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798319216290": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-daily-panquequera-antiadher-22cm-41481",
-          "ean": "7798319218072",
-          "eans_asociados": [
-            "7798319218072"
-          ],
-          "producto": "Panquequera Antiadherente 22 Cm x 1 Un Daily Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798319218072": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/duravit-masas-x-1-704-cx48-488",
-          "ean": "7792435007046",
-          "eans_asociados": [
-            "7792435007046"
-          ],
-          "producto": "Masa Duravit 1 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435007046": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/duravit-camion-bombero-28cm-650-cx12-442",
-          "ean": "7792435006506",
-          "eans_asociados": [
-            "7792435006506"
-          ],
-          "producto": "Camión bombero Duravit",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435006506": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/crom-campana-translucida-red-30cm-cx10-1182",
-          "ean": "7797232002058",
-          "eans_asociados": [
-            "7797232002058"
-          ],
-          "producto": "Campana Translúcida ø 30 Cm Crom Campana Translúcida ø 30 Cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797232002058": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-pava-acero-inox-2-5lts-negra-41273",
-          "ean": "7798459291867",
-          "eans_asociados": [
-            "7798459291867"
-          ],
-          "producto": "Pava Negra 2,5 Lts Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798459291867": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-cont-vid-t-herm-145x104x47-370ml-41430",
-          "ean": "7798319217341",
-          "eans_asociados": [
-            "7798319217341"
-          ],
-          "producto": "Contenedor Hermético Vidrio 370 Ml 14.5 x 10.4 x 4.7 Cm x 1 Un Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798319217341": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798005437237",
-          "nombre": "Chef Sacacorcho Doble Aleta (723) CX12",
-          "marca": "Chef",
-          "precio": "9496.00",
-          "cat1": "Sacacorchos",
-          "cat2": "Vasos, copas",
-          "imagen": "https://fotos.bazartotal.com.ar/products/4260/1200.webp?v=mx3l13wu"
-        },
-        "urls_categorias_muestra": [
-          "/catalogo",
-          "/c/vasos-copas-y-bar"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -82133,6 +82239,306 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "toyplanet.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.toyplanet.com/products/playmobil-pirates-pirata-con-ballesta",
+          "ean": "4008789717955",
+          "producto": "Playmobil pirata con ballesta",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyplanet.com/products/pinypon-action-lancha-de-rescate-con-figura",
+          "ean": "8410779068507",
+          "eans_asociados": [
+            "8410779068507"
+          ],
+          "producto": "Figura Pinypon Caffaro Action Rescate Bote",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8410779068507": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyplanet.com/products/playmobil-velociraptor-dinos-71823",
+          "ean": "4008789718235",
+          "eans_asociados": [
+            "4008789718235"
+          ],
+          "producto": "Playmobil velociraptor",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4008789718235": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "4008789717955",
+          "nombre": "Playmobil Pirates Pirata con ballesta",
+          "marca": "Playmobil",
+          "precio": "null",
+          "cat1": "Juegos de Construcción",
+          "cat2": "Playmobil",
+          "imagen": "https://www.toyplanet.com/cdn/shop/files/TPPLY071795_1.png?v=1757435213&width=1920"
+        },
+        "urls_categorias_muestra": [
+          "/collections/todos-los-juguetes",
+          "/collections/primera-infancia",
+          "/collections/juguetes-de-bano",
+          "/collections/juguetes-de-tela",
+          "/collections/juguetes-infantiles",
+          "/collections/juguetes-infantiles-de-madera",
+          "/collections/triciclos-y-correpasillos",
+          "/collections/figuras-y-minimundos",
+          "/collections/figuras-de-accion",
+          "/collections/minimundos",
+          "/collections/squishies",
+          "/collections/juguetes-sorpresa",
+          "/collections/cartas-y-sobres-coleccionables",
+          "/collections/juegos-de-construccion",
+          "/collections/lego",
+          "/collections/playmobil",
+          "/collections/manualidades",
+          "/collections/slime",
+          "/collections/plastilina",
+          "/collections/creacion-objetos-y-bisuteria",
+          "/collections/juegos-de-dibujo-y-pintura",
+          "/collections/lettering",
+          "/collections/mundo-munecas",
+          "/collections/complementos-munecas",
+          "/collections/munecas-bebe",
+          "/collections/maniqui",
+          "/collections/munecas-reborn-y-de-coleccion",
+          "/collections/peluches",
+          "/collections/peluche"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cpadistributor.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://cpadistributor.com/en/toys/90677-pirate-with-crossbow-71795-playmobil-pirates-4008789717955.html",
+          "ean": "4008789717955",
+          "producto": "Playmobil pirata con ballesta",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/es/juguetes/90698-velociraptor-71823-playmobil-dinos-4008789718235.html",
+          "ean": "4008789718235",
+          "eans_asociados": [
+            "4008789718235"
+          ],
+          "producto": "Playmobil velociraptor",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4008789718235": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/en/toys/90698-velociraptor-71823-playmobil-dinosaurs-4008789718235.html",
+          "ean": "4008789718235",
+          "eans_asociados": [
+            "4008789718235"
+          ],
+          "producto": "Playmobil velociraptor",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4008789718235": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4008789717955",
+          "nombre": "Pirate with a crossbow",
+          "marca": "Playmobil",
+          "precio": "No detectado en fragmentos",
+          "cat1": "Toys",
+          "cat2": "Pirates",
+          "imagen": "No detectado en fragmentos"
+        },
+        "urls_categorias_muestra": [
+          "https://cpadistributor.com/en/741-educational-and-didactic-toys",
+          "https://cpadistributor.com/en/599-toys",
+          "https://cpadistributor.com/en/870-catalogs-and-consumables"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "larcolaio.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://larcolaio.com/products/alessi-alessi-set-alessi-tea-mug-e-cucciaino-con-scatola-regalo-ean-8003299490202",
+          "ean": "8003299490202",
+          "eans_asociados": [
+            "8003299490202"
+          ],
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003299490202": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://eu.larcolaio.com/products/alessi-alessi-set-alessi-tea-mug-e-cucciaino-con-scatola-regalo-ean-8003299490202",
+          "ean": "8003299490202",
+          "eans_asociados": [
+            "8003299490202"
+          ],
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003299490202": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://es.larcolaio.com/products/alessi-alessi-set-alessi-tea-mug-e-cucciaino-con-scatola-regalo-ean-8003299490202",
+          "ean": "8003299490202",
+          "eans_asociados": [
+            "8003299490202"
+          ],
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003299490202": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "8003299490202",
+          "nombre": "Alessi Set Alessi & Tea Mug e Cucciaino con Scatola Regalo",
+          "marca": "Alessi",
+          "precio": "31.50",
+          "cat1": "Tavola",
+          "cat2": "Posate e Accessori",
+          "imagen": "https://larcolaio.com/cdn/shop/files/7fff7575-c80f-4b4e-83c0-3e77c36f5688.jpg?v=1765188001&width=1500"
+        },
+        "urls_categorias_muestra": [
+          "https://larcolaio.com/collections/piatti-bicchieri-accessori-tavola",
+          "https://larcolaio.com/collections/posate-accessori-tavola",
+          "https://larcolaio.com/collections/arredo-esterni",
+          "https://larcolaio.com/collections/arredo-interni"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -86601,96 +87007,6 @@
           "https://angelestradaonline.com/categoria/banco-de-imagenes/rivadavia/",
           "https://angelestradaonline.com/categoria/banco-de-imagenes/el-nene/",
           "https://angelestradaonline.com/categoria/banco-de-imagenes/laprida/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "toyplanet.com",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.toyplanet.com/products/playmobil-pirates-pirata-con-ballesta",
-          "ean": "4008789717955",
-          "producto": "Playmobil pirata con ballesta",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyplanet.com/products/pinypon-action-lancha-de-rescate-con-figura",
-          "ean": "8410779068507",
-          "eans_asociados": [
-            "8410779068507"
-          ],
-          "producto": "Figura Pinypon Caffaro Action Rescate Bote",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8410779068507": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_shopify",
-        "campos_detectados": {
-          "ean": "4008789717955",
-          "nombre": "Playmobil Pirates Pirata con ballesta",
-          "marca": "Playmobil",
-          "precio": "null",
-          "cat1": "Juegos de Construcción",
-          "cat2": "Playmobil",
-          "imagen": "https://www.toyplanet.com/cdn/shop/files/TPPLY071795_1.png?v=1757435213&width=1920"
-        },
-        "urls_categorias_muestra": [
-          "/collections/todos-los-juguetes",
-          "/collections/primera-infancia",
-          "/collections/juguetes-de-bano",
-          "/collections/juguetes-de-tela",
-          "/collections/juguetes-infantiles",
-          "/collections/juguetes-infantiles-de-madera",
-          "/collections/triciclos-y-correpasillos",
-          "/collections/figuras-y-minimundos",
-          "/collections/figuras-de-accion",
-          "/collections/minimundos",
-          "/collections/squishies",
-          "/collections/juguetes-sorpresa",
-          "/collections/cartas-y-sobres-coleccionables",
-          "/collections/juegos-de-construccion",
-          "/collections/lego",
-          "/collections/playmobil",
-          "/collections/manualidades",
-          "/collections/slime",
-          "/collections/plastilina",
-          "/collections/creacion-objetos-y-bisuteria",
-          "/collections/juegos-de-dibujo-y-pintura",
-          "/collections/lettering",
-          "/collections/mundo-munecas",
-          "/collections/complementos-munecas",
-          "/collections/munecas-bebe",
-          "/collections/maniqui",
-          "/collections/munecas-reborn-y-de-coleccion",
-          "/collections/peluches",
-          "/collections/peluche"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -99096,50 +99412,6 @@
           "https://www.todolimpio.com.ar/categoria-producto/aerosoles-insecticidas/",
           "https://www.todolimpio.com.ar/categoria-producto/cuidado-del-hogar/",
           "https://www.todolimpio.com.ar/categoria-producto/cuidado-personal/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cpadistributor.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://cpadistributor.com/en/toys/90677-pirate-with-crossbow-71795-playmobil-pirates-4008789717955.html",
-          "ean": "4008789717955",
-          "producto": "Playmobil pirata con ballesta",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "4008789717955",
-          "nombre": "Pirate with a crossbow",
-          "marca": "Playmobil",
-          "precio": "No detectado en fragmentos",
-          "cat1": "Toys",
-          "cat2": "Pirates",
-          "imagen": "No detectado en fragmentos"
-        },
-        "urls_categorias_muestra": [
-          "https://cpadistributor.com/en/741-educational-and-didactic-toys",
-          "https://cpadistributor.com/en/599-toys",
-          "https://cpadistributor.com/en/870-catalogs-and-consumables"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -258358,6 +258630,463 @@
       ],
       "evidencia_ean": {
         "7794000009653": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://bazartotal.com.ar/p/hudson-cont-vid-t-herm-220x164x66-1520ml-41433",
+      "dominio": "bazartotal.com.ar",
+      "dominio_raiz": "bazartotal.com.ar",
+      "ean_buscado": "7798319217372",
+      "producto_referencia": "Contenedor Hermético Vidrio 1520 Ml 22 x 16.4 x 6.6 Cm 1 Un Hudson",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798319217372"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798319217372",
+          "producto": "Contenedor Hermético Vidrio 1520 Ml 22 x 16.4 x 6.6 Cm 1 Un Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798319217372": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercrazy.com.ar/product/contenedor-de-vidrio-hermetico-hudson-1520ml/",
+      "dominio": "supercrazy.com.ar",
+      "dominio_raiz": "supercrazy.com.ar",
+      "ean_buscado": "7798319217372",
+      "producto_referencia": "Contenedor Hermético Vidrio 1520 Ml 22 x 16.4 x 6.6 Cm 1 Un Hudson",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798319217372"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798319217372",
+          "producto": "Contenedor Hermético Vidrio 1520 Ml 22 x 16.4 x 6.6 Cm 1 Un Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798319217372": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://unmundodecosas.com.ar/productos/simball-goma-de-borrar-ollie-x-2-unidades/",
+      "dominio": "unmundodecosas.com.ar",
+      "dominio_raiz": "unmundodecosas.com.ar",
+      "ean_buscado": "7798184712651",
+      "producto_referencia": "Goma Simball",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798184712651"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798184712651",
+          "producto": "Goma Simball",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798184712651": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/gaseosa-manaos-guarana-2-25l",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7798113301345",
+      "producto_referencia": "Gaseosa granadina Guaraná 2,25 lts",
+      "rubro": "Bebidas > Gaseosas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798113301345"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798113301345",
+          "producto": "Gaseosa granadina Guaraná 2,25 lts",
+          "rubro": "Bebidas > Gaseosas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798113301345": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.toyplanet.com/products/playmobil-velociraptor-dinos-71823",
+      "dominio": "www.toyplanet.com",
+      "dominio_raiz": "toyplanet.com",
+      "ean_buscado": "4008789718235",
+      "producto_referencia": "Playmobil velociraptor",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4008789718235"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4008789718235",
+          "producto": "Playmobil velociraptor",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4008789718235": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cpadistributor.com/es/juguetes/90698-velociraptor-71823-playmobil-dinos-4008789718235.html",
+      "dominio": "cpadistributor.com",
+      "dominio_raiz": "cpadistributor.com",
+      "ean_buscado": "4008789718235",
+      "producto_referencia": "Playmobil velociraptor",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4008789718235"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4008789718235",
+          "producto": "Playmobil velociraptor",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4008789718235": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cpadistributor.com/en/toys/90698-velociraptor-71823-playmobil-dinosaurs-4008789718235.html",
+      "dominio": "cpadistributor.com",
+      "dominio_raiz": "cpadistributor.com",
+      "ean_buscado": "4008789718235",
+      "producto_referencia": "Playmobil velociraptor",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4008789718235"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4008789718235",
+          "producto": "Playmobil velociraptor",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4008789718235": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.karukinkaushuaia.com.ar/productos/8003299490202/",
+      "dominio": "www.karukinkaushuaia.com.ar",
+      "dominio_raiz": "karukinkaushuaia.com.ar",
+      "ean_buscado": "8003299490202",
+      "producto_referencia": "Set Té Alessi Big Love Porcelana Blanco",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8003299490202"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8003299490202",
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8003299490202": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://larcolaio.com/products/alessi-alessi-set-alessi-tea-mug-e-cucciaino-con-scatola-regalo-ean-8003299490202",
+      "dominio": "larcolaio.com",
+      "dominio_raiz": "larcolaio.com",
+      "ean_buscado": "8003299490202",
+      "producto_referencia": "Set Té Alessi Big Love Porcelana Blanco",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8003299490202"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8003299490202",
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8003299490202": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://eu.larcolaio.com/products/alessi-alessi-set-alessi-tea-mug-e-cucciaino-con-scatola-regalo-ean-8003299490202",
+      "dominio": "eu.larcolaio.com",
+      "dominio_raiz": "larcolaio.com",
+      "ean_buscado": "8003299490202",
+      "producto_referencia": "Set Té Alessi Big Love Porcelana Blanco",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8003299490202"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8003299490202",
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8003299490202": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://es.larcolaio.com/products/alessi-alessi-set-alessi-tea-mug-e-cucciaino-con-scatola-regalo-ean-8003299490202",
+      "dominio": "es.larcolaio.com",
+      "dominio_raiz": "larcolaio.com",
+      "ean_buscado": "8003299490202",
+      "producto_referencia": "Set Té Alessi Big Love Porcelana Blanco",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8003299490202"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8003299490202",
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8003299490202": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
