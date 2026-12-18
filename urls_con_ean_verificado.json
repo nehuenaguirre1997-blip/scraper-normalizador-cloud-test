@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T04:51:40.308317+00:00",
-  "total_eans_buscados": 6430,
-  "total_urls_candidatas_visitadas": 44744,
-  "total_urls_con_ean_verificado": 5436,
+  "updated_at": "2026-12-18T05:06:40.450051+00:00",
+  "total_eans_buscados": 6469,
+  "total_urls_candidatas_visitadas": 44783,
+  "total_urls_con_ean_verificado": 5438,
   "total_tiendas_distintas": 991,
   "total_urls_en_revision": 159,
   "total_urls_descartadas": 1715,
@@ -28757,7 +28757,7 @@
     {
       "dominio": "supermaxi.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 37,
+      "cantidad_urls_verificadas": 38,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -29422,6 +29422,28 @@
           ],
           "evidencia_ean": {
             "7891112339323": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/pista-de-carros-motor-extreme-con-lanzador-1039561",
+          "ean": "6925400020806",
+          "eans_asociados": [
+            "6925400020806"
+          ],
+          "producto": "Pista Con Lanzador Hl Super",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6925400020806": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -72300,6 +72322,107 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "revisterianippur.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://revisterianippur.com/product/el-jardin-secreto-edicion-ilustrada/",
+          "ean": "9789877389524",
+          "producto": "Jardin Secreto, El-clasicos Ilustrados - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://revisterianippur.com/product/cien-anos-de-soledad-2/",
+          "ean": "9789877257540",
+          "producto": "Libro Cien Años de Soledad Gabriel García Márquez",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://revisterianippur.com/product/uno-mas-uno-coleccion-jojo-moyes-04/",
+          "ean": "9789877255621",
+          "eans_asociados": [
+            "9789877255621"
+          ],
+          "producto": "Libro Uno Mas Uno - Bolsillo Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877255621": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://revisterianippur.com/product/album-copa-america-2024/",
+          "ean": "8051708011265",
+          "eans_asociados": [
+            "8051708011265"
+          ],
+          "producto": "álbunm Copa América 2024 Panini",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8051708011265": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "9789877389524",
+          "nombre": "El Jardín Secreto (edición ilustrada)",
+          "marca": "Alfaguara",
+          "precio": "60000",
+          "cat1": "Editoriales de libros",
+          "cat2": "Alfaguara",
+          "imagen": "https://revisterianippur.com/wp-content/uploads/2024/02/el-jardin-secreto.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://revisterianippur.com/product-category/editoriales/",
+          "https://revisterianippur.com/product-category/editoriales/alfaguara/",
+          "https://revisterianippur.com/shop/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "mercadodelago.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 3,
@@ -77574,85 +77697,6 @@
           "https://visanta.com/6-fotografia",
           "https://visanta.com/21-accesorios-de-fotografia",
           "https://visanta.com/122-estabilizadores"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "revisterianippur.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://revisterianippur.com/product/el-jardin-secreto-edicion-ilustrada/",
-          "ean": "9789877389524",
-          "producto": "Jardin Secreto, El-clasicos Ilustrados - Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://revisterianippur.com/product/cien-anos-de-soledad-2/",
-          "ean": "9789877257540",
-          "producto": "Libro Cien Años de Soledad Gabriel García Márquez",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://revisterianippur.com/product/uno-mas-uno-coleccion-jojo-moyes-04/",
-          "ean": "9789877255621",
-          "eans_asociados": [
-            "9789877255621"
-          ],
-          "producto": "Libro Uno Mas Uno - Bolsillo Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789877255621": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "9789877389524",
-          "nombre": "El Jardín Secreto (edición ilustrada)",
-          "marca": "Alfaguara",
-          "precio": "60000",
-          "cat1": "Editoriales de libros",
-          "cat2": "Alfaguara",
-          "imagen": "https://revisterianippur.com/wp-content/uploads/2024/02/el-jardin-secreto.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://revisterianippur.com/product-category/editoriales/",
-          "https://revisterianippur.com/product-category/editoriales/alfaguara/",
-          "https://revisterianippur.com/shop/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -248621,6 +248665,90 @@
         "7790520010322": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://revisterianippur.com/product/album-copa-america-2024/",
+      "dominio": "revisterianippur.com",
+      "dominio_raiz": "revisterianippur.com",
+      "ean_buscado": "8051708011265",
+      "producto_referencia": "álbunm Copa América 2024 Panini",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8051708011265"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8051708011265",
+          "producto": "álbunm Copa América 2024 Panini",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8051708011265": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/pista-de-carros-motor-extreme-con-lanzador-1039561",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "6925400020806",
+      "producto_referencia": "Pista Con Lanzador Hl Super",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6925400020806"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6925400020806",
+          "producto": "Pista Con Lanzador Hl Super",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6925400020806": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
