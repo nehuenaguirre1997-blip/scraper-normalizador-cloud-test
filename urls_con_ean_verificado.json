@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T20:05:58.069000+00:00",
-  "total_eans_buscados": 8827,
-  "total_urls_candidatas_visitadas": 52076,
-  "total_urls_con_ean_verificado": 5951,
-  "total_tiendas_distintas": 1036,
+  "updated_at": "2026-12-18T20:21:05.813535+00:00",
+  "total_eans_buscados": 8866,
+  "total_urls_candidatas_visitadas": 52217,
+  "total_urls_con_ean_verificado": 5961,
+  "total_tiendas_distintas": 1037,
   "total_urls_en_revision": 159,
   "total_urls_descartadas": 1719,
   "tiendas_agrupadas": [
@@ -9008,7 +9008,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 161,
+      "cantidad_urls_verificadas": 162,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -11477,6 +11477,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/rollo-film-separata-28x15m",
+          "ean": "7790117060549",
+          "eans_asociados": [
+            "7790117060549"
+          ],
+          "producto": "Rollo Film Separata",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790117060549": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -11505,7 +11527,7 @@
     {
       "dominio": "elahorroonline.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 146,
+      "cantidad_urls_verificadas": 147,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -13442,6 +13464,27 @@
           ],
           "evidencia_ean": {
             "7500810034460": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elahorroonline.com.ar/producto/mayo-bc-giras-250cc/",
+          "ean": "7790580135461",
+          "eans_asociados": [
+            "7790580135461"
+          ],
+          "producto": "Mayonesa light BC La Campagnola 250 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580135461": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -46033,7 +46076,7 @@
     {
       "dominio": "autoserviciosantaana.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 22,
+      "cantidad_urls_verificadas": 23,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -46369,6 +46412,28 @@
           ],
           "evidencia_ean": {
             "7790250913313": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://autoserviciosantaana.com.ar/producto/mayonesa-bc-250cc",
+          "ean": "7790580135461",
+          "eans_asociados": [
+            "7790580135461"
+          ],
+          "producto": "Mayonesa light BC La Campagnola 250 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580135461": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -49249,6 +49314,430 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "bazartotal.com.ar",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 21,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://bazartotal.com.ar/p/chef-sacacorcho-doble-aleta-723-cx12-4260",
+          "ean": "7798005437237",
+          "producto": "Sacacorcho Chef Doble Aleta",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/yoly-bell-bebe-33cm-banando-160-c-c-x4-728",
+          "ean": "7793602001607",
+          "producto": "Mi Bebe Chico",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/crom-vertedor-despolvillador-doble-4564",
+          "ean": "7797232098365",
+          "producto": "Vertedor Despolvillador Doble Surtido x 1 Un Crom",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/loekemeyer-abrelatas-a-manija-cx6-4232",
+          "ean": "7795587005014",
+          "producto": "Abrelatas con Manija Acero Inoxidable 7 Cm x 16 Cm x 1 Un Loekemeyer",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/hudson-design-cuchillo-para-pan-8-20cm-41324",
+          "ean": "7798319216320",
+          "producto": "Cuchillo Pan Línea Design X1 U Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/volturno-cafetera-clasica-9-pocillos-3982",
+          "ean": "7793414000034",
+          "producto": "Cafetera Con 9 Posillos X Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/days-vertedor-antigoteo-170cc-cx36-2888",
+          "ean": "7798441204714",
+          "producto": "Vertedor Anti Goteo 170 Cc",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/carol-set-olla-7-6l-colapasta-vaporiera-5040",
+          "ean": "7792281800044",
+          "eans_asociados": [
+            "7792281800044"
+          ],
+          "producto": "Olla Carol Acero Inoxidable 23.5 Cm. X 3 Un",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792281800044": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/jovifel-parrilla-pleg-gde-56x48-c-grase-862",
+          "ean": "7795722021022",
+          "eans_asociados": [
+            "7795722021022"
+          ],
+          "producto": "Parrilla Jovifel Gde.plegable Enlozado Tipo Plegable Grande Articulo Ii 2102",
+          "rubro": "Hogar y Bazar > Parrilla, Carbón y Leña",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795722021022": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/nadir-brunello-copa-champagne-200ml-cx12-30160",
+          "ean": "7891155047155",
+          "eans_asociados": [
+            "7891155047155"
+          ],
+          "producto": "Copa Champagne Brunello Transparente Vidrio 225 Ml 23,5 Cm Nadir",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891155047155": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/tramontina-turim-negro-bateria-7pzas-5585",
+          "ean": "7891112203266",
+          "eans_asociados": [
+            "7891112203266"
+          ],
+          "producto": "Juego De Ollas Tramontina X1",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891112203266": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/hudson-design-cuchillo-cheff-7-18cm-41318",
+          "ean": "7798319216290",
+          "eans_asociados": [
+            "7798319216290"
+          ],
+          "producto": "Cuchillo Cheff Línea Design 7 X1 U Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798319216290": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/hudson-daily-panquequera-antiadher-22cm-41481",
+          "ean": "7798319218072",
+          "eans_asociados": [
+            "7798319218072"
+          ],
+          "producto": "Panquequera Antiadherente 22 Cm x 1 Un Daily Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798319218072": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/duravit-masas-x-1-704-cx48-488",
+          "ean": "7792435007046",
+          "eans_asociados": [
+            "7792435007046"
+          ],
+          "producto": "Masa Duravit 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435007046": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/duravit-camion-bombero-28cm-650-cx12-442",
+          "ean": "7792435006506",
+          "eans_asociados": [
+            "7792435006506"
+          ],
+          "producto": "Camión bombero Duravit",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435006506": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/crom-campana-translucida-red-30cm-cx10-1182",
+          "ean": "7797232002058",
+          "eans_asociados": [
+            "7797232002058"
+          ],
+          "producto": "Campana Translúcida ø 30 Cm Crom Campana Translúcida ø 30 Cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797232002058": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/hudson-pava-acero-inox-2-5lts-negra-41273",
+          "ean": "7798459291867",
+          "eans_asociados": [
+            "7798459291867"
+          ],
+          "producto": "Pava Negra 2,5 Lts Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798459291867": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/hudson-cont-vid-t-herm-145x104x47-370ml-41430",
+          "ean": "7798319217341",
+          "eans_asociados": [
+            "7798319217341"
+          ],
+          "producto": "Contenedor Hermético Vidrio 370 Ml 14.5 x 10.4 x 4.7 Cm x 1 Un Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798319217341": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/hudson-cont-vid-t-herm-220x164x66-1520ml-41433",
+          "ean": "7798319217372",
+          "eans_asociados": [
+            "7798319217372"
+          ],
+          "producto": "Contenedor Hermético Vidrio 1520 Ml 22 x 16.4 x 6.6 Cm 1 Un Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798319217372": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/durax-vaso-coctel-357ml-cx24-8409",
+          "ean": "7798118410806",
+          "eans_asociados": [
+            "7798118410806"
+          ],
+          "producto": "Vaso Cónico Transparente 355 Cc X 1 Un.-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798118410806": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/hudson-palo-de-amasar-acero-inox-35cm-41250",
+          "ean": "7798319215736",
+          "eans_asociados": [
+            "7798319215736"
+          ],
+          "producto": "Palo De Amasar De Acero Inoxidable 40cm Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798319215736": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798005437237",
+          "nombre": "Chef Sacacorcho Doble Aleta (723) CX12",
+          "marca": "Chef",
+          "precio": "9496.00",
+          "cat1": "Sacacorchos",
+          "cat2": "Vasos, copas",
+          "imagen": "https://fotos.bazartotal.com.ar/products/4260/1200.webp?v=mx3l13wu"
+        },
+        "urls_categorias_muestra": [
+          "/catalogo",
+          "/c/vasos-copas-y-bar"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "borrachines.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 20,
@@ -49989,408 +50478,6 @@
           "https://www.yenny-elateneo.com/libros/",
           "https://www.yenny-elateneo.com/libros/infantil-y-juvenil/",
           "https://www.yenny-elateneo.com/libros/humanidades/educacion/politica-educativa/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "bazartotal.com.ar",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 20,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://bazartotal.com.ar/p/chef-sacacorcho-doble-aleta-723-cx12-4260",
-          "ean": "7798005437237",
-          "producto": "Sacacorcho Chef Doble Aleta",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/yoly-bell-bebe-33cm-banando-160-c-c-x4-728",
-          "ean": "7793602001607",
-          "producto": "Mi Bebe Chico",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/crom-vertedor-despolvillador-doble-4564",
-          "ean": "7797232098365",
-          "producto": "Vertedor Despolvillador Doble Surtido x 1 Un Crom",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/loekemeyer-abrelatas-a-manija-cx6-4232",
-          "ean": "7795587005014",
-          "producto": "Abrelatas con Manija Acero Inoxidable 7 Cm x 16 Cm x 1 Un Loekemeyer",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-design-cuchillo-para-pan-8-20cm-41324",
-          "ean": "7798319216320",
-          "producto": "Cuchillo Pan Línea Design X1 U Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/volturno-cafetera-clasica-9-pocillos-3982",
-          "ean": "7793414000034",
-          "producto": "Cafetera Con 9 Posillos X Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/days-vertedor-antigoteo-170cc-cx36-2888",
-          "ean": "7798441204714",
-          "producto": "Vertedor Anti Goteo 170 Cc",
-          "rubro": "Hogar y Bazar > Organización del Hogar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/carol-set-olla-7-6l-colapasta-vaporiera-5040",
-          "ean": "7792281800044",
-          "eans_asociados": [
-            "7792281800044"
-          ],
-          "producto": "Olla Carol Acero Inoxidable 23.5 Cm. X 3 Un",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792281800044": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/jovifel-parrilla-pleg-gde-56x48-c-grase-862",
-          "ean": "7795722021022",
-          "eans_asociados": [
-            "7795722021022"
-          ],
-          "producto": "Parrilla Jovifel Gde.plegable Enlozado Tipo Plegable Grande Articulo Ii 2102",
-          "rubro": "Hogar y Bazar > Parrilla, Carbón y Leña",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795722021022": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/nadir-brunello-copa-champagne-200ml-cx12-30160",
-          "ean": "7891155047155",
-          "eans_asociados": [
-            "7891155047155"
-          ],
-          "producto": "Copa Champagne Brunello Transparente Vidrio 225 Ml 23,5 Cm Nadir",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891155047155": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/tramontina-turim-negro-bateria-7pzas-5585",
-          "ean": "7891112203266",
-          "eans_asociados": [
-            "7891112203266"
-          ],
-          "producto": "Juego De Ollas Tramontina X1",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891112203266": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-design-cuchillo-cheff-7-18cm-41318",
-          "ean": "7798319216290",
-          "eans_asociados": [
-            "7798319216290"
-          ],
-          "producto": "Cuchillo Cheff Línea Design 7 X1 U Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798319216290": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-daily-panquequera-antiadher-22cm-41481",
-          "ean": "7798319218072",
-          "eans_asociados": [
-            "7798319218072"
-          ],
-          "producto": "Panquequera Antiadherente 22 Cm x 1 Un Daily Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798319218072": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/duravit-masas-x-1-704-cx48-488",
-          "ean": "7792435007046",
-          "eans_asociados": [
-            "7792435007046"
-          ],
-          "producto": "Masa Duravit 1 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435007046": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/duravit-camion-bombero-28cm-650-cx12-442",
-          "ean": "7792435006506",
-          "eans_asociados": [
-            "7792435006506"
-          ],
-          "producto": "Camión bombero Duravit",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435006506": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/crom-campana-translucida-red-30cm-cx10-1182",
-          "ean": "7797232002058",
-          "eans_asociados": [
-            "7797232002058"
-          ],
-          "producto": "Campana Translúcida ø 30 Cm Crom Campana Translúcida ø 30 Cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797232002058": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-pava-acero-inox-2-5lts-negra-41273",
-          "ean": "7798459291867",
-          "eans_asociados": [
-            "7798459291867"
-          ],
-          "producto": "Pava Negra 2,5 Lts Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798459291867": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-cont-vid-t-herm-145x104x47-370ml-41430",
-          "ean": "7798319217341",
-          "eans_asociados": [
-            "7798319217341"
-          ],
-          "producto": "Contenedor Hermético Vidrio 370 Ml 14.5 x 10.4 x 4.7 Cm x 1 Un Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798319217341": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/hudson-cont-vid-t-herm-220x164x66-1520ml-41433",
-          "ean": "7798319217372",
-          "eans_asociados": [
-            "7798319217372"
-          ],
-          "producto": "Contenedor Hermético Vidrio 1520 Ml 22 x 16.4 x 6.6 Cm 1 Un Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798319217372": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bazartotal.com.ar/p/durax-vaso-coctel-357ml-cx24-8409",
-          "ean": "7798118410806",
-          "eans_asociados": [
-            "7798118410806"
-          ],
-          "producto": "Vaso Cónico Transparente 355 Cc X 1 Un.-s/e",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798118410806": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798005437237",
-          "nombre": "Chef Sacacorcho Doble Aleta (723) CX12",
-          "marca": "Chef",
-          "precio": "9496.00",
-          "cat1": "Sacacorchos",
-          "cat2": "Vasos, copas",
-          "imagen": "https://fotos.bazartotal.com.ar/products/4260/1200.webp?v=mx3l13wu"
-        },
-        "urls_categorias_muestra": [
-          "/catalogo",
-          "/c/vasos-copas-y-bar"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -60741,150 +60828,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "universobinario.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 10,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://universobinario.com/catalogo/cafe-nescafe-tostado-y-molido-puro-190gr_8445291583719_001",
-          "ean": "8445291583719",
-          "producto": "Café Molido Nescafe® Tostado Y Molido Puro 190 G",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/cafe-nescafe-gold-tostado-molido-intenso-250g_8445290114174_001",
-          "ean": "8445290114174",
-          "producto": "Café Molido Intenso Tostado Oscuro 250 Grs Nescafé Gold",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/galleta-con-chocolate-nestle-choco-trio-almendra-vainilla_7891000377642_001",
-          "ean": "7891000377642",
-          "producto": "Chocolate Choco Trio Maní 90 Grs Nestlé®",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/depiladora-philips-bre720-00-series-8000_8710103936589_001",
-          "ean": "8710103936589",
-          "producto": "Depiladora Philips Serie 8000 Bre720/00 Uso En Seco Y Húmedo",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/set-x2-paletas-mor-aloha-de-madera-revestida-en-eva-azul_7896020637004_001",
-          "ean": "7896020637004",
-          "producto": "Juego De Tenis De Playa Revest Mor",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/kit-aromatizador-harper-s-difusor-recarga-acqua_7791905004165_001",
-          "ean": "7791905004165",
-          "producto": "Kit Aparato + Aromatizador Harper's",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/exprimidor-peabody-ec402-100w-antigoteo-brazo-presionador_7798111677084_001",
-          "ean": "7798111677084",
-          "producto": "Exprimidor de Citricos Peabody PE-EC402R Rojo",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/capsulas-dolce-gusto-chococino-nescafe_7891000357491_001",
-          "ean": "7891000357491",
-          "producto": "Cápsulas de café nescafé Dolce Gusto chococino x 16 cápsulas",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/juego-de-cubiertos-polywood-tramontina-de-12-piezas_7891112005969_001",
-          "ean": "7891112005969",
-          "producto": "Set de cubiertos Tramontina polywood x 12",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://universobinario.com/catalogo/barritas-de-mozzarella-artico-300-grs_7794058701769_001",
-          "ean": "7794058701769",
-          "producto": "Barritas de muzzarela Congelados artico con finas hierbas 300 g",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "8445291583719",
-          "nombre": "Café Nescafé Tostado y Molido Puro 190GR",
-          "marca": "Nescafé",
-          "precio": "No detectado en fragmentos",
-          "cat1": "Alimentos",
-          "cat2": "Café",
-          "imagen": "https://f.fcdn.app/imgs/509ddc/universobinario.com/ubinuy/71d6/original/catalogo/8445291583719-001_1/460x460/cafe-nescafe-tostado-y-molido-puro-190gr-001.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://universobinario.com/mas-categorias/alimentos",
-          "https://universobinario.com/mas-categorias/alimentos/cafe",
-          "https://universobinario.com/mas-categorias/alimentos/chocolate"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "qogita.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 10,
+      "cantidad_urls_verificadas": 11,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -61050,6 +60996,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/3ce94970ff7a4457844cd38acaa2c973/maison-alhambra-salvo-elixir-eau-de-parfum-30ml/",
+          "ean": "6290362346067",
+          "eans_asociados": [
+            "6290362346067"
+          ],
+          "producto": "Perfume Maison Alhambra Salvo Elixir EDP 30ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6290362346067": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -61068,6 +61035,147 @@
         "urls_categorias_muestra": [
           "/categories/health-beauty/fragrance/",
           "/categories/health-beauty/makeup/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "universobinario.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://universobinario.com/catalogo/cafe-nescafe-tostado-y-molido-puro-190gr_8445291583719_001",
+          "ean": "8445291583719",
+          "producto": "Café Molido Nescafe® Tostado Y Molido Puro 190 G",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/cafe-nescafe-gold-tostado-molido-intenso-250g_8445290114174_001",
+          "ean": "8445290114174",
+          "producto": "Café Molido Intenso Tostado Oscuro 250 Grs Nescafé Gold",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/galleta-con-chocolate-nestle-choco-trio-almendra-vainilla_7891000377642_001",
+          "ean": "7891000377642",
+          "producto": "Chocolate Choco Trio Maní 90 Grs Nestlé®",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/depiladora-philips-bre720-00-series-8000_8710103936589_001",
+          "ean": "8710103936589",
+          "producto": "Depiladora Philips Serie 8000 Bre720/00 Uso En Seco Y Húmedo",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/set-x2-paletas-mor-aloha-de-madera-revestida-en-eva-azul_7896020637004_001",
+          "ean": "7896020637004",
+          "producto": "Juego De Tenis De Playa Revest Mor",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/kit-aromatizador-harper-s-difusor-recarga-acqua_7791905004165_001",
+          "ean": "7791905004165",
+          "producto": "Kit Aparato + Aromatizador Harper's",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/exprimidor-peabody-ec402-100w-antigoteo-brazo-presionador_7798111677084_001",
+          "ean": "7798111677084",
+          "producto": "Exprimidor de Citricos Peabody PE-EC402R Rojo",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/capsulas-dolce-gusto-chococino-nescafe_7891000357491_001",
+          "ean": "7891000357491",
+          "producto": "Cápsulas de café nescafé Dolce Gusto chococino x 16 cápsulas",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/juego-de-cubiertos-polywood-tramontina-de-12-piezas_7891112005969_001",
+          "ean": "7891112005969",
+          "producto": "Set de cubiertos Tramontina polywood x 12",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://universobinario.com/catalogo/barritas-de-mozzarella-artico-300-grs_7794058701769_001",
+          "ean": "7794058701769",
+          "producto": "Barritas de muzzarela Congelados artico con finas hierbas 300 g",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "8445291583719",
+          "nombre": "Café Nescafé Tostado y Molido Puro 190GR",
+          "marca": "Nescafé",
+          "precio": "No detectado en fragmentos",
+          "cat1": "Alimentos",
+          "cat2": "Café",
+          "imagen": "https://f.fcdn.app/imgs/509ddc/universobinario.com/ubinuy/71d6/original/catalogo/8445291583719-001_1/460x460/cafe-nescafe-tostado-y-molido-puro-190gr-001.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://universobinario.com/mas-categorias/alimentos",
+          "https://universobinario.com/mas-categorias/alimentos/cafe",
+          "https://universobinario.com/mas-categorias/alimentos/chocolate"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -62493,6 +62601,218 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "libreriacobas.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.libreriacobas.com.ar/cuaderno-escolar-exito-tapa-dura-x-50hojas-azul",
+          "ean": "7791762427671",
+          "producto": "Cuad Exito Liso Tapa Dura Araña Azul x",
+          "rubro": "Librería > Artículos Escolares y de Oficina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriacobas.com.ar/microfibras-filgo-liner-x20",
+          "ean": "7795513075883",
+          "producto": "Microfibra Liner 038 0.4 Surtido Estuche 20 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriacobas.com.ar/resaltadores-filgo-lighter-fine-x4-fluo",
+          "ean": "7795513053447",
+          "producto": "Resaltadores X 4 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriacobas.com.ar/repuesto-de-dibujo-n%C2%B03-luma-pastel",
+          "ean": "7796893102596",
+          "eans_asociados": [
+            "7796893102596"
+          ],
+          "producto": "Repuesto Para Dibujo Luma Color Pastel N3",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796893102596": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriacobas.com.ar/block-a4-ray-x80-hjs-america-nos",
+          "ean": "7792216857709",
+          "eans_asociados": [
+            "7792216857709"
+          ],
+          "producto": "Block A4 Rayado 80 Hojas América",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216857709": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriacobas.com.ar/talonario-congreso-recibi-mediano",
+          "ean": "7792216003991",
+          "eans_asociados": [
+            "7792216003991"
+          ],
+          "producto": "Talonario Congreso Recibi Chico 40 Hojas-s/e",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216003991": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriacobas.com.ar/marcadores-mooving-caligraphy-brush-doble-punta-x12",
+          "ean": "7799133025464",
+          "eans_asociados": [
+            "7799133025464"
+          ],
+          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133025464": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriacobas.com.ar/marcador-filgo-doble-punta-alloy-x-12-calidos",
+          "ean": "7798100965802",
+          "eans_asociados": [
+            "7798100965802"
+          ],
+          "producto": "Marcadores Artísticos Cálidos Estuche X 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100965802": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriacobas.com.ar/abrochadora-maped-essentials-nro-10",
+          "ean": "3154143526112",
+          "eans_asociados": [
+            "3154143526112"
+          ],
+          "producto": "Abrochadora N10 Maped",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154143526112": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriacobas.com.ar/barras-pist-1kg-gruesa-07m",
+          "ean": "7798347085387",
+          "eans_asociados": [
+            "7798347085387"
+          ],
+          "producto": "Barras Adhesivas De Silicona Candela 11mm X 30cm",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798347085387": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791762427671",
+          "nombre": "Cuaderno Escolar Éxito Tapa dura x 50hojas Azul",
+          "marca": "Éxito",
+          "precio": "8300.00",
+          "cat1": "Escolar",
+          "cat2": "Cuadernos",
+          "imagen": "https://www.libreriacobas.com.ar/image/cache/catalog/productos/CUADERNOS/listas%20escolares/exito%20100-1920x1080.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.libreriacobas.com.ar/escolar",
+          "https://www.libreriacobas.com.ar/Cuadernos",
+          "https://www.libreriacobas.com.ar/index.php?route=product/category&path=126_8_67"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -63883,197 +64203,6 @@
           "/shop/bebe-maternidad-PC29597",
           "/shop/cuidado-de-salud-PC29605",
           "/shop/cuidado-personal-PC29594"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "libreriacobas.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 9,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.libreriacobas.com.ar/cuaderno-escolar-exito-tapa-dura-x-50hojas-azul",
-          "ean": "7791762427671",
-          "producto": "Cuad Exito Liso Tapa Dura Araña Azul x",
-          "rubro": "Librería > Artículos Escolares y de Oficina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriacobas.com.ar/microfibras-filgo-liner-x20",
-          "ean": "7795513075883",
-          "producto": "Microfibra Liner 038 0.4 Surtido Estuche 20 Un Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriacobas.com.ar/resaltadores-filgo-lighter-fine-x4-fluo",
-          "ean": "7795513053447",
-          "producto": "Resaltadores X 4 Un Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriacobas.com.ar/repuesto-de-dibujo-n%C2%B03-luma-pastel",
-          "ean": "7796893102596",
-          "eans_asociados": [
-            "7796893102596"
-          ],
-          "producto": "Repuesto Para Dibujo Luma Color Pastel N3",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796893102596": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriacobas.com.ar/block-a4-ray-x80-hjs-america-nos",
-          "ean": "7792216857709",
-          "eans_asociados": [
-            "7792216857709"
-          ],
-          "producto": "Block A4 Rayado 80 Hojas América",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216857709": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriacobas.com.ar/talonario-congreso-recibi-mediano",
-          "ean": "7792216003991",
-          "eans_asociados": [
-            "7792216003991"
-          ],
-          "producto": "Talonario Congreso Recibi Chico 40 Hojas-s/e",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216003991": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriacobas.com.ar/marcadores-mooving-caligraphy-brush-doble-punta-x12",
-          "ean": "7799133025464",
-          "eans_asociados": [
-            "7799133025464"
-          ],
-          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133025464": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriacobas.com.ar/marcador-filgo-doble-punta-alloy-x-12-calidos",
-          "ean": "7798100965802",
-          "eans_asociados": [
-            "7798100965802"
-          ],
-          "producto": "Marcadores Artísticos Cálidos Estuche X 12 Un Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100965802": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.libreriacobas.com.ar/abrochadora-maped-essentials-nro-10",
-          "ean": "3154143526112",
-          "eans_asociados": [
-            "3154143526112"
-          ],
-          "producto": "Abrochadora N10 Maped",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154143526112": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791762427671",
-          "nombre": "Cuaderno Escolar Éxito Tapa dura x 50hojas Azul",
-          "marca": "Éxito",
-          "precio": "8300.00",
-          "cat1": "Escolar",
-          "cat2": "Cuadernos",
-          "imagen": "https://www.libreriacobas.com.ar/image/cache/catalog/productos/CUADERNOS/listas%20escolares/exito%20100-1920x1080.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.libreriacobas.com.ar/escolar",
-          "https://www.libreriacobas.com.ar/Cuadernos",
-          "https://www.libreriacobas.com.ar/index.php?route=product/category&path=126_8_67"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -77886,6 +78015,127 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "maxmartonline.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://maxmartonline.com/bonduelle-very-fine-green-beans-400g",
+          "ean": "3083680002561",
+          "producto": "Chauchas enteras muy finas Bonduelle lata 400 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxmartonline.com/hill-chocolate-creams-150g",
+          "ean": "5010282011231",
+          "producto": "Galletitas Sabor Chocolate 150 Grs Hill Biscuits",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxmartonline.com/paysan-breton-10-maasdam-slices-160g",
+          "ean": "3412290040982",
+          "eans_asociados": [
+            "3412290040982"
+          ],
+          "producto": "Queso Maasdam 10 Fetas 160gr Paysan Breton",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "3412290040982": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxmartonline.com/barilla-collezione-tagliatelle-bolognesi-500g",
+          "ean": "8076809523714",
+          "eans_asociados": [
+            "8076809523714"
+          ],
+          "producto": "Fideos Barilla tagliatelle nido en caja 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "8076809523714": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxmartonline.com/borgess-olive-oil-with-garlic-500ml",
+          "ean": "8410179800127",
+          "eans_asociados": [
+            "8410179800127"
+          ],
+          "producto": "Aceite Borges De Oliva Con Esencia De Ajo 500 Cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "8410179800127": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "3083680002561",
+          "nombre": "Bonduelle Very Fine Green Beans 400g",
+          "marca": "Bonduelle",
+          "precio": "37",
+          "cat1": "Beans & Vegetables",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://www.instagram.com/maxmart_shopping_center/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "warehousesoverstock.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -80321,105 +80571,6 @@
           "/shop/nutricion-PC16903",
           "/shop/perfumes-fragancias-PC16896",
           "/shop/uso-profesional-PC17086"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "maxmartonline.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Product identifier meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://maxmartonline.com/bonduelle-very-fine-green-beans-400g",
-          "ean": "3083680002561",
-          "producto": "Chauchas enteras muy finas Bonduelle lata 400 g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxmartonline.com/hill-chocolate-creams-150g",
-          "ean": "5010282011231",
-          "producto": "Galletitas Sabor Chocolate 150 Grs Hill Biscuits",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxmartonline.com/paysan-breton-10-maasdam-slices-160g",
-          "ean": "3412290040982",
-          "eans_asociados": [
-            "3412290040982"
-          ],
-          "producto": "Queso Maasdam 10 Fetas 160gr Paysan Breton",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "3412290040982": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxmartonline.com/barilla-collezione-tagliatelle-bolognesi-500g",
-          "ean": "8076809523714",
-          "eans_asociados": [
-            "8076809523714"
-          ],
-          "producto": "Fideos Barilla tagliatelle nido en caja 500 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "8076809523714": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "3083680002561",
-          "nombre": "Bonduelle Very Fine Green Beans 400g",
-          "marca": "Bonduelle",
-          "precio": "37",
-          "cat1": "Beans & Vegetables",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://www.instagram.com/maxmart_shopping_center/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -90250,6 +90401,93 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "catalogst.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://masbonito.catalogst.com/product/pasta-para-cubrir-tortas-negro-dulce-de-leche-formula-h-ballina-7798037290640",
+          "ean": "7798037290640",
+          "producto": "Pasta cure Ballina tortas negro sabor dulce de leche 500 g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pilchitasforpets.catalogst.com/product/semillas-de-tomate-platense-7793583503084",
+          "ean": "7793583503084",
+          "eans_asociados": [
+            "7793583503084"
+          ],
+          "producto": "Semilla Tomate Platense 350308-hortalizas-sob",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793583503084": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://auraperfumes.catalogst.com/product/salvo-elixir-maison-alhambra-30-ml-6290362346067",
+          "ean": "6290362346067",
+          "eans_asociados": [
+            "6290362346067"
+          ],
+          "producto": "Perfume Maison Alhambra Salvo Elixir EDP 30ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6290362346067": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798037290640",
+          "nombre": "Pasta Para Cubrir Tortas Negro Dulce de Leche Formula H Ballina",
+          "marca": "MasBonito",
+          "precio": "4800",
+          "cat1": "Catálogo",
+          "cat2": "",
+          "imagen": "https://cdn.catalog-store.link/d146419d8c3b62ee9fbf9f42894c2113_photo.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://masbonito.catalogst.com/catalog"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -97589,71 +97827,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "catalogst.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://masbonito.catalogst.com/product/pasta-para-cubrir-tortas-negro-dulce-de-leche-formula-h-ballina-7798037290640",
-          "ean": "7798037290640",
-          "producto": "Pasta cure Ballina tortas negro sabor dulce de leche 500 g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pilchitasforpets.catalogst.com/product/semillas-de-tomate-platense-7793583503084",
-          "ean": "7793583503084",
-          "eans_asociados": [
-            "7793583503084"
-          ],
-          "producto": "Semilla Tomate Platense 350308-hortalizas-sob",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793583503084": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798037290640",
-          "nombre": "Pasta Para Cubrir Tortas Negro Dulce de Leche Formula H Ballina",
-          "marca": "MasBonito",
-          "precio": "4800",
-          "cat1": "Catálogo",
-          "cat2": "",
-          "imagen": "https://cdn.catalog-store.link/d146419d8c3b62ee9fbf9f42894c2113_photo.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://masbonito.catalogst.com/catalog"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "insumosmc.com.ar",
       "plataforma": "PrestaShop",
       "cantidad_urls_verificadas": 2,
@@ -100850,6 +101023,81 @@
         "urls_categorias_muestra": [
           "https://ligamayorista.com/productos?categories.some.id=1&source=breadcrumb",
           "https://ligamayorista.com/productos?categories.some.id=4&source=product_detail"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "mayoristafrog.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mayoristafrog.com.ar/product/gel-cucarachicida-x-6gr-6-1052/",
+          "ean": "7791140010525",
+          "eans_asociados": [
+            "7791140010525"
+          ],
+          "producto": "Cucarachicida Vigilante X 6 Gr Cucarachicida Vigilante Gel Pvc 6 Gr",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791140010525": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mayoristafrog.com.ar/product/barra-de-silicona-11mm-x-6u-ra11/",
+          "ean": "7798347085387",
+          "eans_asociados": [
+            "7798347085387"
+          ],
+          "producto": "Barras Adhesivas De Silicona Candela 11mm X 30cm",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798347085387": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791140010525",
+          "nombre": "Gel cucarachicida x 6gr. 6-1052",
+          "marca": "Ultra Vigilante",
+          "precio": "616.00",
+          "cat1": "LIMPIEZA",
+          "cat2": "",
+          "imagen": "https://mayoristafrog.com.ar/wp-content/uploads/2024/01/400007363.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://mayoristafrog.com.ar/product-category/bazar/",
+          "https://mayoristafrog.com.ar/product-category/cosmetica/",
+          "https://mayoristafrog.com.ar/product-category/jugueteria/",
+          "https://mayoristafrog.com.ar/product-category/limpieza/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -114849,60 +115097,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "mayoristafrog.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://mayoristafrog.com.ar/product/gel-cucarachicida-x-6gr-6-1052/",
-          "ean": "7791140010525",
-          "eans_asociados": [
-            "7791140010525"
-          ],
-          "producto": "Cucarachicida Vigilante X 6 Gr Cucarachicida Vigilante Gel Pvc 6 Gr",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791140010525": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791140010525",
-          "nombre": "Gel cucarachicida x 6gr. 6-1052",
-          "marca": "Ultra Vigilante",
-          "precio": "616.00",
-          "cat1": "LIMPIEZA",
-          "cat2": "",
-          "imagen": "https://mayoristafrog.com.ar/wp-content/uploads/2024/01/400007363.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://mayoristafrog.com.ar/product-category/bazar/",
-          "https://mayoristafrog.com.ar/product-category/cosmetica/",
-          "https://mayoristafrog.com.ar/product-category/jugueteria/",
-          "https://mayoristafrog.com.ar/product-category/limpieza/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "x5pc.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -124932,6 +125126,61 @@
         },
         "urls_categorias_muestra": [
           "https://www.rggamer.com.ar/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "mundocafe.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.mundocafe.com.ar/productos/capsulas-nescafe-dolce-gusto-cafe-au-lait-x10/",
+          "ean": "7891000434239",
+          "eans_asociados": [
+            "7891000434239"
+          ],
+          "producto": "Nescafé Dolce Gusto café con leche 10 uni",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891000434239": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7891000434239",
+          "nombre": "Capsulas Nescafé Dolce Gusto Café Au Lait X10",
+          "marca": "Nescafé Dolce Gusto",
+          "precio": "10970.00",
+          "cat1": "CÁPSULAS",
+          "cat2": "Dolce Gusto®",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/004/639/150/products/capsulas-nescafe-dolce-gusto-cafe-au-lait-x10-4c23d4cf6bd43a8fe117479279275093-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.mundocafe.com.ar/productos-tienda/capsulas/",
+          "https://www.mundocafe.com.ar/productos-tienda/grano/",
+          "https://www.mundocafe.com.ar/productos-tienda/molido/",
+          "https://www.mundocafe.com.ar/productos-tienda/instantaneos/",
+          "https://www.mundocafe.com.ar/productos-tienda/complementos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -282283,6 +282532,421 @@
       ],
       "evidencia_ean": {
         "7798195940173": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://bazartotal.com.ar/p/hudson-palo-de-amasar-acero-inox-35cm-41250",
+      "dominio": "bazartotal.com.ar",
+      "dominio_raiz": "bazartotal.com.ar",
+      "ean_buscado": "7798319215736",
+      "producto_referencia": "Palo De Amasar De Acero Inoxidable 40cm Hudson",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798319215736"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798319215736",
+          "producto": "Palo De Amasar De Acero Inoxidable 40cm Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798319215736": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://maxmartonline.com/borgess-olive-oil-with-garlic-500ml",
+      "dominio": "maxmartonline.com",
+      "dominio_raiz": "maxmartonline.com",
+      "ean_buscado": "8410179800127",
+      "producto_referencia": "Aceite Borges De Oliva Con Esencia De Ajo 500 Cc",
+      "rubro": "Almacén > Aceites y Vinagres",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8410179800127"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8410179800127",
+          "producto": "Aceite Borges De Oliva Con Esencia De Ajo 500 Cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8410179800127": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.libreriacobas.com.ar/barras-pist-1kg-gruesa-07m",
+      "dominio": "www.libreriacobas.com.ar",
+      "dominio_raiz": "libreriacobas.com.ar",
+      "ean_buscado": "7798347085387",
+      "producto_referencia": "Barras Adhesivas De Silicona Candela 11mm X 30cm",
+      "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798347085387"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798347085387",
+          "producto": "Barras Adhesivas De Silicona Candela 11mm X 30cm",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798347085387": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://mayoristafrog.com.ar/product/barra-de-silicona-11mm-x-6u-ra11/",
+      "dominio": "mayoristafrog.com.ar",
+      "dominio_raiz": "mayoristafrog.com.ar",
+      "ean_buscado": "7798347085387",
+      "producto_referencia": "Barras Adhesivas De Silicona Candela 11mm X 30cm",
+      "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798347085387"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798347085387",
+          "producto": "Barras Adhesivas De Silicona Candela 11mm X 30cm",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798347085387": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/rollo-film-separata-28x15m",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7790117060549",
+      "producto_referencia": "Rollo Film Separata",
+      "rubro": "Limpieza > Papeles y Descartables",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790117060549"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790117060549",
+          "producto": "Rollo Film Separata",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790117060549": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.qogita.com/products/3ce94970ff7a4457844cd38acaa2c973/maison-alhambra-salvo-elixir-eau-de-parfum-30ml/",
+      "dominio": "www.qogita.com",
+      "dominio_raiz": "qogita.com",
+      "ean_buscado": "6290362346067",
+      "producto_referencia": "Perfume Maison Alhambra Salvo Elixir EDP 30ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6290362346067"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6290362346067",
+          "producto": "Perfume Maison Alhambra Salvo Elixir EDP 30ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6290362346067": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.mundocafe.com.ar/productos/capsulas-nescafe-dolce-gusto-cafe-au-lait-x10/",
+      "dominio": "www.mundocafe.com.ar",
+      "dominio_raiz": "mundocafe.com.ar",
+      "ean_buscado": "7891000434239",
+      "producto_referencia": "Nescafé Dolce Gusto café con leche 10 uni",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7891000434239"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7891000434239",
+          "producto": "Nescafé Dolce Gusto café con leche 10 uni",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7891000434239": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://auraperfumes.catalogst.com/product/salvo-elixir-maison-alhambra-30-ml-6290362346067",
+      "dominio": "auraperfumes.catalogst.com",
+      "dominio_raiz": "catalogst.com",
+      "ean_buscado": "6290362346067",
+      "producto_referencia": "Perfume Maison Alhambra Salvo Elixir EDP 30ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6290362346067"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6290362346067",
+          "producto": "Perfume Maison Alhambra Salvo Elixir EDP 30ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6290362346067": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://elahorroonline.com.ar/producto/mayo-bc-giras-250cc/",
+      "dominio": "elahorroonline.com.ar",
+      "dominio_raiz": "elahorroonline.com.ar",
+      "ean_buscado": "7790580135461",
+      "producto_referencia": "Mayonesa light BC La Campagnola 250 g",
+      "rubro": "Almacén > Aderezos y Condimentos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580135461"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580135461",
+          "producto": "Mayonesa light BC La Campagnola 250 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580135461": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://autoserviciosantaana.com.ar/producto/mayonesa-bc-250cc",
+      "dominio": "autoserviciosantaana.com.ar",
+      "dominio_raiz": "autoserviciosantaana.com.ar",
+      "ean_buscado": "7790580135461",
+      "producto_referencia": "Mayonesa light BC La Campagnola 250 g",
+      "rubro": "Almacén > Aderezos y Condimentos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580135461"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580135461",
+          "producto": "Mayonesa light BC La Campagnola 250 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580135461": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
