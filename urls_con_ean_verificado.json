@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T09:05:27.553770+00:00",
-  "total_eans_buscados": 7068,
-  "total_urls_candidatas_visitadas": 46380,
-  "total_urls_con_ean_verificado": 5554,
+  "updated_at": "2026-12-18T09:20:26.777903+00:00",
+  "total_eans_buscados": 7108,
+  "total_urls_candidatas_visitadas": 46544,
+  "total_urls_con_ean_verificado": 5560,
   "total_tiendas_distintas": 1003,
   "total_urls_en_revision": 159,
   "total_urls_descartadas": 1715,
@@ -22767,7 +22767,7 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 54,
+      "cantidad_urls_verificadas": 55,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -23547,6 +23547,26 @@
           ],
           "evidencia_ean": {
             "7791293050782": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/rubbermaid-hermetico-easy-find-lids-1-2-litros.html",
+          "ean": "7795245073669",
+          "eans_asociados": [
+            "7795245073669"
+          ],
+          "producto": "Hermético Easy 1,2 L Rubbermaid",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795245073669": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -60242,6 +60262,180 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "mercadosocial.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 8,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mercadosocial.ar/producto/alicante-salsa-blanca-x-40g/",
+          "ean": "7790150067062",
+          "producto": "Salsa blanca Alicante 40 g",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadosocial.ar/producto/la-virginia-pimient-st-10-200/",
+          "ean": "7790150565469",
+          "producto": "Pimentón dulce Alicante sobre 200 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadosocial.ar/producto/vim-desinf-mata-s-e-12x500ml/",
+          "ean": "7791290794993",
+          "producto": "Limpiador Liquido Desinfección Avanzada X 500 Ml Vim",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadosocial.ar/producto/paseo-mini-grisines-clas-180g/",
+          "ean": "7792180004130",
+          "producto": "Grisines clásicos Paseo tipo italiano 180 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadosocial.ar/producto/9-de-oro-alf-blanco-x-45g/",
+          "ean": "7792180145406",
+          "eans_asociados": [
+            "7792180145406"
+          ],
+          "producto": "Alfajor De Dulce de Leche Blanco 9 De Oro 45 Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792180145406": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadosocial.ar/producto/dueto-arveja-choclo-grano/",
+          "ean": "7792350067118",
+          "eans_asociados": [
+            "7792350067118"
+          ],
+          "producto": "Arvejas y choclo secos remojados Inalpa 300 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792350067118": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadosocial.ar/producto/san-agustin-ave-maria-x500g/",
+          "ean": "7792180005021",
+          "eans_asociados": [
+            "7792180005021"
+          ],
+          "producto": "Fideos San Agustin Ave Maria x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792180005021": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadosocial.ar/producto/huggies-tohu-trip-prot-x-80/",
+          "ean": "7794626011030",
+          "eans_asociados": [
+            "7794626011030"
+          ],
+          "producto": "Toallitas húmedas triple protección Huggies x 80 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626011030": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790150067062",
+          "nombre": "ALICANTE SALSA BLANCA   X 40G",
+          "marca": "ALICANTE",
+          "precio": "1349.51",
+          "cat1": "ALMACEN",
+          "cat2": "",
+          "imagen": "https://mercadosocial.ar/wp-content/uploads/2025/11/7790150067062.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://mercadosocial.ar/categoria-producto/almacen/",
+          "https://mercadosocial.ar/categoria-producto/afeitadoras/",
+          "https://mercadosocial.ar/categoria-producto/art-hogar/",
+          "https://mercadosocial.ar/categoria-producto/cuidado-corporal/",
+          "https://mercadosocial.ar/categoria-producto/cuidado-de-ropa/",
+          "https://mercadosocial.ar/categoria-producto/cuidado-del-bebe/",
+          "https://mercadosocial.ar/categoria-producto/cuidado-del-cabello/",
+          "https://mercadosocial.ar/categoria-producto/cuidado-oral/",
+          "https://mercadosocial.ar/categoria-producto/desodorantes/",
+          "https://mercadosocial.ar/categoria-producto/fragancias/",
+          "https://mercadosocial.ar/categoria-producto/gel/",
+          "https://mercadosocial.ar/categoria-producto/higiene-femenina/",
+          "https://mercadosocial.ar/categoria-producto/limpieza/",
+          "https://mercadosocial.ar/categoria-producto/paales-adultos/",
+          "https://mercadosocial.ar/categoria-producto/papel-higienico/",
+          "https://mercadosocial.ar/categoria-producto/perfumeria/",
+          "https://mercadosocial.ar/categoria-producto/talcos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "unipel.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 7,
@@ -61569,159 +61763,6 @@
           "imagen": "https://bunny-cdn.ventasxmayor.com/public/6034119870990279/1778600260471-779551307588302.jpeg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "mercadosocial.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 7,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://mercadosocial.ar/producto/alicante-salsa-blanca-x-40g/",
-          "ean": "7790150067062",
-          "producto": "Salsa blanca Alicante 40 g",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadosocial.ar/producto/la-virginia-pimient-st-10-200/",
-          "ean": "7790150565469",
-          "producto": "Pimentón dulce Alicante sobre 200 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadosocial.ar/producto/vim-desinf-mata-s-e-12x500ml/",
-          "ean": "7791290794993",
-          "producto": "Limpiador Liquido Desinfección Avanzada X 500 Ml Vim",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadosocial.ar/producto/paseo-mini-grisines-clas-180g/",
-          "ean": "7792180004130",
-          "producto": "Grisines clásicos Paseo tipo italiano 180 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadosocial.ar/producto/9-de-oro-alf-blanco-x-45g/",
-          "ean": "7792180145406",
-          "eans_asociados": [
-            "7792180145406"
-          ],
-          "producto": "Alfajor De Dulce de Leche Blanco 9 De Oro 45 Gr",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792180145406": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadosocial.ar/producto/dueto-arveja-choclo-grano/",
-          "ean": "7792350067118",
-          "eans_asociados": [
-            "7792350067118"
-          ],
-          "producto": "Arvejas y choclo secos remojados Inalpa 300 g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792350067118": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadosocial.ar/producto/san-agustin-ave-maria-x500g/",
-          "ean": "7792180005021",
-          "eans_asociados": [
-            "7792180005021"
-          ],
-          "producto": "Fideos San Agustin Ave Maria x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792180005021": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790150067062",
-          "nombre": "ALICANTE SALSA BLANCA   X 40G",
-          "marca": "ALICANTE",
-          "precio": "1349.51",
-          "cat1": "ALMACEN",
-          "cat2": "",
-          "imagen": "https://mercadosocial.ar/wp-content/uploads/2025/11/7790150067062.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://mercadosocial.ar/categoria-producto/almacen/",
-          "https://mercadosocial.ar/categoria-producto/afeitadoras/",
-          "https://mercadosocial.ar/categoria-producto/art-hogar/",
-          "https://mercadosocial.ar/categoria-producto/cuidado-corporal/",
-          "https://mercadosocial.ar/categoria-producto/cuidado-de-ropa/",
-          "https://mercadosocial.ar/categoria-producto/cuidado-del-bebe/",
-          "https://mercadosocial.ar/categoria-producto/cuidado-del-cabello/",
-          "https://mercadosocial.ar/categoria-producto/cuidado-oral/",
-          "https://mercadosocial.ar/categoria-producto/desodorantes/",
-          "https://mercadosocial.ar/categoria-producto/fragancias/",
-          "https://mercadosocial.ar/categoria-producto/gel/",
-          "https://mercadosocial.ar/categoria-producto/higiene-femenina/",
-          "https://mercadosocial.ar/categoria-producto/limpieza/",
-          "https://mercadosocial.ar/categoria-producto/paales-adultos/",
-          "https://mercadosocial.ar/categoria-producto/papel-higienico/",
-          "https://mercadosocial.ar/categoria-producto/perfumeria/",
-          "https://mercadosocial.ar/categoria-producto/talcos/"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -63187,6 +63228,168 @@
           "https://casablanca.tufacel.com/category/SNACKS",
           "https://casablanca.tufacel.com/category/abarrotes",
           "https://casablanca.tufacel.com/category/aseo-y-limpieza"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "bafarma.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.bafarma.com/shop/product/biferdil-bal-vitaminado-x-400-WS828207",
+          "ean": "7791001000290",
+          "producto": "Balsam Biferdil Vitaminizado Tipo Vitaminizado",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.bafarma.com/shop/product/lina-anatomicos-protector-diario-20-unidades-unicoWS351650",
+          "ean": "7794626995958",
+          "producto": "Protector Diario Lina 20un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.bafarma.com/shop/product/kit-tintura-nutrisse-clasico-tono-57-caramelo-WS996942",
+          "ean": "7804960026871",
+          "eans_asociados": [
+            "7804960026871"
+          ],
+          "producto": "Coloración Nutrisse X 1 Un",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804960026871": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.bafarma.com/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS348169",
+          "ean": "7509546666167",
+          "eans_asociados": [
+            "7509546666167"
+          ],
+          "producto": "Pasta dental triple acción menta Colgate 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546666167": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.bafarma.com/shop/product/lina-normal-toalla-femenina-con-alas-8-unidades-unicoWS351652",
+          "ean": "7794626996764",
+          "eans_asociados": [
+            "7794626996764"
+          ],
+          "producto": "Toallitas femenina Lina normal 8 u",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626996764": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.bafarma.com/shop/product/shampoo-anticaspa-clear-caida-control-x-400-ml-WS2325950",
+          "ean": "7891150014800",
+          "eans_asociados": [
+            "7891150014800"
+          ],
+          "producto": "Shampoo Unisex Anticaspa Clear Caida Control 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891150014800": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.bafarma.com/shop/product/silkey-policrom-83-WS827786",
+          "ean": "7791973001950",
+          "eans_asociados": [
+            "7791973001950"
+          ],
+          "producto": "Coloración Policrom Permanente X 47 Gr Tono 8.3 Cja 47 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791973001950": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791001000290",
+          "nombre": "BIFERDIL BAL VITAMINADO X 400",
+          "marca": "BIFERDIL",
+          "precio": "13500.00",
+          "cat1": "Sin categoría",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "/shop/perfumes-PC7455",
+          "/shop/bebe-maternidad-PC50968",
+          "/shop/maquillaje-PC50678",
+          "/shop/nutricion-PC16784",
+          "/shop/cuidado-de-la-piel-PC59732"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -66297,147 +66500,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "bafarma.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.bafarma.com/shop/product/biferdil-bal-vitaminado-x-400-WS828207",
-          "ean": "7791001000290",
-          "producto": "Balsam Biferdil Vitaminizado Tipo Vitaminizado",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.bafarma.com/shop/product/lina-anatomicos-protector-diario-20-unidades-unicoWS351650",
-          "ean": "7794626995958",
-          "producto": "Protector Diario Lina 20un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.bafarma.com/shop/product/kit-tintura-nutrisse-clasico-tono-57-caramelo-WS996942",
-          "ean": "7804960026871",
-          "eans_asociados": [
-            "7804960026871"
-          ],
-          "producto": "Coloración Nutrisse X 1 Un",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7804960026871": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.bafarma.com/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS348169",
-          "ean": "7509546666167",
-          "eans_asociados": [
-            "7509546666167"
-          ],
-          "producto": "Pasta dental triple acción menta Colgate 180 g",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509546666167": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.bafarma.com/shop/product/lina-normal-toalla-femenina-con-alas-8-unidades-unicoWS351652",
-          "ean": "7794626996764",
-          "eans_asociados": [
-            "7794626996764"
-          ],
-          "producto": "Toallitas femenina Lina normal 8 u",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626996764": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.bafarma.com/shop/product/shampoo-anticaspa-clear-caida-control-x-400-ml-WS2325950",
-          "ean": "7891150014800",
-          "eans_asociados": [
-            "7891150014800"
-          ],
-          "producto": "Shampoo Unisex Anticaspa Clear Caida Control 400 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891150014800": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791001000290",
-          "nombre": "BIFERDIL BAL VITAMINADO X 400",
-          "marca": "BIFERDIL",
-          "precio": "13500.00",
-          "cat1": "Sin categoría",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "/shop/perfumes-PC7455",
-          "/shop/bebe-maternidad-PC50968",
-          "/shop/maquillaje-PC50678",
-          "/shop/nutricion-PC16784",
-          "/shop/cuidado-de-la-piel-PC59732"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "saberlibros.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 6,
@@ -66818,6 +66880,154 @@
           "imagen": "https://www.fullfarma.com.ar/img/producto/kevin_spirit_bolsito_deo1621692002435.jpg"
         },
         "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "holleysfinefoods.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.holleysfinefoods.com/products/crisps-and-snacks/crisps-and-tortillas/torres-iberian-ham-flavoured-premium-potato-chips-150g/",
+          "ean": "8426944021253",
+          "producto": "Papas Fritas Sabor Jamón Ibérico 150 Grs Torres Papas Fritas Torres Jamon Iberico 150gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.holleysfinefoods.com/products/canned-and-preserved/tomatoes/mutti-passata-jar-400g/",
+          "ean": "8005110630408",
+          "producto": "Pure De Tomate Mutti Passata 400 Gr",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.holleysfinefoods.com/products/europe/mediterranean/garofalo-spaghetti-500g/",
+          "ean": "8000139910142",
+          "eans_asociados": [
+            "8000139910142"
+          ],
+          "producto": "Fideos spaghetti Garofalo en bolsa 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8000139910142": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.holleysfinefoods.com/products/pickles/kuhne-sweet-and-sour-gherkin-slices-for-sandwiches-330g/",
+          "ean": "4012200401057",
+          "eans_asociados": [
+            "4012200401057"
+          ],
+          "producto": "Pepino En Rodajas Kuhne 330 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4012200401057": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.holleysfinefoods.com/products/europe/mediterranean/mutti-pizzutello-tomatoes-pasta-sauce-with-calabrian-chilli-pepper-400g/",
+          "ean": "8005110518003",
+          "eans_asociados": [
+            "8005110518003"
+          ],
+          "producto": "Salsa de tomate peperoncino Mutti frasco 400 g",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8005110518003": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.holleysfinefoods.com/products/jams-and-spreads/jam/st-dalfour-raspberry-fruit-spread-284g/",
+          "ean": "5014271390420",
+          "eans_asociados": [
+            "5014271390420"
+          ],
+          "producto": "Mermelada de frambuesa St. Dalfour 284 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5014271390420": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8426944021253",
+          "nombre": "TORRES Iberian Ham Flavoured Premium Potato Chips 150g",
+          "marca": "TORRES",
+          "precio": "5.49",
+          "cat1": "crisps-and-snacks",
+          "cat2": "crisps-and-tortillas",
+          "imagen": "https://www.holleysfinefoods.com/_productimages/5231799/1000_tor354.avif"
+        },
+        "urls_categorias_muestra": [
+          "/wholesale-food/confectionery/sweets/medicated-sweets/",
+          "/wholesale-food/pantry/store-cupboard/",
+          "/wholesale-food/pantry/store-cupboard/cooking-sauce/",
+          "/wholesale-food/pantry/store-cupboard/easy-meals/",
+          "/wholesale-food/pantry/store-cupboard/gravy-and-stocks/",
+          "/wholesale-food/pantry/store-cupboard/ingredients/",
+          "/wholesale-food/pantry/store-cupboard/non-foods/",
+          "/wholesale-food/pantry/store-cupboard/oils-and-fats/",
+          "/wholesale-food/pantry/store-cupboard/pasta-and-noodles/",
+          "/wholesale-food/pantry/store-cupboard/pour-over-sauces/",
+          "/wholesale-food/pantry/store-cupboard/rice-grains-and-pulses/",
+          "/wholesale-food/pantry/store-cupboard/stuffing/",
+          "/wholesale-food/pantry/store-cupboard/vinegar/"
+        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -68873,133 +69083,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "holleysfinefoods.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.holleysfinefoods.com/products/crisps-and-snacks/crisps-and-tortillas/torres-iberian-ham-flavoured-premium-potato-chips-150g/",
-          "ean": "8426944021253",
-          "producto": "Papas Fritas Sabor Jamón Ibérico 150 Grs Torres Papas Fritas Torres Jamon Iberico 150gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.holleysfinefoods.com/products/canned-and-preserved/tomatoes/mutti-passata-jar-400g/",
-          "ean": "8005110630408",
-          "producto": "Pure De Tomate Mutti Passata 400 Gr",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.holleysfinefoods.com/products/europe/mediterranean/garofalo-spaghetti-500g/",
-          "ean": "8000139910142",
-          "eans_asociados": [
-            "8000139910142"
-          ],
-          "producto": "Fideos spaghetti Garofalo en bolsa 500 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8000139910142": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.holleysfinefoods.com/products/pickles/kuhne-sweet-and-sour-gherkin-slices-for-sandwiches-330g/",
-          "ean": "4012200401057",
-          "eans_asociados": [
-            "4012200401057"
-          ],
-          "producto": "Pepino En Rodajas Kuhne 330 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4012200401057": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.holleysfinefoods.com/products/europe/mediterranean/mutti-pizzutello-tomatoes-pasta-sauce-with-calabrian-chilli-pepper-400g/",
-          "ean": "8005110518003",
-          "eans_asociados": [
-            "8005110518003"
-          ],
-          "producto": "Salsa de tomate peperoncino Mutti frasco 400 g",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8005110518003": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8426944021253",
-          "nombre": "TORRES Iberian Ham Flavoured Premium Potato Chips 150g",
-          "marca": "TORRES",
-          "precio": "5.49",
-          "cat1": "crisps-and-snacks",
-          "cat2": "crisps-and-tortillas",
-          "imagen": "https://www.holleysfinefoods.com/_productimages/5231799/1000_tor354.avif"
-        },
-        "urls_categorias_muestra": [
-          "/wholesale-food/confectionery/sweets/medicated-sweets/",
-          "/wholesale-food/pantry/store-cupboard/",
-          "/wholesale-food/pantry/store-cupboard/cooking-sauce/",
-          "/wholesale-food/pantry/store-cupboard/easy-meals/",
-          "/wholesale-food/pantry/store-cupboard/gravy-and-stocks/",
-          "/wholesale-food/pantry/store-cupboard/ingredients/",
-          "/wholesale-food/pantry/store-cupboard/non-foods/",
-          "/wholesale-food/pantry/store-cupboard/oils-and-fats/",
-          "/wholesale-food/pantry/store-cupboard/pasta-and-noodles/",
-          "/wholesale-food/pantry/store-cupboard/pour-over-sauces/",
-          "/wholesale-food/pantry/store-cupboard/rice-grains-and-pulses/",
-          "/wholesale-food/pantry/store-cupboard/stuffing/",
-          "/wholesale-food/pantry/store-cupboard/vinegar/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "oldrailwaylinegc.co.uk",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 5,
@@ -70663,6 +70746,119 @@
           "/shop/perfumes-fragancias-PC34164",
           "/shop/mundo-natural-PC35688",
           "/shop/suplemento-deportivo-PC34257"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "kespro.com",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.kespro.com/en/products/calvo-sardines-in-sunflower-oil-120g-84g-8410090410412",
+          "ean": "8410090410412",
+          "producto": "Sardinas Calvo En Aceite X 120 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.kespro.com/en/products/oettinger-alcoholfrei-beer-05-05l-4014086020407",
+          "ean": "4014086020407",
+          "producto": "Cerveza Sin Alcohol 500 Ml Oettinger Cerveza Importada Alcoholfree X 500 Ml Oettinger",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.kespro.com/en/products/paulaner-oktoberfest-bier-6-05l-4066600611684",
+          "ean": "4066600611684",
+          "producto": "Cerveza Paulaner Oktoberfest X500ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.kespro.com/en/products/mutti-pasta-sauce-with-chili-400g-8005110518003",
+          "ean": "8005110518003",
+          "eans_asociados": [
+            "8005110518003"
+          ],
+          "producto": "Salsa de tomate peperoncino Mutti frasco 400 g",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8005110518003": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.kespro.com/en/products/de-cecco-spaghetti-protein-pasta-400g-8001250019646",
+          "ean": "8001250019646",
+          "eans_asociados": [
+            "8001250019646"
+          ],
+          "producto": "Spaghetti Alto En Proteina X 400 Grs De Cecco",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8001250019646": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8410090410412",
+          "nombre": "Calvo sardines in sunflower oil 120g/84g",
+          "marca": "CALVO",
+          "precio": "No disponible en el fragmento",
+          "cat1": "Dry Grocery and Canned Foods",
+          "cat2": "Canned fish",
+          "imagen": "https://public.keskofiles.com/f/k-ruoka/product/8410090410412?h=1000"
+        },
+        "urls_categorias_muestra": [
+          "https://www.kespro.com/en/products?kategoria=sailyvat",
+          "https://www.kespro.com/en/products?kategoria=325",
+          "https://www.kespro.com/en/products?kategoria=3252"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -73394,97 +73590,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "kespro.com",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.kespro.com/en/products/calvo-sardines-in-sunflower-oil-120g-84g-8410090410412",
-          "ean": "8410090410412",
-          "producto": "Sardinas Calvo En Aceite X 120 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.kespro.com/en/products/oettinger-alcoholfrei-beer-05-05l-4014086020407",
-          "ean": "4014086020407",
-          "producto": "Cerveza Sin Alcohol 500 Ml Oettinger Cerveza Importada Alcoholfree X 500 Ml Oettinger",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.kespro.com/en/products/paulaner-oktoberfest-bier-6-05l-4066600611684",
-          "ean": "4066600611684",
-          "producto": "Cerveza Paulaner Oktoberfest X500ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.kespro.com/en/products/mutti-pasta-sauce-with-chili-400g-8005110518003",
-          "ean": "8005110518003",
-          "eans_asociados": [
-            "8005110518003"
-          ],
-          "producto": "Salsa de tomate peperoncino Mutti frasco 400 g",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8005110518003": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8410090410412",
-          "nombre": "Calvo sardines in sunflower oil 120g/84g",
-          "marca": "CALVO",
-          "precio": "No disponible en el fragmento",
-          "cat1": "Dry Grocery and Canned Foods",
-          "cat2": "Canned fish",
-          "imagen": "https://public.keskofiles.com/f/k-ruoka/product/8410090410412?h=1000"
-        },
-        "urls_categorias_muestra": [
-          "https://www.kespro.com/en/products?kategoria=sailyvat",
-          "https://www.kespro.com/en/products?kategoria=325",
-          "https://www.kespro.com/en/products?kategoria=3252"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "newcasmont.com",
       "plataforma": "PrestaShop",
       "cantidad_urls_verificadas": 4,
@@ -74664,6 +74769,116 @@
           "/shop/perfumes-fragancias-PC63696",
           "/shop/desodorantes-hombre-PC63729",
           "/shop/desodorantes-en-aerosol-PC63730"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "emama.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://emama.com.ar/producto/johnsons-baby-acondicionador-clasico-3/",
+          "ean": "7790010003261",
+          "producto": "Acondicionador para bebé Johnson's original 200 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://emama.com.ar/producto/panales-pampers-deluxe-protection-rn-56u/",
+          "ean": "7500435237659",
+          "eans_asociados": [
+            "7500435237659"
+          ],
+          "producto": "Pañales Pampers Premium Care Talle Rn + 56u",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7500435237659": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://emama.com.ar/producto/panales-pampers-baby-dry-g-72u/",
+          "ean": "7500435228695",
+          "eans_asociados": [
+            "7500435228695"
+          ],
+          "producto": "Pañal Pampers BabyDry G Jumbo 72un",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7500435228695": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://emama.com.ar/producto/huggies-toallas-humedas-triple-proteccion/",
+          "ean": "7794626011030",
+          "eans_asociados": [
+            "7794626011030"
+          ],
+          "producto": "Toallitas húmedas triple protección Huggies x 80 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626011030": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790010003261",
+          "nombre": "Johnson's Baby Acondicionador Clásico",
+          "marca": "Johnson's Baby",
+          "precio": "5043",
+          "cat1": "Hora del Baño",
+          "cat2": "Acondicionador",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://emama.com.ar/categoria-producto/hora-del-bano/",
+          "https://emama.com.ar/categoria-producto/hora-del-bano/acondicionador/",
+          "https://emama.com.ar/categoria-producto/panales/",
+          "https://emama.com.ar/categoria-producto/nutricion-infantil/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -77806,92 +78021,6 @@
           "https://www.tiendaoneart.com.ar/productos/carpeta-mooving-a4-2x40-chic/",
           "https://www.tiendaoneart.com.ar/productos/carpeta-mooving-a4-2x40-fortnite/",
           "https://www.tiendaoneart.com.ar/productos/carpeta-mooving-a4-2x40-47-street/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "emama.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://emama.com.ar/producto/johnsons-baby-acondicionador-clasico-3/",
-          "ean": "7790010003261",
-          "producto": "Acondicionador para bebé Johnson's original 200 ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://emama.com.ar/producto/panales-pampers-deluxe-protection-rn-56u/",
-          "ean": "7500435237659",
-          "eans_asociados": [
-            "7500435237659"
-          ],
-          "producto": "Pañales Pampers Premium Care Talle Rn + 56u",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7500435237659": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://emama.com.ar/producto/panales-pampers-baby-dry-g-72u/",
-          "ean": "7500435228695",
-          "eans_asociados": [
-            "7500435228695"
-          ],
-          "producto": "Pañal Pampers BabyDry G Jumbo 72un",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7500435228695": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790010003261",
-          "nombre": "Johnson's Baby Acondicionador Clásico",
-          "marca": "Johnson's Baby",
-          "precio": "5043",
-          "cat1": "Hora del Baño",
-          "cat2": "Acondicionador",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://emama.com.ar/categoria-producto/hora-del-bano/",
-          "https://emama.com.ar/categoria-producto/hora-del-bano/acondicionador/",
-          "https://emama.com.ar/categoria-producto/panales/",
-          "https://emama.com.ar/categoria-producto/nutricion-infantil/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -256392,6 +256521,253 @@
       ],
       "evidencia_ean": {
         "7791293045238": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.holleysfinefoods.com/products/jams-and-spreads/jam/st-dalfour-raspberry-fruit-spread-284g/",
+      "dominio": "www.holleysfinefoods.com",
+      "dominio_raiz": "holleysfinefoods.com",
+      "ean_buscado": "5014271390420",
+      "producto_referencia": "Mermelada de frambuesa St. Dalfour 284 g",
+      "rubro": "Almacén > Mermeladas y Dulces",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "5014271390420"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "5014271390420",
+          "producto": "Mermelada de frambuesa St. Dalfour 284 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "5014271390420": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://emama.com.ar/producto/huggies-toallas-humedas-triple-proteccion/",
+      "dominio": "emama.com.ar",
+      "dominio_raiz": "emama.com.ar",
+      "ean_buscado": "7794626011030",
+      "producto_referencia": "Toallitas húmedas triple protección Huggies x 80 uni",
+      "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794626011030"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794626011030",
+          "producto": "Toallitas húmedas triple protección Huggies x 80 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794626011030": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://mercadosocial.ar/producto/huggies-tohu-trip-prot-x-80/",
+      "dominio": "mercadosocial.ar",
+      "dominio_raiz": "mercadosocial.ar",
+      "ean_buscado": "7794626011030",
+      "producto_referencia": "Toallitas húmedas triple protección Huggies x 80 uni",
+      "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794626011030"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794626011030",
+          "producto": "Toallitas húmedas triple protección Huggies x 80 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794626011030": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.kespro.com/en/products/de-cecco-spaghetti-protein-pasta-400g-8001250019646",
+      "dominio": "www.kespro.com",
+      "dominio_raiz": "kespro.com",
+      "ean_buscado": "8001250019646",
+      "producto_referencia": "Spaghetti Alto En Proteina X 400 Grs De Cecco",
+      "rubro": "Almacén > Pastas Secas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8001250019646"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8001250019646",
+          "producto": "Spaghetti Alto En Proteina X 400 Grs De Cecco",
+          "rubro": "Almacén > Pastas Secas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8001250019646": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.bafarma.com/shop/product/silkey-policrom-83-WS827786",
+      "dominio": "www.bafarma.com",
+      "dominio_raiz": "bafarma.com",
+      "ean_buscado": "7791973001950",
+      "producto_referencia": "Coloración Policrom Permanente X 47 Gr Tono 8.3 Cja 47 Gr",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791973001950"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791973001950",
+          "producto": "Coloración Policrom Permanente X 47 Gr Tono 8.3 Cja 47 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791973001950": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/rubbermaid-hermetico-easy-find-lids-1-2-litros.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7795245073669",
+      "producto_referencia": "Hermético Easy 1,2 L Rubbermaid",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7795245073669"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7795245073669",
+          "producto": "Hermético Easy 1,2 L Rubbermaid",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7795245073669": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
         }
