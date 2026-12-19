@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T18:50:40.332942+00:00",
-  "total_eans_buscados": 12411,
-  "total_urls_candidatas_visitadas": 65139,
-  "total_urls_con_ean_verificado": 7104,
+  "updated_at": "2026-12-19T19:08:14.132457+00:00",
+  "total_eans_buscados": 12451,
+  "total_urls_candidatas_visitadas": 65160,
+  "total_urls_con_ean_verificado": 7105,
   "total_tiendas_distintas": 1141,
   "total_urls_en_revision": 162,
   "total_urls_descartadas": 1724,
@@ -9997,7 +9997,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 189,
+      "cantidad_urls_verificadas": 190,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -13077,6 +13077,28 @@
           ],
           "evidencia_ean": {
             "7790927812925": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/whisky-johnnie-walker-red-label-1l",
+          "ean": "5000267013626",
+          "eans_asociados": [
+            "5000267013626"
+          ],
+          "producto": "Whisky Johnnie Walker Red 1lt Whisky Johnnie Walker Red Label 1 L",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5000267013626": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -357917,6 +357939,48 @@
         "8710103917670": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/whisky-johnnie-walker-red-label-1l",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "5000267013626",
+      "producto_referencia": "Whisky Johnnie Walker Red 1lt Whisky Johnnie Walker Red Label 1 L",
+      "rubro": "Bebidas > Bebidas Blancas y Destilados",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "5000267013626"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "5000267013626",
+          "producto": "Whisky Johnnie Walker Red 1lt Whisky Johnnie Walker Red Label 1 L",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "5000267013626": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
