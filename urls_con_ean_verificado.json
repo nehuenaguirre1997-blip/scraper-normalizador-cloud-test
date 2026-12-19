@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T03:20:31.039824+00:00",
-  "total_eans_buscados": 9978,
-  "total_urls_candidatas_visitadas": 56476,
-  "total_urls_con_ean_verificado": 6342,
-  "total_tiendas_distintas": 1065,
+  "updated_at": "2026-12-19T03:35:47.766975+00:00",
+  "total_eans_buscados": 10018,
+  "total_urls_candidatas_visitadas": 56620,
+  "total_urls_con_ean_verificado": 6351,
+  "total_tiendas_distintas": 1066,
   "total_urls_en_revision": 160,
   "total_urls_descartadas": 1721,
   "tiendas_agrupadas": [
@@ -37405,7 +37405,7 @@
     {
       "dominio": "superguarani.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 41,
+      "cantidad_urls_verificadas": 42,
       "ubicaciones_ean_detectadas": [
         "Script / Variable JS",
         "Texto visible HTML",
@@ -38067,6 +38067,27 @@
           ],
           "evidencia_ean": {
             "7790740509231": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://app.superguarani.com.ar/product/yogurt-entero-milkaut-pote-190g",
+          "ean": "7794820902738",
+          "eans_asociados": [
+            "7794820902738"
+          ],
+          "producto": "Yogur Milkaut Cremoso Frutilla 190g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7794820902738": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -44180,6 +44201,536 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "silbermarket.com.ar",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 29,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://silbermarket.com.ar/producto/7790520996022",
+          "ean": "7790520996022",
+          "producto": "Aromatizante Ambiental Glade Paraiso Azul 270ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790070760784",
+          "ean": "7790070760784",
+          "producto": "Vino Tinto Red Blend 750 Ml Emilia",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7793253000929",
+          "ean": "7793253000929",
+          "producto": "Limpiador Líquido Pinoluz Aceite De Pino 4 L",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7794626013300",
+          "ean": "7794626013300",
+          "producto": "Pañales Natural Care Xxg X 30 Un Huggies",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7798338290486",
+          "ean": "7798338290486",
+          "producto": "Leche Larga Vida Angelita Entera 2% x 1lt",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7793147573102",
+          "ean": "7793147573102",
+          "producto": "Cerveza Heineken Lata x 473Cc",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7798353194752",
+          "ean": "7798353194752",
+          "producto": "Vino tinto Blend de tintas Pispi 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790070417282",
+          "ean": "7790070417282",
+          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7891000345344",
+          "ean": "7891000345344",
+          "producto": "Caldo De Gallina En Cubos 9.5 Grs 6 Un Maggi",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7792321003527",
+          "ean": "7792321003527",
+          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7891000360552",
+          "ean": "7891000360552",
+          "producto": "Nesquik cereal 400 grs",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790380029007",
+          "ean": "7790380029007",
+          "eans_asociados": [
+            "7790380029007"
+          ],
+          "producto": "Caramelos masticables Flynn Paff uva 128 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790380029007": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7793253000905",
+          "ean": "7793253000905",
+          "eans_asociados": [
+            "7793253000905"
+          ],
+          "producto": "Limpiador Liquido Pinoluz Aceite De Pino 900 Ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7793253000905": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7793147571726",
+          "ean": "7793147571726",
+          "eans_asociados": [
+            "7793147571726"
+          ],
+          "producto": "Cerveza rubia Imperial Golden x6 473 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7793147571726": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790613001091",
+          "ean": "7790613001091",
+          "eans_asociados": [
+            "7790613001091"
+          ],
+          "producto": "Cera para Madera Roble Oscuro 425 Ml Suiza Cera Líquida Para Madera Suiza-roble Oscuro-tradicional",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790613001091": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790742335401",
+          "ean": "7790742335401",
+          "eans_asociados": [
+            "7790742335401"
+          ],
+          "producto": "Leche Uat La Serenísima Descremada 21lt",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790742335401": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7792798003709",
+          "ean": "7792798003709",
+          "eans_asociados": [
+            "7792798003709"
+          ],
+          "producto": "Cerveza rubia Corona 330 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792798003709": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7792307030073",
+          "ean": "7792307030073",
+          "eans_asociados": [
+            "7792307030073"
+          ],
+          "producto": "Garrapiñada de maní Plenario con chocolate 80 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792307030073": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7791200200873",
+          "ean": "7791200200873",
+          "eans_asociados": [
+            "7791200200873"
+          ],
+          "producto": "Vodka Skyy Infusions Apricot 700 ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791200200873": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7509546657653",
+          "ean": "7509546657653",
+          "eans_asociados": [
+            "7509546657653"
+          ],
+          "producto": "Jabón de tocador Palmolive Naturals petalos de rosas 8 uni",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7509546657653": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7792321003176",
+          "ean": "7792321003176",
+          "eans_asociados": [
+            "7792321003176"
+          ],
+          "producto": "Tintura 317 N5 Castaño Claro Hedaly",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792321003176": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7791600060589",
+          "ean": "7791600060589",
+          "eans_asociados": [
+            "7791600060589"
+          ],
+          "producto": "Desodorante Chester Ice Aero x 250 Cc",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791600060589": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7792410008365",
+          "ean": "7792410008365",
+          "eans_asociados": [
+            "7792410008365"
+          ],
+          "producto": "Licor Cusenier café al cognac 700 cc",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792410008365": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7501843504210",
+          "ean": "7501843504210",
+          "eans_asociados": [
+            "7501843504210"
+          ],
+          "producto": "Repuesto roller gel Bic ilusión azul x 3 uni",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7501843504210": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7794940000994",
+          "ean": "7794940000994",
+          "eans_asociados": [
+            "7794940000994"
+          ],
+          "producto": "Edulcorante clásico Hileret en sobres 400 uni",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794940000994": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7791806005131",
+          "ean": "7791806005131",
+          "eans_asociados": [
+            "7791806005131"
+          ],
+          "producto": "Lanza Agua 60 Cm Tuky",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791806005131": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790154007781",
+          "ean": "7790154007781",
+          "eans_asociados": [
+            "7790154007781"
+          ],
+          "producto": "Sidra Del Valle sin alcohol 720 cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790154007781": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7795184006100",
+          "ean": "7795184006100",
+          "eans_asociados": [
+            "7795184006100"
+          ],
+          "producto": "Mermelada de naranja Noel 390 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7795184006100": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7791293049892",
+          "ean": "7791293049892",
+          "eans_asociados": [
+            "7791293049892"
+          ],
+          "producto": "Acondicionador Tresemme brillo lamelar 880 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791293049892": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790520996022",
+          "nombre": "Aromatizante ambiente Glade Automatico paraiso azul repuesto 175 gr",
+          "marca": "GLADE",
+          "precio": "7698.90",
+          "cat1": "N/A",
+          "cat2": "N/A",
+          "imagen": "https://arvital.vtexassets.com/arquivos/ids/409268/158635.jpg?v=638739455470070000"
+        },
+        "urls_categorias_muestra": [
+          "https://silbermarket.com.ar/catalogo",
+          "https://silbermarket.com.ar/categorias"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puntofarma.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 28,
@@ -44699,515 +45250,6 @@
           "/shop/cremas-faciales-PC14984",
           "/shop/cuidado-del-bb-PC15024",
           "/shop/desodorantes-PC15043"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "silbermarket.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 28,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://silbermarket.com.ar/producto/7790520996022",
-          "ean": "7790520996022",
-          "producto": "Aromatizante Ambiental Glade Paraiso Azul 270ml",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7790070760784",
-          "ean": "7790070760784",
-          "producto": "Vino Tinto Red Blend 750 Ml Emilia",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7793253000929",
-          "ean": "7793253000929",
-          "producto": "Limpiador Líquido Pinoluz Aceite De Pino 4 L",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7794626013300",
-          "ean": "7794626013300",
-          "producto": "Pañales Natural Care Xxg X 30 Un Huggies",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7798338290486",
-          "ean": "7798338290486",
-          "producto": "Leche Larga Vida Angelita Entera 2% x 1lt",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7793147573102",
-          "ean": "7793147573102",
-          "producto": "Cerveza Heineken Lata x 473Cc",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7798353194752",
-          "ean": "7798353194752",
-          "producto": "Vino tinto Blend de tintas Pispi 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7790070417282",
-          "ean": "7790070417282",
-          "producto": "Bizcochuelo Favorita Vainilla Fortificado C/Hierro 450g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7891000345344",
-          "ean": "7891000345344",
-          "producto": "Caldo De Gallina En Cubos 9.5 Grs 6 Un Maggi",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7792321003527",
-          "ean": "7792321003527",
-          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7891000360552",
-          "ean": "7891000360552",
-          "producto": "Nesquik cereal 400 grs",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7790380029007",
-          "ean": "7790380029007",
-          "eans_asociados": [
-            "7790380029007"
-          ],
-          "producto": "Caramelos masticables Flynn Paff uva 128 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790380029007": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7793253000905",
-          "ean": "7793253000905",
-          "eans_asociados": [
-            "7793253000905"
-          ],
-          "producto": "Limpiador Liquido Pinoluz Aceite De Pino 900 Ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7793253000905": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7793147571726",
-          "ean": "7793147571726",
-          "eans_asociados": [
-            "7793147571726"
-          ],
-          "producto": "Cerveza rubia Imperial Golden x6 473 ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7793147571726": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7790613001091",
-          "ean": "7790613001091",
-          "eans_asociados": [
-            "7790613001091"
-          ],
-          "producto": "Cera para Madera Roble Oscuro 425 Ml Suiza Cera Líquida Para Madera Suiza-roble Oscuro-tradicional",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790613001091": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7790742335401",
-          "ean": "7790742335401",
-          "eans_asociados": [
-            "7790742335401"
-          ],
-          "producto": "Leche Uat La Serenísima Descremada 21lt",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790742335401": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7792798003709",
-          "ean": "7792798003709",
-          "eans_asociados": [
-            "7792798003709"
-          ],
-          "producto": "Cerveza rubia Corona 330 ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7792798003709": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7792307030073",
-          "ean": "7792307030073",
-          "eans_asociados": [
-            "7792307030073"
-          ],
-          "producto": "Garrapiñada de maní Plenario con chocolate 80 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7792307030073": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7791200200873",
-          "ean": "7791200200873",
-          "eans_asociados": [
-            "7791200200873"
-          ],
-          "producto": "Vodka Skyy Infusions Apricot 700 ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791200200873": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7509546657653",
-          "ean": "7509546657653",
-          "eans_asociados": [
-            "7509546657653"
-          ],
-          "producto": "Jabón de tocador Palmolive Naturals petalos de rosas 8 uni",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7509546657653": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7792321003176",
-          "ean": "7792321003176",
-          "eans_asociados": [
-            "7792321003176"
-          ],
-          "producto": "Tintura 317 N5 Castaño Claro Hedaly",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7792321003176": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7791600060589",
-          "ean": "7791600060589",
-          "eans_asociados": [
-            "7791600060589"
-          ],
-          "producto": "Desodorante Chester Ice Aero x 250 Cc",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791600060589": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7792410008365",
-          "ean": "7792410008365",
-          "eans_asociados": [
-            "7792410008365"
-          ],
-          "producto": "Licor Cusenier café al cognac 700 cc",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7792410008365": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7501843504210",
-          "ean": "7501843504210",
-          "eans_asociados": [
-            "7501843504210"
-          ],
-          "producto": "Repuesto roller gel Bic ilusión azul x 3 uni",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7501843504210": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7794940000994",
-          "ean": "7794940000994",
-          "eans_asociados": [
-            "7794940000994"
-          ],
-          "producto": "Edulcorante clásico Hileret en sobres 400 uni",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7794940000994": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7791806005131",
-          "ean": "7791806005131",
-          "eans_asociados": [
-            "7791806005131"
-          ],
-          "producto": "Lanza Agua 60 Cm Tuky",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791806005131": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7790154007781",
-          "ean": "7790154007781",
-          "eans_asociados": [
-            "7790154007781"
-          ],
-          "producto": "Sidra Del Valle sin alcohol 720 cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790154007781": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://silbermarket.com.ar/producto/7795184006100",
-          "ean": "7795184006100",
-          "eans_asociados": [
-            "7795184006100"
-          ],
-          "producto": "Mermelada de naranja Noel 390 g",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7795184006100": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790520996022",
-          "nombre": "Aromatizante ambiente Glade Automatico paraiso azul repuesto 175 gr",
-          "marca": "GLADE",
-          "precio": "7698.90",
-          "cat1": "N/A",
-          "cat2": "N/A",
-          "imagen": "https://arvital.vtexassets.com/arquivos/ids/409268/158635.jpg?v=638739455470070000"
-        },
-        "urls_categorias_muestra": [
-          "https://silbermarket.com.ar/catalogo",
-          "https://silbermarket.com.ar/categorias"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -48547,6 +48589,534 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "karukinkaushuaia.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 26,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/6939236352918/",
+          "ean": "6939236352918",
+          "producto": "Botella Para Liquido Verde 740ml Stanley",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7791203000791/",
+          "ean": "7791203000791",
+          "producto": "Vino Luigi Bosca Gewurztraiminer Botella 500 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133019975/",
+          "ean": "7799133019975",
+          "producto": "Cartuchera Eva Hello Kitty Mooving",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7792756200744/",
+          "ean": "7792756200744",
+          "producto": "Vino Henry Bot-750-cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198931210/",
+          "ean": "7793198931210",
+          "producto": "Crayones De Cera 12 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198811024/",
+          "ean": "7793198811024",
+          "eans_asociados": [
+            "7793198811024"
+          ],
+          "producto": "Maximarcadores Escolares 10 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7793198811024": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133000713/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7754111029766/",
+          "ean": "7754111029766",
+          "eans_asociados": [
+            "7754111029766"
+          ],
+          "producto": "Marcador Faber Castell supersoft x 20 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7754111029766": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133025464/",
+          "ean": "7799133025464",
+          "eans_asociados": [
+            "7799133025464"
+          ],
+          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133025464": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7794008128806/",
+          "ean": "7794008128806",
+          "eans_asociados": [
+            "7794008128806"
+          ],
+          "producto": "Muñeco Stitch 24cm Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794008128806": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/4710268260653/",
+          "ean": "4710268260653",
+          "eans_asociados": [
+            "4710268260653"
+          ],
+          "producto": "Mouse Bluetooth GENIUS NX-8000S Blanco",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "4710268260653": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7794635012424/",
+          "ean": "7794635012424",
+          "eans_asociados": [
+            "7794635012424"
+          ],
+          "producto": "Juego Didactico Ruibal Infantil Trabado Caja X 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794635012424": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133037368/",
+          "ean": "7799133037368",
+          "eans_asociados": [
+            "7799133037368"
+          ],
+          "producto": "Sobre A4 Con Botón 1u Surtido",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133037368": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133008641/",
+          "ean": "7799133008641",
+          "eans_asociados": [
+            "7799133008641"
+          ],
+          "producto": "Cartuchera Eva Afa Mooving",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133008641": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7798179251509/",
+          "ean": "7798179251509",
+          "eans_asociados": [
+            "7798179251509"
+          ],
+          "producto": "Etiquetas Avery Futbol Mundial 3 Und-s/e",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798179251509": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7792564019026/",
+          "ean": "7792564019026",
+          "eans_asociados": [
+            "7792564019026"
+          ],
+          "producto": "Talonario Husares Ch Recibí",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792564019026": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133017308/",
+          "ean": "7799133017308",
+          "eans_asociados": [
+            "7799133017308"
+          ],
+          "producto": "Separador Mooving N° 3 6 U Garden",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133017308": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/3154148610137/",
+          "ean": "3154148610137",
+          "eans_asociados": [
+            "3154148610137"
+          ],
+          "producto": "Crayones de Cera Maped Color'Peps Triangulares x 24 Un Crayones Cera X 24 Maped Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "3154148610137": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7798445702070/",
+          "ean": "7798445702070",
+          "eans_asociados": [
+            "7798445702070"
+          ],
+          "producto": "Set Colección Stikers Wero Minions 2piezas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798445702070": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/8003299490202/",
+          "ean": "8003299490202",
+          "eans_asociados": [
+            "8003299490202"
+          ],
+          "producto": "Set Té Alessi Big Love Porcelana Blanco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8003299490202": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7791911100561/",
+          "ean": "7791911100561",
+          "eans_asociados": [
+            "7791911100561"
+          ],
+          "producto": "Repuesto Muresco X Un Dibujo Color Nº5 Tu 11005/6 S/e 1 Un",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791911100561": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133016400/",
+          "ean": "7799133016400",
+          "eans_asociados": [
+            "7799133016400"
+          ],
+          "producto": "Cartuchera Open Mooving Fresh",
+          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799133016400": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/5010996136954/",
+          "ean": "5010996136954",
+          "eans_asociados": [
+            "5010996136954"
+          ],
+          "producto": "Muñeco Figura De Acción Hasbro Wolverine 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "5010996136954": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7501015206812/",
+          "ean": "7501015206812",
+          "eans_asociados": [
+            "7501015206812"
+          ],
+          "producto": "Marcador Metalico X8 Pelikan",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7501015206812": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7799175013375/",
+          "ean": "7799175013375",
+          "eans_asociados": [
+            "7799175013375"
+          ],
+          "producto": "Vela Aromanza Luxe Bulgarian Rose 5x7 cm",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7799175013375": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.karukinkaushuaia.com.ar/productos/7796819010226/",
+          "ean": "7796819010226",
+          "eans_asociados": [
+            "7796819010226"
+          ],
+          "producto": "Juego De Mesa Top Toys ¿a Quién Elijo?",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7796819010226": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6939236352918",
+          "nombre": "BOTELLA STANLEY P/LIQUIDO VERDE 740ML",
+          "marca": "STANLEY",
+          "precio": "96600",
+          "cat1": "Regalería",
+          "cat2": "Bazar",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/005/884/567/products/verde-1-0b2452aad5769ca93217443804543405-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.karukinkaushuaia.com.ar/regaleria/",
+          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/",
+          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/stanley/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmax.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 25,
@@ -50202,513 +50772,6 @@
           "/shop/rostro-PC41003",
           "/shop/cuerpo-PC41004",
           "/shop/solares-PC41008"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "karukinkaushuaia.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 25,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/6939236352918/",
-          "ean": "6939236352918",
-          "producto": "Botella Para Liquido Verde 740ml Stanley",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7791203000791/",
-          "ean": "7791203000791",
-          "producto": "Vino Luigi Bosca Gewurztraiminer Botella 500 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133019975/",
-          "ean": "7799133019975",
-          "producto": "Cartuchera Eva Hello Kitty Mooving",
-          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7792756200744/",
-          "ean": "7792756200744",
-          "producto": "Vino Henry Bot-750-cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198931210/",
-          "ean": "7793198931210",
-          "producto": "Crayones De Cera 12 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7793198811024/",
-          "ean": "7793198811024",
-          "eans_asociados": [
-            "7793198811024"
-          ],
-          "producto": "Maximarcadores Escolares 10 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7793198811024": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133000713/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7754111029766/",
-          "ean": "7754111029766",
-          "eans_asociados": [
-            "7754111029766"
-          ],
-          "producto": "Marcador Faber Castell supersoft x 20 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7754111029766": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133025464/",
-          "ean": "7799133025464",
-          "eans_asociados": [
-            "7799133025464"
-          ],
-          "producto": "Marcador Mooving coloring caligrafía punta doble x 12 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133025464": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7794008128806/",
-          "ean": "7794008128806",
-          "eans_asociados": [
-            "7794008128806"
-          ],
-          "producto": "Muñeco Stitch 24cm Tapimovil",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7794008128806": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/4710268260653/",
-          "ean": "4710268260653",
-          "eans_asociados": [
-            "4710268260653"
-          ],
-          "producto": "Mouse Bluetooth GENIUS NX-8000S Blanco",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "4710268260653": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7794635012424/",
-          "ean": "7794635012424",
-          "eans_asociados": [
-            "7794635012424"
-          ],
-          "producto": "Juego Didactico Ruibal Infantil Trabado Caja X 1 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7794635012424": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133037368/",
-          "ean": "7799133037368",
-          "eans_asociados": [
-            "7799133037368"
-          ],
-          "producto": "Sobre A4 Con Botón 1u Surtido",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133037368": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133008641/",
-          "ean": "7799133008641",
-          "eans_asociados": [
-            "7799133008641"
-          ],
-          "producto": "Cartuchera Eva Afa Mooving",
-          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133008641": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7798179251509/",
-          "ean": "7798179251509",
-          "eans_asociados": [
-            "7798179251509"
-          ],
-          "producto": "Etiquetas Avery Futbol Mundial 3 Und-s/e",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798179251509": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7792564019026/",
-          "ean": "7792564019026",
-          "eans_asociados": [
-            "7792564019026"
-          ],
-          "producto": "Talonario Husares Ch Recibí",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7792564019026": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133017308/",
-          "ean": "7799133017308",
-          "eans_asociados": [
-            "7799133017308"
-          ],
-          "producto": "Separador Mooving N° 3 6 U Garden",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133017308": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/3154148610137/",
-          "ean": "3154148610137",
-          "eans_asociados": [
-            "3154148610137"
-          ],
-          "producto": "Crayones de Cera Maped Color'Peps Triangulares x 24 Un Crayones Cera X 24 Maped Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "3154148610137": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7798445702070/",
-          "ean": "7798445702070",
-          "eans_asociados": [
-            "7798445702070"
-          ],
-          "producto": "Set Colección Stikers Wero Minions 2piezas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798445702070": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/8003299490202/",
-          "ean": "8003299490202",
-          "eans_asociados": [
-            "8003299490202"
-          ],
-          "producto": "Set Té Alessi Big Love Porcelana Blanco",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "8003299490202": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7791911100561/",
-          "ean": "7791911100561",
-          "eans_asociados": [
-            "7791911100561"
-          ],
-          "producto": "Repuesto Muresco X Un Dibujo Color Nº5 Tu 11005/6 S/e 1 Un",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791911100561": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799133016400/",
-          "ean": "7799133016400",
-          "eans_asociados": [
-            "7799133016400"
-          ],
-          "producto": "Cartuchera Open Mooving Fresh",
-          "rubro": "Librería y Papelería > Mochilas y Cartucheras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799133016400": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/5010996136954/",
-          "ean": "5010996136954",
-          "eans_asociados": [
-            "5010996136954"
-          ],
-          "producto": "Muñeco Figura De Acción Hasbro Wolverine 1 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "5010996136954": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7501015206812/",
-          "ean": "7501015206812",
-          "eans_asociados": [
-            "7501015206812"
-          ],
-          "producto": "Marcador Metalico X8 Pelikan",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7501015206812": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.karukinkaushuaia.com.ar/productos/7799175013375/",
-          "ean": "7799175013375",
-          "eans_asociados": [
-            "7799175013375"
-          ],
-          "producto": "Vela Aromanza Luxe Bulgarian Rose 5x7 cm",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7799175013375": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6939236352918",
-          "nombre": "BOTELLA STANLEY P/LIQUIDO VERDE 740ML",
-          "marca": "STANLEY",
-          "precio": "96600",
-          "cat1": "Regalería",
-          "cat2": "Bazar",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/005/884/567/products/verde-1-0b2452aad5769ca93217443804543405-480-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.karukinkaushuaia.com.ar/regaleria/",
-          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/",
-          "https://www.karukinkaushuaia.com.ar/regaleria/bazar/stanley/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -53404,390 +53467,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "distribuidorafresh.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 22,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/fideos-spaghetti-x-250-gr-schar/",
-          "ean": "8008698010037",
-          "producto": "Fideos spaghetti Schar 250 g. sin TACC",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/mix-frutos-secos-x-1-kg-cumana/",
-          "ean": "7791885409851",
-          "producto": "mix frutos secos cumana x 1kg",
-          "rubro": "Almacén > Frutos Secos y Semillas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/fideos-caseritos-al-huevo-x-400-gr-dona-rosa/",
-          "ean": "7798183230019",
-          "producto": "Pastas Doña Rosa Caseritos Al Huevo-bsa",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/marca/dona-rosa/",
-          "ean": "7798183230019",
-          "producto": "Pastas Doña Rosa Caseritos Al Huevo-bsa",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/edulcorante-en-sobres-x-100-u-liv-cabrales/",
-          "ean": "7790550002724",
-          "producto": "Edulcorante en sobres Cabrales 80 g. 100 u",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/ketchup-con-ipa-x-295-gr-pampa-gourmet/",
-          "ean": "7798131061641",
-          "producto": "Ketchup Con Ipa 295 Gr Pampa Gourmet",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/jugo-multifruta-endulzado-con-stevia-x-15-lt-cuarto-creciente/",
-          "ean": "7798083731678",
-          "producto": "Jugo Natural Sabor Multifruta Cuarto Creciente",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/mix-frutos-secos-con-pasas-x-120-gr-cumana/",
-          "ean": "7791885412295",
-          "producto": "Mix de Frutas Secas con Pasas Cumana x 120gr",
-          "rubro": "Almacén > Frutos Secos y Semillas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/shop/page/11/",
-          "ean": "7791885412295",
-          "producto": "Mix de Frutas Secas con Pasas Cumana x 120gr",
-          "rubro": "Almacén > Frutos Secos y Semillas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/levadura-de-cerveza-x-100-capsulas-geonat/",
-          "ean": "7798119961192",
-          "producto": "Suplemento Dietario Geonat Levadura De Cerveza 100 Comprimidos",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/pochoclos-popcorn-dulces-x-12-u-marloms/",
-          "ean": "7798031471120",
-          "producto": "Pochoclos Marlom's Dulce 95 Gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/tutucas-x-90-gr-julicroc/",
-          "ean": "7793706000131",
-          "producto": "Cereal azucarado JuliCroc tutucas 90 g. sin TACC",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/dulce-de-leche-endulzado-con-stevia-x-400-gr-dona-magdalena/",
-          "ean": "7798054490603",
-          "eans_asociados": [
-            "7798054490603"
-          ],
-          "producto": "Dulce De Leche D.magdalena Stevia 400g",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798054490603": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/papas-clasicas-x-160-gr-julicroc/",
-          "ean": "7793706000957",
-          "eans_asociados": [
-            "7793706000957"
-          ],
-          "producto": "Papas fritas Julicroc sin TACC bolsa 160 g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793706000957": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/pan-de-hamburguesa-sin-tacc-x-130-gr-schar/",
-          "ean": "7898954933689",
-          "eans_asociados": [
-            "7898954933689"
-          ],
-          "producto": "Pan para hamburguesa Schar sin gluten 2 uni",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7898954933689": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/vitamina-c-triple-accion-x-30-capsulas-geonat/",
-          "ean": "7798119969457",
-          "eans_asociados": [
-            "7798119969457"
-          ],
-          "producto": "Suplemento Dietario Geonat Vitamina C, D3 Y Zinc 30 Comprimidos",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798119969457": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/condimento-para-tacos-x-45-gr-la-parmesana/",
-          "ean": "7798224210895",
-          "eans_asociados": [
-            "7798224210895"
-          ],
-          "producto": "Condimento para tacos La Parmesana en frasco 50 g Condimento para tacos La Parmesana frasco 50 g",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798224210895": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/galletitas-de-queso-sin-tacc-x-150-gr-yuka/",
-          "ean": "7794903232226",
-          "eans_asociados": [
-            "7794903232226"
-          ],
-          "producto": "Galletas Yuka queso sin TACC 150 g",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794903232226": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/jugo-detox-naranja-y-zanahoria-x-1-lt-cuarto-creciente/",
-          "ean": "7798083731296",
-          "eans_asociados": [
-            "7798083731296"
-          ],
-          "producto": "Jugo detox Cuarto Creciente de naranja y zanahoria 1 lt",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798083731296": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/crackers-clasicas-x-150-gr-angiola/",
-          "ean": "7798294150121",
-          "eans_asociados": [
-            "7798294150121"
-          ],
-          "producto": "Galletitas sin tacc Angiola clásica en bolsa 150 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798294150121": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/semillas-de-chia-premium-x-150-gr-cumana/",
-          "ean": "7791885412110",
-          "eans_asociados": [
-            "7791885412110"
-          ],
-          "producto": "Semillas Cumana Chia x 150gr",
-          "rubro": "Almacén > Frutos Secos y Semillas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791885412110": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidorafresh.com.ar/producto/popcorn-picante-inflado-x-40-gr-marloms/",
-          "ean": "7798031470932",
-          "eans_asociados": [
-            "7798031470932"
-          ],
-          "producto": "Popcorn Inflado Spicy Hot X 40 Grs Marlom's",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798031470932": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791885409851",
-          "nombre": "Mix Frutos Secos x 1 kg - CUMANA",
-          "marca": "CUMANA",
-          "precio": "17145.00",
-          "cat1": "Frutos Secos",
-          "cat2": "Frutos Secos",
-          "imagen": "https://distribuidorafresh.com.ar/wp-content/uploads/2026/03/mix-frutos-secos-1-kg.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/aceites-y-vinagres/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/aderezos/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/cereales-de-desayuno/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/conservas-y-encurtidos/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/dulces-y-mermeladas/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/endulzantes/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/granos/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/harinas-y-premezclas/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/panificados/",
-          "https://distribuidorafresh.com.ar/producto-categoria/alacena/pastas-secas/",
-          "https://distribuidorafresh.com.ar/producto-categoria/bebidas/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "yenny-elateneo.com",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 22,
+      "cantidad_urls_verificadas": 23,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -54228,6 +53910,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.yenny-elateneo.com/productos/a-quien-elijo/",
+          "ean": "7796819010226",
+          "eans_asociados": [
+            "7796819010226"
+          ],
+          "producto": "Juego De Mesa Top Toys ¿a Quién Elijo?",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796819010226": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -54247,6 +53951,387 @@
           "https://www.yenny-elateneo.com/libros/",
           "https://www.yenny-elateneo.com/libros/infantil-y-juvenil/",
           "https://www.yenny-elateneo.com/libros/humanidades/educacion/politica-educativa/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "distribuidorafresh.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 22,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/fideos-spaghetti-x-250-gr-schar/",
+          "ean": "8008698010037",
+          "producto": "Fideos spaghetti Schar 250 g. sin TACC",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/mix-frutos-secos-x-1-kg-cumana/",
+          "ean": "7791885409851",
+          "producto": "mix frutos secos cumana x 1kg",
+          "rubro": "Almacén > Frutos Secos y Semillas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/fideos-caseritos-al-huevo-x-400-gr-dona-rosa/",
+          "ean": "7798183230019",
+          "producto": "Pastas Doña Rosa Caseritos Al Huevo-bsa",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/marca/dona-rosa/",
+          "ean": "7798183230019",
+          "producto": "Pastas Doña Rosa Caseritos Al Huevo-bsa",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/edulcorante-en-sobres-x-100-u-liv-cabrales/",
+          "ean": "7790550002724",
+          "producto": "Edulcorante en sobres Cabrales 80 g. 100 u",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/ketchup-con-ipa-x-295-gr-pampa-gourmet/",
+          "ean": "7798131061641",
+          "producto": "Ketchup Con Ipa 295 Gr Pampa Gourmet",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/jugo-multifruta-endulzado-con-stevia-x-15-lt-cuarto-creciente/",
+          "ean": "7798083731678",
+          "producto": "Jugo Natural Sabor Multifruta Cuarto Creciente",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/mix-frutos-secos-con-pasas-x-120-gr-cumana/",
+          "ean": "7791885412295",
+          "producto": "Mix de Frutas Secas con Pasas Cumana x 120gr",
+          "rubro": "Almacén > Frutos Secos y Semillas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/shop/page/11/",
+          "ean": "7791885412295",
+          "producto": "Mix de Frutas Secas con Pasas Cumana x 120gr",
+          "rubro": "Almacén > Frutos Secos y Semillas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/levadura-de-cerveza-x-100-capsulas-geonat/",
+          "ean": "7798119961192",
+          "producto": "Suplemento Dietario Geonat Levadura De Cerveza 100 Comprimidos",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/pochoclos-popcorn-dulces-x-12-u-marloms/",
+          "ean": "7798031471120",
+          "producto": "Pochoclos Marlom's Dulce 95 Gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/tutucas-x-90-gr-julicroc/",
+          "ean": "7793706000131",
+          "producto": "Cereal azucarado JuliCroc tutucas 90 g. sin TACC",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/dulce-de-leche-endulzado-con-stevia-x-400-gr-dona-magdalena/",
+          "ean": "7798054490603",
+          "eans_asociados": [
+            "7798054490603"
+          ],
+          "producto": "Dulce De Leche D.magdalena Stevia 400g",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798054490603": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/papas-clasicas-x-160-gr-julicroc/",
+          "ean": "7793706000957",
+          "eans_asociados": [
+            "7793706000957"
+          ],
+          "producto": "Papas fritas Julicroc sin TACC bolsa 160 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793706000957": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/pan-de-hamburguesa-sin-tacc-x-130-gr-schar/",
+          "ean": "7898954933689",
+          "eans_asociados": [
+            "7898954933689"
+          ],
+          "producto": "Pan para hamburguesa Schar sin gluten 2 uni",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7898954933689": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/vitamina-c-triple-accion-x-30-capsulas-geonat/",
+          "ean": "7798119969457",
+          "eans_asociados": [
+            "7798119969457"
+          ],
+          "producto": "Suplemento Dietario Geonat Vitamina C, D3 Y Zinc 30 Comprimidos",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798119969457": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/condimento-para-tacos-x-45-gr-la-parmesana/",
+          "ean": "7798224210895",
+          "eans_asociados": [
+            "7798224210895"
+          ],
+          "producto": "Condimento para tacos La Parmesana en frasco 50 g Condimento para tacos La Parmesana frasco 50 g",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798224210895": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/galletitas-de-queso-sin-tacc-x-150-gr-yuka/",
+          "ean": "7794903232226",
+          "eans_asociados": [
+            "7794903232226"
+          ],
+          "producto": "Galletas Yuka queso sin TACC 150 g",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794903232226": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/jugo-detox-naranja-y-zanahoria-x-1-lt-cuarto-creciente/",
+          "ean": "7798083731296",
+          "eans_asociados": [
+            "7798083731296"
+          ],
+          "producto": "Jugo detox Cuarto Creciente de naranja y zanahoria 1 lt",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798083731296": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/crackers-clasicas-x-150-gr-angiola/",
+          "ean": "7798294150121",
+          "eans_asociados": [
+            "7798294150121"
+          ],
+          "producto": "Galletitas sin tacc Angiola clásica en bolsa 150 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798294150121": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/semillas-de-chia-premium-x-150-gr-cumana/",
+          "ean": "7791885412110",
+          "eans_asociados": [
+            "7791885412110"
+          ],
+          "producto": "Semillas Cumana Chia x 150gr",
+          "rubro": "Almacén > Frutos Secos y Semillas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791885412110": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidorafresh.com.ar/producto/popcorn-picante-inflado-x-40-gr-marloms/",
+          "ean": "7798031470932",
+          "eans_asociados": [
+            "7798031470932"
+          ],
+          "producto": "Popcorn Inflado Spicy Hot X 40 Grs Marlom's",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798031470932": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791885409851",
+          "nombre": "Mix Frutos Secos x 1 kg - CUMANA",
+          "marca": "CUMANA",
+          "precio": "17145.00",
+          "cat1": "Frutos Secos",
+          "cat2": "Frutos Secos",
+          "imagen": "https://distribuidorafresh.com.ar/wp-content/uploads/2026/03/mix-frutos-secos-1-kg.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/aceites-y-vinagres/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/aderezos/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/cereales-de-desayuno/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/conservas-y-encurtidos/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/dulces-y-mermeladas/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/endulzantes/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/granos/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/harinas-y-premezclas/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/panificados/",
+          "https://distribuidorafresh.com.ar/producto-categoria/alacena/pastas-secas/",
+          "https://distribuidorafresh.com.ar/producto-categoria/bebidas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -58927,200 +59012,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "doan.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=23111",
-          "ean": "7790416066631",
-          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=49018",
-          "ean": "7790770602865",
-          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50559",
-          "ean": "7790033338203",
-          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/search&search=7791293049588",
-          "ean": "7791293049588",
-          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50561",
-          "ean": "7790033338180",
-          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=214714",
-          "ean": "7791442000712",
-          "producto": "Coloración Nougat Semipermanente Kit X Un",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=999",
-          "ean": "7798092840187",
-          "producto": "Desodorante en aerosol íntimo Dermovagisil odor block 75 cc",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51092",
-          "ean": "7790033342149",
-          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=456826",
-          "ean": "7791001003031",
-          "producto": "Tintura Biferdil Bio Color Shock 8.1",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=26905",
-          "ean": "7702027042010",
-          "producto": "Toallas Nosotras de maternidad 10 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=37351",
-          "ean": "7798332020157",
-          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50293",
-          "ean": "7793008010517",
-          "producto": "Tratamiento Issue saloon soft shine 200 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51185",
-          "ean": "7790740001971",
-          "producto": "Plusbelle kids jabón de tocador Humectación tropical 120 grs",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=48238",
-          "ean": "7899884223833",
-          "producto": "Acondicionador Alta Moda alfakeratin 300 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=35515",
-          "ean": "7791520006421",
-          "producto": "Desodorante suavidad delicada Véritas 305 cc",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51245",
-          "ean": "7509546687810",
-          "producto": "Jabón de Tocador Nutri-Milk 85 Grs x 4 Un Palmolive Jabón En Barra Nutrimilk Pack 85 Grs X 4 Un Palmolive",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790416066631",
-          "nombre": "CUTEX QUITAESM. HIPOALE. 100 m",
-          "marca": "CUTEX",
-          "precio": "",
-          "cat1": "SELECTIVO",
-          "cat2": "MASIVO",
-          "imagen": "https://doan.com.ar/image/cache/catalog/doan/7790416066631-500x500.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://doan.com.ar/index.php?route=product/search&search=&category_id=3&sub_category=true",
-          "https://doan.com.ar/index.php?route=product/search&search=&category_id=4&sub_category=true"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "ofertagamer.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 16,
+      "cantidad_urls_verificadas": 17,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -59413,6 +59307,26 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/productos/auriculares-gamer-genius-hs-gx580u-con-microfono-usb-negro-109776.html",
+          "ean": "4710268261667",
+          "eans_asociados": [
+            "4710268261667"
+          ],
+          "producto": "Auriculares Gamer GENIUS HS-GX580U RGB",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268261667": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -59459,6 +59373,197 @@
           "/categorias/cables-y-accesorios",
           "/categorias/hogar-y-herramientas",
           "/categorias/otros"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "doan.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=23111",
+          "ean": "7790416066631",
+          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=49018",
+          "ean": "7790770602865",
+          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50559",
+          "ean": "7790033338203",
+          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/search&search=7791293049588",
+          "ean": "7791293049588",
+          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50561",
+          "ean": "7790033338180",
+          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=214714",
+          "ean": "7791442000712",
+          "producto": "Coloración Nougat Semipermanente Kit X Un",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=999",
+          "ean": "7798092840187",
+          "producto": "Desodorante en aerosol íntimo Dermovagisil odor block 75 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51092",
+          "ean": "7790033342149",
+          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=456826",
+          "ean": "7791001003031",
+          "producto": "Tintura Biferdil Bio Color Shock 8.1",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=26905",
+          "ean": "7702027042010",
+          "producto": "Toallas Nosotras de maternidad 10 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=37351",
+          "ean": "7798332020157",
+          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50293",
+          "ean": "7793008010517",
+          "producto": "Tratamiento Issue saloon soft shine 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51185",
+          "ean": "7790740001971",
+          "producto": "Plusbelle kids jabón de tocador Humectación tropical 120 grs",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=48238",
+          "ean": "7899884223833",
+          "producto": "Acondicionador Alta Moda alfakeratin 300 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=35515",
+          "ean": "7791520006421",
+          "producto": "Desodorante suavidad delicada Véritas 305 cc",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51245",
+          "ean": "7509546687810",
+          "producto": "Jabón de Tocador Nutri-Milk 85 Grs x 4 Un Palmolive Jabón En Barra Nutrimilk Pack 85 Grs X 4 Un Palmolive",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790416066631",
+          "nombre": "CUTEX QUITAESM. HIPOALE. 100 m",
+          "marca": "CUTEX",
+          "precio": "",
+          "cat1": "SELECTIVO",
+          "cat2": "MASIVO",
+          "imagen": "https://doan.com.ar/image/cache/catalog/doan/7790416066631-500x500.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://doan.com.ar/index.php?route=product/search&search=&category_id=3&sub_category=true",
+          "https://doan.com.ar/index.php?route=product/search&search=&category_id=4&sub_category=true"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -69196,6 +69301,205 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "supermercadolibero.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.supermercadolibero.com.ar/frescos/7798136870545-detalle",
+          "ean": "7798136870545",
+          "producto": "Yogur Dahí Firme Entero Natural Sin Azucar 190g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supermercadolibero.com.ar/en/almacen/7791416066720-detalle",
+          "ean": "7791416066720",
+          "producto": "Alimento seco para perro Raza 1.5 kg. adultos pequeños carne",
+          "rubro": "Mascotas > Alimento para Perros",
+          "ubicacion_ean": [
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermercadolibero.com.ar/almacen/7790349000894-detalle",
+          "ean": "7790349000894",
+          "producto": "Obleas Zupay de dulce de leche 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermercadolibero.com.ar/perfumeria/7791293047454-detalle",
+          "ean": "7791293047454",
+          "eans_asociados": [
+            "7791293047454"
+          ],
+          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791293047454": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermercadolibero.com.ar/frescos/7791337007369-detalle",
+          "ean": "7791337007369",
+          "eans_asociados": [
+            "7791337007369"
+          ],
+          "producto": "Yogur Sabor Frutilla Batido 120 Grs La Serenísima Clásico Yogur Batido Frutilla 120 Gr La Serenísima Clásico",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791337007369": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://supermercadolibero.com.ar/en/almacen/conservas/de-tomates/7790580144111-detalle",
+          "ean": "7790580144111",
+          "eans_asociados": [
+            "7790580144111"
+          ],
+          "producto": "Relleno Tarta La Campagnola Verdura 400gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790580144111": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.supermercadolibero.com.ar/almacen/7790580144111-detalle",
+          "ean": "7790580144111",
+          "eans_asociados": [
+            "7790580144111"
+          ],
+          "producto": "Relleno Tarta La Campagnola Verdura 400gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790580144111": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supermercadolibero.com.ar/de/almacen/7797234000045-detalle",
+          "ean": "7797234000045",
+          "eans_asociados": [
+            "7797234000045"
+          ],
+          "producto": "Goma Xántica 50 Gr Onza De Oro",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7797234000045": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "http://www.supermercadolibero.com.ar/limpieza/7790520009333-detalle",
+          "ean": "7790520009333",
+          "eans_asociados": [
+            "7790520009333"
+          ],
+          "producto": "Limpiador líquido multisuperficies Glade mañana de campo botella 900 ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790520009333": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermercadolibero.com.ar/frescos/7794820902738-detalle",
+          "ean": "7794820902738",
+          "eans_asociados": [
+            "7794820902738"
+          ],
+          "producto": "Yogur Milkaut Cremoso Frutilla 190g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794820902738": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798136870545",
+          "nombre": "Yogur Ent. Natural S/ Azúcar Dahí x 190 Gr.",
+          "marca": "Dahí",
+          "precio": null,
+          "cat1": "Frescos",
+          "cat2": null,
+          "imagen": null
+        },
+        "urls_categorias_muestra": [
+          "https://www.supermercadolibero.com.ar/frescos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -70434,185 +70738,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.papelerapitti.com.ar/materia-prima/5726-queso-crema-casancrem-la-serenisima-x-290-grs.html"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "supermercadolibero.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 9,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Product identifier meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.supermercadolibero.com.ar/frescos/7798136870545-detalle",
-          "ean": "7798136870545",
-          "producto": "Yogur Dahí Firme Entero Natural Sin Azucar 190g",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://supermercadolibero.com.ar/en/almacen/7791416066720-detalle",
-          "ean": "7791416066720",
-          "producto": "Alimento seco para perro Raza 1.5 kg. adultos pequeños carne",
-          "rubro": "Mascotas > Alimento para Perros",
-          "ubicacion_ean": [
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermercadolibero.com.ar/almacen/7790349000894-detalle",
-          "ean": "7790349000894",
-          "producto": "Obleas Zupay de dulce de leche 100 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermercadolibero.com.ar/perfumeria/7791293047454-detalle",
-          "ean": "7791293047454",
-          "eans_asociados": [
-            "7791293047454"
-          ],
-          "producto": "Shampoo Dove Ritual De Fortalecimiento Palta 400 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791293047454": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.supermercadolibero.com.ar/frescos/7791337007369-detalle",
-          "ean": "7791337007369",
-          "eans_asociados": [
-            "7791337007369"
-          ],
-          "producto": "Yogur Sabor Frutilla Batido 120 Grs La Serenísima Clásico Yogur Batido Frutilla 120 Gr La Serenísima Clásico",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791337007369": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://supermercadolibero.com.ar/en/almacen/conservas/de-tomates/7790580144111-detalle",
-          "ean": "7790580144111",
-          "eans_asociados": [
-            "7790580144111"
-          ],
-          "producto": "Relleno Tarta La Campagnola Verdura 400gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790580144111": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.supermercadolibero.com.ar/almacen/7790580144111-detalle",
-          "ean": "7790580144111",
-          "eans_asociados": [
-            "7790580144111"
-          ],
-          "producto": "Relleno Tarta La Campagnola Verdura 400gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790580144111": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://supermercadolibero.com.ar/de/almacen/7797234000045-detalle",
-          "ean": "7797234000045",
-          "eans_asociados": [
-            "7797234000045"
-          ],
-          "producto": "Goma Xántica 50 Gr Onza De Oro",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7797234000045": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "http://www.supermercadolibero.com.ar/limpieza/7790520009333-detalle",
-          "ean": "7790520009333",
-          "eans_asociados": [
-            "7790520009333"
-          ],
-          "producto": "Limpiador líquido multisuperficies Glade mañana de campo botella 900 ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790520009333": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798136870545",
-          "nombre": "Yogur Ent. Natural S/ Azúcar Dahí x 190 Gr.",
-          "marca": "Dahí",
-          "precio": null,
-          "cat1": "Frescos",
-          "cat2": null,
-          "imagen": null
-        },
-        "urls_categorias_muestra": [
-          "https://www.supermercadolibero.com.ar/frescos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -72576,6 +72701,217 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "algogrosso.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 9,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://algogrosso.com.ar/producto/juegos-de-mesa/infantil/hipo-attack-art-2498/",
+          "ean": "7798310074981",
+          "producto": "Juego hippo attack",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://algogrosso.com.ar/producto/peluches/animales/animales-surtidos-sentado-20cm-art-5400/",
+          "ean": "7799035005144",
+          "eans_asociados": [
+            "7799035005144"
+          ],
+          "producto": "Peluche Phi Toys Animales Con Remera Surtidos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799035005144": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://algogrosso.com.ar/producto/peluches/animales/zorro-o-mapache-sentado-30cm-art-8206/",
+          "ean": "7799035082060",
+          "eans_asociados": [
+            "7799035082060"
+          ],
+          "producto": "Peluche Zorro Y Mapache 30 Cm Surtido",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799035082060": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://algogrosso.com.ar/producto/munecos-accesorios/animales-munecos-accesorios/cotton-cuties-peluche-perfumado-art-99779/",
+          "ean": "8421134925663",
+          "eans_asociados": [
+            "8421134925663"
+          ],
+          "producto": "Peluche Wabro Cotton Cuti Conejo 30cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8421134925663": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://algogrosso.com.ar/producto/disfraces-mascaras-accesorios/disfraz-spiderman-super-precio-talle-2-art-cad8202/",
+          "ean": "7798240795932",
+          "eans_asociados": [
+            "7798240795932"
+          ],
+          "producto": "Disfraz Spiderman Talle 2",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798240795932": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://algogrosso.com.ar/producto/vehiculos-y-pistas/duravit-camion-bombero-chico-art-650/",
+          "ean": "7792435006506",
+          "eans_asociados": [
+            "7792435006506"
+          ],
+          "producto": "Camión bombero Duravit",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435006506": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://algogrosso.com.ar/producto/juegos-de-mesa/infantil/enredados-juego-de-cartas/",
+          "ean": "7798155600130",
+          "eans_asociados": [
+            "7798155600130"
+          ],
+          "producto": "Juego de mesa Enredados",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798155600130": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://algogrosso.com.ar/producto/peluches/animales/dino-crackin-eggs-con-sonido-13cm-art-1841-sk002/",
+          "ean": "4897088978996",
+          "eans_asociados": [
+            "4897088978996"
+          ],
+          "producto": "Figura Dinosaurios Varios Nexpoint",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4897088978996": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://algogrosso.com.ar/producto/juegos-de-mesa/infantil/a-quien-elijo-art-1022/",
+          "ean": "7796819010226",
+          "eans_asociados": [
+            "7796819010226"
+          ],
+          "producto": "Juego De Mesa Top Toys ¿a Quién Elijo?",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796819010226": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798310074981",
+          "nombre": "HIPO ATTACK art.2498",
+          "marca": "DITOYS",
+          "precio": "21159.00",
+          "cat1": "JUEGOS DE MESA",
+          "cat2": "INFANTIL",
+          "imagen": "https://algogrosso.com.ar/wp-content/uploads/2024/03/7798310074981.png"
+        },
+        "urls_categorias_muestra": [
+          "https://algogrosso.com.ar/product-category/ofertas/",
+          "https://algogrosso.com.ar/product-category/juegos-de-mesa/infantil/",
+          "https://algogrosso.com.ar/product-category/juegos-de-mesa/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "coca-cola.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 8,
@@ -73478,196 +73814,6 @@
           "/shop/bebe-maternidad-PC45633",
           "/shop/cuidado-personal-PC45639",
           "https://www.farmaciasglobal.com.ar/shop/cuidado-del-cabello-PC45656"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "algogrosso.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 8,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://algogrosso.com.ar/producto/juegos-de-mesa/infantil/hipo-attack-art-2498/",
-          "ean": "7798310074981",
-          "producto": "Juego hippo attack",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://algogrosso.com.ar/producto/peluches/animales/animales-surtidos-sentado-20cm-art-5400/",
-          "ean": "7799035005144",
-          "eans_asociados": [
-            "7799035005144"
-          ],
-          "producto": "Peluche Phi Toys Animales Con Remera Surtidos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799035005144": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://algogrosso.com.ar/producto/peluches/animales/zorro-o-mapache-sentado-30cm-art-8206/",
-          "ean": "7799035082060",
-          "eans_asociados": [
-            "7799035082060"
-          ],
-          "producto": "Peluche Zorro Y Mapache 30 Cm Surtido",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799035082060": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://algogrosso.com.ar/producto/munecos-accesorios/animales-munecos-accesorios/cotton-cuties-peluche-perfumado-art-99779/",
-          "ean": "8421134925663",
-          "eans_asociados": [
-            "8421134925663"
-          ],
-          "producto": "Peluche Wabro Cotton Cuti Conejo 30cm",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8421134925663": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://algogrosso.com.ar/producto/disfraces-mascaras-accesorios/disfraz-spiderman-super-precio-talle-2-art-cad8202/",
-          "ean": "7798240795932",
-          "eans_asociados": [
-            "7798240795932"
-          ],
-          "producto": "Disfraz Spiderman Talle 2",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798240795932": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://algogrosso.com.ar/producto/vehiculos-y-pistas/duravit-camion-bombero-chico-art-650/",
-          "ean": "7792435006506",
-          "eans_asociados": [
-            "7792435006506"
-          ],
-          "producto": "Camión bombero Duravit",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435006506": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://algogrosso.com.ar/producto/juegos-de-mesa/infantil/enredados-juego-de-cartas/",
-          "ean": "7798155600130",
-          "eans_asociados": [
-            "7798155600130"
-          ],
-          "producto": "Juego de mesa Enredados",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798155600130": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://algogrosso.com.ar/producto/peluches/animales/dino-crackin-eggs-con-sonido-13cm-art-1841-sk002/",
-          "ean": "4897088978996",
-          "eans_asociados": [
-            "4897088978996"
-          ],
-          "producto": "Figura Dinosaurios Varios Nexpoint",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4897088978996": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798310074981",
-          "nombre": "HIPO ATTACK art.2498",
-          "marca": "DITOYS",
-          "precio": "21159.00",
-          "cat1": "JUEGOS DE MESA",
-          "cat2": "INFANTIL",
-          "imagen": "https://algogrosso.com.ar/wp-content/uploads/2024/03/7798310074981.png"
-        },
-        "urls_categorias_muestra": [
-          "https://algogrosso.com.ar/product-category/ofertas/",
-          "https://algogrosso.com.ar/product-category/juegos-de-mesa/infantil/",
-          "https://algogrosso.com.ar/product-category/juegos-de-mesa/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -99048,6 +99194,81 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "envalarstore.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.envalarstore.com.ar/productos/flores-rosa-copia-19nay/",
+          "ean": "7798322309217",
+          "producto": "Bolsa 18x08x20 Cm Flores Rosa Brandpack",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.envalarstore.com.ar/productos/bolsa-love-colors/",
+          "ean": "7798306914994",
+          "producto": "Bolsa Love Colors 22X10 Cm X1 Un Market Self",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.envalarstore.com.ar/productos/bolsa-waves/",
+          "ean": "7798306915328",
+          "eans_asociados": [
+            "7798306915328"
+          ],
+          "producto": "Bolsas Luna 14x08x20 Waves - Market Self Bolsas Lun 14x08x20 Waves - Market Self",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798306915328": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798322309217",
+          "nombre": "Flores Rosa",
+          "marca": "",
+          "precio": "1051.65",
+          "cat1": "Packaging",
+          "cat2": "Bolsas de Papel Estampadas",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://www.envalarstore.com.ar/packaging/",
+          "https://www.envalarstore.com.ar/packaging/bolsas-de-papel-estampadas/",
+          "https://www.envalarstore.com.ar/navidad/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -101108,59 +101329,6 @@
         "urls_categorias_muestra": [
           "https://www.rayashop.com/en/mobiles-and-tablets",
           "https://www.rayashop.com/en/mobile-accessories"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "envalarstore.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.envalarstore.com.ar/productos/flores-rosa-copia-19nay/",
-          "ean": "7798322309217",
-          "producto": "Bolsa 18x08x20 Cm Flores Rosa Brandpack",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.envalarstore.com.ar/productos/bolsa-love-colors/",
-          "ean": "7798306914994",
-          "producto": "Bolsa Love Colors 22X10 Cm X1 Un Market Self",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798322309217",
-          "nombre": "Flores Rosa",
-          "marca": "",
-          "precio": "1051.65",
-          "cat1": "Packaging",
-          "cat2": "Bolsas de Papel Estampadas",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://www.envalarstore.com.ar/packaging/",
-          "https://www.envalarstore.com.ar/packaging/bolsas-de-papel-estampadas/",
-          "https://www.envalarstore.com.ar/navidad/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -134241,6 +134409,58 @@
         "urls_categorias_muestra": [
           "https://tosellihogar.com.ar/categoria-de-producto/climatizacion-2/",
           "https://tosellihogar.com.ar/categoria-de-producto/tecnologia/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "envalarmayorista.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://envalarmayorista.com.ar/productos/bolsa-waves/",
+          "ean": "7798306915328",
+          "eans_asociados": [
+            "7798306915328"
+          ],
+          "producto": "Bolsas Luna 14x08x20 Waves - Market Self Bolsas Lun 14x08x20 Waves - Market Self",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798306915328": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798306915328",
+          "nombre": "Bolsa Waves",
+          "marca": "",
+          "precio": "852.77",
+          "cat1": "Packaging",
+          "cat2": "Bolsas de Papel Estampadas",
+          "imagen": "//dcdn-us.mitiendanube.com/stores/006/523/832/products/3e7a1180-6e45c9bb770f22d31017496621226787-1024-1024.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://envalarmayorista.com.ar/packaging/",
+          "https://envalarmayorista.com.ar/packaging/bolsas-de-papel/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -307746,6 +307966,374 @@
         "8904150126264": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://algogrosso.com.ar/producto/juegos-de-mesa/infantil/a-quien-elijo-art-1022/",
+      "dominio": "algogrosso.com.ar",
+      "dominio_raiz": "algogrosso.com.ar",
+      "ean_buscado": "7796819010226",
+      "producto_referencia": "Juego De Mesa Top Toys ¿a Quién Elijo?",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796819010226"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796819010226",
+          "producto": "Juego De Mesa Top Toys ¿a Quién Elijo?",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796819010226": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.karukinkaushuaia.com.ar/productos/7796819010226/",
+      "dominio": "www.karukinkaushuaia.com.ar",
+      "dominio_raiz": "karukinkaushuaia.com.ar",
+      "ean_buscado": "7796819010226",
+      "producto_referencia": "Juego De Mesa Top Toys ¿a Quién Elijo?",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796819010226"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796819010226",
+          "producto": "Juego De Mesa Top Toys ¿a Quién Elijo?",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796819010226": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.yenny-elateneo.com/productos/a-quien-elijo/",
+      "dominio": "www.yenny-elateneo.com",
+      "dominio_raiz": "yenny-elateneo.com",
+      "ean_buscado": "7796819010226",
+      "producto_referencia": "Juego De Mesa Top Toys ¿a Quién Elijo?",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796819010226"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796819010226",
+          "producto": "Juego De Mesa Top Toys ¿a Quién Elijo?",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796819010226": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.envalarstore.com.ar/productos/bolsa-waves/",
+      "dominio": "www.envalarstore.com.ar",
+      "dominio_raiz": "envalarstore.com.ar",
+      "ean_buscado": "7798306915328",
+      "producto_referencia": "Bolsas Luna 14x08x20 Waves - Market Self Bolsas Lun 14x08x20 Waves - Market Self",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798306915328"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798306915328",
+          "producto": "Bolsas Luna 14x08x20 Waves - Market Self Bolsas Lun 14x08x20 Waves - Market Self",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798306915328": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://envalarmayorista.com.ar/productos/bolsa-waves/",
+      "dominio": "envalarmayorista.com.ar",
+      "dominio_raiz": "envalarmayorista.com.ar",
+      "ean_buscado": "7798306915328",
+      "producto_referencia": "Bolsas Luna 14x08x20 Waves - Market Self Bolsas Lun 14x08x20 Waves - Market Self",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798306915328"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798306915328",
+          "producto": "Bolsas Luna 14x08x20 Waves - Market Self Bolsas Lun 14x08x20 Waves - Market Self",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798306915328": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://silbermarket.com.ar/producto/7791293049892",
+      "dominio": "silbermarket.com.ar",
+      "dominio_raiz": "silbermarket.com.ar",
+      "ean_buscado": "7791293049892",
+      "producto_referencia": "Acondicionador Tresemme brillo lamelar 880 cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293049892"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293049892",
+          "producto": "Acondicionador Tresemme brillo lamelar 880 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293049892": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermercadolibero.com.ar/frescos/7794820902738-detalle",
+      "dominio": "www.supermercadolibero.com.ar",
+      "dominio_raiz": "supermercadolibero.com.ar",
+      "ean_buscado": "7794820902738",
+      "producto_referencia": "Yogur Milkaut Cremoso Frutilla 190g",
+      "rubro": "Frescos y Lácteos > Yogures",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794820902738"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794820902738",
+          "producto": "Yogur Milkaut Cremoso Frutilla 190g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794820902738": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://app.superguarani.com.ar/product/yogurt-entero-milkaut-pote-190g",
+      "dominio": "app.superguarani.com.ar",
+      "dominio_raiz": "superguarani.com.ar",
+      "ean_buscado": "7794820902738",
+      "producto_referencia": "Yogur Milkaut Cremoso Frutilla 190g",
+      "rubro": "Frescos y Lácteos > Yogures",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794820902738"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794820902738",
+          "producto": "Yogur Milkaut Cremoso Frutilla 190g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794820902738": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://ofertagamer.com.ar/productos/auriculares-gamer-genius-hs-gx580u-con-microfono-usb-negro-109776.html",
+      "dominio": "ofertagamer.com.ar",
+      "dominio_raiz": "ofertagamer.com.ar",
+      "ean_buscado": "4710268261667",
+      "producto_referencia": "Auriculares Gamer GENIUS HS-GX580U RGB",
+      "rubro": "Electro y Tecnología > Audio y Video",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4710268261667"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4710268261667",
+          "producto": "Auriculares Gamer GENIUS HS-GX580U RGB",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4710268261667": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
