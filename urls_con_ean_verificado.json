@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T19:20:31.701720+00:00",
-  "total_eans_buscados": 12491,
-  "total_urls_candidatas_visitadas": 65338,
-  "total_urls_con_ean_verificado": 7123,
+  "updated_at": "2026-12-19T19:37:41.985193+00:00",
+  "total_eans_buscados": 12531,
+  "total_urls_candidatas_visitadas": 65363,
+  "total_urls_con_ean_verificado": 7124,
   "total_tiendas_distintas": 1142,
   "total_urls_en_revision": 162,
   "total_urls_descartadas": 1725,
@@ -106915,6 +106915,116 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "fussetti.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.fussetti.com/electrodomesticos/2756-procesadora-philips-750w-8720389007873.html",
+          "ean": "8720389007873",
+          "producto": "Procesadora Hr7301/90 Philips",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.fussetti.com/salud-y-belleza/3785-planchita-cabello-gama-elegance-chia-8023277142183.html",
+          "ean": "8023277142183",
+          "eans_asociados": [
+            "8023277142183"
+          ],
+          "producto": "Planchita de pelo iónica 220 V negro ELEGANCE Ga.Ma",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8023277142183": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.fussetti.com/hogar-muebles-y-jardin/2896-toalla-de-mano-cannon-absorbency--7797358913375.html",
+          "ean": "7797358913375",
+          "eans_asociados": [
+            "7797358913375"
+          ],
+          "producto": "Toalla Cannon 46 X 90 Azul",
+          "rubro": "Textil y Blanco > Blanco de Baño",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797358913375": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.fussetti.com/licuadoras-y-procesadoras/3214-licuadora-de-mano-philco-91lmph8508np-7799111673588.html",
+          "ean": "7799111673588",
+          "eans_asociados": [
+            "7799111673588"
+          ],
+          "producto": "Licuadora De Mano Philco 600w 4 En 1 Lmph8508np Negro",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111673588": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "8720389007873",
+          "nombre": "PROCESADORA PHILIPS 750W - HR7301",
+          "marca": "PHILIPS",
+          "precio": "",
+          "cat1": "Electrodomésticos",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://www.fussetti.com/166-electrodomesticos",
+          "https://www.fussetti.com/productos-rebajados"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "clubsoftys.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 3,
@@ -109955,94 +110065,6 @@
         },
         "urls_categorias_muestra": [
           "https://esmasproductos.com/en/red-wine-wine/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "fussetti.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.fussetti.com/electrodomesticos/2756-procesadora-philips-750w-8720389007873.html",
-          "ean": "8720389007873",
-          "producto": "Procesadora Hr7301/90 Philips",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.fussetti.com/salud-y-belleza/3785-planchita-cabello-gama-elegance-chia-8023277142183.html",
-          "ean": "8023277142183",
-          "eans_asociados": [
-            "8023277142183"
-          ],
-          "producto": "Planchita de pelo iónica 220 V negro ELEGANCE Ga.Ma",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8023277142183": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.fussetti.com/hogar-muebles-y-jardin/2896-toalla-de-mano-cannon-absorbency--7797358913375.html",
-          "ean": "7797358913375",
-          "eans_asociados": [
-            "7797358913375"
-          ],
-          "producto": "Toalla Cannon 46 X 90 Azul",
-          "rubro": "Textil y Blanco > Blanco de Baño",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797358913375": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "8720389007873",
-          "nombre": "PROCESADORA PHILIPS 750W - HR7301",
-          "marca": "PHILIPS",
-          "precio": "",
-          "cat1": "Electrodomésticos",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://www.fussetti.com/166-electrodomesticos",
-          "https://www.fussetti.com/productos-rebajados"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -359127,6 +359149,48 @@
         "8718309259952": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.fussetti.com/licuadoras-y-procesadoras/3214-licuadora-de-mano-philco-91lmph8508np-7799111673588.html",
+      "dominio": "www.fussetti.com",
+      "dominio_raiz": "fussetti.com",
+      "ean_buscado": "7799111673588",
+      "producto_referencia": "Licuadora De Mano Philco 600w 4 En 1 Lmph8508np Negro",
+      "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799111673588"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799111673588",
+          "producto": "Licuadora De Mano Philco 600w 4 En 1 Lmph8508np Negro",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799111673588": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
