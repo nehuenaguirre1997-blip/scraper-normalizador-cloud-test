@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T13:37:17.727961+00:00",
-  "total_eans_buscados": 11611,
-  "total_urls_candidatas_visitadas": 62178,
-  "total_urls_con_ean_verificado": 6849,
-  "total_tiendas_distintas": 1109,
+  "updated_at": "2026-12-19T13:51:37.615374+00:00",
+  "total_eans_buscados": 11651,
+  "total_urls_candidatas_visitadas": 62335,
+  "total_urls_con_ean_verificado": 6862,
+  "total_tiendas_distintas": 1112,
   "total_urls_en_revision": 161,
   "total_urls_descartadas": 1724,
   "tiendas_agrupadas": [
@@ -20721,7 +20721,7 @@
     {
       "dominio": "farmamix.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 91,
+      "cantidad_urls_verificadas": 92,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -22330,6 +22330,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmamix.com.ar/productos/disney-lightyear-jabon-liquido-infantil-240-ml/",
+          "ean": "7798327346538",
+          "eans_asociados": [
+            "7798327346538"
+          ],
+          "producto": "Jabón líquido infantil Disney lightyear 240 cc",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327346538": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -23327,7 +23348,7 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 84,
+      "cantidad_urls_verificadas": 85,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -24707,6 +24728,26 @@
           ],
           "evidencia_ean": {
             "7798082442230": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/lightyear-jabon-liquido.html",
+          "ean": "7798327346538",
+          "eans_asociados": [
+            "7798327346538"
+          ],
+          "producto": "Jabón líquido infantil Disney lightyear 240 cc",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327346538": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -40915,7 +40956,7 @@
     {
       "dominio": "superguarani.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 44,
+      "cantidad_urls_verificadas": 45,
       "ubicaciones_ean_detectadas": [
         "Script / Variable JS",
         "Texto visible HTML",
@@ -41640,6 +41681,27 @@
           ],
           "evidencia_ean": {
             "7790040139640": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://app.superguarani.com.ar/product/atun-gomes-da-costa-desmenuzado-al-natural-170-grs",
+          "ean": "7891167011779",
+          "eans_asociados": [
+            "7891167011779"
+          ],
+          "producto": "Atún al natural Gomes Da Costa desmenuzado 170 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7891167011779": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -56550,6 +56612,420 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "californiasa.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 26,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.californiasa.com.ar/producto/sprite-lata-354ml/",
+          "ean": "7790895000270",
+          "producto": "Gaseosa Sprite Lima-limón 354 Ml",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/ades-soja-liquida-frutas-trop-1lt/",
+          "ean": "7790895643866",
+          "producto": "Ades Soja + Jugo De Frutas Tropicales 1 L",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/leche-serenisima-ent-clasica-3-bot-1lt/",
+          "ean": "7790742335500",
+          "producto": "Leche La Serenisima Entera Bot 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-473cc/",
+          "ean": "7793147118860",
+          "producto": "Cerveza Rubia Schneider 473 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/bizcochos-don-satur-salados-200gr/",
+          "ean": "7795735000328",
+          "producto": "Bizcocho Don Satur Salado 200g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/antitransp-rexona-act-emotion-250ml/",
+          "ean": "7791293049588",
+          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/mermelada-arcor-red-calor-ciruela-390gr/",
+          "ean": "7790580132248",
+          "producto": "Mermelada Arcor Light De Ciruela 390gr",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/chocolatada-cindor-c-vit-b3-1lt/",
+          "ean": "7791337007253",
+          "producto": "Leche Chocolatada 1 L Cindor Leche Sabor Chocolate 1 Lts Cindor",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/vino-chacabuco-chenin-dce-nat-750ml/",
+          "ean": "7791843013441",
+          "producto": "Vino Blanco Dulce Natural Chenin 750 Ml Chacabuco",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-710cc/",
+          "ean": "7793147570606",
+          "producto": "Cerveza Schneider Rubia 710 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/hamburguesa-paty-grandes-240-gr/",
+          "ean": "7790670050612",
+          "producto": "Hamburguesas Paty Grandes 2u 240g",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/hamburguesa-swift-clasica-160gr/",
+          "ean": "7790360026606",
+          "producto": "Hamburguesas Swift Clásicas 160 G 2 U",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/alimento-perro-dogui-cachorros-1-5kg/",
+          "ean": "7613287613226",
+          "producto": "Alimento seco para perro Dogui cachorros 1,5 kg",
+          "rubro": "Mascotas > Alimento para Perros",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-quilmes-clasica-lata-473cc/",
+          "ean": "7792798012923",
+          "producto": "Cerveza Clásica Quilmes 473ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/lomitos-atun-bahia-aceite-agua-170gr/",
+          "ean": "7795933000496",
+          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/caballa-caracas-aceite-380gr/",
+          "ean": "7790645002059",
+          "producto": "Caballa Caracas X 425 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/jabon-argentino-blancura-extr-150gr/",
+          "ean": "7794218106854",
+          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-santa-fe-pilsen-lata-473cc/",
+          "ean": "7793147572075",
+          "producto": "Cerveza rubia Santa Fé Pilsen 473 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/monster-energy-the-doc-lata-473ml/",
+          "ean": "1007084702751",
+          "producto": "Energizante Monster Rossi 473 Cc",
+          "rubro": "Bebidas > Energizantes e Isotónicas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/ravioles-mendia-4queso-500gr/",
+          "ean": "7790522002493",
+          "eans_asociados": [
+            "7790522002493"
+          ],
+          "producto": "Ravioles Mendia 4 Quesos X500g",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790522002493": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/galletita-don-satur-pepas-300gr/",
+          "ean": "7795735600924",
+          "eans_asociados": [
+            "7795735600924"
+          ],
+          "producto": "Galletitas pepas Don Satur bolsa 300 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795735600924": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/terma-serrano-1-35lt/",
+          "ean": "7790950133318",
+          "eans_asociados": [
+            "7790950133318"
+          ],
+          "producto": "Aperitivo sin alcohol Serrano Terma 1,3 lts",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790950133318": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/jabon-campos-verdes-pausa-hierba-120gr/",
+          "ean": "7790990000960",
+          "eans_asociados": [
+            "7790990000960"
+          ],
+          "producto": "Campos Verdes jabón de tocador Pausa en el campo 120 grs",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790990000960": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/gaseosa-mirinda-naranja-lata-354ml/",
+          "ean": "7791813333029",
+          "eans_asociados": [
+            "7791813333029"
+          ],
+          "producto": "Gaseosa Mirinda Naranja x 354 Cc",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791813333029": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/galletita-frutigran-avena-frut-roj-250gr/",
+          "ean": "7790045825791",
+          "eans_asociados": [
+            "7790045825791"
+          ],
+          "producto": "Galletitas Frutigran avena frutos rojos 250 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790045825791": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/atun-gomes-desmen-al-natural-170gr/",
+          "ean": "7891167011779",
+          "eans_asociados": [
+            "7891167011779"
+          ],
+          "producto": "Atún al natural Gomes Da Costa desmenuzado 170 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891167011779": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790895000270",
+          "nombre": "SPRITE LATA 354ml.",
+          "marca": "Sprite",
+          "precio": "no detectado",
+          "cat1": "Bebidas",
+          "cat2": "Gaseosas",
+          "imagen": "https://www.californiasa.com.ar/wp-content/uploads/2025/06/7790895000270.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.californiasa.com.ar/categoria-producto/bebidas/",
+          "https://www.californiasa.com.ar/categoria-producto/bebidas/gaseosas/",
+          "https://www.californiasa.com.ar/categoria-producto/almacen/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmax.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 25,
@@ -57683,398 +58159,6 @@
           "https://supercrazy.com.ar/product-category/quesos-y-fiambres/",
           "https://supercrazy.com.ar/product-category/quesos-y-fiambres/quesos/",
           "https://supercrazy.com.ar/product-category/quesos-y-fiambres/quesos/quesos-untables/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "californiasa.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 25,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.californiasa.com.ar/producto/sprite-lata-354ml/",
-          "ean": "7790895000270",
-          "producto": "Gaseosa Sprite Lima-limón 354 Ml",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/ades-soja-liquida-frutas-trop-1lt/",
-          "ean": "7790895643866",
-          "producto": "Ades Soja + Jugo De Frutas Tropicales 1 L",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/leche-serenisima-ent-clasica-3-bot-1lt/",
-          "ean": "7790742335500",
-          "producto": "Leche La Serenisima Entera Bot 1l",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-473cc/",
-          "ean": "7793147118860",
-          "producto": "Cerveza Rubia Schneider 473 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/bizcochos-don-satur-salados-200gr/",
-          "ean": "7795735000328",
-          "producto": "Bizcocho Don Satur Salado 200g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/antitransp-rexona-act-emotion-250ml/",
-          "ean": "7791293049588",
-          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/mermelada-arcor-red-calor-ciruela-390gr/",
-          "ean": "7790580132248",
-          "producto": "Mermelada Arcor Light De Ciruela 390gr",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/chocolatada-cindor-c-vit-b3-1lt/",
-          "ean": "7791337007253",
-          "producto": "Leche Chocolatada 1 L Cindor Leche Sabor Chocolate 1 Lts Cindor",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/vino-chacabuco-chenin-dce-nat-750ml/",
-          "ean": "7791843013441",
-          "producto": "Vino Blanco Dulce Natural Chenin 750 Ml Chacabuco",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-710cc/",
-          "ean": "7793147570606",
-          "producto": "Cerveza Schneider Rubia 710 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/hamburguesa-paty-grandes-240-gr/",
-          "ean": "7790670050612",
-          "producto": "Hamburguesas Paty Grandes 2u 240g",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/hamburguesa-swift-clasica-160gr/",
-          "ean": "7790360026606",
-          "producto": "Hamburguesas Swift Clásicas 160 G 2 U",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/alimento-perro-dogui-cachorros-1-5kg/",
-          "ean": "7613287613226",
-          "producto": "Alimento seco para perro Dogui cachorros 1,5 kg",
-          "rubro": "Mascotas > Alimento para Perros",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-quilmes-clasica-lata-473cc/",
-          "ean": "7792798012923",
-          "producto": "Cerveza Clásica Quilmes 473ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/lomitos-atun-bahia-aceite-agua-170gr/",
-          "ean": "7795933000496",
-          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/caballa-caracas-aceite-380gr/",
-          "ean": "7790645002059",
-          "producto": "Caballa Caracas X 425 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/jabon-argentino-blancura-extr-150gr/",
-          "ean": "7794218106854",
-          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-santa-fe-pilsen-lata-473cc/",
-          "ean": "7793147572075",
-          "producto": "Cerveza rubia Santa Fé Pilsen 473 ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/monster-energy-the-doc-lata-473ml/",
-          "ean": "1007084702751",
-          "producto": "Energizante Monster Rossi 473 Cc",
-          "rubro": "Bebidas > Energizantes e Isotónicas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/ravioles-mendia-4queso-500gr/",
-          "ean": "7790522002493",
-          "eans_asociados": [
-            "7790522002493"
-          ],
-          "producto": "Ravioles Mendia 4 Quesos X500g",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790522002493": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/galletita-don-satur-pepas-300gr/",
-          "ean": "7795735600924",
-          "eans_asociados": [
-            "7795735600924"
-          ],
-          "producto": "Galletitas pepas Don Satur bolsa 300 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795735600924": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/terma-serrano-1-35lt/",
-          "ean": "7790950133318",
-          "eans_asociados": [
-            "7790950133318"
-          ],
-          "producto": "Aperitivo sin alcohol Serrano Terma 1,3 lts",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790950133318": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/jabon-campos-verdes-pausa-hierba-120gr/",
-          "ean": "7790990000960",
-          "eans_asociados": [
-            "7790990000960"
-          ],
-          "producto": "Campos Verdes jabón de tocador Pausa en el campo 120 grs",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790990000960": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/gaseosa-mirinda-naranja-lata-354ml/",
-          "ean": "7791813333029",
-          "eans_asociados": [
-            "7791813333029"
-          ],
-          "producto": "Gaseosa Mirinda Naranja x 354 Cc",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791813333029": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/galletita-frutigran-avena-frut-roj-250gr/",
-          "ean": "7790045825791",
-          "eans_asociados": [
-            "7790045825791"
-          ],
-          "producto": "Galletitas Frutigran avena frutos rojos 250 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790045825791": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790895000270",
-          "nombre": "SPRITE LATA 354ml.",
-          "marca": "Sprite",
-          "precio": "no detectado",
-          "cat1": "Bebidas",
-          "cat2": "Gaseosas",
-          "imagen": "https://www.californiasa.com.ar/wp-content/uploads/2025/06/7790895000270.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.californiasa.com.ar/categoria-producto/bebidas/",
-          "https://www.californiasa.com.ar/categoria-producto/bebidas/gaseosas/",
-          "https://www.californiasa.com.ar/categoria-producto/almacen/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -70172,6 +70256,275 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciasdelsud.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 14,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/nivea-protector-solar-trigger-kids-fps60-270-ml-WS1021065",
+          "ean": "4005900963369",
+          "producto": "Protector Solar En Loción Nivea Protect & Play Kids Trigger Spray Fps 60 270 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/estilo-spa-cera-depilatoria-natural-pote-200-ml-WS1168999",
+          "ean": "7798096055112",
+          "producto": "Cera Depilatoria Estilo Spa Natural A La Miel 200 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/fragancia-chester-ice-edt-for-men-60-ml-WS944951",
+          "ean": "7791600071653",
+          "producto": "Colonia Masculina Chester Ice Caja 60 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/batido-simple-saciety-plus-chocolate-33-g-WS1063508",
+          "ean": "7790580133733",
+          "producto": "Batido Simple Chocolate 32gr",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/alcohol-etilico-bialcohol-70-gatillo-x-500-ml-WS429308",
+          "ean": "7790139100681",
+          "producto": "Alcohol etílico Bialcohol 70% gatillo 500 cc. Alcohol etílico Bialcohol 70% gatillo 500 cc",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/gillette-maquinas-afeitar-prestobarba-ultragrip-3uds-WS95495",
+          "ean": "7500435198738",
+          "producto": "Afeitadora Prestorbarba ultragrip2 plus con aceite botánicos 3 uni",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/carefree-protectores-diarios-todos-los-dias-tanga-x-20u-WS53584",
+          "ean": "7790010002851",
+          "eans_asociados": [
+            "7790010002851"
+          ],
+          "producto": "Protector Diario Tanga Sin Perfume x 20 Un Carefree",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010002851": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/dove-shampoo-ritual-de-crecimiento-400-ml-WS94051",
+          "ean": "7891150062788",
+          "eans_asociados": [
+            "7891150062788"
+          ],
+          "producto": "Shampoo Dove Nutritive Secrets Equinacea Y Te",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891150062788": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/dispita-mamadera-gigante-rosa-con-accesorios-WS1256017",
+          "ean": "7798038310804",
+          "eans_asociados": [
+            "7798038310804"
+          ],
+          "producto": "Kit Mamadera C/Accesorios",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798038310804": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/thelma-y-louise-gorra-de-bano-WS1350370",
+          "ean": "7798354465172",
+          "eans_asociados": [
+            "7798354465172"
+          ],
+          "producto": "Gorra De Baño Tyl",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798354465172": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/depimiel-crema-depilatoria-men-intimo-95-g-WS1047341",
+          "ean": "7794728013864",
+          "eans_asociados": [
+            "7794728013864"
+          ],
+          "producto": "Crema depilatoria men intimo Depimiel 95 g",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794728013864": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/pantene-tratamiento-intensivo-pro-v-miracles-pelo-danado-300-ml-WS53745",
+          "ean": "7501006740219",
+          "eans_asociados": [
+            "7501006740219"
+          ],
+          "producto": "Tratamiento Intensivo Pelo Dañado Y Teñido Pantene Pro-v Miracles Anti-frizz 300 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501006740219": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/ensure-suplemento-nutricional-advance-sabor-vainilla-lata-400-g-WS665598",
+          "ean": "8427030007397",
+          "eans_asociados": [
+            "8427030007397"
+          ],
+          "producto": "Suplemento Dietario Ensure Advance Polvo Vainilla 400 Gr",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8427030007397": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasdelsud.com.ar/shop/product/disney-lightyear-jabon-liquido-infantil-240-ml-WS1472356",
+          "ean": "7798327346538",
+          "eans_asociados": [
+            "7798327346538"
+          ],
+          "producto": "Jabón líquido infantil Disney lightyear 240 cc",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327346538": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4005900963369",
+          "nombre": "Nivea Protector Solar Trigger Kids FPS60 270 ml",
+          "marca": "Nivea",
+          "precio": "32066.37",
+          "cat1": "Protectores Pediátricos",
+          "cat2": "",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_2f041f71776e4705ace6a063d7d1b34b_637988025137473231_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/dermocosmetica",
+          "/shop/cuidado-personal-PC9312",
+          "/shop/perfumes-PC8638",
+          "/shop/maquillaje",
+          "/shop/bebe-maternidad-PC5819"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "caferlitoral.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 13,
@@ -71119,254 +71472,6 @@
           "https://integralpatagonica.com/categoria-producto/ofertas-inicio/",
           "https://integralpatagonica.com/categoria-producto/vais-ropa/",
           "https://integralpatagonica.com/categoria-producto/vais/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmaciasdelsud.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 13,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/nivea-protector-solar-trigger-kids-fps60-270-ml-WS1021065",
-          "ean": "4005900963369",
-          "producto": "Protector Solar En Loción Nivea Protect & Play Kids Trigger Spray Fps 60 270 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/estilo-spa-cera-depilatoria-natural-pote-200-ml-WS1168999",
-          "ean": "7798096055112",
-          "producto": "Cera Depilatoria Estilo Spa Natural A La Miel 200 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/fragancia-chester-ice-edt-for-men-60-ml-WS944951",
-          "ean": "7791600071653",
-          "producto": "Colonia Masculina Chester Ice Caja 60 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/batido-simple-saciety-plus-chocolate-33-g-WS1063508",
-          "ean": "7790580133733",
-          "producto": "Batido Simple Chocolate 32gr",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/alcohol-etilico-bialcohol-70-gatillo-x-500-ml-WS429308",
-          "ean": "7790139100681",
-          "producto": "Alcohol etílico Bialcohol 70% gatillo 500 cc. Alcohol etílico Bialcohol 70% gatillo 500 cc",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/gillette-maquinas-afeitar-prestobarba-ultragrip-3uds-WS95495",
-          "ean": "7500435198738",
-          "producto": "Afeitadora Prestorbarba ultragrip2 plus con aceite botánicos 3 uni",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/carefree-protectores-diarios-todos-los-dias-tanga-x-20u-WS53584",
-          "ean": "7790010002851",
-          "eans_asociados": [
-            "7790010002851"
-          ],
-          "producto": "Protector Diario Tanga Sin Perfume x 20 Un Carefree",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010002851": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/dove-shampoo-ritual-de-crecimiento-400-ml-WS94051",
-          "ean": "7891150062788",
-          "eans_asociados": [
-            "7891150062788"
-          ],
-          "producto": "Shampoo Dove Nutritive Secrets Equinacea Y Te",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891150062788": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/dispita-mamadera-gigante-rosa-con-accesorios-WS1256017",
-          "ean": "7798038310804",
-          "eans_asociados": [
-            "7798038310804"
-          ],
-          "producto": "Kit Mamadera C/Accesorios",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798038310804": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/thelma-y-louise-gorra-de-bano-WS1350370",
-          "ean": "7798354465172",
-          "eans_asociados": [
-            "7798354465172"
-          ],
-          "producto": "Gorra De Baño Tyl",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798354465172": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/depimiel-crema-depilatoria-men-intimo-95-g-WS1047341",
-          "ean": "7794728013864",
-          "eans_asociados": [
-            "7794728013864"
-          ],
-          "producto": "Crema depilatoria men intimo Depimiel 95 g",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794728013864": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/pantene-tratamiento-intensivo-pro-v-miracles-pelo-danado-300-ml-WS53745",
-          "ean": "7501006740219",
-          "eans_asociados": [
-            "7501006740219"
-          ],
-          "producto": "Tratamiento Intensivo Pelo Dañado Y Teñido Pantene Pro-v Miracles Anti-frizz 300 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7501006740219": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasdelsud.com.ar/shop/product/ensure-suplemento-nutricional-advance-sabor-vainilla-lata-400-g-WS665598",
-          "ean": "8427030007397",
-          "eans_asociados": [
-            "8427030007397"
-          ],
-          "producto": "Suplemento Dietario Ensure Advance Polvo Vainilla 400 Gr",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8427030007397": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "4005900963369",
-          "nombre": "Nivea Protector Solar Trigger Kids FPS60 270 ml",
-          "marca": "Nivea",
-          "precio": "32066.37",
-          "cat1": "Protectores Pediátricos",
-          "cat2": "",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_2f041f71776e4705ace6a063d7d1b34b_637988025137473231_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/dermocosmetica",
-          "/shop/cuidado-personal-PC9312",
-          "/shop/perfumes-PC8638",
-          "/shop/maquillaje",
-          "/shop/bebe-maternidad-PC5819"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -74195,6 +74300,234 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "cebra.com.ar",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 12,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Script / Variable JS"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cebra.com.ar/playdoh-set-de-masas-moldeables-de-comida-hasbro-cookie-5010996359476/p",
+          "ean": "5010996359476",
+          "producto": "Set De Masa Moldeable Playdoh Comida China",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/flotador-inflable-flamenco-para-pileta-circular-106-cm-rosa-6920388667432/p",
+          "ean": "6920388667432",
+          "producto": "Salvavidas redondo flamenco",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/juego_de_mesa_bucanero_7796785030334/p",
+          "ean": "7796785030334",
+          "producto": "Juego Toyco Bucanero Didáctico Infantil Bucanero",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/cocina_rondi_con_accesorios_7797161030832/p",
+          "ean": "7797161030832",
+          "producto": "Cocina Rondi Kitchen",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/capitan_america_peluche_50_cm_phi_phi_toys_7799035014030/p",
+          "ean": "7799035014030",
+          "eans_asociados": [
+            "7799035014030"
+          ],
+          "producto": "Peluche Marvel Capitan America 50cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799035014030": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/aro_de_basquet_con_base_y_pelota_7797161036001/p",
+          "ean": "7797161036001",
+          "eans_asociados": [
+            "7797161036001"
+          ],
+          "producto": "Basketball Set",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7797161036001": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/frozen-2-juego-de-maquillaje-para-nena-disney-multicospe-multicolor-7793665482061/p",
+          "ean": "7793665482061",
+          "eans_asociados": [
+            "7793665482061"
+          ],
+          "producto": "Set de maquillaje pupa Corpa Frozen octogonal",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7793665482061": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/juego_de_cocina_accesorios_de_cocina_petit_gourmet_lionels_7798005386344/p",
+          "ean": "7798005386344",
+          "eans_asociados": [
+            "7798005386344"
+          ],
+          "producto": "Set de repostería accesorios Petit Gourmet",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798005386344": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/juego_de_mesa_cartas_enredados_bontus_510_7798155600130/p",
+          "ean": "7798155600130",
+          "eans_asociados": [
+            "7798155600130"
+          ],
+          "producto": "Juego de mesa Enredados",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798155600130": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/libro-de-actividades-con-lapiz-magico-spidey-7794008033247/p",
+          "ean": "7794008033247",
+          "eans_asociados": [
+            "7794008033247"
+          ],
+          "producto": "Set De Arte Tapimovil Spidey Scratch Wow",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7794008033247": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/blocky_x_plorer_mision_a_marte_bloques_para_armar_64_piezas_7797336006877/p",
+          "ean": "7797336006877",
+          "eans_asociados": [
+            "7797336006877"
+          ],
+          "producto": "Bloques De Ensamble Blocky Xplorer Mis Marte 64p",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7797336006877": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cebra.com.ar/juego_de_memoria_encanto_disney_memo_juego_tapimovil_7794008011498/p",
+          "ean": "7794008011498",
+          "eans_asociados": [
+            "7794008011498"
+          ],
+          "producto": "Memo Juego Con Base De Goma Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7794008011498": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_vtex",
+        "campos_detectados": {
+          "ean": "5010996359476",
+          "nombre": "Play-doh Set De Masas Moldeables Cookies",
+          "marca": "Hasbro",
+          "precio": "18490",
+          "cat1": "N/A",
+          "cat2": "N/A",
+          "imagen": "https://jugueteriacebraar.vtexassets.com/arquivos/ids/201268/644764-MLA112688340281_062026.jpg?v=639161746716630000"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "abebooks.com",
       "plataforma": "Next.js / React",
       "cantidad_urls_verificadas": 11,
@@ -74600,214 +74933,6 @@
           "/shop",
           "/shop/brand-fv"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cebra.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 11,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Script / Variable JS"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.cebra.com.ar/playdoh-set-de-masas-moldeables-de-comida-hasbro-cookie-5010996359476/p",
-          "ean": "5010996359476",
-          "producto": "Set De Masa Moldeable Playdoh Comida China",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/flotador-inflable-flamenco-para-pileta-circular-106-cm-rosa-6920388667432/p",
-          "ean": "6920388667432",
-          "producto": "Salvavidas redondo flamenco",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/juego_de_mesa_bucanero_7796785030334/p",
-          "ean": "7796785030334",
-          "producto": "Juego Toyco Bucanero Didáctico Infantil Bucanero",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/cocina_rondi_con_accesorios_7797161030832/p",
-          "ean": "7797161030832",
-          "producto": "Cocina Rondi Kitchen",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/capitan_america_peluche_50_cm_phi_phi_toys_7799035014030/p",
-          "ean": "7799035014030",
-          "eans_asociados": [
-            "7799035014030"
-          ],
-          "producto": "Peluche Marvel Capitan America 50cm",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7799035014030": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/aro_de_basquet_con_base_y_pelota_7797161036001/p",
-          "ean": "7797161036001",
-          "eans_asociados": [
-            "7797161036001"
-          ],
-          "producto": "Basketball Set",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7797161036001": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/frozen-2-juego-de-maquillaje-para-nena-disney-multicospe-multicolor-7793665482061/p",
-          "ean": "7793665482061",
-          "eans_asociados": [
-            "7793665482061"
-          ],
-          "producto": "Set de maquillaje pupa Corpa Frozen octogonal",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7793665482061": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/juego_de_cocina_accesorios_de_cocina_petit_gourmet_lionels_7798005386344/p",
-          "ean": "7798005386344",
-          "eans_asociados": [
-            "7798005386344"
-          ],
-          "producto": "Set de repostería accesorios Petit Gourmet",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798005386344": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/juego_de_mesa_cartas_enredados_bontus_510_7798155600130/p",
-          "ean": "7798155600130",
-          "eans_asociados": [
-            "7798155600130"
-          ],
-          "producto": "Juego de mesa Enredados",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798155600130": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/libro-de-actividades-con-lapiz-magico-spidey-7794008033247/p",
-          "ean": "7794008033247",
-          "eans_asociados": [
-            "7794008033247"
-          ],
-          "producto": "Set De Arte Tapimovil Spidey Scratch Wow",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7794008033247": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cebra.com.ar/blocky_x_plorer_mision_a_marte_bloques_para_armar_64_piezas_7797336006877/p",
-          "ean": "7797336006877",
-          "eans_asociados": [
-            "7797336006877"
-          ],
-          "producto": "Bloques De Ensamble Blocky Xplorer Mis Marte 64p",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7797336006877": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_vtex",
-        "campos_detectados": {
-          "ean": "5010996359476",
-          "nombre": "Play-doh Set De Masas Moldeables Cookies",
-          "marca": "Hasbro",
-          "precio": "18490",
-          "cat1": "N/A",
-          "cat2": "N/A",
-          "imagen": "https://jugueteriacebraar.vtexassets.com/arquivos/ids/201268/644764-MLA112688340281_062026.jpg?v=639161746716630000"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -86947,6 +87072,173 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "casaellobo.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://casaellobo.com.ar/productos/media-dufour-dep-corta-hombre-con-logo-x12-par-cod-2039-3/",
+          "ean": "7793617941172",
+          "producto": "Medias Quarter Con Toalla De Hombre Dufour 3 U Surtido Talle Único",
+          "rubro": "Textil y Blanco > Indumentaria y Calzado",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casaellobo.com.ar/productos/paraguas-infantil-toy-story-original-cod-22201/",
+          "ean": "7790752222012",
+          "eans_asociados": [
+            "7790752222012"
+          ],
+          "producto": "Paraguas Wabro Toy Story",
+          "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790752222012": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casaellobo.com.ar/productos/bingo-spiderman-con-bolillero-juego-de-mesa-cod-54859/",
+          "ean": "7453077205619",
+          "eans_asociados": [
+            "7453077205619"
+          ],
+          "producto": "Juego de bingo spiderman",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453077205619": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casaellobo.com.ar/productos/botella-termica-lumilagro-disney-530ml-acero-vr2-d031-minnie/",
+          "ean": "7793015526957",
+          "eans_asociados": [
+            "7793015526957"
+          ],
+          "producto": "Botella Termica Disney Minnie 530 Ml Lumilagro",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793015526957": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casaellobo.com.ar/productos/colonia-coqueterias-flowers-x-40ml-infatil-cod-470-3/",
+          "ean": "7791600047030",
+          "eans_asociados": [
+            "7791600047030"
+          ],
+          "producto": "Eau de toilette Coqueterias flowers 40 cc",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791600047030": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casaellobo.com.ar/productos/globito-de-agua-bombucha-bolsita-x-100-unid-cod-b01/",
+          "ean": "7791806005001",
+          "eans_asociados": [
+            "7791806005001"
+          ],
+          "producto": "Globos Para Agua Bsa 100 Un",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791806005001": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casaellobo.com.ar/productos/piloto-infantil-para-lluvia-hot-wheels-original-cod-20123/",
+          "ean": "7790752201239",
+          "eans_asociados": [
+            "7790752201239"
+          ],
+          "producto": "Piloto De Lluvia Wabro De Niños Hot Wheels",
+          "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790752201239": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7793617941172",
+          "nombre": "MEDIA DUFOUR DEP CORTA HOMBRE CON LOGO X12 PAR COD 2039-3",
+          "marca": "DUFOUR",
+          "precio": "33408.00",
+          "cat1": "MEDIA Y BOXER",
+          "cat2": null,
+          "imagen": "//dcdn-us.mitiendanube.com/stores/007/281/877/products/1770872705234-483b3d3ab2c07fc0af17709307340955-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://casaellobo.com.ar/media-y-boxer/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "icbc.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 6,
@@ -89434,152 +89726,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "casaellobo.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://casaellobo.com.ar/productos/media-dufour-dep-corta-hombre-con-logo-x12-par-cod-2039-3/",
-          "ean": "7793617941172",
-          "producto": "Medias Quarter Con Toalla De Hombre Dufour 3 U Surtido Talle Único",
-          "rubro": "Textil y Blanco > Indumentaria y Calzado",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://casaellobo.com.ar/productos/paraguas-infantil-toy-story-original-cod-22201/",
-          "ean": "7790752222012",
-          "eans_asociados": [
-            "7790752222012"
-          ],
-          "producto": "Paraguas Wabro Toy Story",
-          "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790752222012": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://casaellobo.com.ar/productos/bingo-spiderman-con-bolillero-juego-de-mesa-cod-54859/",
-          "ean": "7453077205619",
-          "eans_asociados": [
-            "7453077205619"
-          ],
-          "producto": "Juego de bingo spiderman",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7453077205619": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://casaellobo.com.ar/productos/botella-termica-lumilagro-disney-530ml-acero-vr2-d031-minnie/",
-          "ean": "7793015526957",
-          "eans_asociados": [
-            "7793015526957"
-          ],
-          "producto": "Botella Termica Disney Minnie 530 Ml Lumilagro",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793015526957": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://casaellobo.com.ar/productos/colonia-coqueterias-flowers-x-40ml-infatil-cod-470-3/",
-          "ean": "7791600047030",
-          "eans_asociados": [
-            "7791600047030"
-          ],
-          "producto": "Eau de toilette Coqueterias flowers 40 cc",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791600047030": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://casaellobo.com.ar/productos/globito-de-agua-bombucha-bolsita-x-100-unid-cod-b01/",
-          "ean": "7791806005001",
-          "eans_asociados": [
-            "7791806005001"
-          ],
-          "producto": "Globos Para Agua Bsa 100 Un",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791806005001": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7793617941172",
-          "nombre": "MEDIA DUFOUR DEP CORTA HOMBRE CON LOGO X12 PAR COD 2039-3",
-          "marca": "DUFOUR",
-          "precio": "33408.00",
-          "cat1": "MEDIA Y BOXER",
-          "cat2": null,
-          "imagen": "//dcdn-us.mitiendanube.com/stores/007/281/877/products/1770872705234-483b3d3ab2c07fc0af17709307340955-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://casaellobo.com.ar/media-y-boxer/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "marketempresas-gba.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 6,
@@ -91447,6 +91593,154 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "jugueteriaelgato.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://jugueteriaelgato.com.ar/productos/gimnasio-piano-musical-interactivo-ballena-baby-gus-cod-55720/",
+          "ean": "7453077236071",
+          "producto": "Gimnasio interactivo Babygus de ballena",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriaelgato.com.ar/productos/peluche-animalito-colorido-con-remera-vr3-5400-vaquita/",
+          "ean": "7799035005144",
+          "eans_asociados": [
+            "7799035005144"
+          ],
+          "producto": "Peluche Phi Toys Animales Con Remera Surtidos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799035005144": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriaelgato.com.ar/productos/rondi-basquet-94-cm-altura-cod-3600/",
+          "ean": "7797161036001",
+          "eans_asociados": [
+            "7797161036001"
+          ],
+          "producto": "Basketball Set",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797161036001": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriaelgato.com.ar/productos/auto-rescate-transformable-con-sonidos-y-luces-cod-kh39-003/",
+          "ean": "4897126750942",
+          "eans_asociados": [
+            "4897126750942"
+          ],
+          "producto": "Vehículo Transformable Bravy Kids Hits",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4897126750942": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriaelgato.com.ar/productos/juego-de-mesa-desafio-memoria-grande-next-point-cod-g70/",
+          "ean": "7794576050707",
+          "eans_asociados": [
+            "7794576050707"
+          ],
+          "producto": "Juego De Mesa Desafio Grande Nexpoint",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794576050707": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jugueteriaelgato.com.ar/productos/juego-de-memoria-memo-de-encanto-de-disney-cod-den01149/",
+          "ean": "7794008011498",
+          "eans_asociados": [
+            "7794008011498"
+          ],
+          "producto": "Memo Juego Con Base De Goma Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008011498": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7453077236071",
+          "nombre": "GIMNASIO PIANO MUSICAL INTERACTIVO BALLENA BABY GUS COD 55720",
+          "marca": "BABY GUS",
+          "precio": "47500.00",
+          "cat1": "JUGUETES Y JUEGOS",
+          "cat2": "BEBES Y PRIMERA INFANCIA",
+          "imagen": "//acdn-us.mitiendanube.com/stores/007/288/131/products/1770936296164-7a63f8083c26dff6b917710564398994-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://jugueteriaelgato.com.ar/juguetes-y-juegos/",
+          "https://jugueteriaelgato.com.ar/juguetes-y-juegos/bebes-y-primera-infancia/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -92886,133 +93180,6 @@
           "/shop/perfumes-fragancias-PC34164",
           "/shop/mundo-natural-PC35688",
           "/shop/suplemento-deportivo-PC34257"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "jugueteriaelgato.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://jugueteriaelgato.com.ar/productos/gimnasio-piano-musical-interactivo-ballena-baby-gus-cod-55720/",
-          "ean": "7453077236071",
-          "producto": "Gimnasio interactivo Babygus de ballena",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriaelgato.com.ar/productos/peluche-animalito-colorido-con-remera-vr3-5400-vaquita/",
-          "ean": "7799035005144",
-          "eans_asociados": [
-            "7799035005144"
-          ],
-          "producto": "Peluche Phi Toys Animales Con Remera Surtidos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799035005144": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriaelgato.com.ar/productos/rondi-basquet-94-cm-altura-cod-3600/",
-          "ean": "7797161036001",
-          "eans_asociados": [
-            "7797161036001"
-          ],
-          "producto": "Basketball Set",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797161036001": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriaelgato.com.ar/productos/auto-rescate-transformable-con-sonidos-y-luces-cod-kh39-003/",
-          "ean": "4897126750942",
-          "eans_asociados": [
-            "4897126750942"
-          ],
-          "producto": "Vehículo Transformable Bravy Kids Hits",
-          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4897126750942": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jugueteriaelgato.com.ar/productos/juego-de-mesa-desafio-memoria-grande-next-point-cod-g70/",
-          "ean": "7794576050707",
-          "eans_asociados": [
-            "7794576050707"
-          ],
-          "producto": "Juego De Mesa Desafio Grande Nexpoint",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794576050707": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7453077236071",
-          "nombre": "GIMNASIO PIANO MUSICAL INTERACTIVO BALLENA BABY GUS COD 55720",
-          "marca": "BABY GUS",
-          "precio": "47500.00",
-          "cat1": "JUGUETES Y JUEGOS",
-          "cat2": "BEBES Y PRIMERA INFANCIA",
-          "imagen": "//acdn-us.mitiendanube.com/stores/007/288/131/products/1770936296164-7a63f8083c26dff6b917710564398994-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://jugueteriaelgato.com.ar/juguetes-y-juegos/",
-          "https://jugueteriaelgato.com.ar/juguetes-y-juegos/bebes-y-primera-infancia/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -109425,6 +109592,93 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "hipersanmartin.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.hipersanmartin.com.ar/shop/product/vn-gel-post-solar-con-aloe-150-gr-WS3735794",
+          "ean": "7793008018131",
+          "producto": "Gel post solar Villeneuve con aloe 150 g",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.hipersanmartin.com.ar/shop/product/capilatis-kit-coloracion-en-crema-chocolate-claro-n77-WS3740596",
+          "ean": "7792640008210",
+          "eans_asociados": [
+            "7792640008210"
+          ],
+          "producto": "Coloración Capilatis Rubio Muy Claro Nº 9",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792640008210": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.hipersanmartin.com.ar/shop/product/919-kit-coloracion-5-castano-claro-WS3735529",
+          "ean": "7793008008903",
+          "eans_asociados": [
+            "7793008008903"
+          ],
+          "producto": "Coloración 919 Permanente N°5 Castaño Claro",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793008008903": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7793008018131",
+          "nombre": "Vn Gel Post Solar Con Aloe 150 gr",
+          "marca": "VN",
+          "precio": "10327.10",
+          "cat1": "Cuidado Personal",
+          "cat2": "Cuidado de la Piel",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_9009923611eb44d8bd7807d80b09b0ff_638284382545290574_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/dermocosmetica-PC63287",
+          "/shop/maquillaje-PC63284",
+          "/shop/cuidado-personal-PC63268",
+          "/shop/perfumes-fragancias-PC63298",
+          "/shop/bebe-maternidad-PC63280"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -119738,72 +119992,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "hipersanmartin.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.hipersanmartin.com.ar/shop/product/vn-gel-post-solar-con-aloe-150-gr-WS3735794",
-          "ean": "7793008018131",
-          "producto": "Gel post solar Villeneuve con aloe 150 g",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.hipersanmartin.com.ar/shop/product/capilatis-kit-coloracion-en-crema-chocolate-claro-n77-WS3740596",
-          "ean": "7792640008210",
-          "eans_asociados": [
-            "7792640008210"
-          ],
-          "producto": "Coloración Capilatis Rubio Muy Claro Nº 9",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792640008210": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7793008018131",
-          "nombre": "Vn Gel Post Solar Con Aloe 150 gr",
-          "marca": "VN",
-          "precio": "10327.10",
-          "cat1": "Cuidado Personal",
-          "cat2": "Cuidado de la Piel",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_9009923611eb44d8bd7807d80b09b0ff_638284382545290574_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/dermocosmetica-PC63287",
-          "/shop/maquillaje-PC63284",
-          "/shop/cuidado-personal-PC63268",
-          "/shop/perfumes-fragancias-PC63298",
-          "/shop/bebe-maternidad-PC63280"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "cosmetics-co.net",
       "plataforma": "PrestaShop",
       "cantidad_urls_verificadas": 2,
@@ -121208,6 +121396,82 @@
         },
         "urls_categorias_muestra": [
           "https://scottielectronics.com.ar/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "cotillonpartyexpres.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://cotillonpartyexpres.com.ar/producto/servilletas-blanca-bordes-dorados-por-12-unidades/",
+          "ean": "7799088007966",
+          "eans_asociados": [
+            "7799088007966"
+          ],
+          "producto": "Servilleta De Papel Borde Dorado X12u Party St",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799088007966": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cotillonpartyexpres.com.ar/producto/plato-polipapel-halloween-vintage-x-8/",
+          "ean": "7798422858028",
+          "eans_asociados": [
+            "7798422858028"
+          ],
+          "producto": "Platos Descartables Otero Redondo Chico Halloween",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798422858028": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7799088007966",
+          "nombre": "Servilletas Blanca Bordes Dorados Por 12 Unidades - Cotillón Party Expres",
+          "marca": "Cotillón Party Expres",
+          "precio": "No disponible en fragmento",
+          "cat1": "Descartables",
+          "cat2": "Servilletas",
+          "imagen": "https://cotillonpartyexpres.com.ar/wp-content/uploads/2020/07/servilleta-de-papel-borde-dorado-plateado-x-12-unidades-D_NQ_NP_921817-MLA41089069490_032020-F.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://cotillonpartyexpres.com.ar/categoria-producto/adornos-de-torta/",
+          "https://cotillonpartyexpres.com.ar/categoria-producto/cotillon/",
+          "https://cotillonpartyexpres.com.ar/categoria-producto/decoracion/",
+          "https://cotillonpartyexpres.com.ar/categoria-producto/descartables/",
+          "https://cotillonpartyexpres.com.ar/categoria-producto/globos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -140754,61 +141018,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "cotillonpartyexpres.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://cotillonpartyexpres.com.ar/producto/servilletas-blanca-bordes-dorados-por-12-unidades/",
-          "ean": "7799088007966",
-          "eans_asociados": [
-            "7799088007966"
-          ],
-          "producto": "Servilleta De Papel Borde Dorado X12u Party St",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799088007966": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7799088007966",
-          "nombre": "Servilletas Blanca Bordes Dorados Por 12 Unidades - Cotillón Party Expres",
-          "marca": "Cotillón Party Expres",
-          "precio": "No disponible en fragmento",
-          "cat1": "Descartables",
-          "cat2": "Servilletas",
-          "imagen": "https://cotillonpartyexpres.com.ar/wp-content/uploads/2020/07/servilleta-de-papel-borde-dorado-plateado-x-12-unidades-D_NQ_NP_921817-MLA41089069490_032020-F.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://cotillonpartyexpres.com.ar/categoria-producto/adornos-de-torta/",
-          "https://cotillonpartyexpres.com.ar/categoria-producto/cotillon/",
-          "https://cotillonpartyexpres.com.ar/categoria-producto/decoracion/",
-          "https://cotillonpartyexpres.com.ar/categoria-producto/descartables/",
-          "https://cotillonpartyexpres.com.ar/categoria-producto/globos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "tsmxsupermarket.com",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 1,
@@ -146474,6 +146683,167 @@
         },
         "urls_categorias_muestra": [
           "https://parera50.com.ar/libros"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "ferreteriaartigues.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.ferreteriaartigues.com/sillas/609698525-tumbona-monoblock-apilable-atlantic-218525-7290106923683.html",
+          "ean": "7290106923683",
+          "eans_asociados": [
+            "7290106923683"
+          ],
+          "producto": "Reposera Atlantic Simil Rattan Gris",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7290106923683": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7290106923683",
+          "nombre": "TUMBONA MONOBLOCK APILABLE ATLANTIC 218525",
+          "marca": "CURVER",
+          "precio": "134.85",
+          "cat1": "Jardín",
+          "cat2": "Mobiliario jardín",
+          "imagen": "https://www.ferreteriaartigues.com/48185-large_default/tumbona-monoblock-apilable-atlantic-218525.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.ferreteriaartigues.com/447-jardin",
+          "https://www.ferreteriaartigues.com/475-mobiliario-jardin",
+          "https://www.ferreteriaartigues.com/2104-sillas"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "gpsuministros.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.gpsuministros.com/sillas/609698525-tumbona-monoblock-apilable-atlantic-218525-7290106923683.html",
+          "ean": "7290106923683",
+          "eans_asociados": [
+            "7290106923683"
+          ],
+          "producto": "Reposera Atlantic Simil Rattan Gris",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7290106923683": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7290106923683",
+          "nombre": "TUMBONA MONOBLOCK APILABLE ATLANTIC 218525",
+          "marca": "",
+          "precio": "",
+          "cat1": "sillas",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://www.gpsuministros.com/282-alicates",
+          "https://www.gpsuministros.com/content/8-catalogos-de-ofertas"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "worldtradingeurope.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://webshop.worldtradingeurope.com/en/gloves-multi-sensitive-m-l-7.5-8.5-50pcs/a16163",
+          "ean": "4023103165809",
+          "eans_asociados": [
+            "4023103165809"
+          ],
+          "producto": "Guantes Vileda Mediano-grande-multi-sensitive-cja",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4023103165809": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4023103165809",
+          "nombre": "not_found",
+          "marca": "not_found",
+          "precio": "not_found",
+          "cat1": "Laundry Detergents",
+          "cat2": "Cleaning Products",
+          "imagen": "https://webshop.worldtradingeurope.com/media/c9/bd/2d/1793944179/01a1af67d2bb70e6b925f084988234616252Fe252F4252Fe252F6e4e9d3f0f62f09304464a93c1e14471df4876a7_A16163___4023103165809_achterkant.jpg?ts=1793944179"
+        },
+        "urls_categorias_muestra": [
+          "https://webshop.worldtradingeurope.com/en/laundry-detergents",
+          "https://webshop.worldtradingeurope.com/en/cleaning-products",
+          "https://webshop.worldtradingeurope.com/en/personal-care",
+          "https://webshop.worldtradingeurope.com/en/other-essentials"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -340952,6 +341322,539 @@
       ],
       "evidencia_ean": {
         "7798181992933": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.ferreteriaartigues.com/sillas/609698525-tumbona-monoblock-apilable-atlantic-218525-7290106923683.html",
+      "dominio": "www.ferreteriaartigues.com",
+      "dominio_raiz": "ferreteriaartigues.com",
+      "ean_buscado": "7290106923683",
+      "producto_referencia": "Reposera Atlantic Simil Rattan Gris",
+      "rubro": "Hogar y Bazar > Jardín y Exteriores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7290106923683"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7290106923683",
+          "producto": "Reposera Atlantic Simil Rattan Gris",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7290106923683": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cotillonpartyexpres.com.ar/producto/plato-polipapel-halloween-vintage-x-8/",
+      "dominio": "cotillonpartyexpres.com.ar",
+      "dominio_raiz": "cotillonpartyexpres.com.ar",
+      "ean_buscado": "7798422858028",
+      "producto_referencia": "Platos Descartables Otero Redondo Chico Halloween",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798422858028"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798422858028",
+          "producto": "Platos Descartables Otero Redondo Chico Halloween",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798422858028": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.gpsuministros.com/sillas/609698525-tumbona-monoblock-apilable-atlantic-218525-7290106923683.html",
+      "dominio": "www.gpsuministros.com",
+      "dominio_raiz": "gpsuministros.com",
+      "ean_buscado": "7290106923683",
+      "producto_referencia": "Reposera Atlantic Simil Rattan Gris",
+      "rubro": "Hogar y Bazar > Jardín y Exteriores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7290106923683"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7290106923683",
+          "producto": "Reposera Atlantic Simil Rattan Gris",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7290106923683": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://webshop.worldtradingeurope.com/en/gloves-multi-sensitive-m-l-7.5-8.5-50pcs/a16163",
+      "dominio": "webshop.worldtradingeurope.com",
+      "dominio_raiz": "worldtradingeurope.com",
+      "ean_buscado": "4023103165809",
+      "producto_referencia": "Guantes Vileda Mediano-grande-multi-sensitive-cja",
+      "rubro": "Limpieza > Accesorios de Limpieza",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4023103165809"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4023103165809",
+          "producto": "Guantes Vileda Mediano-grande-multi-sensitive-cja",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4023103165809": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://casaellobo.com.ar/productos/piloto-infantil-para-lluvia-hot-wheels-original-cod-20123/",
+      "dominio": "casaellobo.com.ar",
+      "dominio_raiz": "casaellobo.com.ar",
+      "ean_buscado": "7790752201239",
+      "producto_referencia": "Piloto De Lluvia Wabro De Niños Hot Wheels",
+      "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790752201239"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790752201239",
+          "producto": "Piloto De Lluvia Wabro De Niños Hot Wheels",
+          "rubro": "Juguetería y Tiempo Libre > Valijas y Viaje",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790752201239": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmamix.com.ar/productos/disney-lightyear-jabon-liquido-infantil-240-ml/",
+      "dominio": "www.farmamix.com.ar",
+      "dominio_raiz": "farmamix.com.ar",
+      "ean_buscado": "7798327346538",
+      "producto_referencia": "Jabón líquido infantil Disney lightyear 240 cc",
+      "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798327346538"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798327346538",
+          "producto": "Jabón líquido infantil Disney lightyear 240 cc",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798327346538": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/lightyear-jabon-liquido.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7798327346538",
+      "producto_referencia": "Jabón líquido infantil Disney lightyear 240 cc",
+      "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798327346538"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798327346538",
+          "producto": "Jabón líquido infantil Disney lightyear 240 cc",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798327346538": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasdelsud.com.ar/shop/product/disney-lightyear-jabon-liquido-infantil-240-ml-WS1472356",
+      "dominio": "www.farmaciasdelsud.com.ar",
+      "dominio_raiz": "farmaciasdelsud.com.ar",
+      "ean_buscado": "7798327346538",
+      "producto_referencia": "Jabón líquido infantil Disney lightyear 240 cc",
+      "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798327346538"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798327346538",
+          "producto": "Jabón líquido infantil Disney lightyear 240 cc",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798327346538": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.cebra.com.ar/juego_de_memoria_encanto_disney_memo_juego_tapimovil_7794008011498/p",
+      "dominio": "www.cebra.com.ar",
+      "dominio_raiz": "cebra.com.ar",
+      "ean_buscado": "7794008011498",
+      "producto_referencia": "Memo Juego Con Base De Goma Tapimovil",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794008011498"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794008011498",
+          "producto": "Memo Juego Con Base De Goma Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794008011498": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://jugueteriaelgato.com.ar/productos/juego-de-memoria-memo-de-encanto-de-disney-cod-den01149/",
+      "dominio": "jugueteriaelgato.com.ar",
+      "dominio_raiz": "jugueteriaelgato.com.ar",
+      "ean_buscado": "7794008011498",
+      "producto_referencia": "Memo Juego Con Base De Goma Tapimovil",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794008011498"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794008011498",
+          "producto": "Memo Juego Con Base De Goma Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794008011498": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.hipersanmartin.com.ar/shop/product/919-kit-coloracion-5-castano-claro-WS3735529",
+      "dominio": "www.hipersanmartin.com.ar",
+      "dominio_raiz": "hipersanmartin.com.ar",
+      "ean_buscado": "7793008008903",
+      "producto_referencia": "Coloración 919 Permanente N°5 Castaño Claro",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793008008903"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793008008903",
+          "producto": "Coloración 919 Permanente N°5 Castaño Claro",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793008008903": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.californiasa.com.ar/producto/atun-gomes-desmen-al-natural-170gr/",
+      "dominio": "www.californiasa.com.ar",
+      "dominio_raiz": "californiasa.com.ar",
+      "ean_buscado": "7891167011779",
+      "producto_referencia": "Atún al natural Gomes Da Costa desmenuzado 170 g",
+      "rubro": "Almacén > Conservas y Encurtidos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7891167011779"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7891167011779",
+          "producto": "Atún al natural Gomes Da Costa desmenuzado 170 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7891167011779": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://app.superguarani.com.ar/product/atun-gomes-da-costa-desmenuzado-al-natural-170-grs",
+      "dominio": "app.superguarani.com.ar",
+      "dominio_raiz": "superguarani.com.ar",
+      "ean_buscado": "7891167011779",
+      "producto_referencia": "Atún al natural Gomes Da Costa desmenuzado 170 g",
+      "rubro": "Almacén > Conservas y Encurtidos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7891167011779"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7891167011779",
+          "producto": "Atún al natural Gomes Da Costa desmenuzado 170 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7891167011779": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
         }
