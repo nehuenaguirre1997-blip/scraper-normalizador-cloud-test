@@ -288,8 +288,9 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             returning="minimal",
         ).execute()
     except Exception as exc:
-        _OBSERVACIONES_SYNC_DESHABILITADA = True
+        # Reintento suave en lugar de deshabilitar permanentemente
         _registrar_error_integracion_supabase("error_observaciones", exc)
+        print(f"[MERCADOS] Error temporal: {exc}", flush=True)
         print(
             f"[MERCADOS] {len(payloads)} observaciones conservadas localmente; "
             f"se pausa la sincronización remota de observaciones hasta la próxima ejecución. "
