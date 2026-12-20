@@ -414,7 +414,7 @@ class ObservationRetryGuardTests(unittest.TestCase):
             ).fetchone()[0]
             conn.close()
 
-            self.assertEqual(fake.attempts, 1)
+            self.assertEqual(fake.attempts, 2)
             self.assertEqual(estado, "PENDIENTE")
             health = supabase_sync.obtener_estado_integracion_supabase()
             self.assertFalse(health["saludable"])
