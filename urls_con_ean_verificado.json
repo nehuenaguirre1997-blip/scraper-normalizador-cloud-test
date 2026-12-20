@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T22:05:58.053366+00:00",
-  "total_eans_buscados": 16628,
-  "total_urls_candidatas_visitadas": 80754,
-  "total_urls_con_ean_verificado": 8434,
-  "total_tiendas_distintas": 1237,
+  "updated_at": "2026-12-20T22:21:28.032081+00:00",
+  "total_eans_buscados": 16668,
+  "total_urls_candidatas_visitadas": 80892,
+  "total_urls_con_ean_verificado": 8443,
+  "total_tiendas_distintas": 1239,
   "total_urls_en_revision": 165,
   "total_urls_descartadas": 1727,
   "tiendas_agrupadas": [
@@ -54636,7 +54636,7 @@
     {
       "dominio": "franpapel.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 50,
+      "cantidad_urls_verificadas": 51,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -55566,6 +55566,26 @@
           ],
           "evidencia_ean": {
             "7791762001703": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/cuaderno-exito-e7-t-dura-x100-cuadro-100793/",
+          "ean": "7791762446436",
+          "eans_asociados": [
+            "7791762446436"
+          ],
+          "producto": "Cuaderno Exito Tapa Dura E7 Cuadriculado x 100 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762446436": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -57551,7 +57571,7 @@
     {
       "dominio": "atomoconviene.com",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 48,
+      "cantidad_urls_verificadas": 49,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -58430,6 +58450,27 @@
           ],
           "evidencia_ean": {
             "7798066030910": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atomoconviene.com/atomo-ecommerce/turrones-y-tutucas/41291-turron-georgalos-1357-almend-sof-90-grs--7790380013570.html",
+          "ean": "7790380013570",
+          "eans_asociados": [
+            "7790380013570"
+          ],
+          "producto": "Turrón de almendras Georgalos 90 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790380013570": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -78155,311 +78196,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmax.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 25,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-400ml-colageno-lifter--det--210989083",
-          "ean": "7790033342125",
-          "producto": "Acondicionador Collagen Lifter 400 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/unas-cutex-quitaesmalte-hipoalergenico-glicerina-100-ml---det--2683666300",
-          "ean": "7790416066631",
-          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/cuidado-femenino-tena-mujer-prot-discreet-natural-care-sin-alas-x15-bulto-36x15---det--FAMT217",
-          "ean": "7790770602865",
-          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-shampoo-x-200ml-glycolic-cristal--det--210989074",
-          "ean": "7790033338203",
-          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-200ml-glycolic-cristal--det--210989076",
-          "ean": "7790033338180",
-          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-alicate-de-cuticula--det--857a600",
-          "ean": "7796733098508",
-          "producto": "Alicate Para Cutícula Apper",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/proteccion-solar-nivea-sun-facial-ultra-light-daily-fluid-fps-50-40ml-tono-medio--det--10595289",
-          "ean": "4006000172521",
-          "producto": "Protector Solar Facial Nivea Sun Medio F50 + 40ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-capilatis-shampoo-brillo-exttremo-x-420-ml--det--CAPI0140010",
-          "ean": "7792640001402",
-          "producto": "Shampoo Capilatis Brillo Extremo 410 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-5-castaNo-claro--det--201010500",
-          "ean": "7792321003176",
-          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-cuidado-del-cabello--prod--66",
-          "ean": "7792321003176",
-          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/termometros-silfab-termometro-clinico-digital-cta301-c--det--32CTA301-C",
-          "ean": "4580193651389",
-          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-cepillo-de-uNas--det--857a1091",
-          "ean": "7796733098553",
-          "producto": "Cepillo Para Uñas Apper",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/tratamientos-elvive-crema-de-tratamiento-x-300gr-colageno-lifter--det--210989085",
-          "ean": "7790033342149",
-          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/anti-edad-eucerin-elasticity-filler-crema-de-dia-x-50-ml---det--1047969",
-          "ean": "4005900324016",
-          "producto": "Crema Facial De Dia Eucerin Hyaluron Filler Spf15 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/alimentos-saludables-laddu-bocadito-avellanas-x-12--det--231013",
-          "ean": "7798366050113",
-          "producto": "Bocadito de avellanas y datiles Laddubar 22 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/cuidado-femenino-nosotras-maternidad-toallas-tela-ph-x-10-bulto-12x10---det--FAMN403",
-          "ean": "7702027042010",
-          "producto": "Toallas Nosotras de maternidad 10 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/femeninas-boos-neceser-lumiere-edp-deo--det--2910ZOF20",
-          "ean": "7798332020157",
-          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/pastas-gel-sri-sri-pasta-dental-ayurvedica-libre-de-fluor-x-50gr--det--23005",
-          "ean": "8906038783224",
-          "producto": "Crema dental Sudanta cuidado total 50 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-fructis-hair-food-acondicionador-300ml-coco--det--21800970",
-          "ean": "7509552874129",
-          "producto": "Acondicionador Hair Food Coco Fructis Garnier 300 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/pastas-enjuagues-sensodyne-proesmalte-junior-90-gr--det--712600008",
-          "ean": "7794640173585",
-          "producto": "Crema dental Sensodyne Kids proesmalte 90 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/pierna-ptm-rodillera-abierta-corta-ptm-universal--det--p10.r7",
-          "ean": "7798094548395",
-          "producto": "Rodillera Deportiva Profit Color Negro",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/femeninas-pr-ne-eau-de-parfum-50ml-pr-ne-4--det--299PR4969",
-          "ean": "7791600049690",
-          "producto": "Perfume De Mujer Prune Iv 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-317-kit-men-de-coloracion-4-castaNo--det--201040400",
-          "ean": "7792321011409",
-          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/favoritos.php?tipovista=lista&tipoorden=asc&inicio=48",
-          "ean": "7792321011409",
-          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-0-5-rojo-fuego--det--201010050",
-          "ean": "7792321003527",
-          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790033342125",
-          "nombre": "Elvive Acondicionador X 400Ml Colageno Lifter",
-          "marca": "Elvive",
-          "precio": "null",
-          "cat1": "null",
-          "cat2": "null",
-          "imagen": "https://www.farmax.com.ar/images/000000021098908301843210989083.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/listar.php?s=catalogos&c=39",
-          "productos.php?amp;expand=SI"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "palacioonline.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 25,
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 26,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -78920,6 +78659,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/turron-georgalos-almen-b-soft-x-90-gs",
+          "ean": "7790380013570",
+          "eans_asociados": [
+            "7790380013570"
+          ],
+          "producto": "Turrón de almendras Georgalos 90 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790380013570": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -78944,7 +78704,7 @@
     {
       "dominio": "webuniverso.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 25,
+      "cantidad_urls_verificadas": 26,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -79455,6 +79215,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://webuniverso.com.ar/producto/cuaderno-exito-7-2127100-cuadro-100793/",
+          "ean": "7791762446436",
+          "eans_asociados": [
+            "7791762446436"
+          ],
+          "producto": "Cuaderno Exito Tapa Dura E7 Cuadriculado x 100 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762446436": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -79476,6 +79257,308 @@
           "https://webuniverso.com.ar/categoria-producto/jugueteria/bel-gioco/",
           "https://webuniverso.com.ar/categoria-producto/jugueteria/blower/",
           "https://webuniverso.com.ar/categoria-producto/jugueteria/calesita-rivaplast/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmax.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 25,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-400ml-colageno-lifter--det--210989083",
+          "ean": "7790033342125",
+          "producto": "Acondicionador Collagen Lifter 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/unas-cutex-quitaesmalte-hipoalergenico-glicerina-100-ml---det--2683666300",
+          "ean": "7790416066631",
+          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/cuidado-femenino-tena-mujer-prot-discreet-natural-care-sin-alas-x15-bulto-36x15---det--FAMT217",
+          "ean": "7790770602865",
+          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-shampoo-x-200ml-glycolic-cristal--det--210989074",
+          "ean": "7790033338203",
+          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-elvive-acondicionador-x-200ml-glycolic-cristal--det--210989076",
+          "ean": "7790033338180",
+          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-alicate-de-cuticula--det--857a600",
+          "ean": "7796733098508",
+          "producto": "Alicate Para Cutícula Apper",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/proteccion-solar-nivea-sun-facial-ultra-light-daily-fluid-fps-50-40ml-tono-medio--det--10595289",
+          "ean": "4006000172521",
+          "producto": "Protector Solar Facial Nivea Sun Medio F50 + 40ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-capilatis-shampoo-brillo-exttremo-x-420-ml--det--CAPI0140010",
+          "ean": "7792640001402",
+          "producto": "Shampoo Capilatis Brillo Extremo 410 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-5-castaNo-claro--det--201010500",
+          "ean": "7792321003176",
+          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-cuidado-del-cabello--prod--66",
+          "ean": "7792321003176",
+          "producto": "Color permanente 317 kit castaño claro 5 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/termometros-silfab-termometro-clinico-digital-cta301-c--det--32CTA301-C",
+          "ean": "4580193651389",
+          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/manicuria-pedicuria-apper-cepillo-de-uNas--det--857a1091",
+          "ean": "7796733098553",
+          "producto": "Cepillo Para Uñas Apper",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/tratamientos-elvive-crema-de-tratamiento-x-300gr-colageno-lifter--det--210989085",
+          "ean": "7790033342149",
+          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/anti-edad-eucerin-elasticity-filler-crema-de-dia-x-50-ml---det--1047969",
+          "ean": "4005900324016",
+          "producto": "Crema Facial De Dia Eucerin Hyaluron Filler Spf15 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/alimentos-saludables-laddu-bocadito-avellanas-x-12--det--231013",
+          "ean": "7798366050113",
+          "producto": "Bocadito de avellanas y datiles Laddubar 22 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/cuidado-femenino-nosotras-maternidad-toallas-tela-ph-x-10-bulto-12x10---det--FAMN403",
+          "ean": "7702027042010",
+          "producto": "Toallas Nosotras de maternidad 10 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/femeninas-boos-neceser-lumiere-edp-deo--det--2910ZOF20",
+          "ean": "7798332020157",
+          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/pastas-gel-sri-sri-pasta-dental-ayurvedica-libre-de-fluor-x-50gr--det--23005",
+          "ean": "8906038783224",
+          "producto": "Crema dental Sudanta cuidado total 50 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/shampoo-y-acondicionador-fructis-hair-food-acondicionador-300ml-coco--det--21800970",
+          "ean": "7509552874129",
+          "producto": "Acondicionador Hair Food Coco Fructis Garnier 300 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/pastas-enjuagues-sensodyne-proesmalte-junior-90-gr--det--712600008",
+          "ean": "7794640173585",
+          "producto": "Crema dental Sensodyne Kids proesmalte 90 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/pierna-ptm-rodillera-abierta-corta-ptm-universal--det--p10.r7",
+          "ean": "7798094548395",
+          "producto": "Rodillera Deportiva Profit Color Negro",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/femeninas-pr-ne-eau-de-parfum-50ml-pr-ne-4--det--299PR4969",
+          "ean": "7791600049690",
+          "producto": "Perfume De Mujer Prune Iv 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-317-kit-men-de-coloracion-4-castaNo--det--201040400",
+          "ean": "7792321011409",
+          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/favoritos.php?tipovista=lista&tipoorden=asc&inicio=48",
+          "ean": "7792321011409",
+          "producto": "Kit Men De Coloración 317 Tono 4 Castaño",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmax.com.ar/coloraciones-317-kit-de-coloracion-0-5-rojo-fuego--det--201010050",
+          "ean": "7792321003527",
+          "producto": "Kit De Coloración 317 Tono 0.5 Rojo Fuego",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790033342125",
+          "nombre": "Elvive Acondicionador X 400Ml Colageno Lifter",
+          "marca": "Elvive",
+          "precio": "null",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "https://www.farmax.com.ar/images/000000021098908301843210989083.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/listar.php?s=catalogos&c=39",
+          "productos.php?amp;expand=SI"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -105876,6 +105959,217 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "cotishop.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cotishop.com.ar/mayoristas/producto/pasta-para-cubrir-tortas-ballina-500gr-formula-h-negro",
+          "ean": "7798037290640",
+          "producto": "Pasta cure Ballina tortas negro sabor dulce de leche 500 g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cotishop.com.ar/minoristas/producto/pasta-para-cubrir-tortas-ballina-500gr-formula-h-negro",
+          "ean": "7798037290640",
+          "producto": "Pasta cure Ballina tortas negro sabor dulce de leche 500 g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cotishop.com.ar/mayoristas/producto/globo-bombita-de-agua-x100",
+          "ean": "7791806005001",
+          "eans_asociados": [
+            "7791806005001"
+          ],
+          "producto": "Globos Para Agua Bsa 100 Un",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791806005001": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cotishop.com.ar/minoristas/producto/globo-bombita-de-agua-x100",
+          "ean": "7791806005001",
+          "eans_asociados": [
+            "7791806005001"
+          ],
+          "producto": "Globos Para Agua Bsa 100 Un",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791806005001": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cotishop.com.ar/mayoristas/producto/banderin-feliz-cumple-peppa-pig-x1",
+          "ean": "7798113427069",
+          "eans_asociados": [
+            "7798113427069"
+          ],
+          "producto": "Banderðn Peppa Pig Banderín Peppa Pig",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798113427069": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cotishop.com.ar/minoristas/producto/banderin-feliz-cumple-peppa-pig-x1",
+          "ean": "7798113427069",
+          "eans_asociados": [
+            "7798113427069"
+          ],
+          "producto": "Banderðn Peppa Pig Banderín Peppa Pig",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798113427069": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cotishop.com.ar/mayoristas/producto/papas-fritas-clasicas-93gr",
+          "ean": "7798112601163",
+          "eans_asociados": [
+            "7798112601163"
+          ],
+          "producto": "Papas Goodshow Jamon Serrano x 63gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798112601163": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cotishop.com.ar/mayoristas/producto/globo-t-standard-9-x25-celeste",
+          "ean": "7790391601025",
+          "eans_asociados": [
+            "7790391601025"
+          ],
+          "producto": "Globo Tuky celeste 9'' x 25 uni",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790391601025": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cotishop.com.ar/minoristas/producto/globo-t-standard-9-x25-celeste",
+          "ean": "7790391601025",
+          "eans_asociados": [
+            "7790391601025"
+          ],
+          "producto": "Globo Tuky celeste 9'' x 25 uni",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790391601025": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cotishop.com.ar/mayoristas/producto/servilleta-premium-x20-ositos",
+          "ean": "7798422856604",
+          "eans_asociados": [
+            "7798422856604"
+          ],
+          "producto": "Servilletas Otero Premium Ositos 20u",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798422856604": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798037290640",
+          "nombre": "PASTA PARA CUBRIR TORTAS BALLINA 500GR FORMULA H NEGRO",
+          "marca": "BALLINA",
+          "precio": "null",
+          "cat1": "REPOSTERIA",
+          "cat2": "COBERTURA Y CHOCOLATES",
+          "imagen": "e_1cbe6b6a-698c-453f-b27e-e2f1d90f8422.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/mayoristas/shop/temporadas-y-eventos-navidad-decoracion-navidea",
+          "/mayoristas/shop/reposteria-cobertura-y-chocolates",
+          "/mayoristas/shop/fiestas-importacin-propia-halloween"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -108782,197 +109076,6 @@
           "imagen": "https://farmapalacio.com/wp-content/uploads/2026/09/TOALLAS-NOSOTRAS-MATERNIDAD-TELA-10-UDS-200038644-1.jpg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cotishop.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 9,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.cotishop.com.ar/mayoristas/producto/pasta-para-cubrir-tortas-ballina-500gr-formula-h-negro",
-          "ean": "7798037290640",
-          "producto": "Pasta cure Ballina tortas negro sabor dulce de leche 500 g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cotishop.com.ar/minoristas/producto/pasta-para-cubrir-tortas-ballina-500gr-formula-h-negro",
-          "ean": "7798037290640",
-          "producto": "Pasta cure Ballina tortas negro sabor dulce de leche 500 g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cotishop.com.ar/mayoristas/producto/globo-bombita-de-agua-x100",
-          "ean": "7791806005001",
-          "eans_asociados": [
-            "7791806005001"
-          ],
-          "producto": "Globos Para Agua Bsa 100 Un",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791806005001": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cotishop.com.ar/minoristas/producto/globo-bombita-de-agua-x100",
-          "ean": "7791806005001",
-          "eans_asociados": [
-            "7791806005001"
-          ],
-          "producto": "Globos Para Agua Bsa 100 Un",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791806005001": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cotishop.com.ar/mayoristas/producto/banderin-feliz-cumple-peppa-pig-x1",
-          "ean": "7798113427069",
-          "eans_asociados": [
-            "7798113427069"
-          ],
-          "producto": "Banderðn Peppa Pig Banderín Peppa Pig",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798113427069": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cotishop.com.ar/minoristas/producto/banderin-feliz-cumple-peppa-pig-x1",
-          "ean": "7798113427069",
-          "eans_asociados": [
-            "7798113427069"
-          ],
-          "producto": "Banderðn Peppa Pig Banderín Peppa Pig",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798113427069": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cotishop.com.ar/mayoristas/producto/papas-fritas-clasicas-93gr",
-          "ean": "7798112601163",
-          "eans_asociados": [
-            "7798112601163"
-          ],
-          "producto": "Papas Goodshow Jamon Serrano x 63gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798112601163": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cotishop.com.ar/mayoristas/producto/globo-t-standard-9-x25-celeste",
-          "ean": "7790391601025",
-          "eans_asociados": [
-            "7790391601025"
-          ],
-          "producto": "Globo Tuky celeste 9'' x 25 uni",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790391601025": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cotishop.com.ar/minoristas/producto/globo-t-standard-9-x25-celeste",
-          "ean": "7790391601025",
-          "eans_asociados": [
-            "7790391601025"
-          ],
-          "producto": "Globo Tuky celeste 9'' x 25 uni",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790391601025": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798037290640",
-          "nombre": "PASTA PARA CUBRIR TORTAS BALLINA 500GR FORMULA H NEGRO",
-          "marca": "BALLINA",
-          "precio": "null",
-          "cat1": "REPOSTERIA",
-          "cat2": "COBERTURA Y CHOCOLATES",
-          "imagen": "e_1cbe6b6a-698c-453f-b27e-e2f1d90f8422.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/mayoristas/shop/temporadas-y-eventos-navidad-decoracion-navidea",
-          "/mayoristas/shop/reposteria-cobertura-y-chocolates",
-          "/mayoristas/shop/fiestas-importacin-propia-halloween"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -128278,6 +128381,140 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciazordan.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciazordan.com.ar/shop/product/atma-set-kit-secador-de-pelo-planchita-de-pelo-ck4015p-WS2423002",
+          "ean": "7798192364309",
+          "producto": "Combo secador y planchita Atma CK4015P Blanco",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciazordan.com.ar/shop/product/nosotras-protectores-diarios-respirables-15-unidades-WS2419601",
+          "ean": "7790770600984",
+          "eans_asociados": [
+            "7790770600984"
+          ],
+          "producto": "Protec Diario Nosotras Con Seda",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790770600984": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciazordan.com.ar/shop/product/pampers-panales-premium-care-hipoalegenico-72-unidades-m-WS2416867",
+          "ean": "7500435182898",
+          "eans_asociados": [
+            "7500435182898"
+          ],
+          "producto": "Pañales Pampers Premium Care Hipoalergénico M 72 Un",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435182898": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciazordan.com.ar/shop/product/cutex-esmalte-de-unas-blanco-WS2417849",
+          "ean": "7790416640039",
+          "eans_asociados": [
+            "7790416640039"
+          ],
+          "producto": "Esmalte Cutex Calcio Blanco X 6,4 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790416640039": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciazordan.com.ar/shop/product/herencia-fragancia-silver-arrow-edp-125-ml-WS2425490",
+          "ean": "7792034372019",
+          "eans_asociados": [
+            "7792034372019"
+          ],
+          "producto": "Fragancia N°8 X 100 Ml Herencia",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792034372019": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798192364309",
+          "nombre": "Atma Set Kit Secador de Pelo + Planchita de Pelo Ck4015p",
+          "marca": "Atma",
+          "precio": "90351.81",
+          "cat1": "Electro",
+          "cat2": "Belleza",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_cb76a7ae938c4bef93639d04d4cd08c6_638169575904688818_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/accesorios-de-belleza-PC46801",
+          "/shop/bebe-maternidad-PC46794",
+          "/shop/cuidado-de-adulto-PC46822",
+          "/shop/cuidado-de-la-piel-PC46786",
+          "/shop/cuidado-personal-PC46780",
+          "/shop/dermocosmetica-PC46835",
+          "/shop/electro-PC46874",
+          "/shop/hogar-PC46887",
+          "/shop/maquillaje-PC46770",
+          "/shop/nutricion-PC46766"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "warehousesoverstock.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -131042,119 +131279,6 @@
         "urls_categorias_muestra": [
           "https://barnville.ar/productos/verduleria/",
           "https://barnville.ar/productos/almacen/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmaciazordan.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciazordan.com.ar/shop/product/atma-set-kit-secador-de-pelo-planchita-de-pelo-ck4015p-WS2423002",
-          "ean": "7798192364309",
-          "producto": "Combo secador y planchita Atma CK4015P Blanco",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciazordan.com.ar/shop/product/nosotras-protectores-diarios-respirables-15-unidades-WS2419601",
-          "ean": "7790770600984",
-          "eans_asociados": [
-            "7790770600984"
-          ],
-          "producto": "Protec Diario Nosotras Con Seda",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790770600984": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciazordan.com.ar/shop/product/pampers-panales-premium-care-hipoalegenico-72-unidades-m-WS2416867",
-          "ean": "7500435182898",
-          "eans_asociados": [
-            "7500435182898"
-          ],
-          "producto": "Pañales Pampers Premium Care Hipoalergénico M 72 Un",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435182898": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciazordan.com.ar/shop/product/cutex-esmalte-de-unas-blanco-WS2417849",
-          "ean": "7790416640039",
-          "eans_asociados": [
-            "7790416640039"
-          ],
-          "producto": "Esmalte Cutex Calcio Blanco X 6,4 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790416640039": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798192364309",
-          "nombre": "Atma Set Kit Secador de Pelo + Planchita de Pelo Ck4015p",
-          "marca": "Atma",
-          "precio": "90351.81",
-          "cat1": "Electro",
-          "cat2": "Belleza",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_cb76a7ae938c4bef93639d04d4cd08c6_638169575904688818_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/accesorios-de-belleza-PC46801",
-          "/shop/bebe-maternidad-PC46794",
-          "/shop/cuidado-de-adulto-PC46822",
-          "/shop/cuidado-de-la-piel-PC46786",
-          "/shop/cuidado-personal-PC46780",
-          "/shop/dermocosmetica-PC46835",
-          "/shop/electro-PC46874",
-          "/shop/hogar-PC46887",
-          "/shop/maquillaje-PC46770",
-          "/shop/nutricion-PC46766"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -134739,6 +134863,101 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "praga.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://praga.com.ar/producto/cafetera-electrica-negra-midea-125l-color-negro/",
+          "ean": "7797087509931",
+          "producto": "Cafetera 1,25 Lts 1000 W Negra CM-M112BAR1 Midea",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://praga.com.ar/codigo-universal-de-producto/7797087509931/",
+          "ean": "7797087509931",
+          "producto": "Cafetera 1,25 Lts 1000 W Negra CM-M112BAR1 Midea",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://praga.com.ar/producto/aire-acondicionado-split-electra-inverter-3010-frigorias-blanco/",
+          "ean": "0798190224183",
+          "eans_asociados": [
+            "0798190224183"
+          ],
+          "producto": "Aire Acondicionado Electra 3024/Frigorías AFS12IX10 Inverter 3517W",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "0798190224183": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://praga.com.ar/producto/aspiradora-sin-bolsa-midea-1400w-blue-negro/",
+          "ean": "7797087524705",
+          "eans_asociados": [
+            "7797087524705"
+          ],
+          "producto": "Aspiradora sin bolsa Midea 1400w vs s214tar4",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7797087524705": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7797087509931",
+          "nombre": "Cafetera Eléctrica de Goteo Midea 1.25L - Negro",
+          "marca": "Midea",
+          "precio": "54999",
+          "cat1": "Cafeteras",
+          "cat2": "Pequeños Electrodomésticos",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://praga.com.ar/tienda-praga/?fcat=climatizacion",
+          "https://praga.com.ar/tienda-praga/?fcat=electrodomesticos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "clubsoftys.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 3,
@@ -135981,80 +136200,6 @@
         },
         "urls_categorias_muestra": [
           "/shop"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "praga.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://praga.com.ar/producto/cafetera-electrica-negra-midea-125l-color-negro/",
-          "ean": "7797087509931",
-          "producto": "Cafetera 1,25 Lts 1000 W Negra CM-M112BAR1 Midea",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://praga.com.ar/codigo-universal-de-producto/7797087509931/",
-          "ean": "7797087509931",
-          "producto": "Cafetera 1,25 Lts 1000 W Negra CM-M112BAR1 Midea",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://praga.com.ar/producto/aire-acondicionado-split-electra-inverter-3010-frigorias-blanco/",
-          "ean": "0798190224183",
-          "eans_asociados": [
-            "0798190224183"
-          ],
-          "producto": "Aire Acondicionado Electra 3024/Frigorías AFS12IX10 Inverter 3517W",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "0798190224183": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7797087509931",
-          "nombre": "Cafetera Eléctrica de Goteo Midea 1.25L - Negro",
-          "marca": "Midea",
-          "precio": "54999",
-          "cat1": "Cafeteras",
-          "cat2": "Pequeños Electrodomésticos",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://praga.com.ar/tienda-praga/?fcat=climatizacion",
-          "https://praga.com.ar/tienda-praga/?fcat=electrodomesticos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -184319,6 +184464,111 @@
         },
         "urls_categorias_muestra": [
           "https://www.electro-oeste.com/herramientas/herramientas-manuales/alicates/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "imastienda.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://imastienda.com.ar/productos/exito-e7-exito-e7-100-hojas-cuadriculada-1-materias-unidad-x-1-27cm-x-21cm-tapa-carton/",
+          "ean": "7791762446436",
+          "eans_asociados": [
+            "7791762446436"
+          ],
+          "producto": "Cuaderno Exito Tapa Dura E7 Cuadriculado x 100 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762446436": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7791762446436",
+          "nombre": "Éxito E7",
+          "marca": "Éxito",
+          "precio": "13359.00",
+          "cat1": "Hogar, Muebles y Jardín",
+          "cat2": "Cuidado del Hogar y Lavandería",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/006/826/371/products/d_664598-mla79810188761_102024-b-2f8f258c1f8713e91517605430011186-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://imastienda.com.ar/hogar-muebles-y-jardin/cuidado-del-hogar-y-lavanderia/productos-de-limpieza/",
+          "https://imastienda.com.ar/hogar-muebles-y-jardin/cuidado-del-hogar-y-lavanderia/productos-de-limpieza/limpiadores-multiuso/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmaciasanmartin.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasanmartin.com.ar/shop/product/herencia-fragancia-silver-arrow-edp-125-ml-WS3247817",
+          "ean": "7792034372019",
+          "eans_asociados": [
+            "7792034372019"
+          ],
+          "producto": "Fragancia N°8 X 100 Ml Herencia",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792034372019": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7792034372019",
+          "nombre": "Herencia Fragancia Silver Arrow Edp 125 ml",
+          "marca": "Herencia",
+          "precio": "24822.67",
+          "cat1": "Perfumes & Fragancias",
+          "cat2": "Hombre Nacional",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_c2c8a4d9501a41f0a39e90c756ce46e3_638243768491092090_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/dermocosmetica-PC53352",
+          "/shop/bebe-maternidad-PC53379",
+          "/shop/hombre-nacional-PC53378",
+          "/shop/cuidado-del-cabello-PC53360",
+          "/shop/protectores-solares-PC53365"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -444181,6 +444431,372 @@
       ],
       "evidencia_ean": {
         "7790520995469": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://imastienda.com.ar/productos/exito-e7-exito-e7-100-hojas-cuadriculada-1-materias-unidad-x-1-27cm-x-21cm-tapa-carton/",
+      "dominio": "imastienda.com.ar",
+      "dominio_raiz": "imastienda.com.ar",
+      "ean_buscado": "7791762446436",
+      "producto_referencia": "Cuaderno Exito Tapa Dura E7 Cuadriculado x 100 Hojas",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762446436"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762446436",
+          "producto": "Cuaderno Exito Tapa Dura E7 Cuadriculado x 100 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762446436": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://webuniverso.com.ar/producto/cuaderno-exito-7-2127100-cuadro-100793/",
+      "dominio": "webuniverso.com.ar",
+      "dominio_raiz": "webuniverso.com.ar",
+      "ean_buscado": "7791762446436",
+      "producto_referencia": "Cuaderno Exito Tapa Dura E7 Cuadriculado x 100 Hojas",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762446436"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762446436",
+          "producto": "Cuaderno Exito Tapa Dura E7 Cuadriculado x 100 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762446436": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://franpapel.com/producto/cuaderno-exito-e7-t-dura-x100-cuadro-100793/",
+      "dominio": "franpapel.com",
+      "dominio_raiz": "franpapel.com",
+      "ean_buscado": "7791762446436",
+      "producto_referencia": "Cuaderno Exito Tapa Dura E7 Cuadriculado x 100 Hojas",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762446436"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762446436",
+          "producto": "Cuaderno Exito Tapa Dura E7 Cuadriculado x 100 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762446436": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://atomoconviene.com/atomo-ecommerce/turrones-y-tutucas/41291-turron-georgalos-1357-almend-sof-90-grs--7790380013570.html",
+      "dominio": "atomoconviene.com",
+      "dominio_raiz": "atomoconviene.com",
+      "ean_buscado": "7790380013570",
+      "producto_referencia": "Turrón de almendras Georgalos 90 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790380013570"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790380013570",
+          "producto": "Turrón de almendras Georgalos 90 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790380013570": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.palacioonline.com.ar/producto/turron-georgalos-almen-b-soft-x-90-gs",
+      "dominio": "www.palacioonline.com.ar",
+      "dominio_raiz": "palacioonline.com.ar",
+      "ean_buscado": "7790380013570",
+      "producto_referencia": "Turrón de almendras Georgalos 90 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790380013570"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790380013570",
+          "producto": "Turrón de almendras Georgalos 90 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790380013570": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciazordan.com.ar/shop/product/herencia-fragancia-silver-arrow-edp-125-ml-WS2425490",
+      "dominio": "www.farmaciazordan.com.ar",
+      "dominio_raiz": "farmaciazordan.com.ar",
+      "ean_buscado": "7792034372019",
+      "producto_referencia": "Fragancia N°8 X 100 Ml Herencia",
+      "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792034372019"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792034372019",
+          "producto": "Fragancia N°8 X 100 Ml Herencia",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792034372019": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasanmartin.com.ar/shop/product/herencia-fragancia-silver-arrow-edp-125-ml-WS3247817",
+      "dominio": "www.farmaciasanmartin.com.ar",
+      "dominio_raiz": "farmaciasanmartin.com.ar",
+      "ean_buscado": "7792034372019",
+      "producto_referencia": "Fragancia N°8 X 100 Ml Herencia",
+      "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792034372019"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792034372019",
+          "producto": "Fragancia N°8 X 100 Ml Herencia",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792034372019": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.cotishop.com.ar/mayoristas/producto/servilleta-premium-x20-ositos",
+      "dominio": "www.cotishop.com.ar",
+      "dominio_raiz": "cotishop.com.ar",
+      "ean_buscado": "7798422856604",
+      "producto_referencia": "Servilletas Otero Premium Ositos 20u",
+      "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798422856604"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798422856604",
+          "producto": "Servilletas Otero Premium Ositos 20u",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798422856604": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://praga.com.ar/producto/aspiradora-sin-bolsa-midea-1400w-blue-negro/",
+      "dominio": "praga.com.ar",
+      "dominio_raiz": "praga.com.ar",
+      "ean_buscado": "7797087524705",
+      "producto_referencia": "Aspiradora sin bolsa Midea 1400w vs s214tar4",
+      "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7797087524705"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7797087524705",
+          "producto": "Aspiradora sin bolsa Midea 1400w vs s214tar4",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7797087524705": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
         }
