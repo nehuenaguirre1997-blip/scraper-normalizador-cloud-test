@@ -310,6 +310,7 @@ def _registrar_cuarentena_mercado(
 
 
 def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
+    print("[PROCESOS AVISO] Verificando diversidad de EANs para evitar ciclos sin crecimiento.", flush=True)
     """
     Recupera el trabajo de scraping en cada ejecución programada.
 
