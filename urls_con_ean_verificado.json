@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T02:20:47.994066+00:00",
-  "total_eans_buscados": 17065,
-  "total_urls_candidatas_visitadas": 82483,
-  "total_urls_con_ean_verificado": 8581,
+  "updated_at": "2026-12-21T02:35:27.051498+00:00",
+  "total_eans_buscados": 17105,
+  "total_urls_candidatas_visitadas": 82652,
+  "total_urls_con_ean_verificado": 8583,
   "total_tiendas_distintas": 1248,
-  "total_urls_en_revision": 164,
+  "total_urls_en_revision": 165,
   "total_urls_descartadas": 1729,
   "tiendas_agrupadas": [
     {
@@ -46175,7 +46175,7 @@
     {
       "dominio": "matchalife.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 67,
+      "cantidad_urls_verificadas": 68,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -47460,6 +47460,28 @@
           ],
           "evidencia_ean": {
             "7798053651296": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/sococo-agua-de-coco-con-maracuya-200ml/",
+          "ean": "7896004401652",
+          "eans_asociados": [
+            "7896004401652"
+          ],
+          "producto": "Agua De Coco Sococo Maracuya 200cc",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896004401652": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -74863,7 +74885,7 @@
     {
       "dominio": "atencion24.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 29,
+      "cantidad_urls_verificadas": 30,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -75333,6 +75355,27 @@
           ],
           "evidencia_ean": {
             "7500435012102": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://atencion24.ar/producto/soda-sifon-rumipal-x-2l/",
+          "ean": "7798062547122",
+          "eans_asociados": [
+            "7798062547122"
+          ],
+          "producto": "Agua Mineral Con Gas Brio Sifon 1750cc. Cristal",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798062547122": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -453694,6 +453737,89 @@
       ],
       "evidencia_ean": {
         "4895038512054": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://atencion24.ar/producto/soda-sifon-rumipal-x-2l/",
+      "dominio": "atencion24.ar",
+      "dominio_raiz": "atencion24.ar",
+      "ean_buscado": "7798062547122",
+      "producto_referencia": "Agua Mineral Con Gas Brio Sifon 1750cc. Cristal",
+      "rubro": "Bebidas > Aguas y Sodas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798062547122"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798062547122",
+          "producto": "Agua Mineral Con Gas Brio Sifon 1750cc. Cristal",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798062547122": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://matchalife.ar/product/sococo-agua-de-coco-con-maracuya-200ml/",
+      "dominio": "matchalife.ar",
+      "dominio_raiz": "matchalife.ar",
+      "ean_buscado": "7896004401652",
+      "producto_referencia": "Agua De Coco Sococo Maracuya 200cc",
+      "rubro": "Bebidas > Aguas y Sodas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7896004401652"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7896004401652",
+          "producto": "Agua De Coco Sococo Maracuya 200cc",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7896004401652": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
