@@ -335,8 +335,8 @@ def _rotar_tienda_repetida(slug_tienda: str, umbral_usado: int) -> None:
             construir_mapa_slug_a_dominio,
             detener_scraper_dominio,
             gestionar_cola_slots,
-            cierre_en_curso,
         )
+        from core.procesos import cierre_en_curso
 
         if cierre_en_curso():
             print(f"[COLA ROTACIÓN OMITIDA] Cierre de corrida activo; no se relanza {slug_tienda}.", flush=True)
