@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T14:37:49.620892+00:00",
-  "total_eans_buscados": 18882,
-  "total_urls_candidatas_visitadas": 89506,
-  "total_urls_con_ean_verificado": 9203,
+  "updated_at": "2026-12-21T14:51:56.568220+00:00",
+  "total_eans_buscados": 18921,
+  "total_urls_candidatas_visitadas": 89555,
+  "total_urls_con_ean_verificado": 9204,
   "total_tiendas_distintas": 1287,
   "total_urls_en_revision": 174,
   "total_urls_descartadas": 1733,
@@ -159342,6 +159342,103 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciasconstitucion.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasconstitucion.com/shop/product/nosotras-toallas-femeninas-invisible-algodon-16-unidades-WS2677538",
+          "ean": "7790770002887",
+          "eans_asociados": [
+            "7790770002887"
+          ],
+          "producto": "Toalla Nosotras Invisible Tela Tipo Algodón X 16 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790770002887": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasconstitucion.com/shop/product/ladysoft-toallas-femeninas-normal-suave-con-alas-8-unidades-unico-WS2678940",
+          "ean": "7790250099123",
+          "eans_asociados": [
+            "7790250099123"
+          ],
+          "producto": "Toalla femenina normal suave con aloe Ladysoft x 8 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250099123": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasconstitucion.com/shop/product/listerine-whitening-blanquea-y-fortalece-236-ml-WS2669099",
+          "ean": "7891010960315",
+          "eans_asociados": [
+            "7891010960315"
+          ],
+          "producto": "Enjuague Bucal Listerine® Whitening Blanquea Y Fortalece X 236 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891010960315": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790770002887",
+          "nombre": "Nosotras Toallas Femeninas Invisible Algodón (16 Unidades)",
+          "marca": "Nosotras",
+          "precio": "5461.37",
+          "cat1": "Cuidado Personal",
+          "cat2": "Higiene Corporal",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_80b9d6e93bcf4bf9ba6156a8dec200a4_637873418967253356_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/venta-libre-PC65706",
+          "/shop/cuidado-de-adulto-PC49176",
+          "/shop/medicamentos-PC67291",
+          "/shop/nutricion-PC60436",
+          "/shop/cuidado-capilares-PC49185"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -171911,82 +172008,6 @@
           "https://juguettos.com/221181-juguetes-educativos",
           "https://juguettos.com/1004-marcas",
           "https://juguettos.com/1071-playmobil"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmaciasconstitucion.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciasconstitucion.com/shop/product/nosotras-toallas-femeninas-invisible-algodon-16-unidades-WS2677538",
-          "ean": "7790770002887",
-          "eans_asociados": [
-            "7790770002887"
-          ],
-          "producto": "Toalla Nosotras Invisible Tela Tipo Algodón X 16 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790770002887": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasconstitucion.com/shop/product/ladysoft-toallas-femeninas-normal-suave-con-alas-8-unidades-unico-WS2678940",
-          "ean": "7790250099123",
-          "eans_asociados": [
-            "7790250099123"
-          ],
-          "producto": "Toalla femenina normal suave con aloe Ladysoft x 8 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250099123": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790770002887",
-          "nombre": "Nosotras Toallas Femeninas Invisible Algodón (16 Unidades)",
-          "marca": "Nosotras",
-          "precio": "5461.37",
-          "cat1": "Cuidado Personal",
-          "cat2": "Higiene Corporal",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_80b9d6e93bcf4bf9ba6156a8dec200a4_637873418967253356_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/venta-libre-PC65706",
-          "/shop/cuidado-de-adulto-PC49176",
-          "/shop/medicamentos-PC67291",
-          "/shop/nutricion-PC60436",
-          "/shop/cuidado-capilares-PC49185"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -493922,6 +493943,47 @@
         "7500435188807": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasconstitucion.com/shop/product/listerine-whitening-blanquea-y-fortalece-236-ml-WS2669099",
+      "dominio": "www.farmaciasconstitucion.com",
+      "dominio_raiz": "farmaciasconstitucion.com",
+      "ean_buscado": "7891010960315",
+      "producto_referencia": "Enjuague Bucal Listerine® Whitening Blanquea Y Fortalece X 236 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7891010960315"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7891010960315",
+          "producto": "Enjuague Bucal Listerine® Whitening Blanquea Y Fortalece X 236 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7891010960315": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
