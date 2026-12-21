@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T22:05:52.181291+00:00",
-  "total_eans_buscados": 20031,
-  "total_urls_candidatas_visitadas": 93752,
-  "total_urls_con_ean_verificado": 9609,
+  "updated_at": "2026-12-21T22:21:16.803580+00:00",
+  "total_eans_buscados": 20070,
+  "total_urls_candidatas_visitadas": 93874,
+  "total_urls_con_ean_verificado": 9613,
   "total_tiendas_distintas": 1310,
   "total_urls_en_revision": 193,
   "total_urls_descartadas": 1734,
@@ -48904,7 +48904,7 @@
     {
       "dominio": "matchalife.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 81,
+      "cantidad_urls_verificadas": 82,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -50497,6 +50497,28 @@
           ],
           "evidencia_ean": {
             "7798199770073": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/patagonia-patagonia-frambuesa-350g/",
+          "ean": "7793126000667",
+          "eans_asociados": [
+            "7793126000667"
+          ],
+          "producto": "Dulce de frambuesa Patagonia Berries 350 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793126000667": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -74518,775 +74540,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "californiasa.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 42,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.californiasa.com.ar/producto/sprite-lata-354ml/",
-          "ean": "7790895000270",
-          "producto": "Gaseosa Sprite Lima-limón 354 Ml",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/ades-soja-liquida-frutas-trop-1lt/",
-          "ean": "7790895643866",
-          "producto": "Ades Soja + Jugo De Frutas Tropicales 1 L",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/leche-serenisima-ent-clasica-3-bot-1lt/",
-          "ean": "7790742335500",
-          "producto": "Leche La Serenisima Entera Bot 1l",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-473cc/",
-          "ean": "7793147118860",
-          "producto": "Cerveza Rubia Schneider 473 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/bizcochos-don-satur-salados-200gr/",
-          "ean": "7795735000328",
-          "producto": "Bizcocho Don Satur Salado 200g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/antitransp-rexona-act-emotion-250ml/",
-          "ean": "7791293049588",
-          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/mermelada-arcor-red-calor-ciruela-390gr/",
-          "ean": "7790580132248",
-          "producto": "Mermelada Arcor Light De Ciruela 390gr",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/chocolatada-cindor-c-vit-b3-1lt/",
-          "ean": "7791337007253",
-          "producto": "Leche Chocolatada 1 L Cindor Leche Sabor Chocolate 1 Lts Cindor",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/vino-chacabuco-chenin-dce-nat-750ml/",
-          "ean": "7791843013441",
-          "producto": "Vino Blanco Dulce Natural Chenin 750 Ml Chacabuco",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-710cc/",
-          "ean": "7793147570606",
-          "producto": "Cerveza Schneider Rubia 710 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/hamburguesa-paty-grandes-240-gr/",
-          "ean": "7790670050612",
-          "producto": "Hamburguesas Paty Grandes 2u 240g",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/hamburguesa-swift-clasica-160gr/",
-          "ean": "7790360026606",
-          "producto": "Hamburguesas Swift Clásicas 160 G 2 U",
-          "rubro": "Congelados > Hamburguesas y Rebozados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/alimento-perro-dogui-cachorros-1-5kg/",
-          "ean": "7613287613226",
-          "producto": "Alimento seco para perro Dogui cachorros 1,5 kg",
-          "rubro": "Mascotas > Alimento para Perros",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-quilmes-clasica-lata-473cc/",
-          "ean": "7792798012923",
-          "producto": "Cerveza Clásica Quilmes 473ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/lomitos-atun-bahia-aceite-agua-170gr/",
-          "ean": "7795933000496",
-          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/caballa-caracas-aceite-380gr/",
-          "ean": "7790645002059",
-          "producto": "Caballa Caracas X 425 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/jabon-argentino-blancura-extr-150gr/",
-          "ean": "7794218106854",
-          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-santa-fe-pilsen-lata-473cc/",
-          "ean": "7793147572075",
-          "producto": "Cerveza rubia Santa Fé Pilsen 473 ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/monster-energy-the-doc-lata-473ml/",
-          "ean": "1007084702751",
-          "producto": "Energizante Monster Rossi 473 Cc",
-          "rubro": "Bebidas > Energizantes e Isotónicas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/ravioles-mendia-4queso-500gr/",
-          "ean": "7790522002493",
-          "eans_asociados": [
-            "7790522002493"
-          ],
-          "producto": "Ravioles Mendia 4 Quesos X500g",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790522002493": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/galletita-don-satur-pepas-300gr/",
-          "ean": "7795735600924",
-          "eans_asociados": [
-            "7795735600924"
-          ],
-          "producto": "Galletitas pepas Don Satur bolsa 300 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795735600924": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/terma-serrano-1-35lt/",
-          "ean": "7790950133318",
-          "eans_asociados": [
-            "7790950133318"
-          ],
-          "producto": "Aperitivo sin alcohol Serrano Terma 1,3 lts",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790950133318": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/jabon-campos-verdes-pausa-hierba-120gr/",
-          "ean": "7790990000960",
-          "eans_asociados": [
-            "7790990000960"
-          ],
-          "producto": "Campos Verdes jabón de tocador Pausa en el campo 120 grs",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790990000960": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/gaseosa-mirinda-naranja-lata-354ml/",
-          "ean": "7791813333029",
-          "eans_asociados": [
-            "7791813333029"
-          ],
-          "producto": "Gaseosa Mirinda Naranja x 354 Cc",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791813333029": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/galletita-frutigran-avena-frut-roj-250gr/",
-          "ean": "7790045825791",
-          "eans_asociados": [
-            "7790045825791"
-          ],
-          "producto": "Galletitas Frutigran avena frutos rojos 250 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790045825791": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/atun-gomes-desmen-al-natural-170gr/",
-          "ean": "7891167011779",
-          "eans_asociados": [
-            "7891167011779"
-          ],
-          "producto": "Atún al natural Gomes Da Costa desmenuzado 170 g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891167011779": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cuaderno-america-t-f-liso-48h/",
-          "ean": "7792216238560",
-          "eans_asociados": [
-            "7792216238560"
-          ],
-          "producto": "Cuaderno liso América 48 hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216238560": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/enj-bucal-colgate-anti-sarro-500ml/",
-          "ean": "7509546686684",
-          "eans_asociados": [
-            "7509546686684"
-          ],
-          "producto": "Enjuague Bucal Colgate Total 12 Anti Sarro500 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509546686684": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/papel-hig-higienol-rinde-h-s-4x50mt/",
-          "ean": "7790250019008",
-          "eans_asociados": [
-            "7790250019008"
-          ],
-          "producto": "Papel Higienico Higienol Simple Panal 50 Paños X4",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250019008": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/queso-tregar-crema-light-190gr/",
-          "ean": "7793913013214",
-          "eans_asociados": [
-            "7793913013214"
-          ],
-          "producto": "Queso Crema Tregar Light 190Gr",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013214": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/queso-rallado-milkaut-40gr/",
-          "ean": "7794820000304",
-          "eans_asociados": [
-            "7794820000304"
-          ],
-          "producto": "Queso Rallado Milakut 40 Gr",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794820000304": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cuaderno-arte-music-29-7-ray-80h/",
-          "ean": "7792216857761",
-          "eans_asociados": [
-            "7792216857761"
-          ],
-          "producto": "Cuaderno Arte Music 29,7 Tapa Semirigida - Est",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216857761": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/yogur-ser-multi-az-c-vit-b3-bot-190gr/",
-          "ean": "7791337007185",
-          "eans_asociados": [
-            "7791337007185"
-          ],
-          "producto": "Yogur Bebible Sabor Multifruta 190 Grs Ser Yogur Sabor Multifruta Bebible Descremado 190 Grs Ser",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791337007185": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cerveza-corona-bot-710cc/",
-          "ean": "7792798003716",
-          "eans_asociados": [
-            "7792798003716"
-          ],
-          "producto": "Cerveza rubia Corona 710 ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792798003716": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/cuaderno-mis-apuntes-travel-es-29-7-cuad-80h/",
-          "ean": "7792216852285",
-          "eans_asociados": [
-            "7792216852285"
-          ],
-          "producto": "Cuaderno Cuadriculado Tapa Flexible Travel 80 Hojas Mis Apuntes",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216852285": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/galletita-hogarena-mix-cerea-555gr/",
-          "ean": "7790040136106",
-          "eans_asociados": [
-            "7790040136106"
-          ],
-          "producto": "Galletitas Hogareñas Mix De Cereales X555gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790040136106": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/galletita-terrabusi-lincoln-153gr/",
-          "ean": "7622300829643",
-          "eans_asociados": [
-            "7622300829643"
-          ],
-          "producto": "Galletitas Terrabusi Lincoln clásicas 153 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7622300829643": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/dulce-leche-ilolay-200-gr/",
-          "ean": "7790787153657",
-          "eans_asociados": [
-            "7790787153657"
-          ],
-          "producto": "Dulce De Leche Ilolay X 200 Gr Dulce De Leche Ilolay",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790787153657": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/vino-norton-elegido-cabernet-sauv-750ml/",
-          "ean": "7792319003171",
-          "eans_asociados": [
-            "7792319003171"
-          ],
-          "producto": "Vino tinto Cabernet Sauvignon Cosecha Elegido Nortón 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792319003171": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/mortadela-lario-tipo-bolognesa-300-gr/",
-          "ean": "7790625000099",
-          "eans_asociados": [
-            "7790625000099"
-          ],
-          "producto": "Mortadela tipo Bologna 320 Grs Lario Mortadela Lario Mini 320 Gr",
-          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790625000099": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/rollo-cocina-noble-3x40p/",
-          "ean": "7790250092322",
-          "eans_asociados": [
-            "7790250092322"
-          ],
-          "producto": "Rollo de Cocina Doble Hoja 40 Paños x 3 Un Noble",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250092322": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.californiasa.com.ar/producto/terma-citrus-hierbab-enebro-1-35lt/",
-          "ean": "7790950135992",
-          "eans_asociados": [
-            "7790950135992"
-          ],
-          "producto": "Aperitivo sin alcohol Citrus Terma 1,35 lts",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790950135992": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790895000270",
-          "nombre": "SPRITE LATA 354ml.",
-          "marca": "Sprite",
-          "precio": "no detectado",
-          "cat1": "Bebidas",
-          "cat2": "Gaseosas",
-          "imagen": "https://www.californiasa.com.ar/wp-content/uploads/2025/06/7790895000270.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.californiasa.com.ar/categoria-producto/bebidas/",
-          "https://www.californiasa.com.ar/categoria-producto/bebidas/gaseosas/",
-          "https://www.californiasa.com.ar/categoria-producto/almacen/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "bazartotal.com.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 42,
+      "cantidad_urls_verificadas": 43,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -76147,6 +75403,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/crom-campana-microondas-678",
+          "ean": "7797232007305",
+          "eans_asociados": [
+            "7797232007305"
+          ],
+          "producto": "Campana Crom Para Microondas-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797232007305": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -76165,6 +75443,772 @@
         "urls_categorias_muestra": [
           "/catalogo",
           "/c/vasos-copas-y-bar"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "californiasa.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 42,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.californiasa.com.ar/producto/sprite-lata-354ml/",
+          "ean": "7790895000270",
+          "producto": "Gaseosa Sprite Lima-limón 354 Ml",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/ades-soja-liquida-frutas-trop-1lt/",
+          "ean": "7790895643866",
+          "producto": "Ades Soja + Jugo De Frutas Tropicales 1 L",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/leche-serenisima-ent-clasica-3-bot-1lt/",
+          "ean": "7790742335500",
+          "producto": "Leche La Serenisima Entera Bot 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-473cc/",
+          "ean": "7793147118860",
+          "producto": "Cerveza Rubia Schneider 473 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/bizcochos-don-satur-salados-200gr/",
+          "ean": "7795735000328",
+          "producto": "Bizcocho Don Satur Salado 200g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/antitransp-rexona-act-emotion-250ml/",
+          "ean": "7791293049588",
+          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/mermelada-arcor-red-calor-ciruela-390gr/",
+          "ean": "7790580132248",
+          "producto": "Mermelada Arcor Light De Ciruela 390gr",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/chocolatada-cindor-c-vit-b3-1lt/",
+          "ean": "7791337007253",
+          "producto": "Leche Chocolatada 1 L Cindor Leche Sabor Chocolate 1 Lts Cindor",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/vino-chacabuco-chenin-dce-nat-750ml/",
+          "ean": "7791843013441",
+          "producto": "Vino Blanco Dulce Natural Chenin 750 Ml Chacabuco",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-schneider-lata-710cc/",
+          "ean": "7793147570606",
+          "producto": "Cerveza Schneider Rubia 710 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/hamburguesa-paty-grandes-240-gr/",
+          "ean": "7790670050612",
+          "producto": "Hamburguesas Paty Grandes 2u 240g",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/hamburguesa-swift-clasica-160gr/",
+          "ean": "7790360026606",
+          "producto": "Hamburguesas Swift Clásicas 160 G 2 U",
+          "rubro": "Congelados > Hamburguesas y Rebozados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/alimento-perro-dogui-cachorros-1-5kg/",
+          "ean": "7613287613226",
+          "producto": "Alimento seco para perro Dogui cachorros 1,5 kg",
+          "rubro": "Mascotas > Alimento para Perros",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-quilmes-clasica-lata-473cc/",
+          "ean": "7792798012923",
+          "producto": "Cerveza Clásica Quilmes 473ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/lomitos-atun-bahia-aceite-agua-170gr/",
+          "ean": "7795933000496",
+          "producto": "Atun Lomitos Bahia en Aceite x 170gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/caballa-caracas-aceite-380gr/",
+          "ean": "7790645002059",
+          "producto": "Caballa Caracas X 425 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/jabon-argentino-blancura-extr-150gr/",
+          "ean": "7794218106854",
+          "producto": "Jabon En Pan Argentino Blancura Extrema 150g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-santa-fe-pilsen-lata-473cc/",
+          "ean": "7793147572075",
+          "producto": "Cerveza rubia Santa Fé Pilsen 473 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/monster-energy-the-doc-lata-473ml/",
+          "ean": "1007084702751",
+          "producto": "Energizante Monster Rossi 473 Cc",
+          "rubro": "Bebidas > Energizantes e Isotónicas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/ravioles-mendia-4queso-500gr/",
+          "ean": "7790522002493",
+          "eans_asociados": [
+            "7790522002493"
+          ],
+          "producto": "Ravioles Mendia 4 Quesos X500g",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790522002493": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/galletita-don-satur-pepas-300gr/",
+          "ean": "7795735600924",
+          "eans_asociados": [
+            "7795735600924"
+          ],
+          "producto": "Galletitas pepas Don Satur bolsa 300 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795735600924": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/terma-serrano-1-35lt/",
+          "ean": "7790950133318",
+          "eans_asociados": [
+            "7790950133318"
+          ],
+          "producto": "Aperitivo sin alcohol Serrano Terma 1,3 lts",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790950133318": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/jabon-campos-verdes-pausa-hierba-120gr/",
+          "ean": "7790990000960",
+          "eans_asociados": [
+            "7790990000960"
+          ],
+          "producto": "Campos Verdes jabón de tocador Pausa en el campo 120 grs",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790990000960": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/gaseosa-mirinda-naranja-lata-354ml/",
+          "ean": "7791813333029",
+          "eans_asociados": [
+            "7791813333029"
+          ],
+          "producto": "Gaseosa Mirinda Naranja x 354 Cc",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791813333029": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/galletita-frutigran-avena-frut-roj-250gr/",
+          "ean": "7790045825791",
+          "eans_asociados": [
+            "7790045825791"
+          ],
+          "producto": "Galletitas Frutigran avena frutos rojos 250 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790045825791": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/atun-gomes-desmen-al-natural-170gr/",
+          "ean": "7891167011779",
+          "eans_asociados": [
+            "7891167011779"
+          ],
+          "producto": "Atún al natural Gomes Da Costa desmenuzado 170 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891167011779": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cuaderno-america-t-f-liso-48h/",
+          "ean": "7792216238560",
+          "eans_asociados": [
+            "7792216238560"
+          ],
+          "producto": "Cuaderno liso América 48 hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216238560": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/enj-bucal-colgate-anti-sarro-500ml/",
+          "ean": "7509546686684",
+          "eans_asociados": [
+            "7509546686684"
+          ],
+          "producto": "Enjuague Bucal Colgate Total 12 Anti Sarro500 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546686684": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/papel-hig-higienol-rinde-h-s-4x50mt/",
+          "ean": "7790250019008",
+          "eans_asociados": [
+            "7790250019008"
+          ],
+          "producto": "Papel Higienico Higienol Simple Panal 50 Paños X4",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250019008": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/queso-tregar-crema-light-190gr/",
+          "ean": "7793913013214",
+          "eans_asociados": [
+            "7793913013214"
+          ],
+          "producto": "Queso Crema Tregar Light 190Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013214": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/queso-rallado-milkaut-40gr/",
+          "ean": "7794820000304",
+          "eans_asociados": [
+            "7794820000304"
+          ],
+          "producto": "Queso Rallado Milakut 40 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794820000304": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cuaderno-arte-music-29-7-ray-80h/",
+          "ean": "7792216857761",
+          "eans_asociados": [
+            "7792216857761"
+          ],
+          "producto": "Cuaderno Arte Music 29,7 Tapa Semirigida - Est",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216857761": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/yogur-ser-multi-az-c-vit-b3-bot-190gr/",
+          "ean": "7791337007185",
+          "eans_asociados": [
+            "7791337007185"
+          ],
+          "producto": "Yogur Bebible Sabor Multifruta 190 Grs Ser Yogur Sabor Multifruta Bebible Descremado 190 Grs Ser",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791337007185": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cerveza-corona-bot-710cc/",
+          "ean": "7792798003716",
+          "eans_asociados": [
+            "7792798003716"
+          ],
+          "producto": "Cerveza rubia Corona 710 ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792798003716": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/cuaderno-mis-apuntes-travel-es-29-7-cuad-80h/",
+          "ean": "7792216852285",
+          "eans_asociados": [
+            "7792216852285"
+          ],
+          "producto": "Cuaderno Cuadriculado Tapa Flexible Travel 80 Hojas Mis Apuntes",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216852285": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/galletita-hogarena-mix-cerea-555gr/",
+          "ean": "7790040136106",
+          "eans_asociados": [
+            "7790040136106"
+          ],
+          "producto": "Galletitas Hogareñas Mix De Cereales X555gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790040136106": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/galletita-terrabusi-lincoln-153gr/",
+          "ean": "7622300829643",
+          "eans_asociados": [
+            "7622300829643"
+          ],
+          "producto": "Galletitas Terrabusi Lincoln clásicas 153 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622300829643": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/dulce-leche-ilolay-200-gr/",
+          "ean": "7790787153657",
+          "eans_asociados": [
+            "7790787153657"
+          ],
+          "producto": "Dulce De Leche Ilolay X 200 Gr Dulce De Leche Ilolay",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790787153657": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/vino-norton-elegido-cabernet-sauv-750ml/",
+          "ean": "7792319003171",
+          "eans_asociados": [
+            "7792319003171"
+          ],
+          "producto": "Vino tinto Cabernet Sauvignon Cosecha Elegido Nortón 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792319003171": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/mortadela-lario-tipo-bolognesa-300-gr/",
+          "ean": "7790625000099",
+          "eans_asociados": [
+            "7790625000099"
+          ],
+          "producto": "Mortadela tipo Bologna 320 Grs Lario Mortadela Lario Mini 320 Gr",
+          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790625000099": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/rollo-cocina-noble-3x40p/",
+          "ean": "7790250092322",
+          "eans_asociados": [
+            "7790250092322"
+          ],
+          "producto": "Rollo de Cocina Doble Hoja 40 Paños x 3 Un Noble",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250092322": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/terma-citrus-hierbab-enebro-1-35lt/",
+          "ean": "7790950135992",
+          "eans_asociados": [
+            "7790950135992"
+          ],
+          "producto": "Aperitivo sin alcohol Citrus Terma 1,35 lts",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790950135992": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790895000270",
+          "nombre": "SPRITE LATA 354ml.",
+          "marca": "Sprite",
+          "precio": "no detectado",
+          "cat1": "Bebidas",
+          "cat2": "Gaseosas",
+          "imagen": "https://www.californiasa.com.ar/wp-content/uploads/2025/06/7790895000270.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.californiasa.com.ar/categoria-producto/bebidas/",
+          "https://www.californiasa.com.ar/categoria-producto/bebidas/gaseosas/",
+          "https://www.californiasa.com.ar/categoria-producto/almacen/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -102366,7 +102410,7 @@
     {
       "dominio": "attain.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 19,
+      "cantidad_urls_verificadas": 20,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -102696,6 +102740,27 @@
           ],
           "evidencia_ean": {
             "7896020610045": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://attain.com.ar/shop/748-planchita-de-pelo-ultracomb-gloss-ap-4402-negra-y-roja-220v-negro-546",
+          "ean": "7790368292447",
+          "eans_asociados": [
+            "7790368292447"
+          ],
+          "producto": "Plancha de pelo Ultracomb tourmaline ion ap4402",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790368292447": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -123841,6 +123906,270 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "donpicho.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 11,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://donpicho.com.ar/producto/sud-lamp-candela-calida-7w-1x5/",
+          "ean": "7798347080016",
+          "eans_asociados": [
+            "7798347080016"
+          ],
+          "producto": "Led Bulbo Candela 7w Calida E27",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798347080016": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/gall-frutigran-avena-pasas-250-grs/",
+          "ean": "7790045001188",
+          "eans_asociados": [
+            "7790045001188"
+          ],
+          "producto": "Galletitas Frutigran avena y pasas de uva 250 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790045001188": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-arroz-gallo-doble-carol-500-grs/",
+          "ean": "7790070431431",
+          "eans_asociados": [
+            "7790070431431"
+          ],
+          "producto": "Arroz doble Gallo 500 g",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070431431": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-yerba-canarias-ed-esp-1-kgr/",
+          "ean": "7730241003708",
+          "eans_asociados": [
+            "7730241003708"
+          ],
+          "producto": "Yerba Mate Premium 1 Kg Canarias",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7730241003708": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/nav-bonafide-almendras-blancas-70-grs/",
+          "ean": "7792360097136",
+          "eans_asociados": [
+            "7792360097136"
+          ],
+          "producto": "Almendras Bonafide con baño de chocolate blanco 80 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792360097136": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-yerba-canarias-te-verde-y-jeng-500-grs/",
+          "ean": "7730241009113",
+          "eans_asociados": [
+            "7730241009113"
+          ],
+          "producto": "Yerba sin palo Canarias té verde y jengibre 500 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7730241009113": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/gall-okebon-girotondo-chips-214-grs/",
+          "ean": "7790263119719",
+          "eans_asociados": [
+            "7790263119719"
+          ],
+          "producto": "Galletitas Okebon Girotondo Con Chips 214 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790263119719": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-alicante-sopas-abuela-zap-73-grs/",
+          "ean": "7790150440193",
+          "eans_asociados": [
+            "7790150440193"
+          ],
+          "producto": "Sopa De La Abuela Crema Zapallo x73Gr",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790150440193": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-te-la-virginia-jazmin-1x20/",
+          "ean": "7790150250570",
+          "eans_asociados": [
+            "7790150250570"
+          ],
+          "producto": "Té La Virginia especial verde jazmín x 20 uni",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790150250570": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/nav-baril-almendras-c-choc-150-grs/",
+          "ean": "7792430903282",
+          "eans_asociados": [
+            "7792430903282"
+          ],
+          "producto": "Almendras Con Chocolate Bariloche X150g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792430903282": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/nav-bud-steinhauser-naranja-ban-250-grs/",
+          "ean": "7791568005929",
+          "eans_asociados": [
+            "7791568005929"
+          ],
+          "producto": "Budin Steinhauser cointreau naranja 250 g",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791568005929": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798347080016",
+          "nombre": "SUD. LAMP. CANDELA CALIDA 7W. 1X5",
+          "marca": "",
+          "precio": "4994.60",
+          "cat1": "Sudamericana",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://donpicho.com.ar/categoria-producto/almacen/",
+          "https://donpicho.com.ar/categoria-producto/alfajores/",
+          "https://donpicho.com.ar/categoria-producto/bebidas/",
+          "https://donpicho.com.ar/categoria-producto/golosinas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "universobinario.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 10,
@@ -126348,249 +126677,6 @@
           "https://abacojugueteria.com/categoria-producto/control-remoto/",
           "https://abacojugueteria.com/categoria-producto/didacticos/",
           "https://abacojugueteria.com/categoria-producto/instrumentos-musicales/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "donpicho.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 10,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://donpicho.com.ar/producto/sud-lamp-candela-calida-7w-1x5/",
-          "ean": "7798347080016",
-          "eans_asociados": [
-            "7798347080016"
-          ],
-          "producto": "Led Bulbo Candela 7w Calida E27",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798347080016": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/gall-frutigran-avena-pasas-250-grs/",
-          "ean": "7790045001188",
-          "eans_asociados": [
-            "7790045001188"
-          ],
-          "producto": "Galletitas Frutigran avena y pasas de uva 250 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790045001188": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-arroz-gallo-doble-carol-500-grs/",
-          "ean": "7790070431431",
-          "eans_asociados": [
-            "7790070431431"
-          ],
-          "producto": "Arroz doble Gallo 500 g",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070431431": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-yerba-canarias-ed-esp-1-kgr/",
-          "ean": "7730241003708",
-          "eans_asociados": [
-            "7730241003708"
-          ],
-          "producto": "Yerba Mate Premium 1 Kg Canarias",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7730241003708": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/nav-bonafide-almendras-blancas-70-grs/",
-          "ean": "7792360097136",
-          "eans_asociados": [
-            "7792360097136"
-          ],
-          "producto": "Almendras Bonafide con baño de chocolate blanco 80 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792360097136": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-yerba-canarias-te-verde-y-jeng-500-grs/",
-          "ean": "7730241009113",
-          "eans_asociados": [
-            "7730241009113"
-          ],
-          "producto": "Yerba sin palo Canarias té verde y jengibre 500 g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7730241009113": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/gall-okebon-girotondo-chips-214-grs/",
-          "ean": "7790263119719",
-          "eans_asociados": [
-            "7790263119719"
-          ],
-          "producto": "Galletitas Okebon Girotondo Con Chips 214 G",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790263119719": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-alicante-sopas-abuela-zap-73-grs/",
-          "ean": "7790150440193",
-          "eans_asociados": [
-            "7790150440193"
-          ],
-          "producto": "Sopa De La Abuela Crema Zapallo x73Gr",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790150440193": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-te-la-virginia-jazmin-1x20/",
-          "ean": "7790150250570",
-          "eans_asociados": [
-            "7790150250570"
-          ],
-          "producto": "Té La Virginia especial verde jazmín x 20 uni",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790150250570": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/nav-baril-almendras-c-choc-150-grs/",
-          "ean": "7792430903282",
-          "eans_asociados": [
-            "7792430903282"
-          ],
-          "producto": "Almendras Con Chocolate Bariloche X150g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792430903282": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798347080016",
-          "nombre": "SUD. LAMP. CANDELA CALIDA 7W. 1X5",
-          "marca": "",
-          "precio": "4994.60",
-          "cat1": "Sudamericana",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://donpicho.com.ar/categoria-producto/almacen/",
-          "https://donpicho.com.ar/categoria-producto/alfajores/",
-          "https://donpicho.com.ar/categoria-producto/bebidas/",
-          "https://donpicho.com.ar/categoria-producto/golosinas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -520089,6 +520175,172 @@
       ],
       "evidencia_ean": {
         "7790580470500": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://donpicho.com.ar/producto/nav-bud-steinhauser-naranja-ban-250-grs/",
+      "dominio": "donpicho.com.ar",
+      "dominio_raiz": "donpicho.com.ar",
+      "ean_buscado": "7791568005929",
+      "producto_referencia": "Budin Steinhauser cointreau naranja 250 g",
+      "rubro": "Panadería y Repostería > Panificados y Budines",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791568005929"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791568005929",
+          "producto": "Budin Steinhauser cointreau naranja 250 g",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791568005929": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://bazartotal.com.ar/p/crom-campana-microondas-678",
+      "dominio": "bazartotal.com.ar",
+      "dominio_raiz": "bazartotal.com.ar",
+      "ean_buscado": "7797232007305",
+      "producto_referencia": "Campana Crom Para Microondas-s/e",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7797232007305"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7797232007305",
+          "producto": "Campana Crom Para Microondas-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7797232007305": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://matchalife.ar/product/patagonia-patagonia-frambuesa-350g/",
+      "dominio": "matchalife.ar",
+      "dominio_raiz": "matchalife.ar",
+      "ean_buscado": "7793126000667",
+      "producto_referencia": "Dulce de frambuesa Patagonia Berries 350 g",
+      "rubro": "Almacén > Mermeladas y Dulces",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793126000667"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793126000667",
+          "producto": "Dulce de frambuesa Patagonia Berries 350 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793126000667": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://attain.com.ar/shop/748-planchita-de-pelo-ultracomb-gloss-ap-4402-negra-y-roja-220v-negro-546",
+      "dominio": "attain.com.ar",
+      "dominio_raiz": "attain.com.ar",
+      "ean_buscado": "7790368292447",
+      "producto_referencia": "Plancha de pelo Ultracomb tourmaline ion ap4402",
+      "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790368292447"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790368292447",
+          "producto": "Plancha de pelo Ultracomb tourmaline ion ap4402",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790368292447": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
