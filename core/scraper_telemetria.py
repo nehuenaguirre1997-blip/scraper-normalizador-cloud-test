@@ -228,8 +228,10 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
     if not isinstance(guardadas_en_log, int):
         guardadas_en_log = None
 
+    # "Guardadas" may count repeated discoveries/updates. A measured zero
+    # delta in SQLite is authoritative and must not be masked by that log.
     sin_productos = (
-        (delta_productos == 0 and guardadas_en_log in (None, 0))
+        delta_productos == 0
         or (delta_productos is None and guardadas_en_log == 0)
     )
     if estado.get("status") == "failed":

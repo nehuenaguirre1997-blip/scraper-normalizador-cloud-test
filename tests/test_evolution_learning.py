@@ -212,6 +212,13 @@ def recorrer():
     def test_sitemap_prompt_uses_one_runtime_escape(self):
         self.assertIn("r'<loc>\\s*", REGLAS_SCRAPER_PROMPT)
 
+    def test_scraper_prompt_filters_assets_and_uses_polite_request_rate(self):
+        self.assertIn("urljoin(url_actual, href)", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("facebook.com", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("No descubrir URLs desde", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("nunca bajar de `0.75`", REGLAS_SCRAPER_PROMPT)
+        self.assertNotIn("max(0.06", REGLAS_SCRAPER_PROMPT)
+
 
 if __name__ == "__main__":
     unittest.main()

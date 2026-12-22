@@ -165,8 +165,10 @@ def diagnosticar_terminales(
 
         anomalia = ""
         estado_ejecucion = str(telemetria.get("status") or "")
+        # A positive scraper log counter is not proof of new persisted rows.
+        # If SQLite confirms zero growth, still raise the anomaly.
         sin_guardadas = (
-            (productos_delta == 0 and guardadas_log in (None, 0))
+            productos_delta == 0
             or (productos_delta is None and guardadas_log == 0)
         )
 
@@ -512,20 +514,16 @@ def ejecutar_bucle_auditor(
                 productos_delta = item.get("productos_delta")
                 urls_delta = item.get("urls_delta")
                 guardadas_log = (telemetria.get("progreso_scraper") or {}).get("guardadas")
-                hubo_extraccion = (
-                    (isinstance(productos_delta, int) and productos_delta > 0)
-                    or (isinstance(guardadas_log, int) and guardadas_log > 0)
-                )
+                # "Guardadas" and productos_delta are cumulative within the
+                # attempt. Only rows added since the previous audit prove fresh
+                # catalog growth; historical product/URL ratios are not comparable
+                # because URL history is reset for each run.
+                hubo_extraccion = delta > 0
                 if hubo_extraccion:
                     reg["sin_avance"] = 0
-                    # Un intento nuevo que sí extrae productos demuestra recuperación.
                     reg["fallos_reparacion"] = 0
                 else:
-                    sano_chico = total >= 20 and (total / max(1, vis)) >= 0.60
-                    reg["sin_avance"] = (
-                        0 if (delta > 1 or sano_chico)
-                        else int(reg.get("sin_avance", 0)) + 1
-                    )
+                    reg["sin_avance"] = int(reg.get("sin_avance", 0)) + 1
 
                 estado_reparacion = obtener_estado_reparacion_scraper(dom)
                 pendiente_verificacion = bool(estado_reparacion.get("pendiente_verificacion"))
