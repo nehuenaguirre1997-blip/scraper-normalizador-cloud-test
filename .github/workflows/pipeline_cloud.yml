@@ -11,6 +11,10 @@ on:
     paths:
       - ".github/workflows/pipeline_cloud.yml"
       - "core/pipeline_continuation.py"
+      - "core/scraper_telemetria.py"
+      - "core/supabase_sync.py"
+      - "supervisor/auditor_vivo.py"
+      - "generador/sintetizador.py"
       - "supervisor_guardian.py"
 
 concurrency:
