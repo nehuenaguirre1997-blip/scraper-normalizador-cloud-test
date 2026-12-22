@@ -228,8 +228,10 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
     if not isinstance(guardadas_en_log, int):
         guardadas_en_log = None
 
+    # "Guardadas" is emitted by generated scrapers and can count repeated
+    # discoveries/updates. A measured SQLite delta of zero is authoritative.
     sin_productos = (
-        (delta_productos == 0 and guardadas_en_log in (None, 0))
+        delta_productos == 0
         or (delta_productos is None and guardadas_en_log == 0)
     )
     if estado.get("status") == "failed":
