@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T17:06:08.926486+00:00",
-  "total_eans_buscados": 23043,
-  "total_urls_candidatas_visitadas": 104726,
-  "total_urls_con_ean_verificado": 10605,
-  "total_tiendas_distintas": 1387,
+  "updated_at": "2026-12-22T17:21:14.694631+00:00",
+  "total_eans_buscados": 23081,
+  "total_urls_candidatas_visitadas": 104902,
+  "total_urls_con_ean_verificado": 10617,
+  "total_tiendas_distintas": 1388,
   "total_urls_en_revision": 172,
   "total_urls_descartadas": 1738,
   "tiendas_agrupadas": [
@@ -60094,7 +60094,7 @@
     {
       "dominio": "masivos.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 77,
+      "cantidad_urls_verificadas": 78,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -61374,6 +61374,26 @@
           ],
           "evidencia_ean": {
             "7796039001639": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/osram-lampara-led-9w-calida-u-80105",
+          "ean": "4058075776494",
+          "eans_asociados": [
+            "4058075776494"
+          ],
+          "producto": "Led Bulbo Ledvance 9w Calida E27",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4058075776494": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -69021,7 +69041,7 @@
     {
       "dominio": "franpapel.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 65,
+      "cantidad_urls_verificadas": 66,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -70256,6 +70276,26 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/block-ledesma-nat-a4-liso-x80hj-5-25-104978/",
+          "ean": "7791762002045",
+          "eans_asociados": [
+            "7791762002045"
+          ],
+          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762002045": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -70284,7 +70324,7 @@
     {
       "dominio": "unmundodecosas.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 63,
+      "cantidad_urls_verificadas": 64,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -71534,6 +71574,27 @@
           ],
           "evidencia_ean": {
             "7798310077609": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/block-pegado-a4-ledesma-nat-80-h-liso-art-997998/",
+          "ean": "7791762002045",
+          "eans_asociados": [
+            "7791762002045"
+          ],
+          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762002045": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -97056,6 +97117,701 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "palacioonline.com.ar",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 35,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.palacioonline.com.ar/producto/bombones-nestle-especialidades-por-251-gramos",
+          "ean": "7891000391068",
+          "producto": "Bombones Especialidades Caja 251 Grs Nestlé®",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/galletas-club-social-jamon-por-6-unid-por-235-grs",
+          "ean": "7622210691835",
+          "producto": "Galletitas Crackers Club Social Jamón 6u X 24g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/galletas-sonrisas-frambuesa-por-108-gramos",
+          "ean": "7790040133488",
+          "producto": "Galletitas Sabor Frambuesa Sonrisas 108 Gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/caramelos-sugus-confites-acidos-por-50-gramos",
+          "ean": "7790036974330",
+          "producto": "Agua Saborizada Vida Baggio Pera 600 cc",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/agua-saborizada-baggio-vida-pera-boca-ancha-por-600-mililitros",
+          "ean": "7790036974330",
+          "producto": "Agua Saborizada Vida Baggio Pera 600 cc",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/galletas-formis-vai-cho-x-54gs",
+          "ean": "7790040153509",
+          "producto": "Galletitas Formis Chocolate 54gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/yerba-mate-taragui-4flex-con-palo-por-250-gramos",
+          "ean": "7790387013634",
+          "producto": "Yerba Mate Taragui 250 G",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/agua-vida-baggio-manzana-boca-ancha-por-600-cc",
+          "ean": "7790036974309",
+          "eans_asociados": [
+            "7790036974309"
+          ],
+          "producto": "Agua Saborizada Vida Baggio Manzana 600 cc",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790036974309": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/chocolate-toddy-milk-por-60-gramos",
+          "ean": "7790380025122",
+          "eans_asociados": [
+            "7790380025122"
+          ],
+          "producto": "Tableta de chocolate Toddy relleno milk 60 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790380025122": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/barra-rocklets-por-44-gramos",
+          "ean": "7790580128548",
+          "eans_asociados": [
+            "7790580128548"
+          ],
+          "producto": "Barra chocolate Rocklets bañada 44 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580128548": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/pan-dulce-nevares-c-frutas-x-600gs",
+          "ean": "7798094221441",
+          "eans_asociados": [
+            "7798094221441"
+          ],
+          "producto": "Pan Dulce Nevares Con Frutas Y Pasas 600 G",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798094221441": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/papas-pringles-cebolla-y-crema-por-39-gramos",
+          "ean": "7896004009193",
+          "eans_asociados": [
+            "7896004009193"
+          ],
+          "producto": "Papas fritas Pringles sabor crema y cebolla 39 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896004009193": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/garrapinada-mani-georgalos-x-100-gs",
+          "ean": "7790380011965",
+          "eans_asociados": [
+            "7790380011965"
+          ],
+          "producto": "Garrapiñadas Georgalos De Mani Paquete 100 Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790380011965": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/alfajor-fulbito-black-por-30-gramos",
+          "ean": "7798094224237",
+          "eans_asociados": [
+            "7798094224237"
+          ],
+          "producto": "Alfajor black relleno de vainilla Fulbito 30 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798094224237": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/barra-cofler-chocolinas-por-40-gramos",
+          "ean": "7790580131531",
+          "eans_asociados": [
+            "7790580131531"
+          ],
+          "producto": "Barra chocolate con Chocolinas cofler 40 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580131531": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/agua-baggio-liv-fresh-manzana-por-15-litros",
+          "ean": "7790036001647",
+          "eans_asociados": [
+            "7790036001647"
+          ],
+          "producto": "Agua saborizada Baggio manzana deliciosa 1.5 l",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790036001647": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/chocolate-para-taza-palmesano-por-100-gramos",
+          "ean": "7795522003624",
+          "eans_asociados": [
+            "7795522003624"
+          ],
+          "producto": "Chocolate Familiar Palmesano x 100gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795522003624": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/gomitas-yummy-cienpies-por-150-gramos",
+          "ean": "7798186034676",
+          "eans_asociados": [
+            "7798186034676"
+          ],
+          "producto": "Gomitas cienpies Yummy 150 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798186034676": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/chocolates-cofler-block-por-16-unidades-de-16-gramos",
+          "ean": "7790580130565",
+          "eans_asociados": [
+            "7790580130565"
+          ],
+          "producto": "Chocolate con maní Cofler Block en caja 256 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580130565": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/galletas-polvorita-vainilla-con-frutilla-por-152-gramos",
+          "ean": "7790040139640",
+          "eans_asociados": [
+            "7790040139640"
+          ],
+          "producto": "Galletitas Polvoritas Mini Vainilla-frutilla x 152gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790040139640": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/bombones-surtidos-bel-por-50-unid-por-9-grs",
+          "ean": "7896066767017",
+          "eans_asociados": [
+            "7896066767017"
+          ],
+          "producto": "Bocaditos Bel sabores surtidos 50 uni",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896066767017": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/caramelos-butter-toffees-bon-o-bon-por-822-gramos",
+          "ean": "7790580118853",
+          "eans_asociados": [
+            "7790580118853"
+          ],
+          "producto": "Caramelo de leche Butter Toffees en bolsa 822 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580118853": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/almendras-bonafide-c-bano-blco-x-80gs",
+          "ean": "7792360097136",
+          "eans_asociados": [
+            "7792360097136"
+          ],
+          "producto": "Almendras Bonafide con baño de chocolate blanco 80 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792360097136": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/yerba-mate-canarias-te-verde-y-jengibre-por-500-gramos",
+          "ean": "7730241009113",
+          "eans_asociados": [
+            "7730241009113"
+          ],
+          "producto": "Yerba sin palo Canarias té verde y jengibre 500 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7730241009113": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/pan-dulce-fantoche-milanes-x-500-gs",
+          "ean": "7791672014534",
+          "eans_asociados": [
+            "7791672014534"
+          ],
+          "producto": "Pan Dulce Fantoche Milanés X500g",
+          "rubro": "Almacén > Cajas Navideñas y Fiestas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791672014534": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/turron-georgalos-almen-b-soft-x-90-gs",
+          "ean": "7790380013570",
+          "eans_asociados": [
+            "7790380013570"
+          ],
+          "producto": "Turrón de almendras Georgalos 90 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790380013570": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/chicles-fierita-recarga-tutti-frutti-por-50-unidades",
+          "ean": "7798040590164",
+          "eans_asociados": [
+            "7798040590164"
+          ],
+          "producto": "Chicle relleno Fierita sabor tuttifrutti Open Candy 50 uni",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798040590164": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/pasas-uva-c-choco-georgalos-x-80gs",
+          "ean": "7790380037774",
+          "eans_asociados": [
+            "7790380037774"
+          ],
+          "producto": "Pasas de uva con chocolate Georgalos 80 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790380037774": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/gomitas-mogul-osito-extreme-picante-por-30-gramos",
+          "ean": "7790580101435",
+          "eans_asociados": [
+            "7790580101435"
+          ],
+          "producto": "Gomitas osito Mogul extreme picante 30 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580101435": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/snack-gallo-chips-jamon-x-100gs",
+          "ean": "7790070417183",
+          "eans_asociados": [
+            "7790070417183"
+          ],
+          "producto": "Galletitas de arroz Gallo snacks de jamón 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070417183": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/vainillas-mauri-por-160-gramos",
+          "ean": "7790628102639",
+          "eans_asociados": [
+            "7790628102639"
+          ],
+          "producto": "Vainillas Mauri 160 Gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790628102639": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/mani-frito-salado-croppers-sin-piel-por-350-gramos",
+          "ean": "7790524324432",
+          "eans_asociados": [
+            "7790524324432"
+          ],
+          "producto": "Maní pelado salado Croppers en bolsa 350 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790524324432": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/gomita-gummyzone-pizza-por-14-gramos",
+          "ean": "8992741903486",
+          "eans_asociados": [
+            "8992741903486"
+          ],
+          "producto": "Gomitas Gummi Zone pizza 15 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8992741903486": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/vainillas-mauri-por-320-gramos",
+          "ean": "7790628102646",
+          "eans_asociados": [
+            "7790628102646"
+          ],
+          "producto": "Vainillas Mauri 320 Gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790628102646": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.palacioonline.com.ar/producto/galletas-aires-de-lujan-pepas-membrillo-por-180-grs",
+          "ean": "7798094222769",
+          "eans_asociados": [
+            "7798094222769"
+          ],
+          "producto": "Galletitas Aires De Lujan Pepas 180 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798094222769": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7891000391068",
+          "nombre": "Bombones Nestlé Especialidades por 251 gramos",
+          "marca": "Nestlé",
+          "precio": "6115.35",
+          "cat1": "",
+          "cat2": "",
+          "imagen": "https://media.bizpanel.tech/palacio-media/productos/bombones-nestle-especialidades-por-251-gramos-1789751450472.jpeg"
+        },
+        "urls_categorias_muestra": [
+          "/categorias"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "jugueteriascarrousel.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 34,
@@ -97737,680 +98493,6 @@
           "/bebes-y-primera-infancia/productos-para-el-bano",
           "/shop",
           "/shop/brand-paloma"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "palacioonline.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 34,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.palacioonline.com.ar/producto/bombones-nestle-especialidades-por-251-gramos",
-          "ean": "7891000391068",
-          "producto": "Bombones Especialidades Caja 251 Grs Nestlé®",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/galletas-club-social-jamon-por-6-unid-por-235-grs",
-          "ean": "7622210691835",
-          "producto": "Galletitas Crackers Club Social Jamón 6u X 24g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/galletas-sonrisas-frambuesa-por-108-gramos",
-          "ean": "7790040133488",
-          "producto": "Galletitas Sabor Frambuesa Sonrisas 108 Gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/caramelos-sugus-confites-acidos-por-50-gramos",
-          "ean": "7790036974330",
-          "producto": "Agua Saborizada Vida Baggio Pera 600 cc",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/agua-saborizada-baggio-vida-pera-boca-ancha-por-600-mililitros",
-          "ean": "7790036974330",
-          "producto": "Agua Saborizada Vida Baggio Pera 600 cc",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/galletas-formis-vai-cho-x-54gs",
-          "ean": "7790040153509",
-          "producto": "Galletitas Formis Chocolate 54gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/yerba-mate-taragui-4flex-con-palo-por-250-gramos",
-          "ean": "7790387013634",
-          "producto": "Yerba Mate Taragui 250 G",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/agua-vida-baggio-manzana-boca-ancha-por-600-cc",
-          "ean": "7790036974309",
-          "eans_asociados": [
-            "7790036974309"
-          ],
-          "producto": "Agua Saborizada Vida Baggio Manzana 600 cc",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790036974309": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/chocolate-toddy-milk-por-60-gramos",
-          "ean": "7790380025122",
-          "eans_asociados": [
-            "7790380025122"
-          ],
-          "producto": "Tableta de chocolate Toddy relleno milk 60 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790380025122": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/barra-rocklets-por-44-gramos",
-          "ean": "7790580128548",
-          "eans_asociados": [
-            "7790580128548"
-          ],
-          "producto": "Barra chocolate Rocklets bañada 44 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580128548": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/pan-dulce-nevares-c-frutas-x-600gs",
-          "ean": "7798094221441",
-          "eans_asociados": [
-            "7798094221441"
-          ],
-          "producto": "Pan Dulce Nevares Con Frutas Y Pasas 600 G",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798094221441": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/papas-pringles-cebolla-y-crema-por-39-gramos",
-          "ean": "7896004009193",
-          "eans_asociados": [
-            "7896004009193"
-          ],
-          "producto": "Papas fritas Pringles sabor crema y cebolla 39 g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896004009193": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/garrapinada-mani-georgalos-x-100-gs",
-          "ean": "7790380011965",
-          "eans_asociados": [
-            "7790380011965"
-          ],
-          "producto": "Garrapiñadas Georgalos De Mani Paquete 100 Gr",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790380011965": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/alfajor-fulbito-black-por-30-gramos",
-          "ean": "7798094224237",
-          "eans_asociados": [
-            "7798094224237"
-          ],
-          "producto": "Alfajor black relleno de vainilla Fulbito 30 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798094224237": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/barra-cofler-chocolinas-por-40-gramos",
-          "ean": "7790580131531",
-          "eans_asociados": [
-            "7790580131531"
-          ],
-          "producto": "Barra chocolate con Chocolinas cofler 40 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580131531": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/agua-baggio-liv-fresh-manzana-por-15-litros",
-          "ean": "7790036001647",
-          "eans_asociados": [
-            "7790036001647"
-          ],
-          "producto": "Agua saborizada Baggio manzana deliciosa 1.5 l",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790036001647": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/chocolate-para-taza-palmesano-por-100-gramos",
-          "ean": "7795522003624",
-          "eans_asociados": [
-            "7795522003624"
-          ],
-          "producto": "Chocolate Familiar Palmesano x 100gr",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795522003624": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/gomitas-yummy-cienpies-por-150-gramos",
-          "ean": "7798186034676",
-          "eans_asociados": [
-            "7798186034676"
-          ],
-          "producto": "Gomitas cienpies Yummy 150 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798186034676": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/chocolates-cofler-block-por-16-unidades-de-16-gramos",
-          "ean": "7790580130565",
-          "eans_asociados": [
-            "7790580130565"
-          ],
-          "producto": "Chocolate con maní Cofler Block en caja 256 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580130565": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/galletas-polvorita-vainilla-con-frutilla-por-152-gramos",
-          "ean": "7790040139640",
-          "eans_asociados": [
-            "7790040139640"
-          ],
-          "producto": "Galletitas Polvoritas Mini Vainilla-frutilla x 152gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790040139640": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/bombones-surtidos-bel-por-50-unid-por-9-grs",
-          "ean": "7896066767017",
-          "eans_asociados": [
-            "7896066767017"
-          ],
-          "producto": "Bocaditos Bel sabores surtidos 50 uni",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896066767017": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/caramelos-butter-toffees-bon-o-bon-por-822-gramos",
-          "ean": "7790580118853",
-          "eans_asociados": [
-            "7790580118853"
-          ],
-          "producto": "Caramelo de leche Butter Toffees en bolsa 822 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580118853": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/almendras-bonafide-c-bano-blco-x-80gs",
-          "ean": "7792360097136",
-          "eans_asociados": [
-            "7792360097136"
-          ],
-          "producto": "Almendras Bonafide con baño de chocolate blanco 80 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792360097136": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/yerba-mate-canarias-te-verde-y-jengibre-por-500-gramos",
-          "ean": "7730241009113",
-          "eans_asociados": [
-            "7730241009113"
-          ],
-          "producto": "Yerba sin palo Canarias té verde y jengibre 500 g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7730241009113": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/pan-dulce-fantoche-milanes-x-500-gs",
-          "ean": "7791672014534",
-          "eans_asociados": [
-            "7791672014534"
-          ],
-          "producto": "Pan Dulce Fantoche Milanés X500g",
-          "rubro": "Almacén > Cajas Navideñas y Fiestas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791672014534": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/turron-georgalos-almen-b-soft-x-90-gs",
-          "ean": "7790380013570",
-          "eans_asociados": [
-            "7790380013570"
-          ],
-          "producto": "Turrón de almendras Georgalos 90 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790380013570": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/chicles-fierita-recarga-tutti-frutti-por-50-unidades",
-          "ean": "7798040590164",
-          "eans_asociados": [
-            "7798040590164"
-          ],
-          "producto": "Chicle relleno Fierita sabor tuttifrutti Open Candy 50 uni",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798040590164": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/pasas-uva-c-choco-georgalos-x-80gs",
-          "ean": "7790380037774",
-          "eans_asociados": [
-            "7790380037774"
-          ],
-          "producto": "Pasas de uva con chocolate Georgalos 80 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790380037774": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/gomitas-mogul-osito-extreme-picante-por-30-gramos",
-          "ean": "7790580101435",
-          "eans_asociados": [
-            "7790580101435"
-          ],
-          "producto": "Gomitas osito Mogul extreme picante 30 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580101435": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/snack-gallo-chips-jamon-x-100gs",
-          "ean": "7790070417183",
-          "eans_asociados": [
-            "7790070417183"
-          ],
-          "producto": "Galletitas de arroz Gallo snacks de jamón 100 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070417183": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/vainillas-mauri-por-160-gramos",
-          "ean": "7790628102639",
-          "eans_asociados": [
-            "7790628102639"
-          ],
-          "producto": "Vainillas Mauri 160 Gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790628102639": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/mani-frito-salado-croppers-sin-piel-por-350-gramos",
-          "ean": "7790524324432",
-          "eans_asociados": [
-            "7790524324432"
-          ],
-          "producto": "Maní pelado salado Croppers en bolsa 350 g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790524324432": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/gomita-gummyzone-pizza-por-14-gramos",
-          "ean": "8992741903486",
-          "eans_asociados": [
-            "8992741903486"
-          ],
-          "producto": "Gomitas Gummi Zone pizza 15 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8992741903486": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.palacioonline.com.ar/producto/vainillas-mauri-por-320-gramos",
-          "ean": "7790628102646",
-          "eans_asociados": [
-            "7790628102646"
-          ],
-          "producto": "Vainillas Mauri 320 Gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790628102646": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7891000391068",
-          "nombre": "Bombones Nestlé Especialidades por 251 gramos",
-          "marca": "Nestlé",
-          "precio": "6115.35",
-          "cat1": "",
-          "cat2": "",
-          "imagen": "https://media.bizpanel.tech/palacio-media/productos/bombones-nestle-especialidades-por-251-gramos-1789751450472.jpeg"
-        },
-        "urls_categorias_muestra": [
-          "/categorias"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -107139,7 +107221,7 @@
     {
       "dominio": "elbanquito.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 27,
+      "cantidad_urls_verificadas": 28,
       "ubicaciones_ean_detectadas": [
         "Atributo HTML",
         "JSON-LD (Schema.org)",
@@ -107617,6 +107699,27 @@
           ],
           "evidencia_ean": {
             "7798101202272": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/bio-premezcla-para-noquis-x-220-grs/",
+          "ean": "7798221641784",
+          "eans_asociados": [
+            "7798221641784"
+          ],
+          "producto": "Premezcla ñoquis Bio sin TACC 220 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798221641784": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -127979,6 +128082,375 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "donpicho.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://donpicho.com.ar/producto/sud-lamp-candela-calida-7w-1x5/",
+          "ean": "7798347080016",
+          "eans_asociados": [
+            "7798347080016"
+          ],
+          "producto": "Led Bulbo Candela 7w Calida E27",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798347080016": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/gall-frutigran-avena-pasas-250-grs/",
+          "ean": "7790045001188",
+          "eans_asociados": [
+            "7790045001188"
+          ],
+          "producto": "Galletitas Frutigran avena y pasas de uva 250 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790045001188": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-arroz-gallo-doble-carol-500-grs/",
+          "ean": "7790070431431",
+          "eans_asociados": [
+            "7790070431431"
+          ],
+          "producto": "Arroz doble Gallo 500 g",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070431431": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-yerba-canarias-ed-esp-1-kgr/",
+          "ean": "7730241003708",
+          "eans_asociados": [
+            "7730241003708"
+          ],
+          "producto": "Yerba Mate Premium 1 Kg Canarias",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7730241003708": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/nav-bonafide-almendras-blancas-70-grs/",
+          "ean": "7792360097136",
+          "eans_asociados": [
+            "7792360097136"
+          ],
+          "producto": "Almendras Bonafide con baño de chocolate blanco 80 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792360097136": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-yerba-canarias-te-verde-y-jeng-500-grs/",
+          "ean": "7730241009113",
+          "eans_asociados": [
+            "7730241009113"
+          ],
+          "producto": "Yerba sin palo Canarias té verde y jengibre 500 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7730241009113": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/gall-okebon-girotondo-chips-214-grs/",
+          "ean": "7790263119719",
+          "eans_asociados": [
+            "7790263119719"
+          ],
+          "producto": "Galletitas Okebon Girotondo Con Chips 214 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790263119719": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-alicante-sopas-abuela-zap-73-grs/",
+          "ean": "7790150440193",
+          "eans_asociados": [
+            "7790150440193"
+          ],
+          "producto": "Sopa De La Abuela Crema Zapallo x73Gr",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790150440193": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-te-la-virginia-jazmin-1x20/",
+          "ean": "7790150250570",
+          "eans_asociados": [
+            "7790150250570"
+          ],
+          "producto": "Té La Virginia especial verde jazmín x 20 uni",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790150250570": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/nav-baril-almendras-c-choc-150-grs/",
+          "ean": "7792430903282",
+          "eans_asociados": [
+            "7792430903282"
+          ],
+          "producto": "Almendras Con Chocolate Bariloche X150g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792430903282": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/nav-bud-steinhauser-naranja-ban-250-grs/",
+          "ean": "7791568005929",
+          "eans_asociados": [
+            "7791568005929"
+          ],
+          "producto": "Budin Steinhauser cointreau naranja 250 g",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791568005929": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/car-lipo-frutales-rellenos-907-grs/",
+          "ean": "7793024000066",
+          "eans_asociados": [
+            "7793024000066"
+          ],
+          "producto": "Caramelos Lipo Cereza Azucarado X907 Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793024000066": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/nav-nugaton-postre-mani-75-grs/",
+          "ean": "7792360092711",
+          "eans_asociados": [
+            "7792360092711"
+          ],
+          "producto": "Postre de Mani Nugaton 75 Gr",
+          "rubro": "Almacén > Cajas Navideñas y Fiestas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792360092711": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/bizc-mad-pozo-c-chips-1x10-220-grs/",
+          "ean": "7790077000722",
+          "eans_asociados": [
+            "7790077000722"
+          ],
+          "producto": "Magdalena Pozo con chips choco 200 g",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790077000722": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/alm-dos-anclas-sal-fina-est-500-grs/",
+          "ean": "7792900000138",
+          "eans_asociados": [
+            "7792900000138"
+          ],
+          "producto": "Sal fina Dos Anclas caja 500 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792900000138": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://donpicho.com.ar/producto/car-alka-limon-1x400/",
+          "ean": "7794612002752",
+          "eans_asociados": [
+            "7794612002752"
+          ],
+          "producto": "Caramelos Alka Duros X 800 Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794612002752": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798347080016",
+          "nombre": "SUD. LAMP. CANDELA CALIDA 7W. 1X5",
+          "marca": "",
+          "precio": "4994.60",
+          "cat1": "Sudamericana",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://donpicho.com.ar/categoria-producto/almacen/",
+          "https://donpicho.com.ar/categoria-producto/alfajores/",
+          "https://donpicho.com.ar/categoria-producto/bebidas/",
+          "https://donpicho.com.ar/categoria-producto/golosinas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "clubdebeneficios.com",
       "plataforma": "Magento",
       "cantidad_urls_verificadas": 15,
@@ -128904,354 +129376,6 @@
           "/shop/otc-villegas-PC77575",
           "/shop/d-capilar-PC38452",
           "/shop/cremas-corporales-PC38290"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "donpicho.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 15,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://donpicho.com.ar/producto/sud-lamp-candela-calida-7w-1x5/",
-          "ean": "7798347080016",
-          "eans_asociados": [
-            "7798347080016"
-          ],
-          "producto": "Led Bulbo Candela 7w Calida E27",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798347080016": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/gall-frutigran-avena-pasas-250-grs/",
-          "ean": "7790045001188",
-          "eans_asociados": [
-            "7790045001188"
-          ],
-          "producto": "Galletitas Frutigran avena y pasas de uva 250 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790045001188": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-arroz-gallo-doble-carol-500-grs/",
-          "ean": "7790070431431",
-          "eans_asociados": [
-            "7790070431431"
-          ],
-          "producto": "Arroz doble Gallo 500 g",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070431431": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-yerba-canarias-ed-esp-1-kgr/",
-          "ean": "7730241003708",
-          "eans_asociados": [
-            "7730241003708"
-          ],
-          "producto": "Yerba Mate Premium 1 Kg Canarias",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7730241003708": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/nav-bonafide-almendras-blancas-70-grs/",
-          "ean": "7792360097136",
-          "eans_asociados": [
-            "7792360097136"
-          ],
-          "producto": "Almendras Bonafide con baño de chocolate blanco 80 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792360097136": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-yerba-canarias-te-verde-y-jeng-500-grs/",
-          "ean": "7730241009113",
-          "eans_asociados": [
-            "7730241009113"
-          ],
-          "producto": "Yerba sin palo Canarias té verde y jengibre 500 g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7730241009113": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/gall-okebon-girotondo-chips-214-grs/",
-          "ean": "7790263119719",
-          "eans_asociados": [
-            "7790263119719"
-          ],
-          "producto": "Galletitas Okebon Girotondo Con Chips 214 G",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790263119719": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-alicante-sopas-abuela-zap-73-grs/",
-          "ean": "7790150440193",
-          "eans_asociados": [
-            "7790150440193"
-          ],
-          "producto": "Sopa De La Abuela Crema Zapallo x73Gr",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790150440193": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-te-la-virginia-jazmin-1x20/",
-          "ean": "7790150250570",
-          "eans_asociados": [
-            "7790150250570"
-          ],
-          "producto": "Té La Virginia especial verde jazmín x 20 uni",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790150250570": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/nav-baril-almendras-c-choc-150-grs/",
-          "ean": "7792430903282",
-          "eans_asociados": [
-            "7792430903282"
-          ],
-          "producto": "Almendras Con Chocolate Bariloche X150g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792430903282": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/nav-bud-steinhauser-naranja-ban-250-grs/",
-          "ean": "7791568005929",
-          "eans_asociados": [
-            "7791568005929"
-          ],
-          "producto": "Budin Steinhauser cointreau naranja 250 g",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791568005929": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/car-lipo-frutales-rellenos-907-grs/",
-          "ean": "7793024000066",
-          "eans_asociados": [
-            "7793024000066"
-          ],
-          "producto": "Caramelos Lipo Cereza Azucarado X907 Gr",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793024000066": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/nav-nugaton-postre-mani-75-grs/",
-          "ean": "7792360092711",
-          "eans_asociados": [
-            "7792360092711"
-          ],
-          "producto": "Postre de Mani Nugaton 75 Gr",
-          "rubro": "Almacén > Cajas Navideñas y Fiestas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792360092711": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/bizc-mad-pozo-c-chips-1x10-220-grs/",
-          "ean": "7790077000722",
-          "eans_asociados": [
-            "7790077000722"
-          ],
-          "producto": "Magdalena Pozo con chips choco 200 g",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790077000722": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://donpicho.com.ar/producto/alm-dos-anclas-sal-fina-est-500-grs/",
-          "ean": "7792900000138",
-          "eans_asociados": [
-            "7792900000138"
-          ],
-          "producto": "Sal fina Dos Anclas caja 500 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792900000138": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798347080016",
-          "nombre": "SUD. LAMP. CANDELA CALIDA 7W. 1X5",
-          "marca": "",
-          "precio": "4994.60",
-          "cat1": "Sudamericana",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://donpicho.com.ar/categoria-producto/almacen/",
-          "https://donpicho.com.ar/categoria-producto/alfajores/",
-          "https://donpicho.com.ar/categoria-producto/bebidas/",
-          "https://donpicho.com.ar/categoria-producto/golosinas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -135470,6 +135594,233 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "muybaratomayorista.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 13,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://muybaratomayorista.com.ar/product/cafe-torrado-mol-la-virginia-x-500gr",
+          "ean": "7790150006351",
+          "producto": "Café Molido La Virginia 500 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.muybaratomayorista.com.ar/product/te-la-virginia-natural-x-50saq",
+          "ean": "7790150211939",
+          "producto": "Té Negro 100 Grs x 50 Un La Virginia",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/bizcochuelo-de-vainilla-exquisita-x-540gr",
+          "ean": "7790070432964",
+          "producto": "Bizcochuelo Vainilla Fortificado Exquisita 540 Gr",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/suavizante-comfort-brisa-elegante-dp-x-450ml",
+          "ean": "7791290795969",
+          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/grisin-multicereal-veneziana-x-180-gr",
+          "ean": "7791708611270",
+          "producto": "Grisines Multicereal Cormillot x 180gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/leche-entera-sachet-silvia-x-1-lt",
+          "ean": "7798179070650",
+          "producto": "Leche Entera Silvia Uat 1 L",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/papel-hig-higienol-hs-balanced-4-x-20mt",
+          "ean": "7790250016274",
+          "eans_asociados": [
+            "7790250016274"
+          ],
+          "producto": "papel higienol hoja simple 20m x 4un",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7790250016274": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/harina-0000-bruning-x-1kg",
+          "ean": "7791599000221",
+          "eans_asociados": [
+            "7791599000221"
+          ],
+          "producto": "Harina Bruning 0000 1 Kg",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7791599000221": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/fideos-mostachol-gusto-al-dente-x-500-gr",
+          "ean": "7798314230383",
+          "eans_asociados": [
+            "7798314230383"
+          ],
+          "producto": "Fideos Gusto Aldente Mostachol x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798314230383": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/chupetin-bola-loca-boca-juniors-lheritier-x24uni",
+          "ean": "7792860008168",
+          "eans_asociados": [
+            "7792860008168"
+          ],
+          "producto": "Chupetin Bola Loca Futbol Boca x 24 un",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7792860008168": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/papel-hig-s-hoja-a-vera-elegante-24-x-30-mt",
+          "ean": "7793344009190",
+          "eans_asociados": [
+            "7793344009190"
+          ],
+          "producto": "Papel Higienico Simple Hoja 24 Un X 30mt",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7793344009190": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/lavavajillas-plus-limon-heroe-x-750-cc",
+          "ean": "7798131250533",
+          "eans_asociados": [
+            "7798131250533"
+          ],
+          "producto": "Detergente para Lavavajillas Sabor Limón 750 Ml Héroe",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798131250533": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/pepas-membrillo-aires-de-lujan-x-180-gr",
+          "ean": "7798094222769",
+          "eans_asociados": [
+            "7798094222769"
+          ],
+          "producto": "Galletitas Aires De Lujan Pepas 180 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798094222769": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791290795969",
+          "nombre": "SUAVIZANTE \"COMFORT\" BRISA ELEGANTE DP x 450ml",
+          "marca": "COMFORT",
+          "precio": "5400.587",
+          "cat1": "PERF Y LIMPIEZA",
+          "cat2": "MANT DE LA ROPA",
+          "imagen": "https://supermuybarato.com.ar/uploads/0/productos/s/6181.png"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pedidomarcas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 12,
@@ -138202,213 +138553,6 @@
           "https://abacojugueteria.com/categoria-producto/didacticos/",
           "https://abacojugueteria.com/categoria-producto/instrumentos-musicales/"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "muybaratomayorista.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 12,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://muybaratomayorista.com.ar/product/cafe-torrado-mol-la-virginia-x-500gr",
-          "ean": "7790150006351",
-          "producto": "Café Molido La Virginia 500 Gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.muybaratomayorista.com.ar/product/te-la-virginia-natural-x-50saq",
-          "ean": "7790150211939",
-          "producto": "Té Negro 100 Grs x 50 Un La Virginia",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/bizcochuelo-de-vainilla-exquisita-x-540gr",
-          "ean": "7790070432964",
-          "producto": "Bizcochuelo Vainilla Fortificado Exquisita 540 Gr",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/suavizante-comfort-brisa-elegante-dp-x-450ml",
-          "ean": "7791290795969",
-          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/grisin-multicereal-veneziana-x-180-gr",
-          "ean": "7791708611270",
-          "producto": "Grisines Multicereal Cormillot x 180gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/leche-entera-sachet-silvia-x-1-lt",
-          "ean": "7798179070650",
-          "producto": "Leche Entera Silvia Uat 1 L",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/papel-hig-higienol-hs-balanced-4-x-20mt",
-          "ean": "7790250016274",
-          "eans_asociados": [
-            "7790250016274"
-          ],
-          "producto": "papel higienol hoja simple 20m x 4un",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7790250016274": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/harina-0000-bruning-x-1kg",
-          "ean": "7791599000221",
-          "eans_asociados": [
-            "7791599000221"
-          ],
-          "producto": "Harina Bruning 0000 1 Kg",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7791599000221": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/fideos-mostachol-gusto-al-dente-x-500-gr",
-          "ean": "7798314230383",
-          "eans_asociados": [
-            "7798314230383"
-          ],
-          "producto": "Fideos Gusto Aldente Mostachol x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798314230383": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/chupetin-bola-loca-boca-juniors-lheritier-x24uni",
-          "ean": "7792860008168",
-          "eans_asociados": [
-            "7792860008168"
-          ],
-          "producto": "Chupetin Bola Loca Futbol Boca x 24 un",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7792860008168": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/papel-hig-s-hoja-a-vera-elegante-24-x-30-mt",
-          "ean": "7793344009190",
-          "eans_asociados": [
-            "7793344009190"
-          ],
-          "producto": "Papel Higienico Simple Hoja 24 Un X 30mt",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7793344009190": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/lavavajillas-plus-limon-heroe-x-750-cc",
-          "ean": "7798131250533",
-          "eans_asociados": [
-            "7798131250533"
-          ],
-          "producto": "Detergente para Lavavajillas Sabor Limón 750 Ml Héroe",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798131250533": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791290795969",
-          "nombre": "SUAVIZANTE \"COMFORT\" BRISA ELEGANTE DP x 450ml",
-          "marca": "COMFORT",
-          "precio": "5400.587",
-          "cat1": "PERF Y LIMPIEZA",
-          "cat2": "MANT DE LA ROPA",
-          "imagen": "https://supermuybarato.com.ar/uploads/0/productos/s/6181.png"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -147187,6 +147331,244 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "todokit.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://todokit.com.ar/products/ULTRACOMB-POCHOCLERA-1200-W-C-CUCHARA-x1-UNID-p843454641",
+          "ean": "7790368030032",
+          "eans_asociados": [
+            "7790368030032"
+          ],
+          "producto": "Pochoclera eléctrica Ultracomb 1200W PO-2700",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790368030032": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://todokit.com.ar/products/MENU-BOX-AVENA-ALMENDRAS-Y-CHIPS-x59gr-p758437472",
+          "ean": "7792180143921",
+          "eans_asociados": [
+            "7792180143921"
+          ],
+          "producto": "Avena Box Almendras y Chips x 64gr",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792180143921": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://todokit.com.ar/products/PREMEZCLA-PIZZA-Y-PAN-SIN-TACC-PUREZA-X500gr-p758442929",
+          "ean": "7792180142849",
+          "eans_asociados": [
+            "7792180142849"
+          ],
+          "producto": "Premezcla para pizza y pan Puereza sin tacc 500 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792180142849": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://todokit.com.ar/products/CHATEL-QUESO-UNT-JAMON-180Grs-p808815095",
+          "ean": "7793913013627",
+          "eans_asociados": [
+            "7793913013627"
+          ],
+          "producto": "Queso neufchatel Tregar con jamón en pote 180 g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013627": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://todokit.com.ar/products/CHATEL-QUESO-UNT-JAMON-X180Grs-p808815095",
+          "ean": "7793913013627",
+          "eans_asociados": [
+            "7793913013627"
+          ],
+          "producto": "Queso neufchatel Tregar con jamón en pote 180 g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013627": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://todokit.com.ar/products/MENU-BOX-AVENA-MANZANA-Y-CANELA-x59gr-p758442768",
+          "ean": "7792180143938",
+          "eans_asociados": [
+            "7792180143938"
+          ],
+          "producto": "Avena con manzana y canela Menú Box 59 grs",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792180143938": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://todokit.com.ar/products/SEDAL-SH-REST-INSTANTANEA-D-P-x300ML-p758443119",
+          "ean": "7791293045726",
+          "eans_asociados": [
+            "7791293045726"
+          ],
+          "producto": "Shampoo Sedal Restauracion Instantanea 300ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293045726": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://todokit.com.ar/products/PULPA-DE-DURAZNO-BAHIA-x900gr-p758443272",
+          "ean": "7795933207017",
+          "eans_asociados": [
+            "7795933207017"
+          ],
+          "producto": "Pulpa de Durazno Bahia x 900gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795933207017": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://todokit.com.ar/products/YERBA-MATE-ROSAMONTE-x500gr-p758438718",
+          "ean": "7790411000050",
+          "eans_asociados": [
+            "7790411000050"
+          ],
+          "producto": "Yerba Rosamonte x 500gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790411000050": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://todokit.com.ar/products/LEDVANCE-LAMPARA-LED-LUZ-CALIDA-830-X9W-p758443176",
+          "ean": "4058075776494",
+          "eans_asociados": [
+            "4058075776494"
+          ],
+          "producto": "Led Bulbo Ledvance 9w Calida E27",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4058075776494": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790368030032",
+          "nombre": "ULTRACOMB POCHOCLERA 1200 W. C/CUCHARA x1 UNID",
+          "marca": "ULTRACOMB",
+          "precio": "32543.0",
+          "cat1": "",
+          "cat2": "",
+          "imagen": "https://d2j6dbq0eux0bg.cloudfront.net/images/100360007/products/843454641/5835326321.jpg"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -153723,223 +154105,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "todokit.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 9,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://todokit.com.ar/products/ULTRACOMB-POCHOCLERA-1200-W-C-CUCHARA-x1-UNID-p843454641",
-          "ean": "7790368030032",
-          "eans_asociados": [
-            "7790368030032"
-          ],
-          "producto": "Pochoclera eléctrica Ultracomb 1200W PO-2700",
-          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790368030032": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://todokit.com.ar/products/MENU-BOX-AVENA-ALMENDRAS-Y-CHIPS-x59gr-p758437472",
-          "ean": "7792180143921",
-          "eans_asociados": [
-            "7792180143921"
-          ],
-          "producto": "Avena Box Almendras y Chips x 64gr",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792180143921": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://todokit.com.ar/products/PREMEZCLA-PIZZA-Y-PAN-SIN-TACC-PUREZA-X500gr-p758442929",
-          "ean": "7792180142849",
-          "eans_asociados": [
-            "7792180142849"
-          ],
-          "producto": "Premezcla para pizza y pan Puereza sin tacc 500 g",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792180142849": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://todokit.com.ar/products/CHATEL-QUESO-UNT-JAMON-180Grs-p808815095",
-          "ean": "7793913013627",
-          "eans_asociados": [
-            "7793913013627"
-          ],
-          "producto": "Queso neufchatel Tregar con jamón en pote 180 g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013627": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://todokit.com.ar/products/CHATEL-QUESO-UNT-JAMON-X180Grs-p808815095",
-          "ean": "7793913013627",
-          "eans_asociados": [
-            "7793913013627"
-          ],
-          "producto": "Queso neufchatel Tregar con jamón en pote 180 g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013627": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://todokit.com.ar/products/MENU-BOX-AVENA-MANZANA-Y-CANELA-x59gr-p758442768",
-          "ean": "7792180143938",
-          "eans_asociados": [
-            "7792180143938"
-          ],
-          "producto": "Avena con manzana y canela Menú Box 59 grs",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792180143938": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://todokit.com.ar/products/SEDAL-SH-REST-INSTANTANEA-D-P-x300ML-p758443119",
-          "ean": "7791293045726",
-          "eans_asociados": [
-            "7791293045726"
-          ],
-          "producto": "Shampoo Sedal Restauracion Instantanea 300ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293045726": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://todokit.com.ar/products/PULPA-DE-DURAZNO-BAHIA-x900gr-p758443272",
-          "ean": "7795933207017",
-          "eans_asociados": [
-            "7795933207017"
-          ],
-          "producto": "Pulpa de Durazno Bahia x 900gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795933207017": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://todokit.com.ar/products/YERBA-MATE-ROSAMONTE-x500gr-p758438718",
-          "ean": "7790411000050",
-          "eans_asociados": [
-            "7790411000050"
-          ],
-          "producto": "Yerba Rosamonte x 500gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790411000050": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790368030032",
-          "nombre": "ULTRACOMB POCHOCLERA 1200 W. C/CUCHARA x1 UNID",
-          "marca": "ULTRACOMB",
-          "precio": "32543.0",
-          "cat1": "",
-          "cat2": "",
-          "imagen": "https://d2j6dbq0eux0bg.cloudfront.net/images/100360007/products/843454641/5835326321.jpg"
-        },
-        "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "xn--lacaadacomputacion-q0b.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 9,
@@ -154391,6 +154556,215 @@
           "/collections/sillas-de-carro",
           "/collections/mecedoras",
           "/collections/otros-bebe"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "insumosmc.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 9,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://insumosmc.com.ar/libreria/14434-filgo-tiza-blanca-x10.html",
+          "ean": "7798100967073",
+          "eans_asociados": [
+            "7798100967073"
+          ],
+          "producto": "Tizas escolares Filgo Pinto blancas 10 uni",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100967073": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://insumosmc.com.ar/articulos-escolares/3929-exito-cuaderno-tapa-flexible-caligrafia-19x24-x24hojas-sap9000181.html",
+          "ean": "7791762001123",
+          "eans_asociados": [
+            "7791762001123"
+          ],
+          "producto": "Cuaderno Exito N3 Caligrafia x 24Hj",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762001123": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://insumosmc.com.ar/articulos-escolares/9759-sifap-adhesivo-vinilico-x60gr.html",
+          "ean": "7792533123211",
+          "eans_asociados": [
+            "7792533123211"
+          ],
+          "producto": "Adhesivo Vinilico Sifap X 1 Un 60 Gr Bsa 1 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792533123211": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://insumosmc.com.ar/articulos-escolares/12166-plasticola-adhesivo-vinilico-tradicional-237gr.html",
+          "ean": "7790400926996",
+          "eans_asociados": [
+            "7790400926996"
+          ],
+          "producto": "Plasticola 237g",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790400926996": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://insumosmc.com.ar/ferreteria/12618-poxi-ran-sin-tolueno-45g.html",
+          "ean": "7794122013088",
+          "eans_asociados": [
+            "7794122013088"
+          ],
+          "producto": "Adhesivo Poxi-ran Sin Tolueno St02236 Pmo 50 Ml",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794122013088": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://insumosmc.com.ar/articulos-escolares/6183-gloria-bloc-de-dibujo-n5-color-x-24-hojas-sap103603.html",
+          "ean": "7791762001161",
+          "eans_asociados": [
+            "7791762001161"
+          ],
+          "producto": "Block de dibujo n5 Gloria color 24 hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762001161": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://insumosmc.com.ar/articulos-escolares/6708-exito-repuesto-escolar-n3-margen-reforzado-100gr-x96hojas-cuadriculado-grande-sap104079.html",
+          "ean": "7791762001345",
+          "eans_asociados": [
+            "7791762001345"
+          ],
+          "producto": "Repuestos N°3 Exito 96 Hojas Cuadriculado 40u",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762001345": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://insumosmc.com.ar/libreria/12445-filgo-marcador-brush-035-metalizado-punta-pincel-x6.html",
+          "ean": "7798100964676",
+          "eans_asociados": [
+            "7798100964676"
+          ],
+          "producto": "Marcador X 6 Metalizado Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100964676": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://insumosmc.com.ar/articulos-escolares/8825-nat-bloc-pegado-a4-x80-hojas-liso-sap104978.html",
+          "ean": "7791762002045",
+          "eans_asociados": [
+            "7791762002045"
+          ],
+          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762002045": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798100967073",
+          "nombre": "Tiza blanca en barra",
+          "marca": "FILGO",
+          "precio": "660,00 $",
+          "cat1": "Escritura",
+          "cat2": null,
+          "imagen": null
+        },
+        "urls_categorias_muestra": [
+          "https://insumosmc.com.ar/productos-rebajados"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -155466,195 +155840,6 @@
         },
         "urls_categorias_muestra": [
           "/productos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "insumosmc.com.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 8,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://insumosmc.com.ar/libreria/14434-filgo-tiza-blanca-x10.html",
-          "ean": "7798100967073",
-          "eans_asociados": [
-            "7798100967073"
-          ],
-          "producto": "Tizas escolares Filgo Pinto blancas 10 uni",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100967073": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://insumosmc.com.ar/articulos-escolares/3929-exito-cuaderno-tapa-flexible-caligrafia-19x24-x24hojas-sap9000181.html",
-          "ean": "7791762001123",
-          "eans_asociados": [
-            "7791762001123"
-          ],
-          "producto": "Cuaderno Exito N3 Caligrafia x 24Hj",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762001123": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://insumosmc.com.ar/articulos-escolares/9759-sifap-adhesivo-vinilico-x60gr.html",
-          "ean": "7792533123211",
-          "eans_asociados": [
-            "7792533123211"
-          ],
-          "producto": "Adhesivo Vinilico Sifap X 1 Un 60 Gr Bsa 1 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792533123211": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://insumosmc.com.ar/articulos-escolares/12166-plasticola-adhesivo-vinilico-tradicional-237gr.html",
-          "ean": "7790400926996",
-          "eans_asociados": [
-            "7790400926996"
-          ],
-          "producto": "Plasticola 237g",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790400926996": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://insumosmc.com.ar/ferreteria/12618-poxi-ran-sin-tolueno-45g.html",
-          "ean": "7794122013088",
-          "eans_asociados": [
-            "7794122013088"
-          ],
-          "producto": "Adhesivo Poxi-ran Sin Tolueno St02236 Pmo 50 Ml",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794122013088": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://insumosmc.com.ar/articulos-escolares/6183-gloria-bloc-de-dibujo-n5-color-x-24-hojas-sap103603.html",
-          "ean": "7791762001161",
-          "eans_asociados": [
-            "7791762001161"
-          ],
-          "producto": "Block de dibujo n5 Gloria color 24 hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762001161": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://insumosmc.com.ar/articulos-escolares/6708-exito-repuesto-escolar-n3-margen-reforzado-100gr-x96hojas-cuadriculado-grande-sap104079.html",
-          "ean": "7791762001345",
-          "eans_asociados": [
-            "7791762001345"
-          ],
-          "producto": "Repuestos N°3 Exito 96 Hojas Cuadriculado 40u",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762001345": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://insumosmc.com.ar/libreria/12445-filgo-marcador-brush-035-metalizado-punta-pincel-x6.html",
-          "ean": "7798100964676",
-          "eans_asociados": [
-            "7798100964676"
-          ],
-          "producto": "Marcador X 6 Metalizado Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100964676": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798100967073",
-          "nombre": "Tiza blanca en barra",
-          "marca": "FILGO",
-          "precio": "660,00 $",
-          "cat1": "Escritura",
-          "cat2": null,
-          "imagen": null
-        },
-        "urls_categorias_muestra": [
-          "https://insumosmc.com.ar/productos-rebajados"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -157907,6 +158092,213 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "selplast.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 8,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.selplast.com.ar/productos/etiquetas-autoadh-escolares-harry-potter-x-12-unid-1301222-cr-52866/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/talonario-recibo-orig-chico-husares-x-40-hj-1902-cr-8052/",
+          "ean": "7792564019026",
+          "eans_asociados": [
+            "7792564019026"
+          ],
+          "producto": "Talonario Husares Ch Recibí",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792564019026": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/cuaderno-t-dura-exito-nro-3-100-hj-ray-arana-verde-100967-cr-36035/",
+          "ean": "7791762299131",
+          "eans_asociados": [
+            "7791762299131"
+          ],
+          "producto": "Cuaderno Exito T/dura N3 Vde Ray x100Hj",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762299131": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/roller-uni-ball-deluxe-177-0-7-mm-azul-cr-15808/",
+          "ean": "4902778553459",
+          "eans_asociados": [
+            "4902778553459"
+          ],
+          "producto": "Roller Uni - Bal Metalico Ub 177 Aza Tipo Ii Metalico Ub 177 Color Azul",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4902778553459": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/candado-bronce-macizo-bulit-standard-nro-40-3-llaves-cr-54203/",
+          "ean": "7793300413962",
+          "eans_asociados": [
+            "7793300413962"
+          ],
+          "producto": "Candado Bullit Bronce 40 Mm. Blister X Un",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793300413962": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/marcadores-mooving-doble-punta-pincel-red-x-20-3091020-cr-47441/",
+          "ean": "7799133001772",
+          "eans_asociados": [
+            "7799133001772"
+          ],
+          "producto": "Marcadores Doble Punta Mooving Miss Brush x 20 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133001772": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/carpeta-p-dibujo-nro-3-fortnite-1003209-cr-45254/",
+          "ean": "7798302937348",
+          "eans_asociados": [
+            "7798302937348"
+          ],
+          "producto": "Carpeta Mooving Fornite",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798302937348": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/block-a4-liso-80-hj-ledesma-nat-ecologico-104978-cr-47353/",
+          "ean": "7791762002045",
+          "eans_asociados": [
+            "7791762002045"
+          ],
+          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762002045": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7799133000713",
+          "nombre": "ETIQUETAS AUTOADH ESCOLARES HARRY POTTER X 12 UNID 1301222 CR.52866",
+          "marca": "Mooving",
+          "precio": "2842",
+          "cat1": "Escolar",
+          "cat2": "Etiquetas",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/989/800/products/31989-7799133000713-52866-0-2e1ed9ff03beb4387217353055775399-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.selplast.com.ar/escolar/",
+          "https://www.selplast.com.ar/escolar/etiquetas1/",
+          "https://www.selplast.com.ar/escolar/etiquetas1/etiquetas-escolares/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "unipel.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 7,
@@ -159412,191 +159804,6 @@
         "urls_categorias_muestra": [
           "https://grupolilino.com.ar/categoria-producto/electrodomesticos/",
           "https://grupolilino.com.ar/categoria-producto/electrodomesticos/pequeno-de-cocina/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "selplast.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 7,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.selplast.com.ar/productos/etiquetas-autoadh-escolares-harry-potter-x-12-unid-1301222-cr-52866/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/talonario-recibo-orig-chico-husares-x-40-hj-1902-cr-8052/",
-          "ean": "7792564019026",
-          "eans_asociados": [
-            "7792564019026"
-          ],
-          "producto": "Talonario Husares Ch Recibí",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792564019026": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/cuaderno-t-dura-exito-nro-3-100-hj-ray-arana-verde-100967-cr-36035/",
-          "ean": "7791762299131",
-          "eans_asociados": [
-            "7791762299131"
-          ],
-          "producto": "Cuaderno Exito T/dura N3 Vde Ray x100Hj",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762299131": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/roller-uni-ball-deluxe-177-0-7-mm-azul-cr-15808/",
-          "ean": "4902778553459",
-          "eans_asociados": [
-            "4902778553459"
-          ],
-          "producto": "Roller Uni - Bal Metalico Ub 177 Aza Tipo Ii Metalico Ub 177 Color Azul",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4902778553459": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/candado-bronce-macizo-bulit-standard-nro-40-3-llaves-cr-54203/",
-          "ean": "7793300413962",
-          "eans_asociados": [
-            "7793300413962"
-          ],
-          "producto": "Candado Bullit Bronce 40 Mm. Blister X Un",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793300413962": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/marcadores-mooving-doble-punta-pincel-red-x-20-3091020-cr-47441/",
-          "ean": "7799133001772",
-          "eans_asociados": [
-            "7799133001772"
-          ],
-          "producto": "Marcadores Doble Punta Mooving Miss Brush x 20 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133001772": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/carpeta-p-dibujo-nro-3-fortnite-1003209-cr-45254/",
-          "ean": "7798302937348",
-          "eans_asociados": [
-            "7798302937348"
-          ],
-          "producto": "Carpeta Mooving Fornite",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798302937348": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7799133000713",
-          "nombre": "ETIQUETAS AUTOADH ESCOLARES HARRY POTTER X 12 UNID 1301222 CR.52866",
-          "marca": "Mooving",
-          "precio": "2842",
-          "cat1": "Escolar",
-          "cat2": "Etiquetas",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/989/800/products/31989-7799133000713-52866-0-2e1ed9ff03beb4387217353055775399-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.selplast.com.ar/escolar/",
-          "https://www.selplast.com.ar/escolar/etiquetas1/",
-          "https://www.selplast.com.ar/escolar/etiquetas1/etiquetas-escolares/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -167227,6 +167434,162 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "dulsisa.com",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.dulsisa.com/productos/nikitos-papas-fritas-corte-americano-x65-g/",
+          "ean": "7798052360922",
+          "eans_asociados": [
+            "7798052360922"
+          ],
+          "producto": "Papas fritas corte americano Nikitos 65 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798052360922": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.dulsisa.com/productos/merenguitos-de-colores-urquiza-sin-tacc-bolsa-x-100-gramos/",
+          "ean": "7798177410151",
+          "eans_asociados": [
+            "7798177410151"
+          ],
+          "producto": "Merenguitos medianos color Urquiza 100 g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798177410151": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.dulsisa.com/productos/billiken-yummy-ositos-acidos-x500-g/",
+          "ean": "7798186034133",
+          "eans_asociados": [
+            "7798186034133"
+          ],
+          "producto": "Gomitas Yummy Ositos Acidos 500Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798186034133": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.dulsisa.com/productos/bell-bombones-relleno-surtidos-x450-g-x50-u/",
+          "ean": "7896066767017",
+          "eans_asociados": [
+            "7896066767017"
+          ],
+          "producto": "Bocaditos Bel sabores surtidos 50 uni",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896066767017": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.dulsisa.com/productos/chupetines-bola-loca-boca-bolsa-x-24-unidades/",
+          "ean": "7792860008168",
+          "eans_asociados": [
+            "7792860008168"
+          ],
+          "producto": "Chupetin Bola Loca Futbol Boca x 24 un",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792860008168": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.dulsisa.com/productos/nevares-aires-de-lujan-pepas-x180-g/",
+          "ean": "7798094222769",
+          "eans_asociados": [
+            "7798094222769"
+          ],
+          "producto": "Galletitas Aires De Lujan Pepas 180 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798094222769": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798052360922",
+          "nombre": "Nikitos Papas Fritas Corte Americano x65 g",
+          "marca": "Nikitos",
+          "precio": "1950",
+          "cat1": "productos",
+          "cat2": null,
+          "imagen": "https://acdn-us.mitiendanube.com/stores/313/507/products/nikitos-papas-fritas-corte-americano-x65-g-f86e4c3ebb6ae478d217918245514735-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.dulsisa.com/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -171015,141 +171378,6 @@
           "/shop/cuidado-personal-PC63268",
           "/shop/perfumes-fragancias-PC63298",
           "/shop/bebe-maternidad-PC63280"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "dulsisa.com",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.dulsisa.com/productos/nikitos-papas-fritas-corte-americano-x65-g/",
-          "ean": "7798052360922",
-          "eans_asociados": [
-            "7798052360922"
-          ],
-          "producto": "Papas fritas corte americano Nikitos 65 g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798052360922": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.dulsisa.com/productos/merenguitos-de-colores-urquiza-sin-tacc-bolsa-x-100-gramos/",
-          "ean": "7798177410151",
-          "eans_asociados": [
-            "7798177410151"
-          ],
-          "producto": "Merenguitos medianos color Urquiza 100 g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798177410151": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.dulsisa.com/productos/billiken-yummy-ositos-acidos-x500-g/",
-          "ean": "7798186034133",
-          "eans_asociados": [
-            "7798186034133"
-          ],
-          "producto": "Gomitas Yummy Ositos Acidos 500Gr",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798186034133": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.dulsisa.com/productos/bell-bombones-relleno-surtidos-x450-g-x50-u/",
-          "ean": "7896066767017",
-          "eans_asociados": [
-            "7896066767017"
-          ],
-          "producto": "Bocaditos Bel sabores surtidos 50 uni",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896066767017": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.dulsisa.com/productos/chupetines-bola-loca-boca-bolsa-x-24-unidades/",
-          "ean": "7792860008168",
-          "eans_asociados": [
-            "7792860008168"
-          ],
-          "producto": "Chupetin Bola Loca Futbol Boca x 24 un",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792860008168": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798052360922",
-          "nombre": "Nikitos Papas Fritas Corte Americano x65 g",
-          "marca": "Nikitos",
-          "precio": "1950",
-          "cat1": "productos",
-          "cat2": null,
-          "imagen": "https://acdn-us.mitiendanube.com/stores/313/507/products/nikitos-papas-fritas-corte-americano-x65-g-f86e4c3ebb6ae478d217918245514735-480-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.dulsisa.com/productos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -235273,6 +235501,59 @@
           "/es/collections/fw26-women",
           "/es/collections/womenswear",
           "/es/collections/bolsas-para-mujeres"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "gustore.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.gustore.com.ar/productos/lampara-led-e27-9w75w-650-lumens-ledvance/",
+          "ean": "4058075776494",
+          "eans_asociados": [
+            "4058075776494"
+          ],
+          "producto": "Led Bulbo Ledvance 9w Calida E27",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4058075776494": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4058075776494",
+          "nombre": "Lámpara Led E27 9w=75w 650 Lumens Ledvance",
+          "marca": "Ledvance",
+          "precio": "1999.99",
+          "cat1": "Tecnología",
+          "cat2": "Iluminación",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://www.gustore.com.ar/tecnologia/iluminacion/",
+          "https://www.gustore.com.ar/perfumes/cuidado-de-la-piel/",
+          "https://www.gustore.com.ar/perfumes/maquillaje/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -584838,6 +585119,495 @@
       ],
       "evidencia_ean": {
         "7798368424189": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.dulsisa.com/productos/nevares-aires-de-lujan-pepas-x180-g/",
+      "dominio": "www.dulsisa.com",
+      "dominio_raiz": "dulsisa.com",
+      "ean_buscado": "7798094222769",
+      "producto_referencia": "Galletitas Aires De Lujan Pepas 180 G",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798094222769"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798094222769",
+          "producto": "Galletitas Aires De Lujan Pepas 180 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798094222769": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.palacioonline.com.ar/producto/galletas-aires-de-lujan-pepas-membrillo-por-180-grs",
+      "dominio": "www.palacioonline.com.ar",
+      "dominio_raiz": "palacioonline.com.ar",
+      "ean_buscado": "7798094222769",
+      "producto_referencia": "Galletitas Aires De Lujan Pepas 180 G",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798094222769"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798094222769",
+          "producto": "Galletitas Aires De Lujan Pepas 180 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798094222769": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://muybaratomayorista.com.ar/product/pepas-membrillo-aires-de-lujan-x-180-gr",
+      "dominio": "muybaratomayorista.com.ar",
+      "dominio_raiz": "muybaratomayorista.com.ar",
+      "ean_buscado": "7798094222769",
+      "producto_referencia": "Galletitas Aires De Lujan Pepas 180 G",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798094222769"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798094222769",
+          "producto": "Galletitas Aires De Lujan Pepas 180 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798094222769": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://elbanquito.com.ar/productos/bio-premezcla-para-noquis-x-220-grs/",
+      "dominio": "elbanquito.com.ar",
+      "dominio_raiz": "elbanquito.com.ar",
+      "ean_buscado": "7798221641784",
+      "producto_referencia": "Premezcla ñoquis Bio sin TACC 220 g",
+      "rubro": "Almacén > Harinas y Rebozadores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798221641784"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798221641784",
+          "producto": "Premezcla ñoquis Bio sin TACC 220 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798221641784": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://donpicho.com.ar/producto/car-alka-limon-1x400/",
+      "dominio": "donpicho.com.ar",
+      "dominio_raiz": "donpicho.com.ar",
+      "ean_buscado": "7794612002752",
+      "producto_referencia": "Caramelos Alka Duros X 800 Gr",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794612002752"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794612002752",
+          "producto": "Caramelos Alka Duros X 800 Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794612002752": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://unmundodecosas.com.ar/productos/block-pegado-a4-ledesma-nat-80-h-liso-art-997998/",
+      "dominio": "unmundodecosas.com.ar",
+      "dominio_raiz": "unmundodecosas.com.ar",
+      "ean_buscado": "7791762002045",
+      "producto_referencia": "Block Peg A4 Nat 80h Liso - Ledesma",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762002045"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762002045",
+          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762002045": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.selplast.com.ar/productos/block-a4-liso-80-hj-ledesma-nat-ecologico-104978-cr-47353/",
+      "dominio": "www.selplast.com.ar",
+      "dominio_raiz": "selplast.com.ar",
+      "ean_buscado": "7791762002045",
+      "producto_referencia": "Block Peg A4 Nat 80h Liso - Ledesma",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762002045"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762002045",
+          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762002045": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://franpapel.com/producto/block-ledesma-nat-a4-liso-x80hj-5-25-104978/",
+      "dominio": "franpapel.com",
+      "dominio_raiz": "franpapel.com",
+      "ean_buscado": "7791762002045",
+      "producto_referencia": "Block Peg A4 Nat 80h Liso - Ledesma",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762002045"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762002045",
+          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762002045": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.gustore.com.ar/productos/lampara-led-e27-9w75w-650-lumens-ledvance/",
+      "dominio": "www.gustore.com.ar",
+      "dominio_raiz": "gustore.com.ar",
+      "ean_buscado": "4058075776494",
+      "producto_referencia": "Led Bulbo Ledvance 9w Calida E27",
+      "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4058075776494"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4058075776494",
+          "producto": "Led Bulbo Ledvance 9w Calida E27",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4058075776494": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.masivos.com/producto/osram-lampara-led-9w-calida-u-80105",
+      "dominio": "www.masivos.com",
+      "dominio_raiz": "masivos.com",
+      "ean_buscado": "4058075776494",
+      "producto_referencia": "Led Bulbo Ledvance 9w Calida E27",
+      "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4058075776494"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4058075776494",
+          "producto": "Led Bulbo Ledvance 9w Calida E27",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4058075776494": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://insumosmc.com.ar/articulos-escolares/8825-nat-bloc-pegado-a4-x80-hojas-liso-sap104978.html",
+      "dominio": "insumosmc.com.ar",
+      "dominio_raiz": "insumosmc.com.ar",
+      "ean_buscado": "7791762002045",
+      "producto_referencia": "Block Peg A4 Nat 80h Liso - Ledesma",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791762002045"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791762002045",
+          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791762002045": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://todokit.com.ar/products/LEDVANCE-LAMPARA-LED-LUZ-CALIDA-830-X9W-p758443176",
+      "dominio": "todokit.com.ar",
+      "dominio_raiz": "todokit.com.ar",
+      "ean_buscado": "4058075776494",
+      "producto_referencia": "Led Bulbo Ledvance 9w Calida E27",
+      "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4058075776494"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4058075776494",
+          "producto": "Led Bulbo Ledvance 9w Calida E27",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4058075776494": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
