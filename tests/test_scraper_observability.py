@@ -32,7 +32,7 @@ class ScraperObservabilityTests(unittest.TestCase):
         self.assertEqual(resultado["urls_delta"], 90)
         self.assertEqual(resultado["anomalia"], "COMPLETED_WITHOUT_PRODUCTS")
 
-    def test_positive_extractor_counter_prevents_false_zero_product_alarm(self):
+    def test_positive_guardadas_counter_does_not_mask_zero_database_growth(self):
         estado = {
             "status": "completed",
             "exit_code": 0,
@@ -42,7 +42,32 @@ class ScraperObservabilityTests(unittest.TestCase):
             "progreso_scraper": {"guardadas": 17, "visitadas": 90},
         }
         resultado = evaluar_rendimiento_intento(estado)
-        self.assertEqual(resultado["anomalia"], "")
+        self.assertEqual(resultado["productos_delta"], 0)
+        self.assertEqual(resultado["anomalia"], "COMPLETED_WITHOUT_PRODUCTS")
+
+    def test_active_scraper_zero_sqlite_growth_is_detected_despite_guardadas_log(self):
+        estado = {
+            "domain": "store.example.com.ar",
+            "attempt_id": "try-running-1",
+            "status": "running",
+            "db_inicio": {"productos": 12, "urls_visitadas": 100},
+            "http": {"requests": 85, "http_2xx": 85},
+            "progreso_scraper": {"guardadas": 20, "visitadas": 80},
+        }
+        stats = {
+            "existe": True,
+            "total": 12,
+            "visitadas": 180,
+            "segundos_sin_escribir": 1,
+            "marcas_genericas": 0,
+        }
+        with patch("supervisor.auditor_vivo.ultimo_estado_por_dominio", return_value={
+            "store.example.com.ar": estado
+        }), patch("supervisor.auditor_vivo.inspeccionar_db_solo_lectura", return_value=stats):
+            reporte = diagnosticar_terminales({"store.example.com.ar": 123}, {})
+        self.assertEqual(len(reporte), 1)
+        self.assertIn("CERO_GUARDADAS_EN_CORRIDA", reporte[0]["anomalia"])
+        self.assertEqual(reporte[0]["productos_delta"], 0)
 
     def test_intentional_supervisor_interruption_is_not_extraction_failure(self):
         estado = {
