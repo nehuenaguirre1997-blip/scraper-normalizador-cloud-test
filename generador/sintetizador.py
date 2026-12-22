@@ -38,9 +38,14 @@ REGLAS OBLIGATORIAS:
    - En URLs `.xml` o contenido `<?xml`/`<urlset`/`<sitemapindex`, extraer `<loc>` con `re.findall(r'<loc>\\s*(https?://[^<\\s]+)\\s*</loc>', resp.text, re.I)`, nunca con `html.parser`.
    - `normalizar_url(u)` eliminando `#` y params basura (`utm_*`, `fbclid`, `gclid`, `orderby`, `order`, `dir`, `sort`, `limit`, `view`, `mode`, `filter*`, `filtro*`, `color`, `talle`, `size`, `min_price`, `max_price`), conservando solo estructurales (`p`, `page`, `pagina`, `offset`, `start`, `id`, `Pr`, `sku`, `categoria`).
    - Limitar paginación <= 400 y tope 100.000 URLs. Sembrar fichas/muestras al frente (`appendleft`) y navegación/sitemaps al final (`append`).
+   - Encolar únicamente páginas HTTP/HTTPS del host de la tienda (permitiendo subdominios propios cuando correspondan). Resolver enlaces con `urljoin(url_actual, href)`; nunca concatenar `BASE_URL + href`.
+   - No encolar dominios externos de compartir/redes (facebook.com, instagram.com, twitter.com, x.com, tiktok.com, youtube.com, whatsapp.com) ni esquemas `mailto:`/`tel:`. Excluir recursos estáticos (.jpg, .jpeg, .png, .webp, .gif, .svg, .ico, .css, .js y fuentes). No descubrir URLs desde `img src`, `srcset` o CSS; las imágenes son datos del producto, no páginas del catálogo.
 5. VELOCIDAD AIMD:
-   - Con `--max-productos > 0`: `delay = 0.20` y cortar al llegar a `max_productos`.
-   - Con `--max-productos == 0`: iniciar `delay = 0.45`, acelerar `max(0.06, round(delay * 0.85, 3))` cada 35 HTTP 200 seguidos; ante 429/403/503/timeout frenar `min(3.5, round(delay * 2.2, 3))` y esperar 10s.
+   - Con `--max-productos > 0`: `delay = 0.50` y cortar al llegar a `max_productos`.
+   - Con `--max-productos == 0`: iniciar `delay = 0.90`, nunca bajar de `0.75` segundos por solicitud; acelerar suavemente `max(0.75, round(delay * 0.97, 3))` cada 35 HTTP 200 seguidos; ante 429/403/503/timeout frenar `min(8.0, max(1.5, round(delay * 2.5, 3)))` y esperar al menos 15s antes de reintentar.
+4.1. FILTRADO DE URLS Y PROGRESO REAL:
+   - Antes de encolar, normalizar la URL, validar host/esquema/extensión, deduplicar URLs normalizadas y no superar nunca el tope global de cola.
+   - `Guardadas` debe contar únicamente filas nuevas que realmente quedaron persistidas en SQLite después de validar los campos; no contar enlaces descubiertos, productos sólo parseados ni EAN repetidos.
 6. SQLITE Y CLI:
    - Soportar `--max-productos` (int, default `0`) y `--db` (str, default `"datos_{slug}.db"`).
    - Tablas: `productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)` y `urls_visitadas (url TEXT PRIMARY KEY)`.
