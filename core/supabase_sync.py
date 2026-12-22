@@ -597,17 +597,18 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                 )
 
             if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= umbral_tienda:
-                conn.close()
-                conn = None
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                 if permitir_rotacion:
+                    conn.close()
+                    conn = None
                     _rotar_tienda_repetida(tienda_norm, umbral_tienda)
-                else:
-                    print(
-                        f"[COLA ROTACIÓN OMITIDA] Sin relanzamientos durante sincronización de cierre: {tienda_norm}.",
-                        flush=True,
-                    )
-                return total_nuevos_reales
+                    return total_nuevos_reales
+                # During clean shutdown, rotation is forbidden but synchronization
+                # must continue with the next SQLite batch instead of returning here.
+                print(
+                    f"[COLA ROTACIÓN OMITIDA] Sin relanzamientos durante sincronización de cierre: {tienda_norm}; se continúa con los lotes pendientes.",
+                    flush=True,
+                )
 
         if conn is not None:
             conn.close()
