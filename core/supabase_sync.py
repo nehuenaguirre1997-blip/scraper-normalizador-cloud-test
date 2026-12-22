@@ -283,7 +283,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
         return 0
     try:
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
-            payloads,
+            [{**p, "auditado": False} for p in payloads],
             on_conflict="ean,mercado,dominio_origen",
             returning="minimal",
         ).execute()
