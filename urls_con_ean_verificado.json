@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T06:51:32.248372+00:00",
-  "total_eans_buscados": 21419,
-  "total_urls_candidatas_visitadas": 98766,
-  "total_urls_con_ean_verificado": 10098,
+  "updated_at": "2026-12-22T07:06:01.428664+00:00",
+  "total_eans_buscados": 21458,
+  "total_urls_candidatas_visitadas": 98894,
+  "total_urls_con_ean_verificado": 10108,
   "total_tiendas_distintas": 1361,
   "total_urls_en_revision": 173,
-  "total_urls_descartadas": 1737,
+  "total_urls_descartadas": 1738,
   "tiendas_agrupadas": [
     {
       "dominio": "centraloeste.com.ar",
@@ -10140,7 +10140,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 243,
+      "cantidad_urls_verificadas": 244,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -14413,6 +14413,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/vino-dada-6-honey-750ml",
+          "ean": "7791540050251",
+          "eans_asociados": [
+            "7791540050251"
+          ],
+          "producto": "Vino blanco Honey Dadá 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791540050251": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -16674,7 +16696,7 @@
     {
       "dominio": "elahorroonline.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 186,
+      "cantidad_urls_verificadas": 187,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -19456,6 +19478,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elahorroonline.com.ar/producto/vino-dada-6-honey/",
+          "ean": "7791540050251",
+          "eans_asociados": [
+            "7791540050251"
+          ],
+          "producto": "Vino blanco Honey Dadá 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791540050251": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -19482,7 +19525,7 @@
     {
       "dominio": "nadirlibros.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 180,
+      "cantidad_urls_verificadas": 181,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -23224,6 +23267,28 @@
           ],
           "evidencia_ean": {
             "9789877365726": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9789504994879/",
+          "ean": "9789504994879",
+          "eans_asociados": [
+            "9789504994879"
+          ],
+          "producto": "Libro Cozy Cat 3 Pequeñas Alegrias Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504994879": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -31865,7 +31930,7 @@
     {
       "dominio": "cuspide.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 141,
+      "cantidad_urls_verificadas": 142,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -34687,6 +34752,27 @@
           ],
           "evidencia_ean": {
             "9789877365726": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cuspide.com/producto/cozy-cat-3-pequenas-alegrias/",
+          "ean": "9789504994879",
+          "eans_asociados": [
+            "9789504994879"
+          ],
+          "producto": "Libro Cozy Cat 3 Pequeñas Alegrias Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504994879": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -98676,6 +98762,477 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "distribuidoranimax.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 28,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/lata-miller-x-473-cc/",
+          "ean": "7793147573386",
+          "producto": "Cerveza Lata Miller 473 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/atun-en-aceite-la-campagnola-170g/",
+          "ean": "7790580131357",
+          "producto": "Atun La Campagnola En Aceite 170gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/salchicha-vienisima-x-12-u/",
+          "ean": "7790670052418",
+          "producto": "Salchichas Vienissima 12 U 460 G",
+          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/finca-las-moras-malbec-750-ml/",
+          "ean": "7790240128598",
+          "producto": "Vino Tinto Finca Las Moras Malbec 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/smirnoff-tamarindo-700-ml/",
+          "ean": "7791250003400",
+          "producto": "Vodka Smirnoff Spicy Tamarindo 700 Cc Vodka Sabor Tamarindo Picante 700 Cc Smirnoff",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/campari-750-ml/",
+          "ean": "7791200200781",
+          "producto": "Aperitivo Campari Bitter 750 ml",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/laton-brahma-x-710-cc/",
+          "ean": "7792798015061",
+          "producto": "Cerveza Brahma 710 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/smirnoff-clasico-700-ml/",
+          "ean": "7791250001345",
+          "producto": "Vodka Smirnoff 700 Ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/dulce-de-leche-serenisima-aireado-400g/",
+          "ean": "7790742624901",
+          "producto": "D.leche La Serenisima Aireado 300g",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/doritos-129g/",
+          "ean": "7790310985656",
+          "producto": "Nachos sabor a queso Doritos 129 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/sky-pina-750-ml-2/",
+          "ean": "7791200200859",
+          "producto": "Vodka Skyy Infusions Pineapple 700 Ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/benjamin-malbec-750-ml/",
+          "ean": "7790070760579",
+          "producto": "Vino Malbec 750 Ml Benjamin",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/smirnoff-ice-red-lata-473-cc/",
+          "ean": "7791250003189",
+          "producto": "Vodka Red Barries Ice Smirnoff 473 Ml",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/mana-liv-limon-136gr/",
+          "ean": "7790040137820",
+          "producto": "Galletitas de limón Maná livianas 136 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/botella-tomate-triturado-sabores-del-valle-x960gr/",
+          "ean": "7798156760048",
+          "producto": "Tomate Triturado Sabores Del Valle X 950 Grs",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/limpiador-liquido-heroe-900cc-atarde/",
+          "ean": "7798131250168",
+          "eans_asociados": [
+            "7798131250168"
+          ],
+          "producto": "Limpiador líquido Héroe atardecer de verano 900 cc",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798131250168": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/shampoo-plusbelle-fuerza-1l/",
+          "ean": "7790740001384",
+          "eans_asociados": [
+            "7790740001384"
+          ],
+          "producto": "Shampoo Fuerza 1000 Ml Plusbelle",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790740001384": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/doritos-extra-dinamita-82g/",
+          "ean": "7790310987926",
+          "eans_asociados": [
+            "7790310987926"
+          ],
+          "producto": "Snacks Doritos Dinamita extra Flamin Hot 82 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790310987926": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/acondicionador-plusbelle-fuerza-1l/",
+          "ean": "7790740001407",
+          "eans_asociados": [
+            "7790740001407"
+          ],
+          "producto": "Acondicionador Antioxi 1000 Ml Plusbelle",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790740001407": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/shampoo-sedal-crema-balance-190ml/",
+          "ean": "7791293045665",
+          "eans_asociados": [
+            "7791293045665"
+          ],
+          "producto": "Shampoo Sedal Crema Balance Toque de Seda 190 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293045665": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/mana-liv-petit-140gr/",
+          "ean": "7790040141162",
+          "eans_asociados": [
+            "7790040141162"
+          ],
+          "producto": "Galletitas Maná petit 140 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790040141162": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/fresh-manzana-1-5-lts/",
+          "ean": "7790036001647",
+          "eans_asociados": [
+            "7790036001647"
+          ],
+          "producto": "Agua saborizada Baggio manzana deliciosa 1.5 l",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790036001647": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/gaseosa-7-up-2-lts/",
+          "ean": "7791813777403",
+          "eans_asociados": [
+            "7791813777403"
+          ],
+          "producto": "Gaseosa regular Lima Limón 7 Up 2 lts",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791813777403": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/jabon-en-polvo-zorro-lavado-a-mano-nar-400g/",
+          "ean": "7790990002223",
+          "eans_asociados": [
+            "7790990002223"
+          ],
+          "producto": "Jabón en Polvo para Ropa 400 Grs Zorro",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790990002223": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/rollo-cocina-x3-campanita-clasic-50p/",
+          "ean": "7791070000030",
+          "eans_asociados": [
+            "7791070000030"
+          ],
+          "producto": "Rollo De Cocina Campanita Clasico X 3 Unidades De 50 Paños Por Rollo - Bsa-150-un",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791070000030": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/detergente-ala-750ml-flores-blancas/",
+          "ean": "7791290794900",
+          "eans_asociados": [
+            "7791290794900"
+          ],
+          "producto": "Detergente Aloe Cremoso Flores Blanca x 750cc",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791290794900": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/manaos-cola-2-25-lts/",
+          "ean": "7798113300010",
+          "eans_asociados": [
+            "7798113300010"
+          ],
+          "producto": "Gaseosa cola Manaos 2,25 lts",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798113300010": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoranimax.com.ar/producto/dada-1-honey-750-ml/",
+          "ean": "7791540050251",
+          "eans_asociados": [
+            "7791540050251"
+          ],
+          "producto": "Vino blanco Honey Dadá 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791540050251": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7793147573386",
+          "nombre": "LATA MILLER x 473 CC",
+          "marca": "MILLER",
+          "precio": "1978.75",
+          "cat1": "BEBIDAS",
+          "cat2": "CERVEZA NO RETORNABLE",
+          "imagen": "https://distribuidoranimax.com.ar/wp-content/uploads/2024/12/LATA-MILLER-x-473-CC.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://distribuidoranimax.com.ar/categorias/2/",
+          "https://distribuidoranimax.com.ar/categorias/2/2_71/",
+          "https://distribuidoranimax.com.ar/categorias/4/",
+          "https://distribuidoranimax.com.ar/categorias/11/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "delimart.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 27,
@@ -99168,456 +99725,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.delimart.com.ar/Almacén-2-3"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "distribuidoranimax.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 27,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/lata-miller-x-473-cc/",
-          "ean": "7793147573386",
-          "producto": "Cerveza Lata Miller 473 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/atun-en-aceite-la-campagnola-170g/",
-          "ean": "7790580131357",
-          "producto": "Atun La Campagnola En Aceite 170gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/salchicha-vienisima-x-12-u/",
-          "ean": "7790670052418",
-          "producto": "Salchichas Vienissima 12 U 460 G",
-          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/finca-las-moras-malbec-750-ml/",
-          "ean": "7790240128598",
-          "producto": "Vino Tinto Finca Las Moras Malbec 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/smirnoff-tamarindo-700-ml/",
-          "ean": "7791250003400",
-          "producto": "Vodka Smirnoff Spicy Tamarindo 700 Cc Vodka Sabor Tamarindo Picante 700 Cc Smirnoff",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/campari-750-ml/",
-          "ean": "7791200200781",
-          "producto": "Aperitivo Campari Bitter 750 ml",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/laton-brahma-x-710-cc/",
-          "ean": "7792798015061",
-          "producto": "Cerveza Brahma 710 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/smirnoff-clasico-700-ml/",
-          "ean": "7791250001345",
-          "producto": "Vodka Smirnoff 700 Ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/dulce-de-leche-serenisima-aireado-400g/",
-          "ean": "7790742624901",
-          "producto": "D.leche La Serenisima Aireado 300g",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/doritos-129g/",
-          "ean": "7790310985656",
-          "producto": "Nachos sabor a queso Doritos 129 g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/sky-pina-750-ml-2/",
-          "ean": "7791200200859",
-          "producto": "Vodka Skyy Infusions Pineapple 700 Ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/benjamin-malbec-750-ml/",
-          "ean": "7790070760579",
-          "producto": "Vino Malbec 750 Ml Benjamin",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/smirnoff-ice-red-lata-473-cc/",
-          "ean": "7791250003189",
-          "producto": "Vodka Red Barries Ice Smirnoff 473 Ml",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/mana-liv-limon-136gr/",
-          "ean": "7790040137820",
-          "producto": "Galletitas de limón Maná livianas 136 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/botella-tomate-triturado-sabores-del-valle-x960gr/",
-          "ean": "7798156760048",
-          "producto": "Tomate Triturado Sabores Del Valle X 950 Grs",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/limpiador-liquido-heroe-900cc-atarde/",
-          "ean": "7798131250168",
-          "eans_asociados": [
-            "7798131250168"
-          ],
-          "producto": "Limpiador líquido Héroe atardecer de verano 900 cc",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798131250168": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/shampoo-plusbelle-fuerza-1l/",
-          "ean": "7790740001384",
-          "eans_asociados": [
-            "7790740001384"
-          ],
-          "producto": "Shampoo Fuerza 1000 Ml Plusbelle",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790740001384": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/doritos-extra-dinamita-82g/",
-          "ean": "7790310987926",
-          "eans_asociados": [
-            "7790310987926"
-          ],
-          "producto": "Snacks Doritos Dinamita extra Flamin Hot 82 grs",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790310987926": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/acondicionador-plusbelle-fuerza-1l/",
-          "ean": "7790740001407",
-          "eans_asociados": [
-            "7790740001407"
-          ],
-          "producto": "Acondicionador Antioxi 1000 Ml Plusbelle",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790740001407": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/shampoo-sedal-crema-balance-190ml/",
-          "ean": "7791293045665",
-          "eans_asociados": [
-            "7791293045665"
-          ],
-          "producto": "Shampoo Sedal Crema Balance Toque de Seda 190 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293045665": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/mana-liv-petit-140gr/",
-          "ean": "7790040141162",
-          "eans_asociados": [
-            "7790040141162"
-          ],
-          "producto": "Galletitas Maná petit 140 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790040141162": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/fresh-manzana-1-5-lts/",
-          "ean": "7790036001647",
-          "eans_asociados": [
-            "7790036001647"
-          ],
-          "producto": "Agua saborizada Baggio manzana deliciosa 1.5 l",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790036001647": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/gaseosa-7-up-2-lts/",
-          "ean": "7791813777403",
-          "eans_asociados": [
-            "7791813777403"
-          ],
-          "producto": "Gaseosa regular Lima Limón 7 Up 2 lts",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791813777403": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/jabon-en-polvo-zorro-lavado-a-mano-nar-400g/",
-          "ean": "7790990002223",
-          "eans_asociados": [
-            "7790990002223"
-          ],
-          "producto": "Jabón en Polvo para Ropa 400 Grs Zorro",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790990002223": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/rollo-cocina-x3-campanita-clasic-50p/",
-          "ean": "7791070000030",
-          "eans_asociados": [
-            "7791070000030"
-          ],
-          "producto": "Rollo De Cocina Campanita Clasico X 3 Unidades De 50 Paños Por Rollo - Bsa-150-un",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791070000030": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/detergente-ala-750ml-flores-blancas/",
-          "ean": "7791290794900",
-          "eans_asociados": [
-            "7791290794900"
-          ],
-          "producto": "Detergente Aloe Cremoso Flores Blanca x 750cc",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791290794900": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distribuidoranimax.com.ar/producto/manaos-cola-2-25-lts/",
-          "ean": "7798113300010",
-          "eans_asociados": [
-            "7798113300010"
-          ],
-          "producto": "Gaseosa cola Manaos 2,25 lts",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798113300010": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7793147573386",
-          "nombre": "LATA MILLER x 473 CC",
-          "marca": "MILLER",
-          "precio": "1978.75",
-          "cat1": "BEBIDAS",
-          "cat2": "CERVEZA NO RETORNABLE",
-          "imagen": "https://distribuidoranimax.com.ar/wp-content/uploads/2024/12/LATA-MILLER-x-473-CC.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://distribuidoranimax.com.ar/categorias/2/",
-          "https://distribuidoranimax.com.ar/categorias/2/2_71/",
-          "https://distribuidoranimax.com.ar/categorias/4/",
-          "https://distribuidoranimax.com.ar/categorias/11/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -105075,6 +105182,489 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "pardo.com.ar",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 25,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-2-plazas-serta-nixa-130x190-12471/p",
+          "ean": "7796448067561",
+          "producto": "Sommier y Colchón de Resortes 2 Plazas Serta Nixa 130x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/caja-organizadora-27x15-8x5-5-12005/p",
+          "ean": "7798173040147",
+          "producto": "Caja Organizadora 27x15,8 Cm",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-1-2-plaza-zafiro-imori-100x190-11190/p",
+          "ean": "7796448073258",
+          "producto": "Colchón de Resortes 1 plaza y 1/2 Zafiro Imori 100x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-2-plazas-zafiro-linde-premium-130x190-16319/p",
+          "ean": "7796448081079",
+          "producto": "Colchón de Espuma 2 plazas Zafiro Linde Premium 130x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-en-caja-2-plazas-king-koil-g24-140x190-8265/p",
+          "ean": "7796448989368",
+          "producto": "Colchón compactado de espuma King Koil G24 de 2 plazas 140x190 cm",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-queen-size-zafiro-iridio-160x200-11170/p",
+          "ean": "7796448073333",
+          "producto": "Sommier y Colchón de Resortes Queen Size Zafiro Iridio 160x200",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/aire-acondicionado-portatil-noblex-nxp26hc9bn-frio-calor-2650-w-blanco-45979/p",
+          "ean": "7796962040187",
+          "producto": "Aire Acondicionado Portatil Noblex 2650 W Frio/Calor NXP26HC9BN",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/juego-de-sabanas-1-1-2-plaza-gabby-dollhouse-112180/p?skuId=133215&seller=pinata",
+          "ean": "7796384058371",
+          "producto": "Juego de Sábanas 1 1/2 plaza Gabby DollHouse",
+          "rubro": "Textil y Blanco > Blanco de Dormitorio",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/lampara-led-spot-dicroica-50w-calida-10623/p",
+          "ean": "8718699675578",
+          "eans_asociados": [
+            "8718699675578"
+          ],
+          "producto": "Lampara Led Dicroica Ecohome Philips 50w Cal",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8718699675578": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-1-plaza-y-media-zafiro-jaspe-100x200-14442/p",
+          "ean": "7796448069596",
+          "eans_asociados": [
+            "7796448069596"
+          ],
+          "producto": "Colchón de espuma 1 plaza y media Zafiro Jaspe 100x200",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448069596": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/conjunto-sommier-en-caja-y-colchon-zafiro-express-light-de-2-plazas-140x190-20801/p",
+          "ean": "7796448100077",
+          "eans_asociados": [
+            "7796448100077"
+          ],
+          "producto": "Conjunto Sommier en caja + Colchón compactado Zafiro Light de 2 plazas 140x190 cm",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448100077": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/parlante-aiwa-inalambrico-resistente-al-agua-aw-pp265-6-5w/p",
+          "ean": "7798111355173",
+          "eans_asociados": [
+            "7798111355173"
+          ],
+          "producto": "Parlante Aiwa portatil aw pp265",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798111355173": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/celular-samsung-galaxy-z-fold7-512gb-negro/p",
+          "ean": "8806097432425",
+          "eans_asociados": [
+            "8806097432425"
+          ],
+          "producto": "Celular Galaxy Z Fold7 512 GB Jetblack Samsung",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806097432425": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-1-plaza-zafiro-linde-premium-80x190-16313/p",
+          "ean": "7796448983922",
+          "eans_asociados": [
+            "7796448983922"
+          ],
+          "producto": "Colchón de Espuma 1 plaza Zafiro Linde Premium 80x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448983922": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/sommier-plegable-zafiro-de-2-plazas-140x190-102256/p",
+          "ean": "7796448106987",
+          "eans_asociados": [
+            "7796448106987"
+          ],
+          "producto": "Sommier Plegable Zafiro de 2 plazas 140x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448106987": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/olla-paris-texture-antiadherente-grafito-con-tapa-de-vidrio-18-cm-21-l-103775/p",
+          "ean": "7891112281431",
+          "eans_asociados": [
+            "7891112281431"
+          ],
+          "producto": "Olla Tramontina paris 18 cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891112281431": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-king-size-zafiro-linde-premium-180x200-16315/p",
+          "ean": "7796448081093",
+          "eans_asociados": [
+            "7796448081093"
+          ],
+          "producto": "Colchón de Espuma King Size Zafiro Linde Premium 180x200",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448081093": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/anafe-de-induccion-whirlpool-60-cm-11335/p",
+          "ean": "8003437628627",
+          "eans_asociados": [
+            "8003437628627"
+          ],
+          "producto": "Anafe De Inducción Negro 60 Cm Whirlpool",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003437628627": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-1-plaza-serta-nixa-80x190-12503/p",
+          "ean": "7796448067622",
+          "eans_asociados": [
+            "7796448067622"
+          ],
+          "producto": "Sommier y Colchón de Resortes 1 Plaza Serta Nixa 80x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448067622": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/caloventor-mod-ptc617-liliana/p",
+          "ean": "7793862008965",
+          "eans_asociados": [
+            "7793862008965"
+          ],
+          "producto": "Caloventor Liliana Forzahot Ptc617",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862008965": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/auriculares-in-ear-c-microfono-philips-taue101bk-00-negro/p",
+          "ean": "4895229100589",
+          "eans_asociados": [
+            "4895229100589"
+          ],
+          "producto": "Auricular Philips In Ear Taue101bk/00",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4895229100589": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/celular-tecno-camon-30s-pro-256gb-8gb-dorado/p",
+          "ean": "4894947036507",
+          "eans_asociados": [
+            "4894947036507"
+          ],
+          "producto": "Tecno Camon 30S Pro Pearl Gold",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4894947036507": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-branson-90x190-12490/p",
+          "ean": "7796448067004",
+          "eans_asociados": [
+            "7796448067004"
+          ],
+          "producto": "Colchón de Resortes 1 Plaza Serta Branson 90x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448067004": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-monett-confort-80x190-12492/p",
+          "ean": "7796448067110",
+          "eans_asociados": [
+            "7796448067110"
+          ],
+          "producto": "Colchón de Resortes 1 Plaza Serta Monett Confort 80x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448067110": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/juego-de-cubierto-tramontina-new-kolor-25-piezas-acero-inox-negro/p",
+          "ean": "7891112194458",
+          "eans_asociados": [
+            "7891112194458"
+          ],
+          "producto": "Juego Cubiertoscubiertera Tramontina",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891112194458": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7796448067561",
+          "nombre": "Sommier y Colchón de Resortes 2 Plazas Serta Nixa 130x190",
+          "marca": "Serta",
+          "precio": "928999.00",
+          "cat1": "Colchones",
+          "cat2": "Sommiers",
+          "imagen": "https://pardohogar.vtexassets.com/arquivos/ids/189751/image-4c10997a05c746f9985f46c29935995a-34101.jpg?v=639307933148930000"
+        },
+        "urls_categorias_muestra": [
+          "https://www.pardo.com.ar/electrodomesticos",
+          "https://www.pardo.com.ar/pequenos-electrodomesticos/pequenos-cocina",
+          "https://www.pardo.com.ar/hogar/bazar/iluminacion/focos",
+          "https://www.pardo.com.ar/jardin/piletas/piletas/estructurales",
+          "https://www.pardo.com.ar/bebes-y-ninos/juguetes/juegos-aire-libre"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "borrachines.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 24,
@@ -105978,468 +106568,6 @@
           "/outdoor-garden/camping.cat",
           "/outdoor-garden/camping/sleeping-equipment.cat",
           "/outdoor-garden/camping/sleeping-equipment/air-beds.cat"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "pardo.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 24,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-2-plazas-serta-nixa-130x190-12471/p",
-          "ean": "7796448067561",
-          "producto": "Sommier y Colchón de Resortes 2 Plazas Serta Nixa 130x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/caja-organizadora-27x15-8x5-5-12005/p",
-          "ean": "7798173040147",
-          "producto": "Caja Organizadora 27x15,8 Cm",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-1-2-plaza-zafiro-imori-100x190-11190/p",
-          "ean": "7796448073258",
-          "producto": "Colchón de Resortes 1 plaza y 1/2 Zafiro Imori 100x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-2-plazas-zafiro-linde-premium-130x190-16319/p",
-          "ean": "7796448081079",
-          "producto": "Colchón de Espuma 2 plazas Zafiro Linde Premium 130x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-en-caja-2-plazas-king-koil-g24-140x190-8265/p",
-          "ean": "7796448989368",
-          "producto": "Colchón compactado de espuma King Koil G24 de 2 plazas 140x190 cm",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-queen-size-zafiro-iridio-160x200-11170/p",
-          "ean": "7796448073333",
-          "producto": "Sommier y Colchón de Resortes Queen Size Zafiro Iridio 160x200",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/aire-acondicionado-portatil-noblex-nxp26hc9bn-frio-calor-2650-w-blanco-45979/p",
-          "ean": "7796962040187",
-          "producto": "Aire Acondicionado Portatil Noblex 2650 W Frio/Calor NXP26HC9BN",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/juego-de-sabanas-1-1-2-plaza-gabby-dollhouse-112180/p?skuId=133215&seller=pinata",
-          "ean": "7796384058371",
-          "producto": "Juego de Sábanas 1 1/2 plaza Gabby DollHouse",
-          "rubro": "Textil y Blanco > Blanco de Dormitorio",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/lampara-led-spot-dicroica-50w-calida-10623/p",
-          "ean": "8718699675578",
-          "eans_asociados": [
-            "8718699675578"
-          ],
-          "producto": "Lampara Led Dicroica Ecohome Philips 50w Cal",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8718699675578": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-1-plaza-y-media-zafiro-jaspe-100x200-14442/p",
-          "ean": "7796448069596",
-          "eans_asociados": [
-            "7796448069596"
-          ],
-          "producto": "Colchón de espuma 1 plaza y media Zafiro Jaspe 100x200",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448069596": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/conjunto-sommier-en-caja-y-colchon-zafiro-express-light-de-2-plazas-140x190-20801/p",
-          "ean": "7796448100077",
-          "eans_asociados": [
-            "7796448100077"
-          ],
-          "producto": "Conjunto Sommier en caja + Colchón compactado Zafiro Light de 2 plazas 140x190 cm",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448100077": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/parlante-aiwa-inalambrico-resistente-al-agua-aw-pp265-6-5w/p",
-          "ean": "7798111355173",
-          "eans_asociados": [
-            "7798111355173"
-          ],
-          "producto": "Parlante Aiwa portatil aw pp265",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798111355173": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/celular-samsung-galaxy-z-fold7-512gb-negro/p",
-          "ean": "8806097432425",
-          "eans_asociados": [
-            "8806097432425"
-          ],
-          "producto": "Celular Galaxy Z Fold7 512 GB Jetblack Samsung",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806097432425": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-1-plaza-zafiro-linde-premium-80x190-16313/p",
-          "ean": "7796448983922",
-          "eans_asociados": [
-            "7796448983922"
-          ],
-          "producto": "Colchón de Espuma 1 plaza Zafiro Linde Premium 80x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448983922": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/sommier-plegable-zafiro-de-2-plazas-140x190-102256/p",
-          "ean": "7796448106987",
-          "eans_asociados": [
-            "7796448106987"
-          ],
-          "producto": "Sommier Plegable Zafiro de 2 plazas 140x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448106987": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/olla-paris-texture-antiadherente-grafito-con-tapa-de-vidrio-18-cm-21-l-103775/p",
-          "ean": "7891112281431",
-          "eans_asociados": [
-            "7891112281431"
-          ],
-          "producto": "Olla Tramontina paris 18 cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891112281431": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-king-size-zafiro-linde-premium-180x200-16315/p",
-          "ean": "7796448081093",
-          "eans_asociados": [
-            "7796448081093"
-          ],
-          "producto": "Colchón de Espuma King Size Zafiro Linde Premium 180x200",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448081093": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/anafe-de-induccion-whirlpool-60-cm-11335/p",
-          "ean": "8003437628627",
-          "eans_asociados": [
-            "8003437628627"
-          ],
-          "producto": "Anafe De Inducción Negro 60 Cm Whirlpool",
-          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8003437628627": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-1-plaza-serta-nixa-80x190-12503/p",
-          "ean": "7796448067622",
-          "eans_asociados": [
-            "7796448067622"
-          ],
-          "producto": "Sommier y Colchón de Resortes 1 Plaza Serta Nixa 80x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448067622": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/caloventor-mod-ptc617-liliana/p",
-          "ean": "7793862008965",
-          "eans_asociados": [
-            "7793862008965"
-          ],
-          "producto": "Caloventor Liliana Forzahot Ptc617",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862008965": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/auriculares-in-ear-c-microfono-philips-taue101bk-00-negro/p",
-          "ean": "4895229100589",
-          "eans_asociados": [
-            "4895229100589"
-          ],
-          "producto": "Auricular Philips In Ear Taue101bk/00",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4895229100589": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/celular-tecno-camon-30s-pro-256gb-8gb-dorado/p",
-          "ean": "4894947036507",
-          "eans_asociados": [
-            "4894947036507"
-          ],
-          "producto": "Tecno Camon 30S Pro Pearl Gold",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4894947036507": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-branson-90x190-12490/p",
-          "ean": "7796448067004",
-          "eans_asociados": [
-            "7796448067004"
-          ],
-          "producto": "Colchón de Resortes 1 Plaza Serta Branson 90x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448067004": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-monett-confort-80x190-12492/p",
-          "ean": "7796448067110",
-          "eans_asociados": [
-            "7796448067110"
-          ],
-          "producto": "Colchón de Resortes 1 Plaza Serta Monett Confort 80x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448067110": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7796448067561",
-          "nombre": "Sommier y Colchón de Resortes 2 Plazas Serta Nixa 130x190",
-          "marca": "Serta",
-          "precio": "928999.00",
-          "cat1": "Colchones",
-          "cat2": "Sommiers",
-          "imagen": "https://pardohogar.vtexassets.com/arquivos/ids/189751/image-4c10997a05c746f9985f46c29935995a-34101.jpg?v=639307933148930000"
-        },
-        "urls_categorias_muestra": [
-          "https://www.pardo.com.ar/electrodomesticos",
-          "https://www.pardo.com.ar/pequenos-electrodomesticos/pequenos-cocina",
-          "https://www.pardo.com.ar/hogar/bazar/iluminacion/focos",
-          "https://www.pardo.com.ar/jardin/piletas/piletas/estructurales",
-          "https://www.pardo.com.ar/bebes-y-ninos/juguetes/juegos-aire-libre"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -116966,6 +117094,383 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "rayueladistribuidor.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/mega-color-jurassic-world/",
+          "ean": "9786313034314",
+          "producto": "Libro para Pintar Jurassic World 96 Páginas Vértice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/appostando-el-corazon/",
+          "ean": "9789878454993",
+          "eans_asociados": [
+            "9789878454993"
+          ],
+          "producto": "Libro Appostando El Corazón - Urano",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878454993": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/vibras-neon-postermania/",
+          "ean": "9789871713936",
+          "eans_asociados": [
+            "9789871713936"
+          ],
+          "producto": "Libro Vibras Neon Postermania Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789871713936": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/flow-pack-imagina-masas-edicion-especial-kuromi-n4/",
+          "ean": "9786313036998",
+          "eans_asociados": [
+            "9786313036998"
+          ],
+          "producto": "Libro Kuromi-pack Imagina Masas Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313036998": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/flow-pack-super-colorea-zootopia-2-edicion-especial_fda25-n2/",
+          "ean": "9786313037421",
+          "eans_asociados": [
+            "9786313037421"
+          ],
+          "producto": "Libro Zootopia 2 Super Colorea Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313037421": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/puguicornio-magica-tienda-de-mascotas/",
+          "ean": "9786313072989",
+          "eans_asociados": [
+            "9786313072989"
+          ],
+          "producto": "Libro Puguicornio-Magica Tienda De Mascotas",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313072989": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/flow-pack-super-colorea-mega-edicion-especial-kuromi-n8/",
+          "ean": "9786313037032",
+          "eans_asociados": [
+            "9786313037032"
+          ],
+          "producto": "Libro Kuromi-super Colorea Mega Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313037032": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/manga-para-colorear-guadal/",
+          "ean": "9789871713530",
+          "eans_asociados": [
+            "9789871713530"
+          ],
+          "producto": "Manga Para Colorear - Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789871713530": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/250-chistes-trabalenguas-y-adivinanzas/",
+          "ean": "9789873993732",
+          "eans_asociados": [
+            "9789873993732"
+          ],
+          "producto": "250 Chistes, Trabalenguas Y Adivinanzas - Guada",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789873993732": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/un-nuevo-mundo-la-sirenita/",
+          "ean": "9789878203317",
+          "eans_asociados": [
+            "9789878203317"
+          ],
+          "producto": "Sirenita, La-un Nuevo Mundo - Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878203317": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/diccionario-de-la-lengua-espanola-santillana/",
+          "ean": "9789504615040",
+          "eans_asociados": [
+            "9789504615040"
+          ],
+          "producto": "Diccionario de la lengua española",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504615040": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/tienda-de-benja-la-col-bano-y-aroma/",
+          "ean": "9786313071883",
+          "eans_asociados": [
+            "9786313071883"
+          ],
+          "producto": "La Tienda De Benja, Libro Con Aroma Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313071883": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/mega-color-peppa-pig/",
+          "ean": "9786313034291",
+          "eans_asociados": [
+            "9786313034291"
+          ],
+          "producto": "Peppa Pig, Mega Color Vertice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313034291": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/simplemente-charli/",
+          "ean": "9789874924643",
+          "eans_asociados": [
+            "9789874924643"
+          ],
+          "producto": "Libro Simplemente Charli Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789874924643": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/pax-menemista/",
+          "ean": "9789500773515",
+          "eans_asociados": [
+            "9789500773515"
+          ],
+          "producto": "Pax Menemista Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500773515": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/mi-libro-favorito-n12-capibara/",
+          "ean": "9786313036950",
+          "eans_asociados": [
+            "9786313036950"
+          ],
+          "producto": "Libro de Actividades Capibara Vértice",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313036950": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rayueladistribuidor.com.ar/producto/cozy-cat-3-pequenas-alegrias/",
+          "ean": "9789504994879",
+          "eans_asociados": [
+            "9789504994879"
+          ],
+          "producto": "Libro Cozy Cat 3 Pequeñas Alegrias Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504994879": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "9786313034314",
+          "nombre": "MEGA COLOR JURASSIC WORLD",
+          "marca": "Rayuela Libros Distribuidor",
+          "precio": "8990.00",
+          "cat1": "INFANTIL",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://rayueladistribuidor.com.ar/categoria-producto/infantil/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "doan.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 16,
@@ -117510,362 +118015,6 @@
         "urls_categorias_muestra": [
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/",
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/bebes-y-primera-infancia/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "rayueladistribuidor.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/mega-color-jurassic-world/",
-          "ean": "9786313034314",
-          "producto": "Libro para Pintar Jurassic World 96 Páginas Vértice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/appostando-el-corazon/",
-          "ean": "9789878454993",
-          "eans_asociados": [
-            "9789878454993"
-          ],
-          "producto": "Libro Appostando El Corazón - Urano",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878454993": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/vibras-neon-postermania/",
-          "ean": "9789871713936",
-          "eans_asociados": [
-            "9789871713936"
-          ],
-          "producto": "Libro Vibras Neon Postermania Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789871713936": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/flow-pack-imagina-masas-edicion-especial-kuromi-n4/",
-          "ean": "9786313036998",
-          "eans_asociados": [
-            "9786313036998"
-          ],
-          "producto": "Libro Kuromi-pack Imagina Masas Vertice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786313036998": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/flow-pack-super-colorea-zootopia-2-edicion-especial_fda25-n2/",
-          "ean": "9786313037421",
-          "eans_asociados": [
-            "9786313037421"
-          ],
-          "producto": "Libro Zootopia 2 Super Colorea Vertice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786313037421": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/puguicornio-magica-tienda-de-mascotas/",
-          "ean": "9786313072989",
-          "eans_asociados": [
-            "9786313072989"
-          ],
-          "producto": "Libro Puguicornio-Magica Tienda De Mascotas",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786313072989": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/flow-pack-super-colorea-mega-edicion-especial-kuromi-n8/",
-          "ean": "9786313037032",
-          "eans_asociados": [
-            "9786313037032"
-          ],
-          "producto": "Libro Kuromi-super Colorea Mega Vertice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786313037032": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/manga-para-colorear-guadal/",
-          "ean": "9789871713530",
-          "eans_asociados": [
-            "9789871713530"
-          ],
-          "producto": "Manga Para Colorear - Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789871713530": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/250-chistes-trabalenguas-y-adivinanzas/",
-          "ean": "9789873993732",
-          "eans_asociados": [
-            "9789873993732"
-          ],
-          "producto": "250 Chistes, Trabalenguas Y Adivinanzas - Guada",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789873993732": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/un-nuevo-mundo-la-sirenita/",
-          "ean": "9789878203317",
-          "eans_asociados": [
-            "9789878203317"
-          ],
-          "producto": "Sirenita, La-un Nuevo Mundo - Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878203317": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/diccionario-de-la-lengua-espanola-santillana/",
-          "ean": "9789504615040",
-          "eans_asociados": [
-            "9789504615040"
-          ],
-          "producto": "Diccionario de la lengua española",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789504615040": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/tienda-de-benja-la-col-bano-y-aroma/",
-          "ean": "9786313071883",
-          "eans_asociados": [
-            "9786313071883"
-          ],
-          "producto": "La Tienda De Benja, Libro Con Aroma Market Self",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786313071883": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/mega-color-peppa-pig/",
-          "ean": "9786313034291",
-          "eans_asociados": [
-            "9786313034291"
-          ],
-          "producto": "Peppa Pig, Mega Color Vertice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786313034291": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/simplemente-charli/",
-          "ean": "9789874924643",
-          "eans_asociados": [
-            "9789874924643"
-          ],
-          "producto": "Libro Simplemente Charli Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789874924643": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/pax-menemista/",
-          "ean": "9789500773515",
-          "eans_asociados": [
-            "9789500773515"
-          ],
-          "producto": "Pax Menemista Market Self",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789500773515": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://rayueladistribuidor.com.ar/producto/mi-libro-favorito-n12-capibara/",
-          "ean": "9786313036950",
-          "eans_asociados": [
-            "9786313036950"
-          ],
-          "producto": "Libro de Actividades Capibara Vértice",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786313036950": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "9786313034314",
-          "nombre": "MEGA COLOR JURASSIC WORLD",
-          "marca": "Rayuela Libros Distribuidor",
-          "precio": "8990.00",
-          "cat1": "INFANTIL",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://rayueladistribuidor.com.ar/categoria-producto/infantil/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -152338,6 +152487,331 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "mercadodelago.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mercadodelago.com.ar/producto/yogurisimo-griego-natural-con-granola-168gr/",
+          "ean": "7791337010093",
+          "producto": "Yogur Sabor Natural con Granola Griego 168 Grs Yogurisimo Yogur Griego Granola X 168 Grs Yogurísimo",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadodelago.com.ar/producto/palitos-salados-pehuamar-165gr/",
+          "ean": "7790310985380",
+          "producto": "Palitos Salados Pehuamar X 165 Gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadodelago.com.ar/producto/leche-en-polvo-descremada-200cc/",
+          "ean": "7790742436207",
+          "producto": "Leche En Polvo La Serenisima Descremada 200 G",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadodelago.com.ar/producto/stella-artois-lata-473cc-six-pack/",
+          "ean": "7792798010684",
+          "eans_asociados": [
+            "7792798010684"
+          ],
+          "producto": "Cerveza Rubia x 6 Un 473 Cc Stella Artois",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792798010684": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadodelago.com.ar/producto/danbo-feteado-dona-aurora-170g/",
+          "ean": "7798099130991",
+          "eans_asociados": [
+            "7798099130991"
+          ],
+          "producto": "Queso danbo Doña Aurora feteado 170 g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798099130991": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadodelago.com.ar/producto/gin-bosque/",
+          "ean": "7792798012497",
+          "eans_asociados": [
+            "7792798012497"
+          ],
+          "producto": "Gin Bosque 500 cc",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792798012497": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadodelago.com.ar/producto/papas-steakhouse-simplot-700gr/",
+          "ean": "7798304851468",
+          "eans_asociados": [
+            "7798304851468"
+          ],
+          "producto": "Papas Fritas Steakhouse 700 Grs Simplot",
+          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798304851468": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7791337010093",
+          "nombre": "Yogurisimo Griego Natural Con Granola",
+          "marca": "",
+          "precio": "",
+          "cat1": "Lacteos y Productos Frescos",
+          "cat2": "Lácteos",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://mercadodelago.com.ar/categoria-producto/lacteos-y-productos-frescos/",
+          "https://mercadodelago.com.ar/categoria-producto/lacteos-y-productos-frescos/lacteos/",
+          "https://mercadodelago.com.ar/categoria-producto/desayuno-y-merienda/",
+          "https://mercadodelago.com.ar/categoria-producto/almacen/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "martinezescalada.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.martinezescalada.com.ar/adhesivos/1318-poxipol-10-min-14-ml-7790400014525.html",
+          "ean": "7790400014525",
+          "eans_asociados": [
+            "7790400014525"
+          ],
+          "producto": "Adhesivo Poxipol Tipo Ii Metalico Gris Articulo Ii St1452",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790400014525": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.martinezescalada.com.ar/adhesivos/876-poxi-ran-pomo-45-ml-7794122013088.html",
+          "ean": "7794122013088",
+          "eans_asociados": [
+            "7794122013088"
+          ],
+          "producto": "Adhesivo Poxi-ran Sin Tolueno St02236 Pmo 50 Ml",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7794122013088": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.martinezescalada.com.ar/adhesivos/1130-poxipol-10-min-transparente-14-ml-7790400014532.html",
+          "ean": "7790400014532",
+          "eans_asociados": [
+            "7790400014532"
+          ],
+          "producto": "Adhesivo Poxipol Articulo Ii St1453",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790400014532": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.martinezescalada.com.ar/mangueras-de-riego/4144-manguera-de-riego-kit-fluo-amarilla-12-x-15-mt-tecnocom-7798035965229.html",
+          "ean": "7798035965229",
+          "eans_asociados": [
+            "7798035965229"
+          ],
+          "producto": "Manguera Flúo Trenzada 15mts + kit De Riego-15 Metros-cja",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798035965229": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.martinezescalada.com.ar/lubricantes/1800-wd-40-aerosol-chico-155-cm3-7790400021806.html",
+          "ean": "7790400021806",
+          "eans_asociados": [
+            "7790400021806"
+          ],
+          "producto": "Lubricante WD40 155 g",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790400021806": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.martinezescalada.com.ar/espumas-y-siliconas/1229-espuma-poliuretano-pu-1-500-500-ml-4006209947272.html",
+          "ean": "4006209947272",
+          "eans_asociados": [
+            "4006209947272"
+          ],
+          "producto": "Espuma poliuretanica Fischer 500ml",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "4006209947272": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.martinezescalada.com.ar/equipamiento-de-taller/1316-destornillador-plano-conico-6-x-100-mm-7798172002153.html",
+          "ean": "7798172002153",
+          "eans_asociados": [
+            "7798172002153"
+          ],
+          "producto": "Detornillador Biassoni Plano 6 X 100 992072",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798172002153": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790400014525",
+          "nombre": "Poxipol 10 Min. 14 Ml. Poxipol",
+          "marca": "POXIPOL",
+          "precio": "5396.93",
+          "cat1": "Ferretería",
+          "cat2": "Adhesivos y Selladores",
+          "imagen": "https://media3.martinezescalada.com.ar/1247-home_default/poxipol-10-min-14-ml.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.martinezescalada.com.ar/3110-alicates-y-pinzas",
+          "https://www.martinezescalada.com.ar/3277-productos-siderurgicos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "icbc.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 6,
@@ -153298,132 +153772,6 @@
         },
         "urls_categorias_muestra": [
           "https://deephouse.com.ar/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "mercadodelago.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://mercadodelago.com.ar/producto/yogurisimo-griego-natural-con-granola-168gr/",
-          "ean": "7791337010093",
-          "producto": "Yogur Sabor Natural con Granola Griego 168 Grs Yogurisimo Yogur Griego Granola X 168 Grs Yogurísimo",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadodelago.com.ar/producto/palitos-salados-pehuamar-165gr/",
-          "ean": "7790310985380",
-          "producto": "Palitos Salados Pehuamar X 165 Gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadodelago.com.ar/producto/leche-en-polvo-descremada-200cc/",
-          "ean": "7790742436207",
-          "producto": "Leche En Polvo La Serenisima Descremada 200 G",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadodelago.com.ar/producto/stella-artois-lata-473cc-six-pack/",
-          "ean": "7792798010684",
-          "eans_asociados": [
-            "7792798010684"
-          ],
-          "producto": "Cerveza Rubia x 6 Un 473 Cc Stella Artois",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792798010684": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadodelago.com.ar/producto/danbo-feteado-dona-aurora-170g/",
-          "ean": "7798099130991",
-          "eans_asociados": [
-            "7798099130991"
-          ],
-          "producto": "Queso danbo Doña Aurora feteado 170 g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798099130991": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadodelago.com.ar/producto/gin-bosque/",
-          "ean": "7792798012497",
-          "eans_asociados": [
-            "7792798012497"
-          ],
-          "producto": "Gin Bosque 500 cc",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792798012497": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7791337010093",
-          "nombre": "Yogurisimo Griego Natural Con Granola",
-          "marca": "",
-          "precio": "",
-          "cat1": "Lacteos y Productos Frescos",
-          "cat2": "Lácteos",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://mercadodelago.com.ar/categoria-producto/lacteos-y-productos-frescos/",
-          "https://mercadodelago.com.ar/categoria-producto/lacteos-y-productos-frescos/lacteos/",
-          "https://mercadodelago.com.ar/categoria-producto/desayuno-y-merienda/",
-          "https://mercadodelago.com.ar/categoria-producto/almacen/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -156128,30 +156476,32 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "martinezescalada.com.ar",
-      "plataforma": "PrestaShop",
+      "dominio": "brandfactory.co.uk",
+      "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 6,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
-        "Meta tag"
+        "Meta tag",
+        "Texto visible HTML"
       ],
       "urls_muestra": [
         {
-          "url": "https://www.martinezescalada.com.ar/adhesivos/1318-poxipol-10-min-14-ml-7790400014525.html",
-          "ean": "7790400014525",
+          "url": "https://www.brandfactory.co.uk/product/baci-original-dark-tube-3pk-37-5g/",
+          "ean": "8000300388893",
           "eans_asociados": [
-            "7790400014525"
+            "8000300388893"
           ],
-          "producto": "Adhesivo Poxipol Tipo Ii Metalico Gris Articulo Ii St1452",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "producto": "Bombones 42,9 Grs x 3 Un Baci",
+          "rubro": "Almacén > Golosinas y Chocolates",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7790400014525": {
+            "8000300388893": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -156159,20 +156509,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.martinezescalada.com.ar/adhesivos/876-poxi-ran-pomo-45-ml-7794122013088.html",
-          "ean": "7794122013088",
+          "url": "https://www.brandfactory.co.uk/product/mutti-passata-400g/",
+          "ean": "8005110630408",
           "eans_asociados": [
-            "7794122013088"
+            "8005110630408"
           ],
-          "producto": "Adhesivo Poxi-ran Sin Tolueno St02236 Pmo 50 Ml",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "producto": "Pure De Tomate Mutti Passata 400 Gr",
+          "rubro": "Almacén > Salsas y Tomates",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7794122013088": {
+            "8005110630408": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -156180,20 +156531,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.martinezescalada.com.ar/adhesivos/1130-poxipol-10-min-transparente-14-ml-7790400014532.html",
-          "ean": "7790400014532",
+          "url": "https://www.brandfactory.co.uk/product/la-moiisana-farfalle-rigate-500g/",
+          "ean": "8004690106600",
           "eans_asociados": [
-            "7790400014532"
+            "8004690106600"
           ],
-          "producto": "Adhesivo Poxipol Articulo Ii St1453",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "producto": "Fideos La Molisana Farfalle Rigate 500 Gr",
+          "rubro": "Almacén > Pastas Secas",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7790400014532": {
+            "8004690106600": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -156201,20 +156553,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.martinezescalada.com.ar/mangueras-de-riego/4144-manguera-de-riego-kit-fluo-amarilla-12-x-15-mt-tecnocom-7798035965229.html",
-          "ean": "7798035965229",
+          "url": "https://www.brandfactory.co.uk/product/diablo-135g-butter-cookies/",
+          "ean": "5060309490266",
           "eans_asociados": [
-            "7798035965229"
+            "5060309490266"
           ],
-          "producto": "Manguera Flúo Trenzada 15mts + kit De Riego-15 Metros-cja",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "producto": "Galletitas De Manteca Sin Azucar X 135 Grs Diablo",
+          "rubro": "Almacén > Galletitas y Bizcochos",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7798035965229": {
+            "5060309490266": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -156222,20 +156575,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.martinezescalada.com.ar/lubricantes/1800-wd-40-aerosol-chico-155-cm3-7790400021806.html",
-          "ean": "7790400021806",
+          "url": "https://www.brandfactory.co.uk/product/chupa-chups-watermelon-345ml/",
+          "ean": "8801069415376",
           "eans_asociados": [
-            "7790400021806"
+            "8801069415376"
           ],
-          "producto": "Lubricante WD40 155 g",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "producto": "Gaseosa Sandia X 345 Ml Chupa Chups",
+          "rubro": "Bebidas > Gaseosas",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7790400021806": {
+            "8801069415376": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -156243,20 +156597,21 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.martinezescalada.com.ar/espumas-y-siliconas/1229-espuma-poliuretano-pu-1-500-500-ml-4006209947272.html",
-          "ean": "4006209947272",
+          "url": "https://www.brandfactory.co.uk/product/illy-250g-arabica-sel-ethiopia-beans/",
+          "ean": "8003753970066",
           "eans_asociados": [
-            "4006209947272"
+            "8003753970066"
           ],
-          "producto": "Espuma poliuretanica Fischer 500ml",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "producto": "Café En Granos Illy Monoarabica Brazil 250 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
-            "Meta tag"
+            "Meta tag",
+            "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "4006209947272": {
+            "8003753970066": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -156267,19 +156622,22 @@
       "analisis_gemini": {
         "es_tienda_real": true,
         "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
+        "estrategia_recomendada": "json_ld",
         "campos_detectados": {
-          "ean": "7790400014525",
-          "nombre": "Poxipol 10 Min. 14 Ml. Poxipol",
-          "marca": "POXIPOL",
-          "precio": "5396.93",
-          "cat1": "Ferretería",
-          "cat2": "Adhesivos y Selladores",
-          "imagen": "https://media3.martinezescalada.com.ar/1247-home_default/poxipol-10-min-14-ml.jpg"
+          "ean": "8000300388893",
+          "nombre": "BACI ORIGINAL DARK TUBE 3PK 37.5G",
+          "marca": "Baci",
+          "precio": "0.00",
+          "cat1": "Chocolates, Sweets, Mints & Chewing Gum",
+          "cat2": "Seasonal Confectionery & Biscuits",
+          "imagen": "https://s3.eu-west-2.amazonaws.com/brandfactory.co.uk/2026/06/8000300388893-1.webp"
         },
         "urls_categorias_muestra": [
-          "https://www.martinezescalada.com.ar/3110-alicates-y-pinzas",
-          "https://www.martinezescalada.com.ar/3277-productos-siderurgicos"
+          "/product-category/chocolates-sweets-mints-chewing-gum/",
+          "/product-category/biscuits-cereal-bars-cakes",
+          "/product-category/seasonal-confectionery-biscuits",
+          "/product-category/breakfast-cereals",
+          "/product-category/hot-drinks"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -159401,151 +159759,6 @@
         },
         "urls_categorias_muestra": [
           "https://lanacmayorista.com.ar/pastas__tapas_y_panificados_orali_productos_sin_tacc___0-8-12-67-0.htm"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "brandfactory.co.uk",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.brandfactory.co.uk/product/baci-original-dark-tube-3pk-37-5g/",
-          "ean": "8000300388893",
-          "eans_asociados": [
-            "8000300388893"
-          ],
-          "producto": "Bombones 42,9 Grs x 3 Un Baci",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8000300388893": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.brandfactory.co.uk/product/mutti-passata-400g/",
-          "ean": "8005110630408",
-          "eans_asociados": [
-            "8005110630408"
-          ],
-          "producto": "Pure De Tomate Mutti Passata 400 Gr",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8005110630408": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.brandfactory.co.uk/product/la-moiisana-farfalle-rigate-500g/",
-          "ean": "8004690106600",
-          "eans_asociados": [
-            "8004690106600"
-          ],
-          "producto": "Fideos La Molisana Farfalle Rigate 500 Gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8004690106600": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.brandfactory.co.uk/product/diablo-135g-butter-cookies/",
-          "ean": "5060309490266",
-          "eans_asociados": [
-            "5060309490266"
-          ],
-          "producto": "Galletitas De Manteca Sin Azucar X 135 Grs Diablo",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5060309490266": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.brandfactory.co.uk/product/chupa-chups-watermelon-345ml/",
-          "ean": "8801069415376",
-          "eans_asociados": [
-            "8801069415376"
-          ],
-          "producto": "Gaseosa Sandia X 345 Ml Chupa Chups",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8801069415376": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8000300388893",
-          "nombre": "BACI ORIGINAL DARK TUBE 3PK 37.5G",
-          "marca": "Baci",
-          "precio": "0.00",
-          "cat1": "Chocolates, Sweets, Mints & Chewing Gum",
-          "cat2": "Seasonal Confectionery & Biscuits",
-          "imagen": "https://s3.eu-west-2.amazonaws.com/brandfactory.co.uk/2026/06/8000300388893-1.webp"
-        },
-        "urls_categorias_muestra": [
-          "/product-category/chocolates-sweets-mints-chewing-gum/",
-          "/product-category/biscuits-cereal-bars-cakes",
-          "/product-category/seasonal-confectionery-biscuits",
-          "/product-category/breakfast-cereals",
-          "/product-category/hot-drinks"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -552249,6 +552462,419 @@
       ],
       "evidencia_ean": {
         "7793862013983": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://mercadodelago.com.ar/producto/papas-steakhouse-simplot-700gr/",
+      "dominio": "mercadodelago.com.ar",
+      "dominio_raiz": "mercadodelago.com.ar",
+      "ean_buscado": "7798304851468",
+      "producto_referencia": "Papas Fritas Steakhouse 700 Grs Simplot",
+      "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798304851468"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798304851468",
+          "producto": "Papas Fritas Steakhouse 700 Grs Simplot",
+          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798304851468": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.martinezescalada.com.ar/equipamiento-de-taller/1316-destornillador-plano-conico-6-x-100-mm-7798172002153.html",
+      "dominio": "www.martinezescalada.com.ar",
+      "dominio_raiz": "martinezescalada.com.ar",
+      "ean_buscado": "7798172002153",
+      "producto_referencia": "Detornillador Biassoni Plano 6 X 100 992072",
+      "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798172002153"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798172002153",
+          "producto": "Detornillador Biassoni Plano 6 X 100 992072",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798172002153": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.brandfactory.co.uk/product/illy-250g-arabica-sel-ethiopia-beans/",
+      "dominio": "www.brandfactory.co.uk",
+      "dominio_raiz": "brandfactory.co.uk",
+      "ean_buscado": "8003753970066",
+      "producto_referencia": "Café En Granos Illy Monoarabica Brazil 250 Gr",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8003753970066"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8003753970066",
+          "producto": "Café En Granos Illy Monoarabica Brazil 250 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8003753970066": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://elahorroonline.com.ar/producto/vino-dada-6-honey/",
+      "dominio": "elahorroonline.com.ar",
+      "dominio_raiz": "elahorroonline.com.ar",
+      "ean_buscado": "7791540050251",
+      "producto_referencia": "Vino blanco Honey Dadá 750 ml",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791540050251"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791540050251",
+          "producto": "Vino blanco Honey Dadá 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791540050251": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/vino-dada-6-honey-750ml",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7791540050251",
+      "producto_referencia": "Vino blanco Honey Dadá 750 ml",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791540050251"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791540050251",
+          "producto": "Vino blanco Honey Dadá 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791540050251": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://distribuidoranimax.com.ar/producto/dada-1-honey-750-ml/",
+      "dominio": "distribuidoranimax.com.ar",
+      "dominio_raiz": "distribuidoranimax.com.ar",
+      "ean_buscado": "7791540050251",
+      "producto_referencia": "Vino blanco Honey Dadá 750 ml",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791540050251"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791540050251",
+          "producto": "Vino blanco Honey Dadá 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791540050251": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/9789504994879/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9789504994879",
+      "producto_referencia": "Libro Cozy Cat 3 Pequeñas Alegrias Planeta",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789504994879"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789504994879",
+          "producto": "Libro Cozy Cat 3 Pequeñas Alegrias Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789504994879": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cuspide.com/producto/cozy-cat-3-pequenas-alegrias/",
+      "dominio": "cuspide.com",
+      "dominio_raiz": "cuspide.com",
+      "ean_buscado": "9789504994879",
+      "producto_referencia": "Libro Cozy Cat 3 Pequeñas Alegrias Planeta",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789504994879"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789504994879",
+          "producto": "Libro Cozy Cat 3 Pequeñas Alegrias Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789504994879": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://rayueladistribuidor.com.ar/producto/cozy-cat-3-pequenas-alegrias/",
+      "dominio": "rayueladistribuidor.com.ar",
+      "dominio_raiz": "rayueladistribuidor.com.ar",
+      "ean_buscado": "9789504994879",
+      "producto_referencia": "Libro Cozy Cat 3 Pequeñas Alegrias Planeta",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789504994879"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789504994879",
+          "producto": "Libro Cozy Cat 3 Pequeñas Alegrias Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789504994879": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.pardo.com.ar/juego-de-cubierto-tramontina-new-kolor-25-piezas-acero-inox-negro/p",
+      "dominio": "www.pardo.com.ar",
+      "dominio_raiz": "pardo.com.ar",
+      "ean_buscado": "7891112194458",
+      "producto_referencia": "Juego Cubiertoscubiertera Tramontina",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7891112194458"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7891112194458",
+          "producto": "Juego Cubiertoscubiertera Tramontina",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7891112194458": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
