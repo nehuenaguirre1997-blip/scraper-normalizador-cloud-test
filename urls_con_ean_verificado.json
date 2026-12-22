@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T17:36:15.726286+00:00",
-  "total_eans_buscados": 23120,
-  "total_urls_candidatas_visitadas": 105048,
-  "total_urls_con_ean_verificado": 10626,
+  "updated_at": "2026-12-22T17:50:43.228421+00:00",
+  "total_eans_buscados": 23159,
+  "total_urls_candidatas_visitadas": 105228,
+  "total_urls_con_ean_verificado": 10635,
   "total_tiendas_distintas": 1388,
   "total_urls_en_revision": 172,
   "total_urls_descartadas": 1738,
@@ -10514,7 +10514,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 255,
+      "cantidad_urls_verificadas": 256,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -15051,6 +15051,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/granadina-cusenier-750ml",
+          "ean": "7792410128803",
+          "eans_asociados": [
+            "7792410128803"
+          ],
+          "producto": "Granadina Cusenier x 750cc",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792410128803": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -17312,7 +17334,7 @@
     {
       "dominio": "nadirlibros.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 196,
+      "cantidad_urls_verificadas": 197,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -21406,6 +21428,28 @@
           ],
           "evidencia_ean": {
             "9789502818177": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/el-crescendo-del-dragon-la-sinfonia-del-unicornio-2/",
+          "ean": "9789504968955",
+          "eans_asociados": [
+            "9789504968955"
+          ],
+          "producto": "Libro El Crescendo Del Dragon Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504968955": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -38882,7 +38926,7 @@
     {
       "dominio": "mishkaobjetos.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 126,
+      "cantidad_urls_verificadas": 127,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -41380,6 +41424,27 @@
             }
           },
           "tiene_precio_visible": false
+        },
+        {
+          "url": "https://mishkaobjetos.com/producto/colador-de-acero-inoxidable-y-silicona-cream-22-5-cm",
+          "ean": "7799059062406",
+          "eans_asociados": [
+            "7799059062406"
+          ],
+          "producto": "Colador De Acero Inoxidable Y Silicona Cream",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799059062406": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": false
         }
       ],
       "analisis_gemini": {
@@ -41402,7 +41467,7 @@
     {
       "dominio": "farmaciasnatal.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 122,
+      "cantidad_urls_verificadas": 123,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -43738,6 +43803,28 @@
           ],
           "evidencia_ean": {
             "7798140259992": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciasnatal.com.ar/productos/7899706115377/",
+          "ean": "7899706115377",
+          "eans_asociados": [
+            "7899706115377"
+          ],
+          "producto": "Coloración Nutrisse Permanente 73",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899706115377": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -119968,6 +120055,451 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciasred.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 20,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-permanente-cor-intensa-tono-646-WS3104559",
+          "ean": "7509552940497",
+          "producto": "Coloracion Cor Intensa Tono 6.46",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/bolsa-para-agua-caliente-mapa-tapa-rosca-con-funda-WS3415711",
+          "ean": "7794440014088",
+          "eans_asociados": [
+            "7794440014088"
+          ],
+          "producto": "Bolsa P/agua Caliente Virulana",
+          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794440014088": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/nosotras-protectores-diarios-multiestilo-100-unidades-WS1946883",
+          "ean": "7790770601363",
+          "eans_asociados": [
+            "7790770601363"
+          ],
+          "producto": "Protec Diario Nosotras Extrc Seda Multi",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790770601363": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/carefree-protectores-diarios-sin-perfume-20-unidades-WS1967593",
+          "ean": "7790010569798",
+          "eans_asociados": [
+            "7790010569798"
+          ],
+          "producto": "Protectores Diarios Carefree® Protección Original X 20 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010569798": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-nutrisse-clasico-tono-63-caramelo-dorado-WS1905792",
+          "ean": "7804960008105",
+          "eans_asociados": [
+            "7804960008105"
+          ],
+          "producto": "Coloracion Nutrisse Permanente 63 Caramel Caja 1 U",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804960008105": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-nutrisse-clasico-tono-41-cafe-delicia-WS1908093",
+          "ean": "7898587761161",
+          "eans_asociados": [
+            "7898587761161"
+          ],
+          "producto": "Coloración Nutrisse Permanente 44",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7898587761161": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/lux-jabon-en-barra-vainilla-cremoso-120-gr-WS3086206",
+          "ean": "7791293050782",
+          "eans_asociados": [
+            "7791293050782"
+          ],
+          "producto": "Jabón En Barra Flor De Vainilla 120 Grs Lux",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293050782": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/shampoo-johnsons-baby-cabello-claro-200-ml-WS3104666",
+          "ean": "7790010008877",
+          "eans_asociados": [
+            "7790010008877"
+          ],
+          "producto": "Shampoo Manzanilla Johnson's Baby 200 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010008877": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/leche-infantil-nido-3-crecimiento-liquida-x-200-ml-WS2710420",
+          "ean": "7613036915977",
+          "eans_asociados": [
+            "7613036915977"
+          ],
+          "producto": "Leche Fluida Nido 3 - 200 Ml",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7613036915977": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/curitas-apositos-adhesivos-frozen-ii-20-unidades-WS1906803",
+          "ean": "7501054542896",
+          "eans_asociados": [
+            "7501054542896"
+          ],
+          "producto": "Apósitos adhesivos Curitas Frozen II para niños 20 uni",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501054542896": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/pantene-shampoo-bambu-200-ml-WS1907131",
+          "ean": "7500435212441",
+          "eans_asociados": [
+            "7500435212441"
+          ],
+          "producto": "Shampoo Pantene Pro-v Bambú 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435212441": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-nutrisse-clasico-tono-40-moca-WS1908180",
+          "ean": "7899706115025",
+          "eans_asociados": [
+            "7899706115025"
+          ],
+          "producto": "Tintura permanente Garnier Nutrisse tono 40 1 u",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899706115025": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/espadol-jabon-original-80-gr-WS1905783",
+          "ean": "7791130038034",
+          "eans_asociados": [
+            "7791130038034"
+          ],
+          "producto": "Nuevo Espadol Jabón Antibacterial Elimina 99,9 % Original X1 80 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791130038034": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/eatwell-mix-tropical-40g-WS1906709",
+          "ean": "7798363350353",
+          "eans_asociados": [
+            "7798363350353"
+          ],
+          "producto": "Mix Tropical 40 Gr Eatwell",
+          "rubro": "Almacén > Frutos Secos y Semillas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798363350353": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/tratamiento-capilar-herbal-essences-oleo-babosa-oleo-de-argan-x-100-ml-WS2369623",
+          "ean": "7500435171212",
+          "eans_asociados": [
+            "7500435171212"
+          ],
+          "producto": "Tratamiento Herbal Essences Argan 400ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435171212": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/acondicionador-elvive-oleo-extraordinario-rizos-200ml-WS1906197",
+          "ean": "7509552914535",
+          "eans_asociados": [
+            "7509552914535"
+          ],
+          "producto": "Acondicionador Elvive Rizos Hidr 200ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552914535": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/tena-toallas-medium-para-mujer-30-unidades-WS1946878",
+          "ean": "7702026192341",
+          "eans_asociados": [
+            "7702026192341"
+          ],
+          "producto": "Toalla Tena discreet medium x 30 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7702026192341": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/calipso-toalla-femenina-normal-16-unidades-WS1946860",
+          "ean": "7790770003143",
+          "eans_asociados": [
+            "7790770003143"
+          ],
+          "producto": "Toallas Femeninas Calipso Plus Toalla Calipso Normal X 16 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790770003143": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/dentifix-crema-adhesiva-20-gr-extra-fuerte-WS1962622",
+          "ean": "7798097320158",
+          "eans_asociados": [
+            "7798097320158"
+          ],
+          "producto": "Crema Adhesiva Dentifix Extra Fuerte 20g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798097320158": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-nutrisse-clasico-tono-73-miel-WS1910670",
+          "ean": "7899706115377",
+          "eans_asociados": [
+            "7899706115377"
+          ],
+          "producto": "Coloración Nutrisse Permanente 73",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899706115377": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7509552940497",
+          "nombre": "Kit Tintura Permanente Cor Intensa Tono 6.46",
+          "marca": "Cor Intensa",
+          "precio": "11690.00",
+          "cat1": "Tinturas & Coloración",
+          "cat2": "",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_6c79a892b657411d90cb5816662cc7f8_638742737384163779_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/cuidado-personal-PC35453",
+          "/shop/maquillaje-PC35462",
+          "/shop/bienestar-sexual-PC35856",
+          "/shop/perfumes-fragancias-PC35465",
+          "/shop/mama-bebe-PC35493"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "libreriapincelada.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 19,
@@ -120404,430 +120936,6 @@
           "https://libreriapincelada.com.ar/escolar1/",
           "https://libreriapincelada.com.ar/escolar1/cartucheras/",
           "https://libreriapincelada.com.ar/libros/libros-educativos1/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmaciasred.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 19,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-permanente-cor-intensa-tono-646-WS3104559",
-          "ean": "7509552940497",
-          "producto": "Coloracion Cor Intensa Tono 6.46",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/bolsa-para-agua-caliente-mapa-tapa-rosca-con-funda-WS3415711",
-          "ean": "7794440014088",
-          "eans_asociados": [
-            "7794440014088"
-          ],
-          "producto": "Bolsa P/agua Caliente Virulana",
-          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794440014088": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/nosotras-protectores-diarios-multiestilo-100-unidades-WS1946883",
-          "ean": "7790770601363",
-          "eans_asociados": [
-            "7790770601363"
-          ],
-          "producto": "Protec Diario Nosotras Extrc Seda Multi",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790770601363": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/carefree-protectores-diarios-sin-perfume-20-unidades-WS1967593",
-          "ean": "7790010569798",
-          "eans_asociados": [
-            "7790010569798"
-          ],
-          "producto": "Protectores Diarios Carefree® Protección Original X 20 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010569798": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-nutrisse-clasico-tono-63-caramelo-dorado-WS1905792",
-          "ean": "7804960008105",
-          "eans_asociados": [
-            "7804960008105"
-          ],
-          "producto": "Coloracion Nutrisse Permanente 63 Caramel Caja 1 U",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7804960008105": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-nutrisse-clasico-tono-41-cafe-delicia-WS1908093",
-          "ean": "7898587761161",
-          "eans_asociados": [
-            "7898587761161"
-          ],
-          "producto": "Coloración Nutrisse Permanente 44",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7898587761161": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/lux-jabon-en-barra-vainilla-cremoso-120-gr-WS3086206",
-          "ean": "7791293050782",
-          "eans_asociados": [
-            "7791293050782"
-          ],
-          "producto": "Jabón En Barra Flor De Vainilla 120 Grs Lux",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293050782": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/shampoo-johnsons-baby-cabello-claro-200-ml-WS3104666",
-          "ean": "7790010008877",
-          "eans_asociados": [
-            "7790010008877"
-          ],
-          "producto": "Shampoo Manzanilla Johnson's Baby 200 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010008877": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/leche-infantil-nido-3-crecimiento-liquida-x-200-ml-WS2710420",
-          "ean": "7613036915977",
-          "eans_asociados": [
-            "7613036915977"
-          ],
-          "producto": "Leche Fluida Nido 3 - 200 Ml",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7613036915977": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/curitas-apositos-adhesivos-frozen-ii-20-unidades-WS1906803",
-          "ean": "7501054542896",
-          "eans_asociados": [
-            "7501054542896"
-          ],
-          "producto": "Apósitos adhesivos Curitas Frozen II para niños 20 uni",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7501054542896": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/pantene-shampoo-bambu-200-ml-WS1907131",
-          "ean": "7500435212441",
-          "eans_asociados": [
-            "7500435212441"
-          ],
-          "producto": "Shampoo Pantene Pro-v Bambú 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435212441": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-nutrisse-clasico-tono-40-moca-WS1908180",
-          "ean": "7899706115025",
-          "eans_asociados": [
-            "7899706115025"
-          ],
-          "producto": "Tintura permanente Garnier Nutrisse tono 40 1 u",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7899706115025": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/espadol-jabon-original-80-gr-WS1905783",
-          "ean": "7791130038034",
-          "eans_asociados": [
-            "7791130038034"
-          ],
-          "producto": "Nuevo Espadol Jabón Antibacterial Elimina 99,9 % Original X1 80 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791130038034": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/eatwell-mix-tropical-40g-WS1906709",
-          "ean": "7798363350353",
-          "eans_asociados": [
-            "7798363350353"
-          ],
-          "producto": "Mix Tropical 40 Gr Eatwell",
-          "rubro": "Almacén > Frutos Secos y Semillas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798363350353": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/tratamiento-capilar-herbal-essences-oleo-babosa-oleo-de-argan-x-100-ml-WS2369623",
-          "ean": "7500435171212",
-          "eans_asociados": [
-            "7500435171212"
-          ],
-          "producto": "Tratamiento Herbal Essences Argan 400ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435171212": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/acondicionador-elvive-oleo-extraordinario-rizos-200ml-WS1906197",
-          "ean": "7509552914535",
-          "eans_asociados": [
-            "7509552914535"
-          ],
-          "producto": "Acondicionador Elvive Rizos Hidr 200ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552914535": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/tena-toallas-medium-para-mujer-30-unidades-WS1946878",
-          "ean": "7702026192341",
-          "eans_asociados": [
-            "7702026192341"
-          ],
-          "producto": "Toalla Tena discreet medium x 30 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7702026192341": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/calipso-toalla-femenina-normal-16-unidades-WS1946860",
-          "ean": "7790770003143",
-          "eans_asociados": [
-            "7790770003143"
-          ],
-          "producto": "Toallas Femeninas Calipso Plus Toalla Calipso Normal X 16 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790770003143": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasred.com.ar/shop/product/dentifix-crema-adhesiva-20-gr-extra-fuerte-WS1962622",
-          "ean": "7798097320158",
-          "eans_asociados": [
-            "7798097320158"
-          ],
-          "producto": "Crema Adhesiva Dentifix Extra Fuerte 20g",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798097320158": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7509552940497",
-          "nombre": "Kit Tintura Permanente Cor Intensa Tono 6.46",
-          "marca": "Cor Intensa",
-          "precio": "11690.00",
-          "cat1": "Tinturas & Coloración",
-          "cat2": "",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_6c79a892b657411d90cb5816662cc7f8_638742737384163779_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/cuidado-personal-PC35453",
-          "/shop/maquillaje-PC35462",
-          "/shop/bienestar-sexual-PC35856",
-          "/shop/perfumes-fragancias-PC35465",
-          "/shop/mama-bebe-PC35493"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -126717,6 +126825,396 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciasanchezamerica.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/q-soft-toallas-humectantes-desmaquillantes-hidratantes-25-unidades-WS804584",
+          "ean": "7790773008459",
+          "producto": "Toallitas desmaquillantes hidratantes Q-Soft 25 u",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/ptm-talle-l-m-WS802132",
+          "ean": "7798128671310",
+          "eans_asociados": [
+            "7798128671310"
+          ],
+          "producto": "Muñequera Elástica X Par Pro U M Profit",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798128671310": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/dispita-mamadera-gigante-rosa-con-accesorios-WS803214",
+          "ean": "7798038310804",
+          "eans_asociados": [
+            "7798038310804"
+          ],
+          "producto": "Kit Mamadera C/Accesorios",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798038310804": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS817459",
+          "ean": "7509546666167",
+          "eans_asociados": [
+            "7509546666167"
+          ],
+          "producto": "Pasta dental triple acción menta Colgate 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546666167": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/toddler-panales-deluxe-xxg---28-unidades-WS3948621",
+          "ean": "7798311610362",
+          "eans_asociados": [
+            "7798311610362"
+          ],
+          "producto": "Pañales talle XXG Toddler Deluxe 28 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798311610362": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/maxx-gel-lubricante-clasico-50-gr-WS1799199",
+          "ean": "7798171946991",
+          "eans_asociados": [
+            "7798171946991"
+          ],
+          "producto": "Gel Lubricante Maxx Clasico 50g",
+          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798171946991": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/roby-gel-sport-150-gr-WS3108919",
+          "ean": "7793008020486",
+          "eans_asociados": [
+            "7793008020486"
+          ],
+          "producto": "Gel Fijador Sport Máxima Fijación 150 Grs Roby",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793008020486": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/babysec-panales-premium-soft-p-12-unidades-WS2331926",
+          "ean": "7790250042754",
+          "eans_asociados": [
+            "7790250042754"
+          ],
+          "producto": "Pañales Babysec premium soft P 12 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250042754": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/tena-toallas-maxi-para-mujer-30-unidades-WS802879",
+          "ean": "7702026192365",
+          "eans_asociados": [
+            "7702026192365"
+          ],
+          "producto": "Toalla Tena Discreet Maxi X30",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7702026192365": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/apper-esponja-maquillaje-3d-borde-plano-WS801044",
+          "ean": "7796733098355",
+          "eans_asociados": [
+            "7796733098355"
+          ],
+          "producto": "Esponja de maquillaje Apper 3d borde plano x 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796733098355": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/blem-lustramuebles-aerosol-lavanda-360-ml-WS1803615",
+          "ean": "7790520995469",
+          "eans_asociados": [
+            "7790520995469"
+          ],
+          "producto": "Lustramuebles Blem Madera Lavanda En Aerosol 360cc",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520995469": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/tio-nacho-shampoo-engrosador-capilar-415-ml-WS792863",
+          "ean": "7798140251644",
+          "eans_asociados": [
+            "7798140251644"
+          ],
+          "producto": "Tio Nacho Shampoo Engrosador V2 415 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798140251644": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/lol-surprise-perfume-infantil-50-ml-WS805145",
+          "ean": "7798327344145",
+          "eans_asociados": [
+            "7798327344145"
+          ],
+          "producto": "Perfume Disney infantil lol 50 cc",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327344145": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/koleston-coloracion-en-crema-466-borgona-intenso-WS1991816",
+          "ean": "7501078231240",
+          "eans_asociados": [
+            "7501078231240"
+          ],
+          "producto": "Coloración Koleston Permanente Kit Bogotá Ardiente",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501078231240": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/silkey-key-color-premium-aclante-1000-WS818768",
+          "ean": "7791973017616",
+          "eans_asociados": [
+            "7791973017616"
+          ],
+          "producto": "Coloración Key Color Permanente X 1 Un Premium Super Aclarante Natural Cja 1 Un",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791973017616": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/algabo-quita-esmalte-fortalecedor-50-ml-WS846939",
+          "ean": "7791274005275",
+          "eans_asociados": [
+            "7791274005275"
+          ],
+          "producto": "Quitaesmalte Algabo fortalecedor 50 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274005275": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/huggies-toallitas-humedas-puro-y-natural-x-48-unidades-WS817384",
+          "ean": "7794626007217",
+          "eans_asociados": [
+            "7794626007217"
+          ],
+          "producto": "Toallas Húmedas Huggies Puro & Natural 48 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626007217": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790773008459",
+          "nombre": "Q Soft Toallas Humectantes Desmaquillantes Hidratantes (25 Unidades)",
+          "marca": "Q Soft",
+          "precio": "4403.37",
+          "cat1": "Cuidado Personal",
+          "cat2": "Cuidado de la Piel",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_ead23105b318484eaa44f70e656472fc_637859746853552913_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/accesorios-de-belleza-PC16872",
+          "/shop/bebe-maternidad-PC16877",
+          "/shop/cuidado-de-adulto-PC16883",
+          "/shop/cuidado-personal-PC16874",
+          "/shop/dermocosmetica-PC16946",
+          "/shop/electro-PC16961",
+          "/shop/hogar-PC16914",
+          "/shop/infantiles-PC16930",
+          "/shop/insumos-medicos-PC16993",
+          "/shop/maquillaje-PC16911",
+          "/shop/nutricion-PC16903",
+          "/shop/perfumes-fragancias-PC16896",
+          "/shop/uso-profesional-PC17086"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "doan.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 16,
@@ -127261,375 +127759,6 @@
         "urls_categorias_muestra": [
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/",
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/bebes-y-primera-infancia/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmaciasanchezamerica.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/q-soft-toallas-humectantes-desmaquillantes-hidratantes-25-unidades-WS804584",
-          "ean": "7790773008459",
-          "producto": "Toallitas desmaquillantes hidratantes Q-Soft 25 u",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/ptm-talle-l-m-WS802132",
-          "ean": "7798128671310",
-          "eans_asociados": [
-            "7798128671310"
-          ],
-          "producto": "Muñequera Elástica X Par Pro U M Profit",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798128671310": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/dispita-mamadera-gigante-rosa-con-accesorios-WS803214",
-          "ean": "7798038310804",
-          "eans_asociados": [
-            "7798038310804"
-          ],
-          "producto": "Kit Mamadera C/Accesorios",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798038310804": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS817459",
-          "ean": "7509546666167",
-          "eans_asociados": [
-            "7509546666167"
-          ],
-          "producto": "Pasta dental triple acción menta Colgate 180 g",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509546666167": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/toddler-panales-deluxe-xxg---28-unidades-WS3948621",
-          "ean": "7798311610362",
-          "eans_asociados": [
-            "7798311610362"
-          ],
-          "producto": "Pañales talle XXG Toddler Deluxe 28 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798311610362": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/maxx-gel-lubricante-clasico-50-gr-WS1799199",
-          "ean": "7798171946991",
-          "eans_asociados": [
-            "7798171946991"
-          ],
-          "producto": "Gel Lubricante Maxx Clasico 50g",
-          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798171946991": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/roby-gel-sport-150-gr-WS3108919",
-          "ean": "7793008020486",
-          "eans_asociados": [
-            "7793008020486"
-          ],
-          "producto": "Gel Fijador Sport Máxima Fijación 150 Grs Roby",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793008020486": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/babysec-panales-premium-soft-p-12-unidades-WS2331926",
-          "ean": "7790250042754",
-          "eans_asociados": [
-            "7790250042754"
-          ],
-          "producto": "Pañales Babysec premium soft P 12 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250042754": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/tena-toallas-maxi-para-mujer-30-unidades-WS802879",
-          "ean": "7702026192365",
-          "eans_asociados": [
-            "7702026192365"
-          ],
-          "producto": "Toalla Tena Discreet Maxi X30",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7702026192365": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/apper-esponja-maquillaje-3d-borde-plano-WS801044",
-          "ean": "7796733098355",
-          "eans_asociados": [
-            "7796733098355"
-          ],
-          "producto": "Esponja de maquillaje Apper 3d borde plano x 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796733098355": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/blem-lustramuebles-aerosol-lavanda-360-ml-WS1803615",
-          "ean": "7790520995469",
-          "eans_asociados": [
-            "7790520995469"
-          ],
-          "producto": "Lustramuebles Blem Madera Lavanda En Aerosol 360cc",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520995469": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/tio-nacho-shampoo-engrosador-capilar-415-ml-WS792863",
-          "ean": "7798140251644",
-          "eans_asociados": [
-            "7798140251644"
-          ],
-          "producto": "Tio Nacho Shampoo Engrosador V2 415 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798140251644": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/lol-surprise-perfume-infantil-50-ml-WS805145",
-          "ean": "7798327344145",
-          "eans_asociados": [
-            "7798327344145"
-          ],
-          "producto": "Perfume Disney infantil lol 50 cc",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798327344145": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/koleston-coloracion-en-crema-466-borgona-intenso-WS1991816",
-          "ean": "7501078231240",
-          "eans_asociados": [
-            "7501078231240"
-          ],
-          "producto": "Coloración Koleston Permanente Kit Bogotá Ardiente",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7501078231240": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/silkey-key-color-premium-aclante-1000-WS818768",
-          "ean": "7791973017616",
-          "eans_asociados": [
-            "7791973017616"
-          ],
-          "producto": "Coloración Key Color Permanente X 1 Un Premium Super Aclarante Natural Cja 1 Un",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791973017616": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/algabo-quita-esmalte-fortalecedor-50-ml-WS846939",
-          "ean": "7791274005275",
-          "eans_asociados": [
-            "7791274005275"
-          ],
-          "producto": "Quitaesmalte Algabo fortalecedor 50 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274005275": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790773008459",
-          "nombre": "Q Soft Toallas Humectantes Desmaquillantes Hidratantes (25 Unidades)",
-          "marca": "Q Soft",
-          "precio": "4403.37",
-          "cat1": "Cuidado Personal",
-          "cat2": "Cuidado de la Piel",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_ead23105b318484eaa44f70e656472fc_637859746853552913_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/accesorios-de-belleza-PC16872",
-          "/shop/bebe-maternidad-PC16877",
-          "/shop/cuidado-de-adulto-PC16883",
-          "/shop/cuidado-personal-PC16874",
-          "/shop/dermocosmetica-PC16946",
-          "/shop/electro-PC16961",
-          "/shop/hogar-PC16914",
-          "/shop/infantiles-PC16930",
-          "/shop/insumos-medicos-PC16993",
-          "/shop/maquillaje-PC16911",
-          "/shop/nutricion-PC16903",
-          "/shop/perfumes-fragancias-PC16896",
-          "/shop/uso-profesional-PC17086"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -135970,6 +136099,279 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "panaleradelta.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 13,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://panaleradelta.com.ar/product/0104-estrella-baby-oleo-500x12-amarillo-d/",
+          "ean": "7790064001046",
+          "producto": "Oleo Calcáreo Baby 500 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/528597-jj-talco-dulces-suenos-purif-24x200gr-violeta/",
+          "ean": "7891010036478",
+          "producto": "Talco Para Bebé Johnson's Dulces Sueños X 200 Gr",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/80681490-pampers-premium-care-xxg-hpg-54-x-02/",
+          "ean": "7500435183253",
+          "producto": "Pañales Pampers Premium Care Hipoalergénico Xxg 54 Un",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/544880-jj-t-hum-extra-cuidado-x48u-rosa/",
+          "ean": "7891010589615",
+          "eans_asociados": [
+            "7891010589615"
+          ],
+          "producto": "Toallitas Húmedas Para Bebé Johnson's® Extra Cuidado - 96 Toallitas",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891010589615": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/3-paquetes-pampers-premium-care-g-x72-216-panales/",
+          "ean": "7500435182898",
+          "eans_asociados": [
+            "7500435182898"
+          ],
+          "producto": "Pañales Pampers Premium Care Hipoalergénico M 72 Un",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435182898": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/pampers-premium/",
+          "ean": "7500435182898",
+          "eans_asociados": [
+            "7500435182898"
+          ],
+          "producto": "Pañales Pampers Premium Care Hipoalergénico M 72 Un",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435182898": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/8605-qsoft-th-clasica-bco-dp-24x50u/",
+          "ean": "7790773086051",
+          "eans_asociados": [
+            "7790773086051"
+          ],
+          "producto": "Toallitas Húmedas Qsoft Baby Clasica Toallas Húmedas Qsoft Baby Clásica 50 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790773086051": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/babysec-ultrasec-med-68-mes-de-cons/",
+          "ean": "7790250044536",
+          "eans_asociados": [
+            "7790250044536"
+          ],
+          "producto": "Pañales Babysec Ultrasec M X 68 Un",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250044536": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/103-estrella-baby-oleo-calcario-naranja-x500/",
+          "ean": "7790064001039",
+          "eans_asociados": [
+            "7790064001039"
+          ],
+          "producto": "Oleo Calcáreo Baby 250 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790064001039": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/babysec-ultrasec-xxl-50-mes-de-cons/",
+          "ean": "7790250044567",
+          "eans_asociados": [
+            "7790250044567"
+          ],
+          "producto": "Pañales Babysec Ultrasec Jumbo Pack Xxg X50",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250044567": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/huggies-supreme-xxxg-rojo-x48/",
+          "ean": "7794626010118",
+          "eans_asociados": [
+            "7794626010118"
+          ],
+          "producto": "Pañal Huggies Supreme Care Xg X52un",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626010118": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/huggies-supreme-xg-rojo-x52/",
+          "ean": "7794626010118",
+          "eans_asociados": [
+            "7794626010118"
+          ],
+          "producto": "Pañal Huggies Supreme Care Xg X52un",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626010118": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleradelta.com.ar/product/huggies-t-hum-puro-y-nat-x48-rn/",
+          "ean": "7794626007217",
+          "eans_asociados": [
+            "7794626007217"
+          ],
+          "producto": "Toallas Húmedas Huggies Puro & Natural 48 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626007217": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790064001046",
+          "nombre": "Estrella Oleo Amarillo x500",
+          "marca": "ESTRELLA",
+          "precio": "6340",
+          "cat1": "Higiene",
+          "cat2": "Oleo Calcáreo",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://panaleradelta.com.ar/product-category/higiene/",
+          "https://panaleradelta.com.ar/product-category/higiene/higiene-oleo-calcareo/",
+          "https://panaleradelta.com.ar/product-category/panales-de-bebes/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pedidomarcas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 12,
@@ -138701,259 +139103,6 @@
           "https://abacojugueteria.com/categoria-producto/control-remoto/",
           "https://abacojugueteria.com/categoria-producto/didacticos/",
           "https://abacojugueteria.com/categoria-producto/instrumentos-musicales/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "panaleradelta.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 12,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://panaleradelta.com.ar/product/0104-estrella-baby-oleo-500x12-amarillo-d/",
-          "ean": "7790064001046",
-          "producto": "Oleo Calcáreo Baby 500 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/528597-jj-talco-dulces-suenos-purif-24x200gr-violeta/",
-          "ean": "7891010036478",
-          "producto": "Talco Para Bebé Johnson's Dulces Sueños X 200 Gr",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/80681490-pampers-premium-care-xxg-hpg-54-x-02/",
-          "ean": "7500435183253",
-          "producto": "Pañales Pampers Premium Care Hipoalergénico Xxg 54 Un",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/544880-jj-t-hum-extra-cuidado-x48u-rosa/",
-          "ean": "7891010589615",
-          "eans_asociados": [
-            "7891010589615"
-          ],
-          "producto": "Toallitas Húmedas Para Bebé Johnson's® Extra Cuidado - 96 Toallitas",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891010589615": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/3-paquetes-pampers-premium-care-g-x72-216-panales/",
-          "ean": "7500435182898",
-          "eans_asociados": [
-            "7500435182898"
-          ],
-          "producto": "Pañales Pampers Premium Care Hipoalergénico M 72 Un",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435182898": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/pampers-premium/",
-          "ean": "7500435182898",
-          "eans_asociados": [
-            "7500435182898"
-          ],
-          "producto": "Pañales Pampers Premium Care Hipoalergénico M 72 Un",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435182898": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/8605-qsoft-th-clasica-bco-dp-24x50u/",
-          "ean": "7790773086051",
-          "eans_asociados": [
-            "7790773086051"
-          ],
-          "producto": "Toallitas Húmedas Qsoft Baby Clasica Toallas Húmedas Qsoft Baby Clásica 50 U",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790773086051": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/babysec-ultrasec-med-68-mes-de-cons/",
-          "ean": "7790250044536",
-          "eans_asociados": [
-            "7790250044536"
-          ],
-          "producto": "Pañales Babysec Ultrasec M X 68 Un",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250044536": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/103-estrella-baby-oleo-calcario-naranja-x500/",
-          "ean": "7790064001039",
-          "eans_asociados": [
-            "7790064001039"
-          ],
-          "producto": "Oleo Calcáreo Baby 250 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790064001039": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/babysec-ultrasec-xxl-50-mes-de-cons/",
-          "ean": "7790250044567",
-          "eans_asociados": [
-            "7790250044567"
-          ],
-          "producto": "Pañales Babysec Ultrasec Jumbo Pack Xxg X50",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250044567": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/huggies-supreme-xxxg-rojo-x48/",
-          "ean": "7794626010118",
-          "eans_asociados": [
-            "7794626010118"
-          ],
-          "producto": "Pañal Huggies Supreme Care Xg X52un",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626010118": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleradelta.com.ar/product/huggies-supreme-xg-rojo-x52/",
-          "ean": "7794626010118",
-          "eans_asociados": [
-            "7794626010118"
-          ],
-          "producto": "Pañal Huggies Supreme Care Xg X52un",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626010118": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790064001046",
-          "nombre": "Estrella Oleo Amarillo x500",
-          "marca": "ESTRELLA",
-          "precio": "6340",
-          "cat1": "Higiene",
-          "cat2": "Oleo Calcáreo",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://panaleradelta.com.ar/product-category/higiene/",
-          "https://panaleradelta.com.ar/product-category/higiene/higiene-oleo-calcareo/",
-          "https://panaleradelta.com.ar/product-category/panales-de-bebes/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -147718,6 +147867,232 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "giofarma.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.giofarma.ar/shop/product/plenitud-panal-adultos-protect-m-8u-xg-WS2275167",
+          "ean": "7794626004551",
+          "producto": "Pañales Descartables Para Adultos Plenitud Control De Olores 8 U",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.giofarma.ar/shop/product/alcohol-etilico-bialcohol-70-gatillo-x-500-ml-WS2251024",
+          "ean": "7790139100681",
+          "producto": "Alcohol etílico Bialcohol 70% gatillo 500 cc. Alcohol etílico Bialcohol 70% gatillo 500 cc",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.giofarma.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS2287874",
+          "ean": "7790010540254",
+          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.giofarma.ar/shop/product/issue-color-pack-keratina-no101-platino-WS2249929",
+          "ean": "7793008018391",
+          "eans_asociados": [
+            "7793008018391"
+          ],
+          "producto": "Coloración keratina N 10.1 Issue extra 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793008018391": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.giofarma.ar/shop/product/gama-t100-trimer-inalambrico-recargable-usb-color-negro-WS2302127",
+          "ean": "8023277151550",
+          "eans_asociados": [
+            "8023277151550"
+          ],
+          "producto": "Afeitadora Trimmer T100 Gama",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8023277151550": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.giofarma.ar/shop/product/johnsons-baby-shampoo-cabello-claro-200-ml-WS2272611",
+          "ean": "7790010008877",
+          "eans_asociados": [
+            "7790010008877"
+          ],
+          "producto": "Shampoo Manzanilla Johnson's Baby 200 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010008877": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.giofarma.ar/shop/product/919-kit-coloracion-46-castano-caoba-profundo-WS2248074",
+          "ean": "7793680324605",
+          "eans_asociados": [
+            "7793680324605"
+          ],
+          "producto": "Coloración 919 X1un",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793680324605": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.giofarma.ar/shop/product/issue-color-pack-keratina-no3-castano-oscuro-WS2248307",
+          "ean": "7793008018575",
+          "eans_asociados": [
+            "7793008018575"
+          ],
+          "producto": "Coloración keratina N 3 Issue extra 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793008018575": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.giofarma.ar/shop/product/excellence-kit-coloracion-6-rubio-oscuro-WS2295842",
+          "ean": "7790033217614",
+          "eans_asociados": [
+            "7790033217614"
+          ],
+          "producto": "Coloracion Excellence Permanente 6 Rubio Oscuro + Crema De Enjuague Pack 2 U",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790033217614": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.giofarma.ar/shop/product/huggies-toallas-humedas-puro-y-natural-48-unidades-WS2282901",
+          "ean": "7794626007217",
+          "eans_asociados": [
+            "7794626007217"
+          ],
+          "producto": "Toallas Húmedas Huggies Puro & Natural 48 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626007217": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7794626004551",
+          "nombre": "Plenitud Pañal Adultos Protect (M 8U) Xg",
+          "marca": "Plenitud",
+          "precio": "20690.27",
+          "cat1": "Cuidado de Adulto",
+          "cat2": "Pañales",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_a8425a41a8454279bcb24dc95edad6ea_637873956183432488_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/electro-PC40054",
+          "/shop/maquillaje-PC40015",
+          "/shop/cuidado-de-salud-PC40020",
+          "/shop/cuidado-personal-PC39997",
+          "/shop/cuidado-de-adulto-PC40028",
+          "/shop/insumos-medicos-PC40011",
+          "/shop/belleza-PC40087",
+          "/shop/limpieza-PC40110",
+          "/shop/cremas-faciales-PC40143",
+          "/shop/cremas-corporales-PC40088",
+          "/shop/solares-PC40108",
+          "/shop/capilares-PC40471",
+          "/shop/faciales-PC40032",
+          "/shop/corporales-PC40039",
+          "/shop/cuidado-del-cabello-PC39998",
+          "/shop/panales-PC40029"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -148459,211 +148834,6 @@
         "urls_categorias_muestra": [
           "https://www.bartola.com.ar/10-pinturas-y-accesorios",
           "https://www.bartola.com.ar/136-auxiliares-generales"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "giofarma.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 9,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.giofarma.ar/shop/product/plenitud-panal-adultos-protect-m-8u-xg-WS2275167",
-          "ean": "7794626004551",
-          "producto": "Pañales Descartables Para Adultos Plenitud Control De Olores 8 U",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.giofarma.ar/shop/product/alcohol-etilico-bialcohol-70-gatillo-x-500-ml-WS2251024",
-          "ean": "7790139100681",
-          "producto": "Alcohol etílico Bialcohol 70% gatillo 500 cc. Alcohol etílico Bialcohol 70% gatillo 500 cc",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.giofarma.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS2287874",
-          "ean": "7790010540254",
-          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.giofarma.ar/shop/product/issue-color-pack-keratina-no101-platino-WS2249929",
-          "ean": "7793008018391",
-          "eans_asociados": [
-            "7793008018391"
-          ],
-          "producto": "Coloración keratina N 10.1 Issue extra 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793008018391": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.giofarma.ar/shop/product/gama-t100-trimer-inalambrico-recargable-usb-color-negro-WS2302127",
-          "ean": "8023277151550",
-          "eans_asociados": [
-            "8023277151550"
-          ],
-          "producto": "Afeitadora Trimmer T100 Gama",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8023277151550": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.giofarma.ar/shop/product/johnsons-baby-shampoo-cabello-claro-200-ml-WS2272611",
-          "ean": "7790010008877",
-          "eans_asociados": [
-            "7790010008877"
-          ],
-          "producto": "Shampoo Manzanilla Johnson's Baby 200 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010008877": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.giofarma.ar/shop/product/919-kit-coloracion-46-castano-caoba-profundo-WS2248074",
-          "ean": "7793680324605",
-          "eans_asociados": [
-            "7793680324605"
-          ],
-          "producto": "Coloración 919 X1un",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793680324605": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.giofarma.ar/shop/product/issue-color-pack-keratina-no3-castano-oscuro-WS2248307",
-          "ean": "7793008018575",
-          "eans_asociados": [
-            "7793008018575"
-          ],
-          "producto": "Coloración keratina N 3 Issue extra 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793008018575": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.giofarma.ar/shop/product/excellence-kit-coloracion-6-rubio-oscuro-WS2295842",
-          "ean": "7790033217614",
-          "eans_asociados": [
-            "7790033217614"
-          ],
-          "producto": "Coloracion Excellence Permanente 6 Rubio Oscuro + Crema De Enjuague Pack 2 U",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790033217614": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7794626004551",
-          "nombre": "Plenitud Pañal Adultos Protect (M 8U) Xg",
-          "marca": "Plenitud",
-          "precio": "20690.27",
-          "cat1": "Cuidado de Adulto",
-          "cat2": "Pañales",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_a8425a41a8454279bcb24dc95edad6ea_637873956183432488_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/electro-PC40054",
-          "/shop/maquillaje-PC40015",
-          "/shop/cuidado-de-salud-PC40020",
-          "/shop/cuidado-personal-PC39997",
-          "/shop/cuidado-de-adulto-PC40028",
-          "/shop/insumos-medicos-PC40011",
-          "/shop/belleza-PC40087",
-          "/shop/limpieza-PC40110",
-          "/shop/cremas-faciales-PC40143",
-          "/shop/cremas-corporales-PC40088",
-          "/shop/solares-PC40108",
-          "/shop/capilares-PC40471",
-          "/shop/faciales-PC40032",
-          "/shop/corporales-PC40039",
-          "/shop/cuidado-del-cabello-PC39998",
-          "/shop/panales-PC40029"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -179691,6 +179861,125 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "lacueva.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.lacueva.com.ar/productos/los-casos-de-agatha-christie-100-acertijos-y-un-m/",
+          "ean": "9789504999294",
+          "eans_asociados": [
+            "9789504999294"
+          ],
+          "producto": "Libro A. Christie 100 Acertijos Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504999294": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lacueva.com.ar/productos/adn-cosmico/",
+          "ean": "9789504969280",
+          "eans_asociados": [
+            "9789504969280"
+          ],
+          "producto": "Adn Cosmico",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504969280": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lacueva.com.ar/productos/coleccion-sigue-tus-suenos/",
+          "ean": "9789504989158",
+          "eans_asociados": [
+            "9789504989158"
+          ],
+          "producto": "Libro Infantil Sigue tus Sueños Planeta Junior",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504989158": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lacueva.com.ar/productos/el-crescendo-del-dragon/",
+          "ean": "9789504968955",
+          "eans_asociados": [
+            "9789504968955"
+          ],
+          "producto": "Libro El Crescendo Del Dragon Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504968955": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "9789504999294",
+          "nombre": "Los Casos de Agatha Christie: 100 Acertijos y un M",
+          "marca": "Planeta",
+          "precio": "No disponible en fragmento",
+          "cat1": "Novelas",
+          "cat2": "Novedad",
+          "imagen": "No disponible en fragmento"
+        },
+        "urls_categorias_muestra": [
+          "https://www.lacueva.com.ar/novelas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "clubsoftys.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 3,
@@ -186529,103 +186818,6 @@
           "http://www.laviruta.com/shop/herraj",
           "http://www.laviruta.com/shop/pintur",
           "http://www.laviruta.com/shop/mueble"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "lacueva.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.lacueva.com.ar/productos/los-casos-de-agatha-christie-100-acertijos-y-un-m/",
-          "ean": "9789504999294",
-          "eans_asociados": [
-            "9789504999294"
-          ],
-          "producto": "Libro A. Christie 100 Acertijos Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789504999294": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lacueva.com.ar/productos/adn-cosmico/",
-          "ean": "9789504969280",
-          "eans_asociados": [
-            "9789504969280"
-          ],
-          "producto": "Adn Cosmico",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789504969280": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lacueva.com.ar/productos/coleccion-sigue-tus-suenos/",
-          "ean": "9789504989158",
-          "eans_asociados": [
-            "9789504989158"
-          ],
-          "producto": "Libro Infantil Sigue tus Sueños Planeta Junior",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789504989158": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "9789504999294",
-          "nombre": "Los Casos de Agatha Christie: 100 Acertijos y un M",
-          "marca": "Planeta",
-          "precio": "No disponible en fragmento",
-          "cat1": "Novelas",
-          "cat2": "Novedad",
-          "imagen": "No disponible en fragmento"
-        },
-        "urls_categorias_muestra": [
-          "https://www.lacueva.com.ar/novelas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -586170,6 +586362,378 @@
       ],
       "evidencia_ean": {
         "7790010002424": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/granadina-cusenier-750ml",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7792410128803",
+      "producto_referencia": "Granadina Cusenier x 750cc",
+      "rubro": "Bebidas > Jugos y Saborizadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792410128803"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792410128803",
+          "producto": "Granadina Cusenier x 750cc",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792410128803": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://farmaciasnatal.com.ar/productos/7899706115377/",
+      "dominio": "farmaciasnatal.com.ar",
+      "dominio_raiz": "farmaciasnatal.com.ar",
+      "ean_buscado": "7899706115377",
+      "producto_referencia": "Coloración Nutrisse Permanente 73",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7899706115377"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7899706115377",
+          "producto": "Coloración Nutrisse Permanente 73",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7899706115377": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasred.com.ar/shop/product/kit-tintura-nutrisse-clasico-tono-73-miel-WS1910670",
+      "dominio": "www.farmaciasred.com.ar",
+      "dominio_raiz": "farmaciasred.com.ar",
+      "ean_buscado": "7899706115377",
+      "producto_referencia": "Coloración Nutrisse Permanente 73",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7899706115377"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7899706115377",
+          "producto": "Coloración Nutrisse Permanente 73",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7899706115377": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/el-crescendo-del-dragon-la-sinfonia-del-unicornio-2/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9789504968955",
+      "producto_referencia": "Libro El Crescendo Del Dragon Planeta",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789504968955"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789504968955",
+          "producto": "Libro El Crescendo Del Dragon Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789504968955": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.lacueva.com.ar/productos/el-crescendo-del-dragon/",
+      "dominio": "www.lacueva.com.ar",
+      "dominio_raiz": "lacueva.com.ar",
+      "ean_buscado": "9789504968955",
+      "producto_referencia": "Libro El Crescendo Del Dragon Planeta",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789504968955"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789504968955",
+          "producto": "Libro El Crescendo Del Dragon Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789504968955": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://mishkaobjetos.com/producto/colador-de-acero-inoxidable-y-silicona-cream-22-5-cm",
+      "dominio": "mishkaobjetos.com",
+      "dominio_raiz": "mishkaobjetos.com",
+      "ean_buscado": "7799059062406",
+      "producto_referencia": "Colador De Acero Inoxidable Y Silicona Cream",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": false,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799059062406"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799059062406",
+          "producto": "Colador De Acero Inoxidable Y Silicona Cream",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799059062406": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://panaleradelta.com.ar/product/huggies-t-hum-puro-y-nat-x48-rn/",
+      "dominio": "panaleradelta.com.ar",
+      "dominio_raiz": "panaleradelta.com.ar",
+      "ean_buscado": "7794626007217",
+      "producto_referencia": "Toallas Húmedas Huggies Puro & Natural 48 U",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794626007217"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794626007217",
+          "producto": "Toallas Húmedas Huggies Puro & Natural 48 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794626007217": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.giofarma.ar/shop/product/huggies-toallas-humedas-puro-y-natural-48-unidades-WS2282901",
+      "dominio": "www.giofarma.ar",
+      "dominio_raiz": "giofarma.ar",
+      "ean_buscado": "7794626007217",
+      "producto_referencia": "Toallas Húmedas Huggies Puro & Natural 48 U",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794626007217"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794626007217",
+          "producto": "Toallas Húmedas Huggies Puro & Natural 48 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794626007217": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/huggies-toallitas-humedas-puro-y-natural-x-48-unidades-WS817384",
+      "dominio": "www.farmaciasanchezamerica.com.ar",
+      "dominio_raiz": "farmaciasanchezamerica.com.ar",
+      "ean_buscado": "7794626007217",
+      "producto_referencia": "Toallas Húmedas Huggies Puro & Natural 48 U",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794626007217"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794626007217",
+          "producto": "Toallas Húmedas Huggies Puro & Natural 48 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794626007217": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
