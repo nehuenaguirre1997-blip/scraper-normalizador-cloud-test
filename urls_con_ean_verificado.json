@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T21:36:19.074822+00:00",
-  "total_eans_buscados": 27264,
-  "total_urls_candidatas_visitadas": 120719,
-  "total_urls_con_ean_verificado": 11928,
-  "total_tiendas_distintas": 1472,
+  "updated_at": "2026-12-23T21:52:11.861990+00:00",
+  "total_eans_buscados": 27304,
+  "total_urls_candidatas_visitadas": 120805,
+  "total_urls_con_ean_verificado": 11932,
+  "total_tiendas_distintas": 1473,
   "total_urls_en_revision": 175,
   "total_urls_descartadas": 1742,
   "tiendas_agrupadas": [
@@ -27146,7 +27146,7 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 193,
+      "cantidad_urls_verificadas": 194,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -30706,6 +30706,26 @@
           ],
           "evidencia_ean": {
             "7798140254133": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/papel-higienico-sweety-doble-hoja-4x30mt.html",
+          "ean": "7791828006208",
+          "eans_asociados": [
+            "7791828006208"
+          ],
+          "producto": "Papel Hig Sweety Doble Hoja",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791828006208": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -125766,6 +125786,647 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "redfarmashop.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 29,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://redfarmashop.com/product/pantene-shampoo-maxprov-liso-extremo-x-400-ml/",
+          "ean": "7500435168540",
+          "producto": "Shampoo Pantene Prov Essentials Liso Extra 400ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/nosotras-toalla-ultra-invisible-tela-algodon-x-8-u/",
+          "ean": "7702026195878",
+          "producto": "Toalla Nosotras Ultrainvisible Curv Tipo Algodón X 8 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/capilatis-botanico-shampoo-pelo-mixto-x-420-ml/",
+          "ean": "7792640004571",
+          "producto": "Shampoo Capilatis pelo mixto 420 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/johnsonjohnson-talco-dulces-suenos-polvo-x-200-gr/",
+          "ean": "7891010036478",
+          "producto": "Talco Para Bebé Johnson's Dulces Sueños X 200 Gr",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/headshoulders-acondicionador-carbon-activado-x3-00/",
+          "ean": "7500435147576",
+          "eans_asociados": [
+            "7500435147576"
+          ],
+          "producto": "Dermo Acondicionador Head & Shoulders Purificación Capilar Carbón Activado 300 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435147576": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/plenitud-femme-normal-x16/",
+          "ean": "7794626010873",
+          "eans_asociados": [
+            "7794626010873"
+          ],
+          "producto": "Toallitas femeninas normal antibacterial femme Plenitud x 16 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626010873": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/lux-jabon-liquido-glecerina-manzanilla-refill-x220ml/",
+          "ean": "7791293050775",
+          "eans_asociados": [
+            "7791293050775"
+          ],
+          "producto": "Jabón Liquido Lux Manzanilla Doypack 220 ml",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293050775": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/alfaparf-acondicionador-argan-theraphy-x300/",
+          "ean": "7798180960278",
+          "eans_asociados": [
+            "7798180960278"
+          ],
+          "producto": "Acondicionador Alta Moda Alfaparf argan therapy 300 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798180960278": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/espadol-jabon-active-deo-x-80-grs/",
+          "ean": "7798339190082",
+          "eans_asociados": [
+            "7798339190082"
+          ],
+          "producto": "Jabón antibacterial active deo Espadol 80 g",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798339190082": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/la-roche-posay-anthelios-dermopediatrico-fps-50-x-250-ml/",
+          "ean": "3337875550628",
+          "eans_asociados": [
+            "3337875550628"
+          ],
+          "producto": "Protector Solar La Roche Posay Anthelios Dermo Pediatrics 50 + Leche 250 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3337875550628": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/avent-scf-816-19-mamadera-clasic330ml/",
+          "ean": "8710103882152",
+          "eans_asociados": [
+            "8710103882152"
+          ],
+          "producto": "Mamadera anticólicos Avent 3 meses 330 cc",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8710103882152": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/alfaparf-alta-moda-sh-desamarillador-x300/",
+          "ean": "7798180960216",
+          "eans_asociados": [
+            "7798180960216"
+          ],
+          "producto": "Shampoo desamarillador Alta Moda 300 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798180960216": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/eucerin-hyaluron-filler-serum-noche-x-30-ml/",
+          "ean": "4005900541031",
+          "eans_asociados": [
+            "4005900541031"
+          ],
+          "producto": "Serum & Peeling Eucerin Hyaluron Filler Noche 30ml",
+          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4005900541031": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/nivea-crema-antiarrugas-35-humectx50/",
+          "ean": "4005900470911",
+          "eans_asociados": [
+            "4005900470911"
+          ],
+          "producto": "Crema Facial Revitalizante Nivea Antiarrugas 35 + 50 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4005900470911": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/pantene-acondicionador-hidratacion-x-200-ml/",
+          "ean": "7500435211963",
+          "eans_asociados": [
+            "7500435211963"
+          ],
+          "producto": "Acond Pantene Prov Hidrata 200ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435211963": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/pantene-maxprov-brillo-extremo-x-200-ml/",
+          "ean": "7500435212212",
+          "eans_asociados": [
+            "7500435212212"
+          ],
+          "producto": "Acondicionador Pantene Pro-v Brillo Extremo 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435212212": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/neutrogena-refill-hydro-boost-gel-50gr/",
+          "ean": "7891010255725",
+          "eans_asociados": [
+            "7891010255725"
+          ],
+          "producto": "Recarga Crema Hidratante Facial Neutrogena Hydro Boost 50 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891010255725": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/hinds-crema-corporal-perfeccion-3-0-x350ml/",
+          "ean": "7794640171314",
+          "eans_asociados": [
+            "7794640171314"
+          ],
+          "producto": "Crema hidratante Hinds prefection 350 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794640171314": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/veet-crema-corporal-piel-seca-x100/",
+          "ean": "8413600497019",
+          "eans_asociados": [
+            "8413600497019"
+          ],
+          "producto": "Crema depilatoria Veet piel seca 100 cc",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8413600497019": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/sarkany-dragoness-edp-100mlbs-50ml-cofre-env-x-1-especial-dia-de-la-madre/",
+          "ean": "7798460732670",
+          "eans_asociados": [
+            "7798460732670"
+          ],
+          "producto": "Set Perfume Sarkany Dragoness 100ml Y Body Splash 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798460732670": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/nuk-set-de-2-chupetes-space-luminoso-6-18-meses-azul-blanco/",
+          "ean": "4008600370710",
+          "eans_asociados": [
+            "4008600370710"
+          ],
+          "producto": "Set De 2 Chupetes Nuk Space Luminoso 6-18 Meses Color Azul / Blanco",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4008600370710": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/sensodyne-pro-esmalte-blanqueador-x-1113-gr/",
+          "ean": "7794640662553",
+          "eans_asociados": [
+            "7794640662553"
+          ],
+          "producto": "Crema Dental Sensodyne Pro Esmalte Blanqueador 113 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794640662553": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/babelito-mamadera-con-tetina-silicona-t1/",
+          "ean": "7793970137618",
+          "eans_asociados": [
+            "7793970137618"
+          ],
+          "producto": "Babelito Biberón 250ml Transparente",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793970137618": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/dove-acondicionador-real-fuerza-bambu/",
+          "ean": "7891150081093",
+          "eans_asociados": [
+            "7891150081093"
+          ],
+          "producto": "Acondicionador Dove Real Poder De Las Plantas Fuerza + Bambú 300 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891150081093": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/vitamin-way-cascara-sagrada-aloe-cap-x-30/",
+          "ean": "7798008294196",
+          "eans_asociados": [
+            "7798008294196"
+          ],
+          "producto": "Vitamin Way Pharmamerican Cascara Aloe 30cap",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798008294196": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/basicare-alicate-para-una-de-pie-cuchilla-curva-con-mango/",
+          "ean": "4895125910336",
+          "eans_asociados": [
+            "4895125910336"
+          ],
+          "producto": "Alicate Pie Basicare Curva Con Mango",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4895125910336": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/raptor-whey-protein-crema-vainilla-pol-x-980gr/",
+          "ean": "7790580137991",
+          "eans_asociados": [
+            "7790580137991"
+          ],
+          "producto": "Suplemento dietario Raptor arcor de vainilla 980 g",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580137991": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/bagovit-family-care-fps-50-x-200-ml/",
+          "ean": "7790375268428",
+          "eans_asociados": [
+            "7790375268428"
+          ],
+          "producto": "Protector solar F50 Bagovit emulsion 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790375268428": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://redfarmashop.com/product/algabo-sally-estuche-valijita-body-splash-shampoo/",
+          "ean": "7791274193804",
+          "eans_asociados": [
+            "7791274193804"
+          ],
+          "producto": "Shampoo + Fragancia corporal Algabo kids x 1 uni",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274193804": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7500435168540",
+          "nombre": "PANTENE SHAMPOO MAXPROV LISO EXTREMO X 400 ml",
+          "marca": "",
+          "precio": "15110.00",
+          "cat1": "CUIDADO CAPILAR",
+          "cat2": "SHAMPOO",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://redfarmashop.com/product-category/accesorios/",
+          "https://redfarmashop.com/product-category/accesorios/accesorios-accesorios-2/",
+          "https://redfarmashop.com/product-category/accesorios/accesorios-de-maquillaje-accesorios/",
+          "https://redfarmashop.com/product-category/accesorios/barberia-accesorios/",
+          "https://redfarmashop.com/product-category/accesorios/belleza/",
+          "https://redfarmashop.com/product-category/accesorios/deportes/",
+          "https://redfarmashop.com/product-category/accesorios/esponjas/",
+          "https://redfarmashop.com/product-category/accesorios/nebulizadores/",
+          "https://redfarmashop.com/product-category/accesorios/oximetros/",
+          "https://redfarmashop.com/product-category/accesorios/tensiometros/",
+          "https://redfarmashop.com/product-category/accesorios/termometros/",
+          "https://redfarmashop.com/product-category/accesorios/unas-accesorios/",
+          "https://redfarmashop.com/product-category/algodones-y-accesorios/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmaciaschester.com.ar",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 28,
@@ -127974,625 +128635,6 @@
           "https://bodegamiamiga.com/categoria-producto/licores/",
           "https://bodegamiamiga.com/categoria-producto/vinos/",
           "https://bodegamiamiga.com/categoria-producto/alimentos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "redfarmashop.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 28,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://redfarmashop.com/product/pantene-shampoo-maxprov-liso-extremo-x-400-ml/",
-          "ean": "7500435168540",
-          "producto": "Shampoo Pantene Prov Essentials Liso Extra 400ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/nosotras-toalla-ultra-invisible-tela-algodon-x-8-u/",
-          "ean": "7702026195878",
-          "producto": "Toalla Nosotras Ultrainvisible Curv Tipo Algodón X 8 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/capilatis-botanico-shampoo-pelo-mixto-x-420-ml/",
-          "ean": "7792640004571",
-          "producto": "Shampoo Capilatis pelo mixto 420 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/johnsonjohnson-talco-dulces-suenos-polvo-x-200-gr/",
-          "ean": "7891010036478",
-          "producto": "Talco Para Bebé Johnson's Dulces Sueños X 200 Gr",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/headshoulders-acondicionador-carbon-activado-x3-00/",
-          "ean": "7500435147576",
-          "eans_asociados": [
-            "7500435147576"
-          ],
-          "producto": "Dermo Acondicionador Head & Shoulders Purificación Capilar Carbón Activado 300 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435147576": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/plenitud-femme-normal-x16/",
-          "ean": "7794626010873",
-          "eans_asociados": [
-            "7794626010873"
-          ],
-          "producto": "Toallitas femeninas normal antibacterial femme Plenitud x 16 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626010873": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/lux-jabon-liquido-glecerina-manzanilla-refill-x220ml/",
-          "ean": "7791293050775",
-          "eans_asociados": [
-            "7791293050775"
-          ],
-          "producto": "Jabón Liquido Lux Manzanilla Doypack 220 ml",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293050775": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/alfaparf-acondicionador-argan-theraphy-x300/",
-          "ean": "7798180960278",
-          "eans_asociados": [
-            "7798180960278"
-          ],
-          "producto": "Acondicionador Alta Moda Alfaparf argan therapy 300 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798180960278": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/espadol-jabon-active-deo-x-80-grs/",
-          "ean": "7798339190082",
-          "eans_asociados": [
-            "7798339190082"
-          ],
-          "producto": "Jabón antibacterial active deo Espadol 80 g",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798339190082": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/la-roche-posay-anthelios-dermopediatrico-fps-50-x-250-ml/",
-          "ean": "3337875550628",
-          "eans_asociados": [
-            "3337875550628"
-          ],
-          "producto": "Protector Solar La Roche Posay Anthelios Dermo Pediatrics 50 + Leche 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3337875550628": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/avent-scf-816-19-mamadera-clasic330ml/",
-          "ean": "8710103882152",
-          "eans_asociados": [
-            "8710103882152"
-          ],
-          "producto": "Mamadera anticólicos Avent 3 meses 330 cc",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8710103882152": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/alfaparf-alta-moda-sh-desamarillador-x300/",
-          "ean": "7798180960216",
-          "eans_asociados": [
-            "7798180960216"
-          ],
-          "producto": "Shampoo desamarillador Alta Moda 300 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798180960216": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/eucerin-hyaluron-filler-serum-noche-x-30-ml/",
-          "ean": "4005900541031",
-          "eans_asociados": [
-            "4005900541031"
-          ],
-          "producto": "Serum & Peeling Eucerin Hyaluron Filler Noche 30ml",
-          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4005900541031": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/nivea-crema-antiarrugas-35-humectx50/",
-          "ean": "4005900470911",
-          "eans_asociados": [
-            "4005900470911"
-          ],
-          "producto": "Crema Facial Revitalizante Nivea Antiarrugas 35 + 50 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4005900470911": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/pantene-acondicionador-hidratacion-x-200-ml/",
-          "ean": "7500435211963",
-          "eans_asociados": [
-            "7500435211963"
-          ],
-          "producto": "Acond Pantene Prov Hidrata 200ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435211963": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/pantene-maxprov-brillo-extremo-x-200-ml/",
-          "ean": "7500435212212",
-          "eans_asociados": [
-            "7500435212212"
-          ],
-          "producto": "Acondicionador Pantene Pro-v Brillo Extremo 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435212212": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/neutrogena-refill-hydro-boost-gel-50gr/",
-          "ean": "7891010255725",
-          "eans_asociados": [
-            "7891010255725"
-          ],
-          "producto": "Recarga Crema Hidratante Facial Neutrogena Hydro Boost 50 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891010255725": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/hinds-crema-corporal-perfeccion-3-0-x350ml/",
-          "ean": "7794640171314",
-          "eans_asociados": [
-            "7794640171314"
-          ],
-          "producto": "Crema hidratante Hinds prefection 350 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794640171314": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/veet-crema-corporal-piel-seca-x100/",
-          "ean": "8413600497019",
-          "eans_asociados": [
-            "8413600497019"
-          ],
-          "producto": "Crema depilatoria Veet piel seca 100 cc",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8413600497019": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/sarkany-dragoness-edp-100mlbs-50ml-cofre-env-x-1-especial-dia-de-la-madre/",
-          "ean": "7798460732670",
-          "eans_asociados": [
-            "7798460732670"
-          ],
-          "producto": "Set Perfume Sarkany Dragoness 100ml Y Body Splash 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798460732670": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/nuk-set-de-2-chupetes-space-luminoso-6-18-meses-azul-blanco/",
-          "ean": "4008600370710",
-          "eans_asociados": [
-            "4008600370710"
-          ],
-          "producto": "Set De 2 Chupetes Nuk Space Luminoso 6-18 Meses Color Azul / Blanco",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4008600370710": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/sensodyne-pro-esmalte-blanqueador-x-1113-gr/",
-          "ean": "7794640662553",
-          "eans_asociados": [
-            "7794640662553"
-          ],
-          "producto": "Crema Dental Sensodyne Pro Esmalte Blanqueador 113 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794640662553": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/babelito-mamadera-con-tetina-silicona-t1/",
-          "ean": "7793970137618",
-          "eans_asociados": [
-            "7793970137618"
-          ],
-          "producto": "Babelito Biberón 250ml Transparente",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793970137618": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/dove-acondicionador-real-fuerza-bambu/",
-          "ean": "7891150081093",
-          "eans_asociados": [
-            "7891150081093"
-          ],
-          "producto": "Acondicionador Dove Real Poder De Las Plantas Fuerza + Bambú 300 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891150081093": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/vitamin-way-cascara-sagrada-aloe-cap-x-30/",
-          "ean": "7798008294196",
-          "eans_asociados": [
-            "7798008294196"
-          ],
-          "producto": "Vitamin Way Pharmamerican Cascara Aloe 30cap",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798008294196": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/basicare-alicate-para-una-de-pie-cuchilla-curva-con-mango/",
-          "ean": "4895125910336",
-          "eans_asociados": [
-            "4895125910336"
-          ],
-          "producto": "Alicate Pie Basicare Curva Con Mango",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4895125910336": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/raptor-whey-protein-crema-vainilla-pol-x-980gr/",
-          "ean": "7790580137991",
-          "eans_asociados": [
-            "7790580137991"
-          ],
-          "producto": "Suplemento dietario Raptor arcor de vainilla 980 g",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580137991": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://redfarmashop.com/product/bagovit-family-care-fps-50-x-200-ml/",
-          "ean": "7790375268428",
-          "eans_asociados": [
-            "7790375268428"
-          ],
-          "producto": "Protector solar F50 Bagovit emulsion 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790375268428": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7500435168540",
-          "nombre": "PANTENE SHAMPOO MAXPROV LISO EXTREMO X 400 ml",
-          "marca": "",
-          "precio": "15110.00",
-          "cat1": "CUIDADO CAPILAR",
-          "cat2": "SHAMPOO",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://redfarmashop.com/product-category/accesorios/",
-          "https://redfarmashop.com/product-category/accesorios/accesorios-accesorios-2/",
-          "https://redfarmashop.com/product-category/accesorios/accesorios-de-maquillaje-accesorios/",
-          "https://redfarmashop.com/product-category/accesorios/barberia-accesorios/",
-          "https://redfarmashop.com/product-category/accesorios/belleza/",
-          "https://redfarmashop.com/product-category/accesorios/deportes/",
-          "https://redfarmashop.com/product-category/accesorios/esponjas/",
-          "https://redfarmashop.com/product-category/accesorios/nebulizadores/",
-          "https://redfarmashop.com/product-category/accesorios/oximetros/",
-          "https://redfarmashop.com/product-category/accesorios/tensiometros/",
-          "https://redfarmashop.com/product-category/accesorios/termometros/",
-          "https://redfarmashop.com/product-category/accesorios/unas-accesorios/",
-          "https://redfarmashop.com/product-category/algodones-y-accesorios/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -184101,6 +184143,177 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "furey.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 8,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.furey.com.ar/productos-medicos/termometrosaerocamaras/termometro-digital-clinico-citizen-cta301c.html",
+          "ean": "4580193651389",
+          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.furey.com.ar/perfumeria/algabo/algabo-perfume-de-telas-vais-gatillo-primavera-x-500-ml.html",
+          "ean": "7791274000621",
+          "producto": "Aromatizante De Telas Algabo Primavera",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.furey.com.ar/perfumeria/fragancias/mac-gregor/mac-gregor-eau-de-parfum-lovely-pure-woman-x-100-ml.html",
+          "ean": "7798349420056",
+          "eans_asociados": [
+            "7798349420056"
+          ],
+          "producto": "Perfume Mac Gregor Lovely Pure, Women",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798349420056": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.furey.com.ar/perfumeria/algabo/algabo-polvo-desodorante-para-pies-doypack-x-200g.html",
+          "ean": "7791274196416",
+          "eans_asociados": [
+            "7791274196416"
+          ],
+          "producto": "Desod Polvo para Pies Algabo Dp x 200 gr",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274196416": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.furey.com.ar/perfumeria/algabo/algabo-cocoa-beach-protector-solar-fps-30-pomo-x-130ml.html",
+          "ean": "7791274002830",
+          "eans_asociados": [
+            "7791274002830"
+          ],
+          "producto": "Protector Solar Cocoa Beach Pomo Fps 30",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274002830": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.furey.com.ar/productos-medicos/frascos-esteriles/frasco-esteril-sin-caja-gasana-bulto-x-225-unid.html",
+          "ean": "7797321000804",
+          "eans_asociados": [
+            "7797321000804"
+          ],
+          "producto": "Envase Estéril Gasana 125 Cc",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797321000804": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.furey.com.ar/accesorios/peines/peine-oyonnax-n-6-caballero.html",
+          "ean": "7790783061703",
+          "eans_asociados": [
+            "7790783061703"
+          ],
+          "producto": "Peine para Caballero N° 6 1 Un Oyonnax",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790783061703": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.furey.com.ar/perfumeria/algabo/algabo-sally-unicornio-set-shampoo-200-ml-splash-125-ml.html",
+          "ean": "7791274193804",
+          "eans_asociados": [
+            "7791274193804"
+          ],
+          "producto": "Shampoo + Fragancia corporal Algabo kids x 1 uni",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274193804": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4580193651389",
+          "nombre": "TERMOMETRO DIGITAL CLINICO CITIZEN CTA301C",
+          "marca": "CITIZEN",
+          "precio": "null",
+          "cat1": "PRODUCTOS MEDICOS",
+          "cat2": "TERMOMETROS/AEROCAMARAS",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "https://www.furey.com.ar/productos-medicos",
+          "https://www.furey.com.ar/productos-medicos/barbijos-cofias",
+          "https://www.furey.com.ar/productos-medicos/termometrosaerocamaras"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "unipel.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 7,
@@ -185164,157 +185377,6 @@
         "urls_categorias_muestra": [
           "https://www.mayoristalarana.com.ar/por-marca/",
           "https://www.mayoristalarana.com.ar/por-marca/nupro/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "furey.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 7,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.furey.com.ar/productos-medicos/termometrosaerocamaras/termometro-digital-clinico-citizen-cta301c.html",
-          "ean": "4580193651389",
-          "producto": "Termómetro Silfab Digital Cta301c Con Alarma De Alerta",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.furey.com.ar/perfumeria/algabo/algabo-perfume-de-telas-vais-gatillo-primavera-x-500-ml.html",
-          "ean": "7791274000621",
-          "producto": "Aromatizante De Telas Algabo Primavera",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.furey.com.ar/perfumeria/fragancias/mac-gregor/mac-gregor-eau-de-parfum-lovely-pure-woman-x-100-ml.html",
-          "ean": "7798349420056",
-          "eans_asociados": [
-            "7798349420056"
-          ],
-          "producto": "Perfume Mac Gregor Lovely Pure, Women",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798349420056": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.furey.com.ar/perfumeria/algabo/algabo-polvo-desodorante-para-pies-doypack-x-200g.html",
-          "ean": "7791274196416",
-          "eans_asociados": [
-            "7791274196416"
-          ],
-          "producto": "Desod Polvo para Pies Algabo Dp x 200 gr",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274196416": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.furey.com.ar/perfumeria/algabo/algabo-cocoa-beach-protector-solar-fps-30-pomo-x-130ml.html",
-          "ean": "7791274002830",
-          "eans_asociados": [
-            "7791274002830"
-          ],
-          "producto": "Protector Solar Cocoa Beach Pomo Fps 30",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274002830": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.furey.com.ar/productos-medicos/frascos-esteriles/frasco-esteril-sin-caja-gasana-bulto-x-225-unid.html",
-          "ean": "7797321000804",
-          "eans_asociados": [
-            "7797321000804"
-          ],
-          "producto": "Envase Estéril Gasana 125 Cc",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797321000804": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.furey.com.ar/accesorios/peines/peine-oyonnax-n-6-caballero.html",
-          "ean": "7790783061703",
-          "eans_asociados": [
-            "7790783061703"
-          ],
-          "producto": "Peine para Caballero N° 6 1 Un Oyonnax",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790783061703": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "4580193651389",
-          "nombre": "TERMOMETRO DIGITAL CLINICO CITIZEN CTA301C",
-          "marca": "CITIZEN",
-          "precio": "null",
-          "cat1": "PRODUCTOS MEDICOS",
-          "cat2": "TERMOMETROS/AEROCAMARAS",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "https://www.furey.com.ar/productos-medicos",
-          "https://www.furey.com.ar/productos-medicos/barbijos-cofias",
-          "https://www.furey.com.ar/productos-medicos/termometrosaerocamaras"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -266139,6 +266201,62 @@
           "https://www.shejina.com.ar/productos/construccion.html",
           "https://www.shejina.com.ar/productos/pisos-y-revestimientos.html",
           "https://www.shejina.com.ar/productos/pinturas-y-decoracion.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "kiosco.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://kiosco.ar/producto/golosinas/caramelos/pastilla-pez-1u-peppa-pig/",
+          "ean": "7798322403328",
+          "eans_asociados": [
+            "7798322403328"
+          ],
+          "producto": "Caramelos Pez Peppa Pig 25 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798322403328": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798322403328",
+          "nombre": "Pastilla Pez 1u Peppa Pig",
+          "marca": "PEZ",
+          "precio": "91589.84",
+          "cat1": "Golosinas",
+          "cat2": "Caramelos",
+          "imagen": "https://kiosco.ar/wp-content/uploads/2026/07/7798322403328_02.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://kiosco.ar/categoria-producto/golosinas/",
+          "https://kiosco.ar/categoria-producto/almacen/",
+          "https://kiosco.ar/categoria-producto/higiene-personal/",
+          "https://kiosco.ar/categoria-producto/bebidas/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -670277,6 +670395,170 @@
       ],
       "evidencia_ean": {
         "7798302937843": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/papel-higienico-sweety-doble-hoja-4x30mt.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7791828006208",
+      "producto_referencia": "Papel Hig Sweety Doble Hoja",
+      "rubro": "Limpieza > Papeles y Descartables",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791828006208"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791828006208",
+          "producto": "Papel Hig Sweety Doble Hoja",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791828006208": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://kiosco.ar/producto/golosinas/caramelos/pastilla-pez-1u-peppa-pig/",
+      "dominio": "kiosco.ar",
+      "dominio_raiz": "kiosco.ar",
+      "ean_buscado": "7798322403328",
+      "producto_referencia": "Caramelos Pez Peppa Pig 25 grs",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798322403328"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798322403328",
+          "producto": "Caramelos Pez Peppa Pig 25 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798322403328": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.furey.com.ar/perfumeria/algabo/algabo-sally-unicornio-set-shampoo-200-ml-splash-125-ml.html",
+      "dominio": "www.furey.com.ar",
+      "dominio_raiz": "furey.com.ar",
+      "ean_buscado": "7791274193804",
+      "producto_referencia": "Shampoo + Fragancia corporal Algabo kids x 1 uni",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791274193804"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791274193804",
+          "producto": "Shampoo + Fragancia corporal Algabo kids x 1 uni",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791274193804": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://redfarmashop.com/product/algabo-sally-estuche-valijita-body-splash-shampoo/",
+      "dominio": "redfarmashop.com",
+      "dominio_raiz": "redfarmashop.com",
+      "ean_buscado": "7791274193804",
+      "producto_referencia": "Shampoo + Fragancia corporal Algabo kids x 1 uni",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791274193804"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791274193804",
+          "producto": "Shampoo + Fragancia corporal Algabo kids x 1 uni",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791274193804": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
