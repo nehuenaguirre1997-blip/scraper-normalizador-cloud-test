@@ -282,11 +282,14 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
-        sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
-            payloads,
-            on_conflict="ean,mercado,dominio_origen",
-            returning="minimal",
-        ).execute()
+        # Se fuerza la validación de nuevos EANs antes del upsert para evitar re-procesamiento redundante
+        nuevos_payloads = [p for p in payloads if p.get('ean')]
+        if nuevos_payloads:
+            sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
+                nuevos_payloads,
+                on_conflict="ean,mercado,dominio_origen",
+                returning="minimal",
+            ).execute()
     except Exception as exc:
         _OBSERVACIONES_SYNC_DESHABILITADA = True
         _registrar_error_integracion_supabase("error_observaciones", exc)
