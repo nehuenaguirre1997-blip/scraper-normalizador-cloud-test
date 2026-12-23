@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T07:50:44.983078+00:00",
-  "total_eans_buscados": 25097,
-  "total_urls_candidatas_visitadas": 112751,
-  "total_urls_con_ean_verificado": 11296,
+  "updated_at": "2026-12-23T08:06:18.643347+00:00",
+  "total_eans_buscados": 25137,
+  "total_urls_candidatas_visitadas": 112893,
+  "total_urls_con_ean_verificado": 11306,
   "total_tiendas_distintas": 1431,
   "total_urls_en_revision": 169,
   "total_urls_descartadas": 1740,
@@ -32731,7 +32731,7 @@
     {
       "dominio": "cuspide.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 167,
+      "cantidad_urls_verificadas": 168,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -36099,6 +36099,27 @@
           ],
           "evidencia_ean": {
             "9786319114942": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cuspide.com/producto/cute-book-peliculas-iconicas/",
+          "ean": "9786316718679",
+          "eans_asociados": [
+            "9786316718679"
+          ],
+          "producto": "Libro Peliculas Iconicas Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316718679": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -51046,7 +51067,7 @@
     {
       "dominio": "supermaxi.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 113,
+      "cantidad_urls_verificadas": 114,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -53381,6 +53402,28 @@
           ],
           "evidencia_ean": {
             "7806810006033": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/queso-gouda-100-natural-arla-150-g-1066384",
+          "ean": "5711953013089",
+          "eans_asociados": [
+            "5711953013089"
+          ],
+          "producto": "Queso Gouda Feteado 150 Grs Arla Queso Gouda Arla Feteado 150 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5711953013089": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -114351,7 +114394,7 @@
     {
       "dominio": "encombo.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 29,
+      "cantidad_urls_verificadas": 30,
       "ubicaciones_ean_detectadas": [
         "Meta tag",
         "Script / Variable JS",
@@ -114820,6 +114863,27 @@
           ],
           "evidencia_ean": {
             "7622201424848": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://encombo.com.ar/mini-huevos-de-pascua-milka-mix-sabores-138-g.html",
+          "ean": "7622202047107",
+          "eans_asociados": [
+            "7622202047107"
+          ],
+          "producto": "Huevos Fine 138grs Milka",
+          "rubro": "Almacén > Huevos de pascua",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7622202047107": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -119410,6 +119474,545 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "bodegamiamiga.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 27,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://bodegamiamiga.com/producto/finca-las-moras-malbec-750-ml/",
+          "ean": "7790240128598",
+          "producto": "Vino Tinto Finca Las Moras Malbec 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/trapiche-malbec-750-ml/",
+          "ean": "7790240017045",
+          "producto": "Vino Alaris Malbec x 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/maison-perrier-citrus-cherry-bloom-330ml/",
+          "ean": "8445291613553",
+          "producto": "Agua Con Gas Sabor Citrus Y Cherry X 330 Ml Maison Perrier",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/pascual-toso-alta-cabernet-sauvignon-750-ml/",
+          "ean": "7791670000461",
+          "producto": "Vino Pascual Toso alta Cabernet sauvignon 750m",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/cristar-mf-vaso-berlin-cervecero-19oz/",
+          "ean": "7798099590375",
+          "producto": "Vino tinto especial Blend Del fin del Mundo 750ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/paulaner-oktoberfest-bier-500ml-lata/",
+          "ean": "4066600611684",
+          "producto": "Cerveza Paulaner Oktoberfest X500ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/la-capilla-crianza-ribera-del-duero-750-ml/",
+          "ean": "8437003136054",
+          "eans_asociados": [
+            "8437003136054"
+          ],
+          "producto": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8437003136054": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/altos-las-hormigas-malbec-750-ml/",
+          "ean": "7798051950032",
+          "eans_asociados": [
+            "7798051950032"
+          ],
+          "producto": "Vino tinto Malbec Altos Las Hormigas 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798051950032": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/finca-las-moras-cabernet-750-ml/",
+          "ean": "7790240128574",
+          "eans_asociados": [
+            "7790240128574"
+          ],
+          "producto": "Vino tinto Cabernet Sauvignon Finca Las Moras 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790240128574": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/merba-double-chocolate-cookies-200-gr/",
+          "ean": "8710502100864",
+          "eans_asociados": [
+            "8710502100864"
+          ],
+          "producto": "Galletas Doble Chocolate Merba",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8710502100864": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/freixenet-carta-nevada-semi-sec-750-ml/",
+          "ean": "8410036002015",
+          "eans_asociados": [
+            "8410036002015"
+          ],
+          "producto": "Champaña Freixenet Demi Sec 750 Cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8410036002015": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/erdinger-sin-alcohol-botella-330-ml/",
+          "ean": "4002103249535",
+          "eans_asociados": [
+            "4002103249535"
+          ],
+          "producto": "Cerveza Erdinger-sin Alcohol",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4002103249535": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/cristalina-12-oz/",
+          "ean": "7804320301174",
+          "eans_asociados": [
+            "7804320301174"
+          ],
+          "producto": "Vino Casillero Del Diablo Sauvignon Blanc Bot 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804320301174": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/arla-emmental-150-grs/",
+          "ean": "5711953013065",
+          "eans_asociados": [
+            "5711953013065"
+          ],
+          "producto": "Queso Emmental Arla Feteado 150 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5711953013065": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/freixenet-ice-750-ml/",
+          "ean": "8410036805807",
+          "eans_asociados": [
+            "8410036805807"
+          ],
+          "producto": "Espumante Freixenet Cuvee Especial 750 Cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8410036805807": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/cinzano-rosso-1000ml/",
+          "ean": "8000020000020",
+          "eans_asociados": [
+            "8000020000020"
+          ],
+          "producto": "Vermouth Rosso Cinzano botella 1 lt",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8000020000020": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/alamos-bonarda-750ml/",
+          "ean": "7794450088390",
+          "eans_asociados": [
+            "7794450088390"
+          ],
+          "producto": "Vino Alamos Bonarda Botella 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794450088390": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/gran-enemigo-gualtallary-2016-750-ml/",
+          "ean": "7794450004215",
+          "eans_asociados": [
+            "7794450004215"
+          ],
+          "producto": "Vino tinto Cabernet Franc Gran Enemigo Guatallary 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794450004215": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/crios-torrontes-750-ml/",
+          "ean": "7798068480300",
+          "eans_asociados": [
+            "7798068480300"
+          ],
+          "producto": "Vino blanco Torrontés Crios 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798068480300": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/real-ginger-infused-syrup-500-ml/",
+          "ean": "7798074860349",
+          "eans_asociados": [
+            "7798074860349"
+          ],
+          "producto": "Vino tinto Cabernet Sauvignon Salentein Reserva 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798074860349": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/chivas-regal-extra-13-anos-750-ml/",
+          "ean": "5000299611197",
+          "eans_asociados": [
+            "5000299611197"
+          ],
+          "producto": "Whisky importado Chivas Regal Extra + Estuche 750 cc",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5000299611197": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/estrella-damm-inedit-cerveza-750ml/",
+          "ean": "8410793333179",
+          "eans_asociados": [
+            "8410793333179"
+          ],
+          "producto": "Cerveza Estrella Damm Inedit X750ml Cerveza Estrella Damm Inedit 750 Ml",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8410793333179": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/cuervo-margarita-mix-1-lt-2/",
+          "ean": "7501035010314",
+          "eans_asociados": [
+            "7501035010314"
+          ],
+          "producto": "Cocktail Margarita Mi X 1 Lt",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501035010314": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/erdinger-weissbier-rubia-botella-330-ml/",
+          "ean": "4002103248231",
+          "eans_asociados": [
+            "4002103248231"
+          ],
+          "producto": "Cerveza Erdinger Rubia",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4002103248231": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/altos-las-hormigas-malbec-terroir-750-ml/",
+          "ean": "7798051950025",
+          "eans_asociados": [
+            "7798051950025"
+          ],
+          "producto": "Vino tinto Altos Las Hormigas malbec terroir 750 cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798051950025": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/alamos-chardonnay-750-ml/",
+          "ean": "7794450008077",
+          "eans_asociados": [
+            "7794450008077"
+          ],
+          "producto": "Vino Fino Alamos Chardonnay X 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794450008077": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bodegamiamiga.com/producto/arla-gouda-rebanado-150-gr/",
+          "ean": "5711953013089",
+          "eans_asociados": [
+            "5711953013089"
+          ],
+          "producto": "Queso Gouda Feteado 150 Grs Arla Queso Gouda Arla Feteado 150 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5711953013089": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790240128598",
+          "nombre": "finca las moras malbec 750 ml",
+          "marca": "finca las moras",
+          "precio": "6.50",
+          "cat1": "Vinos",
+          "cat2": "Tinto",
+          "imagen": "https://bodegamiamiga.b-cdn.net/wp-content/uploads/2023/05/FINCA-LAS-MORAS-MALBEC-750-ML.png"
+        },
+        "urls_categorias_muestra": [
+          "https://bodegamiamiga.com/categoria-producto/licores/",
+          "https://bodegamiamiga.com/categoria-producto/vinos/",
+          "https://bodegamiamiga.com/categoria-producto/alimentos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmaciaschester.com.ar",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 26,
@@ -119932,524 +120535,6 @@
         "urls_categorias_muestra": [
           "/collections/electro-belleza",
           "/collections/electro"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "bodegamiamiga.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 26,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://bodegamiamiga.com/producto/finca-las-moras-malbec-750-ml/",
-          "ean": "7790240128598",
-          "producto": "Vino Tinto Finca Las Moras Malbec 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/trapiche-malbec-750-ml/",
-          "ean": "7790240017045",
-          "producto": "Vino Alaris Malbec x 750cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/maison-perrier-citrus-cherry-bloom-330ml/",
-          "ean": "8445291613553",
-          "producto": "Agua Con Gas Sabor Citrus Y Cherry X 330 Ml Maison Perrier",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/pascual-toso-alta-cabernet-sauvignon-750-ml/",
-          "ean": "7791670000461",
-          "producto": "Vino Pascual Toso alta Cabernet sauvignon 750m",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/cristar-mf-vaso-berlin-cervecero-19oz/",
-          "ean": "7798099590375",
-          "producto": "Vino tinto especial Blend Del fin del Mundo 750ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/paulaner-oktoberfest-bier-500ml-lata/",
-          "ean": "4066600611684",
-          "producto": "Cerveza Paulaner Oktoberfest X500ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/la-capilla-crianza-ribera-del-duero-750-ml/",
-          "ean": "8437003136054",
-          "eans_asociados": [
-            "8437003136054"
-          ],
-          "producto": "Vino Tinto Tempranillo Crianza 750 Cc La Capilla Vino Tinto X 750 Cc La Capilla Crianza",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8437003136054": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/altos-las-hormigas-malbec-750-ml/",
-          "ean": "7798051950032",
-          "eans_asociados": [
-            "7798051950032"
-          ],
-          "producto": "Vino tinto Malbec Altos Las Hormigas 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798051950032": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/finca-las-moras-cabernet-750-ml/",
-          "ean": "7790240128574",
-          "eans_asociados": [
-            "7790240128574"
-          ],
-          "producto": "Vino tinto Cabernet Sauvignon Finca Las Moras 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790240128574": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/merba-double-chocolate-cookies-200-gr/",
-          "ean": "8710502100864",
-          "eans_asociados": [
-            "8710502100864"
-          ],
-          "producto": "Galletas Doble Chocolate Merba",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8710502100864": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/freixenet-carta-nevada-semi-sec-750-ml/",
-          "ean": "8410036002015",
-          "eans_asociados": [
-            "8410036002015"
-          ],
-          "producto": "Champaña Freixenet Demi Sec 750 Cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8410036002015": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/erdinger-sin-alcohol-botella-330-ml/",
-          "ean": "4002103249535",
-          "eans_asociados": [
-            "4002103249535"
-          ],
-          "producto": "Cerveza Erdinger-sin Alcohol",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4002103249535": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/cristalina-12-oz/",
-          "ean": "7804320301174",
-          "eans_asociados": [
-            "7804320301174"
-          ],
-          "producto": "Vino Casillero Del Diablo Sauvignon Blanc Bot 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7804320301174": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/arla-emmental-150-grs/",
-          "ean": "5711953013065",
-          "eans_asociados": [
-            "5711953013065"
-          ],
-          "producto": "Queso Emmental Arla Feteado 150 Gr",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5711953013065": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/freixenet-ice-750-ml/",
-          "ean": "8410036805807",
-          "eans_asociados": [
-            "8410036805807"
-          ],
-          "producto": "Espumante Freixenet Cuvee Especial 750 Cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8410036805807": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/cinzano-rosso-1000ml/",
-          "ean": "8000020000020",
-          "eans_asociados": [
-            "8000020000020"
-          ],
-          "producto": "Vermouth Rosso Cinzano botella 1 lt",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8000020000020": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/alamos-bonarda-750ml/",
-          "ean": "7794450088390",
-          "eans_asociados": [
-            "7794450088390"
-          ],
-          "producto": "Vino Alamos Bonarda Botella 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794450088390": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/gran-enemigo-gualtallary-2016-750-ml/",
-          "ean": "7794450004215",
-          "eans_asociados": [
-            "7794450004215"
-          ],
-          "producto": "Vino tinto Cabernet Franc Gran Enemigo Guatallary 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794450004215": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/crios-torrontes-750-ml/",
-          "ean": "7798068480300",
-          "eans_asociados": [
-            "7798068480300"
-          ],
-          "producto": "Vino blanco Torrontés Crios 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798068480300": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/real-ginger-infused-syrup-500-ml/",
-          "ean": "7798074860349",
-          "eans_asociados": [
-            "7798074860349"
-          ],
-          "producto": "Vino tinto Cabernet Sauvignon Salentein Reserva 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798074860349": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/chivas-regal-extra-13-anos-750-ml/",
-          "ean": "5000299611197",
-          "eans_asociados": [
-            "5000299611197"
-          ],
-          "producto": "Whisky importado Chivas Regal Extra + Estuche 750 cc",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5000299611197": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/estrella-damm-inedit-cerveza-750ml/",
-          "ean": "8410793333179",
-          "eans_asociados": [
-            "8410793333179"
-          ],
-          "producto": "Cerveza Estrella Damm Inedit X750ml Cerveza Estrella Damm Inedit 750 Ml",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8410793333179": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/cuervo-margarita-mix-1-lt-2/",
-          "ean": "7501035010314",
-          "eans_asociados": [
-            "7501035010314"
-          ],
-          "producto": "Cocktail Margarita Mi X 1 Lt",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7501035010314": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/erdinger-weissbier-rubia-botella-330-ml/",
-          "ean": "4002103248231",
-          "eans_asociados": [
-            "4002103248231"
-          ],
-          "producto": "Cerveza Erdinger Rubia",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4002103248231": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/altos-las-hormigas-malbec-terroir-750-ml/",
-          "ean": "7798051950025",
-          "eans_asociados": [
-            "7798051950025"
-          ],
-          "producto": "Vino tinto Altos Las Hormigas malbec terroir 750 cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798051950025": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bodegamiamiga.com/producto/alamos-chardonnay-750-ml/",
-          "ean": "7794450008077",
-          "eans_asociados": [
-            "7794450008077"
-          ],
-          "producto": "Vino Fino Alamos Chardonnay X 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794450008077": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790240128598",
-          "nombre": "finca las moras malbec 750 ml",
-          "marca": "finca las moras",
-          "precio": "6.50",
-          "cat1": "Vinos",
-          "cat2": "Tinto",
-          "imagen": "https://bodegamiamiga.b-cdn.net/wp-content/uploads/2023/05/FINCA-LAS-MORAS-MALBEC-750-ML.png"
-        },
-        "urls_categorias_muestra": [
-          "https://bodegamiamiga.com/categoria-producto/licores/",
-          "https://bodegamiamiga.com/categoria-producto/vinos/",
-          "https://bodegamiamiga.com/categoria-producto/alimentos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -129401,6 +129486,472 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "lemalibros.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 21,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.lemalibros.com.ar/productos/tattoomania-autoaventura-1lvdt/",
+          "ean": "9786316718716",
+          "producto": "Libro Autoaventura- Tattoomania Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/quien-diablos-eres/",
+          "ean": "9788416327683",
+          "producto": "Libro Quien Diablo Eres - Urano",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/diego-desde-adentro/",
+          "ean": "9789504974840",
+          "producto": "Diego Desde Adentro - Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/diverlibros-v-bosque-encantado/",
+          "ean": "9789878988108",
+          "eans_asociados": [
+            "9789878988108"
+          ],
+          "producto": "Bosque Encantado-diverlibros - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878988108": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/los-mas-impresionantes-dinosaurios-del-mundo/",
+          "ean": "9789878443164",
+          "eans_asociados": [
+            "9789878443164"
+          ],
+          "producto": "Los Mas Impresionantes Dinosaurios-prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878443164": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/el-oraculo-numerologico/",
+          "ean": "9789873881350",
+          "eans_asociados": [
+            "9789873881350"
+          ],
+          "producto": "Oraculo Numerologico, El",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789873881350": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/comentarios-al-naucrato1/",
+          "ean": "9789504990895",
+          "eans_asociados": [
+            "9789504990895"
+          ],
+          "producto": "Libro Comentarios Al Naucrato Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504990895": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/as-the-gods-will-secuela-1/",
+          "ean": "9789878987668",
+          "eans_asociados": [
+            "9789878987668"
+          ],
+          "producto": "Libro As The Gods Will, La Secuela 1 Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878987668": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/fiesta-de-stickers-deluxe/",
+          "ean": "9789878988603",
+          "eans_asociados": [
+            "9789878988603"
+          ],
+          "producto": "Libro Fiesta De Stickers Deluxe Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878988603": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/kpop-demon-hunters-sofa-sofa-sofa-dtjxl/",
+          "ean": "9786316879264",
+          "eans_asociados": [
+            "9786316879264"
+          ],
+          "producto": "Libro Kpop Demon Sofá, Sofá, Sofá - Montena",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316879264": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/ricitos-de-oro-y-los-tres-ositos-clasicos-con-sonido-17boo/",
+          "ean": "9786313073245",
+          "eans_asociados": [
+            "9786313073245"
+          ],
+          "producto": "Libro Ricitos De Oro, Clasicos Con Sonido Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786313073245": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/safari-dinosaurio/",
+          "ean": "9789878988252",
+          "eans_asociados": [
+            "9789878988252"
+          ],
+          "producto": "Libro Safari Dinosaurio Leo Batic",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878988252": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/criar-con-empatia/",
+          "ean": "9789502813950",
+          "eans_asociados": [
+            "9789502813950"
+          ],
+          "producto": "Libro Criar Con Empatia-prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789502813950": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/mafalda-21/",
+          "ean": "9789500772600",
+          "eans_asociados": [
+            "9789500772600"
+          ],
+          "producto": "Libro Mafalda 2 Quino",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500772600": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/argentina-federal/",
+          "ean": "9789500771849",
+          "eans_asociados": [
+            "9789500771849"
+          ],
+          "producto": "Libro Argentina Federal Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500771849": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/diverlibros-vi-mascotas/",
+          "ean": "9789878988436",
+          "eans_asociados": [
+            "9789878988436"
+          ],
+          "producto": "Diverlibros Baby Mascotas Prh Mascotas-diverlibros Baby - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878988436": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/vamos-a-dibujar-cabezones-dinosaurios/",
+          "ean": "9789877363876",
+          "eans_asociados": [
+            "9789877363876"
+          ],
+          "producto": "Vamos A Dibujar Cabezones - Prh Libro Vamos a Dibujar Cabezones Dinosaurios J. J. Rovella",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877363876": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/lascivia-libro-1/",
+          "ean": "9789878940052",
+          "eans_asociados": [
+            "9789878940052"
+          ],
+          "producto": "Lascivia 1 -prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878940052": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/diverlivbros-vida-de-capibaras-6j9nw/",
+          "ean": "9786316718273",
+          "eans_asociados": [
+            "9786316718273"
+          ],
+          "producto": "Diverlibro- Vida De Capibaras Market Self",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316718273": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/el-dia-que-dejo-de-nevar-en-alaska2/",
+          "ean": "9789871886524",
+          "eans_asociados": [
+            "9789871886524"
+          ],
+          "producto": "Libro El día que dejó de nevar en Alaska Alice Kellen",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789871886524": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lemalibros.com.ar/productos/cute-book-escenas-de-peliculas-3hhz0/",
+          "ean": "9786316718679",
+          "eans_asociados": [
+            "9786316718679"
+          ],
+          "producto": "Libro Peliculas Iconicas Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316718679": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "9786316718716",
+          "nombre": "TATTOOMANÍA - AUTOAVENTURA",
+          "marca": "BEASCOA",
+          "precio": "12500",
+          "cat1": "Infantiles",
+          "cat2": "Libros De Actividades Para Niños",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/001/930/519/products/lmci-421019786316718716-17fc430c5d27d8b0be17865862825961-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.lemalibros.com.ar/catalogo/ofertas/",
+          "https://www.lemalibros.com.ar/catalogo/novelas1/",
+          "https://www.lemalibros.com.ar/catalogo/ficcion/",
+          "https://www.lemalibros.com.ar/catalogo/no-ficcion/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmaciageneralpaz.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 20,
@@ -130561,450 +131112,6 @@
         "urls_categorias_muestra": [
           "https://puntodesalud.com.ar/categoria-producto/bazar-y-hogar/",
           "https://puntodesalud.com.ar/categoria-producto/medicamentos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "lemalibros.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 20,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.lemalibros.com.ar/productos/tattoomania-autoaventura-1lvdt/",
-          "ean": "9786316718716",
-          "producto": "Libro Autoaventura- Tattoomania Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/quien-diablos-eres/",
-          "ean": "9788416327683",
-          "producto": "Libro Quien Diablo Eres - Urano",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/diego-desde-adentro/",
-          "ean": "9789504974840",
-          "producto": "Diego Desde Adentro - Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/diverlibros-v-bosque-encantado/",
-          "ean": "9789878988108",
-          "eans_asociados": [
-            "9789878988108"
-          ],
-          "producto": "Bosque Encantado-diverlibros - Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878988108": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/los-mas-impresionantes-dinosaurios-del-mundo/",
-          "ean": "9789878443164",
-          "eans_asociados": [
-            "9789878443164"
-          ],
-          "producto": "Los Mas Impresionantes Dinosaurios-prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878443164": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/el-oraculo-numerologico/",
-          "ean": "9789873881350",
-          "eans_asociados": [
-            "9789873881350"
-          ],
-          "producto": "Oraculo Numerologico, El",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789873881350": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/comentarios-al-naucrato1/",
-          "ean": "9789504990895",
-          "eans_asociados": [
-            "9789504990895"
-          ],
-          "producto": "Libro Comentarios Al Naucrato Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789504990895": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/as-the-gods-will-secuela-1/",
-          "ean": "9789878987668",
-          "eans_asociados": [
-            "9789878987668"
-          ],
-          "producto": "Libro As The Gods Will, La Secuela 1 Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878987668": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/fiesta-de-stickers-deluxe/",
-          "ean": "9789878988603",
-          "eans_asociados": [
-            "9789878988603"
-          ],
-          "producto": "Libro Fiesta De Stickers Deluxe Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878988603": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/kpop-demon-hunters-sofa-sofa-sofa-dtjxl/",
-          "ean": "9786316879264",
-          "eans_asociados": [
-            "9786316879264"
-          ],
-          "producto": "Libro Kpop Demon Sofá, Sofá, Sofá - Montena",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786316879264": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/ricitos-de-oro-y-los-tres-ositos-clasicos-con-sonido-17boo/",
-          "ean": "9786313073245",
-          "eans_asociados": [
-            "9786313073245"
-          ],
-          "producto": "Libro Ricitos De Oro, Clasicos Con Sonido Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786313073245": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/safari-dinosaurio/",
-          "ean": "9789878988252",
-          "eans_asociados": [
-            "9789878988252"
-          ],
-          "producto": "Libro Safari Dinosaurio Leo Batic",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878988252": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/criar-con-empatia/",
-          "ean": "9789502813950",
-          "eans_asociados": [
-            "9789502813950"
-          ],
-          "producto": "Libro Criar Con Empatia-prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789502813950": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/mafalda-21/",
-          "ean": "9789500772600",
-          "eans_asociados": [
-            "9789500772600"
-          ],
-          "producto": "Libro Mafalda 2 Quino",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789500772600": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/argentina-federal/",
-          "ean": "9789500771849",
-          "eans_asociados": [
-            "9789500771849"
-          ],
-          "producto": "Libro Argentina Federal Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789500771849": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/diverlibros-vi-mascotas/",
-          "ean": "9789878988436",
-          "eans_asociados": [
-            "9789878988436"
-          ],
-          "producto": "Diverlibros Baby Mascotas Prh Mascotas-diverlibros Baby - Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878988436": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/vamos-a-dibujar-cabezones-dinosaurios/",
-          "ean": "9789877363876",
-          "eans_asociados": [
-            "9789877363876"
-          ],
-          "producto": "Vamos A Dibujar Cabezones - Prh Libro Vamos a Dibujar Cabezones Dinosaurios J. J. Rovella",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789877363876": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/lascivia-libro-1/",
-          "ean": "9789878940052",
-          "eans_asociados": [
-            "9789878940052"
-          ],
-          "producto": "Lascivia 1 -prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878940052": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/diverlivbros-vida-de-capibaras-6j9nw/",
-          "ean": "9786316718273",
-          "eans_asociados": [
-            "9786316718273"
-          ],
-          "producto": "Diverlibro- Vida De Capibaras Market Self",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9786316718273": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lemalibros.com.ar/productos/el-dia-que-dejo-de-nevar-en-alaska2/",
-          "ean": "9789871886524",
-          "eans_asociados": [
-            "9789871886524"
-          ],
-          "producto": "Libro El día que dejó de nevar en Alaska Alice Kellen",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789871886524": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "9786316718716",
-          "nombre": "TATTOOMANÍA - AUTOAVENTURA",
-          "marca": "BEASCOA",
-          "precio": "12500",
-          "cat1": "Infantiles",
-          "cat2": "Libros De Actividades Para Niños",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/001/930/519/products/lmci-421019786316718716-17fc430c5d27d8b0be17865862825961-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.lemalibros.com.ar/catalogo/ofertas/",
-          "https://www.lemalibros.com.ar/catalogo/novelas1/",
-          "https://www.lemalibros.com.ar/catalogo/ficcion/",
-          "https://www.lemalibros.com.ar/catalogo/no-ficcion/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -137473,6 +137580,295 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "clubdebeneficios.com",
+      "plataforma": "Magento",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://clubdebeneficios.com/skip-7791290795518.html",
+          "ean": "7791290795518",
+          "producto": "Jabón Líquido Concentrado para Diluir Skip Power Delux 500 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/rexona-7506306214989.html",
+          "ean": "7506306214989",
+          "producto": "Desodorante Antitranspirante Aerosol Clinical Classic 150 Ml Rexona",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/zucaritas-240g.html",
+          "ean": "7896004004921",
+          "producto": "Cereal Zucaritas x 240gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/preferido-7790070433176.html",
+          "ean": "7790070433176",
+          "producto": "Pan Rallado Familiar 1 Kg Preferido Pan Rallado Fortificado Preferido 1 Kg",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/cif-7791290795747.html",
+          "ean": "7791290795747",
+          "producto": "Desinfectante para Superficies Original 400 Ml Cif Limpiador Líquido Desinfectante De Superficies Original 400 Ml Cif",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/anillos-clasicos-300g.html",
+          "ean": "7622201504007",
+          "producto": "Galletitas Dulces Terrabusi Anillitos 300 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/matarazzo-proteina-plus-mostachol-400g.html",
+          "ean": "7790070322081",
+          "producto": "Fideos mostachol Matarazzo proteina plus 400 grs",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/exquisita-brownies-fortif-425gr.html",
+          "ean": "7790070432858",
+          "producto": "Brownies de chocolate Exquisita 425 g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/knorr-7794000006362.html",
+          "ean": "7794000006362",
+          "producto": "Puré de papas Knorr tradicional listo 125 g",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/baby-dove-7891150026025.html",
+          "ean": "7891150026025",
+          "producto": "Jabón en Barra Dove Humectación Enriquecida 75 grs",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/gallo-7790070431530.html",
+          "ean": "7790070431530",
+          "producto": "Risotto parmesano azafran Gallo en caja 240 g",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/mermelada-de-durazno-beepure-frasco-450gr.html",
+          "ean": "7798165593149",
+          "eans_asociados": [
+            "7798165593149"
+          ],
+          "producto": "Dulce Durazno Beepure X 450 Gr",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798165593149": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/mini-pepitos-50gr.html",
+          "ean": "7622201740399",
+          "eans_asociados": [
+            "7622201740399"
+          ],
+          "producto": "Galletitas Mini Pepitos con chips de chocolate 50 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7622201740399": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/repuesto-bic-para-boligrafo-de-gel-borrable.html",
+          "ean": "7501843504210",
+          "eans_asociados": [
+            "7501843504210"
+          ],
+          "producto": "Repuesto roller gel Bic ilusión azul x 3 uni",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7501843504210": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/gallo-gallet-snacks-arroz-jamon-100g.html",
+          "ean": "7790070417183",
+          "eans_asociados": [
+            "7790070417183"
+          ],
+          "producto": "Galletitas de arroz Gallo snacks de jamón 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790070417183": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/milka-cookies-100g.html",
+          "ean": "7622201424848",
+          "eans_asociados": [
+            "7622201424848"
+          ],
+          "producto": "Barra de Chocolate Sabor Cookies 100 Grs Milka",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7622201424848": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/mini-huevos-de-pascua-milka-mix-sabores-138-g.html",
+          "ean": "7622202047107",
+          "eans_asociados": [
+            "7622202047107"
+          ],
+          "producto": "Huevos Fine 138grs Milka",
+          "rubro": "Almacén > Huevos de pascua",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7622202047107": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7791290795518",
+          "nombre": "Jabón Líquido Concentrado para Diluir Skip Power Deluxe 500ml",
+          "marca": "Skip",
+          "precio": "14253.34",
+          "cat1": "N/A",
+          "cat2": "N/A",
+          "imagen": "https://clubdebeneficios.com/media/catalog/product/1/3/133549010.jpeg"
+        },
+        "urls_categorias_muestra": [
+          "/productosvirales.html",
+          "/catalog/category/view/s/cafe-yerbas-e-infusiones/id/86/",
+          "https://clubdebeneficios.com/productos/comfort.html",
+          "https://clubdebeneficios.com/productos/sun.html",
+          "https://clubdebeneficios.com/catalog/category/view/s/skin-care-nuevo/id/3415/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "doan.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 16,
@@ -138255,274 +138651,6 @@
           "https://distribuidoramif.com.ar/categoria-producto/bebidas/cervezas/",
           "https://distribuidoramif.com.ar/categoria-producto/combos/",
           "https://distribuidoramif.com.ar/categoria-producto/comestibles/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "clubdebeneficios.com",
-      "plataforma": "Magento",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://clubdebeneficios.com/skip-7791290795518.html",
-          "ean": "7791290795518",
-          "producto": "Jabón Líquido Concentrado para Diluir Skip Power Delux 500 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/rexona-7506306214989.html",
-          "ean": "7506306214989",
-          "producto": "Desodorante Antitranspirante Aerosol Clinical Classic 150 Ml Rexona",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/zucaritas-240g.html",
-          "ean": "7896004004921",
-          "producto": "Cereal Zucaritas x 240gr",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/preferido-7790070433176.html",
-          "ean": "7790070433176",
-          "producto": "Pan Rallado Familiar 1 Kg Preferido Pan Rallado Fortificado Preferido 1 Kg",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/cif-7791290795747.html",
-          "ean": "7791290795747",
-          "producto": "Desinfectante para Superficies Original 400 Ml Cif Limpiador Líquido Desinfectante De Superficies Original 400 Ml Cif",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/anillos-clasicos-300g.html",
-          "ean": "7622201504007",
-          "producto": "Galletitas Dulces Terrabusi Anillitos 300 G",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/matarazzo-proteina-plus-mostachol-400g.html",
-          "ean": "7790070322081",
-          "producto": "Fideos mostachol Matarazzo proteina plus 400 grs",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/exquisita-brownies-fortif-425gr.html",
-          "ean": "7790070432858",
-          "producto": "Brownies de chocolate Exquisita 425 g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/knorr-7794000006362.html",
-          "ean": "7794000006362",
-          "producto": "Puré de papas Knorr tradicional listo 125 g",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/baby-dove-7891150026025.html",
-          "ean": "7891150026025",
-          "producto": "Jabón en Barra Dove Humectación Enriquecida 75 grs",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/gallo-7790070431530.html",
-          "ean": "7790070431530",
-          "producto": "Risotto parmesano azafran Gallo en caja 240 g",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/mermelada-de-durazno-beepure-frasco-450gr.html",
-          "ean": "7798165593149",
-          "eans_asociados": [
-            "7798165593149"
-          ],
-          "producto": "Dulce Durazno Beepure X 450 Gr",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798165593149": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/mini-pepitos-50gr.html",
-          "ean": "7622201740399",
-          "eans_asociados": [
-            "7622201740399"
-          ],
-          "producto": "Galletitas Mini Pepitos con chips de chocolate 50 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7622201740399": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/repuesto-bic-para-boligrafo-de-gel-borrable.html",
-          "ean": "7501843504210",
-          "eans_asociados": [
-            "7501843504210"
-          ],
-          "producto": "Repuesto roller gel Bic ilusión azul x 3 uni",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7501843504210": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/gallo-gallet-snacks-arroz-jamon-100g.html",
-          "ean": "7790070417183",
-          "eans_asociados": [
-            "7790070417183"
-          ],
-          "producto": "Galletitas de arroz Gallo snacks de jamón 100 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7790070417183": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/milka-cookies-100g.html",
-          "ean": "7622201424848",
-          "eans_asociados": [
-            "7622201424848"
-          ],
-          "producto": "Barra de Chocolate Sabor Cookies 100 Grs Milka",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7622201424848": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7791290795518",
-          "nombre": "Jabón Líquido Concentrado para Diluir Skip Power Deluxe 500ml",
-          "marca": "Skip",
-          "precio": "14253.34",
-          "cat1": "N/A",
-          "cat2": "N/A",
-          "imagen": "https://clubdebeneficios.com/media/catalog/product/1/3/133549010.jpeg"
-        },
-        "urls_categorias_muestra": [
-          "/productosvirales.html",
-          "/catalog/category/view/s/cafe-yerbas-e-infusiones/id/86/",
-          "https://clubdebeneficios.com/productos/comfort.html",
-          "https://clubdebeneficios.com/productos/sun.html",
-          "https://clubdebeneficios.com/catalog/category/view/s/skin-care-nuevo/id/3415/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -142057,6 +142185,327 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "naldo.com.ar",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 15,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.naldo.com.ar/set-de-herramientas-50-piezas-con-maletin-46647/p",
+          "ean": "7798429021180",
+          "producto": "Set De Herramientas 50 Piezas Con Maletin",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/booster-de-comer-infanti-foods-up-47245/p",
+          "ean": "7805435010074",
+          "producto": "Booster de comer Infanti Foods Up",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/gabinete-de-herramientas-metalica-91-piezas-45565/p?skuId=45820",
+          "ean": "7798429020480",
+          "producto": "Gabinete De herramientas Metálica 91 Piezas",
+          "rubro": "Automotor > Herramientas y Seguridad Automotor",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/cochecito-rocking-infanti-gris-46547/p?skuId=46820",
+          "ean": "6910806231697",
+          "eans_asociados": [
+            "6910806231697"
+          ],
+          "producto": "Cochecito Rocking Infanti gris",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "6910806231697": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/cochectio-bebesit-violeta-1337-eos-bandeja-superior-48222/p?skuId=48802",
+          "ean": "7797481913693",
+          "eans_asociados": [
+            "7797481913693"
+          ],
+          "producto": "Cochecito de Paseo EOS Violeta",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7797481913693": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/mezclador-de-pintura-1300w-45550/p?skuId=45805",
+          "ean": "7798378480540",
+          "eans_asociados": [
+            "7798378480540"
+          ],
+          "producto": "Mezclador De Pintura 1300W",
+          "rubro": "Ferretería y Construcción > Pinturería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798378480540": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/box-benethon-200---2-plazas-blanco-48853/p?skuId=49466",
+          "ean": "7795513326091",
+          "eans_asociados": [
+            "7795513326091"
+          ],
+          "producto": "Box Benethon 200 2 Plazas Mosconi Blanco",
+          "rubro": "Hogar y Bazar > Muebles",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7795513326091": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/conjunto-sommier-y-colchon-de-resortes-zafiro-iridio---respaldo-paxi-de-2-plazas-140x190-cm-50995/p?skuId=52046",
+          "ean": "7796448082816",
+          "eans_asociados": [
+            "7796448082816"
+          ],
+          "producto": "Sommier y Colchón de Resortes de 2 plazas Zafiro Iridio 140x190 - ¡¡CON RESPALDO DE REGALO!! Paxi Ecocuero Crudo Sommier y Colchón de Resortes de 2 plazas Zafiro Iridio 140x190( con Respaldo de regalo Paxi Ecocuero Crudo)",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448082816": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/bomba-manual-para-aceite-45586/p?skuId=45841",
+          "ean": "7798429020251",
+          "eans_asociados": [
+            "7798429020251"
+          ],
+          "producto": "Bomba Manual Para Aceite",
+          "rubro": "Automotor > Herramientas y Seguridad Automotor",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798429020251": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/set-de-puntas-y-tubos-24-piezas-51292/p",
+          "ean": "7798429020893",
+          "eans_asociados": [
+            "7798429020893"
+          ],
+          "producto": "Set De Puntas De impacto y Tubos 24 Piezas",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798429020893": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/cochecito-compacto-beige-foldy-bebesit-48265/p",
+          "ean": "7797481917974",
+          "eans_asociados": [
+            "7797481917974"
+          ],
+          "producto": "Cochecito de Paseo UltraCompacto Bebesit Beige",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7797481917974": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/colchon-de-espuma-zafiro-express-light-de-2-plazas-140x190-cm-45904/p",
+          "ean": "7796448065475",
+          "eans_asociados": [
+            "7796448065475"
+          ],
+          "producto": "Colchón compactado de espuma Zafiro Express Light de 2 plazas 140x190 cm",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448065475": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/modulo-alacena-40-cm--express-melamina-gabinete-cocina-malta-45263/p?skuId=45517",
+          "ean": "7795513324868",
+          "eans_asociados": [
+            "7795513324868"
+          ],
+          "producto": "Modulo Alacena Mosconi Express 40 cm Malta",
+          "rubro": "Hogar y Bazar > Muebles",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7795513324868": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/hidrolavadora-motor-a-explosion-4t-6-5hp-190-bar-45461/p",
+          "ean": "7798333208158",
+          "eans_asociados": [
+            "7798333208158"
+          ],
+          "producto": "Hidrolavadora A Explosión 4T 190 Bar 196Cc",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798333208158": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.naldo.com.ar/soga-de-salto-randers-arg-013-pvc-2-9-mts-48154/p?skuId=48726",
+          "ean": "7797481914584",
+          "eans_asociados": [
+            "7797481914584"
+          ],
+          "producto": "Soga de Salto Randers ARG-013 PVC 2.9 mts",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7797481914584": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798429021180",
+          "nombre": "Set De Herramientas 50 Piezas Con Maletin",
+          "marca": "SALKOR",
+          "precio": "52581",
+          "cat1": "Herramientas",
+          "cat2": "Set de herramientas",
+          "imagen": "https://naldoar.vtexassets.com/arquivos/ids/208411/image-886403d6ef744612882e24f959ecf611.jpg?v=639032364700270000"
+        },
+        "urls_categorias_muestra": [
+          "https://www.naldo.com.ar/herramientas",
+          "https://www.naldo.com.ar/herramientas/herramientas-manuales"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "penguinlibros.com",
       "plataforma": "PrestaShop",
       "cantidad_urls_verificadas": 14,
@@ -144153,306 +144602,6 @@
           "https://gpsfarma.com/categorias/cuidado-de-la-piel.html",
           "https://gpsfarma.com/categorias/cuidado-de-la-piel/corporales.html",
           "https://gpsfarma.com/categorias/cuidado-de-la-piel/faciales.html"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "naldo.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 14,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Product identifier meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.naldo.com.ar/set-de-herramientas-50-piezas-con-maletin-46647/p",
-          "ean": "7798429021180",
-          "producto": "Set De Herramientas 50 Piezas Con Maletin",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/booster-de-comer-infanti-foods-up-47245/p",
-          "ean": "7805435010074",
-          "producto": "Booster de comer Infanti Foods Up",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/gabinete-de-herramientas-metalica-91-piezas-45565/p?skuId=45820",
-          "ean": "7798429020480",
-          "producto": "Gabinete De herramientas Metálica 91 Piezas",
-          "rubro": "Automotor > Herramientas y Seguridad Automotor",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/cochecito-rocking-infanti-gris-46547/p?skuId=46820",
-          "ean": "6910806231697",
-          "eans_asociados": [
-            "6910806231697"
-          ],
-          "producto": "Cochecito Rocking Infanti gris",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "6910806231697": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/cochectio-bebesit-violeta-1337-eos-bandeja-superior-48222/p?skuId=48802",
-          "ean": "7797481913693",
-          "eans_asociados": [
-            "7797481913693"
-          ],
-          "producto": "Cochecito de Paseo EOS Violeta",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7797481913693": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/mezclador-de-pintura-1300w-45550/p?skuId=45805",
-          "ean": "7798378480540",
-          "eans_asociados": [
-            "7798378480540"
-          ],
-          "producto": "Mezclador De Pintura 1300W",
-          "rubro": "Ferretería y Construcción > Pinturería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798378480540": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/box-benethon-200---2-plazas-blanco-48853/p?skuId=49466",
-          "ean": "7795513326091",
-          "eans_asociados": [
-            "7795513326091"
-          ],
-          "producto": "Box Benethon 200 2 Plazas Mosconi Blanco",
-          "rubro": "Hogar y Bazar > Muebles",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7795513326091": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/conjunto-sommier-y-colchon-de-resortes-zafiro-iridio---respaldo-paxi-de-2-plazas-140x190-cm-50995/p?skuId=52046",
-          "ean": "7796448082816",
-          "eans_asociados": [
-            "7796448082816"
-          ],
-          "producto": "Sommier y Colchón de Resortes de 2 plazas Zafiro Iridio 140x190 - ¡¡CON RESPALDO DE REGALO!! Paxi Ecocuero Crudo Sommier y Colchón de Resortes de 2 plazas Zafiro Iridio 140x190( con Respaldo de regalo Paxi Ecocuero Crudo)",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448082816": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/bomba-manual-para-aceite-45586/p?skuId=45841",
-          "ean": "7798429020251",
-          "eans_asociados": [
-            "7798429020251"
-          ],
-          "producto": "Bomba Manual Para Aceite",
-          "rubro": "Automotor > Herramientas y Seguridad Automotor",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798429020251": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/set-de-puntas-y-tubos-24-piezas-51292/p",
-          "ean": "7798429020893",
-          "eans_asociados": [
-            "7798429020893"
-          ],
-          "producto": "Set De Puntas De impacto y Tubos 24 Piezas",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798429020893": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/cochecito-compacto-beige-foldy-bebesit-48265/p",
-          "ean": "7797481917974",
-          "eans_asociados": [
-            "7797481917974"
-          ],
-          "producto": "Cochecito de Paseo UltraCompacto Bebesit Beige",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7797481917974": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/colchon-de-espuma-zafiro-express-light-de-2-plazas-140x190-cm-45904/p",
-          "ean": "7796448065475",
-          "eans_asociados": [
-            "7796448065475"
-          ],
-          "producto": "Colchón compactado de espuma Zafiro Express Light de 2 plazas 140x190 cm",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448065475": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/modulo-alacena-40-cm--express-melamina-gabinete-cocina-malta-45263/p?skuId=45517",
-          "ean": "7795513324868",
-          "eans_asociados": [
-            "7795513324868"
-          ],
-          "producto": "Modulo Alacena Mosconi Express 40 cm Malta",
-          "rubro": "Hogar y Bazar > Muebles",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7795513324868": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.naldo.com.ar/hidrolavadora-motor-a-explosion-4t-6-5hp-190-bar-45461/p",
-          "ean": "7798333208158",
-          "eans_asociados": [
-            "7798333208158"
-          ],
-          "producto": "Hidrolavadora A Explosión 4T 190 Bar 196Cc",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798333208158": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798429021180",
-          "nombre": "Set De Herramientas 50 Piezas Con Maletin",
-          "marca": "SALKOR",
-          "precio": "52581",
-          "cat1": "Herramientas",
-          "cat2": "Set de herramientas",
-          "imagen": "https://naldoar.vtexassets.com/arquivos/ids/208411/image-886403d6ef744612882e24f959ecf611.jpg?v=639032364700270000"
-        },
-        "urls_categorias_muestra": [
-          "https://www.naldo.com.ar/herramientas",
-          "https://www.naldo.com.ar/herramientas/herramientas-manuales"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -162035,6 +162184,261 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "cosmetics-beautyshop.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531528997",
+          "ean": "3600531528997",
+          "eans_asociados": [
+            "3600531528997"
+          ],
+          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3600531528997": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607345379067",
+          "ean": "3607345379067",
+          "eans_asociados": [
+            "3607345379067"
+          ],
+          "producto": "Base Fluida Rimmel Lasting Finish Found Classic Beige-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607345379067": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607342360075",
+          "ean": "3607342360075",
+          "eans_asociados": [
+            "3607342360075"
+          ],
+          "producto": "Base Fluida Rimmel Ivory 100-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607342360075": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/5012874026760",
+          "ean": "5012874026760",
+          "eans_asociados": [
+            "5012874026760"
+          ],
+          "producto": "Lápiz Delineador De Ojos Rimmel Hazel-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5012874026760": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/4744183012592",
+          "ean": "4744183012592",
+          "eans_asociados": [
+            "4744183012592"
+          ],
+          "producto": "Exfoliante Corporal Cocoa X 250 Ml Organic Shop",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4744183012592": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531324896",
+          "ean": "3600531324896",
+          "eans_asociados": [
+            "3600531324896"
+          ],
+          "producto": "Base Maquillaje Maybelline Sol Beige",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3600531324896": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/5012874025862",
+          "ean": "5012874025862",
+          "eans_asociados": [
+            "5012874025862"
+          ],
+          "producto": "Delineador Ojos Rimmel Soft Kohl Jet Black-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5012874025862": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607343816373",
+          "ean": "3607343816373",
+          "eans_asociados": [
+            "3607343816373"
+          ],
+          "producto": "Desodorante Masculino Adidas Roll-on Clima Cool 50 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607343816373": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531411107",
+          "ean": "3600531411107",
+          "eans_asociados": [
+            "3600531411107"
+          ],
+          "producto": "Labial Líquido Maybelline Superstay Matte Ink 15 Lover 5 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3600531411107": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.cosmetics-beautyshop.com/en-us/products/4744183012653",
+          "ean": "4744183012653",
+          "eans_asociados": [
+            "4744183012653"
+          ],
+          "producto": "Exfoliante Corporal Organic Shop Rose 250 Ml Exfoliante Corporal Rose X 250 Ml Organic Shop",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4744183012653": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "3600531528997",
+          "nombre": "City Bronzer Bronzing Face Powder 200 Medium Cool 8g",
+          "marca": "Maybelline",
+          "precio": "10.57",
+          "cat1": "Make Up",
+          "cat2": "Bronzers",
+          "imagen": "https://www.cosmetics-beautyshop.com/cdn/shop/products/4019721652931864_grande.jpg?v=1666314222"
+        },
+        "urls_categorias_muestra": [
+          "https://www.cosmetics-beautyshop.com/en-us/collections/perfumes",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/make-up",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/body-care",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/eco-bio",
+          "https://www.cosmetics-beautyshop.com/en-us/collections/dermocosmetics"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -164260,239 +164664,6 @@
           "/productos/celulares/equipos",
           "/productos/computadoras/notebook",
           "/productos/conectividad/modems"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cosmetics-beautyshop.com",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 9,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531528997",
-          "ean": "3600531528997",
-          "eans_asociados": [
-            "3600531528997"
-          ],
-          "producto": "Polvo Compacto Maybelline City Bronzer 200 8 G",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3600531528997": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607345379067",
-          "ean": "3607345379067",
-          "eans_asociados": [
-            "3607345379067"
-          ],
-          "producto": "Base Fluida Rimmel Lasting Finish Found Classic Beige-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607345379067": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607342360075",
-          "ean": "3607342360075",
-          "eans_asociados": [
-            "3607342360075"
-          ],
-          "producto": "Base Fluida Rimmel Ivory 100-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607342360075": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/5012874026760",
-          "ean": "5012874026760",
-          "eans_asociados": [
-            "5012874026760"
-          ],
-          "producto": "Lápiz Delineador De Ojos Rimmel Hazel-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5012874026760": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/4744183012592",
-          "ean": "4744183012592",
-          "eans_asociados": [
-            "4744183012592"
-          ],
-          "producto": "Exfoliante Corporal Cocoa X 250 Ml Organic Shop",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4744183012592": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531324896",
-          "ean": "3600531324896",
-          "eans_asociados": [
-            "3600531324896"
-          ],
-          "producto": "Base Maquillaje Maybelline Sol Beige",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3600531324896": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/5012874025862",
-          "ean": "5012874025862",
-          "eans_asociados": [
-            "5012874025862"
-          ],
-          "producto": "Delineador Ojos Rimmel Soft Kohl Jet Black-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5012874025862": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3607343816373",
-          "ean": "3607343816373",
-          "eans_asociados": [
-            "3607343816373"
-          ],
-          "producto": "Desodorante Masculino Adidas Roll-on Clima Cool 50 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607343816373": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.cosmetics-beautyshop.com/en-us/products/3600531411107",
-          "ean": "3600531411107",
-          "eans_asociados": [
-            "3600531411107"
-          ],
-          "producto": "Labial Líquido Maybelline Superstay Matte Ink 15 Lover 5 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3600531411107": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "api_shopify",
-        "campos_detectados": {
-          "ean": "3600531528997",
-          "nombre": "City Bronzer Bronzing Face Powder 200 Medium Cool 8g",
-          "marca": "Maybelline",
-          "precio": "10.57",
-          "cat1": "Make Up",
-          "cat2": "Bronzers",
-          "imagen": "https://www.cosmetics-beautyshop.com/cdn/shop/products/4019721652931864_grande.jpg?v=1666314222"
-        },
-        "urls_categorias_muestra": [
-          "https://www.cosmetics-beautyshop.com/en-us/collections/perfumes",
-          "https://www.cosmetics-beautyshop.com/en-us/collections/make-up",
-          "https://www.cosmetics-beautyshop.com/en-us/collections/body-care",
-          "https://www.cosmetics-beautyshop.com/en-us/collections/eco-bio",
-          "https://www.cosmetics-beautyshop.com/en-us/collections/dermocosmetics"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -187074,6 +187245,139 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "abdistribuidora.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://abdistribuidora.com.ar/p/llave-crique-neumatica-enc-1-2-profesional-90psi-maletin-r/",
+          "ean": "7798225227632",
+          "producto": "Llave Criquet Neumática 1/2 Lusqtoff LX-003 160RPM con Maletín",
+          "rubro": "Automotor > Accesorios Automotor",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abdistribuidora.com.ar/p/pileta-pelopincho-14000-l-con-escalera-y-bomba/",
+          "ean": "7798042244683",
+          "eans_asociados": [
+            "7798042244683"
+          ],
+          "producto": "Pileta Pelopincho XL RD14 redonda 3,66 x 1,30 14000 lts",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798042244683": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abdistribuidora.com.ar/p/cortadora-de-plasma-lusqtoff-incut-40-55kw-40a/",
+          "ean": "7798225221777",
+          "eans_asociados": [
+            "7798225221777"
+          ],
+          "producto": "Cortadora de Plasma Lusqtoff INCUT-40 5,5kw 40a",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798225221777": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abdistribuidora.com.ar/p/cargador-de-baterias-20a-12v-auto-camioneta-moto-lusqtoff/",
+          "ean": "7798225224112",
+          "eans_asociados": [
+            "7798225224112"
+          ],
+          "producto": "Cargador De Batería Inteligente Lusqtoff LCC-20 20a 12v",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798225224112": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abdistribuidora.com.ar/p/kit-limpieza-pileta-con-barrefondo-manguera-sacahojas-barral/",
+          "ean": "7798042244713",
+          "eans_asociados": [
+            "7798042244713"
+          ],
+          "producto": "Kit para filtro XL Pelopincho",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798042244713": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7798225227632",
+          "nombre": "Llave Crique Neumatica Enc 1/2 Profesional 90psi+ Maletin R",
+          "marca": "No especificada",
+          "precio": "No detectado en fragmentos",
+          "cat1": "Agro",
+          "cat2": "Herramientas de Trabajo",
+          "imagen": "No detectada en fragmentos"
+        },
+        "urls_categorias_muestra": [
+          "/cat/herramientas/",
+          "/cat/herramientas/herramientas-electricas/",
+          "/cat/herramientas/herramientas-manuales/",
+          "/cat/herramientas/herramientas-neumaticas/",
+          "/cat/hogar-muebles-y-jardin/",
+          "/cat/construccion/",
+          "https://abdistribuidora.com.ar/cat/agro/",
+          "https://abdistribuidora.com.ar/cat/agro/herramientas-de-trabajo/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "warehousesoverstock.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -193505,118 +193809,6 @@
           "/categoria/peluches-y-similares-13.htm",
           "/categoria/munyecas-9.htm",
           "/categoria/material-escolar-16.htm"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "abdistribuidora.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://abdistribuidora.com.ar/p/llave-crique-neumatica-enc-1-2-profesional-90psi-maletin-r/",
-          "ean": "7798225227632",
-          "producto": "Llave Criquet Neumática 1/2 Lusqtoff LX-003 160RPM con Maletín",
-          "rubro": "Automotor > Accesorios Automotor",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abdistribuidora.com.ar/p/pileta-pelopincho-14000-l-con-escalera-y-bomba/",
-          "ean": "7798042244683",
-          "eans_asociados": [
-            "7798042244683"
-          ],
-          "producto": "Pileta Pelopincho XL RD14 redonda 3,66 x 1,30 14000 lts",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798042244683": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abdistribuidora.com.ar/p/cortadora-de-plasma-lusqtoff-incut-40-55kw-40a/",
-          "ean": "7798225221777",
-          "eans_asociados": [
-            "7798225221777"
-          ],
-          "producto": "Cortadora de Plasma Lusqtoff INCUT-40 5,5kw 40a",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798225221777": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abdistribuidora.com.ar/p/cargador-de-baterias-20a-12v-auto-camioneta-moto-lusqtoff/",
-          "ean": "7798225224112",
-          "eans_asociados": [
-            "7798225224112"
-          ],
-          "producto": "Cargador De Batería Inteligente Lusqtoff LCC-20 20a 12v",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798225224112": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7798225227632",
-          "nombre": "Llave Crique Neumatica Enc 1/2 Profesional 90psi+ Maletin R",
-          "marca": "No especificada",
-          "precio": "No detectado en fragmentos",
-          "cat1": "Agro",
-          "cat2": "Herramientas de Trabajo",
-          "imagen": "No detectada en fragmentos"
-        },
-        "urls_categorias_muestra": [
-          "/cat/herramientas/",
-          "/cat/herramientas/herramientas-electricas/",
-          "/cat/herramientas/herramientas-manuales/",
-          "/cat/herramientas/herramientas-neumaticas/",
-          "/cat/hogar-muebles-y-jardin/",
-          "/cat/construccion/",
-          "https://abdistribuidora.com.ar/cat/agro/",
-          "https://abdistribuidora.com.ar/cat/agro/herramientas-de-trabajo/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -219223,6 +219415,83 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "paradoxalibros.com",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.paradoxalibros.com/productos/fiesta-de-stickers-deluxe/",
+          "ean": "9789878988603",
+          "eans_asociados": [
+            "9789878988603"
+          ],
+          "producto": "Libro Fiesta De Stickers Deluxe Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878988603": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.paradoxalibros.com/productos/cute-book-peliculas-iconicas-1adfx/",
+          "ean": "9786316718679",
+          "eans_asociados": [
+            "9786316718679"
+          ],
+          "producto": "Libro Peliculas Iconicas Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316718679": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "9789878988603",
+          "nombre": "FIESTA DE STICKERS DELUXE",
+          "marca": "BEASCOA",
+          "precio": null,
+          "cat1": "Infantiles",
+          "cat2": "Actividades Infantiles",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/001/161/091/products/9789878988603-5ff2ccb11a1bd855f817939722709393-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.paradoxalibros.com/catalogo/infantiles/",
+          "https://www.paradoxalibros.com/catalogo/literatura/",
+          "https://www.paradoxalibros.com/catalogo/novela-general/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "felcanwebshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -237040,61 +237309,6 @@
           "https://corrientessistemas.com.ar/productos_104.htm",
           "https://corrientessistemas.com.ar/productos_2.htm",
           "https://corrientessistemas.com.ar/productos_6.htm"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "paradoxalibros.com",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.paradoxalibros.com/productos/fiesta-de-stickers-deluxe/",
-          "ean": "9789878988603",
-          "eans_asociados": [
-            "9789878988603"
-          ],
-          "producto": "Libro Fiesta De Stickers Deluxe Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878988603": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "9789878988603",
-          "nombre": "FIESTA DE STICKERS DELUXE",
-          "marca": "BEASCOA",
-          "precio": null,
-          "cat1": "Infantiles",
-          "cat2": "Actividades Infantiles",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/001/161/091/products/9789878988603-5ff2ccb11a1bd855f817939722709393-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.paradoxalibros.com/catalogo/infantiles/",
-          "https://www.paradoxalibros.com/catalogo/literatura/",
-          "https://www.paradoxalibros.com/catalogo/novela-general/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -629453,6 +629667,420 @@
         "7899026483408": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://bodegamiamiga.com/producto/arla-gouda-rebanado-150-gr/",
+      "dominio": "bodegamiamiga.com",
+      "dominio_raiz": "bodegamiamiga.com",
+      "ean_buscado": "5711953013089",
+      "producto_referencia": "Queso Gouda Feteado 150 Grs Arla Queso Gouda Arla Feteado 150 Gr",
+      "rubro": "Frescos y Lácteos > Quesos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "5711953013089"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "5711953013089",
+          "producto": "Queso Gouda Feteado 150 Grs Arla Queso Gouda Arla Feteado 150 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "5711953013089": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/queso-gouda-100-natural-arla-150-g-1066384",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "5711953013089",
+      "producto_referencia": "Queso Gouda Feteado 150 Grs Arla Queso Gouda Arla Feteado 150 Gr",
+      "rubro": "Frescos y Lácteos > Quesos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "5711953013089"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "5711953013089",
+          "producto": "Queso Gouda Feteado 150 Grs Arla Queso Gouda Arla Feteado 150 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "5711953013089": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://encombo.com.ar/mini-huevos-de-pascua-milka-mix-sabores-138-g.html",
+      "dominio": "encombo.com.ar",
+      "dominio_raiz": "encombo.com.ar",
+      "ean_buscado": "7622202047107",
+      "producto_referencia": "Huevos Fine 138grs Milka",
+      "rubro": "Almacén > Huevos de pascua",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622202047107"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622202047107",
+          "producto": "Huevos Fine 138grs Milka",
+          "rubro": "Almacén > Huevos de pascua",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622202047107": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://clubdebeneficios.com/mini-huevos-de-pascua-milka-mix-sabores-138-g.html",
+      "dominio": "clubdebeneficios.com",
+      "dominio_raiz": "clubdebeneficios.com",
+      "ean_buscado": "7622202047107",
+      "producto_referencia": "Huevos Fine 138grs Milka",
+      "rubro": "Almacén > Huevos de pascua",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622202047107"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622202047107",
+          "producto": "Huevos Fine 138grs Milka",
+          "rubro": "Almacén > Huevos de pascua",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622202047107": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://abdistribuidora.com.ar/p/kit-limpieza-pileta-con-barrefondo-manguera-sacahojas-barral/",
+      "dominio": "abdistribuidora.com.ar",
+      "dominio_raiz": "abdistribuidora.com.ar",
+      "ean_buscado": "7798042244713",
+      "producto_referencia": "Kit para filtro XL Pelopincho",
+      "rubro": "Hogar y Bazar > Jardín y Exteriores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798042244713"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798042244713",
+          "producto": "Kit para filtro XL Pelopincho",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798042244713": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.cosmetics-beautyshop.com/en-us/products/4744183012653",
+      "dominio": "www.cosmetics-beautyshop.com",
+      "dominio_raiz": "cosmetics-beautyshop.com",
+      "ean_buscado": "4744183012653",
+      "producto_referencia": "Exfoliante Corporal Organic Shop Rose 250 Ml Exfoliante Corporal Rose X 250 Ml Organic Shop",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4744183012653"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4744183012653",
+          "producto": "Exfoliante Corporal Organic Shop Rose 250 Ml Exfoliante Corporal Rose X 250 Ml Organic Shop",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4744183012653": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.naldo.com.ar/soga-de-salto-randers-arg-013-pvc-2-9-mts-48154/p?skuId=48726",
+      "dominio": "www.naldo.com.ar",
+      "dominio_raiz": "naldo.com.ar",
+      "ean_buscado": "7797481914584",
+      "producto_referencia": "Soga de Salto Randers ARG-013 PVC 2.9 mts",
+      "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Script / Variable JS"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7797481914584"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7797481914584",
+          "producto": "Soga de Salto Randers ARG-013 PVC 2.9 mts",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7797481914584": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.paradoxalibros.com/productos/cute-book-peliculas-iconicas-1adfx/",
+      "dominio": "www.paradoxalibros.com",
+      "dominio_raiz": "paradoxalibros.com",
+      "ean_buscado": "9786316718679",
+      "producto_referencia": "Libro Peliculas Iconicas Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786316718679"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786316718679",
+          "producto": "Libro Peliculas Iconicas Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786316718679": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.lemalibros.com.ar/productos/cute-book-escenas-de-peliculas-3hhz0/",
+      "dominio": "www.lemalibros.com.ar",
+      "dominio_raiz": "lemalibros.com.ar",
+      "ean_buscado": "9786316718679",
+      "producto_referencia": "Libro Peliculas Iconicas Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786316718679"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786316718679",
+          "producto": "Libro Peliculas Iconicas Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786316718679": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://cuspide.com/producto/cute-book-peliculas-iconicas/",
+      "dominio": "cuspide.com",
+      "dominio_raiz": "cuspide.com",
+      "ean_buscado": "9786316718679",
+      "producto_referencia": "Libro Peliculas Iconicas Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786316718679"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786316718679",
+          "producto": "Libro Peliculas Iconicas Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786316718679": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
