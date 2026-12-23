@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T20:22:00.255564+00:00",
-  "total_eans_buscados": 27067,
-  "total_urls_candidatas_visitadas": 120140,
-  "total_urls_con_ean_verificado": 11896,
+  "updated_at": "2026-12-23T20:36:24.817721+00:00",
+  "total_eans_buscados": 27107,
+  "total_urls_candidatas_visitadas": 120238,
+  "total_urls_con_ean_verificado": 11902,
   "total_tiendas_distintas": 1472,
   "total_urls_en_revision": 175,
   "total_urls_descartadas": 1742,
@@ -8171,7 +8171,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 287,
+      "cantidad_urls_verificadas": 288,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -13407,6 +13407,28 @@
           ],
           "evidencia_ean": {
             "7790580138721": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/vino-termidor-tinto-tetra-brik-1l",
+          "ean": "7791540045042",
+          "eans_asociados": [
+            "7791540045042"
+          ],
+          "producto": "Vino tinto Termidor tradición 1 lt",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791540045042": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -51395,7 +51417,7 @@
     {
       "dominio": "supermaxi.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 121,
+      "cantidad_urls_verificadas": 122,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -53906,6 +53928,28 @@
           ],
           "evidencia_ean": {
             "7702147201977": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/cesto-con-tapa-softex-verde-curver-56-l-1983131",
+          "ean": "3253924848105",
+          "eans_asociados": [
+            "3253924848105"
+          ],
+          "producto": "Laundrie Softex Keter 56 lts",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3253924848105": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -100138,7 +100182,7 @@
     {
       "dominio": "intrasistema.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 49,
+      "cantidad_urls_verificadas": 50,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -101028,6 +101072,27 @@
           ],
           "evidencia_ean": {
             "7798074865436": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://catalog.intrasistema.com/products/agua-saborizada-levite-pera-225-l-x1-67241",
+          "ean": "7799155000463",
+          "eans_asociados": [
+            "7799155000463"
+          ],
+          "producto": "Agua saborizada de pera Levité sin gas 2,25 lts",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799155000463": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -122509,6 +122574,580 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "elbanquito.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 30,
+      "ubicaciones_ean_detectadas": [
+        "Atributo HTML",
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://elbanquito.com.ar/productos/mi-pan-levadura-sobre-x-10-grs/",
+          "ean": "7790813150131",
+          "producto": "Levadura Instantánea Mi Pan Seca 10g",
+          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/dahi-yogur-estilo-griego-natural-sin-azucar-x-190-grs/",
+          "ean": "7798136871856",
+          "producto": "Yogur Estilo Griego Natural Dahí Sin Azucar 19",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/schar-spaghetti-x-250-grs/",
+          "ean": "8008698010037",
+          "producto": "Fideos spaghetti Schar 250 g. sin TACC",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/veganis-serum-facial-acido-hialuronico-x-30-grs/",
+          "ean": "7798216220390",
+          "producto": "Serum Acido Hialuronico 30ml Veganis",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/sri-sri-pasta-ayurvedica-x-100-grs/",
+          "ean": "8906038783224",
+          "producto": "Crema dental Sudanta cuidado total 50 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Atributo HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/roapipo-yerba-mate-organica-con-hierbas-naturales-x-500-grs/",
+          "ean": "7798185200140",
+          "producto": "Yerba Mate Sabor Hierbas 500 Grs Roapipo",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/citric-jugo-de-naranja-con-pulpa-sin-tacc-x-15-lt/",
+          "ean": "7798085680424",
+          "producto": "Jugo Citric Refrigerado Jugo Citric Naranja 1.5 L",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/dimax-almidon-de-maiz-sin-tacc-x-1-kg/",
+          "ean": "7798144941022",
+          "producto": "Almidon De Maiz Dimax P/ Celiacos-para Celiacos-bsa",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/schar-pretzel-salinis-x-60-grs/",
+          "ean": "8008698002070",
+          "producto": "Pretzels salini Schär Sin TACC 60 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/delhi-tea-te-dark-ceylon-x-20-saquitos/",
+          "ean": "7798073130764",
+          "eans_asociados": [
+            "7798073130764"
+          ],
+          "producto": "Té negro ceylan en saquitos Delhi Tea x 20 uni",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798073130764": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/schar-pan-de-hamburguesa-x-130-grs/",
+          "ean": "7898954933689",
+          "eans_asociados": [
+            "7898954933689"
+          ],
+          "producto": "Pan para hamburguesa Schar sin gluten 2 uni",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7898954933689": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/tibaldi-fideos-tallarines-dieteticos-de-morron-x-300-grs/",
+          "ean": "7790490997852",
+          "eans_asociados": [
+            "7790490997852"
+          ],
+          "producto": "Fideos tallarines dietéticos Tibaldi morrón300 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790490997852": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/saint-gottard-te-de-matcha-menta-y-limon-x-20-saquitos/",
+          "ean": "7798008295339",
+          "eans_asociados": [
+            "7798008295339"
+          ],
+          "producto": "Té en saquitos Saint Gottard matcha 20 u",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798008295339": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/tratenfu-leche-de-almendras-sabor-original-x-330-ml/",
+          "ean": "7798290581158",
+          "eans_asociados": [
+            "7798290581158"
+          ],
+          "producto": "Leche de almendra Tratenfu brik 330 cc",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798290581158": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/onza-de-oro-goma-xantica-sin-tacc-x-50-grs/",
+          "ean": "7797234000045",
+          "eans_asociados": [
+            "7797234000045"
+          ],
+          "producto": "Goma Xántica 50 Gr Onza De Oro",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797234000045": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/schatzi-porotos-de-soja-x-1-kg/",
+          "ean": "7790513000293",
+          "eans_asociados": [
+            "7790513000293"
+          ],
+          "producto": "Porotos De Soja Schatzi Orgánico Bsa X500grs bsa",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790513000293": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/saint-gottard-te-de-moringa-x-20-saquitos/",
+          "ean": "7798008295346",
+          "eans_asociados": [
+            "7798008295346"
+          ],
+          "producto": "Té en saquitos Saint Gottard moringa 20 u",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798008295346": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/golden-monkey-ghee-cows-x-300-grs/",
+          "ean": "8904150126264",
+          "eans_asociados": [
+            "8904150126264"
+          ],
+          "producto": "Manteca Ghee cows clarificada sin TACC 300 g",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8904150126264": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/god-bless-you-yerba-con-coco-en-escamas-x-500-grs/",
+          "ean": "7798318388011",
+          "eans_asociados": [
+            "7798318388011"
+          ],
+          "producto": "Yerba Mate Con Coco En Escamas God Bless You 500 G",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798318388011": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/heredia-passion-fruit-joy-x-15-saquitos/",
+          "ean": "7798003741190",
+          "eans_asociados": [
+            "7798003741190"
+          ],
+          "producto": "Té En Saquitos The Blenders Passion Fruit 15 U",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798003741190": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/gentech-barra-veggie-cacao-x-60-grs/",
+          "ean": "7798101202289",
+          "eans_asociados": [
+            "7798101202289"
+          ],
+          "producto": "Barra de Proteína Sabor Mantequilla de Maní 60 Grs Gentech",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798101202289": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/nuestros-sabores-tortillas-de-maiz-y-chia-x-90-grs/",
+          "ean": "7798171732365",
+          "eans_asociados": [
+            "7798171732365"
+          ],
+          "producto": "Tortillas Nuestro sabores con semillas de chia 80 g",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798171732365": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/cristo-de-los-cerros-chucrut-x-310-grs/",
+          "ean": "7791479000327",
+          "eans_asociados": [
+            "7791479000327"
+          ],
+          "producto": "Pickles Alcaraz Chucrut 310g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791479000327": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/ajinomoto-x-36-grs/",
+          "ean": "7891132010080",
+          "eans_asociados": [
+            "7891132010080"
+          ],
+          "producto": "Resaltador de sabores Aji no Moto en sobre 36 g",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891132010080": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/saint-gottard-te-linea-vida-sana-detox-x-20-saquitos/",
+          "ean": "7798008295100",
+          "eans_asociados": [
+            "7798008295100"
+          ],
+          "producto": "Té en saquitos Saint Gottard detox 20 u",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798008295100": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/scotti-arroz-carnaroli-x-1-kg/",
+          "ean": "8001860010019",
+          "eans_asociados": [
+            "8001860010019"
+          ],
+          "producto": "Arroz Scotti Carnaroli 1 Kg",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8001860010019": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/gentech-peanut-butter-low-card-x-45-grs/",
+          "ean": "7798101202272",
+          "eans_asociados": [
+            "7798101202272"
+          ],
+          "producto": "Barra de Proteína Sabor Cacao 60 Grs Gentech",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798101202272": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/bio-premezcla-para-noquis-x-220-grs/",
+          "ean": "7798221641784",
+          "eans_asociados": [
+            "7798221641784"
+          ],
+          "producto": "Premezcla ñoquis Bio sin TACC 220 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798221641784": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/123-listo-pure-de-papas-sin-tacc-x-125-grs/",
+          "ean": "7798239780093",
+          "eans_asociados": [
+            "7798239780093"
+          ],
+          "producto": "Puré de papas instantaneo 123 Listo 125 g. sin TACC",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798239780093": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elbanquito.com.ar/productos/kapac-fecula-de-mandioca-x-500-grs/",
+          "ean": "7794906000259",
+          "eans_asociados": [
+            "7794906000259"
+          ],
+          "producto": "Fécula de mandioca Kapac sin TACC bolsa 500 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794906000259": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790813150131",
+          "nombre": "Mi Pan Levadura Sobre x 10 Grs",
+          "marca": "Mi Pan",
+          "precio": "25",
+          "cat1": "Almacén",
+          "cat2": "",
+          "imagen": "https://elbanquito.com.ar/wp-content/uploads/2020/07/mi-pan-levadura-sobre-x-10-grs-el-banquito-1.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://elbanquito.com.ar/categoria-producto/almacen-el-banquito/",
+          "https://elbanquito.com.ar/categoria-producto/galletitas-y-arrocitas/arrocitas-el-banquito/",
+          "https://elbanquito.com.ar/categoria-producto/barras-de-cereales-el-banquito/",
+          "https://elbanquito.com.ar/categoria-producto/banados-el-banquito/",
+          "https://elbanquito.com.ar/categoria-producto/chocolates-el-banquito/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmaciasdelsud.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 29,
@@ -124235,559 +124874,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.alayian.com.ar/productos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "elbanquito.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 29,
-      "ubicaciones_ean_detectadas": [
-        "Atributo HTML",
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://elbanquito.com.ar/productos/mi-pan-levadura-sobre-x-10-grs/",
-          "ean": "7790813150131",
-          "producto": "Levadura Instantánea Mi Pan Seca 10g",
-          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/dahi-yogur-estilo-griego-natural-sin-azucar-x-190-grs/",
-          "ean": "7798136871856",
-          "producto": "Yogur Estilo Griego Natural Dahí Sin Azucar 19",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/schar-spaghetti-x-250-grs/",
-          "ean": "8008698010037",
-          "producto": "Fideos spaghetti Schar 250 g. sin TACC",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/veganis-serum-facial-acido-hialuronico-x-30-grs/",
-          "ean": "7798216220390",
-          "producto": "Serum Acido Hialuronico 30ml Veganis",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/sri-sri-pasta-ayurvedica-x-100-grs/",
-          "ean": "8906038783224",
-          "producto": "Crema dental Sudanta cuidado total 50 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Atributo HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/roapipo-yerba-mate-organica-con-hierbas-naturales-x-500-grs/",
-          "ean": "7798185200140",
-          "producto": "Yerba Mate Sabor Hierbas 500 Grs Roapipo",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/citric-jugo-de-naranja-con-pulpa-sin-tacc-x-15-lt/",
-          "ean": "7798085680424",
-          "producto": "Jugo Citric Refrigerado Jugo Citric Naranja 1.5 L",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/dimax-almidon-de-maiz-sin-tacc-x-1-kg/",
-          "ean": "7798144941022",
-          "producto": "Almidon De Maiz Dimax P/ Celiacos-para Celiacos-bsa",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/schar-pretzel-salinis-x-60-grs/",
-          "ean": "8008698002070",
-          "producto": "Pretzels salini Schär Sin TACC 60 g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/delhi-tea-te-dark-ceylon-x-20-saquitos/",
-          "ean": "7798073130764",
-          "eans_asociados": [
-            "7798073130764"
-          ],
-          "producto": "Té negro ceylan en saquitos Delhi Tea x 20 uni",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798073130764": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/schar-pan-de-hamburguesa-x-130-grs/",
-          "ean": "7898954933689",
-          "eans_asociados": [
-            "7898954933689"
-          ],
-          "producto": "Pan para hamburguesa Schar sin gluten 2 uni",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7898954933689": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/tibaldi-fideos-tallarines-dieteticos-de-morron-x-300-grs/",
-          "ean": "7790490997852",
-          "eans_asociados": [
-            "7790490997852"
-          ],
-          "producto": "Fideos tallarines dietéticos Tibaldi morrón300 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790490997852": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/saint-gottard-te-de-matcha-menta-y-limon-x-20-saquitos/",
-          "ean": "7798008295339",
-          "eans_asociados": [
-            "7798008295339"
-          ],
-          "producto": "Té en saquitos Saint Gottard matcha 20 u",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798008295339": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/tratenfu-leche-de-almendras-sabor-original-x-330-ml/",
-          "ean": "7798290581158",
-          "eans_asociados": [
-            "7798290581158"
-          ],
-          "producto": "Leche de almendra Tratenfu brik 330 cc",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798290581158": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/onza-de-oro-goma-xantica-sin-tacc-x-50-grs/",
-          "ean": "7797234000045",
-          "eans_asociados": [
-            "7797234000045"
-          ],
-          "producto": "Goma Xántica 50 Gr Onza De Oro",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797234000045": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/schatzi-porotos-de-soja-x-1-kg/",
-          "ean": "7790513000293",
-          "eans_asociados": [
-            "7790513000293"
-          ],
-          "producto": "Porotos De Soja Schatzi Orgánico Bsa X500grs bsa",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790513000293": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/saint-gottard-te-de-moringa-x-20-saquitos/",
-          "ean": "7798008295346",
-          "eans_asociados": [
-            "7798008295346"
-          ],
-          "producto": "Té en saquitos Saint Gottard moringa 20 u",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798008295346": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/golden-monkey-ghee-cows-x-300-grs/",
-          "ean": "8904150126264",
-          "eans_asociados": [
-            "8904150126264"
-          ],
-          "producto": "Manteca Ghee cows clarificada sin TACC 300 g",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8904150126264": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/god-bless-you-yerba-con-coco-en-escamas-x-500-grs/",
-          "ean": "7798318388011",
-          "eans_asociados": [
-            "7798318388011"
-          ],
-          "producto": "Yerba Mate Con Coco En Escamas God Bless You 500 G",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798318388011": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/heredia-passion-fruit-joy-x-15-saquitos/",
-          "ean": "7798003741190",
-          "eans_asociados": [
-            "7798003741190"
-          ],
-          "producto": "Té En Saquitos The Blenders Passion Fruit 15 U",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798003741190": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/gentech-barra-veggie-cacao-x-60-grs/",
-          "ean": "7798101202289",
-          "eans_asociados": [
-            "7798101202289"
-          ],
-          "producto": "Barra de Proteína Sabor Mantequilla de Maní 60 Grs Gentech",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798101202289": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/nuestros-sabores-tortillas-de-maiz-y-chia-x-90-grs/",
-          "ean": "7798171732365",
-          "eans_asociados": [
-            "7798171732365"
-          ],
-          "producto": "Tortillas Nuestro sabores con semillas de chia 80 g",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798171732365": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/cristo-de-los-cerros-chucrut-x-310-grs/",
-          "ean": "7791479000327",
-          "eans_asociados": [
-            "7791479000327"
-          ],
-          "producto": "Pickles Alcaraz Chucrut 310g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791479000327": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/ajinomoto-x-36-grs/",
-          "ean": "7891132010080",
-          "eans_asociados": [
-            "7891132010080"
-          ],
-          "producto": "Resaltador de sabores Aji no Moto en sobre 36 g",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891132010080": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/saint-gottard-te-linea-vida-sana-detox-x-20-saquitos/",
-          "ean": "7798008295100",
-          "eans_asociados": [
-            "7798008295100"
-          ],
-          "producto": "Té en saquitos Saint Gottard detox 20 u",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798008295100": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/scotti-arroz-carnaroli-x-1-kg/",
-          "ean": "8001860010019",
-          "eans_asociados": [
-            "8001860010019"
-          ],
-          "producto": "Arroz Scotti Carnaroli 1 Kg",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8001860010019": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/gentech-peanut-butter-low-card-x-45-grs/",
-          "ean": "7798101202272",
-          "eans_asociados": [
-            "7798101202272"
-          ],
-          "producto": "Barra de Proteína Sabor Cacao 60 Grs Gentech",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798101202272": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/bio-premezcla-para-noquis-x-220-grs/",
-          "ean": "7798221641784",
-          "eans_asociados": [
-            "7798221641784"
-          ],
-          "producto": "Premezcla ñoquis Bio sin TACC 220 g",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798221641784": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://elbanquito.com.ar/productos/123-listo-pure-de-papas-sin-tacc-x-125-grs/",
-          "ean": "7798239780093",
-          "eans_asociados": [
-            "7798239780093"
-          ],
-          "producto": "Puré de papas instantaneo 123 Listo 125 g. sin TACC",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798239780093": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790813150131",
-          "nombre": "Mi Pan Levadura Sobre x 10 Grs",
-          "marca": "Mi Pan",
-          "precio": "25",
-          "cat1": "Almacén",
-          "cat2": "",
-          "imagen": "https://elbanquito.com.ar/wp-content/uploads/2020/07/mi-pan-levadura-sobre-x-10-grs-el-banquito-1.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://elbanquito.com.ar/categoria-producto/almacen-el-banquito/",
-          "https://elbanquito.com.ar/categoria-producto/galletitas-y-arrocitas/arrocitas-el-banquito/",
-          "https://elbanquito.com.ar/categoria-producto/barras-de-cereales-el-banquito/",
-          "https://elbanquito.com.ar/categoria-producto/banados-el-banquito/",
-          "https://elbanquito.com.ar/categoria-producto/chocolates-el-banquito/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -192994,6 +193080,142 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "durtom.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.durtom.com/product/salud-y-belleza/belleza-y-cosmetica/sillon-masajeador-gadnic-relax/",
+          "ean": "7427250810594",
+          "producto": "Sillón Masajeador Gadnic Relax",
+          "rubro": "Hogar y Bazar > Muebles",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.durtom.com/product/salud-y-belleza/belleza-y-cosmetica/espejo-para-maquillaje-gadnic-led-hollywood/",
+          "ean": "0656272897383",
+          "producto": "Espejo para Maquillaje Gadnic Led Hollywood",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.durtom.com/product/electro-y-hogar/pequenos-cocina/batidora-de-pie-1400w-gadnic-5-7l-10-velocidades-con-accesorios/",
+          "ean": "7427252440812",
+          "eans_asociados": [
+            "7427252440812"
+          ],
+          "producto": "Batidora de Pie Roja Gadnic 5.7L 10 Velocidades Con Accesorios 1400w",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7427252440812": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.durtom.com/product/bebes-y-ninos/baby-call-camara-monitor-seguridad-bebes-intercomunicador/",
+          "ean": "7427251961783",
+          "eans_asociados": [
+            "7427251961783"
+          ],
+          "producto": "Baby Call Gadnic Cámara Monitor Seguridad Bebés Intercomunicador",
+          "rubro": "Electro y Tecnología > Smart Home y Seguridad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7427251961783": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.durtom.com/product/tecnologia/fotografia-y-video/aro-iluminador-led-gadnic-36cm-14/",
+          "ean": "0645760848976",
+          "eans_asociados": [
+            "0645760848976"
+          ],
+          "producto": "Aro Iluminador Led Gadnic 36cm 14\"",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "0645760848976": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.durtom.com/product/seguridad-y-vigilancia/comercios/caja-fuerte-gadnic-global-001/",
+          "ean": "0645760687711",
+          "eans_asociados": [
+            "0645760687711"
+          ],
+          "producto": "Caja Fuerte Gadnic",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "0645760687711": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7427250810594",
+          "nombre": "null",
+          "marca": "Gadnic",
+          "precio": "null",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "https://www.durtom.com/categoria-producto/tecnologia/",
+          "https://www.durtom.com/categoria-producto/electro-y-hogar/",
+          "https://www.durtom.com/categoria-producto/deportes-y-aire-libre/",
+          "https://www.durtom.com/categoria-producto/salud-y-belleza/",
+          "https://www.durtom.com/categoria-producto/seguridad-y-vigilancia/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -196743,122 +196965,6 @@
         "urls_categorias_muestra": [
           "https://www.alkirtas.com/133-reliure-plastification-bureautique-tunisie",
           "https://www.alkirtas.com/601-jeux-educatifs"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "durtom.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.durtom.com/product/salud-y-belleza/belleza-y-cosmetica/sillon-masajeador-gadnic-relax/",
-          "ean": "7427250810594",
-          "producto": "Sillón Masajeador Gadnic Relax",
-          "rubro": "Hogar y Bazar > Muebles",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.durtom.com/product/salud-y-belleza/belleza-y-cosmetica/espejo-para-maquillaje-gadnic-led-hollywood/",
-          "ean": "0656272897383",
-          "producto": "Espejo para Maquillaje Gadnic Led Hollywood",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.durtom.com/product/electro-y-hogar/pequenos-cocina/batidora-de-pie-1400w-gadnic-5-7l-10-velocidades-con-accesorios/",
-          "ean": "7427252440812",
-          "eans_asociados": [
-            "7427252440812"
-          ],
-          "producto": "Batidora de Pie Roja Gadnic 5.7L 10 Velocidades Con Accesorios 1400w",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7427252440812": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.durtom.com/product/bebes-y-ninos/baby-call-camara-monitor-seguridad-bebes-intercomunicador/",
-          "ean": "7427251961783",
-          "eans_asociados": [
-            "7427251961783"
-          ],
-          "producto": "Baby Call Gadnic Cámara Monitor Seguridad Bebés Intercomunicador",
-          "rubro": "Electro y Tecnología > Smart Home y Seguridad",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7427251961783": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.durtom.com/product/tecnologia/fotografia-y-video/aro-iluminador-led-gadnic-36cm-14/",
-          "ean": "0645760848976",
-          "eans_asociados": [
-            "0645760848976"
-          ],
-          "producto": "Aro Iluminador Led Gadnic 36cm 14\"",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "0645760848976": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7427250810594",
-          "nombre": "null",
-          "marca": "Gadnic",
-          "precio": "null",
-          "cat1": "null",
-          "cat2": "null",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "https://www.durtom.com/categoria-producto/tecnologia/",
-          "https://www.durtom.com/categoria-producto/electro-y-hogar/",
-          "https://www.durtom.com/categoria-producto/deportes-y-aire-libre/",
-          "https://www.durtom.com/categoria-producto/salud-y-belleza/",
-          "https://www.durtom.com/categoria-producto/seguridad-y-vigilancia/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -216715,6 +216821,99 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "shoppingtdf.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://shoppingtdf.com.ar/mercado-rosa/productos/7790040110601",
+          "ean": "7790040110601",
+          "eans_asociados": [
+            "7790040110601"
+          ],
+          "producto": "Barra De Cereal Ser Yoghurt Frutilla",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790040110601": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://shoppingtdf.com.ar/mercado-rosa/productos/7790010005708",
+          "ean": "7790010005708",
+          "eans_asociados": [
+            "7790010005708"
+          ],
+          "producto": "Protectores Diarios Carefree X 1 Un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790010005708": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://shoppingtdf.com.ar/mercado-rosa/productos/7791058000106",
+          "ean": "7791058000106",
+          "eans_asociados": [
+            "7791058000106"
+          ],
+          "producto": "Yogur Manfrey Entero Bebible Vainilla Sabor Vainilla",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791058000106": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790040110601",
+          "nombre": "Galletitas Sonrisas Rellenas Frambuesa 118g",
+          "marca": "Mercado Rosa",
+          "precio": "1800",
+          "cat1": "Alimentos y Almacén",
+          "cat2": "",
+          "imagen": "https://shoppingtdf.com.ar/images/productos/mercado-rosa/7790040110601.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://shoppingtdf.com.ar/mercado-rosa/productos?categoria=Alimentos%20y%20Almac%C3%A9n"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -225535,78 +225734,6 @@
         "urls_categorias_muestra": [
           "https://rstecno.com.ar/categoria-producto/computadoras/",
           "https://rstecno.com.ar/categoria-producto/computadoras/perifericos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "shoppingtdf.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://shoppingtdf.com.ar/mercado-rosa/productos/7790040110601",
-          "ean": "7790040110601",
-          "eans_asociados": [
-            "7790040110601"
-          ],
-          "producto": "Barra De Cereal Ser Yoghurt Frutilla",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790040110601": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://shoppingtdf.com.ar/mercado-rosa/productos/7790010005708",
-          "ean": "7790010005708",
-          "eans_asociados": [
-            "7790010005708"
-          ],
-          "producto": "Protectores Diarios Carefree X 1 Un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790010005708": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790040110601",
-          "nombre": "Galletitas Sonrisas Rellenas Frambuesa 118g",
-          "marca": "Mercado Rosa",
-          "precio": "1800",
-          "cat1": "Alimentos y Almacén",
-          "cat2": "",
-          "imagen": "https://shoppingtdf.com.ar/images/productos/mercado-rosa/7790040110601.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://shoppingtdf.com.ar/mercado-rosa/productos?categoria=Alimentos%20y%20Almac%C3%A9n"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -668279,6 +668406,253 @@
         "7791293037554": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.durtom.com/product/seguridad-y-vigilancia/comercios/caja-fuerte-gadnic-global-001/",
+      "dominio": "www.durtom.com",
+      "dominio_raiz": "durtom.com",
+      "ean_buscado": "0645760687711",
+      "producto_referencia": "Caja Fuerte Gadnic",
+      "rubro": "Hogar y Bazar > Organización del Hogar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "0645760687711"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "0645760687711",
+          "producto": "Caja Fuerte Gadnic",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "0645760687711": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://catalog.intrasistema.com/products/agua-saborizada-levite-pera-225-l-x1-67241",
+      "dominio": "catalog.intrasistema.com",
+      "dominio_raiz": "intrasistema.com",
+      "ean_buscado": "7799155000463",
+      "producto_referencia": "Agua saborizada de pera Levité sin gas 2,25 lts",
+      "rubro": "Bebidas > Aguas y Sodas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799155000463"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799155000463",
+          "producto": "Agua saborizada de pera Levité sin gas 2,25 lts",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799155000463": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/cesto-con-tapa-softex-verde-curver-56-l-1983131",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "3253924848105",
+      "producto_referencia": "Laundrie Softex Keter 56 lts",
+      "rubro": "Hogar y Bazar > Organización del Hogar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3253924848105"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3253924848105",
+          "producto": "Laundrie Softex Keter 56 lts",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3253924848105": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://shoppingtdf.com.ar/mercado-rosa/productos/7791058000106",
+      "dominio": "shoppingtdf.com.ar",
+      "dominio_raiz": "shoppingtdf.com.ar",
+      "ean_buscado": "7791058000106",
+      "producto_referencia": "Yogur Manfrey Entero Bebible Vainilla Sabor Vainilla",
+      "rubro": "Frescos y Lácteos > Yogures",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791058000106"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791058000106",
+          "producto": "Yogur Manfrey Entero Bebible Vainilla Sabor Vainilla",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791058000106": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://elbanquito.com.ar/productos/kapac-fecula-de-mandioca-x-500-grs/",
+      "dominio": "elbanquito.com.ar",
+      "dominio_raiz": "elbanquito.com.ar",
+      "ean_buscado": "7794906000259",
+      "producto_referencia": "Fécula de mandioca Kapac sin TACC bolsa 500 g",
+      "rubro": "Almacén > Harinas y Rebozadores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794906000259"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794906000259",
+          "producto": "Fécula de mandioca Kapac sin TACC bolsa 500 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794906000259": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/vino-termidor-tinto-tetra-brik-1l",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7791540045042",
+      "producto_referencia": "Vino tinto Termidor tradición 1 lt",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791540045042"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791540045042",
+          "producto": "Vino tinto Termidor tradición 1 lt",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791540045042": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
