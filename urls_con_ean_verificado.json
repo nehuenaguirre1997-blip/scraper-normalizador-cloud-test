@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T03:51:24.634587+00:00",
-  "total_eans_buscados": 28247,
-  "total_urls_candidatas_visitadas": 123754,
-  "total_urls_con_ean_verificado": 12209,
-  "total_tiendas_distintas": 1491,
+  "updated_at": "2026-12-24T04:05:55.851762+00:00",
+  "total_eans_buscados": 28285,
+  "total_urls_candidatas_visitadas": 123887,
+  "total_urls_con_ean_verificado": 12217,
+  "total_tiendas_distintas": 1492,
   "total_urls_en_revision": 172,
   "total_urls_descartadas": 1742,
   "tiendas_agrupadas": [
@@ -75619,7 +75619,7 @@
     {
       "dominio": "superguarani.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 78,
+      "cantidad_urls_verificadas": 79,
       "ubicaciones_ean_detectadas": [
         "Script / Variable JS",
         "Texto visible HTML",
@@ -77058,6 +77058,27 @@
           ],
           "evidencia_ean": {
             "7622300868482": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://app.superguarani.com.ar/product/piedrita-para-gatos-the-best",
+          "ean": "7798120730770",
+          "eans_asociados": [
+            "7798120730770"
+          ],
+          "producto": "Piedras sanitarias para gatos The Best 1.8 kg",
+          "rubro": "Mascotas > Accesorios y Cuidado para Perros",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798120730770": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -116485,7 +116506,7 @@
     {
       "dominio": "puntodeventa.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 36,
+      "cantidad_urls_verificadas": 37,
       "ubicaciones_ean_detectadas": [
         "Atributo HTML",
         "JSON-LD (Schema.org)",
@@ -117101,6 +117122,27 @@
           ],
           "evidencia_ean": {
             "7792410532174": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://puntodeventa.ar/producto/piedras-sanitarias-para-gatos-the-best-original-1-8kg/",
+          "ean": "7798120730770",
+          "eans_asociados": [
+            "7798120730770"
+          ],
+          "producto": "Piedras sanitarias para gatos The Best 1.8 kg",
+          "rubro": "Mascotas > Accesorios y Cuidado para Perros",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798120730770": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -131096,6 +131138,610 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciasalfa.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 29,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/colgate-enjuague-bucal-total-clean-mint-250-ml-WS1959820",
+          "ean": "7509546686592",
+          "producto": "Enjuague bucal Colgate total 12 clean mint 250 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/acondicionador-elvive-reparacion-total-extreme-x-750-ml-WS1959502",
+          "ean": "7509552902488",
+          "producto": "Acondicionador Elvive Rt5 Extreme 750ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/biferdil-balsamo-vitaminado-400-ml-WS1959592",
+          "ean": "7791001000290",
+          "producto": "Balsam Biferdil Vitaminizado Tipo Vitaminizado",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/nutrilon-formula-lactea-profutura-4-brik-1000-ml-WS1952953",
+          "ean": "7795323002512",
+          "producto": "Leche Infantil Nutrilon A Partir De Los 2 Años. 1 Lt",
+          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/sucaryl-edulcorante-clasico-por-100-sobres-WS1947723",
+          "ean": "7792129000377",
+          "eans_asociados": [
+            "7792129000377"
+          ],
+          "producto": "Fideos Fusilli 500 Grs Barilla Endulzante Sucaryl En Polvo Sobres 80 Gr",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792129000377": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/buscapina-fem-comprimidos-x30-WS1988426",
+          "ean": "7795312108492",
+          "eans_asociados": [
+            "7795312108492"
+          ],
+          "producto": "Buscapina Fem 30 Comprimidos",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795312108492": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/batiste-shampoo-en-seco-rose-gold-radiant-rose-108-gr-WS2254318",
+          "ean": "5010724526729",
+          "eans_asociados": [
+            "5010724526729"
+          ],
+          "producto": "Shampoo seco Batiste Rose Gold en aerosol 108 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5010724526729": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/la-granja-de-zenon-set-bowl-vaso-cuchara-WS1990017",
+          "ean": "7798343356054",
+          "eans_asociados": [
+            "7798343356054"
+          ],
+          "producto": "Bowl Vaso Tomasolito Canciones De La Granja",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798343356054": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/raid-aerosol-mata-moscas-y-mosquitos-sin-olor-380-ml-WS1974051",
+          "ean": "7790520028662",
+          "eans_asociados": [
+            "7790520028662"
+          ],
+          "producto": "Insecticida Mata Moscas y Mosquitos Sin Olor 380 Ml Raid",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520028662": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/fulton-vieja-lavanda-locion-60-ml-cvaporizador-WS1988259",
+          "ean": "7790626040278",
+          "eans_asociados": [
+            "7790626040278"
+          ],
+          "producto": "Locion Masculina Fulton Vieja Lavanda Fragancia Vieja Lavanda",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790626040278": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/millefiori-cera-depil-microondas-detox-180-g-WS1954240",
+          "ean": "7804923024470",
+          "eans_asociados": [
+            "7804923024470"
+          ],
+          "producto": "Cera Microondas Millefiori Detox 180g",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804923024470": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/919-kit-coloracion-833-rubio-claro-dorado-intenso-WS1959651",
+          "ean": "7793680000622",
+          "eans_asociados": [
+            "7793680000622"
+          ],
+          "producto": "Coloración 919 Permanente 8.33",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793680000622": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/peppa-pig-set-regalo-bowl-vaso-asas-tomasolito-blister-WS1989109",
+          "ean": "7798343359437",
+          "eans_asociados": [
+            "7798343359437"
+          ],
+          "producto": "Cuenco Y Vaso Tomatetina Peppa Pig Belgi",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798343359437": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/lysoform-desinfectante-aerosol-aire-montana-360-ml-WS3344820",
+          "ean": "7790520986795",
+          "eans_asociados": [
+            "7790520986795"
+          ],
+          "producto": "Desinfectante De Ambientes Lysoform En Aerosol Aires De Montaña - 360 Cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520986795": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/babysec-panales-premium-soft-p-12-unidades-WS2450342",
+          "ean": "7790250042754",
+          "eans_asociados": [
+            "7790250042754"
+          ],
+          "producto": "Pañales Babysec premium soft P 12 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250042754": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/antar-faja-elastizada-con-abrojo-28-cm-unico-WS1989323",
+          "ean": "7798026680353",
+          "eans_asociados": [
+            "7798026680353"
+          ],
+          "producto": "Faja Elastizada Antar Con Abrojo 28 Cm",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798026680353": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/mas-accesorios-alicate-unas-WS1962894",
+          "ean": "7798105732645",
+          "eans_asociados": [
+            "7798105732645"
+          ],
+          "producto": "Mas Alicate Para Uñas-bli",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798105732645": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/babysec-panales-super-premium-xxg-44-unidades-WS2335001",
+          "ean": "7790250042150",
+          "eans_asociados": [
+            "7790250042150"
+          ],
+          "producto": "Pañales Super Premium Xxg X 44 Un Babysec",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250042150": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/issue-kit-coloracion-ultra-brillo-extremo-n5-WS2306031",
+          "ean": "7793008018612",
+          "eans_asociados": [
+            "7793008018612"
+          ],
+          "producto": "Tintura de Pelo Ultra Brillo N° 5 Castaño Nogal 47 Grs Issue",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793008018612": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/sanicare-oleo-calcareo-1-litro-WS3222814",
+          "ean": "7798062051926",
+          "eans_asociados": [
+            "7798062051926"
+          ],
+          "producto": "Oleo Calcareo Sanicare",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798062051926": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/babysec-ultra-sec-hiper-pack-panales-xxg-50-unidades-WS2628939",
+          "ean": "7790250044567",
+          "eans_asociados": [
+            "7790250044567"
+          ],
+          "producto": "Pañales Babysec Ultrasec Jumbo Pack Xxg X50",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250044567": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/johnsons-baby-shampoo-ph-balanceado-400-ml-WS1690510",
+          "ean": "7790010002424",
+          "eans_asociados": [
+            "7790010002424"
+          ],
+          "producto": "Shampoo Para Bebé Johnson's Original 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010002424": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/ceramicol-limpiador-liquido-lampazos-900-ml-WS1960239",
+          "ean": "7790520012128",
+          "eans_asociados": [
+            "7790520012128"
+          ],
+          "producto": "Limpiador Líquido Para Lampazos Ceramicol 1000 Ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520012128": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/vo5-shampoo-claros-radiantes-790-ml-WS1958771",
+          "ean": "7791520050684",
+          "eans_asociados": [
+            "7791520050684"
+          ],
+          "producto": "Shampoo Vo5 Claros Radiantes X 790ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791520050684": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/acondicionador-plusbelle-reactivacion-hidratante-botella-1l-WS2254761",
+          "ean": "7790740000424",
+          "eans_asociados": [
+            "7790740000424"
+          ],
+          "producto": "Acondicionador Reactivación Hidratación 1000ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790740000424": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/elvive-acondicionador-kera-liso-brillo-y-suavidad-x-750-ml-WS3222630",
+          "ean": "7899026483408",
+          "eans_asociados": [
+            "7899026483408"
+          ],
+          "producto": "Acondicionador Elvive Kera Brillo 750ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899026483408": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/plusbelle-shampoo-kids-fuerza-vitalidad-350-ml-WS2359461",
+          "ean": "7790740608064",
+          "eans_asociados": [
+            "7790740608064"
+          ],
+          "producto": "Shampoo Plusbelle Kids Fuerza Vitalidad X 350 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790740608064": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/fuyi-tabletas-para-mosquitos-24-unidades-WS2000376",
+          "ean": "7790520161550",
+          "eans_asociados": [
+            "7790520161550"
+          ],
+          "producto": "Insecticida Tabletas para Mosquitos x 28 Un Fuyi",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520161550": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/vais-repelente-aerosol-140-ml-WS2437411",
+          "ean": "7791274200175",
+          "eans_asociados": [
+            "7791274200175"
+          ],
+          "producto": "Repelente Vais en aerosol 140 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274200175": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7509546686592",
+          "nombre": "Colgate Enjuague bucal Total Clean Mint 250 ml",
+          "marca": "Colgate",
+          "precio": "7140.00",
+          "cat1": "Higiene Oral",
+          "cat2": "",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_84334a7462124550a4ee037b6b2faaf8_637858096878847740_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/protectores-solares-PC68204",
+          "/shop/nutricion-PC29626",
+          "/shop/bebe-maternidad-PC29597",
+          "/shop/cuidado-de-salud-PC29605",
+          "/shop/cuidado-personal-PC29594"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "solymarhogar.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 28,
@@ -132175,589 +132821,6 @@
           "https://www.pardo.com.ar/hogar/bazar/iluminacion/focos",
           "https://www.pardo.com.ar/jardin/piletas/piletas/estructurales",
           "https://www.pardo.com.ar/bebes-y-ninos/juguetes/juegos-aire-libre"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmaciasalfa.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 28,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/colgate-enjuague-bucal-total-clean-mint-250-ml-WS1959820",
-          "ean": "7509546686592",
-          "producto": "Enjuague bucal Colgate total 12 clean mint 250 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/acondicionador-elvive-reparacion-total-extreme-x-750-ml-WS1959502",
-          "ean": "7509552902488",
-          "producto": "Acondicionador Elvive Rt5 Extreme 750ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/biferdil-balsamo-vitaminado-400-ml-WS1959592",
-          "ean": "7791001000290",
-          "producto": "Balsam Biferdil Vitaminizado Tipo Vitaminizado",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/nutrilon-formula-lactea-profutura-4-brik-1000-ml-WS1952953",
-          "ean": "7795323002512",
-          "producto": "Leche Infantil Nutrilon A Partir De Los 2 Años. 1 Lt",
-          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/sucaryl-edulcorante-clasico-por-100-sobres-WS1947723",
-          "ean": "7792129000377",
-          "eans_asociados": [
-            "7792129000377"
-          ],
-          "producto": "Fideos Fusilli 500 Grs Barilla Endulzante Sucaryl En Polvo Sobres 80 Gr",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792129000377": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/buscapina-fem-comprimidos-x30-WS1988426",
-          "ean": "7795312108492",
-          "eans_asociados": [
-            "7795312108492"
-          ],
-          "producto": "Buscapina Fem 30 Comprimidos",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795312108492": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/batiste-shampoo-en-seco-rose-gold-radiant-rose-108-gr-WS2254318",
-          "ean": "5010724526729",
-          "eans_asociados": [
-            "5010724526729"
-          ],
-          "producto": "Shampoo seco Batiste Rose Gold en aerosol 108 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5010724526729": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/la-granja-de-zenon-set-bowl-vaso-cuchara-WS1990017",
-          "ean": "7798343356054",
-          "eans_asociados": [
-            "7798343356054"
-          ],
-          "producto": "Bowl Vaso Tomasolito Canciones De La Granja",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798343356054": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/raid-aerosol-mata-moscas-y-mosquitos-sin-olor-380-ml-WS1974051",
-          "ean": "7790520028662",
-          "eans_asociados": [
-            "7790520028662"
-          ],
-          "producto": "Insecticida Mata Moscas y Mosquitos Sin Olor 380 Ml Raid",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520028662": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/fulton-vieja-lavanda-locion-60-ml-cvaporizador-WS1988259",
-          "ean": "7790626040278",
-          "eans_asociados": [
-            "7790626040278"
-          ],
-          "producto": "Locion Masculina Fulton Vieja Lavanda Fragancia Vieja Lavanda",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790626040278": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/millefiori-cera-depil-microondas-detox-180-g-WS1954240",
-          "ean": "7804923024470",
-          "eans_asociados": [
-            "7804923024470"
-          ],
-          "producto": "Cera Microondas Millefiori Detox 180g",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7804923024470": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/919-kit-coloracion-833-rubio-claro-dorado-intenso-WS1959651",
-          "ean": "7793680000622",
-          "eans_asociados": [
-            "7793680000622"
-          ],
-          "producto": "Coloración 919 Permanente 8.33",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793680000622": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/peppa-pig-set-regalo-bowl-vaso-asas-tomasolito-blister-WS1989109",
-          "ean": "7798343359437",
-          "eans_asociados": [
-            "7798343359437"
-          ],
-          "producto": "Cuenco Y Vaso Tomatetina Peppa Pig Belgi",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798343359437": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/lysoform-desinfectante-aerosol-aire-montana-360-ml-WS3344820",
-          "ean": "7790520986795",
-          "eans_asociados": [
-            "7790520986795"
-          ],
-          "producto": "Desinfectante De Ambientes Lysoform En Aerosol Aires De Montaña - 360 Cc",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520986795": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/babysec-panales-premium-soft-p-12-unidades-WS2450342",
-          "ean": "7790250042754",
-          "eans_asociados": [
-            "7790250042754"
-          ],
-          "producto": "Pañales Babysec premium soft P 12 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250042754": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/antar-faja-elastizada-con-abrojo-28-cm-unico-WS1989323",
-          "ean": "7798026680353",
-          "eans_asociados": [
-            "7798026680353"
-          ],
-          "producto": "Faja Elastizada Antar Con Abrojo 28 Cm",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798026680353": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/mas-accesorios-alicate-unas-WS1962894",
-          "ean": "7798105732645",
-          "eans_asociados": [
-            "7798105732645"
-          ],
-          "producto": "Mas Alicate Para Uñas-bli",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798105732645": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/babysec-panales-super-premium-xxg-44-unidades-WS2335001",
-          "ean": "7790250042150",
-          "eans_asociados": [
-            "7790250042150"
-          ],
-          "producto": "Pañales Super Premium Xxg X 44 Un Babysec",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250042150": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/issue-kit-coloracion-ultra-brillo-extremo-n5-WS2306031",
-          "ean": "7793008018612",
-          "eans_asociados": [
-            "7793008018612"
-          ],
-          "producto": "Tintura de Pelo Ultra Brillo N° 5 Castaño Nogal 47 Grs Issue",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793008018612": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/sanicare-oleo-calcareo-1-litro-WS3222814",
-          "ean": "7798062051926",
-          "eans_asociados": [
-            "7798062051926"
-          ],
-          "producto": "Oleo Calcareo Sanicare",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798062051926": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/babysec-ultra-sec-hiper-pack-panales-xxg-50-unidades-WS2628939",
-          "ean": "7790250044567",
-          "eans_asociados": [
-            "7790250044567"
-          ],
-          "producto": "Pañales Babysec Ultrasec Jumbo Pack Xxg X50",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250044567": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/johnsons-baby-shampoo-ph-balanceado-400-ml-WS1690510",
-          "ean": "7790010002424",
-          "eans_asociados": [
-            "7790010002424"
-          ],
-          "producto": "Shampoo Para Bebé Johnson's Original 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010002424": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/ceramicol-limpiador-liquido-lampazos-900-ml-WS1960239",
-          "ean": "7790520012128",
-          "eans_asociados": [
-            "7790520012128"
-          ],
-          "producto": "Limpiador Líquido Para Lampazos Ceramicol 1000 Ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520012128": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/vo5-shampoo-claros-radiantes-790-ml-WS1958771",
-          "ean": "7791520050684",
-          "eans_asociados": [
-            "7791520050684"
-          ],
-          "producto": "Shampoo Vo5 Claros Radiantes X 790ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791520050684": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/acondicionador-plusbelle-reactivacion-hidratante-botella-1l-WS2254761",
-          "ean": "7790740000424",
-          "eans_asociados": [
-            "7790740000424"
-          ],
-          "producto": "Acondicionador Reactivación Hidratación 1000ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790740000424": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/elvive-acondicionador-kera-liso-brillo-y-suavidad-x-750-ml-WS3222630",
-          "ean": "7899026483408",
-          "eans_asociados": [
-            "7899026483408"
-          ],
-          "producto": "Acondicionador Elvive Kera Brillo 750ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7899026483408": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/plusbelle-shampoo-kids-fuerza-vitalidad-350-ml-WS2359461",
-          "ean": "7790740608064",
-          "eans_asociados": [
-            "7790740608064"
-          ],
-          "producto": "Shampoo Plusbelle Kids Fuerza Vitalidad X 350 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790740608064": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasalfa.com.ar/shop/product/fuyi-tabletas-para-mosquitos-24-unidades-WS2000376",
-          "ean": "7790520161550",
-          "eans_asociados": [
-            "7790520161550"
-          ],
-          "producto": "Insecticida Tabletas para Mosquitos x 28 Un Fuyi",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520161550": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7509546686592",
-          "nombre": "Colgate Enjuague bucal Total Clean Mint 250 ml",
-          "marca": "Colgate",
-          "precio": "7140.00",
-          "cat1": "Higiene Oral",
-          "cat2": "",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_84334a7462124550a4ee037b6b2faaf8_637858096878847740_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/protectores-solares-PC68204",
-          "/shop/nutricion-PC29626",
-          "/shop/bebe-maternidad-PC29597",
-          "/shop/cuidado-de-salud-PC29605",
-          "/shop/cuidado-personal-PC29594"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -139360,6 +139423,522 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciasanchezamerica.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 23,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/q-soft-toallas-humectantes-desmaquillantes-hidratantes-25-unidades-WS804584",
+          "ean": "7790773008459",
+          "producto": "Toallitas desmaquillantes hidratantes Q-Soft 25 u",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/ptm-talle-l-m-WS802132",
+          "ean": "7798128671310",
+          "eans_asociados": [
+            "7798128671310"
+          ],
+          "producto": "Muñequera Elástica X Par Pro U M Profit",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798128671310": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/dispita-mamadera-gigante-rosa-con-accesorios-WS803214",
+          "ean": "7798038310804",
+          "eans_asociados": [
+            "7798038310804"
+          ],
+          "producto": "Kit Mamadera C/Accesorios",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798038310804": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS817459",
+          "ean": "7509546666167",
+          "eans_asociados": [
+            "7509546666167"
+          ],
+          "producto": "Pasta dental triple acción menta Colgate 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546666167": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/toddler-panales-deluxe-xxg---28-unidades-WS3948621",
+          "ean": "7798311610362",
+          "eans_asociados": [
+            "7798311610362"
+          ],
+          "producto": "Pañales talle XXG Toddler Deluxe 28 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798311610362": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/maxx-gel-lubricante-clasico-50-gr-WS1799199",
+          "ean": "7798171946991",
+          "eans_asociados": [
+            "7798171946991"
+          ],
+          "producto": "Gel Lubricante Maxx Clasico 50g",
+          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798171946991": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/roby-gel-sport-150-gr-WS3108919",
+          "ean": "7793008020486",
+          "eans_asociados": [
+            "7793008020486"
+          ],
+          "producto": "Gel Fijador Sport Máxima Fijación 150 Grs Roby",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793008020486": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/babysec-panales-premium-soft-p-12-unidades-WS2331926",
+          "ean": "7790250042754",
+          "eans_asociados": [
+            "7790250042754"
+          ],
+          "producto": "Pañales Babysec premium soft P 12 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250042754": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/tena-toallas-maxi-para-mujer-30-unidades-WS802879",
+          "ean": "7702026192365",
+          "eans_asociados": [
+            "7702026192365"
+          ],
+          "producto": "Toalla Tena Discreet Maxi X30",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7702026192365": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/apper-esponja-maquillaje-3d-borde-plano-WS801044",
+          "ean": "7796733098355",
+          "eans_asociados": [
+            "7796733098355"
+          ],
+          "producto": "Esponja de maquillaje Apper 3d borde plano x 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796733098355": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/blem-lustramuebles-aerosol-lavanda-360-ml-WS1803615",
+          "ean": "7790520995469",
+          "eans_asociados": [
+            "7790520995469"
+          ],
+          "producto": "Lustramuebles Blem Madera Lavanda En Aerosol 360cc",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520995469": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/tio-nacho-shampoo-engrosador-capilar-415-ml-WS792863",
+          "ean": "7798140251644",
+          "eans_asociados": [
+            "7798140251644"
+          ],
+          "producto": "Tio Nacho Shampoo Engrosador V2 415 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798140251644": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/lol-surprise-perfume-infantil-50-ml-WS805145",
+          "ean": "7798327344145",
+          "eans_asociados": [
+            "7798327344145"
+          ],
+          "producto": "Perfume Disney infantil lol 50 cc",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327344145": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/koleston-coloracion-en-crema-466-borgona-intenso-WS1991816",
+          "ean": "7501078231240",
+          "eans_asociados": [
+            "7501078231240"
+          ],
+          "producto": "Coloración Koleston Permanente Kit Bogotá Ardiente",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501078231240": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/silkey-key-color-premium-aclante-1000-WS818768",
+          "ean": "7791973017616",
+          "eans_asociados": [
+            "7791973017616"
+          ],
+          "producto": "Coloración Key Color Permanente X 1 Un Premium Super Aclarante Natural Cja 1 Un",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791973017616": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/algabo-quita-esmalte-fortalecedor-50-ml-WS846939",
+          "ean": "7791274005275",
+          "eans_asociados": [
+            "7791274005275"
+          ],
+          "producto": "Quitaesmalte Algabo fortalecedor 50 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274005275": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/huggies-toallitas-humedas-puro-y-natural-x-48-unidades-WS817384",
+          "ean": "7794626007217",
+          "eans_asociados": [
+            "7794626007217"
+          ],
+          "producto": "Toallas Húmedas Huggies Puro & Natural 48 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626007217": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/peppa-pig-perfume-infantil-45-ml-WS801751",
+          "ean": "7798214891486",
+          "eans_asociados": [
+            "7798214891486"
+          ],
+          "producto": "Perfume Infantil Peppa Pig Perfume Infantíl Peppa Pig 45 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798214891486": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/fructis-shampoo-oil-repair-liso-coco-650-ml-WS802459",
+          "ean": "7509552816266",
+          "eans_asociados": [
+            "7509552816266"
+          ],
+          "producto": "Shampoo Liso Coco 650 Ml Fructis",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552816266": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/algabo-shampoo-kids-chicle-750-ml-WS3562048",
+          "ean": "7791274198700",
+          "eans_asociados": [
+            "7791274198700"
+          ],
+          "producto": "Shampoo Algabo bubble gum kids 750 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274198700": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/panales-para-adultos-cotidian-clasico-g-x-8u-WS3910981",
+          "ean": "7806500773610",
+          "eans_asociados": [
+            "7806500773610"
+          ],
+          "producto": "Pañales para adulto Cotidian clásico talle G 8 u",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7806500773610": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/fisher-price-set-de-alimentacion-baby-azul-6-piezas-WS962563",
+          "ean": "7799031003007",
+          "eans_asociados": [
+            "7799031003007"
+          ],
+          "producto": "Set 6 Piezas Rojo Fisher Price",
+          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799031003007": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/vais-repelente-aerosol-140-ml-WS2448133",
+          "ean": "7791274200175",
+          "eans_asociados": [
+            "7791274200175"
+          ],
+          "producto": "Repelente Vais en aerosol 140 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274200175": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790773008459",
+          "nombre": "Q Soft Toallas Humectantes Desmaquillantes Hidratantes (25 Unidades)",
+          "marca": "Q Soft",
+          "precio": "4403.37",
+          "cat1": "Cuidado Personal",
+          "cat2": "Cuidado de la Piel",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_ead23105b318484eaa44f70e656472fc_637859746853552913_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/accesorios-de-belleza-PC16872",
+          "/shop/bebe-maternidad-PC16877",
+          "/shop/cuidado-de-adulto-PC16883",
+          "/shop/cuidado-personal-PC16874",
+          "/shop/dermocosmetica-PC16946",
+          "/shop/electro-PC16961",
+          "/shop/hogar-PC16914",
+          "/shop/infantiles-PC16930",
+          "/shop/insumos-medicos-PC16993",
+          "/shop/maquillaje-PC16911",
+          "/shop/nutricion-PC16903",
+          "/shop/perfumes-fragancias-PC16896",
+          "/shop/uso-profesional-PC17086"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "maxcleanlaplata.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 22,
@@ -141601,21 +142180,20 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmaciasanchezamerica.com.ar",
-      "plataforma": "A medida / Otro",
+      "dominio": "qogita.com",
+      "plataforma": "Next.js / React",
       "cantidad_urls_verificadas": 22,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
+        "Texto visible HTML"
       ],
       "urls_muestra": [
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/q-soft-toallas-humectantes-desmaquillantes-hidratantes-25-unidades-WS804584",
-          "ean": "7790773008459",
-          "producto": "Toallitas desmaquillantes hidratantes Q-Soft 25 u",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "url": "https://www.qogita.com/products/04R0ZR/amd-ryzen-5-7600-processor-52-ghz-38-mb-cache-am5-socket/",
+          "ean": "0730143314572",
+          "producto": "Procesador AMD Ryzen 5 7600 AM5 Con Video Integrado y Cooler",
+          "rubro": "Electro y Tecnología > Informática",
           "ubicacion_ean": [
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
@@ -141623,41 +142201,64 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/ptm-talle-l-m-WS802132",
-          "ean": "7798128671310",
-          "eans_asociados": [
-            "7798128671310"
+          "url": "https://www.qogita.com/products/EqRjJgqDJt/pupa-lasting-color-extreme-nail-polish-042-green-land/",
+          "ean": "8011607276714",
+          "producto": "Lasting Color Extreme 42 Green Land",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
           ],
-          "producto": "Muñequera Elástica X Par Pro U M Profit",
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/13b55badd2364bb8b5953942725aa141/urevo-spacewalk-3s-electric-treadmill-black/",
+          "ean": "6975165000520",
+          "producto": "Cinta Caminadora Inteligente UREVO SpaceWalk 3S Inclinación 9% Con App",
           "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
           "ubicacion_ean": [
-            "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
-          "evidencia_ean": {
-            "7798128671310": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/dispita-mamadera-gigante-rosa-con-accesorios-WS803214",
-          "ean": "7798038310804",
-          "eans_asociados": [
-            "7798038310804"
+          "url": "https://www.qogita.com/products/9WL1KE/mercusys-mr30g-ac1200-wireless-dual-band-gigabit-router-black/",
+          "ean": "6957939000615",
+          "producto": "Router Mercusys MR30G AC1200 4 Antenas Dual Band",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
           ],
-          "producto": "Kit Mamadera C/Accesorios",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/dce1e3d74797419c8b467ff9fe7835c9/maxi-cosi-toucan-3-in-1-learning-tower-montessori-toddler-step-stool/",
+          "ean": "3220660347155",
+          "producto": "Torre de aprendizaje Toucan 3 en 1 Maxi Cosi",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/6jDmNQfWg5/rimmel-lasting-finish-foundation-201-classic-beige-30ml-healthy-pink-ocher/",
+          "ean": "3607345379067",
+          "eans_asociados": [
+            "3607345379067"
+          ],
+          "producto": "Base Fluida Rimmel Lasting Finish Found Classic Beige-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7798038310804": {
+            "3607345379067": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141665,20 +142266,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/colgate-crema-dental-triple-accion-triple-proteccion-180-grs-WS817459",
-          "ean": "7509546666167",
+          "url": "https://www.qogita.com/products/ba19428ec66e4ca48612d8ff027528d0/qcy-h3-wireless-bluetooth-headset-on-ear-with-hybrid-noise-cancellation-white/",
+          "ean": "6957141408391",
           "eans_asociados": [
-            "7509546666167"
+            "6957141408391"
           ],
-          "producto": "Pasta dental triple acción menta Colgate 180 g",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "producto": "Auriculares Inalámbricos Qcy Bluetooth H3 Con Anc Plegable Blanco",
+          "rubro": "Electro y Tecnología > Audio y Video",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7509546666167": {
+            "6957141408391": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141686,20 +142287,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/toddler-panales-deluxe-xxg---28-unidades-WS3948621",
-          "ean": "7798311610362",
+          "url": "https://www.qogita.com/products/8aqyZzL7Un/rimmel-london-lasting-finish-lipstick-006-longlasting-color-and-hydration/",
+          "ean": "3607345380407",
           "eans_asociados": [
-            "7798311610362"
+            "3607345380407"
           ],
-          "producto": "Pañales talle XXG Toddler Deluxe 28 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "producto": "Lápiz Labial Rimmel Last Finish Lipstick Pink Blush-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7798311610362": {
+            "3607345380407": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141707,20 +142308,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/maxx-gel-lubricante-clasico-50-gr-WS1799199",
-          "ean": "7798171946991",
+          "url": "https://www.qogita.com/products/FRmBqEy9ea/rimmel-london-moisture-renew-lipstick-780-camden-brown-lipstick/",
+          "ean": "3607349610425",
           "eans_asociados": [
-            "7798171946991"
+            "3607349610425"
           ],
-          "producto": "Gel Lubricante Maxx Clasico 50g",
-          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
+          "producto": "Lápiz Labial Rimmel Moisture Renew&lift Lips 780-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7798171946991": {
+            "3607349610425": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141728,20 +142329,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/roby-gel-sport-150-gr-WS3108919",
-          "ean": "7793008020486",
+          "url": "https://www.qogita.com/products/817ac94a1b2249848b6c802401cd38cc/curver-ready-to-collect-trash-can-dark-grey-20-liters/",
+          "ean": "3253922102025",
           "eans_asociados": [
-            "7793008020486"
+            "3253922102025"
           ],
-          "producto": "Gel Fijador Sport Máxima Fijación 150 Grs Roby",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "producto": "Cesto de residuos Keter ready gris oscuro 20lts",
+          "rubro": "Limpieza > Accesorios de Limpieza",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7793008020486": {
+            "3253922102025": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141749,117 +142350,12 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/babysec-panales-premium-soft-p-12-unidades-WS2331926",
-          "ean": "7790250042754",
+          "url": "https://www.qogita.com/products/3ce94970ff7a4457844cd38acaa2c973/maison-alhambra-salvo-elixir-eau-de-parfum-30ml/",
+          "ean": "6290362346067",
           "eans_asociados": [
-            "7790250042754"
+            "6290362346067"
           ],
-          "producto": "Pañales Babysec premium soft P 12 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250042754": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/tena-toallas-maxi-para-mujer-30-unidades-WS802879",
-          "ean": "7702026192365",
-          "eans_asociados": [
-            "7702026192365"
-          ],
-          "producto": "Toalla Tena Discreet Maxi X30",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7702026192365": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/apper-esponja-maquillaje-3d-borde-plano-WS801044",
-          "ean": "7796733098355",
-          "eans_asociados": [
-            "7796733098355"
-          ],
-          "producto": "Esponja de maquillaje Apper 3d borde plano x 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796733098355": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/blem-lustramuebles-aerosol-lavanda-360-ml-WS1803615",
-          "ean": "7790520995469",
-          "eans_asociados": [
-            "7790520995469"
-          ],
-          "producto": "Lustramuebles Blem Madera Lavanda En Aerosol 360cc",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520995469": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/tio-nacho-shampoo-engrosador-capilar-415-ml-WS792863",
-          "ean": "7798140251644",
-          "eans_asociados": [
-            "7798140251644"
-          ],
-          "producto": "Tio Nacho Shampoo Engrosador V2 415 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798140251644": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/lol-surprise-perfume-infantil-50-ml-WS805145",
-          "ean": "7798327344145",
-          "eans_asociados": [
-            "7798327344145"
-          ],
-          "producto": "Perfume Disney infantil lol 50 cc",
+          "producto": "Perfume Maison Alhambra Salvo Elixir EDP 30ml",
           "rubro": "Perfumería y Cuidado Personal > Fragancias",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
@@ -141867,7 +142363,7 @@
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7798327344145": {
+            "6290362346067": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141875,41 +142371,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/koleston-coloracion-en-crema-466-borgona-intenso-WS1991816",
-          "ean": "7501078231240",
+          "url": "https://www.qogita.com/products/CbWJHc44dR/rimmel-london-moisture-renew-lipstick-36-as-you-want-victoria/",
+          "ean": "3607349610319",
           "eans_asociados": [
-            "7501078231240"
+            "3607349610319"
           ],
-          "producto": "Coloración Koleston Permanente Kit Bogotá Ardiente",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7501078231240": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/silkey-key-color-premium-aclante-1000-WS818768",
-          "ean": "7791973017616",
-          "eans_asociados": [
-            "7791973017616"
-          ],
-          "producto": "Coloración Key Color Permanente X 1 Un Premium Super Aclarante Natural Cja 1 Un",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "producto": "Lápiz Labial Rimmelmoisture Renew&lift Lips 360-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7791973017616": {
+            "3607349610319": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141917,20 +142392,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/algabo-quita-esmalte-fortalecedor-50-ml-WS846939",
-          "ean": "7791274005275",
+          "url": "https://www.qogita.com/products/CbWJHc44dR/rimmel-moisture-renew-lip-stick-moisturizing-lipstick-4-g-360-as-you-want-victoria/",
+          "ean": "3607349610319",
           "eans_asociados": [
-            "7791274005275"
+            "3607349610319"
           ],
-          "producto": "Quitaesmalte Algabo fortalecedor 50 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "producto": "Lápiz Labial Rimmelmoisture Renew&lift Lips 360-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7791274005275": {
+            "3607349610319": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141938,20 +142413,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/huggies-toallitas-humedas-puro-y-natural-x-48-unidades-WS817384",
-          "ean": "7794626007217",
+          "url": "https://www.qogita.com/products/OOYRN0/aqara-hub-m2-eucontrol-centersmart-home-gateway-center-mit/",
+          "ean": "6970504213777",
           "eans_asociados": [
-            "7794626007217"
+            "6970504213777"
           ],
-          "producto": "Toallas Húmedas Huggies Puro & Natural 48 U",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "producto": "Centro Aqara Hub M2 Black Ag035usb02",
+          "rubro": "Electro y Tecnología > Informática",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7794626007217": {
+            "6970504213777": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141959,20 +142434,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/peppa-pig-perfume-infantil-45-ml-WS801751",
-          "ean": "7798214891486",
+          "url": "https://www.qogita.com/products/49671a0c3a814e61a542854d9c03fb2c/genius-dx-101-optical-usb-mouse-1200-dpi-black/",
+          "ean": "4710268260684",
           "eans_asociados": [
-            "7798214891486"
+            "4710268260684"
           ],
-          "producto": "Perfume Infantil Peppa Pig Perfume Infantíl Peppa Pig 45 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "producto": "Mouse GENIUS DX-101 Cableado USB Negro",
+          "rubro": "Electro y Tecnología > Informática",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7798214891486": {
+            "4710268260684": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141980,20 +142455,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/fructis-shampoo-oil-repair-liso-coco-650-ml-WS802459",
-          "ean": "7509552816266",
+          "url": "https://www.qogita.com/products/bc62ada82e9a417d9b9970701f6a8f3b/verbatim-sync-charge-usb-c-to-usb-c-magnetic-cable-60w-120cm-black/",
+          "ean": "0023942318590",
           "eans_asociados": [
-            "7509552816266"
+            "0023942318590"
           ],
-          "producto": "Shampoo Liso Coco 650 Ml Fructis",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "producto": "Cable De Carga Y Datos Usb-c Verbatim 31859 60w 120cm Negro",
+          "rubro": "Electro y Tecnología > Informática",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7509552816266": {
+            "0023942318590": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -142001,20 +142476,20 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/algabo-shampoo-kids-chicle-750-ml-WS3562048",
-          "ean": "7791274198700",
+          "url": "https://www.qogita.com/products/FoS9Ks9hGm/rimmel-london-lasting-finish-084-amethyst-shimmer-lipstick/",
+          "ean": "3607345380551",
           "eans_asociados": [
-            "7791274198700"
+            "3607345380551"
           ],
-          "producto": "Shampoo Algabo bubble gum kids 750 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "producto": "Lápiz Labial Rimmel Lasting Finish Lips. Amethyst Shimmer-s/e",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7791274198700": {
+            "3607345380551": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -142022,41 +142497,104 @@
           "tiene_precio_visible": true
         },
         {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/panales-para-adultos-cotidian-clasico-g-x-8u-WS3910981",
-          "ean": "7806500773610",
+          "url": "https://www.qogita.com/products/8c1e66c3a8964cd0aede0f261c28ebca/baseus-enerfill-fc41-100w-power-bank-20000mah-cosmic-black/",
+          "ean": "6942521201822",
           "eans_asociados": [
-            "7806500773610"
+            "6942521201822"
           ],
-          "producto": "Pañales para adulto Cotidian clásico talle G 8 u",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7806500773610": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/fisher-price-set-de-alimentacion-baby-azul-6-piezas-WS962563",
-          "ean": "7799031003007",
-          "eans_asociados": [
-            "7799031003007"
-          ],
-          "producto": "Set 6 Piezas Rojo Fisher Price",
-          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
+          "producto": "Power Bank Baseus 20000mAh 100W Carga Rápida Portátil USB-C",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
           "ubicacion_ean": [
             "JSON-LD Product identifier",
             "JSON-LD (Schema.org)",
             "Texto visible HTML"
           ],
           "evidencia_ean": {
-            "7799031003007": {
+            "6942521201822": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/0b406dfecffb4b118ef103be9d51ee38/verbatim-sync-charge-usb-c-to-usb-c-100w-display-cable-120-cm/",
+          "ean": "0023942318484",
+          "eans_asociados": [
+            "0023942318484"
+          ],
+          "producto": "Cable De Carga Y Datos Usb-c Verbatim 31848 100w 120cm",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "0023942318484": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/379fb4cf4f8e4d91b3969b42db18c350/zarri-my-scene-perfume-50ml/",
+          "ean": "8411061563878",
+          "eans_asociados": [
+            "8411061563878"
+          ],
+          "producto": "Eau De Toilette My Scene Barbie Frasco 50 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8411061563878": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/Ey2MeaXnHk/adidas-man-cool-dry-6-in-1-for-him-apd-150-ml/",
+          "ean": "3607343509213",
+          "eans_asociados": [
+            "3607343509213"
+          ],
+          "producto": "Desodorante Masculino Adidas 6 En 1 150 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3607343509213": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.qogita.com/products/650099a397e7424084a2b916aecbe15a/samsung-silicone-phone-case-for-galaxy-a55-black/",
+          "ean": "8806095542560",
+          "eans_asociados": [
+            "8806095542560"
+          ],
+          "producto": "Funda De Silicona Para Samsung Galaxy A55 Negro",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806095542560": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -142069,28 +142607,17 @@
         "motivo_descarte": "",
         "estrategia_recomendada": "json_ld",
         "campos_detectados": {
-          "ean": "7790773008459",
-          "nombre": "Q Soft Toallas Humectantes Desmaquillantes Hidratantes (25 Unidades)",
-          "marca": "Q Soft",
-          "precio": "4403.37",
-          "cat1": "Cuidado Personal",
-          "cat2": "Cuidado de la Piel",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_ead23105b318484eaa44f70e656472fc_637859746853552913_0_m.jpg"
+          "ean": "0730143314572",
+          "nombre": "AMD Ryzen 5 7600 Processor 5.2 GHz 38 MB Cache AM5 Socket",
+          "marca": "Amd",
+          "precio": "No disponible en fragmentos",
+          "cat1": "No disponible",
+          "cat2": "No disponible",
+          "imagen": "https://static.prod.qogita.com/files/images/variants/AchhyA6GFR9e8SkN9Rs2e4.jpg"
         },
         "urls_categorias_muestra": [
-          "/shop/accesorios-de-belleza-PC16872",
-          "/shop/bebe-maternidad-PC16877",
-          "/shop/cuidado-de-adulto-PC16883",
-          "/shop/cuidado-personal-PC16874",
-          "/shop/dermocosmetica-PC16946",
-          "/shop/electro-PC16961",
-          "/shop/hogar-PC16914",
-          "/shop/infantiles-PC16930",
-          "/shop/insumos-medicos-PC16993",
-          "/shop/maquillaje-PC16911",
-          "/shop/nutricion-PC16903",
-          "/shop/perfumes-fragancias-PC16896",
-          "/shop/uso-profesional-PC17086"
+          "/categories/health-beauty/fragrance/",
+          "/categories/health-beauty/makeup/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -142576,428 +143103,6 @@
           "https://libreriapincelada.com.ar/escolar1/",
           "https://libreriapincelada.com.ar/escolar1/cartucheras/",
           "https://libreriapincelada.com.ar/libros/libros-educativos1/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "qogita.com",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 21,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.qogita.com/products/04R0ZR/amd-ryzen-5-7600-processor-52-ghz-38-mb-cache-am5-socket/",
-          "ean": "0730143314572",
-          "producto": "Procesador AMD Ryzen 5 7600 AM5 Con Video Integrado y Cooler",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/EqRjJgqDJt/pupa-lasting-color-extreme-nail-polish-042-green-land/",
-          "ean": "8011607276714",
-          "producto": "Lasting Color Extreme 42 Green Land",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/13b55badd2364bb8b5953942725aa141/urevo-spacewalk-3s-electric-treadmill-black/",
-          "ean": "6975165000520",
-          "producto": "Cinta Caminadora Inteligente UREVO SpaceWalk 3S Inclinación 9% Con App",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/9WL1KE/mercusys-mr30g-ac1200-wireless-dual-band-gigabit-router-black/",
-          "ean": "6957939000615",
-          "producto": "Router Mercusys MR30G AC1200 4 Antenas Dual Band",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/dce1e3d74797419c8b467ff9fe7835c9/maxi-cosi-toucan-3-in-1-learning-tower-montessori-toddler-step-stool/",
-          "ean": "3220660347155",
-          "producto": "Torre de aprendizaje Toucan 3 en 1 Maxi Cosi",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/6jDmNQfWg5/rimmel-lasting-finish-foundation-201-classic-beige-30ml-healthy-pink-ocher/",
-          "ean": "3607345379067",
-          "eans_asociados": [
-            "3607345379067"
-          ],
-          "producto": "Base Fluida Rimmel Lasting Finish Found Classic Beige-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607345379067": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/ba19428ec66e4ca48612d8ff027528d0/qcy-h3-wireless-bluetooth-headset-on-ear-with-hybrid-noise-cancellation-white/",
-          "ean": "6957141408391",
-          "eans_asociados": [
-            "6957141408391"
-          ],
-          "producto": "Auriculares Inalámbricos Qcy Bluetooth H3 Con Anc Plegable Blanco",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6957141408391": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/8aqyZzL7Un/rimmel-london-lasting-finish-lipstick-006-longlasting-color-and-hydration/",
-          "ean": "3607345380407",
-          "eans_asociados": [
-            "3607345380407"
-          ],
-          "producto": "Lápiz Labial Rimmel Last Finish Lipstick Pink Blush-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607345380407": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/FRmBqEy9ea/rimmel-london-moisture-renew-lipstick-780-camden-brown-lipstick/",
-          "ean": "3607349610425",
-          "eans_asociados": [
-            "3607349610425"
-          ],
-          "producto": "Lápiz Labial Rimmel Moisture Renew&lift Lips 780-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607349610425": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/817ac94a1b2249848b6c802401cd38cc/curver-ready-to-collect-trash-can-dark-grey-20-liters/",
-          "ean": "3253922102025",
-          "eans_asociados": [
-            "3253922102025"
-          ],
-          "producto": "Cesto de residuos Keter ready gris oscuro 20lts",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3253922102025": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/3ce94970ff7a4457844cd38acaa2c973/maison-alhambra-salvo-elixir-eau-de-parfum-30ml/",
-          "ean": "6290362346067",
-          "eans_asociados": [
-            "6290362346067"
-          ],
-          "producto": "Perfume Maison Alhambra Salvo Elixir EDP 30ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6290362346067": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/CbWJHc44dR/rimmel-london-moisture-renew-lipstick-36-as-you-want-victoria/",
-          "ean": "3607349610319",
-          "eans_asociados": [
-            "3607349610319"
-          ],
-          "producto": "Lápiz Labial Rimmelmoisture Renew&lift Lips 360-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607349610319": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/CbWJHc44dR/rimmel-moisture-renew-lip-stick-moisturizing-lipstick-4-g-360-as-you-want-victoria/",
-          "ean": "3607349610319",
-          "eans_asociados": [
-            "3607349610319"
-          ],
-          "producto": "Lápiz Labial Rimmelmoisture Renew&lift Lips 360-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607349610319": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/OOYRN0/aqara-hub-m2-eucontrol-centersmart-home-gateway-center-mit/",
-          "ean": "6970504213777",
-          "eans_asociados": [
-            "6970504213777"
-          ],
-          "producto": "Centro Aqara Hub M2 Black Ag035usb02",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6970504213777": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/49671a0c3a814e61a542854d9c03fb2c/genius-dx-101-optical-usb-mouse-1200-dpi-black/",
-          "ean": "4710268260684",
-          "eans_asociados": [
-            "4710268260684"
-          ],
-          "producto": "Mouse GENIUS DX-101 Cableado USB Negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268260684": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/bc62ada82e9a417d9b9970701f6a8f3b/verbatim-sync-charge-usb-c-to-usb-c-magnetic-cable-60w-120cm-black/",
-          "ean": "0023942318590",
-          "eans_asociados": [
-            "0023942318590"
-          ],
-          "producto": "Cable De Carga Y Datos Usb-c Verbatim 31859 60w 120cm Negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "0023942318590": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/FoS9Ks9hGm/rimmel-london-lasting-finish-084-amethyst-shimmer-lipstick/",
-          "ean": "3607345380551",
-          "eans_asociados": [
-            "3607345380551"
-          ],
-          "producto": "Lápiz Labial Rimmel Lasting Finish Lips. Amethyst Shimmer-s/e",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607345380551": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/8c1e66c3a8964cd0aede0f261c28ebca/baseus-enerfill-fc41-100w-power-bank-20000mah-cosmic-black/",
-          "ean": "6942521201822",
-          "eans_asociados": [
-            "6942521201822"
-          ],
-          "producto": "Power Bank Baseus 20000mAh 100W Carga Rápida Portátil USB-C",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6942521201822": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/0b406dfecffb4b118ef103be9d51ee38/verbatim-sync-charge-usb-c-to-usb-c-100w-display-cable-120-cm/",
-          "ean": "0023942318484",
-          "eans_asociados": [
-            "0023942318484"
-          ],
-          "producto": "Cable De Carga Y Datos Usb-c Verbatim 31848 100w 120cm",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "0023942318484": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/379fb4cf4f8e4d91b3969b42db18c350/zarri-my-scene-perfume-50ml/",
-          "ean": "8411061563878",
-          "eans_asociados": [
-            "8411061563878"
-          ],
-          "producto": "Eau De Toilette My Scene Barbie Frasco 50 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8411061563878": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.qogita.com/products/Ey2MeaXnHk/adidas-man-cool-dry-6-in-1-for-him-apd-150-ml/",
-          "ean": "3607343509213",
-          "eans_asociados": [
-            "3607343509213"
-          ],
-          "producto": "Desodorante Masculino Adidas 6 En 1 150 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3607343509213": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "0730143314572",
-          "nombre": "AMD Ryzen 5 7600 Processor 5.2 GHz 38 MB Cache AM5 Socket",
-          "marca": "Amd",
-          "precio": "No disponible en fragmentos",
-          "cat1": "No disponible",
-          "cat2": "No disponible",
-          "imagen": "https://static.prod.qogita.com/files/images/variants/AchhyA6GFR9e8SkN9Rs2e4.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/categories/health-beauty/fragrance/",
-          "/categories/health-beauty/makeup/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -180886,6 +180991,217 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "panaleramayorista.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://panaleramayorista.com.ar/productos/7790010003261/",
+          "ean": "7790010003261",
+          "producto": "Acondicionador para bebé Johnson's original 200 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleramayorista.com.ar/productos/7790010540254/",
+          "ean": "7790010540254",
+          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.panaleramayorista.com.ar/productos/7891010036478/",
+          "ean": "7891010036478",
+          "producto": "Talco Para Bebé Johnson's Dulces Sueños X 200 Gr",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleramayorista.com.ar/productos/7500435237659/",
+          "ean": "7500435237659",
+          "eans_asociados": [
+            "7500435237659"
+          ],
+          "producto": "Pañales Pampers Premium Care Talle Rn + 56u",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7500435237659": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleramayorista.com.ar/productos/8720689006729/",
+          "ean": "8720689006729",
+          "eans_asociados": [
+            "8720689006729"
+          ],
+          "producto": "Mamadera Philips Avent SCY903 260ml",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8720689006729": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleramayorista.com.ar/productos/7790250040903/",
+          "ean": "7790250040903",
+          "eans_asociados": [
+            "7790250040903"
+          ],
+          "producto": "Pañales Premium Soft P x 50 Un Babysec",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790250040903": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleramayorista.com.ar/productos/7500435237543/",
+          "ean": "7500435237543",
+          "eans_asociados": [
+            "7500435237543"
+          ],
+          "producto": "Pañales Pampers Premium Care Xgd 58u",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7500435237543": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleramayorista.com.ar/productos/7500435228756/",
+          "ean": "7500435228756",
+          "eans_asociados": [
+            "7500435228756"
+          ],
+          "producto": "Pañales Baby Dry P x 56 Un Pampers",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7500435228756": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleramayorista.com.ar/productos/7702425607705/",
+          "ean": "7702425607705",
+          "eans_asociados": [
+            "7702425607705"
+          ],
+          "producto": "Pañales Pants Soft Comfort Xxg X 24 Un Huggies",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7702425607705": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://panaleramayorista.com.ar/productos/7791274200175/",
+          "ean": "7791274200175",
+          "eans_asociados": [
+            "7791274200175"
+          ],
+          "producto": "Repelente Vais en aerosol 140 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274200175": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790010003261",
+          "nombre": "JOHNSON & JOHNSON Acondicionador x 200",
+          "marca": "JOHNSON & JOHNSON",
+          "precio": "6420.00",
+          "cat1": "Cuidado personal",
+          "cat2": "Hora del Baño",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/006/357/775/products/7790010003261-a55b1b0aa81771b8cc17646371386188-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://panaleramayorista.com.ar/cuidado-personal/",
+          "https://panaleramayorista.com.ar/cuidado-personal/hora-del-bano/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -183719,194 +184035,6 @@
         },
         "urls_categorias_muestra": [
           "https://distrilara.com.ar/product-category/libreria/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "panaleramayorista.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 9,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Script / Variable JS"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://panaleramayorista.com.ar/productos/7790010003261/",
-          "ean": "7790010003261",
-          "producto": "Acondicionador para bebé Johnson's original 200 ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleramayorista.com.ar/productos/7790010540254/",
-          "ean": "7790010540254",
-          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.panaleramayorista.com.ar/productos/7891010036478/",
-          "ean": "7891010036478",
-          "producto": "Talco Para Bebé Johnson's Dulces Sueños X 200 Gr",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleramayorista.com.ar/productos/7500435237659/",
-          "ean": "7500435237659",
-          "eans_asociados": [
-            "7500435237659"
-          ],
-          "producto": "Pañales Pampers Premium Care Talle Rn + 56u",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7500435237659": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleramayorista.com.ar/productos/8720689006729/",
-          "ean": "8720689006729",
-          "eans_asociados": [
-            "8720689006729"
-          ],
-          "producto": "Mamadera Philips Avent SCY903 260ml",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "8720689006729": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleramayorista.com.ar/productos/7790250040903/",
-          "ean": "7790250040903",
-          "eans_asociados": [
-            "7790250040903"
-          ],
-          "producto": "Pañales Premium Soft P x 50 Un Babysec",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790250040903": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleramayorista.com.ar/productos/7500435237543/",
-          "ean": "7500435237543",
-          "eans_asociados": [
-            "7500435237543"
-          ],
-          "producto": "Pañales Pampers Premium Care Xgd 58u",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7500435237543": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleramayorista.com.ar/productos/7500435228756/",
-          "ean": "7500435228756",
-          "eans_asociados": [
-            "7500435228756"
-          ],
-          "producto": "Pañales Baby Dry P x 56 Un Pampers",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7500435228756": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://panaleramayorista.com.ar/productos/7702425607705/",
-          "ean": "7702425607705",
-          "eans_asociados": [
-            "7702425607705"
-          ],
-          "producto": "Pañales Pants Soft Comfort Xxg X 24 Un Huggies",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7702425607705": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790010003261",
-          "nombre": "JOHNSON & JOHNSON Acondicionador x 200",
-          "marca": "JOHNSON & JOHNSON",
-          "precio": "6420.00",
-          "cat1": "Cuidado personal",
-          "cat2": "Hora del Baño",
-          "imagen": "https://dcdn-us.mitiendanube.com/stores/006/357/775/products/7790010003261-a55b1b0aa81771b8cc17646371386188-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://panaleramayorista.com.ar/cuidado-personal/",
-          "https://panaleramayorista.com.ar/cuidado-personal/hora-del-bano/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -199201,6 +199329,160 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "svfarma.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.svfarma.com.ar/shop/product/talco-para-pies-rexona-efficient-original-100g-WS29066",
+          "ean": "7791293027777",
+          "producto": "Talco Desodorante Rexona Efficient 100 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.svfarma.com.ar/shop/product/ladysoft-toallitas-femeninas-comfort-normal-suave-aloe-con-alas-WS2472909",
+          "ean": "7790250096757",
+          "eans_asociados": [
+            "7790250096757"
+          ],
+          "producto": "Toallas Femeninas Ladysoft-normal Suave-con Alas-bsa",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250096757": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.svfarma.com.ar/shop/product/estrella-baby-oleo-calcareo-245-ml-suavidad-natural-WS1153449",
+          "ean": "7790064001039",
+          "eans_asociados": [
+            "7790064001039"
+          ],
+          "producto": "Oleo Calcáreo Baby 250 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790064001039": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.svfarma.com.ar/shop/product/acondicionador-hidratacion-intensa-400ml-WS157929",
+          "ean": "7791293047546",
+          "eans_asociados": [
+            "7791293047546"
+          ],
+          "producto": "Acond Dove Hidratacion Intensa 400ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293047546": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.svfarma.com.ar/shop/product/plenitud-protec-talle-m-x-16-panales-WS31988",
+          "ean": "7794626006739",
+          "eans_asociados": [
+            "7794626006739"
+          ],
+          "producto": "Pañales Descartables Para Adultos Plenitud Protect 16 U",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626006739": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.svfarma.com.ar/shop/product/repelente-vais-aerosol-x-140-ml-WS2646071",
+          "ean": "7791274200175",
+          "eans_asociados": [
+            "7791274200175"
+          ],
+          "producto": "Repelente Vais en aerosol 140 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274200175": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791293027777",
+          "nombre": "Talco Para Pies Rexona Efficient Original 100g",
+          "marca": "Rexona",
+          "precio": "4147.26",
+          "cat1": "Cuidado personal",
+          "cat2": "Higiene personal",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_8324ad5fa10b42a6bf8e9f5f0746b4d8_638242316500180865_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/cuidado-de-la-salud-PC13352",
+          "/shop/cuidado-personal-PC13347",
+          "/shop/cuidado-de-la-piel-PC13367",
+          "/shop/cuidado-capilar-PC1964",
+          "/shop/cuidado-bucal-PC4409",
+          "/shop/cuidado-del-adulto-PC13363",
+          "/shop/electro-PC13218",
+          "/shop/hogar-PC13344"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -202125,139 +202407,6 @@
         },
         "urls_categorias_muestra": [
           "https://ultracolorsa.com.ar/productos-rebajados"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "svfarma.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.svfarma.com.ar/shop/product/talco-para-pies-rexona-efficient-original-100g-WS29066",
-          "ean": "7791293027777",
-          "producto": "Talco Desodorante Rexona Efficient 100 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.svfarma.com.ar/shop/product/ladysoft-toallitas-femeninas-comfort-normal-suave-aloe-con-alas-WS2472909",
-          "ean": "7790250096757",
-          "eans_asociados": [
-            "7790250096757"
-          ],
-          "producto": "Toallas Femeninas Ladysoft-normal Suave-con Alas-bsa",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250096757": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.svfarma.com.ar/shop/product/estrella-baby-oleo-calcareo-245-ml-suavidad-natural-WS1153449",
-          "ean": "7790064001039",
-          "eans_asociados": [
-            "7790064001039"
-          ],
-          "producto": "Oleo Calcáreo Baby 250 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790064001039": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.svfarma.com.ar/shop/product/acondicionador-hidratacion-intensa-400ml-WS157929",
-          "ean": "7791293047546",
-          "eans_asociados": [
-            "7791293047546"
-          ],
-          "producto": "Acond Dove Hidratacion Intensa 400ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293047546": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.svfarma.com.ar/shop/product/plenitud-protec-talle-m-x-16-panales-WS31988",
-          "ean": "7794626006739",
-          "eans_asociados": [
-            "7794626006739"
-          ],
-          "producto": "Pañales Descartables Para Adultos Plenitud Protect 16 U",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626006739": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791293027777",
-          "nombre": "Talco Para Pies Rexona Efficient Original 100g",
-          "marca": "Rexona",
-          "precio": "4147.26",
-          "cat1": "Cuidado personal",
-          "cat2": "Higiene personal",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_8324ad5fa10b42a6bf8e9f5f0746b4d8_638242316500180865_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/cuidado-de-la-salud-PC13352",
-          "/shop/cuidado-personal-PC13347",
-          "/shop/cuidado-de-la-piel-PC13367",
-          "/shop/cuidado-capilar-PC1964",
-          "/shop/cuidado-bucal-PC4409",
-          "/shop/cuidado-del-adulto-PC13363",
-          "/shop/electro-PC13218",
-          "/shop/hogar-PC13344"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -272694,6 +272843,58 @@
         "urls_categorias_muestra": [
           "https://tienda.dropshipping.com.ar/product-category/notebooks/",
           "https://tienda.dropshipping.com.ar/shop/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "jappynappy.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.jappynappy.com/playgo-2666-my-first-guitar",
+          "ean": "4892401026668",
+          "eans_asociados": [
+            "4892401026668"
+          ],
+          "producto": "Guitarra Infantil Tiny Musicians-s/e",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401026668": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4892401026668",
+          "nombre": "PlayGo 2666 My first guitar",
+          "marca": "PlayGo",
+          "precio": "No detectado en fragmento",
+          "cat1": "Games and toys",
+          "cat2": "Educational toys",
+          "imagen": "https://www.jappynappy.com/image/cache/catalog/PlayGo/playgo-2666-my-first-guitar-800x800.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.jappynappy.com/games-and-toys/educational-soft-toys",
+          "https://www.jappynappy.com/games-and-toys/educational-toys"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -688415,6 +688616,335 @@
         "7891150040182": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://panaleramayorista.com.ar/productos/7791274200175/",
+      "dominio": "panaleramayorista.com.ar",
+      "dominio_raiz": "panaleramayorista.com.ar",
+      "ean_buscado": "7791274200175",
+      "producto_referencia": "Repelente Vais en aerosol 140 cc",
+      "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791274200175"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791274200175",
+          "producto": "Repelente Vais en aerosol 140 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791274200175": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.svfarma.com.ar/shop/product/repelente-vais-aerosol-x-140-ml-WS2646071",
+      "dominio": "www.svfarma.com.ar",
+      "dominio_raiz": "svfarma.com.ar",
+      "ean_buscado": "7791274200175",
+      "producto_referencia": "Repelente Vais en aerosol 140 cc",
+      "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791274200175"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791274200175",
+          "producto": "Repelente Vais en aerosol 140 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791274200175": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasanchezamerica.com.ar/shop/product/vais-repelente-aerosol-140-ml-WS2448133",
+      "dominio": "www.farmaciasanchezamerica.com.ar",
+      "dominio_raiz": "farmaciasanchezamerica.com.ar",
+      "ean_buscado": "7791274200175",
+      "producto_referencia": "Repelente Vais en aerosol 140 cc",
+      "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791274200175"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791274200175",
+          "producto": "Repelente Vais en aerosol 140 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791274200175": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasalfa.com.ar/shop/product/vais-repelente-aerosol-140-ml-WS2437411",
+      "dominio": "www.farmaciasalfa.com.ar",
+      "dominio_raiz": "farmaciasalfa.com.ar",
+      "ean_buscado": "7791274200175",
+      "producto_referencia": "Repelente Vais en aerosol 140 cc",
+      "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791274200175"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791274200175",
+          "producto": "Repelente Vais en aerosol 140 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791274200175": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.qogita.com/products/650099a397e7424084a2b916aecbe15a/samsung-silicone-phone-case-for-galaxy-a55-black/",
+      "dominio": "www.qogita.com",
+      "dominio_raiz": "qogita.com",
+      "ean_buscado": "8806095542560",
+      "producto_referencia": "Funda De Silicona Para Samsung Galaxy A55 Negro",
+      "rubro": "Electro y Tecnología > Celulares y Telefonía",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8806095542560"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8806095542560",
+          "producto": "Funda De Silicona Para Samsung Galaxy A55 Negro",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8806095542560": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.jappynappy.com/playgo-2666-my-first-guitar",
+      "dominio": "www.jappynappy.com",
+      "dominio_raiz": "jappynappy.com",
+      "ean_buscado": "4892401026668",
+      "producto_referencia": "Guitarra Infantil Tiny Musicians-s/e",
+      "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4892401026668"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4892401026668",
+          "producto": "Guitarra Infantil Tiny Musicians-s/e",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4892401026668": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://puntodeventa.ar/producto/piedras-sanitarias-para-gatos-the-best-original-1-8kg/",
+      "dominio": "puntodeventa.ar",
+      "dominio_raiz": "puntodeventa.ar",
+      "ean_buscado": "7798120730770",
+      "producto_referencia": "Piedras sanitarias para gatos The Best 1.8 kg",
+      "rubro": "Mascotas > Accesorios y Cuidado para Perros",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798120730770"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798120730770",
+          "producto": "Piedras sanitarias para gatos The Best 1.8 kg",
+          "rubro": "Mascotas > Accesorios y Cuidado para Perros",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798120730770": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://app.superguarani.com.ar/product/piedrita-para-gatos-the-best",
+      "dominio": "app.superguarani.com.ar",
+      "dominio_raiz": "superguarani.com.ar",
+      "ean_buscado": "7798120730770",
+      "producto_referencia": "Piedras sanitarias para gatos The Best 1.8 kg",
+      "rubro": "Mascotas > Accesorios y Cuidado para Perros",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798120730770"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798120730770",
+          "producto": "Piedras sanitarias para gatos The Best 1.8 kg",
+          "rubro": "Mascotas > Accesorios y Cuidado para Perros",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798120730770": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
