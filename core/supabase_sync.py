@@ -282,6 +282,9 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Forzar actualización de timestamp para evitar estancamiento por falta de cambios en campos clave
+        for p in payloads:
+            p['updated_at'] = datetime.now(timezone.utc).isoformat()
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
