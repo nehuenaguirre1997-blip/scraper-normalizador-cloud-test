@@ -280,6 +280,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
         except json.JSONDecodeError:
             continue
     if not payloads:
+        print("[CRITICO] No hay payloads nuevos para sincronizar. Forzando re-validación de estado.", flush=True)
         return 0
     try:
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
