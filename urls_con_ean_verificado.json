@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T20:37:16.482137+00:00",
-  "total_eans_buscados": 30841,
-  "total_urls_candidatas_visitadas": 132958,
-  "total_urls_con_ean_verificado": 12930,
+  "updated_at": "2026-12-24T20:51:30.582938+00:00",
+  "total_eans_buscados": 30879,
+  "total_urls_candidatas_visitadas": 133097,
+  "total_urls_con_ean_verificado": 12942,
   "total_tiendas_distintas": 1537,
   "total_urls_en_revision": 171,
   "total_urls_descartadas": 1746,
@@ -11,7 +11,7 @@
     {
       "dominio": "centraloeste.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 453,
+      "cantidad_urls_verificadas": 454,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -8762,6 +8762,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.centraloeste.com.ar/6001298008123-ziploc-bolsa-9un-multipack.html",
+          "ean": "6001298008123",
+          "eans_asociados": [
+            "6001298008123"
+          ],
+          "producto": "Bolsas con Cierre Hermético Transparente x 9 Un Ziploc",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6001298008123": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -8787,7 +8809,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 308,
+      "cantidad_urls_verificadas": 309,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -14485,6 +14507,28 @@
           ],
           "evidencia_ean": {
             "7790070036414": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/bolsas-ziploc-multipack-9u",
+          "ean": "6001298008123",
+          "eans_asociados": [
+            "6001298008123"
+          ],
+          "producto": "Bolsas con Cierre Hermético Transparente x 9 Un Ziploc",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6001298008123": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -34750,7 +34794,7 @@
     {
       "dominio": "cuspide.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 198,
+      "cantidad_urls_verificadas": 199,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -38769,6 +38813,27 @@
           ],
           "evidencia_ean": {
             "9789878203553": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cuspide.com/producto/la-llamada-de-cthulhu-y-otros-cuentos-vintage/",
+          "ean": "9786316839015",
+          "eans_asociados": [
+            "9786316839015"
+          ],
+          "producto": "Libro La Llamada De Cthulhu Vintage Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316839015": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -47308,7 +47373,7 @@
     {
       "dominio": "distribuidoralayapa.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 152,
+      "cantidad_urls_verificadas": 153,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -50039,6 +50104,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distribuidoralayapa.com.ar/producto/milka-mousse-vainilla-124-gr/",
+          "ean": "7622202210051",
+          "eans_asociados": [
+            "7622202210051"
+          ],
+          "producto": "Galletitas dulce de vainilla Milka rellenas de mousse 124 grs",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622202210051": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -50065,7 +50152,7 @@
     {
       "dominio": "supermaxi.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 135,
+      "cantidad_urls_verificadas": 136,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -52884,6 +52971,28 @@
           ],
           "evidencia_ean": {
             "7896001000742": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/salsa-de-tomate-chiles-y-arrabbiatta-de-cecco-200-g-533729",
+          "ean": "8001250069146",
+          "eans_asociados": [
+            "8001250069146"
+          ],
+          "producto": "Salsa arrabbiata De Cecco en frasco 200 g",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8001250069146": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -81238,7 +81347,7 @@
     {
       "dominio": "farmacorp.com",
       "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 82,
+      "cantidad_urls_verificadas": 83,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -82904,6 +83013,28 @@
           ],
           "evidencia_ean": {
             "7802215505270": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmacorp.com/products/7804945003149",
+          "ean": "7804945003149",
+          "eans_asociados": [
+            "7804945003149"
+          ],
+          "producto": "Colonia Femenina Simond's Ii Lila Tipo Hipoalergenica",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804945003149": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -99369,7 +99500,7 @@
     {
       "dominio": "ofertagamer.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 61,
+      "cantidad_urls_verificadas": 62,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -100581,6 +100712,27 @@
             "5692003480870": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://ofertagamer.com.ar/comparar/protector-kelyx-10a-220v-surge-protection-165-255v-7466-modelo-2682539.html",
+          "ean": "9344458317466",
+          "eans_asociados": [
+            "9344458317466"
+          ],
+          "producto": "Protector Tension 10a 220v Surge Protection 165-255v Kelyx",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9344458317466": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
             }
           },
           "tiene_precio_visible": true
@@ -139356,7 +139508,7 @@
     {
       "dominio": "buscalibre.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 30,
+      "cantidad_urls_verificadas": 31,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -139966,6 +140118,28 @@
           ],
           "evidencia_ean": {
             "9789878000381": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.buscalibre.com.ar/libro-llamada-de-cthulhu-y-otros-rela-vintage/9786316839015/p/67168961",
+          "ean": "9786316839015",
+          "eans_asociados": [
+            "9786316839015"
+          ],
+          "producto": "Libro La Llamada De Cthulhu Vintage Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9786316839015": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -143371,7 +143545,7 @@
     {
       "dominio": "langtecnologia.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 27,
+      "cantidad_urls_verificadas": 28,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -143912,6 +144086,27 @@
             "4710268258544": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://langtecnologia.com.ar/energia-e-iluminacion/estabilizadores-y-protectores-sobretension/protector-de-tension-10a-k17ar-10a-kelyx-16873.html",
+          "ean": "9344458317466",
+          "eans_asociados": [
+            "9344458317466"
+          ],
+          "producto": "Protector Tension 10a 220v Surge Protection 165-255v Kelyx",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9344458317466": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
             }
           },
           "tiene_precio_visible": true
@@ -156924,6 +157119,373 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "muybaratomayorista.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 20,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://muybaratomayorista.com.ar/product/cafe-torrado-mol-la-virginia-x-500gr",
+          "ean": "7790150006351",
+          "producto": "Café Molido La Virginia 500 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.muybaratomayorista.com.ar/product/te-la-virginia-natural-x-50saq",
+          "ean": "7790150211939",
+          "producto": "Té Negro 100 Grs x 50 Un La Virginia",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/bizcochuelo-de-vainilla-exquisita-x-540gr",
+          "ean": "7790070432964",
+          "producto": "Bizcochuelo Vainilla Fortificado Exquisita 540 Gr",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/suavizante-comfort-brisa-elegante-dp-x-450ml",
+          "ean": "7791290795969",
+          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/grisin-multicereal-veneziana-x-180-gr",
+          "ean": "7791708611270",
+          "producto": "Grisines Multicereal Cormillot x 180gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/leche-entera-sachet-silvia-x-1-lt",
+          "ean": "7798179070650",
+          "producto": "Leche Entera Silvia Uat 1 L",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/papel-hig-higienol-hs-balanced-4-x-20mt",
+          "ean": "7790250016274",
+          "eans_asociados": [
+            "7790250016274"
+          ],
+          "producto": "papel higienol hoja simple 20m x 4un",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7790250016274": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/harina-0000-bruning-x-1kg",
+          "ean": "7791599000221",
+          "eans_asociados": [
+            "7791599000221"
+          ],
+          "producto": "Harina Bruning 0000 1 Kg",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7791599000221": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/fideos-mostachol-gusto-al-dente-x-500-gr",
+          "ean": "7798314230383",
+          "eans_asociados": [
+            "7798314230383"
+          ],
+          "producto": "Fideos Gusto Aldente Mostachol x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798314230383": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/chupetin-bola-loca-boca-juniors-lheritier-x24uni",
+          "ean": "7792860008168",
+          "eans_asociados": [
+            "7792860008168"
+          ],
+          "producto": "Chupetin Bola Loca Futbol Boca x 24 un",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7792860008168": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/papel-hig-s-hoja-a-vera-elegante-24-x-30-mt",
+          "ean": "7793344009190",
+          "eans_asociados": [
+            "7793344009190"
+          ],
+          "producto": "Papel Higienico Simple Hoja 24 Un X 30mt",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7793344009190": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/lavavajillas-plus-limon-heroe-x-750-cc",
+          "ean": "7798131250533",
+          "eans_asociados": [
+            "7798131250533"
+          ],
+          "producto": "Detergente para Lavavajillas Sabor Limón 750 Ml Héroe",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798131250533": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/pepas-membrillo-aires-de-lujan-x-180-gr",
+          "ean": "7798094222769",
+          "eans_asociados": [
+            "7798094222769"
+          ],
+          "producto": "Galletitas Aires De Lujan Pepas 180 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798094222769": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/gaseosa-cunnington-cola-light-x225-lt",
+          "ean": "7790639002003",
+          "eans_asociados": [
+            "7790639002003"
+          ],
+          "producto": "Gaseosa Cunnington Cola S/azúcar 2.25lt",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7790639002003": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/pasta-frola-de-membrillo-aires-de-lujan-x-50-gr",
+          "ean": "7798094229768",
+          "eans_asociados": [
+            "7798094229768"
+          ],
+          "producto": "Pastafrola de membrillo Aires de Lujan 50 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798094229768": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/gaseosa-cordoba-lima-limon-x225-lt",
+          "ean": "7790639000849",
+          "eans_asociados": [
+            "7790639000849"
+          ],
+          "producto": "Gaseosa Cordoba Lima Limon 2250cc",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7790639000849": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/suavizante-viol-del-campo-federal-suave-x-900ml",
+          "ean": "7790990000618",
+          "eans_asociados": [
+            "7790990000618"
+          ],
+          "producto": "Suavizante para Ropa Violetas del Campo 900 Ml Suave Federal",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7790990000618": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/fideos-spaguettis-gusto-al-dente-x-500-gr",
+          "ean": "7798314230406",
+          "eans_asociados": [
+            "7798314230406"
+          ],
+          "producto": "Fideos Gusto Aldente Spaghetti x 500gr",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798314230406": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/leche-descremada-yatasto-larga-vida-x-1-lt",
+          "ean": "7798111061562",
+          "eans_asociados": [
+            "7798111061562"
+          ],
+          "producto": "Leche Descremada Larga Vida Yatasto 1 Lt",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798111061562": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://muybaratomayorista.com.ar/product/rc-campanita-mini-mega-rollo-10-x-2-x-100-panos",
+          "ean": "7791070000412",
+          "eans_asociados": [
+            "7791070000412"
+          ],
+          "producto": "Rollo De Cocina Campanita Mini Mega X 2 Rollo De 100 Paños Por Rollo - Paq-2-un. - Mini Mega",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7791070000412": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791290795969",
+          "nombre": "SUAVIZANTE \"COMFORT\" BRISA ELEGANTE DP x 450ml",
+          "marca": "COMFORT",
+          "precio": "5400.587",
+          "cat1": "PERF Y LIMPIEZA",
+          "cat2": "MANT DE LA ROPA",
+          "imagen": "https://supermuybarato.com.ar/uploads/0/productos/s/6181.png"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "abebooks.com",
       "plataforma": "Next.js / React",
       "cantidad_urls_verificadas": 19,
@@ -158477,353 +159039,6 @@
           "https://bixoto.com/es/c/hogar",
           "https://bixoto.com/es/c/cocina"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "muybaratomayorista.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 19,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://muybaratomayorista.com.ar/product/cafe-torrado-mol-la-virginia-x-500gr",
-          "ean": "7790150006351",
-          "producto": "Café Molido La Virginia 500 Gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.muybaratomayorista.com.ar/product/te-la-virginia-natural-x-50saq",
-          "ean": "7790150211939",
-          "producto": "Té Negro 100 Grs x 50 Un La Virginia",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/bizcochuelo-de-vainilla-exquisita-x-540gr",
-          "ean": "7790070432964",
-          "producto": "Bizcochuelo Vainilla Fortificado Exquisita 540 Gr",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/suavizante-comfort-brisa-elegante-dp-x-450ml",
-          "ean": "7791290795969",
-          "producto": "Suavizante Concentrado Comfort Brisa Elegante Doypack 450 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/grisin-multicereal-veneziana-x-180-gr",
-          "ean": "7791708611270",
-          "producto": "Grisines Multicereal Cormillot x 180gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/leche-entera-sachet-silvia-x-1-lt",
-          "ean": "7798179070650",
-          "producto": "Leche Entera Silvia Uat 1 L",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/papel-hig-higienol-hs-balanced-4-x-20mt",
-          "ean": "7790250016274",
-          "eans_asociados": [
-            "7790250016274"
-          ],
-          "producto": "papel higienol hoja simple 20m x 4un",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7790250016274": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/harina-0000-bruning-x-1kg",
-          "ean": "7791599000221",
-          "eans_asociados": [
-            "7791599000221"
-          ],
-          "producto": "Harina Bruning 0000 1 Kg",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7791599000221": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/fideos-mostachol-gusto-al-dente-x-500-gr",
-          "ean": "7798314230383",
-          "eans_asociados": [
-            "7798314230383"
-          ],
-          "producto": "Fideos Gusto Aldente Mostachol x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798314230383": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/chupetin-bola-loca-boca-juniors-lheritier-x24uni",
-          "ean": "7792860008168",
-          "eans_asociados": [
-            "7792860008168"
-          ],
-          "producto": "Chupetin Bola Loca Futbol Boca x 24 un",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7792860008168": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/papel-hig-s-hoja-a-vera-elegante-24-x-30-mt",
-          "ean": "7793344009190",
-          "eans_asociados": [
-            "7793344009190"
-          ],
-          "producto": "Papel Higienico Simple Hoja 24 Un X 30mt",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7793344009190": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/lavavajillas-plus-limon-heroe-x-750-cc",
-          "ean": "7798131250533",
-          "eans_asociados": [
-            "7798131250533"
-          ],
-          "producto": "Detergente para Lavavajillas Sabor Limón 750 Ml Héroe",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798131250533": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/pepas-membrillo-aires-de-lujan-x-180-gr",
-          "ean": "7798094222769",
-          "eans_asociados": [
-            "7798094222769"
-          ],
-          "producto": "Galletitas Aires De Lujan Pepas 180 G",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798094222769": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/gaseosa-cunnington-cola-light-x225-lt",
-          "ean": "7790639002003",
-          "eans_asociados": [
-            "7790639002003"
-          ],
-          "producto": "Gaseosa Cunnington Cola S/azúcar 2.25lt",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7790639002003": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/pasta-frola-de-membrillo-aires-de-lujan-x-50-gr",
-          "ean": "7798094229768",
-          "eans_asociados": [
-            "7798094229768"
-          ],
-          "producto": "Pastafrola de membrillo Aires de Lujan 50 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798094229768": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/gaseosa-cordoba-lima-limon-x225-lt",
-          "ean": "7790639000849",
-          "eans_asociados": [
-            "7790639000849"
-          ],
-          "producto": "Gaseosa Cordoba Lima Limon 2250cc",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7790639000849": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/suavizante-viol-del-campo-federal-suave-x-900ml",
-          "ean": "7790990000618",
-          "eans_asociados": [
-            "7790990000618"
-          ],
-          "producto": "Suavizante para Ropa Violetas del Campo 900 Ml Suave Federal",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7790990000618": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/fideos-spaguettis-gusto-al-dente-x-500-gr",
-          "ean": "7798314230406",
-          "eans_asociados": [
-            "7798314230406"
-          ],
-          "producto": "Fideos Gusto Aldente Spaghetti x 500gr",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798314230406": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://muybaratomayorista.com.ar/product/leche-descremada-yatasto-larga-vida-x-1-lt",
-          "ean": "7798111061562",
-          "eans_asociados": [
-            "7798111061562"
-          ],
-          "producto": "Leche Descremada Larga Vida Yatasto 1 Lt",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798111061562": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791290795969",
-          "nombre": "SUAVIZANTE \"COMFORT\" BRISA ELEGANTE DP x 450ml",
-          "marca": "COMFORT",
-          "precio": "5400.587",
-          "cat1": "PERF Y LIMPIEZA",
-          "cat2": "MANT DE LA ROPA",
-          "imagen": "https://supermuybarato.com.ar/uploads/0/productos/s/6181.png"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -213603,6 +213818,172 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "market-care.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://tienda.market-care.com/higiene-y-cuidado-infantil/9492-SIMONDS-ACEITE-BABY-HIPOA-X-210-ML-7804945001329.html",
+          "ean": "7804945001329",
+          "eans_asociados": [
+            "7804945001329"
+          ],
+          "producto": "Aceite Emulsionado Simond's Puro Tipo Emulsionado",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804945001329": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.market-care.com/higiene-y-cuidado-infantil/7158-JOHNSON-BABY-FUERZA-Y-VITAM-SPY-X-200-ML-7702031413462.html",
+          "ean": "7702031413462",
+          "eans_asociados": [
+            "7702031413462"
+          ],
+          "producto": "Spray Para Peinar Para Niños Johnson's® Fuerza Y Vitamina X 200 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7702031413462": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.market-care.com/higiene-y-cuidado-infantil/7157-JOHNSON-BABY-FUERZA-Y-VITAM-SHA-X-400-ML-7891010244507.html",
+          "ean": "7891010244507",
+          "eans_asociados": [
+            "7891010244507"
+          ],
+          "producto": "Shampoo Para Niños Johnson's® Shampoo Fuerza Y Vitamina X 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891010244507": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.market-care.com/Higiene-personal/8876-PLENITUD-TOALLA-ULTRA-FEMME-X-40-UND-7809604029676.html",
+          "ean": "7809604029676",
+          "eans_asociados": [
+            "7809604029676"
+          ],
+          "producto": "Toalla Plenitud Femme Ultra 40 uni",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7809604029676": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.market-care.com/higiene-y-cuidado-infantil/9489-SIMONDS-AC-BABY-EXTRA-SUAVE-X-400-ML-7804945001923.html",
+          "ean": "7804945001923",
+          "eans_asociados": [
+            "7804945001923"
+          ],
+          "producto": "Balsamo Simond's Extra Suave Extra Suave",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804945001923": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.market-care.com/perfumeria/9550-SIMONDS-LOCION-HIPOA-LILA-X-260-ML-7804945003149.html",
+          "ean": "7804945003149",
+          "eans_asociados": [
+            "7804945003149"
+          ],
+          "producto": "Colonia Femenina Simond's Ii Lila Tipo Hipoalergenica",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804945003149": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7804945001329",
+          "nombre": "SIMONDS ACEITE BABY HIPOA X 210 ML",
+          "marca": "SIMONDS",
+          "precio": "5059",
+          "cat1": "Infantil y Mamá",
+          "cat2": "Higiene y Cuidado Infantil",
+          "imagen": "https://tienda.market-care.com/11314-large_default/SIMONDS-ACEITE-BABY-HIPOA-X-210-ML.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://tienda.market-care.com/1072-infantil-y-mama",
+          "https://tienda.market-care.com/1992-higiene-y-cuidado-infantil",
+          "https://tienda.market-care.com/1076-productos-naturales",
+          "https://tienda.market-care.com/productos-rebajados"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -215886,150 +216267,6 @@
           "https://juananaturalmarket.com/almacen/",
           "https://juananaturalmarket.com/almacen/snacks-barritas-y-golosinas/",
           "https://juananaturalmarket.com/almacen/snacks-barritas-y-golosinas/barritas-de-cereal/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "market-care.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://tienda.market-care.com/higiene-y-cuidado-infantil/9492-SIMONDS-ACEITE-BABY-HIPOA-X-210-ML-7804945001329.html",
-          "ean": "7804945001329",
-          "eans_asociados": [
-            "7804945001329"
-          ],
-          "producto": "Aceite Emulsionado Simond's Puro Tipo Emulsionado",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7804945001329": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.market-care.com/higiene-y-cuidado-infantil/7158-JOHNSON-BABY-FUERZA-Y-VITAM-SPY-X-200-ML-7702031413462.html",
-          "ean": "7702031413462",
-          "eans_asociados": [
-            "7702031413462"
-          ],
-          "producto": "Spray Para Peinar Para Niños Johnson's® Fuerza Y Vitamina X 200 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7702031413462": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.market-care.com/higiene-y-cuidado-infantil/7157-JOHNSON-BABY-FUERZA-Y-VITAM-SHA-X-400-ML-7891010244507.html",
-          "ean": "7891010244507",
-          "eans_asociados": [
-            "7891010244507"
-          ],
-          "producto": "Shampoo Para Niños Johnson's® Shampoo Fuerza Y Vitamina X 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891010244507": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.market-care.com/Higiene-personal/8876-PLENITUD-TOALLA-ULTRA-FEMME-X-40-UND-7809604029676.html",
-          "ean": "7809604029676",
-          "eans_asociados": [
-            "7809604029676"
-          ],
-          "producto": "Toalla Plenitud Femme Ultra 40 uni",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7809604029676": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.market-care.com/higiene-y-cuidado-infantil/9489-SIMONDS-AC-BABY-EXTRA-SUAVE-X-400-ML-7804945001923.html",
-          "ean": "7804945001923",
-          "eans_asociados": [
-            "7804945001923"
-          ],
-          "producto": "Balsamo Simond's Extra Suave Extra Suave",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7804945001923": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7804945001329",
-          "nombre": "SIMONDS ACEITE BABY HIPOA X 210 ML",
-          "marca": "SIMONDS",
-          "precio": "5059",
-          "cat1": "Infantil y Mamá",
-          "cat2": "Higiene y Cuidado Infantil",
-          "imagen": "https://tienda.market-care.com/11314-large_default/SIMONDS-ACEITE-BABY-HIPOA-X-210-ML.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://tienda.market-care.com/1072-infantil-y-mama",
-          "https://tienda.market-care.com/1992-higiene-y-cuidado-infantil",
-          "https://tienda.market-care.com/1076-productos-naturales",
-          "https://tienda.market-care.com/productos-rebajados"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -220276,6 +220513,138 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "lezamapc.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 5,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://lezamapc.com.ar/acces-point/65822-access-point-deco-x10-pack-de-3-mesh-tp-link-ax1500-wifi-gigabit-4895252502480.html",
+          "ean": "4895252502480",
+          "producto": "Sistema Mesh Tp-Link Deco X10 WiFi6 Ax1500 Access Point (3-Pack)",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lezamapc.com.ar/acces-point/39542-deco-s7-pack-de-3-mesh-tp-link-ac1900-giga-wifi-system-6935364073022.html",
+          "ean": "6935364073022",
+          "eans_asociados": [
+            "6935364073022"
+          ],
+          "producto": "Sistema Mesh Tp-Link Deco S7 WiFi Ac1900 Access Point (3-Pack)",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6935364073022": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lezamapc.com.ar/parlantes/12239-parlante-jbl-bluetooth-go3-rojo-sumergible-6925281975523.html",
+          "ean": "6925281975523",
+          "eans_asociados": [
+            "6925281975523"
+          ],
+          "producto": "Parlante Jbl Go3 Rojo",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6925281975523": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lezamapc.com.ar/fuentes/7750-fuente-gigabyte-550w-80-plus-bronze-4719331551575.html",
+          "ean": "4719331551575",
+          "eans_asociados": [
+            "4719331551575"
+          ],
+          "producto": "Fuente GIGABYTE P550B 550w 80 Plus Bronce",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4719331551575": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lezamapc.com.ar/estabilizadores/72191-protector-kelyx-10a-220v-surge-protection-165-255v-9344458317466.html",
+          "ean": "9344458317466",
+          "eans_asociados": [
+            "9344458317466"
+          ],
+          "producto": "Protector Tension 10a 220v Surge Protection 165-255v Kelyx",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9344458317466": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "4895252502480",
+          "nombre": "ACCESS POINT Deco X10 Pack de 3 Mesh TP Link AX1500 Wifi Gigabit",
+          "marca": "TpLink",
+          "precio": "348591.73",
+          "cat1": "Conectividad y Redes",
+          "cat2": "Acces point",
+          "imagen": "https://lezamapc.com.ar/50162-product_zoom/access-point-deco-x10-pack-de-3-mesh-tp-link-ax1500-wifi-gigabit.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://lezamapc.com.ar/26-conectividad-redes",
+          "https://lezamapc.com.ar/56-acces-point"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "warehousesoverstock.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 4,
@@ -222429,116 +222798,6 @@
           "https://www.farmaciaojeda.com.ar/666-gotas-oftálmicas-y-productos-para-lentes-de-contacto",
           "https://www.farmaciaojeda.com.ar/46_cicatricure",
           "https://www.farmaciaojeda.com.ar/230_valcatil"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "lezamapc.com.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://lezamapc.com.ar/acces-point/65822-access-point-deco-x10-pack-de-3-mesh-tp-link-ax1500-wifi-gigabit-4895252502480.html",
-          "ean": "4895252502480",
-          "producto": "Sistema Mesh Tp-Link Deco X10 WiFi6 Ax1500 Access Point (3-Pack)",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lezamapc.com.ar/acces-point/39542-deco-s7-pack-de-3-mesh-tp-link-ac1900-giga-wifi-system-6935364073022.html",
-          "ean": "6935364073022",
-          "eans_asociados": [
-            "6935364073022"
-          ],
-          "producto": "Sistema Mesh Tp-Link Deco S7 WiFi Ac1900 Access Point (3-Pack)",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6935364073022": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lezamapc.com.ar/parlantes/12239-parlante-jbl-bluetooth-go3-rojo-sumergible-6925281975523.html",
-          "ean": "6925281975523",
-          "eans_asociados": [
-            "6925281975523"
-          ],
-          "producto": "Parlante Jbl Go3 Rojo",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6925281975523": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lezamapc.com.ar/fuentes/7750-fuente-gigabyte-550w-80-plus-bronze-4719331551575.html",
-          "ean": "4719331551575",
-          "eans_asociados": [
-            "4719331551575"
-          ],
-          "producto": "Fuente GIGABYTE P550B 550w 80 Plus Bronce",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4719331551575": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "4895252502480",
-          "nombre": "ACCESS POINT Deco X10 Pack de 3 Mesh TP Link AX1500 Wifi Gigabit",
-          "marca": "TpLink",
-          "precio": "348591.73",
-          "cat1": "Conectividad y Redes",
-          "cat2": "Acces point",
-          "imagen": "https://lezamapc.com.ar/50162-product_zoom/access-point-deco-x10-pack-de-3-mesh-tp-link-ax1500-wifi-gigabit.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://lezamapc.com.ar/26-conectividad-redes",
-          "https://lezamapc.com.ar/56-acces-point"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -735029,6 +735288,505 @@
       ],
       "evidencia_ean": {
         "9789502817033": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://muybaratomayorista.com.ar/product/rc-campanita-mini-mega-rollo-10-x-2-x-100-panos",
+      "dominio": "muybaratomayorista.com.ar",
+      "dominio_raiz": "muybaratomayorista.com.ar",
+      "ean_buscado": "7791070000412",
+      "producto_referencia": "Rollo De Cocina Campanita Mini Mega X 2 Rollo De 100 Paños Por Rollo - Paq-2-un. - Mini Mega",
+      "rubro": "Limpieza > Papeles y Descartables",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791070000412"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791070000412",
+          "producto": "Rollo De Cocina Campanita Mini Mega X 2 Rollo De 100 Paños Por Rollo - Paq-2-un. - Mini Mega",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791070000412": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://farmacorp.com/products/7804945003149",
+      "dominio": "farmacorp.com",
+      "dominio_raiz": "farmacorp.com",
+      "ean_buscado": "7804945003149",
+      "producto_referencia": "Colonia Femenina Simond's Ii Lila Tipo Hipoalergenica",
+      "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7804945003149"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7804945003149",
+          "producto": "Colonia Femenina Simond's Ii Lila Tipo Hipoalergenica",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7804945003149": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://tienda.market-care.com/perfumeria/9550-SIMONDS-LOCION-HIPOA-LILA-X-260-ML-7804945003149.html",
+      "dominio": "tienda.market-care.com",
+      "dominio_raiz": "market-care.com",
+      "ean_buscado": "7804945003149",
+      "producto_referencia": "Colonia Femenina Simond's Ii Lila Tipo Hipoalergenica",
+      "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7804945003149"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7804945003149",
+          "producto": "Colonia Femenina Simond's Ii Lila Tipo Hipoalergenica",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7804945003149": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/salsa-de-tomate-chiles-y-arrabbiatta-de-cecco-200-g-533729",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "8001250069146",
+      "producto_referencia": "Salsa arrabbiata De Cecco en frasco 200 g",
+      "rubro": "Almacén > Salsas y Tomates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8001250069146"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8001250069146",
+          "producto": "Salsa arrabbiata De Cecco en frasco 200 g",
+          "rubro": "Almacén > Salsas y Tomates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8001250069146": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://distribuidoralayapa.com.ar/producto/milka-mousse-vainilla-124-gr/",
+      "dominio": "distribuidoralayapa.com.ar",
+      "dominio_raiz": "distribuidoralayapa.com.ar",
+      "ean_buscado": "7622202210051",
+      "producto_referencia": "Galletitas dulce de vainilla Milka rellenas de mousse 124 grs",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622202210051"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622202210051",
+          "producto": "Galletitas dulce de vainilla Milka rellenas de mousse 124 grs",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622202210051": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.centraloeste.com.ar/6001298008123-ziploc-bolsa-9un-multipack.html",
+      "dominio": "www.centraloeste.com.ar",
+      "dominio_raiz": "centraloeste.com.ar",
+      "ean_buscado": "6001298008123",
+      "producto_referencia": "Bolsas con Cierre Hermético Transparente x 9 Un Ziploc",
+      "rubro": "Limpieza > Papeles y Descartables",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6001298008123"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6001298008123",
+          "producto": "Bolsas con Cierre Hermético Transparente x 9 Un Ziploc",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6001298008123": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/bolsas-ziploc-multipack-9u",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "6001298008123",
+      "producto_referencia": "Bolsas con Cierre Hermético Transparente x 9 Un Ziploc",
+      "rubro": "Limpieza > Papeles y Descartables",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6001298008123"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6001298008123",
+          "producto": "Bolsas con Cierre Hermético Transparente x 9 Un Ziploc",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6001298008123": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.buscalibre.com.ar/libro-llamada-de-cthulhu-y-otros-rela-vintage/9786316839015/p/67168961",
+      "dominio": "www.buscalibre.com.ar",
+      "dominio_raiz": "buscalibre.com.ar",
+      "ean_buscado": "9786316839015",
+      "producto_referencia": "Libro La Llamada De Cthulhu Vintage Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786316839015"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786316839015",
+          "producto": "Libro La Llamada De Cthulhu Vintage Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786316839015": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cuspide.com/producto/la-llamada-de-cthulhu-y-otros-cuentos-vintage/",
+      "dominio": "cuspide.com",
+      "dominio_raiz": "cuspide.com",
+      "ean_buscado": "9786316839015",
+      "producto_referencia": "Libro La Llamada De Cthulhu Vintage Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9786316839015"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9786316839015",
+          "producto": "Libro La Llamada De Cthulhu Vintage Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9786316839015": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://langtecnologia.com.ar/energia-e-iluminacion/estabilizadores-y-protectores-sobretension/protector-de-tension-10a-k17ar-10a-kelyx-16873.html",
+      "dominio": "langtecnologia.com.ar",
+      "dominio_raiz": "langtecnologia.com.ar",
+      "ean_buscado": "9344458317466",
+      "producto_referencia": "Protector Tension 10a 220v Surge Protection 165-255v Kelyx",
+      "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9344458317466"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9344458317466",
+          "producto": "Protector Tension 10a 220v Surge Protection 165-255v Kelyx",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9344458317466": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://ofertagamer.com.ar/comparar/protector-kelyx-10a-220v-surge-protection-165-255v-7466-modelo-2682539.html",
+      "dominio": "ofertagamer.com.ar",
+      "dominio_raiz": "ofertagamer.com.ar",
+      "ean_buscado": "9344458317466",
+      "producto_referencia": "Protector Tension 10a 220v Surge Protection 165-255v Kelyx",
+      "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9344458317466"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9344458317466",
+          "producto": "Protector Tension 10a 220v Surge Protection 165-255v Kelyx",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9344458317466": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://lezamapc.com.ar/estabilizadores/72191-protector-kelyx-10a-220v-surge-protection-165-255v-9344458317466.html",
+      "dominio": "lezamapc.com.ar",
+      "dominio_raiz": "lezamapc.com.ar",
+      "ean_buscado": "9344458317466",
+      "producto_referencia": "Protector Tension 10a 220v Surge Protection 165-255v Kelyx",
+      "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9344458317466"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9344458317466",
+          "producto": "Protector Tension 10a 220v Surge Protection 165-255v Kelyx",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9344458317466": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
