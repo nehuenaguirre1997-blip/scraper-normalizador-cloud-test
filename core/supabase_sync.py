@@ -42,7 +42,7 @@ quitar_www = _quitar_www
 
 CATEGORIAS_INVALIDAS_SYNC = CATEGORIAS_INVALIDAS
 
-MAX_REPETIDOS_PROPIOS = 120
+MAX_REPETIDOS_PROPIOS = 50
 
 _CLIENTE_SB: Optional[Client] = None
 _STATS_SB = {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0}
