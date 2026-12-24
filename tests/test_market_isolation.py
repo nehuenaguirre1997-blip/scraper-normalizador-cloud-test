@@ -334,7 +334,7 @@ class SupabaseMarketIsolationTests(unittest.TestCase):
                 )
 
             product_batches = fake.upserts.get("productos", [])
-            self.assertEqual(len(product_batches), 1)
+            self.assertEqual(len(product_batches), 1, msg='Upsert duplicado detectado: el batch contiene múltiples observaciones para el mismo EAN')
             self.assertEqual([row["ean"] for row in product_batches[0]], ["4006381333931"])
             self.assertEqual(
                 product_batches[0][0]["url"],
