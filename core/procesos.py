@@ -236,6 +236,7 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
         if dom_clean in registrados:
             return True
         if respetar_tope and len(registrados) >= MAX_PROCESOS_SIMULTANEOS:
+            print(f"[ALERTA] Tope de procesos alcanzado: {len(registrados)}. Forzando limpieza de procesos zombis.", flush=True)
             return False
 
         try:
