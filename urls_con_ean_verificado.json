@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T00:07:02.905780+00:00",
-  "total_eans_buscados": 27659,
-  "total_urls_candidatas_visitadas": 121945,
-  "total_urls_con_ean_verificado": 12038,
-  "total_tiendas_distintas": 1478,
-  "total_urls_en_revision": 176,
+  "updated_at": "2026-12-24T00:21:56.064212+00:00",
+  "total_eans_buscados": 27698,
+  "total_urls_candidatas_visitadas": 122009,
+  "total_urls_con_ean_verificado": 12039,
+  "total_tiendas_distintas": 1479,
+  "total_urls_en_revision": 175,
   "total_urls_descartadas": 1742,
   "tiendas_agrupadas": [
     {
@@ -268682,6 +268682,52 @@
           "https://www.mastecnologia.com.ar/productos?categoria=47",
           "https://www.mastecnologia.com.ar/productos?categoria=107",
           "https://www.mastecnologia.com.ar/productos?categoria=90"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "nicocalzados.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.nicocalzados.com.ar/productos/pistola-de-agua-fun-toys-spider-man-unisex/",
+          "ean": "7453077209006",
+          "eans_asociados": [
+            "7453077209006"
+          ],
+          "producto": "Mochila De Agua Spiderman 42cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7453077209006",
+          "nombre": "Pistola de Agua Fun Toys Spider-Man",
+          "marca": "Fun Toys",
+          "precio": "15.300,00",
+          "cat1": "Jugueteria",
+          "cat2": "Aire Libre",
+          "imagen": "//acdn-us.mitiendanube.com/stores/007/909/149/products/658834-pistola-de-agua-5-81bb3cc224b0cf2e1217878387248098-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.nicocalzados.com.ar/jugueteria/",
+          "https://www.nicocalzados.com.ar/jugueteria/aire-libre1/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -677362,6 +677408,47 @@
       ],
       "evidencia_ean": {
         "9789500762465": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.nicocalzados.com.ar/productos/pistola-de-agua-fun-toys-spider-man-unisex/",
+      "dominio": "www.nicocalzados.com.ar",
+      "dominio_raiz": "nicocalzados.com.ar",
+      "ean_buscado": "7453077209006",
+      "producto_referencia": "Mochila De Agua Spiderman 42cm",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7453077209006"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7453077209006",
+          "producto": "Mochila De Agua Spiderman 42cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7453077209006": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
