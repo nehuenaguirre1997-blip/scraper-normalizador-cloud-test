@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T17:20:53.158968+00:00",
-  "total_eans_buscados": 33942,
-  "total_urls_candidatas_visitadas": 145599,
-  "total_urls_con_ean_verificado": 13942,
+  "updated_at": "2026-12-25T17:36:22.171474+00:00",
+  "total_eans_buscados": 33982,
+  "total_urls_candidatas_visitadas": 145770,
+  "total_urls_con_ean_verificado": 13949,
   "total_tiendas_distintas": 1588,
   "total_urls_en_revision": 172,
-  "total_urls_descartadas": 1751,
+  "total_urls_descartadas": 1752,
   "tiendas_agrupadas": [
     {
       "dominio": "centraloeste.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 481,
+      "cantidad_urls_verificadas": 482,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -9378,6 +9378,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.centraloeste.com.ar/8435415059060-jpg-scandal-her-edp-x80ml.html",
+          "ean": "8435415059060",
+          "eans_asociados": [
+            "8435415059060"
+          ],
+          "producto": "Perfume De Mujer Jean Paul Gaultier Scandal 80 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8435415059060": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -9403,7 +9425,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 331,
+      "cantidad_urls_verificadas": 332,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -15607,6 +15629,28 @@
           ],
           "evidencia_ean": {
             "7790490998156": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/harina-lucchetti-tortas-fritas-500g",
+          "ean": "7790070508058",
+          "eans_asociados": [
+            "7790070508058"
+          ],
+          "producto": "Premezcla para tortas fritas Lucchetti 500 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070508058": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -28498,7 +28542,7 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 232,
+      "cantidad_urls_verificadas": 233,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -32838,6 +32882,26 @@
           ],
           "evidencia_ean": {
             "7509546695082": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/lysoform-automatico-aire-de-montana-x270-completo.html",
+          "ean": "7790520997722",
+          "eans_asociados": [
+            "7790520997722"
+          ],
+          "producto": "Aparato Automático Elimina Olores Lysoform Rep 270 Ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520997722": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -60360,7 +60424,7 @@
     {
       "dominio": "farmar.com.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 136,
+      "cantidad_urls_verificadas": 137,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -63063,6 +63127,27 @@
           ],
           "evidencia_ean": {
             "7790299004263": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmar.com.ar/producto/811186-lysoform-toque-apa-aire-de-mant-x17",
+          "ean": "7790520997722",
+          "eans_asociados": [
+            "7790520997722"
+          ],
+          "producto": "Aparato Automático Elimina Olores Lysoform Rep 270 Ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790520997722": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -181858,6 +181943,377 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "azuldemonta.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://azuldemonta.com.ar/tienda/go-to-be-manteca-corporal-en-crema-x-240gr-chill-not-boring/",
+          "ean": "7791274201936",
+          "producto": "Crema Corporal Go To Be Chill Not Boring 240 G",
+          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/bross-london-warrior-deo-x150ml/",
+          "ean": "7791600572587",
+          "producto": "Desodorante Bross London Warrior x 150cc",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/espuma-de-bano-sally-unicornio/",
+          "ean": "7791274197994",
+          "eans_asociados": [
+            "7791274197994"
+          ],
+          "producto": "Unicornio Espuma De Baño 2d",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274197994": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/algabo-baby-paales-pants-xxg-paw-patrol-x-20uni/",
+          "ean": "7791274202223",
+          "eans_asociados": [
+            "7791274202223"
+          ],
+          "producto": "Pañales Pants Algabo Paw Patrol talle XXG 20 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274202223": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/jean-paul-gaultier-classique-edt-x100ml/",
+          "ean": "8435415011341",
+          "eans_asociados": [
+            "8435415011341"
+          ],
+          "producto": "Perfume De Mujer Jean Paul Gaultier Classique 100 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8435415011341": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/algabo-control-discos-desmaquillantes/",
+          "ean": "7791274197512",
+          "eans_asociados": [
+            "7791274197512"
+          ],
+          "producto": "Discos desmasquillantes de algodón Algabo 80 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274197512": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/shakira-dance-diamonds-x80ml/",
+          "ean": "8411061876008",
+          "eans_asociados": [
+            "8411061876008"
+          ],
+          "producto": "Perfume Shakira Dance Diamonds Edt 80ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8411061876008": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/urban-fresh-difusor-aromatico-con-varillas-citrico/",
+          "ean": "7798178171648",
+          "eans_asociados": [
+            "7798178171648"
+          ],
+          "producto": "Difusor aromático cj Urban fresh cítrico",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798178171648": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/lol-perfume-infantil/",
+          "ean": "7798327344145",
+          "eans_asociados": [
+            "7798327344145"
+          ],
+          "producto": "Perfume Disney infantil lol 50 cc",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327344145": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/paula-alegria-edt-x-60-ml/",
+          "ean": "7791600311025",
+          "eans_asociados": [
+            "7791600311025"
+          ],
+          "producto": "Colonia Paula Alegria 60ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791600311025": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/algabo-jabon-liquido-con-valvula-flower-mix/",
+          "ean": "7791274000584",
+          "eans_asociados": [
+            "7791274000584"
+          ],
+          "producto": "Jabón Liquido Algabo Flower Mix Válvula 300ml",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274000584": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/spiderman-set-body-shampoo/",
+          "ean": "7791274198366",
+          "eans_asociados": [
+            "7791274198366"
+          ],
+          "producto": "Set De Baño Infantil Algabo Avengers Spiderman Body Splash 125 Ml Y Shampoo 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274198366": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/go-to-be-crema-corporal-x-340gr-the-plot-twist/",
+          "ean": "7791274201905",
+          "eans_asociados": [
+            "7791274201905"
+          ],
+          "producto": "Crema corporal Go To Be The Plot Twist 340 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274201905": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/urban-fresh-difusor-aromatico-con-varillas-flores-blancas-x24/",
+          "ean": "7798178171013",
+          "eans_asociados": [
+            "7798178171013"
+          ],
+          "producto": "Difusor aromático cj Urban fresh flores blancas",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798178171013": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/princesas-perfume-manzanita-blancanieves/",
+          "ean": "7798121757431",
+          "eans_asociados": [
+            "7798121757431"
+          ],
+          "producto": "Perfume Princesas Manzanita Blanca Nieves 100 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798121757431": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/little-baby-colonia-x50ml/",
+          "ean": "7798336941670",
+          "eans_asociados": [
+            "7798336941670"
+          ],
+          "producto": "Perfume Little Paris Baby Cologne 50 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798336941670": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://azuldemonta.com.ar/tienda/jean-paul-gaultier-scandal-x80ml/",
+          "ean": "8435415059060",
+          "eans_asociados": [
+            "8435415059060"
+          ],
+          "producto": "Perfume De Mujer Jean Paul Gaultier Scandal 80 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8435415059060": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7791274201936",
+          "nombre": "GO TO BE - MANTECA CORPORAL EN CREMA x 240GR. - CHILL NOT BORING",
+          "marca": "Algabo",
+          "precio": "7.680,75",
+          "cat1": "Cuidado personal",
+          "cat2": "Algabo",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://azuldemonta.com.ar/product-category/navidad-2026/",
+          "https://azuldemonta.com.ar/product-category/mujer/",
+          "https://azuldemonta.com.ar/product-category/hombre/",
+          "https://azuldemonta.com.ar/product-category/fragancias-infantiles/",
+          "https://azuldemonta.com.ar/product-category/cuidado-personal/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "doan.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 16,
@@ -183736,356 +184192,6 @@
           "imagen": "https://d2j6dbq0eux0bg.cloudfront.net/images/30689177/4685431640.jpg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "azuldemonta.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://azuldemonta.com.ar/tienda/go-to-be-manteca-corporal-en-crema-x-240gr-chill-not-boring/",
-          "ean": "7791274201936",
-          "producto": "Crema Corporal Go To Be Chill Not Boring 240 G",
-          "rubro": "Perfumería y Cuidado Personal > Dermocosmética",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/bross-london-warrior-deo-x150ml/",
-          "ean": "7791600572587",
-          "producto": "Desodorante Bross London Warrior x 150cc",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/espuma-de-bano-sally-unicornio/",
-          "ean": "7791274197994",
-          "eans_asociados": [
-            "7791274197994"
-          ],
-          "producto": "Unicornio Espuma De Baño 2d",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274197994": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/algabo-baby-paales-pants-xxg-paw-patrol-x-20uni/",
-          "ean": "7791274202223",
-          "eans_asociados": [
-            "7791274202223"
-          ],
-          "producto": "Pañales Pants Algabo Paw Patrol talle XXG 20 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274202223": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/jean-paul-gaultier-classique-edt-x100ml/",
-          "ean": "8435415011341",
-          "eans_asociados": [
-            "8435415011341"
-          ],
-          "producto": "Perfume De Mujer Jean Paul Gaultier Classique 100 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8435415011341": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/algabo-control-discos-desmaquillantes/",
-          "ean": "7791274197512",
-          "eans_asociados": [
-            "7791274197512"
-          ],
-          "producto": "Discos desmasquillantes de algodón Algabo 80 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274197512": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/shakira-dance-diamonds-x80ml/",
-          "ean": "8411061876008",
-          "eans_asociados": [
-            "8411061876008"
-          ],
-          "producto": "Perfume Shakira Dance Diamonds Edt 80ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8411061876008": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/urban-fresh-difusor-aromatico-con-varillas-citrico/",
-          "ean": "7798178171648",
-          "eans_asociados": [
-            "7798178171648"
-          ],
-          "producto": "Difusor aromático cj Urban fresh cítrico",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798178171648": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/lol-perfume-infantil/",
-          "ean": "7798327344145",
-          "eans_asociados": [
-            "7798327344145"
-          ],
-          "producto": "Perfume Disney infantil lol 50 cc",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798327344145": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/paula-alegria-edt-x-60-ml/",
-          "ean": "7791600311025",
-          "eans_asociados": [
-            "7791600311025"
-          ],
-          "producto": "Colonia Paula Alegria 60ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791600311025": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/algabo-jabon-liquido-con-valvula-flower-mix/",
-          "ean": "7791274000584",
-          "eans_asociados": [
-            "7791274000584"
-          ],
-          "producto": "Jabón Liquido Algabo Flower Mix Válvula 300ml",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274000584": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/spiderman-set-body-shampoo/",
-          "ean": "7791274198366",
-          "eans_asociados": [
-            "7791274198366"
-          ],
-          "producto": "Set De Baño Infantil Algabo Avengers Spiderman Body Splash 125 Ml Y Shampoo 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274198366": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/go-to-be-crema-corporal-x-340gr-the-plot-twist/",
-          "ean": "7791274201905",
-          "eans_asociados": [
-            "7791274201905"
-          ],
-          "producto": "Crema corporal Go To Be The Plot Twist 340 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274201905": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/urban-fresh-difusor-aromatico-con-varillas-flores-blancas-x24/",
-          "ean": "7798178171013",
-          "eans_asociados": [
-            "7798178171013"
-          ],
-          "producto": "Difusor aromático cj Urban fresh flores blancas",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798178171013": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/princesas-perfume-manzanita-blancanieves/",
-          "ean": "7798121757431",
-          "eans_asociados": [
-            "7798121757431"
-          ],
-          "producto": "Perfume Princesas Manzanita Blanca Nieves 100 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798121757431": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://azuldemonta.com.ar/tienda/little-baby-colonia-x50ml/",
-          "ean": "7798336941670",
-          "eans_asociados": [
-            "7798336941670"
-          ],
-          "producto": "Perfume Little Paris Baby Cologne 50 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798336941670": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7791274201936",
-          "nombre": "GO TO BE - MANTECA CORPORAL EN CREMA x 240GR. - CHILL NOT BORING",
-          "marca": "Algabo",
-          "precio": "7.680,75",
-          "cat1": "Cuidado personal",
-          "cat2": "Algabo",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://azuldemonta.com.ar/product-category/navidad-2026/",
-          "https://azuldemonta.com.ar/product-category/mujer/",
-          "https://azuldemonta.com.ar/product-category/hombre/",
-          "https://azuldemonta.com.ar/product-category/fragancias-infantiles/",
-          "https://azuldemonta.com.ar/product-category/cuidado-personal/"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -189166,6 +189272,358 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "distrilimp.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 15,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://distrilimp.ar/productos/pinoluz-x-4-lt-pino/",
+          "ean": "7793253000929",
+          "producto": "Limpiador Líquido Pinoluz Aceite De Pino 4 L",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/blem-autobrillo-incoloro-x-5-lt/",
+          "ean": "7790520992727",
+          "eans_asociados": [
+            "7790520992727"
+          ],
+          "producto": "Cera Blem Incolora x 5lt",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520992727": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/ayudin-lav-gel-x-750-citrica/",
+          "ean": "7793253005818",
+          "eans_asociados": [
+            "7793253005818"
+          ],
+          "producto": "Lavandina Gel Ayudin Citrica 750ml",
+          "rubro": "Limpieza > Lavandinas y Desinfectantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793253005818": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/woolite-liq-x-900-dp-todos-los-dias/",
+          "ean": "7791130963428",
+          "eans_asociados": [
+            "7791130963428"
+          ],
+          "producto": "Detergente para Ropa Color 900 Ml Woolite",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791130963428": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/cif-bano-x-900-dp/",
+          "ean": "7791290794436",
+          "eans_asociados": [
+            "7791290794436"
+          ],
+          "producto": "Limpiador Cif Baño Bioactive Dp 900ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791290794436": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/nataclor-kit-multiaccionx250-grboya/",
+          "ean": "7791882000372",
+          "eans_asociados": [
+            "7791882000372"
+          ],
+          "producto": "Kit Boyamultiaccion 50g 250 Grs Nataclor Lona",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791882000372": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/ala-matic-polvo-x-400-gr-bicarbonato-6j2bn/",
+          "ean": "7791290791763",
+          "eans_asociados": [
+            "7791290791763"
+          ],
+          "producto": "Jabon Ala Matic con Bicarbonato 400gr",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791290791763": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/clorotec-cinta-test-kit-x-50-unidades/",
+          "ean": "7897432700331",
+          "eans_asociados": [
+            "7897432700331"
+          ],
+          "producto": "Cinta test kit Clorotec hth x 50 uni",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7897432700331": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/scotch-brite-fibra-multiuso/",
+          "ean": "7891040001316",
+          "eans_asociados": [
+            "7891040001316"
+          ],
+          "producto": "Esponja Scotch Brite Multiuso x 1un",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891040001316": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/procenex-x-5-lt-marina/",
+          "ean": "7791130683876",
+          "eans_asociados": [
+            "7791130683876"
+          ],
+          "producto": "Limpiador Líquido Procenex Pisos Marina 5l",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791130683876": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/lysoform-concentrado-x-420-bebe-dp/",
+          "ean": "7790520024978",
+          "eans_asociados": [
+            "7790520024978"
+          ],
+          "producto": "Desinfectante Concentrado Bebé 420 Ml Lysoform",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520024978": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/nataclor-ph-x-2-kg/",
+          "ean": "7791882000174",
+          "eans_asociados": [
+            "7791882000174"
+          ],
+          "producto": "Regulador De Ph Nataclor Menos 2 Kg",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791882000174": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/robin-apresto-c-silicona-x-500-gatillo/",
+          "ean": "7791130001137",
+          "eans_asociados": [
+            "7791130001137"
+          ],
+          "producto": "Apresto Robin Gatillo 500 Ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791130001137": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/nataclo-pastillas-x50g-x10-unidades/",
+          "ean": "7792955011516",
+          "eans_asociados": [
+            "7792955011516"
+          ],
+          "producto": "Pastillas De Cloro Clorotec 1 Kg",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792955011516": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://distrilimp.ar/productos/lysoform-automatico-full-aire-de-montana/",
+          "ean": "7790520997722",
+          "eans_asociados": [
+            "7790520997722"
+          ],
+          "producto": "Aparato Automático Elimina Olores Lysoform Rep 270 Ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520997722": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7793253000929",
+          "nombre": "PINOLUZ X 4 LT PINO",
+          "marca": "PINOLUZ",
+          "precio": "",
+          "cat1": "Limpieza del Hogar",
+          "cat2": "Desodorante de Pisos",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/001/157/642/products/2750449_f-05a36e683ba875d7e817868898009983-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://distrilimp.ar/limpieza-del-hogar/",
+          "https://distrilimp.ar/limpieza-del-hogar/desodorante-de-pisos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "penguinlibros.com",
       "plataforma": "PrestaShop",
       "cantidad_urls_verificadas": 14,
@@ -191190,336 +191648,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.libreriaabc.com.ar/productos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "distrilimp.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 14,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://distrilimp.ar/productos/pinoluz-x-4-lt-pino/",
-          "ean": "7793253000929",
-          "producto": "Limpiador Líquido Pinoluz Aceite De Pino 4 L",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/blem-autobrillo-incoloro-x-5-lt/",
-          "ean": "7790520992727",
-          "eans_asociados": [
-            "7790520992727"
-          ],
-          "producto": "Cera Blem Incolora x 5lt",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520992727": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/ayudin-lav-gel-x-750-citrica/",
-          "ean": "7793253005818",
-          "eans_asociados": [
-            "7793253005818"
-          ],
-          "producto": "Lavandina Gel Ayudin Citrica 750ml",
-          "rubro": "Limpieza > Lavandinas y Desinfectantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793253005818": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/woolite-liq-x-900-dp-todos-los-dias/",
-          "ean": "7791130963428",
-          "eans_asociados": [
-            "7791130963428"
-          ],
-          "producto": "Detergente para Ropa Color 900 Ml Woolite",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791130963428": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/cif-bano-x-900-dp/",
-          "ean": "7791290794436",
-          "eans_asociados": [
-            "7791290794436"
-          ],
-          "producto": "Limpiador Cif Baño Bioactive Dp 900ml",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791290794436": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/nataclor-kit-multiaccionx250-grboya/",
-          "ean": "7791882000372",
-          "eans_asociados": [
-            "7791882000372"
-          ],
-          "producto": "Kit Boyamultiaccion 50g 250 Grs Nataclor Lona",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791882000372": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/ala-matic-polvo-x-400-gr-bicarbonato-6j2bn/",
-          "ean": "7791290791763",
-          "eans_asociados": [
-            "7791290791763"
-          ],
-          "producto": "Jabon Ala Matic con Bicarbonato 400gr",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791290791763": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/clorotec-cinta-test-kit-x-50-unidades/",
-          "ean": "7897432700331",
-          "eans_asociados": [
-            "7897432700331"
-          ],
-          "producto": "Cinta test kit Clorotec hth x 50 uni",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7897432700331": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/scotch-brite-fibra-multiuso/",
-          "ean": "7891040001316",
-          "eans_asociados": [
-            "7891040001316"
-          ],
-          "producto": "Esponja Scotch Brite Multiuso x 1un",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891040001316": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/procenex-x-5-lt-marina/",
-          "ean": "7791130683876",
-          "eans_asociados": [
-            "7791130683876"
-          ],
-          "producto": "Limpiador Líquido Procenex Pisos Marina 5l",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791130683876": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/lysoform-concentrado-x-420-bebe-dp/",
-          "ean": "7790520024978",
-          "eans_asociados": [
-            "7790520024978"
-          ],
-          "producto": "Desinfectante Concentrado Bebé 420 Ml Lysoform",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520024978": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/nataclor-ph-x-2-kg/",
-          "ean": "7791882000174",
-          "eans_asociados": [
-            "7791882000174"
-          ],
-          "producto": "Regulador De Ph Nataclor Menos 2 Kg",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791882000174": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/robin-apresto-c-silicona-x-500-gatillo/",
-          "ean": "7791130001137",
-          "eans_asociados": [
-            "7791130001137"
-          ],
-          "producto": "Apresto Robin Gatillo 500 Ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791130001137": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://distrilimp.ar/productos/nataclo-pastillas-x50g-x10-unidades/",
-          "ean": "7792955011516",
-          "eans_asociados": [
-            "7792955011516"
-          ],
-          "producto": "Pastillas De Cloro Clorotec 1 Kg",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792955011516": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7793253000929",
-          "nombre": "PINOLUZ X 4 LT PINO",
-          "marca": "PINOLUZ",
-          "precio": "",
-          "cat1": "Limpieza del Hogar",
-          "cat2": "Desodorante de Pisos",
-          "imagen": "https://dcdn-us.mitiendanube.com/stores/001/157/642/products/2750449_f-05a36e683ba875d7e817868898009983-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://distrilimp.ar/limpieza-del-hogar/",
-          "https://distrilimp.ar/limpieza-del-hogar/desodorante-de-pisos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -194296,6 +194424,330 @@
           "https://www.newcasmont.com/296-productos-de-bebes",
           "https://www.newcasmont.com/370-productos-de-adolescentes",
           "https://www.newcasmont.com/productos-rebajados"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "perfumeriamiracle.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 14,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/calvin-klein-women",
+          "ean": "3614225358463",
+          "eans_asociados": [
+            "3614225358463"
+          ],
+          "producto": "Perfume De Mujer Calvin Klein 100 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3614225358463": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/armaf-club-de-nuit-maleka-edp-105ml",
+          "ean": "6295199801116",
+          "eans_asociados": [
+            "6295199801116"
+          ],
+          "producto": "Perfume Armaf Club De Nuit Maleka EDP 105ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6295199801116": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/lattafa-qaed-al-fursan-unlimited-edp-90ml",
+          "ean": "6291108739020",
+          "eans_asociados": [
+            "6291108739020"
+          ],
+          "producto": "Perfume Lattafa Qaed Al Fursan Unlimited EDP 90ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6291108739020": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/shakira-dance-diamonds-edt-80ml",
+          "ean": "8411061876008",
+          "eans_asociados": [
+            "8411061876008"
+          ],
+          "producto": "Perfume Shakira Dance Diamonds Edt 80ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8411061876008": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/nina-ricci-ricci-edp-50ml",
+          "ean": "3137370208303",
+          "eans_asociados": [
+            "3137370208303"
+          ],
+          "producto": "Perfume Nina Ricci-atm",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3137370208303": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/carolina-herrera-212-vip-edt-100-ml",
+          "ean": "8411061088166",
+          "eans_asociados": [
+            "8411061088166"
+          ],
+          "producto": "Perfume 212 Vip Carolina Herrera Men 100ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8411061088166": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/yves-saint-laurent-opium-black-neon-edp-75ml",
+          "ean": "3614272824973",
+          "eans_asociados": [
+            "3614272824973"
+          ],
+          "producto": "Perfume De Mujer Yves Saint Laurent Black Opium Neon 75 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3614272824973": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/christian-dior-poison",
+          "ean": "3348900011687",
+          "eans_asociados": [
+            "3348900011687"
+          ],
+          "producto": "Perfume De Mujer Dior Poison 100 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3348900011687": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/ralph-lauren-ralphs-club-edp-100ml",
+          "ean": "3605971512575",
+          "eans_asociados": [
+            "3605971512575"
+          ],
+          "producto": "Perfume De Hombre Ralph Lauren Club 100ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3605971512575": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/christian-dior-joy-intense-edp-90ml",
+          "ean": "3348901487528",
+          "eans_asociados": [
+            "3348901487528"
+          ],
+          "producto": "Perfume De Mujer Dior Joy Intense 90 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3348901487528": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/armaf-club-de-nuit-untold-edp-105ml",
+          "ean": "6294015164176",
+          "eans_asociados": [
+            "6294015164176"
+          ],
+          "producto": "Perfume Armaf Club de Nuit Untold EDP 105ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6294015164176": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/giorgio-armani-code-edp-75ml",
+          "ean": "3360375010972",
+          "eans_asociados": [
+            "3360375010972"
+          ],
+          "producto": "Perfume Giorgio Armani-atm",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3360375010972": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/kenzo-world-edp-75ml",
+          "ean": "3274872323490",
+          "eans_asociados": [
+            "3274872323490"
+          ],
+          "producto": "Perfume De Mujer Kenzo World 75 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3274872323490": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/jean-paul-scandal-edp-80ml-caja",
+          "ean": "8435415059060",
+          "eans_asociados": [
+            "8435415059060"
+          ],
+          "producto": "Perfume De Mujer Jean Paul Gaultier Scandal 80 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8435415059060": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "3614225358463",
+          "nombre": "Calvin Klein Women Edp 100 ml",
+          "marca": "Calvin Klein",
+          "precio": "59",
+          "cat1": "Perfumes",
+          "cat2": "Mujer",
+          "imagen": "https://static.wixstatic.com/media/692940_ae52d9cf81c7475a8d62992d6902563e~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.perfumeriamiracle.com/shop"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -197581,309 +198033,6 @@
         },
         "urls_categorias_muestra": [
           "https://insumosmc.com.ar/productos-rebajados"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "perfumeriamiracle.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 13,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/calvin-klein-women",
-          "ean": "3614225358463",
-          "eans_asociados": [
-            "3614225358463"
-          ],
-          "producto": "Perfume De Mujer Calvin Klein 100 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3614225358463": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/armaf-club-de-nuit-maleka-edp-105ml",
-          "ean": "6295199801116",
-          "eans_asociados": [
-            "6295199801116"
-          ],
-          "producto": "Perfume Armaf Club De Nuit Maleka EDP 105ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6295199801116": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/lattafa-qaed-al-fursan-unlimited-edp-90ml",
-          "ean": "6291108739020",
-          "eans_asociados": [
-            "6291108739020"
-          ],
-          "producto": "Perfume Lattafa Qaed Al Fursan Unlimited EDP 90ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6291108739020": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/shakira-dance-diamonds-edt-80ml",
-          "ean": "8411061876008",
-          "eans_asociados": [
-            "8411061876008"
-          ],
-          "producto": "Perfume Shakira Dance Diamonds Edt 80ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8411061876008": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/nina-ricci-ricci-edp-50ml",
-          "ean": "3137370208303",
-          "eans_asociados": [
-            "3137370208303"
-          ],
-          "producto": "Perfume Nina Ricci-atm",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3137370208303": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/carolina-herrera-212-vip-edt-100-ml",
-          "ean": "8411061088166",
-          "eans_asociados": [
-            "8411061088166"
-          ],
-          "producto": "Perfume 212 Vip Carolina Herrera Men 100ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8411061088166": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/yves-saint-laurent-opium-black-neon-edp-75ml",
-          "ean": "3614272824973",
-          "eans_asociados": [
-            "3614272824973"
-          ],
-          "producto": "Perfume De Mujer Yves Saint Laurent Black Opium Neon 75 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3614272824973": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/christian-dior-poison",
-          "ean": "3348900011687",
-          "eans_asociados": [
-            "3348900011687"
-          ],
-          "producto": "Perfume De Mujer Dior Poison 100 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3348900011687": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/ralph-lauren-ralphs-club-edp-100ml",
-          "ean": "3605971512575",
-          "eans_asociados": [
-            "3605971512575"
-          ],
-          "producto": "Perfume De Hombre Ralph Lauren Club 100ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3605971512575": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/christian-dior-joy-intense-edp-90ml",
-          "ean": "3348901487528",
-          "eans_asociados": [
-            "3348901487528"
-          ],
-          "producto": "Perfume De Mujer Dior Joy Intense 90 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3348901487528": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/armaf-club-de-nuit-untold-edp-105ml",
-          "ean": "6294015164176",
-          "eans_asociados": [
-            "6294015164176"
-          ],
-          "producto": "Perfume Armaf Club de Nuit Untold EDP 105ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6294015164176": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/giorgio-armani-code-edp-75ml",
-          "ean": "3360375010972",
-          "eans_asociados": [
-            "3360375010972"
-          ],
-          "producto": "Perfume Giorgio Armani-atm",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3360375010972": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.perfumeriamiracle.com/product-page/kenzo-world-edp-75ml",
-          "ean": "3274872323490",
-          "eans_asociados": [
-            "3274872323490"
-          ],
-          "producto": "Perfume De Mujer Kenzo World 75 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3274872323490": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "3614225358463",
-          "nombre": "Calvin Klein Women Edp 100 ml",
-          "marca": "Calvin Klein",
-          "precio": "59",
-          "cat1": "Perfumes",
-          "cat2": "Mujer",
-          "imagen": "https://static.wixstatic.com/media/692940_ae52d9cf81c7475a8d62992d6902563e~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.perfumeriamiracle.com/shop"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -800060,6 +800209,295 @@
         "7790040133471": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.perfumeriamiracle.com/product-page/jean-paul-scandal-edp-80ml-caja",
+      "dominio": "www.perfumeriamiracle.com",
+      "dominio_raiz": "perfumeriamiracle.com",
+      "ean_buscado": "8435415059060",
+      "producto_referencia": "Perfume De Mujer Jean Paul Gaultier Scandal 80 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8435415059060"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8435415059060",
+          "producto": "Perfume De Mujer Jean Paul Gaultier Scandal 80 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8435415059060": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.centraloeste.com.ar/8435415059060-jpg-scandal-her-edp-x80ml.html",
+      "dominio": "www.centraloeste.com.ar",
+      "dominio_raiz": "centraloeste.com.ar",
+      "ean_buscado": "8435415059060",
+      "producto_referencia": "Perfume De Mujer Jean Paul Gaultier Scandal 80 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8435415059060"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8435415059060",
+          "producto": "Perfume De Mujer Jean Paul Gaultier Scandal 80 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8435415059060": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://azuldemonta.com.ar/tienda/jean-paul-gaultier-scandal-x80ml/",
+      "dominio": "azuldemonta.com.ar",
+      "dominio_raiz": "azuldemonta.com.ar",
+      "ean_buscado": "8435415059060",
+      "producto_referencia": "Perfume De Mujer Jean Paul Gaultier Scandal 80 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8435415059060"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8435415059060",
+          "producto": "Perfume De Mujer Jean Paul Gaultier Scandal 80 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8435415059060": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://distrilimp.ar/productos/lysoform-automatico-full-aire-de-montana/",
+      "dominio": "distrilimp.ar",
+      "dominio_raiz": "distrilimp.ar",
+      "ean_buscado": "7790520997722",
+      "producto_referencia": "Aparato Automático Elimina Olores Lysoform Rep 270 Ml",
+      "rubro": "Limpieza > Desodorantes y Aromatizantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790520997722"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790520997722",
+          "producto": "Aparato Automático Elimina Olores Lysoform Rep 270 Ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790520997722": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmar.com.ar/producto/811186-lysoform-toque-apa-aire-de-mant-x17",
+      "dominio": "www.farmar.com.ar",
+      "dominio_raiz": "farmar.com.ar",
+      "ean_buscado": "7790520997722",
+      "producto_referencia": "Aparato Automático Elimina Olores Lysoform Rep 270 Ml",
+      "rubro": "Limpieza > Desodorantes y Aromatizantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790520997722"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790520997722",
+          "producto": "Aparato Automático Elimina Olores Lysoform Rep 270 Ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790520997722": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/lysoform-automatico-aire-de-montana-x270-completo.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7790520997722",
+      "producto_referencia": "Aparato Automático Elimina Olores Lysoform Rep 270 Ml",
+      "rubro": "Limpieza > Desodorantes y Aromatizantes",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790520997722"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790520997722",
+          "producto": "Aparato Automático Elimina Olores Lysoform Rep 270 Ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790520997722": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/harina-lucchetti-tortas-fritas-500g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7790070508058",
+      "producto_referencia": "Premezcla para tortas fritas Lucchetti 500 g",
+      "rubro": "Almacén > Harinas y Rebozadores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790070508058"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790070508058",
+          "producto": "Premezcla para tortas fritas Lucchetti 500 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790070508058": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
