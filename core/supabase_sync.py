@@ -307,6 +307,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
         """,
         [(ahora, *clave) for clave in claves],
     )
+    conn.execute("UPDATE productos SET auditado = NULL WHERE ean IN (SELECT ean FROM observaciones_mercado_pendientes WHERE estado = 'SINCRONIZADA')")
     conn.commit()
     return len(payloads)
 
