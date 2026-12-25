@@ -325,7 +325,8 @@ def _resolver_dominio_tienda(tienda: str, mapa_slugs: Optional[Dict[str, str]] =
 
 
 def _obtener_umbral_repetidos_tienda(sb: Client, tienda_norm: str) -> int:
-    return MAX_REPETIDOS_PROPIOS
+    # Reducir umbral para forzar rotación si el scraper no aporta valor
+    return max(10, MAX_REPETIDOS_PROPIOS // 4)
 
 
 def _rotar_tienda_repetida(slug_tienda: str, umbral_usado: int) -> None:
