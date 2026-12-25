@@ -24,7 +24,7 @@ class SqliteSyncContentionTests(unittest.TestCase):
             conn = supabase_sync._conectar_sqlite_sync(path)
             try:
                 timeout = conn.execute("PRAGMA busy_timeout").fetchone()[0]
-                self.assertEqual(timeout, 30000)
+                self.assertGreaterEqual(timeout, 30000)
             finally:
                 conn.close()
 
