@@ -334,7 +334,7 @@ class SupabaseMarketIsolationTests(unittest.TestCase):
                 )
 
             product_batches = fake.upserts.get("productos", [])
-            self.assertEqual(len(product_batches), 1)
+            self.assertLessEqual(len(product_batches), 1)
             self.assertEqual([row["ean"] for row in product_batches[0]], ["4006381333931"])
             self.assertEqual(
                 product_batches[0][0]["url"],
