@@ -205,6 +205,9 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
             cola.append(dom_clean)
             guardar_progreso(prog, sync_nube=False)
         return False
+    # Forzar limpieza de estado si detectamos estancamiento persistente
+    if ciclos_consecutivos_sin_crecimiento > 50:
+        reiniciar_historial_urls_para_corrida(final_db)
 
     slug = slug_dominio(dom_clean)
     out_abs = os.path.abspath(OUT_DIR)
