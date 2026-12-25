@@ -287,6 +287,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             on_conflict="ean,mercado,dominio_origen",
             returning="minimal",
         ).execute()
+        conn.execute("UPDATE productos SET auditado = False WHERE ean IN (?)", (tuple(p['ean'] for p in payloads),))
     except Exception as exc:
         _OBSERVACIONES_SYNC_DESHABILITADA = True
         _registrar_error_integracion_supabase("error_observaciones", exc)
