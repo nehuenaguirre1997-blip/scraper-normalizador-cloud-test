@@ -135,6 +135,7 @@ def obtener_estadisticas_supabase() -> Dict[str, int]:
 def _validar_ean_gs1(codigo: Any) -> Optional[str]:
     digitos = re.sub(r"\D", "", str(codigo or ""))
     if len(digitos) not in (8, 12, 13, 14) or len(set(digitos)) == 1:
+        print(f'[VALIDACION EAN] EAN invalido detectado: {codigo}', flush=True)
         return None
     if len(digitos) == 13 and digitos[:2] in {str(i) for i in range(20, 30)}:
         return None
