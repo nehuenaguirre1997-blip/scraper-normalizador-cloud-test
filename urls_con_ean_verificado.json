@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T10:35:32.843240+00:00",
-  "total_eans_buscados": 32884,
-  "total_urls_candidatas_visitadas": 141303,
-  "total_urls_con_ean_verificado": 13611,
-  "total_tiendas_distintas": 1575,
+  "updated_at": "2026-12-25T10:50:51.802484+00:00",
+  "total_eans_buscados": 32923,
+  "total_urls_candidatas_visitadas": 141451,
+  "total_urls_con_ean_verificado": 13614,
+  "total_tiendas_distintas": 1576,
   "total_urls_en_revision": 172,
   "total_urls_descartadas": 1751,
   "tiendas_agrupadas": [
@@ -115015,7 +115015,7 @@
     {
       "dominio": "californiasa.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 56,
+      "cantidad_urls_verificadas": 57,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -116058,6 +116058,28 @@
           ],
           "evidencia_ean": {
             "7793253004255": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.californiasa.com.ar/producto/sierra-los-padres-pom-c-gas-1-5lt/",
+          "ean": "7798065733744",
+          "eans_asociados": [
+            "7798065733744"
+          ],
+          "producto": "Agua saborizada Sierra de los Padres pomelo blanco 1.5 l",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798065733744": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -253431,6 +253453,100 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "puntolujanagricola.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://puntolujanagricola.com.ar/productos/salamandra-calefactor-a-lena-austral-a7000-tromen-7000-kcal/",
+          "ean": "7798130433555",
+          "eans_asociados": [
+            "7798130433555"
+          ],
+          "producto": "Calefactor a leña Tromen 7000 kcal austral",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798130433555": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://puntolujanagricola.com.ar/productos/kit-de-instalacion-de-techo-tromen-6-pulgadas-enlozado/",
+          "ean": "7798130433463",
+          "eans_asociados": [
+            "7798130433463"
+          ],
+          "producto": "Kit basico techo 6 enlozado Tromen",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798130433463": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://puntolujanagricola.com.ar/productos/pulverizador-giber-5-litros-modelo-h-5-1425/",
+          "ean": "7790461114035",
+          "eans_asociados": [
+            "7790461114035"
+          ],
+          "producto": "Pulverizador 5 Lts",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790461114035": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7798130433555",
+          "nombre": "Salamandra Calefactor A Leña Austral A7000 Tromen 7000 Kcal",
+          "marca": "Tromen",
+          "precio": "933442.40",
+          "cat1": "HOGAR",
+          "cat2": null,
+          "imagen": "//acdn-us.mitiendanube.com/stores/006/515/086/products/d_709581-mlu75233314673_032024-b-2857b044fd4c28454517538212481203-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://puntolujanagricola.com.ar/herramientas/herramientas-manuales/pinzas-tenazas-y-alicates/",
+          "https://puntolujanagricola.com.ar/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -266960,79 +267076,6 @@
           "https://www.tecnolocal.com.ar/computacion/",
           "https://www.tecnolocal.com.ar/computacion/parlantes/",
           "https://www.tecnolocal.com.ar/computacion/parlantes/bluetooth1/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "puntolujanagricola.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://puntolujanagricola.com.ar/productos/salamandra-calefactor-a-lena-austral-a7000-tromen-7000-kcal/",
-          "ean": "7798130433555",
-          "eans_asociados": [
-            "7798130433555"
-          ],
-          "producto": "Calefactor a leña Tromen 7000 kcal austral",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798130433555": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://puntolujanagricola.com.ar/productos/kit-de-instalacion-de-techo-tromen-6-pulgadas-enlozado/",
-          "ean": "7798130433463",
-          "eans_asociados": [
-            "7798130433463"
-          ],
-          "producto": "Kit basico techo 6 enlozado Tromen",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798130433463": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7798130433555",
-          "nombre": "Salamandra Calefactor A Leña Austral A7000 Tromen 7000 Kcal",
-          "marca": "Tromen",
-          "precio": "933442.40",
-          "cat1": "HOGAR",
-          "cat2": null,
-          "imagen": "//acdn-us.mitiendanube.com/stores/006/515/086/products/d_709581-mlu75233314673_032024-b-2857b044fd4c28454517538212481203-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://puntolujanagricola.com.ar/herramientas/herramientas-manuales/pinzas-tenazas-y-alicates/",
-          "https://puntolujanagricola.com.ar/productos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -305252,6 +305295,61 @@
           "/collections/abbigliamento-bambini-junior",
           "/collections/borse",
           "/collections/sneakers-casual-uomo"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "soldistore.com",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.soldistore.com/productos/yogurtera-electrica-lusqtoff1/",
+          "ean": "7798438790312",
+          "eans_asociados": [
+            "7798438790312"
+          ],
+          "producto": "Yogurtera Electrica Lusqtoff 1.4 L Verde 7 Frascos De Vidrio",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798438790312": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798438790312",
+          "nombre": "Yogurtera Eléctrica Lusqtoff",
+          "marca": "Lüsqtoff",
+          "precio": "37757.16",
+          "cat1": "Cocina",
+          "cat2": "Yogurteras",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/007/725/850/products/d_nq_np_613211-mla97099161690_112025-f-55398b0ad4d06f256917808633128929-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.soldistore.com/climatizacion/",
+          "https://www.soldistore.com/cocina/",
+          "https://www.soldistore.com/cuidado-personal/",
+          "https://www.soldistore.com/herramientas/",
+          "https://www.soldistore.com/limpieza/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -778908,6 +779006,130 @@
       ],
       "evidencia_ean": {
         "7896025801967": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://puntolujanagricola.com.ar/productos/pulverizador-giber-5-litros-modelo-h-5-1425/",
+      "dominio": "puntolujanagricola.com.ar",
+      "dominio_raiz": "puntolujanagricola.com.ar",
+      "ean_buscado": "7790461114035",
+      "producto_referencia": "Pulverizador 5 Lts",
+      "rubro": "Hogar y Bazar > Jardín y Exteriores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790461114035"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790461114035",
+          "producto": "Pulverizador 5 Lts",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790461114035": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.californiasa.com.ar/producto/sierra-los-padres-pom-c-gas-1-5lt/",
+      "dominio": "www.californiasa.com.ar",
+      "dominio_raiz": "californiasa.com.ar",
+      "ean_buscado": "7798065733744",
+      "producto_referencia": "Agua saborizada Sierra de los Padres pomelo blanco 1.5 l",
+      "rubro": "Bebidas > Aguas y Sodas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798065733744"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798065733744",
+          "producto": "Agua saborizada Sierra de los Padres pomelo blanco 1.5 l",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798065733744": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.soldistore.com/productos/yogurtera-electrica-lusqtoff1/",
+      "dominio": "www.soldistore.com",
+      "dominio_raiz": "soldistore.com",
+      "ean_buscado": "7798438790312",
+      "producto_referencia": "Yogurtera Electrica Lusqtoff 1.4 L Verde 7 Frascos De Vidrio",
+      "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798438790312"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798438790312",
+          "producto": "Yogurtera Electrica Lusqtoff 1.4 L Verde 7 Frascos De Vidrio",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798438790312": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
