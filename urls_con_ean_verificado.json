@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T03:20:25.703651+00:00",
-  "total_eans_buscados": 31824,
-  "total_urls_candidatas_visitadas": 136943,
-  "total_urls_con_ean_verificado": 13268,
+  "updated_at": "2026-12-25T03:36:38.100079+00:00",
+  "total_eans_buscados": 31864,
+  "total_urls_candidatas_visitadas": 137102,
+  "total_urls_con_ean_verificado": 13279,
   "total_tiendas_distintas": 1558,
   "total_urls_en_revision": 170,
   "total_urls_descartadas": 1748,
@@ -31646,7 +31646,7 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 214,
+      "cantidad_urls_verificadas": 215,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -35626,6 +35626,26 @@
           ],
           "evidencia_ean": {
             "7798140254355": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/tobillera-ptm-profit-elastica-m.html",
+          "ean": "7798128671341",
+          "eans_asociados": [
+            "7798128671341"
+          ],
+          "producto": "Tobillera Elástica Profit U M Profit",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798128671341": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -42213,7 +42233,7 @@
     {
       "dominio": "dipa.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 183,
+      "cantidad_urls_verificadas": 184,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -45540,6 +45560,27 @@
           ],
           "evidencia_ean": {
             "7790975204215": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rosario.dipa.ar/yerbas-y-mate-cocido/64976-yerba-nobleza-gaucha-cimarron-500gr-7790070100375.html",
+          "ean": "7790070100375",
+          "eans_asociados": [
+            "7790070100375"
+          ],
+          "producto": "Yerba Mate Cimarrón X 500 Grs Nobleza Gaucha",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790070100375": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -57205,7 +57246,7 @@
     {
       "dominio": "farmar.com.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 133,
+      "cantidad_urls_verificadas": 134,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -59847,6 +59888,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmar.com.ar/producto/808111-pantene-sha-pro-v-x200-hidratacion",
+          "ean": "7500435211932",
+          "eans_asociados": [
+            "7500435211932"
+          ],
+          "producto": "Shampoo Pantene hidratación 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435211932": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -62431,7 +62494,7 @@
     {
       "dominio": "farmanor.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 120,
+      "cantidad_urls_verificadas": 122,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -64725,6 +64788,48 @@
           ],
           "evidencia_ean": {
             "7790139101015": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmanor.com.ar/shop/product/shampoo-pantene-hidratacion-x-200-ml-WS1968431",
+          "ean": "7500435211932",
+          "eans_asociados": [
+            "7500435211932"
+          ],
+          "producto": "Shampoo Pantene hidratación 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435211932": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmanor.com.ar/shop/product/palitos-salados-pep-sabor-panceta-x-84-gr-WS1524456",
+          "ean": "7790310984291",
+          "eans_asociados": [
+            "7790310984291"
+          ],
+          "producto": "Palitos Salados Sabor Panceta 84 Grs Pep",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790310984291": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -117217,7 +117322,7 @@
     {
       "dominio": "autoserviciosantaana.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 49,
+      "cantidad_urls_verificadas": 50,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -118147,6 +118252,28 @@
           ],
           "evidencia_ean": {
             "7791675909103": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://autoserviciosantaana.com.ar/producto/yerba-nobleza-gaucha-cimarron-500g",
+          "ean": "7790070100375",
+          "eans_asociados": [
+            "7790070100375"
+          ],
+          "producto": "Yerba Mate Cimarrón X 500 Grs Nobleza Gaucha",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070100375": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -138812,6 +138939,703 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "peluffo.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 33,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://peluffo.ar/escolar/5624-cuaderno-exito-tapa-dura-16x21-48hjs-azul-liso-7791762427671.html",
+          "ean": "7791762427671",
+          "producto": "Cuad Exito Liso Tapa Dura Araña Azul x",
+          "rubro": "Librería > Artículos Escolares y de Oficina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/inicio/43102-separadores-a4-licencia-afa-x6-7799133015526.html",
+          "ean": "7799133015526",
+          "producto": "Separadores A4 Afa Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/comercial-escritura/43350-boligrafo-bic-4-color-firework-7501843503725.html",
+          "ean": "7501843503725",
+          "producto": "Lapicera Firework 4 Colores Bic",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/8563-marcadores-escolar-maped-duo-stamp-x8-3154148468080.html",
+          "ean": "3154148468080",
+          "producto": "Marcadores Maped Color'Peps Monster Lavables x 12 Un Marcadores X8 Maped",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/comercial-escritura/42167-marcadores-resaltador-maped-metalizado-x-4-3154147420003.html",
+          "ean": "3154147420003",
+          "producto": "Resaltador Glitter 1-5 Mm x 4 Un Maped",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/regaleria/45819-janod-magnetibook-4-estaciones-3700217327217.html",
+          "ean": "3700217327217",
+          "producto": "Libro Magnetibook 4 Estaciones Maped",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/marcadores-escolares/25941-marcadores-escolar-trabi-junior-x20-7790578051520.html",
+          "ean": "7790578051520",
+          "eans_asociados": [
+            "7790578051520"
+          ],
+          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790578051520": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/4035-block-dibujo-exito-no5-blanco-24-hojas-7791762319426.html",
+          "ean": "7791762319426",
+          "eans_asociados": [
+            "7791762319426"
+          ],
+          "producto": "Block Blanco éxito Oficio 24 Hojas",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762319426": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/hogar/8555-botella-maped-rosa-430ml-3154148715016.html",
+          "ean": "3154148715016",
+          "eans_asociados": [
+            "3154148715016"
+          ],
+          "producto": "Botella Picnik Rosa 430 Ml Maped",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154148715016": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/10138-tempera-albamagic-x275-verde-pastel-7798167435737.html",
+          "ean": "7798167435737",
+          "eans_asociados": [
+            "7798167435737"
+          ],
+          "producto": "Temperas Alba Magic Color Verde Pastel Pote X",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798167435737": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/lapices-grafitos-escolares/45421-lapiz-maped-jungle-x2-hb-grip-3154148518198.html",
+          "ean": "3154148518198",
+          "eans_asociados": [
+            "3154148518198"
+          ],
+          "producto": "Lápiz Negro HB N°2 con Guía de Dedo x 2 Un Maped Jungle Fever",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154148518198": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/inicio/12445-talonario-husares-recibi-chico-1902-7792564019026.html",
+          "ean": "7792564019026",
+          "eans_asociados": [
+            "7792564019026"
+          ],
+          "producto": "Talonario Husares Ch Recibí",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792564019026": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/lapices-grafitos-escolares/45419-lapiz-maped-black-peps-x-6-hb2-energy-3154148520009.html",
+          "ean": "3154148520009",
+          "eans_asociados": [
+            "3154148520009"
+          ],
+          "producto": "Lápiz Negro HB x 6 Un Black Peps Energy Maped",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154148520009": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/jugueteria/43444-masa-kimeleka-slime-translucida-180g-7891153095288.html",
+          "ean": "7891153095288",
+          "eans_asociados": [
+            "7891153095288"
+          ],
+          "producto": "Slime kimeleka 180 grs",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891153095288": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/42700-regla-maped-twist-flex-15cmpulse-3154142788108.html",
+          "ean": "3154142788108",
+          "eans_asociados": [
+            "3154142788108"
+          ],
+          "producto": "Regla Flex 15 Cm Maped",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154142788108": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/7594-marcadores-fibra-mooving-x-6-doble-punta-grises-7798356616428.html",
+          "ean": "7798356616428",
+          "eans_asociados": [
+            "7798356616428"
+          ],
+          "producto": "Marcadores Doble Punta Croma Grises X6 Mooving",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798356616428": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/globos-terraqueos-y-mapas-murales/3422-globo-terraqueo-20cmbase-plastica-7798149471098.html",
+          "ean": "7798149471098",
+          "eans_asociados": [
+            "7798149471098"
+          ],
+          "producto": "Globo Terr?queo 20cm-cja-un.-1 Globo Terráqueo 20cm-cja",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798149471098": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/7516-separadores-no3-licencia-pastel-block-x6-7798302939892.html",
+          "ean": "7798302939892",
+          "eans_asociados": [
+            "7798302939892"
+          ],
+          "producto": "Separadores Pastel Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798302939892": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/10177-pegamento-plasticola-237grstradicional-x-7790400926996.html",
+          "ean": "7790400926996",
+          "eans_asociados": [
+            "7790400926996"
+          ],
+          "producto": "Plasticola 237g",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790400926996": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/gomas-escolares/45401-goma-maped-smiling-planet-x2-3154141125201.html",
+          "ean": "3154141125201",
+          "eans_asociados": [
+            "3154141125201"
+          ],
+          "producto": "Goma Protegida Blister - Smiling Planet Maped",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154141125201": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/oficina/3461-block-avon-oficio-encuadernada-liso-x80-hojas-7791762814983.html",
+          "ean": "7791762814983",
+          "eans_asociados": [
+            "7791762814983"
+          ],
+          "producto": "Block Liso Oficio Avon 80 Hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762814983": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/5996-repuesto-escolar-exito-cuad-x-48-nat-con-banda-7791762001703.html",
+          "ean": "7791762001703",
+          "eans_asociados": [
+            "7791762001703"
+          ],
+          "producto": "Repuesto de Hojas para Carpeta N° 3 Cuadriculadas Éxito Nat",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762001703": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/5689-repuesto-escolar-exito-cuadriculado-xl-x-96-hojas-con-band-7791762001345.html",
+          "ean": "7791762001345",
+          "eans_asociados": [
+            "7791762001345"
+          ],
+          "producto": "Repuestos N°3 Exito 96 Hojas Cuadriculado 40u",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762001345": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/oficina/42287-maw-mania-broches-kit-3en1-lila-7799133007019.html",
+          "ean": "7799133007019",
+          "eans_asociados": [
+            "7799133007019"
+          ],
+          "producto": "Kit Escritura Maw Mania Kit 3 En 1 Purple Mooving",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133007019": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/8728-tempera-albamagic-x275-turquesa-pastel-7798167435744.html",
+          "ean": "7798167435744",
+          "eans_asociados": [
+            "7798167435744"
+          ],
+          "producto": "Tempera Alba Magic Color Turquesa Pastel Pote",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798167435744": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/43905-carpeta-oficio-con-elastico-licencia-snoopy-7798166463328.html",
+          "ean": "7798166463328",
+          "eans_asociados": [
+            "7798166463328"
+          ],
+          "producto": "Carpeta Snoopy Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798166463328": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/1251-separadores-no3-rivadavia-sin-lengueta-x6-sin-troquelado-7792216042143.html",
+          "ean": "7792216042143",
+          "eans_asociados": [
+            "7792216042143"
+          ],
+          "producto": "Separadores de Materias N°3 Colores Surtidos 8 Hojas Rivadavia",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216042143": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/agendas-/12379-agenda-mooving-10x15-encuadernada-2-dias-por-hoja-dreamer-7799133037733.html",
+          "ean": "7799133037733",
+          "eans_asociados": [
+            "7799133037733"
+          ],
+          "producto": "Agenda mooving 10x15 cm 2d xpag dreamer 2027",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133037733": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/oficina/7140-maw-mania-aprieta-papel-19mmpastel-7798302937843.html",
+          "ean": "7798302937843",
+          "eans_asociados": [
+            "7798302937843"
+          ],
+          "producto": "Accesorios Mooving Maw Pastel Binder Clips 19 Mm X 12 U",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798302937843": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/oficina/42263-maw-mania-broches-clips-jumbo-x-6-7799133006937.html",
+          "ean": "7799133006937",
+          "eans_asociados": [
+            "7799133006937"
+          ],
+          "producto": "Clips De Papel Mooving Jumbo 6u",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133006937": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/654-papel-glace-metalizado-x-10-sobre-7796893000113.html",
+          "ean": "7796893000113",
+          "eans_asociados": [
+            "7796893000113"
+          ],
+          "producto": "Papel Jet Metalizado Glace",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796893000113": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/12193-repuesto-escolar-exito-cuad-x480-hojas-sin-banda-7791762486487.html",
+          "ean": "7791762486487",
+          "eans_asociados": [
+            "7791762486487"
+          ],
+          "producto": "Repuesto Ecologico Exito Cuadriculado Tipo Cuadriculado Ecologico",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762486487": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/1811-tempera-albamagic-x170-naranja-7798093917550.html",
+          "ean": "7798093917550",
+          "eans_asociados": [
+            "7798093917550"
+          ],
+          "producto": "Tempera Alba X 170 Ml",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798093917550": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791762427671",
+          "nombre": "CUADERNO EXITO TAPA DURA  16x21 48hjs AZUL LISO",
+          "marca": "EXITO",
+          "precio": "6500",
+          "cat1": "Escolar",
+          "cat2": "",
+          "imagen": "https://peluffo.ar/340263-home_default/cuaderno-exito-tapa-dura-16x21-48hjs-azul-liso.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://peluffo.ar/11-escolar"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "alayian.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 32,
@@ -140020,681 +140844,6 @@
           "/productosvirales.html",
           "/catalog/category/view/s/snacks-dulces-y-salados/id/2834/",
           "https://encombo.com.ar/catalog/category/view/s/skin-care-nuevo/id/3415/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "peluffo.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 32,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://peluffo.ar/escolar/5624-cuaderno-exito-tapa-dura-16x21-48hjs-azul-liso-7791762427671.html",
-          "ean": "7791762427671",
-          "producto": "Cuad Exito Liso Tapa Dura Araña Azul x",
-          "rubro": "Librería > Artículos Escolares y de Oficina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/inicio/43102-separadores-a4-licencia-afa-x6-7799133015526.html",
-          "ean": "7799133015526",
-          "producto": "Separadores A4 Afa Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/comercial-escritura/43350-boligrafo-bic-4-color-firework-7501843503725.html",
-          "ean": "7501843503725",
-          "producto": "Lapicera Firework 4 Colores Bic",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/8563-marcadores-escolar-maped-duo-stamp-x8-3154148468080.html",
-          "ean": "3154148468080",
-          "producto": "Marcadores Maped Color'Peps Monster Lavables x 12 Un Marcadores X8 Maped",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/comercial-escritura/42167-marcadores-resaltador-maped-metalizado-x-4-3154147420003.html",
-          "ean": "3154147420003",
-          "producto": "Resaltador Glitter 1-5 Mm x 4 Un Maped",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/regaleria/45819-janod-magnetibook-4-estaciones-3700217327217.html",
-          "ean": "3700217327217",
-          "producto": "Libro Magnetibook 4 Estaciones Maped",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/marcadores-escolares/25941-marcadores-escolar-trabi-junior-x20-7790578051520.html",
-          "ean": "7790578051520",
-          "eans_asociados": [
-            "7790578051520"
-          ],
-          "producto": "Marcador Trabi Súper 5152 Bli 20 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790578051520": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/4035-block-dibujo-exito-no5-blanco-24-hojas-7791762319426.html",
-          "ean": "7791762319426",
-          "eans_asociados": [
-            "7791762319426"
-          ],
-          "producto": "Block Blanco éxito Oficio 24 Hojas",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762319426": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/hogar/8555-botella-maped-rosa-430ml-3154148715016.html",
-          "ean": "3154148715016",
-          "eans_asociados": [
-            "3154148715016"
-          ],
-          "producto": "Botella Picnik Rosa 430 Ml Maped",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154148715016": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/10138-tempera-albamagic-x275-verde-pastel-7798167435737.html",
-          "ean": "7798167435737",
-          "eans_asociados": [
-            "7798167435737"
-          ],
-          "producto": "Temperas Alba Magic Color Verde Pastel Pote X",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798167435737": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/lapices-grafitos-escolares/45421-lapiz-maped-jungle-x2-hb-grip-3154148518198.html",
-          "ean": "3154148518198",
-          "eans_asociados": [
-            "3154148518198"
-          ],
-          "producto": "Lápiz Negro HB N°2 con Guía de Dedo x 2 Un Maped Jungle Fever",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154148518198": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/inicio/12445-talonario-husares-recibi-chico-1902-7792564019026.html",
-          "ean": "7792564019026",
-          "eans_asociados": [
-            "7792564019026"
-          ],
-          "producto": "Talonario Husares Ch Recibí",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792564019026": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/lapices-grafitos-escolares/45419-lapiz-maped-black-peps-x-6-hb2-energy-3154148520009.html",
-          "ean": "3154148520009",
-          "eans_asociados": [
-            "3154148520009"
-          ],
-          "producto": "Lápiz Negro HB x 6 Un Black Peps Energy Maped",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154148520009": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/jugueteria/43444-masa-kimeleka-slime-translucida-180g-7891153095288.html",
-          "ean": "7891153095288",
-          "eans_asociados": [
-            "7891153095288"
-          ],
-          "producto": "Slime kimeleka 180 grs",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891153095288": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/42700-regla-maped-twist-flex-15cmpulse-3154142788108.html",
-          "ean": "3154142788108",
-          "eans_asociados": [
-            "3154142788108"
-          ],
-          "producto": "Regla Flex 15 Cm Maped",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154142788108": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/7594-marcadores-fibra-mooving-x-6-doble-punta-grises-7798356616428.html",
-          "ean": "7798356616428",
-          "eans_asociados": [
-            "7798356616428"
-          ],
-          "producto": "Marcadores Doble Punta Croma Grises X6 Mooving",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798356616428": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/globos-terraqueos-y-mapas-murales/3422-globo-terraqueo-20cmbase-plastica-7798149471098.html",
-          "ean": "7798149471098",
-          "eans_asociados": [
-            "7798149471098"
-          ],
-          "producto": "Globo Terr?queo 20cm-cja-un.-1 Globo Terráqueo 20cm-cja",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798149471098": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/7516-separadores-no3-licencia-pastel-block-x6-7798302939892.html",
-          "ean": "7798302939892",
-          "eans_asociados": [
-            "7798302939892"
-          ],
-          "producto": "Separadores Pastel Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798302939892": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/10177-pegamento-plasticola-237grstradicional-x-7790400926996.html",
-          "ean": "7790400926996",
-          "eans_asociados": [
-            "7790400926996"
-          ],
-          "producto": "Plasticola 237g",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790400926996": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/gomas-escolares/45401-goma-maped-smiling-planet-x2-3154141125201.html",
-          "ean": "3154141125201",
-          "eans_asociados": [
-            "3154141125201"
-          ],
-          "producto": "Goma Protegida Blister - Smiling Planet Maped",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154141125201": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/oficina/3461-block-avon-oficio-encuadernada-liso-x80-hojas-7791762814983.html",
-          "ean": "7791762814983",
-          "eans_asociados": [
-            "7791762814983"
-          ],
-          "producto": "Block Liso Oficio Avon 80 Hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762814983": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/5996-repuesto-escolar-exito-cuad-x-48-nat-con-banda-7791762001703.html",
-          "ean": "7791762001703",
-          "eans_asociados": [
-            "7791762001703"
-          ],
-          "producto": "Repuesto de Hojas para Carpeta N° 3 Cuadriculadas Éxito Nat",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762001703": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/5689-repuesto-escolar-exito-cuadriculado-xl-x-96-hojas-con-band-7791762001345.html",
-          "ean": "7791762001345",
-          "eans_asociados": [
-            "7791762001345"
-          ],
-          "producto": "Repuestos N°3 Exito 96 Hojas Cuadriculado 40u",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762001345": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/oficina/42287-maw-mania-broches-kit-3en1-lila-7799133007019.html",
-          "ean": "7799133007019",
-          "eans_asociados": [
-            "7799133007019"
-          ],
-          "producto": "Kit Escritura Maw Mania Kit 3 En 1 Purple Mooving",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133007019": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/8728-tempera-albamagic-x275-turquesa-pastel-7798167435744.html",
-          "ean": "7798167435744",
-          "eans_asociados": [
-            "7798167435744"
-          ],
-          "producto": "Tempera Alba Magic Color Turquesa Pastel Pote",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798167435744": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/43905-carpeta-oficio-con-elastico-licencia-snoopy-7798166463328.html",
-          "ean": "7798166463328",
-          "eans_asociados": [
-            "7798166463328"
-          ],
-          "producto": "Carpeta Snoopy Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798166463328": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/1251-separadores-no3-rivadavia-sin-lengueta-x6-sin-troquelado-7792216042143.html",
-          "ean": "7792216042143",
-          "eans_asociados": [
-            "7792216042143"
-          ],
-          "producto": "Separadores de Materias N°3 Colores Surtidos 8 Hojas Rivadavia",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216042143": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/agendas-/12379-agenda-mooving-10x15-encuadernada-2-dias-por-hoja-dreamer-7799133037733.html",
-          "ean": "7799133037733",
-          "eans_asociados": [
-            "7799133037733"
-          ],
-          "producto": "Agenda mooving 10x15 cm 2d xpag dreamer 2027",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133037733": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/oficina/7140-maw-mania-aprieta-papel-19mmpastel-7798302937843.html",
-          "ean": "7798302937843",
-          "eans_asociados": [
-            "7798302937843"
-          ],
-          "producto": "Accesorios Mooving Maw Pastel Binder Clips 19 Mm X 12 U",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798302937843": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/oficina/42263-maw-mania-broches-clips-jumbo-x-6-7799133006937.html",
-          "ean": "7799133006937",
-          "eans_asociados": [
-            "7799133006937"
-          ],
-          "producto": "Clips De Papel Mooving Jumbo 6u",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133006937": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/654-papel-glace-metalizado-x-10-sobre-7796893000113.html",
-          "ean": "7796893000113",
-          "eans_asociados": [
-            "7796893000113"
-          ],
-          "producto": "Papel Jet Metalizado Glace",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796893000113": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://peluffo.ar/escolar/12193-repuesto-escolar-exito-cuad-x480-hojas-sin-banda-7791762486487.html",
-          "ean": "7791762486487",
-          "eans_asociados": [
-            "7791762486487"
-          ],
-          "producto": "Repuesto Ecologico Exito Cuadriculado Tipo Cuadriculado Ecologico",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762486487": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791762427671",
-          "nombre": "CUADERNO EXITO TAPA DURA  16x21 48hjs AZUL LISO",
-          "marca": "EXITO",
-          "precio": "6500",
-          "cat1": "Escolar",
-          "cat2": "",
-          "imagen": "https://peluffo.ar/340263-home_default/cuaderno-exito-tapa-dura-16x21-48hjs-azul-liso.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://peluffo.ar/11-escolar"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -162262,6 +162411,468 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciapescetti.com",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 20,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciapescetti.com/productos/chuker-tabl-x-300/",
+          "ean": "7792129001275",
+          "producto": "Edulcorante en pastillas Chuker sacarina 300 u",
+          "rubro": "Almacén > Endulzantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/soft-color-kit-colorac-n51-marron-claro-tierra/",
+          "ean": "4064666897264",
+          "eans_asociados": [
+            "4064666897264"
+          ],
+          "producto": "Color permanente Soft Color T51 marrón claro 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4064666897264": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/plusbelle-ac-metodo-curly-cowash-x-700ml-ixr3b/",
+          "ean": "7790740001919",
+          "eans_asociados": [
+            "7790740001919"
+          ],
+          "producto": "Acondicionador Plusbelle Método Curly 700 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790740001919": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/avent-set-mamadera-anticoli-x125260y330/",
+          "ean": "8720689013222",
+          "eans_asociados": [
+            "8720689013222"
+          ],
+          "producto": "Set 3 Mamaderas Avent Anticolic Refresh 125ml 260ml 330ml",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8720689013222": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/sofeet-comfort-gel-par-hombre-talonera-3gm1w/",
+          "ean": "7798162420080",
+          "eans_asociados": [
+            "7798162420080"
+          ],
+          "producto": "Talonera Comfor Gel X Par H- So - Unico Profi",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798162420080": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/ray-de-sol-prot-solar-f-65-x-90-gr/",
+          "ean": "7796045102283",
+          "eans_asociados": [
+            "7796045102283"
+          ],
+          "producto": "Protector Solar Rayito De Sol Fps 65 Protección Muy Alta 90 G",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796045102283": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/raid-prot-360-elec-full-rtoliq-x-329ml/",
+          "ean": "7790520028310",
+          "eans_asociados": [
+            "7790520028310"
+          ],
+          "producto": "Insecticida Líquido Raid Protección Contra Mosquitos Sin Olor + 350 Hs 32,9 Ml Y Aparato",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520028310": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/pelente-deep-forest-loc-x-190-ml/",
+          "ean": "7790839000533",
+          "eans_asociados": [
+            "7790839000533"
+          ],
+          "producto": "Repelente Pelente 365 Deep Forest En Spray 190 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790839000533": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/dispita-toa-humeda-manzanilla-x100/",
+          "ean": "7798038310040",
+          "eans_asociados": [
+            "7798038310040"
+          ],
+          "producto": "Toallitas Húmedas Dispita Manzanilla/ Azul 100un",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798038310040": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/317-kit-color-9-rubio-claro-claro-tin-ssnqc/",
+          "ean": "7792321003213",
+          "eans_asociados": [
+            "7792321003213"
+          ],
+          "producto": "Color permanente 317 kit rubio claro 9 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792321003213": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/wels-body-splash-frutos-rojos-x200/",
+          "ean": "7791554000303",
+          "eans_asociados": [
+            "7791554000303"
+          ],
+          "producto": "Body splash Wels frutos rojos 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791554000303": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/aspen-balanza-de-bano-anti-slip-bal/",
+          "ean": "7790808034590",
+          "eans_asociados": [
+            "7790808034590"
+          ],
+          "producto": "Balanza Personal Digital De Vidrio Slim Aspen",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790808034590": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/body-care-velcro-1502-tm-cod/",
+          "ean": "7798082441820",
+          "eans_asociados": [
+            "7798082441820"
+          ],
+          "producto": "Codera X 1 Un-talle 2-bli",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798082441820": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/silkey-policrom-6-60/",
+          "ean": "7791973002001",
+          "eans_asociados": [
+            "7791973002001"
+          ],
+          "producto": "Coloración Policrom Permanente X 47 Gr Tono 6.60 Cja 47 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791973002001": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/body-care-black-line-talle-m-mus/",
+          "ean": "7798082446153",
+          "eans_asociados": [
+            "7798082446153"
+          ],
+          "producto": "Muslera de Neoprene Body Care",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798082446153": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/urban-fresh-flores-bca-dif-125ml-des-amb/",
+          "ean": "7798178171013",
+          "eans_asociados": [
+            "7798178171013"
+          ],
+          "producto": "Difusor aromático cj Urban fresh flores blancas",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798178171013": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/pantene-pro-v-repair-molecular-ac-x-510ml-7l5gp/",
+          "ean": "7500435261111",
+          "eans_asociados": [
+            "7500435261111"
+          ],
+          "producto": "Acondiconador Pantene Molecular Bond Repair 51",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435261111": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/watteau-loc-fresca-vidrio-x-440/",
+          "ean": "7790133440035",
+          "eans_asociados": [
+            "7790133440035"
+          ],
+          "producto": "Colonia Femenina Watteau Fresca X440cc Fragancia Fresca",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790133440035": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/vitamin-way-glutamine-150g-sup-die/",
+          "ean": "7798008297166",
+          "eans_asociados": [
+            "7798008297166"
+          ],
+          "producto": "Suplemento Dietario Vitamin Way Glutamine 150 G",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798008297166": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciapescetti.com/productos/ptm-tobillera-elastica-talle-m-10q5u/",
+          "ean": "7798128671341",
+          "eans_asociados": [
+            "7798128671341"
+          ],
+          "producto": "Tobillera Elástica Profit U M Profit",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798128671341": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7792129001275",
+          "nombre": "CHUKER TABL X 300",
+          "marca": "Chuker",
+          "precio": "9259.35",
+          "cat1": "Productos",
+          "cat2": "Alicates, Cortaúñas y Tijeras",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/008/359/572/products/7792129001275-1-6c81bf9a85da0ff91217922424791955-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.farmaciapescetti.com/productos/",
+          "https://www.farmaciapescetti.com/tocador/manicura-y-pedicura/alicates-cortaunas-y-tijeras/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "abebooks.com",
       "plataforma": "Next.js / React",
       "cantidad_urls_verificadas": 19,
@@ -163814,446 +164425,6 @@
         "urls_categorias_muestra": [
           "https://bixoto.com/es/c/hogar",
           "https://bixoto.com/es/c/cocina"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmaciapescetti.com",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 19,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciapescetti.com/productos/chuker-tabl-x-300/",
-          "ean": "7792129001275",
-          "producto": "Edulcorante en pastillas Chuker sacarina 300 u",
-          "rubro": "Almacén > Endulzantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/soft-color-kit-colorac-n51-marron-claro-tierra/",
-          "ean": "4064666897264",
-          "eans_asociados": [
-            "4064666897264"
-          ],
-          "producto": "Color permanente Soft Color T51 marrón claro 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4064666897264": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/plusbelle-ac-metodo-curly-cowash-x-700ml-ixr3b/",
-          "ean": "7790740001919",
-          "eans_asociados": [
-            "7790740001919"
-          ],
-          "producto": "Acondicionador Plusbelle Método Curly 700 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790740001919": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/avent-set-mamadera-anticoli-x125260y330/",
-          "ean": "8720689013222",
-          "eans_asociados": [
-            "8720689013222"
-          ],
-          "producto": "Set 3 Mamaderas Avent Anticolic Refresh 125ml 260ml 330ml",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8720689013222": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/sofeet-comfort-gel-par-hombre-talonera-3gm1w/",
-          "ean": "7798162420080",
-          "eans_asociados": [
-            "7798162420080"
-          ],
-          "producto": "Talonera Comfor Gel X Par H- So - Unico Profi",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798162420080": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/ray-de-sol-prot-solar-f-65-x-90-gr/",
-          "ean": "7796045102283",
-          "eans_asociados": [
-            "7796045102283"
-          ],
-          "producto": "Protector Solar Rayito De Sol Fps 65 Protección Muy Alta 90 G",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796045102283": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/raid-prot-360-elec-full-rtoliq-x-329ml/",
-          "ean": "7790520028310",
-          "eans_asociados": [
-            "7790520028310"
-          ],
-          "producto": "Insecticida Líquido Raid Protección Contra Mosquitos Sin Olor + 350 Hs 32,9 Ml Y Aparato",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520028310": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/pelente-deep-forest-loc-x-190-ml/",
-          "ean": "7790839000533",
-          "eans_asociados": [
-            "7790839000533"
-          ],
-          "producto": "Repelente Pelente 365 Deep Forest En Spray 190 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790839000533": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/dispita-toa-humeda-manzanilla-x100/",
-          "ean": "7798038310040",
-          "eans_asociados": [
-            "7798038310040"
-          ],
-          "producto": "Toallitas Húmedas Dispita Manzanilla/ Azul 100un",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798038310040": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/317-kit-color-9-rubio-claro-claro-tin-ssnqc/",
-          "ean": "7792321003213",
-          "eans_asociados": [
-            "7792321003213"
-          ],
-          "producto": "Color permanente 317 kit rubio claro 9 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792321003213": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/wels-body-splash-frutos-rojos-x200/",
-          "ean": "7791554000303",
-          "eans_asociados": [
-            "7791554000303"
-          ],
-          "producto": "Body splash Wels frutos rojos 200 cc",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791554000303": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/aspen-balanza-de-bano-anti-slip-bal/",
-          "ean": "7790808034590",
-          "eans_asociados": [
-            "7790808034590"
-          ],
-          "producto": "Balanza Personal Digital De Vidrio Slim Aspen",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790808034590": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/body-care-velcro-1502-tm-cod/",
-          "ean": "7798082441820",
-          "eans_asociados": [
-            "7798082441820"
-          ],
-          "producto": "Codera X 1 Un-talle 2-bli",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798082441820": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/silkey-policrom-6-60/",
-          "ean": "7791973002001",
-          "eans_asociados": [
-            "7791973002001"
-          ],
-          "producto": "Coloración Policrom Permanente X 47 Gr Tono 6.60 Cja 47 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791973002001": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/body-care-black-line-talle-m-mus/",
-          "ean": "7798082446153",
-          "eans_asociados": [
-            "7798082446153"
-          ],
-          "producto": "Muslera de Neoprene Body Care",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798082446153": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/urban-fresh-flores-bca-dif-125ml-des-amb/",
-          "ean": "7798178171013",
-          "eans_asociados": [
-            "7798178171013"
-          ],
-          "producto": "Difusor aromático cj Urban fresh flores blancas",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798178171013": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/pantene-pro-v-repair-molecular-ac-x-510ml-7l5gp/",
-          "ean": "7500435261111",
-          "eans_asociados": [
-            "7500435261111"
-          ],
-          "producto": "Acondiconador Pantene Molecular Bond Repair 51",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435261111": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/watteau-loc-fresca-vidrio-x-440/",
-          "ean": "7790133440035",
-          "eans_asociados": [
-            "7790133440035"
-          ],
-          "producto": "Colonia Femenina Watteau Fresca X440cc Fragancia Fresca",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790133440035": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciapescetti.com/productos/vitamin-way-glutamine-150g-sup-die/",
-          "ean": "7798008297166",
-          "eans_asociados": [
-            "7798008297166"
-          ],
-          "producto": "Suplemento Dietario Vitamin Way Glutamine 150 G",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798008297166": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7792129001275",
-          "nombre": "CHUKER TABL X 300",
-          "marca": "Chuker",
-          "precio": "9259.35",
-          "cat1": "Productos",
-          "cat2": "Alicates, Cortaúñas y Tijeras",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/008/359/572/products/7792129001275-1-6c81bf9a85da0ff91217922424791955-480-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.farmaciapescetti.com/productos/",
-          "https://www.farmaciapescetti.com/tocador/manicura-y-pedicura/alicates-cortaunas-y-tijeras/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -190490,6 +190661,262 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "menorprecio.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 12,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790742192103/",
+          "ean": "7790742192103",
+          "producto": "Leche Descremada 1 Lts Casanto",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790010002653/",
+          "ean": "7790010002653",
+          "producto": "Toallas Siempre Libre Especial x 8un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7702626214825/",
+          "ean": "7702626214825",
+          "producto": "Quitamanchas Vanish polvo rosa repuesto 450 g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790070040015/",
+          "ean": "7790070040015",
+          "producto": "Pizza A La Piedra Sibarita Mozzarella 470g",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7791620187822/",
+          "ean": "7791620187822",
+          "eans_asociados": [
+            "7791620187822"
+          ],
+          "producto": "Margarina Vegetal 200 Grs Margadan Margarina Margadan Vegetal 200g",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791620187822": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790520025753/",
+          "ean": "7790520025753",
+          "eans_asociados": [
+            "7790520025753"
+          ],
+          "producto": "Insecticida Cucarachas Cebo X 6 Un Raid",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520025753": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7798338290028/",
+          "ean": "7798338290028",
+          "eans_asociados": [
+            "7798338290028"
+          ],
+          "producto": "Leche Uat Entera Las Tres Niñas 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798338290028": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7791293043791/",
+          "ean": "7791293043791",
+          "eans_asociados": [
+            "7791293043791"
+          ],
+          "producto": "Desodorante en Aerosol Axe Marine 150 ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293043791": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790625001171/",
+          "ean": "7790625001171",
+          "eans_asociados": [
+            "7790625001171"
+          ],
+          "producto": "Jamón Cocido Cerdo Feteado 150 Grs Lario",
+          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790625001171": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790070417879/",
+          "ean": "7790070417879",
+          "eans_asociados": [
+            "7790070417879"
+          ],
+          "producto": "Postre Exquisita de chocolate 80 g",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070417879": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790742321800/",
+          "ean": "7790742321800",
+          "eans_asociados": [
+            "7790742321800"
+          ],
+          "producto": "Queso untable light Finlandia pote 180 g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790742321800": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7791337010185/",
+          "ean": "7791337010185",
+          "eans_asociados": [
+            "7791337010185"
+          ],
+          "producto": "Yogur Firme Entero Sabor Frutilla 190 Grs La Serenísima",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791337010185": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790742192103",
+          "nombre": "Leche Descrema 1 Ultra P Casanto Sachet X 1Lt",
+          "marca": "Casanto",
+          "precio": "1699.0",
+          "cat1": "Precios",
+          "cat2": "Lácteos",
+          "imagen": "https://menorpreci"
+        },
+        "urls_categorias_muestra": [
+          "https://menorprecio.com.ar/precios/lacteos/",
+          "https://menorprecio.com.ar/precios/zona/catamarca/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "maxmartonline.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 11,
@@ -195440,240 +195867,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "menorprecio.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 11,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790742192103/",
-          "ean": "7790742192103",
-          "producto": "Leche Descremada 1 Lts Casanto",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790010002653/",
-          "ean": "7790010002653",
-          "producto": "Toallas Siempre Libre Especial x 8un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7702626214825/",
-          "ean": "7702626214825",
-          "producto": "Quitamanchas Vanish polvo rosa repuesto 450 g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790070040015/",
-          "ean": "7790070040015",
-          "producto": "Pizza A La Piedra Sibarita Mozzarella 470g",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7791620187822/",
-          "ean": "7791620187822",
-          "eans_asociados": [
-            "7791620187822"
-          ],
-          "producto": "Margarina Vegetal 200 Grs Margadan Margarina Margadan Vegetal 200g",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791620187822": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790520025753/",
-          "ean": "7790520025753",
-          "eans_asociados": [
-            "7790520025753"
-          ],
-          "producto": "Insecticida Cucarachas Cebo X 6 Un Raid",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520025753": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7798338290028/",
-          "ean": "7798338290028",
-          "eans_asociados": [
-            "7798338290028"
-          ],
-          "producto": "Leche Uat Entera Las Tres Niñas 1l",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798338290028": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7791293043791/",
-          "ean": "7791293043791",
-          "eans_asociados": [
-            "7791293043791"
-          ],
-          "producto": "Desodorante en Aerosol Axe Marine 150 ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293043791": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790625001171/",
-          "ean": "7790625001171",
-          "eans_asociados": [
-            "7790625001171"
-          ],
-          "producto": "Jamón Cocido Cerdo Feteado 150 Grs Lario",
-          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790625001171": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790070417879/",
-          "ean": "7790070417879",
-          "eans_asociados": [
-            "7790070417879"
-          ],
-          "producto": "Postre Exquisita de chocolate 80 g",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070417879": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790742321800/",
-          "ean": "7790742321800",
-          "eans_asociados": [
-            "7790742321800"
-          ],
-          "producto": "Queso untable light Finlandia pote 180 g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790742321800": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790742192103",
-          "nombre": "Leche Descrema 1 Ultra P Casanto Sachet X 1Lt",
-          "marca": "Casanto",
-          "precio": "1699.0",
-          "cat1": "Precios",
-          "cat2": "Lácteos",
-          "imagen": "https://menorpreci"
-        },
-        "urls_categorias_muestra": [
-          "https://menorprecio.com.ar/precios/lacteos/",
-          "https://menorprecio.com.ar/precios/zona/catamarca/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "marketempresas-gba.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 11,
@@ -196898,6 +197091,278 @@
         "urls_categorias_muestra": [
           "https://www.xn--lacaadacomputacion-q0b.com.ar/perifericos/",
           "https://www.xn--lacaadacomputacion-q0b.com.ar/perifericos/auriculares/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "selplast.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 11,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.selplast.com.ar/productos/etiquetas-autoadh-escolares-harry-potter-x-12-unid-1301222-cr-52866/",
+          "ean": "7799133000713",
+          "eans_asociados": [
+            "7799133000713"
+          ],
+          "producto": "Etiquetas Harry Potter Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133000713": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/talonario-recibo-orig-chico-husares-x-40-hj-1902-cr-8052/",
+          "ean": "7792564019026",
+          "eans_asociados": [
+            "7792564019026"
+          ],
+          "producto": "Talonario Husares Ch Recibí",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792564019026": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/cuaderno-t-dura-exito-nro-3-100-hj-ray-arana-verde-100967-cr-36035/",
+          "ean": "7791762299131",
+          "eans_asociados": [
+            "7791762299131"
+          ],
+          "producto": "Cuaderno Exito T/dura N3 Vde Ray x100Hj",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762299131": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/roller-uni-ball-deluxe-177-0-7-mm-azul-cr-15808/",
+          "ean": "4902778553459",
+          "eans_asociados": [
+            "4902778553459"
+          ],
+          "producto": "Roller Uni - Bal Metalico Ub 177 Aza Tipo Ii Metalico Ub 177 Color Azul",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4902778553459": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/candado-bronce-macizo-bulit-standard-nro-40-3-llaves-cr-54203/",
+          "ean": "7793300413962",
+          "eans_asociados": [
+            "7793300413962"
+          ],
+          "producto": "Candado Bullit Bronce 40 Mm. Blister X Un",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793300413962": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/marcadores-mooving-doble-punta-pincel-red-x-20-3091020-cr-47441/",
+          "ean": "7799133001772",
+          "eans_asociados": [
+            "7799133001772"
+          ],
+          "producto": "Marcadores Doble Punta Mooving Miss Brush x 20 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133001772": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/carpeta-p-dibujo-nro-3-fortnite-1003209-cr-45254/",
+          "ean": "7798302937348",
+          "eans_asociados": [
+            "7798302937348"
+          ],
+          "producto": "Carpeta Mooving Fornite",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798302937348": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/block-a4-liso-80-hj-ledesma-nat-ecologico-104978-cr-47353/",
+          "ean": "7791762002045",
+          "eans_asociados": [
+            "7791762002045"
+          ],
+          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762002045": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/cuaderno-t-dura-exito-nro-3-100-hj-ray-naranja-100955-cr-36199/",
+          "ean": "7791762294136",
+          "eans_asociados": [
+            "7791762294136"
+          ],
+          "producto": "Cuaderno Exito T/dura N3 Nja Ray x 100Hj",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762294136": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/cuaderno-t-dura-exito-nro-3-100-hj-cuadr-azul-100961-cr-42877/",
+          "ean": "7791762297434",
+          "eans_asociados": [
+            "7791762297434"
+          ],
+          "producto": "Cuaderno Exito Tapa Dura N3 Azul Cuadriculado 100Hj",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762297434": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.selplast.com.ar/productos/tempera-escolar-albamagic-pomo-170-gr-naranja-182-cr-12929/",
+          "ean": "7798093917550",
+          "eans_asociados": [
+            "7798093917550"
+          ],
+          "producto": "Tempera Alba X 170 Ml",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798093917550": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7799133000713",
+          "nombre": "ETIQUETAS AUTOADH ESCOLARES HARRY POTTER X 12 UNID 1301222 CR.52866",
+          "marca": "Mooving",
+          "precio": "2842",
+          "cat1": "Escolar",
+          "cat2": "Etiquetas",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/989/800/products/31989-7799133000713-52866-0-2e1ed9ff03beb4387217353055775399-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.selplast.com.ar/escolar/",
+          "https://www.selplast.com.ar/escolar/etiquetas1/",
+          "https://www.selplast.com.ar/escolar/etiquetas1/etiquetas-escolares/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -200676,257 +201141,6 @@
           "https://paraguaycenter.com/productos/dispensadores/",
           "https://paraguaycenter.com/productos/perfumes-autos/",
           "https://paraguaycenter.com/productos/toxic-shine/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "selplast.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 10,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.selplast.com.ar/productos/etiquetas-autoadh-escolares-harry-potter-x-12-unid-1301222-cr-52866/",
-          "ean": "7799133000713",
-          "eans_asociados": [
-            "7799133000713"
-          ],
-          "producto": "Etiquetas Harry Potter Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133000713": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/talonario-recibo-orig-chico-husares-x-40-hj-1902-cr-8052/",
-          "ean": "7792564019026",
-          "eans_asociados": [
-            "7792564019026"
-          ],
-          "producto": "Talonario Husares Ch Recibí",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792564019026": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/cuaderno-t-dura-exito-nro-3-100-hj-ray-arana-verde-100967-cr-36035/",
-          "ean": "7791762299131",
-          "eans_asociados": [
-            "7791762299131"
-          ],
-          "producto": "Cuaderno Exito T/dura N3 Vde Ray x100Hj",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762299131": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/roller-uni-ball-deluxe-177-0-7-mm-azul-cr-15808/",
-          "ean": "4902778553459",
-          "eans_asociados": [
-            "4902778553459"
-          ],
-          "producto": "Roller Uni - Bal Metalico Ub 177 Aza Tipo Ii Metalico Ub 177 Color Azul",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4902778553459": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/candado-bronce-macizo-bulit-standard-nro-40-3-llaves-cr-54203/",
-          "ean": "7793300413962",
-          "eans_asociados": [
-            "7793300413962"
-          ],
-          "producto": "Candado Bullit Bronce 40 Mm. Blister X Un",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793300413962": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/marcadores-mooving-doble-punta-pincel-red-x-20-3091020-cr-47441/",
-          "ean": "7799133001772",
-          "eans_asociados": [
-            "7799133001772"
-          ],
-          "producto": "Marcadores Doble Punta Mooving Miss Brush x 20 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133001772": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/carpeta-p-dibujo-nro-3-fortnite-1003209-cr-45254/",
-          "ean": "7798302937348",
-          "eans_asociados": [
-            "7798302937348"
-          ],
-          "producto": "Carpeta Mooving Fornite",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798302937348": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/block-a4-liso-80-hj-ledesma-nat-ecologico-104978-cr-47353/",
-          "ean": "7791762002045",
-          "eans_asociados": [
-            "7791762002045"
-          ],
-          "producto": "Block Peg A4 Nat 80h Liso - Ledesma",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762002045": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/cuaderno-t-dura-exito-nro-3-100-hj-ray-naranja-100955-cr-36199/",
-          "ean": "7791762294136",
-          "eans_asociados": [
-            "7791762294136"
-          ],
-          "producto": "Cuaderno Exito T/dura N3 Nja Ray x 100Hj",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762294136": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.selplast.com.ar/productos/cuaderno-t-dura-exito-nro-3-100-hj-cuadr-azul-100961-cr-42877/",
-          "ean": "7791762297434",
-          "eans_asociados": [
-            "7791762297434"
-          ],
-          "producto": "Cuaderno Exito Tapa Dura N3 Azul Cuadriculado 100Hj",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762297434": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7799133000713",
-          "nombre": "ETIQUETAS AUTOADH ESCOLARES HARRY POTTER X 12 UNID 1301222 CR.52866",
-          "marca": "Mooving",
-          "precio": "2842",
-          "cat1": "Escolar",
-          "cat2": "Etiquetas",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/989/800/products/31989-7799133000713-52866-0-2e1ed9ff03beb4387217353055775399-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.selplast.com.ar/escolar/",
-          "https://www.selplast.com.ar/escolar/etiquetas1/",
-          "https://www.selplast.com.ar/escolar/etiquetas1/etiquetas-escolares/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -220004,6 +220218,152 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "dellaschiava.com.ar",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://dellaschiava.com.ar/producto/cat-chow-ad-pollo-85-g",
+          "ean": "7891000244074",
+          "producto": "Alimento para Gatos Cat Chow Adultos Pollo 85 Gr",
+          "rubro": "Mascotas > Alimento para Gatos",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://dellaschiava.com.ar/producto/dogui-cachorros-1-5-kg",
+          "ean": "7613287613226",
+          "producto": "Alimento seco para perro Dogui cachorros 1,5 kg",
+          "rubro": "Mascotas > Alimento para Perros",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.dellaschiava.com.ar/producto/higienol-papel-higienico-hs-balanced-4-12-20-m",
+          "ean": "7790250016274",
+          "eans_asociados": [
+            "7790250016274"
+          ],
+          "producto": "papel higienol hoja simple 20m x 4un",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790250016274": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://dellaschiava.com.ar/producto/dulcor-dulce-membrillo-cajon-5-kg",
+          "ean": "7793046004028",
+          "eans_asociados": [
+            "7793046004028"
+          ],
+          "producto": "Dulce de membrillo Dulcor cajón 5 kg",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7793046004028": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://dellaschiava.com.ar/producto/cica-fideos-mostachol-500-g",
+          "ean": "7798031155754",
+          "eans_asociados": [
+            "7798031155754"
+          ],
+          "producto": "Fideos Cica Mostachol X500g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798031155754": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.dellaschiava.com.ar/producto/ilko-set-4-tartaletas-12-cm",
+          "ean": "7806810209670",
+          "eans_asociados": [
+            "7806810209670"
+          ],
+          "producto": "Set 4 Tarteletas Ilko 12 Cm Ilko",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7806810209670": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7891000244074",
+          "nombre": "Cat Chow Húmedo — Adulto Pollo, 85 g",
+          "marca": "Cat Chow",
+          "precio": "No disponible en fragmento",
+          "cat1": "Mascotas",
+          "cat2": "Gatos",
+          "imagen": "No disponible en fragmento"
+        },
+        "urls_categorias_muestra": [
+          "/categoria/limpieza-y-hogar",
+          "/categoria/cuidado-personal",
+          "/categoria/alimentos",
+          "/categoria/bebidas",
+          "/categoria/mascotas",
+          "/categoria/papel-higiene",
+          "/categoria/bazar-cocina",
+          "/categoria/ferreteria-jardin",
+          "/categoria/electricidad-iluminacion",
+          "/categoria/combos-ofertas",
+          "/categoria/gatos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -226496,131 +226856,6 @@
           "https://www.puppyshop.com.ar/gatos1/alimentos1/",
           "https://www.puppyshop.com.ar/gatos1/accesorios1/",
           "https://www.puppyshop.com.ar/gatos1/salud1/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "dellaschiava.com.ar",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://dellaschiava.com.ar/producto/cat-chow-ad-pollo-85-g",
-          "ean": "7891000244074",
-          "producto": "Alimento para Gatos Cat Chow Adultos Pollo 85 Gr",
-          "rubro": "Mascotas > Alimento para Gatos",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://dellaschiava.com.ar/producto/dogui-cachorros-1-5-kg",
-          "ean": "7613287613226",
-          "producto": "Alimento seco para perro Dogui cachorros 1,5 kg",
-          "rubro": "Mascotas > Alimento para Perros",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.dellaschiava.com.ar/producto/higienol-papel-higienico-hs-balanced-4-12-20-m",
-          "ean": "7790250016274",
-          "eans_asociados": [
-            "7790250016274"
-          ],
-          "producto": "papel higienol hoja simple 20m x 4un",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7790250016274": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://dellaschiava.com.ar/producto/dulcor-dulce-membrillo-cajon-5-kg",
-          "ean": "7793046004028",
-          "eans_asociados": [
-            "7793046004028"
-          ],
-          "producto": "Dulce de membrillo Dulcor cajón 5 kg",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7793046004028": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://dellaschiava.com.ar/producto/cica-fideos-mostachol-500-g",
-          "ean": "7798031155754",
-          "eans_asociados": [
-            "7798031155754"
-          ],
-          "producto": "Fideos Cica Mostachol X500g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798031155754": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7891000244074",
-          "nombre": "Cat Chow Húmedo — Adulto Pollo, 85 g",
-          "marca": "Cat Chow",
-          "precio": "No disponible en fragmento",
-          "cat1": "Mascotas",
-          "cat2": "Gatos",
-          "imagen": "No disponible en fragmento"
-        },
-        "urls_categorias_muestra": [
-          "/categoria/limpieza-y-hogar",
-          "/categoria/cuidado-personal",
-          "/categoria/alimentos",
-          "/categoria/bebidas",
-          "/categoria/mascotas",
-          "/categoria/papel-higiene",
-          "/categoria/bazar-cocina",
-          "/categoria/ferreteria-jardin",
-          "/categoria/electricidad-iluminacion",
-          "/categoria/combos-ofertas",
-          "/categoria/gatos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -756872,6 +757107,461 @@
         "7799086000242": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmar.com.ar/producto/808111-pantene-sha-pro-v-x200-hidratacion",
+      "dominio": "www.farmar.com.ar",
+      "dominio_raiz": "farmar.com.ar",
+      "ean_buscado": "7500435211932",
+      "producto_referencia": "Shampoo Pantene hidratación 200 cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7500435211932"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7500435211932",
+          "producto": "Shampoo Pantene hidratación 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7500435211932": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmanor.com.ar/shop/product/shampoo-pantene-hidratacion-x-200-ml-WS1968431",
+      "dominio": "www.farmanor.com.ar",
+      "dominio_raiz": "farmanor.com.ar",
+      "ean_buscado": "7500435211932",
+      "producto_referencia": "Shampoo Pantene hidratación 200 cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7500435211932"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7500435211932",
+          "producto": "Shampoo Pantene hidratación 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7500435211932": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmanor.com.ar/shop/product/palitos-salados-pep-sabor-panceta-x-84-gr-WS1524456",
+      "dominio": "www.farmanor.com.ar",
+      "dominio_raiz": "farmanor.com.ar",
+      "ean_buscado": "7790310984291",
+      "producto_referencia": "Palitos Salados Sabor Panceta 84 Grs Pep",
+      "rubro": "Almacén > Snacks y Picadas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790310984291"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790310984291",
+          "producto": "Palitos Salados Sabor Panceta 84 Grs Pep",
+          "rubro": "Almacén > Snacks y Picadas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790310984291": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.selplast.com.ar/productos/tempera-escolar-albamagic-pomo-170-gr-naranja-182-cr-12929/",
+      "dominio": "www.selplast.com.ar",
+      "dominio_raiz": "selplast.com.ar",
+      "ean_buscado": "7798093917550",
+      "producto_referencia": "Tempera Alba X 170 Ml",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798093917550"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798093917550",
+          "producto": "Tempera Alba X 170 Ml",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798093917550": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://peluffo.ar/escolar/1811-tempera-albamagic-x170-naranja-7798093917550.html",
+      "dominio": "peluffo.ar",
+      "dominio_raiz": "peluffo.ar",
+      "ean_buscado": "7798093917550",
+      "producto_referencia": "Tempera Alba X 170 Ml",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798093917550"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798093917550",
+          "producto": "Tempera Alba X 170 Ml",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798093917550": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciapescetti.com/productos/ptm-tobillera-elastica-talle-m-10q5u/",
+      "dominio": "www.farmaciapescetti.com",
+      "dominio_raiz": "farmaciapescetti.com",
+      "ean_buscado": "7798128671341",
+      "producto_referencia": "Tobillera Elástica Profit U M Profit",
+      "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798128671341"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798128671341",
+          "producto": "Tobillera Elástica Profit U M Profit",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798128671341": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/tobillera-ptm-profit-elastica-m.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7798128671341",
+      "producto_referencia": "Tobillera Elástica Profit U M Profit",
+      "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798128671341"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798128671341",
+          "producto": "Tobillera Elástica Profit U M Profit",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798128671341": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://menorprecio.com.ar/precios/producto/7791337010185/",
+      "dominio": "menorprecio.com.ar",
+      "dominio_raiz": "menorprecio.com.ar",
+      "ean_buscado": "7791337010185",
+      "producto_referencia": "Yogur Firme Entero Sabor Frutilla 190 Grs La Serenísima",
+      "rubro": "Frescos y Lácteos > Yogures",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791337010185"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791337010185",
+          "producto": "Yogur Firme Entero Sabor Frutilla 190 Grs La Serenísima",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791337010185": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://rosario.dipa.ar/yerbas-y-mate-cocido/64976-yerba-nobleza-gaucha-cimarron-500gr-7790070100375.html",
+      "dominio": "rosario.dipa.ar",
+      "dominio_raiz": "dipa.ar",
+      "ean_buscado": "7790070100375",
+      "producto_referencia": "Yerba Mate Cimarrón X 500 Grs Nobleza Gaucha",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790070100375"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790070100375",
+          "producto": "Yerba Mate Cimarrón X 500 Grs Nobleza Gaucha",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790070100375": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://autoserviciosantaana.com.ar/producto/yerba-nobleza-gaucha-cimarron-500g",
+      "dominio": "autoserviciosantaana.com.ar",
+      "dominio_raiz": "autoserviciosantaana.com.ar",
+      "ean_buscado": "7790070100375",
+      "producto_referencia": "Yerba Mate Cimarrón X 500 Grs Nobleza Gaucha",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790070100375"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790070100375",
+          "producto": "Yerba Mate Cimarrón X 500 Grs Nobleza Gaucha",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790070100375": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.dellaschiava.com.ar/producto/ilko-set-4-tartaletas-12-cm",
+      "dominio": "www.dellaschiava.com.ar",
+      "dominio_raiz": "dellaschiava.com.ar",
+      "ean_buscado": "7806810209670",
+      "producto_referencia": "Set 4 Tarteletas Ilko 12 Cm Ilko",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7806810209670"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7806810209670",
+          "producto": "Set 4 Tarteletas Ilko 12 Cm Ilko",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7806810209670": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
