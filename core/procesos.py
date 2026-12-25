@@ -203,7 +203,7 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
         cola = prog.setdefault("cola_ejecucion", [])
         if dom_clean not in {quitar_www(d) for d in cola}:
             cola.append(dom_clean)
-            guardar_progreso(prog, sync_nube=False)
+            guardar_progreso(prog, sync_nube=True)
         return False
 
     slug = slug_dominio(dom_clean)
