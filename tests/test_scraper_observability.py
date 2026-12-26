@@ -603,5 +603,109 @@ class ScraperObservabilityTests(unittest.TestCase):
             guardar.assert_not_called()
 
 
+    def test_validated_legacy_skip_is_revalidated_once_and_requeued(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dominio = "store.example.com.ar"
+            scraper = os.path.join(tmp, f"scraper_{procesos.slug_dominio(dominio)}.py")
+            with open(scraper, "w", encoding="utf-8") as f:
+                f.write("# validated scraper")
+            progreso = {
+                "scrapers_validados": [dominio],
+                "cola_ejecucion": [],
+                "saltados": [dominio],
+                "saltados_detalle": {},
+                "descartados_triaje": [],
+                "scrapers_cuarentena": {},
+                "scrapers_reparaciones": {dominio: {"fallos_consecutivos": 2}},
+            }
+            with patch.dict(os.environ, {"GITHUB_RUN_ID": "run-queue-skip", "GITHUB_RUN_ATTEMPT": "1"}):
+                with patch("core.procesos.OUT_DIR", tmp), \\
+                     patch("core.procesos.cargar_progreso", return_value=progreso), \\
+                     patch("core.procesos.guardar_progreso") as guardar, \\
+                     patch("core.procesos.obtener_scrapers_activos", return_value={}), \\
+                     patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \\
+                     patch("core.procesos.cargar_mapa_mercados", return_value={}), \\
+                     patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
+                    resultado = procesos.encolar_scrapers_validados_pendientes()
+            self.assertEqual(resultado["revalidaciones_saltados"], 1)
+            self.assertEqual(resultado["encolados"], 1)
+            self.assertEqual(progreso["cola_ejecucion"], [dominio])
+            self.assertNotIn(dominio, progreso["saltados"])
+            self.assertEqual(len(progreso["saltados_historial"]), 1)
+            self.assertEqual(progreso["saltados_revalidacion_workflow_count"], 1)
+            self.assertEqual(progreso["scrapers_reparaciones"][dominio]["fallos_consecutivos"], 0)
+            guardar.assert_called_once()
+
+    def test_validated_skip_with_same_engine_fingerprint_stays_blocked(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dominio = "store.example.com.ar"
+            scraper = os.path.join(tmp, f"scraper_{procesos.slug_dominio(dominio)}.py")
+            with open(scraper, "w", encoding="utf-8") as f:
+                f.write("# validated scraper")
+            progreso = {
+                "scrapers_validados": [dominio],
+                "cola_ejecucion": [],
+                "saltados": [dominio],
+                "saltados_detalle": {
+                    dominio: {"engine_fingerprint": "sha256:engine-v2"}
+                },
+                "descartados_triaje": [],
+                "scrapers_cuarentena": {},
+            }
+            with patch.dict(os.environ, {"GITHUB_RUN_ID": "run-queue-skip-same", "GITHUB_RUN_ATTEMPT": "1"}):
+                with patch("core.procesos.OUT_DIR", tmp), \\
+                     patch("core.procesos.cargar_progreso", return_value=progreso), \\
+                     patch("core.procesos.guardar_progreso") as guardar, \\
+                     patch("core.procesos.obtener_scrapers_activos", return_value={}), \\
+                     patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \\
+                     patch("core.procesos.cargar_mapa_mercados", return_value={}), \\
+                     patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
+                    resultado = procesos.encolar_scrapers_validados_pendientes()
+            self.assertEqual(resultado["revalidaciones_saltados"], 0)
+            self.assertEqual(resultado["encolados"], 0)
+            self.assertIn(dominio, progreso["saltados"])
+            self.assertFalse(progreso["cola_ejecucion"])
+            guardar.assert_not_called()
+
+    def test_quarantine_revalidation_clears_duplicate_automatic_skip_marker(self):
+        from datetime import datetime, timedelta, timezone
+
+        with tempfile.TemporaryDirectory() as tmp:
+            dominio = "store.example.com.ar"
+            scraper = os.path.join(tmp, f"scraper_{procesos.slug_dominio(dominio)}.py")
+            with open(scraper, "w", encoding="utf-8") as f:
+                f.write("# validated scraper")
+            old_timestamp = (datetime.now(timezone.utc) - timedelta(hours=48)).isoformat()
+            progreso = {
+                "scrapers_validados": [dominio],
+                "cola_ejecucion": [],
+                "saltados": [dominio],
+                "saltados_detalle": {},
+                "descartados_triaje": [],
+                "scrapers_cuarentena": {
+                    dominio: {
+                        "motivo": "dos reparaciones fallidas",
+                        "actualizado_en": old_timestamp,
+                    }
+                },
+            }
+            with patch.dict(os.environ, {"GITHUB_RUN_ID": "run-quarantine-duplicate", "GITHUB_RUN_ATTEMPT": "1"}):
+                with patch("core.procesos.OUT_DIR", tmp), \\
+                     patch("core.procesos.cargar_progreso", return_value=progreso), \\
+                     patch("core.procesos.guardar_progreso") as guardar, \\
+                     patch("core.procesos.obtener_scrapers_activos", return_value={}), \\
+                     patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \\
+                     patch("core.procesos.cargar_mapa_mercados", return_value={}), \\
+                     patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
+                    resultado = procesos.encolar_scrapers_validados_pendientes()
+            self.assertEqual(resultado["revalidaciones_por_motor"], 1)
+            self.assertEqual(resultado["revalidaciones_saltados"], 1)
+            self.assertNotIn(dominio, progreso["scrapers_cuarentena"])
+            self.assertNotIn(dominio, progreso["saltados"])
+            self.assertEqual(len(progreso["scrapers_cuarentena_historial"]), 1)
+            self.assertEqual(len(progreso["saltados_historial"]), 1)
+            guardar.assert_called_once()
+
+
 if __name__ == "__main__":
     unittest.main()
