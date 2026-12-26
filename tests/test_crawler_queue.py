@@ -62,6 +62,10 @@ class ColaURLsDeduplicadaTests(unittest.TestCase):
         self.assertFalse(cola.append(""))
         self.assertEqual(len(cola), 0)
 
+    def test_constructor_never_allows_more_than_ten_thousand_pending(self):
+        cola = ColaURLsDeduplicada(max_pendientes=100_000)
+        self.assertEqual(cola.max_pendientes, 10_000)
+
 
 if __name__ == "__main__":
     unittest.main()
