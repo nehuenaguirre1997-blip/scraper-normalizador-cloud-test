@@ -474,3 +474,51 @@ El evento `repository_dispatch` solo activa el workflow si el archivo receptor y
 - Trigger `trg_proteger_auditado` y validación `expected_source`: preservados.
 - Telemetría persistente por corrida (run ID, heartbeat, inicio/fin, filas leídas/aplicadas/omitidas/rechazadas): sigue pendiente; los logs de GitHub no la reemplazan como historial consultable en Supabase.
 
+## 17. Cerebro conectado al auditor vigente — 26 de diciembre de 2026
+
+Se identificó una segunda referencia obsoleta: **Cerebro** estaba vigilando `nehuenaguirre1998/auditor-normalizador-cloud`, aunque el worker vigente y más actualizado es `nehuenaguirre2002/auditor`.
+
+Evidencia del falso diagnóstico:
+- Cerebro runs #1430, #1431 y #1432 reportaban que el auditor llevaba 8 días sin ejecutar.
+- En el repositorio real, auditor run #265 (ID `51918696780`) era un evento `schedule`, iniciado el **2026-12-26 07:58:57 UTC**, completado a las 08:11:30 UTC y con log `Guardados: 110`.
+- Run #266 (ID `51921224720`) fue el CI de un pull request, no una auditoría programada. No se usa como prueba de vida del cron.
+- La causa del falso positivo era `core/config.py` apuntando por defecto al repositorio viejo y el workflow `cerebro_cloud.yml` inyectando `REPO2_OWNER` / `REPO2_NAME` desde Secrets antiguos.
+
+### Corrección integrada
+
+Repositorio: [`nehuenaguirre00/cerebro-vigilancia-cloud`](https://github.com/nehuenaguirre00/cerebro-vigilancia-cloud).
+
+PR [#2](https://github.com/nehuenaguirre00/cerebro-vigilancia-cloud/pull/2) se fusionó el **2026-12-26** mediante commit `ad0ef50ffa65e70b1510156208120a6f7458f556`.
+
+Cambios incluidos:
+- Destino del auditor por defecto y en el workflow fijado en `nehuenaguirre2002/auditor`; deja de leer los Secrets legacy `REPO2_OWNER` y `REPO2_NAME`.
+- Inspector actualiza sus archivos de arquitectura a `main_auditor.py`, `core/supabase_dual.py`, `core/config.py` y normalizadores reales.
+- Consulta la última ejecución GitHub Actions cuyo evento sea `schedule`. No considera PR, CI o `workflow_dispatch` como señal de vida del cron del auditor.
+- El umbral es 45 minutos. Si no hay evidencia de ejecución programada o supera 45 minutos, genera alerta determinística.
+- Los logs incluyen el repo objetivo, antigüedad de cron y enlace al run relevante.
+- Prompt de Gemini y README alineados con el worker actual.
+- Se agregó CI y pruebas funcionales del caso donde un workflow_dispatch reciente no debe ocultar un schedule atrasado.
+
+Validaciones:
+- PR CI run #3, ID `51922343733`, concluyó **success** sobre el último commit de la rama.
+- Tras la fusión se creó CI push run #4, ID `51922426102`, sobre el merge commit; al último chequeo seguía `in_progress`, por lo que no declararlo todavía exitoso.
+- El job de Cerebro sobre `main` todavía no se reejecutó con el nuevo destino; el run #1433 fue anterior a la fusión y usó el código viejo.
+
+### Dependencia de acceso aún no verificada
+
+El workflow conserva `REPO2_TOKEN` como Secret. Su valor no es visible desde la integración GitHub, así que no se puede confirmar si el token actual de Actions tiene lectura de Actions, logs y contenidos en `nehuenaguirre2002/auditor`. La conexión GitHub usada para el repositorio Cerebro informa permiso `pull` sobre el nuevo auditor, suficiente para lectura desde el conector, pero no para escribir en el auditor.
+
+- Para monitorizar el repo, `REPO2_TOKEN` debe tener lectura de Actions y Contents sobre el nuevo auditor.
+- Si Cerebro debe crear PRs automáticos dentro de ese repositorio, el token también necesita `Contents: write` y `Pull requests: write`, y el usuario del token debe tener permiso de escritura en el auditor.
+- No pegar tokens en chat, PRs o archivos. Actualizar el Secret en GitHub Settings → Secrets and variables → Actions si el valor existente no tiene acceso al repositorio actual.
+
+### Verificación de extremo a extremo pendiente
+
+1. Confirmar CI push #4 exitoso.
+2. Ejecutar Cerebro desde `main` (manual o siguiente cron) y revisar que el log diga `Auditor vigente=nehuenaguirre2002/auditor`.
+3. Confirmar que lea la última corrida `schedule` del auditor #265 y calcule la antigüedad; si el cron sigue sin dispararse, debe emitir alerta solo cuando supere 45 minutos.
+4. Confirmar que no aparezca el falso mensaje de “auditor detenido hace 8 días” y que la telemetría GitHub no devuelva 401/403/404.
+5. La integración post-sync entre scraper y auditor sigue separada: PR auditor #2 y scraper #291 de la sección 16 continúan pendientes de fusión y configuración de `AUDITOR_DISPATCH_TOKEN`.
+
+La corrección de Cerebro ya está en `main`; la observabilidad real con Secrets y el disparo post-sync aún necesitan la prueba en producción.
+
