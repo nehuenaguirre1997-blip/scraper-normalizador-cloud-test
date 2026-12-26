@@ -6,7 +6,13 @@ import unittest
 import sqlite3
 from unittest.mock import patch
 
-from core.memoria_evolutiva import _fusionar_memorias, clasificar_error_scraping, registrar_error_recurrente
+from core.memoria_evolutiva import (
+    _fusionar_memorias,
+    calcular_fingerprint_motor_scrapers,
+    clasificar_error_scraping,
+    motivo_revalidacion_cuarentena,
+    registrar_error_recurrente,
+)
 from core import memoria_evolutiva
 from generador import radiografia
 from generador.sintetizador import REGLAS_SCRAPER_PROMPT
@@ -15,6 +21,42 @@ from generador.validador import auditar_db_prueba, validar_ean_gs1, verificar_so
 
 
 class EvolutionLearningTests(unittest.TestCase):
+    def test_engine_fingerprint_is_stable_and_changes_when_shared_file_changes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            os.makedirs(os.path.join(tmp, "core"))
+            path = os.path.join(tmp, "core", "engine.py")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("VERSION = 1")
+            first = calcular_fingerprint_motor_scrapers(tmp, ["core/engine.py"])
+            second = calcular_fingerprint_motor_scrapers(tmp, ["core/engine.py"])
+            self.assertEqual(first, second)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("VERSION = 2")
+            changed = calcular_fingerprint_motor_scrapers(tmp, ["core/engine.py"])
+            self.assertNotEqual(first, changed)
+
+    def test_legacy_quarantine_requires_minimum_age_before_revalidation(self):
+        from datetime import datetime, timedelta, timezone
+
+        now = datetime(2026, 12, 26, 1, 0, tzinfo=timezone.utc)
+        reciente = {"actualizado_en": (now - timedelta(hours=2)).isoformat()}
+        antigua = {"actualizado_en": (now - timedelta(hours=48)).isoformat()}
+        sin_fecha = {"motivo": "legacy"}
+        self.assertIsNone(motivo_revalidacion_cuarentena(reciente, "sha256:engine-v2", ahora=now))
+        self.assertEqual(
+            motivo_revalidacion_cuarentena(antigua, "sha256:engine-v2", ahora=now),
+            "CUARENTENA_LEGACY_REVALIDADA_POR_ANTIGUEDAD",
+        )
+        self.assertIsNone(motivo_revalidacion_cuarentena(sin_fecha, "sha256:engine-v2", ahora=now))
+
+    def test_versioned_quarantine_revalidates_only_after_shared_engine_changes(self):
+        registro = {"engine_fingerprint": "sha256:engine-v1"}
+        self.assertIsNone(motivo_revalidacion_cuarentena(registro, "sha256:engine-v1"))
+        self.assertEqual(
+            motivo_revalidacion_cuarentena(registro, "sha256:engine-v2"),
+            "MOTOR_COMPARTIDO_ACTUALIZADO",
+        )
+
     def test_merge_keeps_existing_platform_patterns(self):
         local = {
             "version": 2,

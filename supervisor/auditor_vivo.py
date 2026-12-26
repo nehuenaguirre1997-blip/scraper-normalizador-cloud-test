@@ -46,6 +46,24 @@ from supervisor.reparador import (
 )
 
 
+def _reiniciar_contadores_si_cambio_motor(
+    registro_auditoria: Dict[str, Any],
+    estado_reparacion: Dict[str, Any],
+) -> bool:
+    """Evita que rescates fallidos de una versión anterior bloqueen el motor nuevo."""
+    fingerprint = str(estado_reparacion.get("revalidacion_motor_fingerprint") or "").strip()
+    if not fingerprint or registro_auditoria.get("motor_fingerprint") == fingerprint:
+        return False
+
+    registro_auditoria["rescates"] = 0
+    registro_auditoria["fallos_reparacion"] = 0
+    registro_auditoria["sin_avance"] = 0
+    registro_auditoria["ultimo_attempt_rescatado"] = ""
+    registro_auditoria["motor_fingerprint"] = fingerprint
+    registro_auditoria["revalidado_motor_en"] = estado_reparacion.get("revalidacion_motor_en", "")
+    return True
+
+
 def _leer_cola_archivo(ruta: str, max_chars: int = 3500) -> str:
     if not os.path.exists(ruta):
         return ""
@@ -546,6 +564,12 @@ def ejecutar_bucle_auditor(
                         "ultimo_attempt_rescatado": "",
                     },
                 )
+                estado_revalidacion = obtener_estado_reparacion_scraper(dom)
+                if _reiniciar_contadores_si_cambio_motor(reg, estado_revalidacion):
+                    log_fn(
+                        f"[CUARENTENA REVALIDADA] {dom}: reiniciados los contadores "
+                        "de rescate para el motor compartido actualizado."
+                    )
                 reg["activo"] = pid > 0
                 delta = total - int(reg.get("ultimo_total", total))
                 reg["ultimo_total"] = total
@@ -575,7 +599,7 @@ def ejecutar_bucle_auditor(
                 else:
                     reg["sin_avance"] = int(reg.get("sin_avance", 0)) + 1
 
-                estado_reparacion = obtener_estado_reparacion_scraper(dom)
+                estado_reparacion = estado_revalidacion
                 pendiente_verificacion = bool(estado_reparacion.get("pendiente_verificacion"))
                 attempt_parche = str(estado_reparacion.get("attempt_id_parche") or "")
                 if pendiente_verificacion and attempt_id and attempt_id != attempt_parche:
