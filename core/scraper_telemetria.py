@@ -394,6 +394,12 @@ def reiniciar_historial_urls_para_corrida(db_path: str) -> int:
 
 
 def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
+    """
+    Evalúa el resultado sin sustituir métricas de calidad ausentes por filas brutas.
+
+    productos_delta sigue disponible como dato operativo, pero nunca demuestra
+    extracción válida. Si falta la medición de ingesta, el resultado es UNKNOWN.
+    """
     inicio = estado.get("db_inicio") or {}
     fin = estado.get("db_fin") or {}
     productos_inicio = inicio.get("productos")
@@ -403,61 +409,121 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
 
     delta_productos = None
     delta_urls = None
-    if isinstance(productos_inicio, int) and isinstance(productos_fin, int):
+    if isinstance(productos_inicio, int) and not isinstance(productos_inicio, bool) and isinstance(productos_fin, int) and not isinstance(productos_fin, bool):
         delta_productos = max(0, productos_fin - productos_inicio)
-    if isinstance(urls_inicio, int) and isinstance(urls_fin, int):
+    if isinstance(urls_inicio, int) and not isinstance(urls_inicio, bool) and isinstance(urls_fin, int) and not isinstance(urls_fin, bool):
         delta_urls = max(0, urls_fin - urls_inicio)
 
-    fin = estado.get("db_fin") or {}
     productos_validos_delta = fin.get("productos_ingesta_validos_nuevos")
-    if not isinstance(productos_validos_delta, int):
-        productos_validos_delta = fin.get("productos_ingesta_validos")
-    if not isinstance(productos_validos_delta, int):
+    if not isinstance(productos_validos_delta, int) or isinstance(productos_validos_delta, bool) or productos_validos_delta < 0:
         productos_validos_delta = None
 
-    anomalia = ""
+    if productos_validos_delta is None:
+        estado_medicion = "UNKNOWN"
+    elif productos_validos_delta == 0:
+        estado_medicion = "KNOWN_ZERO"
+    else:
+        estado_medicion = "KNOWN_POSITIVE"
+
     http = estado.get("http") or {}
     requests_n = int(http.get("requests") or 0)
-    progreso = estado.get("progreso_scraper") or {}
-    guardadas_en_log = progreso.get("guardadas")
-    if not isinstance(guardadas_en_log, int):
-        guardadas_en_log = None
+    anomalia = ""
+    status = str(estado.get("status") or "")
 
-    cantidad_evaluada = (
-        productos_validos_delta
-        if productos_validos_delta is not None else delta_productos
-    )
-    sin_productos = (
-        cantidad_evaluada == 0
-        or (cantidad_evaluada is None and guardadas_en_log == 0)
-    )
-    if estado.get("status") == "failed":
+    if status == "failed":
         anomalia = "SCRAPER_EXIT_ERROR"
-    elif estado.get("status") == "interrupted":
+    elif status == "interrupted":
         anomalia = ""
-    elif estado.get("status") == "completed" and requests_n == 0:
+    elif status == "completed" and requests_n == 0:
         anomalia = "COMPLETED_WITHOUT_HTTP_REQUESTS"
-    elif estado.get("status") == "completed" and requests_n > 0 and sin_productos:
-        anomalia = (
-            "COMPLETED_WITHOUT_VALID_PRODUCTS"
-            if productos_validos_delta is not None
-            else "COMPLETED_WITHOUT_PRODUCTS"
-        )
-    elif estado.get("status") == "completed" and delta_urls is not None and delta_urls >= 30 and sin_productos:
-        anomalia = (
-            "FINISHED_WITHOUT_VALID_PRODUCTS"
-            if productos_validos_delta is not None
-            else "FINISHED_WITHOUT_PRODUCTS"
-        )
-    elif estado.get("status") == "completed" and delta_urls is not None and delta_urls >= 100 and cantidad_evaluada is not None and cantidad_evaluada < 3:
-        anomalia = (
-            "VERY_LOW_VALID_PRODUCT_YIELD"
-            if productos_validos_delta is not None
-            else "VERY_LOW_PRODUCT_YIELD"
-        )
+    elif status == "completed" and requests_n > 0 and estado_medicion == "KNOWN_ZERO":
+        anomalia = "COMPLETED_WITHOUT_VALID_PRODUCTS"
+    elif (
+        status == "completed"
+        and delta_urls is not None
+        and delta_urls >= 100
+        and estado_medicion == "KNOWN_POSITIVE"
+        and productos_validos_delta < 3
+    ):
+        anomalia = "VERY_LOW_VALID_PRODUCT_YIELD"
+
     return {
         "productos_delta": delta_productos,
         "productos_validos_delta": productos_validos_delta,
         "urls_delta": delta_urls,
+        "estado_medicion_calidad": estado_medicion,
         "anomalia": anomalia,
     }
+
+
+def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, str]:
+    """Persiste una fila por intento. El fallo del ledger no interrumpe el scraper."""
+    attempt_id = str(estado.get("attempt_id") or "").strip()
+    domain = str(estado.get("domain") or "").strip()
+    if not attempt_id or not domain:
+        return False, "Falta attempt_id o domain; no se crea una fila incompleta."
+
+    try:
+        from datetime import datetime
+
+        from core.supabase_sync import obtener_cliente_supabase
+
+        cliente = obtener_cliente_supabase()
+        if cliente is None:
+            return False, "Supabase no disponible."
+        rendimiento = evaluar_rendimiento_intento(estado)
+        db_fin = estado.get("db_fin") or {}
+        http = estado.get("http") or {}
+        inicio = str(estado.get("started_at") or "")
+        fin = str(estado.get("finished_at") or "")
+        duracion = None
+        try:
+            inicio_dt = datetime.fromisoformat(inicio.replace("Z", "+00:00"))
+            fin_dt = datetime.fromisoformat(fin.replace("Z", "+00:00"))
+            duracion = max(0.0, (fin_dt - inicio_dt).total_seconds())
+        except (TypeError, ValueError):
+            pass
+
+        fila = {
+            "attempt_id": attempt_id,
+            "run_id": str(estado.get("run_id") or ""),
+            "domain_name": domain,
+            "script_name": str(estado.get("script") or ""),
+            "scraper_sha256": str(estado.get("scraper_sha256") or "") or None,
+            "started_at": inicio or None,
+            "finished_at": fin or None,
+            "status": str(estado.get("status") or "unknown"),
+            "exit_code": estado.get("exit_code"),
+            "duration_seconds": duracion,
+            "http_requests": int(http.get("requests") or 0),
+            "http_2xx": int(http.get("http_2xx") or 0),
+            "http_4xx": int(http.get("http_4xx") or 0),
+            "http_5xx": int(http.get("http_5xx") or 0),
+            "http_exceptions": int(http.get("exceptions") or 0),
+            "html_responses": int(http.get("html_responses") or 0),
+            "product_candidates": int(http.get("product_candidates") or 0),
+            "sqlite_rows_delta": rendimiento.get("productos_delta"),
+            "urls_delta": rendimiento.get("urls_delta"),
+            "products_ingest_valid": db_fin.get("productos_ingesta_validos_nuevos"),
+            "products_catalog_valid": db_fin.get("productos_catalogo_validos_nuevos"),
+            "products_ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
+            "new_unique_ean_confirmed": None,  # Requires rowid-range reconciliation during Supabase sync.
+            "rows_evaluated": db_fin.get("filas_nuevas_evaluadas"),
+            "quality_measurement": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
+            "quality_metrics": {
+                "ingest_valid": db_fin.get("productos_ingesta_validos_nuevos"),
+                "catalog_valid": db_fin.get("productos_catalogo_validos_nuevos"),
+                "ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
+                "rows_evaluated": db_fin.get("filas_nuevas_evaluadas"),
+                "measurement_status": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
+            },
+            "http_metrics": dict(http),
+            "error_text": str(estado.get("error") or "")[:1200] or None,
+            "updated_at": datetime.now().astimezone().isoformat(),
+        }
+        cliente.table("scraper_attempts").upsert(
+            fila, on_conflict="attempt_id", returning="minimal"
+        ).execute()
+        return True, "OK"
+    except Exception as exc:
+        return False, f"{type(exc).__name__}: {str(exc)[:220]}"

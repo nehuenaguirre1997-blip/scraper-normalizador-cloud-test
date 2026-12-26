@@ -199,19 +199,19 @@ def diagnosticar_terminales(
             productos_validos_delta = None
         http = telemetria.get("http") or {}
         requests_http = int(http.get("requests") or 0)
+        estado_medicion = (
+            "KNOWN_ZERO" if productos_validos_delta == 0
+            else "KNOWN_POSITIVE" if isinstance(productos_validos_delta, int)
+            and not isinstance(productos_validos_delta, bool)
+            else "UNKNOWN"
+        )
 
         anomalia = ""
         estado_ejecucion = str(telemetria.get("status") or "")
-        # Priorizar filas nuevas que pasan la puerta de calidad de ingesta.
-        # El crecimiento bruto puede estar compuesto íntegramente por EAN inválidos.
-        cantidad_evaluada = (
-            productos_validos_delta
-            if productos_validos_delta is not None else productos_delta
-        )
-        sin_guardadas = (
-            cantidad_evaluada == 0
-            or (cantidad_evaluada is None and guardadas_log == 0)
-        )
+        # Las filas SQLite y el log "Guardadas" son métricas operativas, no
+        # evidencia de calidad. Solo una medición explícita puede disparar
+        # rescates por cero/bajo rendimiento.
+        cantidad_evaluada = productos_validos_delta
 
         if telemetria:
             if estado_ejecucion == "failed":
@@ -221,25 +221,24 @@ def diagnosticar_terminales(
                 )
             elif estado_ejecucion == "running" and pid == 0:
                 anomalia = "SCRAPER_PROCESO_INTERRUMPIDO_SIN_RESUMEN"
-            elif estado_ejecucion == "running" and urls_delta is not None:
-                if urls_delta >= 50 and sin_guardadas:
-                    tipo = "productos válidos" if productos_validos_delta is not None else "productos"
+            elif estado_ejecucion == "running" and urls_delta is not None and estado_medicion != "UNKNOWN":
+                if urls_delta >= 50 and estado_medicion == "KNOWN_ZERO":
                     anomalia = (
-                        f"CERO_GUARDADAS_EN_CORRIDA ({urls_delta} URLs nuevas; "
-                        f"0 {tipo}; {productos_delta} filas brutas)"
+                        f"CERO_PRODUCTOS_VALIDOS_EN_CORRIDA ({urls_delta} URLs nuevas; "
+                        f"0 productos que pasan ingesta; {productos_delta} filas brutas)"
                     )
                 elif urls_delta >= 120 and cantidad_evaluada is not None and cantidad_evaluada < 3:
-                    tipo = "productos válidos" if productos_validos_delta is not None else "filas nuevas"
                     anomalia = (
-                        f"RENDIMIENTO_MUY_BAJO ({urls_delta} URLs; "
-                        f"{cantidad_evaluada} {tipo}; {productos_delta} filas brutas)"
+                        f"RENDIMIENTO_VALIDO_MUY_BAJO ({urls_delta} URLs; "
+                        f"{cantidad_evaluada} productos que pasan ingesta; {productos_delta} filas brutas)"
                     )
             elif estado_ejecucion == "completed":
                 anomalia_eval = str(rendimiento.get("anomalia") or "")
                 if anomalia_eval:
                     anomalia = (
                         f"{anomalia_eval} (URLs nuevas={urls_delta}; filas nuevas={productos_delta}; "
-                        f"guardadas_log={guardadas_log}; HTTP={requests_http})"
+                        f"productos_ingesta_validos={productos_validos_delta}; "
+                        f"medición={estado_medicion}; HTTP={requests_http})"
                     )
                 elif requests_http == 0:
                     anomalia = "SCRAPER_SIN_PETICIONES_HTTP"
@@ -578,7 +577,7 @@ def ejecutar_bucle_auditor(
                 productos_validos_delta = item.get("productos_validos_delta")
                 urls_delta = item.get("urls_delta")
                 guardadas_log = (telemetria.get("progreso_scraper") or {}).get("guardadas")
-                if isinstance(productos_validos_delta, int):
+                if isinstance(productos_validos_delta, int) and not isinstance(productos_validos_delta, bool):
                     if reg.get("ultimo_attempt_calidad") != attempt_id:
                         delta_validos = max(0, productos_validos_delta)
                     else:
@@ -592,18 +591,24 @@ def ejecutar_bucle_auditor(
                     hubo_extraccion = delta_validos > 0
                 else:
                     delta_validos = None
-                    hubo_extraccion = delta > 0
-                if hubo_extraccion:
+                    # No convertir telemetría ausente ni filas brutas en éxito/fracaso.
+                    hubo_extraccion = None
+                    if estado_ejecucion in {"running", "completed"}:
+                        log_fn(
+                            f"[MEDICIÓN DESCONOCIDA] {dom}: faltan métricas de calidad para "
+                            f"attempt_id={attempt_id}; no se reinician ni incrementan contadores."
+                        )
+                if hubo_extraccion is True:
                     reg["sin_avance"] = 0
                     reg["fallos_reparacion"] = 0
-                else:
+                elif hubo_extraccion is False:
                     reg["sin_avance"] = int(reg.get("sin_avance", 0)) + 1
 
                 estado_reparacion = estado_revalidacion
                 pendiente_verificacion = bool(estado_reparacion.get("pendiente_verificacion"))
                 attempt_parche = str(estado_reparacion.get("attempt_id_parche") or "")
                 if pendiente_verificacion and attempt_id and attempt_id != attempt_parche:
-                    if hubo_extraccion:
+                    if hubo_extraccion is True:
                         estado_reparacion = registrar_resultado_reparacion_scraper(
                             dom,
                             "MEJORO",
@@ -618,7 +623,7 @@ def ejecutar_bucle_auditor(
                             f"[REPARACIÓN VERIFICADA] {dom}: el parser corregido produjo "
                             f"{delta_validos if delta_validos is not None else productos_delta} productos válidos."
                         )
-                    elif anomalia:
+                    elif hubo_extraccion is False and anomalia:
                         estado_reparacion = registrar_resultado_reparacion_scraper(
                             dom,
                             "SIN_MEJORA",
@@ -644,7 +649,7 @@ def ejecutar_bucle_auditor(
                             continue
 
                 motivo_rescate = anomalia
-                if not motivo_rescate and reg["sin_avance"] >= CICLOS_ESTANCAMIENTO_RESCATE and pid > 0:
+                if not motivo_rescate and hubo_extraccion is False and reg["sin_avance"] >= CICLOS_ESTANCAMIENTO_RESCATE and pid > 0:
                     motivo_rescate = (
                         f"ESTANCAMIENTO_SIN_PRODUCTOS_VALIDOS: "
                         f"+{delta_validos if delta_validos is not None else delta} productos válidos "

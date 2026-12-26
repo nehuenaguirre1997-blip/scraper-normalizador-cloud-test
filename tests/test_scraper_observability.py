@@ -20,7 +20,7 @@ from supervisor.reparador import probar_extractor_con_evidencia
 
 
 class ScraperObservabilityTests(unittest.TestCase):
-    def test_empty_completed_crawl_is_detected_even_with_historical_products(self):
+    def test_empty_completed_crawl_without_quality_measurement_is_unknown(self):
         estado = {
             "status": "completed",
             "exit_code": 0,
@@ -32,9 +32,10 @@ class ScraperObservabilityTests(unittest.TestCase):
         resultado = evaluar_rendimiento_intento(estado)
         self.assertEqual(resultado["productos_delta"], 0)
         self.assertEqual(resultado["urls_delta"], 90)
-        self.assertEqual(resultado["anomalia"], "COMPLETED_WITHOUT_PRODUCTS")
+        self.assertEqual(resultado["estado_medicion_calidad"], "UNKNOWN")
+        self.assertEqual(resultado["anomalia"], "")
 
-    def test_positive_guardadas_counter_does_not_mask_zero_database_growth(self):
+    def test_positive_guardadas_counter_does_not_replace_missing_quality_measurement(self):
         estado = {
             "status": "completed",
             "exit_code": 0,
@@ -45,9 +46,10 @@ class ScraperObservabilityTests(unittest.TestCase):
         }
         resultado = evaluar_rendimiento_intento(estado)
         self.assertEqual(resultado["productos_delta"], 0)
-        self.assertEqual(resultado["anomalia"], "COMPLETED_WITHOUT_PRODUCTS")
+        self.assertEqual(resultado["estado_medicion_calidad"], "UNKNOWN")
+        self.assertEqual(resultado["anomalia"], "")
 
-    def test_active_scraper_zero_sqlite_growth_is_detected_despite_guardadas_log(self):
+    def test_active_scraper_with_missing_quality_measurement_is_not_misclassified(self):
         estado = {
             "domain": "store.example.com.ar",
             "attempt_id": "try-running-1",
@@ -68,8 +70,9 @@ class ScraperObservabilityTests(unittest.TestCase):
         }), patch("supervisor.auditor_vivo.inspeccionar_db_solo_lectura", return_value=stats):
             reporte = diagnosticar_terminales({"store.example.com.ar": 123}, {})
         self.assertEqual(len(reporte), 1)
-        self.assertIn("CERO_GUARDADAS_EN_CORRIDA", reporte[0]["anomalia"])
+        self.assertEqual(reporte[0]["anomalia"], "")
         self.assertEqual(reporte[0]["productos_delta"], 0)
+        self.assertIsNone(reporte[0]["productos_validos_delta"])
 
 
     def test_raw_row_growth_with_zero_valid_products_is_a_failure(self):
@@ -285,7 +288,7 @@ class ScraperObservabilityTests(unittest.TestCase):
             self.assertTrue(resultado["ok"])
             self.assertEqual(resultado["productos_validos"], 1)
 
-    def test_auditor_detects_completed_scraper_absent_from_active_pid_map(self):
+    def test_completed_scraper_without_quality_measurement_is_unknown(self):
         estado = {
             "domain": "store.example.com.ar",
             "attempt_id": "try-123",
@@ -308,7 +311,8 @@ class ScraperObservabilityTests(unittest.TestCase):
         }), patch("supervisor.auditor_vivo.inspeccionar_db_solo_lectura", return_value=stats):
             reporte = diagnosticar_terminales({}, {})
         self.assertEqual(len(reporte), 1)
-        self.assertIn("COMPLETED_WITHOUT_PRODUCTS", reporte[0]["anomalia"])
+        self.assertEqual(reporte[0]["anomalia"], "")
+        self.assertIsNone(reporte[0]["productos_validos_delta"])
         self.assertEqual(reporte[0]["attempt_id"], "try-123")
 
     def test_quarantine_is_persisted_and_removes_store_from_execution_queue(self):
