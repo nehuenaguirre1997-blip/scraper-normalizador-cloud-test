@@ -165,8 +165,13 @@ def registrar_revalidacion_scraper_cuarentena(
 
 
 DEFAULT_MEMORIA: Dict[str, Any] = {
-    "version": 3,
+    "version": 4,
+    # Historical count: earlier versions incremented this after only a smoke test.
     "total_exitos": 0,
+    "legacy_total_exitos_smoke": 0,
+    # Only COMPLETE production attempts with known quality and useful outcomes
+    # increment this counter.
+    "total_exitos_confirmados": 0,
     "plataformas": {},
     "patrones_globales": [],
     "anti_patrones": {},
