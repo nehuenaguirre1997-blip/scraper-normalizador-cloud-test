@@ -33,6 +33,10 @@ class FakeAttemptQuery:
         self.pending_update = dict(payload)
         return self
 
+    def upsert(self, payload, **_kwargs):
+        self.client.upserted.append(dict(payload))
+        return self
+
     def execute(self):
         if self.pending_update is not None:
             attempt_id = self.filters.get("attempt_id")
