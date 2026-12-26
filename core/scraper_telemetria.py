@@ -5,7 +5,7 @@ import os
 import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import unquote, urlsplit, urlunsplit
 
 
 def normalizar_dominio(dominio: str) -> str:
@@ -124,6 +124,11 @@ def cargar_evidencias_html(
             "content_type": str(item.get("content_type") or ""),
             "product_candidate": bool(item.get("product_candidate")),
             "product_jsonld": int(item.get("product_jsonld") or 0),
+            "product_microdata": int(item.get("product_microdata") or 0),
+            "product_meta": int(item.get("product_meta") or 0),
+            "ean_like_values": int(item.get("ean_like_values") or 0),
+            "h1": str(item.get("h1") or ""),
+            "title": str(item.get("title") or ""),
             "html_chars": int(item.get("html_chars") or len(html)),
             "html": html[:max_chars],
         })
@@ -140,8 +145,189 @@ def limpiar_url_para_log(url: str) -> str:
         return str(url or "")[:300]
 
 
+
+_SEGMENTOS_NO_PRODUCTO = {
+    "mi-cuenta", "my-account", "myaccount", "account", "cuenta", "login",
+    "logout", "register", "registro", "contacto", "contact", "ayuda", "help",
+    "oferta", "ofertas", "offers", "sale", "blog", "noticias", "news",
+    "carrito", "cart", "checkout", "pedido", "orders", "wishlist",
+    "lista-de-regalos", "regalos", "gift-list", "search", "busqueda",
+    "category", "categoria", "categorias", "collection", "collections",
+    "tag", "tags", "marca", "marcas",
+}
+
+
+def url_excluida_producto(url: str) -> bool:
+    """Evita que páginas institucionales, cuentas, listados y navegación sean fichas."""
+    try:
+        segmentos = [
+            unquote(parte).strip().lower()
+            for parte in urlsplit(str(url or "")).path.split("/")
+            if parte.strip()
+        ]
+    except ValueError:
+        return True
+    return any(
+        segmento in _SEGMENTOS_NO_PRODUCTO
+        or segmento.startswith(("mi-cuenta-", "my-account-", "contacto-"))
+        for segmento in segmentos
+    )
+
+
+def es_candidata_producto(
+    url: str,
+    *,
+    product_jsonld: int = 0,
+    product_microdata: int = 0,
+    product_meta: int = 0,
+    ean_like_values: int = 0,
+    h1: str = "",
+    http_status: int = 200,
+) -> bool:
+    """Clasifica fichas con evidencia estructurada o una ruta explícita de producto.
+
+    Un EAN y un H1 aislados no bastan: aparecen también en home, listados,
+    contacto, blog y páginas de cuenta.
+    """
+    try:
+        status = int(http_status)
+        path = unquote(urlsplit(str(url or "")).path).lower()
+    except (TypeError, ValueError):
+        return False
+    if status < 200 or status >= 300 or not path or url_excluida_producto(url):
+        return False
+
+    segmentos = [s for s in path.split("/") if s]
+    if not segmentos:
+        return False
+
+    ruta_producto = bool(re.search(
+        r"/(?:producto|productos|product|products|articulo|articulos|item|p)/[^/]+"
+        r"|/(?:producto|product|articulo)-[^/]+",
+        path,
+        re.IGNORECASE,
+    ))
+    tiene_schema_producto = (
+        int(product_jsonld or 0) > 0
+        or int(product_microdata or 0) > 0
+        or int(product_meta or 0) > 0
+    )
+    tiene_h1 = bool(str(h1 or "").strip())
+    tiene_ean = int(ean_like_values or 0) > 0
+
+    if ruta_producto:
+        return tiene_h1 or tiene_schema_producto or tiene_ean
+    return len(segmentos) >= 1 and tiene_schema_producto and tiene_h1 and tiene_ean
+
+
+def contar_productos_validos_desde_rowid(
+    db_path: str,
+    rowid_desde: Optional[int],
+    dominio_origen: str = "",
+) -> Dict[str, Optional[int]]:
+    """Cuenta solo filas nuevas y separa calidad de ingesta de calidad de catálogo."""
+    resultado: Dict[str, Optional[int]] = {
+        "productos_ingesta_validos_nuevos": None,
+        "productos_catalogo_validos_nuevos": None,
+        "productos_rechazados_ingesta_nuevos": None,
+        "filas_nuevas_evaluadas": None,
+    }
+    if not db_path or not os.path.isfile(db_path) or not isinstance(rowid_desde, int):
+        return resultado
+
+    conexion = None
+    try:
+        import sqlite3
+        from core.validacion_producto import (
+            limpiar_campos_secundarios,
+            validar_producto_catalogo,
+            validar_producto_ingesta,
+        )
+
+        uri = "file:" + str(Path(db_path).resolve()) + "?mode=ro"
+        conexion = sqlite3.connect(uri, uri=True, timeout=3.0)
+        columnas = {
+            fila[1] for fila in conexion.execute("PRAGMA table_info(productos)").fetchall()
+        }
+        if not {"ean", "nombre"}.issubset(columnas):
+            return resultado
+
+        def columna_o_vacio(nombre: str) -> str:
+            return f'COALESCE("{nombre}", \'\')' if nombre in columnas else "''"
+
+        consulta = (
+            "SELECT rowid, "
+            + ", ".join(
+                columna_o_vacio(nombre)
+                for nombre in ("ean", "nombre", "marca", "cat1", "cat2", "precio", "url")
+            )
+            + " FROM productos WHERE rowid > ? ORDER BY rowid"
+        )
+        filas = conexion.execute(consulta, (rowid_desde,)).fetchall()
+        ingesta_validos = 0
+        catalogo_validos = 0
+        rechazados = 0
+
+        for _rowid, ean, nombre, marca, cat1, cat2, precio, url in filas:
+            producto = {
+                "ean": str(ean or "").strip(),
+                "nombre": str(nombre or "").strip(),
+                "marca": marca,
+                "cat1": cat1,
+                "cat2": cat2,
+                "precio": precio,
+                "url": str(url or "").strip(),
+            }
+            saneados = limpiar_campos_secundarios(
+                {
+                    "nombre": producto["nombre"],
+                    "marca": producto["marca"],
+                    "cat1": producto["cat1"],
+                    "cat2": producto["cat2"],
+                    "url": producto["url"],
+                },
+                tienda_origen=dominio_origen,
+                dominio_origen=dominio_origen,
+            )
+            producto.update({
+                "marca": saneados["marca"],
+                "cat1": saneados["cat1"],
+                "cat2": saneados["cat2"],
+            })
+            ok_ingesta, _motivos_ingesta = validar_producto_ingesta(producto)
+            if ok_ingesta:
+                ingesta_validos += 1
+                ok_catalogo, _motivos_catalogo = validar_producto_catalogo(
+                    producto,
+                    tienda_origen=dominio_origen,
+                    dominio_origen=dominio_origen,
+                )
+                if ok_catalogo:
+                    catalogo_validos += 1
+            else:
+                rechazados += 1
+
+        resultado.update({
+            "productos_ingesta_validos_nuevos": ingesta_validos,
+            "productos_catalogo_validos_nuevos": catalogo_validos,
+            "productos_rechazados_ingesta_nuevos": rechazados,
+            "filas_nuevas_evaluadas": len(filas),
+        })
+        return resultado
+    except Exception as exc:
+        resultado["error_calidad"] = f"{type(exc).__name__}: {str(exc)[:180]}"
+        return resultado
+    finally:
+        if conexion is not None:
+            conexion.close()
+
+
 def contar_productos_y_urls(db_path: str) -> Dict[str, Optional[int]]:
-    resultado: Dict[str, Optional[int]] = {"productos": None, "urls_visitadas": None}
+    resultado: Dict[str, Optional[int]] = {
+        "productos": None,
+        "urls_visitadas": None,
+        "rowid_max": None,
+    }
     if not db_path or not os.path.isfile(db_path):
         return resultado
     try:
@@ -159,6 +345,8 @@ def contar_productos_y_urls(db_path: str) -> Dict[str, Optional[int]]:
             resultado["productos"] = int(
                 conexion.execute("SELECT COUNT(*) FROM productos").fetchone()[0]
             )
+            max_rowid = conexion.execute("SELECT MAX(rowid) FROM productos").fetchone()[0]
+            resultado["rowid_max"] = int(max_rowid or 0)
         if "urls_visitadas" in tablas:
             resultado["urls_visitadas"] = int(
                 conexion.execute("SELECT COUNT(*) FROM urls_visitadas").fetchone()[0]
@@ -220,6 +408,13 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
     if isinstance(urls_inicio, int) and isinstance(urls_fin, int):
         delta_urls = max(0, urls_fin - urls_inicio)
 
+    fin = estado.get("db_fin") or {}
+    productos_validos_delta = fin.get("productos_ingesta_validos_nuevos")
+    if not isinstance(productos_validos_delta, int):
+        productos_validos_delta = fin.get("productos_ingesta_validos")
+    if not isinstance(productos_validos_delta, int):
+        productos_validos_delta = None
+
     anomalia = ""
     http = estado.get("http") or {}
     requests_n = int(http.get("requests") or 0)
@@ -228,11 +423,13 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
     if not isinstance(guardadas_en_log, int):
         guardadas_en_log = None
 
-    # "Guardadas" may count repeated discoveries/updates. A measured zero
-    # delta in SQLite is authoritative and must not be masked by that log.
+    cantidad_evaluada = (
+        productos_validos_delta
+        if productos_validos_delta is not None else delta_productos
+    )
     sin_productos = (
-        delta_productos == 0
-        or (delta_productos is None and guardadas_en_log == 0)
+        cantidad_evaluada == 0
+        or (cantidad_evaluada is None and guardadas_en_log == 0)
     )
     if estado.get("status") == "failed":
         anomalia = "SCRAPER_EXIT_ERROR"
@@ -241,13 +438,26 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
     elif estado.get("status") == "completed" and requests_n == 0:
         anomalia = "COMPLETED_WITHOUT_HTTP_REQUESTS"
     elif estado.get("status") == "completed" and requests_n > 0 and sin_productos:
-        anomalia = "COMPLETED_WITHOUT_PRODUCTS"
+        anomalia = (
+            "COMPLETED_WITHOUT_VALID_PRODUCTS"
+            if productos_validos_delta is not None
+            else "COMPLETED_WITHOUT_PRODUCTS"
+        )
     elif estado.get("status") == "completed" and delta_urls is not None and delta_urls >= 30 and sin_productos:
-        anomalia = "FINISHED_WITHOUT_PRODUCTS"
-    elif estado.get("status") == "completed" and delta_urls is not None and delta_urls >= 100 and delta_productos is not None and delta_productos < 3 and (guardadas_en_log in (None, 0)):
-        anomalia = "VERY_LOW_PRODUCT_YIELD"
+        anomalia = (
+            "FINISHED_WITHOUT_VALID_PRODUCTS"
+            if productos_validos_delta is not None
+            else "FINISHED_WITHOUT_PRODUCTS"
+        )
+    elif estado.get("status") == "completed" and delta_urls is not None and delta_urls >= 100 and cantidad_evaluada is not None and cantidad_evaluada < 3:
+        anomalia = (
+            "VERY_LOW_VALID_PRODUCT_YIELD"
+            if productos_validos_delta is not None
+            else "VERY_LOW_PRODUCT_YIELD"
+        )
     return {
         "productos_delta": delta_productos,
+        "productos_validos_delta": productos_validos_delta,
         "urls_delta": delta_urls,
         "anomalia": anomalia,
     }

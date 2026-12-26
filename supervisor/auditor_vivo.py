@@ -33,6 +33,7 @@ from core.scraper_telemetria import (
     ultimo_estado_por_dominio,
     evaluar_rendimiento_intento,
     cargar_evidencias_html,
+    contar_productos_validos_desde_rowid,
 )
 from generador.radiografia import registrar_fallo_sensor
 from core.telegram_notifier import tg_enviar_mensaje
@@ -92,7 +93,11 @@ def obtener_muestras_dominio(dominio: str) -> List[Dict[str, Any]]:
     return []
 
 
-def inspeccionar_db_solo_lectura(db_path: str) -> Dict[str, Any]:
+def inspeccionar_db_solo_lectura(
+    db_path: str,
+    rowid_desde: Optional[int] = None,
+    dominio_origen: str = "",
+) -> Dict[str, Any]:
     if not os.path.exists(db_path):
         return {"existe": False, "total": 0, "visitadas": 0, "segundos_sin_escribir": -1}
     try:
@@ -112,12 +117,18 @@ def inspeccionar_db_solo_lectura(db_path: str) -> Dict[str, Any]:
         except sqlite3.Error:
             pass
         conn.close()
+        calidad = contar_productos_validos_desde_rowid(
+            db_path,
+            rowid_desde,
+            dominio_origen=dominio_origen,
+        )
         return {
             "existe": True,
             "total": total,
             "visitadas": visitadas,
             "segundos_sin_escribir": seg_inactivo,
             "marcas_genericas": genericas,
+            **calidad,
         }
     except Exception as e:
         return {"existe": True, "total": -1, "visitadas": -1, "error": str(e)}
@@ -139,15 +150,18 @@ def diagnosticar_terminales(
     for dom in sorted(dominios):
         pid = activos.get(dom, 0)
         db_path = os.path.join(OUT_DIR, f"datos_{slug_dominio(dom)}.db")
-        stats = inspeccionar_db_solo_lectura(db_path)
+        telemetria = estados_telemetria.get(quitar_www(dom), {})
+        db_inicio = telemetria.get("db_inicio") or {}
+        stats = inspeccionar_db_solo_lectura(
+            db_path,
+            rowid_desde=db_inicio.get("rowid_max"),
+            dominio_origen=dom,
+        )
         total = int(stats.get("total", 0))
         visitadas = int(stats.get("visitadas", 0))
         genericas = int(stats.get("marcas_genericas", 0))
         inactivo = int(stats.get("segundos_sin_escribir", -1))
-
-        telemetria = estados_telemetria.get(quitar_www(dom), {})
         rendimiento = evaluar_rendimiento_intento(telemetria) if telemetria else {}
-        db_inicio = telemetria.get("db_inicio") or {}
         progreso_scraper = telemetria.get("progreso_scraper") or {}
         total_inicio = db_inicio.get("productos")
         visitadas_inicio = db_inicio.get("urls_visitadas")
@@ -160,16 +174,25 @@ def diagnosticar_terminales(
             if isinstance(visitadas_inicio, int) and visitadas >= 0 else rendimiento.get("urls_delta")
         )
         guardadas_log = progreso_scraper.get("guardadas")
+        productos_validos_delta = stats.get("productos_ingesta_validos_nuevos")
+        if not isinstance(productos_validos_delta, int):
+            productos_validos_delta = rendimiento.get("productos_validos_delta")
+        if not isinstance(productos_validos_delta, int):
+            productos_validos_delta = None
         http = telemetria.get("http") or {}
         requests_http = int(http.get("requests") or 0)
 
         anomalia = ""
         estado_ejecucion = str(telemetria.get("status") or "")
-        # A positive scraper log counter is not proof of new persisted rows.
-        # If SQLite confirms zero growth, still raise the anomaly.
+        # Priorizar filas nuevas que pasan la puerta de calidad de ingesta.
+        # El crecimiento bruto puede estar compuesto íntegramente por EAN inválidos.
+        cantidad_evaluada = (
+            productos_validos_delta
+            if productos_validos_delta is not None else productos_delta
+        )
         sin_guardadas = (
-            productos_delta == 0
-            or (productos_delta is None and guardadas_log == 0)
+            cantidad_evaluada == 0
+            or (cantidad_evaluada is None and guardadas_log == 0)
         )
 
         if telemetria:
@@ -182,9 +205,17 @@ def diagnosticar_terminales(
                 anomalia = "SCRAPER_PROCESO_INTERRUMPIDO_SIN_RESUMEN"
             elif estado_ejecucion == "running" and urls_delta is not None:
                 if urls_delta >= 50 and sin_guardadas:
-                    anomalia = f"CERO_GUARDADAS_EN_CORRIDA ({urls_delta} URLs nuevas; 0 productos)"
-                elif urls_delta >= 120 and productos_delta is not None and productos_delta < 3 and guardadas_log in (None, 0):
-                    anomalia = f"RENDIMIENTO_MUY_BAJO ({urls_delta} URLs; {productos_delta} filas nuevas)"
+                    tipo = "productos válidos" if productos_validos_delta is not None else "productos"
+                    anomalia = (
+                        f"CERO_GUARDADAS_EN_CORRIDA ({urls_delta} URLs nuevas; "
+                        f"0 {tipo}; {productos_delta} filas brutas)"
+                    )
+                elif urls_delta >= 120 and cantidad_evaluada is not None and cantidad_evaluada < 3:
+                    tipo = "productos válidos" if productos_validos_delta is not None else "filas nuevas"
+                    anomalia = (
+                        f"RENDIMIENTO_MUY_BAJO ({urls_delta} URLs; "
+                        f"{cantidad_evaluada} {tipo}; {productos_delta} filas brutas)"
+                    )
             elif estado_ejecucion == "completed":
                 anomalia_eval = str(rendimiento.get("anomalia") or "")
                 if anomalia_eval:
@@ -215,6 +246,8 @@ def diagnosticar_terminales(
                 "guardadas": total,
                 "visitadas": visitadas,
                 "productos_delta": productos_delta,
+                "productos_validos_delta": productos_validos_delta,
+                "productos_rechazados_delta": stats.get("productos_rechazados_ingesta_nuevos"),
                 "urls_delta": urls_delta,
                 "segundos_sin_escribir": inactivo,
                 "attempt_id": str(telemetria.get("attempt_id") or ""),
@@ -353,7 +386,20 @@ def _rescatar_scraper(
                 dominio,
                 evidencias_html,
             )
-            if smoke.get("evaluado") and not smoke.get("ok"):
+            if not smoke.get("evaluado"):
+                with open(ruta_sc, "w", encoding="utf-8") as f:
+                    f.write(codigo_anterior)
+                rechazos.append(
+                    f"{solucion.titulo}: smoke-test no evaluable ({smoke.get('motivo', '')})"
+                )
+                log_fn(
+                    f"[GEMINI ROLLBACK SIN EVIDENCIA] {dominio} | {solucion.titulo} | "
+                    f"{smoke.get('motivo', 'no hay fichas de producto verificables')}. "
+                    "No se relanza un scraper con un parche que no pudo probarse."
+                )
+                return False
+
+            if not smoke.get("ok"):
                 with open(ruta_sc, "w", encoding="utf-8") as f:
                     f.write(codigo_anterior)
                 rechazos.append(
@@ -366,18 +412,11 @@ def _rescatar_scraper(
                 )
                 continue
 
-            if smoke.get("evaluado"):
-                log_fn(
-                    f"[GEMINI SMOKE TEST OK] {dominio}: "
-                    f"{smoke.get('productos_validos', 0)} productos válidos "
-                    f"en {smoke.get('muestras', 0)} HTML capturados."
-                )
-            else:
-                log_fn(
-                    f"[GEMINI SMOKE TEST NO EVALUABLE] {dominio}: "
-                    f"{smoke.get('motivo', 'no hay fichas HTML capturadas')}. "
-                    "Se verificará con la siguiente ejecución real."
-                )
+            log_fn(
+                f"[GEMINI SMOKE TEST OK] {dominio}: "
+                f"{smoke.get('productos_validos', 0)} productos válidos "
+                f"en {smoke.get('muestras', 0)} HTML capturados."
+            )
 
             cons, lanzado = relanzar_scraper_en_vivo(
                 dominio,
@@ -512,13 +551,24 @@ def ejecutar_bucle_auditor(
                 reg["ultimo_total"] = total
 
                 productos_delta = item.get("productos_delta")
+                productos_validos_delta = item.get("productos_validos_delta")
                 urls_delta = item.get("urls_delta")
                 guardadas_log = (telemetria.get("progreso_scraper") or {}).get("guardadas")
-                # "Guardadas" and productos_delta are cumulative within the
-                # attempt. Only rows added since the previous audit prove fresh
-                # catalog growth; historical product/URL ratios are not comparable
-                # because URL history is reset for each run.
-                hubo_extraccion = delta > 0
+                if isinstance(productos_validos_delta, int):
+                    if reg.get("ultimo_attempt_calidad") != attempt_id:
+                        delta_validos = max(0, productos_validos_delta)
+                    else:
+                        ultimo_validos = reg.get("ultimo_productos_validos_delta")
+                        delta_validos = (
+                            max(0, productos_validos_delta - ultimo_validos)
+                            if isinstance(ultimo_validos, int) else max(0, productos_validos_delta)
+                        )
+                    reg["ultimo_attempt_calidad"] = attempt_id
+                    reg["ultimo_productos_validos_delta"] = productos_validos_delta
+                    hubo_extraccion = delta_validos > 0
+                else:
+                    delta_validos = None
+                    hubo_extraccion = delta > 0
                 if hubo_extraccion:
                     reg["sin_avance"] = 0
                     reg["fallos_reparacion"] = 0
@@ -536,12 +586,13 @@ def ejecutar_bucle_auditor(
                             attempt_id=attempt_id,
                             detalle=(
                                 f"El intento posterior al parche guardó productos: "
-                                f"productos_delta={productos_delta}; guardadas_log={guardadas_log}."
+                                f"productos_validos_delta={productos_validos_delta}; "
+                                f"productos_delta_bruto={productos_delta}; guardadas_log={guardadas_log}."
                             ),
                         )
                         log_fn(
                             f"[REPARACIÓN VERIFICADA] {dom}: el parser corregido produjo "
-                            f"{productos_delta if productos_delta is not None else guardadas_log} productos."
+                            f"{delta_validos if delta_validos is not None else productos_delta} productos válidos."
                         )
                     elif anomalia:
                         estado_reparacion = registrar_resultado_reparacion_scraper(
@@ -571,8 +622,9 @@ def ejecutar_bucle_auditor(
                 motivo_rescate = anomalia
                 if not motivo_rescate and reg["sin_avance"] >= CICLOS_ESTANCAMIENTO_RESCATE and pid > 0:
                     motivo_rescate = (
-                        f"ESTANCAMIENTO_SIN_PRODUCTOS: +{delta} filas en "
-                        f"{CICLOS_ESTANCAMIENTO_RESCATE} ciclos de auditoría"
+                        f"ESTANCAMIENTO_SIN_PRODUCTOS_VALIDOS: "
+                        f"+{delta_validos if delta_validos is not None else delta} productos válidos "
+                        f"en {CICLOS_ESTANCAMIENTO_RESCATE} ciclos de auditoría"
                     )
 
                 if not motivo_rescate:
@@ -605,11 +657,16 @@ def ejecutar_bucle_auditor(
                 reg["rescates"] = int(reg.get("rescates", 0)) + 1
                 reg["sin_avance"] = 0
                 db_p = os.path.join(OUT_DIR, f"datos_{slug_dominio(dom)}.db")
-                stats = inspeccionar_db_solo_lectura(db_p)
+                stats = inspeccionar_db_solo_lectura(
+                    db_p,
+                    rowid_desde=(telemetria.get("db_inicio") or {}).get("rowid_max"),
+                    dominio_origen=dom,
+                )
 
                 log_fn(
                     f"[AUDITOR ANOMALÍA] {dom} | {motivo_rescate} | "
-                    f"productos_delta={productos_delta} | urls_delta={urls_delta} | "
+                    f"productos_validos_delta={productos_validos_delta} | "
+                    f"productos_delta_bruto={productos_delta} | urls_delta={urls_delta} | "
                     f"guardadas_log={guardadas_log} | rescate={reg['rescates']}/2"
                 )
                 reparado = _rescatar_scraper(

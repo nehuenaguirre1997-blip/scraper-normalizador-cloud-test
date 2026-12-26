@@ -21,6 +21,8 @@ if str(ROOT) not in sys.path:
 
 from core.scraper_telemetria import (  # noqa: E402
     contar_productos_y_urls,
+    contar_productos_validos_desde_rowid,
+    es_candidata_producto,
     limpiar_url_para_log,
     guardar_json_atomico,
 )
@@ -70,12 +72,25 @@ def _extraer_resumen_html(html: str) -> Dict[str, Any]:
         re.I,
     ))
     ean_count = len(set(re.findall(r"(?<!\d)\d{8,14}(?!\d)", html)))
+    product_microdata = len(re.findall(
+        r"itemtype\s*=\s*['\"][^'\"]*schema\.org/Product",
+        html,
+        re.I,
+    ))
+    product_meta = len(re.findall(
+        r'<meta\b(?=[^>]*(?:property|name)=["\']og:type["\'])'
+        r'(?=[^>]*content=["\']product["\'])[^>]*>',
+        html,
+        re.I,
+    ))
     def texto(match):
         return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", match.group(1))).strip()[:160] if match else ""
     return {
         "title": texto(title),
         "h1": texto(h1),
         "product_jsonld": product_jsonld,
+        "product_microdata": product_microdata,
+        "product_meta": product_meta,
         "ean_like_values": ean_count,
     }
 
@@ -103,17 +118,14 @@ def _capturar_respuesta(method: str, url: str, response: Any, elapsed_ms: int) -
             CONTADORES["http_5xx"] += 1
 
         meta = _extraer_resumen_html(html) if html else {}
-        path = urlsplit(str(url)).path.lower()
-        parece_producto_url = bool(re.search(
-            r"/(?:producto|product|articulo|item|p)/|/(?:producto|product|articulo)-",
-            path,
-        ))
-        candidata = bool(
-            html and (
-                meta.get("product_jsonld", 0) > 0
-                or (parece_producto_url and (meta.get("h1") or meta.get("ean_like_values", 0)))
-                or (meta.get("ean_like_values", 0) > 0 and meta.get("h1"))
-            )
+        candidata = bool(html) and es_candidata_producto(
+            str(url),
+            product_jsonld=int(meta.get("product_jsonld", 0)),
+            product_microdata=int(meta.get("product_microdata", 0)),
+            product_meta=int(meta.get("product_meta", 0)),
+            ean_like_values=int(meta.get("ean_like_values", 0)),
+            h1=str(meta.get("h1") or ""),
+            http_status=status,
         )
         snapshot_file = ""
         if html:
@@ -144,6 +156,8 @@ def _capturar_respuesta(method: str, url: str, response: Any, elapsed_ms: int) -
                     "content_type": content_type,
                     "product_candidate": candidata,
                     "product_jsonld": int(meta.get("product_jsonld", 0)),
+                    "product_microdata": int(meta.get("product_microdata", 0)),
+                    "product_meta": int(meta.get("product_meta", 0)),
                     "html_chars": len(html),
                     "title": meta.get("title", ""),
                     "h1": meta.get("h1", ""),
@@ -169,6 +183,8 @@ def _capturar_respuesta(method: str, url: str, response: Any, elapsed_ms: int) -
             "title": meta.get("title", ""),
             "h1": meta.get("h1", ""),
             "product_jsonld": int(meta.get("product_jsonld", 0)),
+            "product_microdata": int(meta.get("product_microdata", 0)),
+            "product_meta": int(meta.get("product_meta", 0)),
             "product_candidate": candidata,
         })
     except Exception as exc:
@@ -228,6 +244,11 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
     ESTADO["db_fin"] = contar_productos_y_urls(str(ESTADO.get("db_path") or ""))
     inicio = ESTADO.get("db_inicio") or {}
     fin = ESTADO.get("db_fin") or {}
+    fin.update(contar_productos_validos_desde_rowid(
+        str(ESTADO.get("db_path") or ""),
+        inicio.get("rowid_max"),
+        str(ESTADO.get("domain") or ""),
+    ))
     for clave, campo in (("productos", "productos_delta"), ("urls_visitadas", "urls_delta")):
         a, b = inicio.get(clave), fin.get(clave)
         ESTADO[campo] = max(0, b - a) if isinstance(a, int) and isinstance(b, int) else None
@@ -242,7 +263,10 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
         f"4xx={CONTADORES['http_4xx']} | 5xx={CONTADORES['http_5xx']} | "
         f"excepciones={CONTADORES['exceptions']} | HTML={CONTADORES['html_responses']} | "
         f"muestras_HTML={CONTADORES['snapshots']} | "
-        f"productos_delta={ESTADO.get('productos_delta')} | urls_delta={ESTADO.get('urls_delta')}",
+        f"productos_delta={ESTADO.get('productos_delta')} | "
+        f"productos_validos_ingesta={fin.get('productos_ingesta_validos_nuevos')} | "
+        f"filas_rechazadas={fin.get('productos_rechazados_ingesta_nuevos')} | "
+        f"urls_delta={ESTADO.get('urls_delta')}",
         flush=True,
     )
 

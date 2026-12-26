@@ -10,6 +10,8 @@ from unittest.mock import patch
 from core import memoria_evolutiva, procesos, scraper_runner
 from core.scraper_telemetria import (
     cargar_evidencias_html,
+    contar_productos_validos_desde_rowid,
+    es_candidata_producto,
     evaluar_rendimiento_intento,
     reiniciar_historial_urls_para_corrida,
 )
@@ -68,6 +70,113 @@ class ScraperObservabilityTests(unittest.TestCase):
         self.assertEqual(len(reporte), 1)
         self.assertIn("CERO_GUARDADAS_EN_CORRIDA", reporte[0]["anomalia"])
         self.assertEqual(reporte[0]["productos_delta"], 0)
+
+
+    def test_raw_row_growth_with_zero_valid_products_is_a_failure(self):
+        estado = {
+            "status": "completed",
+            "exit_code": 0,
+            "db_inicio": {"productos": 12, "urls_visitadas": 100, "rowid_max": 50},
+            "db_fin": {
+                "productos": 237,
+                "urls_visitadas": 420,
+                "productos_ingesta_validos_nuevos": 0,
+                "productos_catalogo_validos_nuevos": 0,
+                "productos_rechazados_ingesta_nuevos": 225,
+            },
+            "http": {"requests": 420, "http_2xx": 400},
+            "progreso_scraper": {"guardadas": 225, "visitadas": 320},
+        }
+        resultado = evaluar_rendimiento_intento(estado)
+        self.assertEqual(resultado["productos_delta"], 225)
+        self.assertEqual(resultado["productos_validos_delta"], 0)
+        self.assertEqual(resultado["anomalia"], "COMPLETED_WITHOUT_VALID_PRODUCTS")
+
+    def test_valid_ingestion_counter_only_counts_new_valid_rowids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db = os.path.join(tmp, "datos_store.db")
+            conn = sqlite3.connect(db)
+            conn.execute(
+                "CREATE TABLE productos (ean TEXT, nombre TEXT, marca TEXT, "
+                "cat1 TEXT, cat2 TEXT, precio REAL, url TEXT)"
+            )
+            conn.execute(
+                "INSERT INTO productos VALUES (?, ?, ?, ?, ?, ?, ?)",
+                (
+                    "4006381333931",
+                    "Set de arte Kurecolor con lápices",
+                    "Kurecolor",
+                    "ARTISTICA",
+                    "LAPICES Y MARCADORES ARTISTICOS",
+                    1200,
+                    "https://store.example.com.ar/producto/set-arte",
+                ),
+            )
+            conn.commit()
+            rowid_base = conn.execute("SELECT MAX(rowid) FROM productos").fetchone()[0]
+            conn.executemany(
+                "INSERT INTO productos VALUES (?, ?, ?, ?, ?, ?, ?)",
+                [
+                    (
+                        "4006381333931",
+                        "Set de arte Kurecolor con lápices",
+                        "Kurecolor",
+                        "ARTISTICA",
+                        "LAPICES Y MARCADORES ARTISTICOS",
+                        1200,
+                        "https://store.example.com.ar/producto/set-arte",
+                    ),
+                    (
+                        "4006381333932",
+                        "Producto con EAN inválido",
+                        "Marca Comercial",
+                        "ARTISTICA",
+                        "OTROS",
+                        1200,
+                        "https://store.example.com.ar/producto/otro",
+                    ),
+                ],
+            )
+            conn.commit()
+            conn.close()
+
+            resultado = contar_productos_validos_desde_rowid(
+                db,
+                rowid_base,
+                dominio_origen="store.example.com.ar",
+            )
+            self.assertEqual(resultado["filas_nuevas_evaluadas"], 2)
+            self.assertEqual(resultado["productos_ingesta_validos_nuevos"], 1)
+            self.assertEqual(resultado["productos_rechazados_ingesta_nuevos"], 1)
+            self.assertEqual(resultado["productos_catalogo_validos_nuevos"], 1)
+
+    def test_product_candidate_classifier_rejects_non_product_routes(self):
+        self.assertTrue(
+            es_candidata_producto(
+                "https://store.example.com.ar/producto/kit-escolar",
+                product_jsonld=1,
+                ean_like_values=1,
+                h1="Kit escolar",
+                http_status=200,
+            )
+        )
+        for url in (
+            "https://store.example.com.ar/my-account/",
+            "https://store.example.com.ar/contacto/",
+            "https://store.example.com.ar/ofertas/",
+            "https://store.example.com.ar/hola-mundo/",
+            "https://store.example.com.ar/",
+        ):
+            with self.subTest(url=url):
+                self.assertFalse(
+                    es_candidata_producto(
+                        url,
+                        product_jsonld=0,
+                        ean_like_values=2,
+                        h1="Página con un número EAN en el texto",
+                        http_status=200,
+                    )
+                )
 
     def test_intentional_supervisor_interruption_is_not_extraction_failure(self):
         estado = {
@@ -162,6 +271,10 @@ class ScraperObservabilityTests(unittest.TestCase):
                 "url": "https://store.example.com.ar/producto/auriculares",
                 "html": "<html><h1>Auriculares Bluetooth Modelo X</h1></html>",
                 "product_candidate": True,
+                "product_jsonld": 1,
+                "ean_like_values": 1,
+                "h1": "Auriculares Bluetooth Modelo X",
+                "http_status": 200,
             }]
             resultado = probar_extractor_con_evidencia(
                 scraper,

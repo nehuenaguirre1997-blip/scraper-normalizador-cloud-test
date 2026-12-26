@@ -15,6 +15,7 @@ from pydantic import BaseModel, Field
 
 from config import BACKUP_DIR, MAX_PROCESOS_SIMULTANEOS, OUT_DIR
 from core.gemini_pool import consultar_gemini_con_pool
+from core.scraper_telemetria import es_candidata_producto
 from core.memoria_evolutiva import registrar_aprendizaje_evolutivo
 from generador.sintetizador import construir_contexto_memoria_compacto
 from core.procesos import (
@@ -206,6 +207,15 @@ def probar_extractor_con_evidencia(
         item for item in evidencias
         if isinstance(item, dict) and item.get("product_candidate")
         and item.get("url") and item.get("html")
+        and es_candidata_producto(
+            str(item.get("url") or ""),
+            product_jsonld=int(item.get("product_jsonld") or 0),
+            product_microdata=int(item.get("product_microdata") or 0),
+            product_meta=int(item.get("product_meta") or 0),
+            ean_like_values=int(item.get("ean_like_values") or 0),
+            h1=str(item.get("h1") or ""),
+            http_status=int(item.get("http_status") or 200),
+        )
     ]
     if not candidatas:
         return {
