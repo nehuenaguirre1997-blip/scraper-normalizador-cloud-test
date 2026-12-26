@@ -1025,6 +1025,29 @@ def promover_aprendizajes_intentos_completos(limite: int = 50) -> Dict[str, int]
 
             if marcar(attempt_id, "PROMOTED"):
                 resultado["promovidos"] += 1
+                if not promovido_existente:
+                    try:
+                        from generador.radiografia import (
+                            cargar_sensores_evolutivos,
+                            guardar_sensores_evolutivos,
+                            registrar_exito_sensor,
+                        )
+
+                        sensores = cargar_sensores_evolutivos()
+                        sensores["corridas_analizadas"] = int(
+                            sensores.get("corridas_analizadas", 0)
+                        ) + 1
+                        guardar_sensores_evolutivos(sensores, sync_nube=True)
+                        registrar_exito_sensor(
+                            plataforma,
+                            list(candidato.get("sources") or ["HTML_BS4"]),
+                        )
+                    except Exception as sensor_exc:
+                        print(
+                            f"[APRENDIZAJE] Patrón promovido {attempt_id}, pero sensores "
+                            f"no actualizados: {type(sensor_exc).__name__}: {str(sensor_exc)[:140]}",
+                            flush=True,
+                        )
 
     except Exception as exc:
         resultado["errores"] += 1
