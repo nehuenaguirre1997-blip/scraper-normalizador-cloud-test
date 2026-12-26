@@ -516,18 +516,14 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                 break
 
             candidatos_ar: Dict[str, Dict[str, Any]] = {}
-            rowids_procesados: List[int] = []
+            auditoria_filas: Dict[int, Dict[str, Any]] = {}
+            estado_catalogo_por_ean: Dict[str, str] = {}
             rechazados_lote = 0
 
             for rowid, ean, nombre, marca, cat1, cat2, precio, url, scraped_at in filas:
-                rowids_procesados.append(int(rowid))
+                rowid = int(rowid)
                 ean_raw = str(ean or "").strip()
-
-                clasificacion = clasificar_url_o_tienda(
-                    url,
-                    dominio_tienda,
-                    mapa,
-                )
+                clasificacion = clasificar_url_o_tienda(url, dominio_tienda, mapa)
                 mercado = clasificacion["mercado"]
                 dominio_observado = (
                     clasificacion.get("dominio")
@@ -582,18 +578,46 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                 if not calidad_ok:
                     observacion["errores_validacion"] = motivos_calidad
                     _guardar_observacion_local(conn, observacion, estado="RECHAZADO_CALIDAD")
+                    auditoria_filas[rowid] = {
+                        "ean": ean_raw,
+                        "mercado": mercado,
+                        "dominio": dominio_observado,
+                        "estado_catalogo": "RECHAZADO_CALIDAD",
+                        "motivos": motivos_calidad,
+                    }
                     rechazados_lote += 1
                     continue
 
                 observacion["ean"] = ean_ok
                 if mercado == "UNKNOWN":
                     _guardar_observacion_local(conn, observacion, estado="REVISION")
+                    auditoria_filas[rowid] = {
+                        "ean": ean_ok,
+                        "mercado": mercado,
+                        "dominio": dominio_observado,
+                        "estado_catalogo": "REVISION_MERCADO",
+                        "motivos": ["MERCADO_SIN_CLASIFICAR"],
+                    }
                     continue
 
                 _guardar_observacion_local(conn, observacion, estado="PENDIENTE")
                 if mercado != "AR":
+                    auditoria_filas[rowid] = {
+                        "ean": ean_ok,
+                        "mercado": mercado,
+                        "dominio": dominio_observado,
+                        "estado_catalogo": "FUERA_MERCADO",
+                        "motivos": [],
+                    }
                     continue
 
+                auditoria_filas[rowid] = {
+                    "ean": ean_ok,
+                    "mercado": mercado,
+                    "dominio": dominio_observado,
+                    "estado_catalogo": "PENDIENTE",
+                    "motivos": [],
+                }
                 candidatos_ar[ean_ok] = {
                     "ean": ean_ok,
                     "nombre": nombre_ok[:240],
@@ -635,20 +659,20 @@ def _sincronizar_db_sqlite_a_supabase_impl(
 
                 lote_nuevos: List[Dict[str, Any]] = []
                 lote_actualizaciones: List[Dict[str, Any]] = []
-                nuevos_en_lote = 0
                 repetidos_propios_en_lote = 0
 
                 for ean_k, item in candidatos_ar.items():
                     if ean_k not in existentes:
                         item["auditado"] = False
                         lote_nuevos.append(item)
-                        nuevos_en_lote += 1
+                        estado_catalogo_por_ean[ean_k] = "NUEVO"
                         continue
 
                     info_ex = existentes[ean_k]
                     if info_ex["mercado"] != "AR":
                         item["auditado"] = False
                         lote_actualizaciones.append(item)
+                        estado_catalogo_por_ean[ean_k] = "ACTUALIZADO"
                         continue
 
                     precio_nuevo = item["precio"]
@@ -656,6 +680,9 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                     cambio_precio = precio_nuevo is not None and precio_nuevo != precio_viejo
                     if cambio_precio:
                         lote_actualizaciones.append(item)
+                        estado_catalogo_por_ean[ean_k] = "ACTUALIZADO"
+                    else:
+                        estado_catalogo_por_ean[ean_k] = "EXISTENTE"
                     if info_ex["tienda"] == tienda_norm and not cambio_precio:
                         repetidos_propios_en_lote += 1
 
@@ -677,10 +704,31 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                     _STATS_SB["lotes_enviados"] += 1
                     incrementar_metricas_corrida("supabase", {"lotes_enviados": 1})
 
-                if nuevos_en_lote > 0:
-                    total_nuevos_reales += nuevos_en_lote
-                    _STATS_SB["filas_subidas"] += nuevos_en_lote
-                    incrementar_metricas_corrida("supabase", {"filas_subidas": nuevos_en_lote})
+                eans_escritos = [
+                    item["ean"] for item in (lote_nuevos + lote_actualizaciones)
+                ]
+                eans_verificados = _verificar_eans_en_supabase(sb, eans_escritos)
+                for ean_k, estado_previsto in list(estado_catalogo_por_ean.items()):
+                    if estado_previsto in {"NUEVO", "ACTUALIZADO"} and ean_k not in eans_verificados:
+                        estado_catalogo_por_ean[ean_k] = "ERROR_SYNC"
+
+                nuevos_confirmados = sum(
+                    1 for estado in estado_catalogo_por_ean.values() if estado == "NUEVO"
+                )
+                actualizados_confirmados = sum(
+                    1 for estado in estado_catalogo_por_ean.values() if estado == "ACTUALIZADO"
+                )
+                existentes_sin_cambio = sum(
+                    1 for estado in estado_catalogo_por_ean.values() if estado == "EXISTENTE"
+                )
+                errores_sync = sum(
+                    1 for estado in estado_catalogo_por_ean.values() if estado == "ERROR_SYNC"
+                )
+
+                if nuevos_confirmados:
+                    total_nuevos_reales += nuevos_confirmados
+                    _STATS_SB["filas_subidas"] += nuevos_confirmados
+                    incrementar_metricas_corrida("supabase", {"filas_subidas": nuevos_confirmados})
                     _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                     _MARGEN_TIENDA_CACHE.pop(tienda_norm, None)
                     umbral_tienda = (
@@ -692,13 +740,71 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                     _STATS_SB["filas_repetidas"] += repetidos_propios_en_lote
                     incrementar_metricas_corrida("supabase", {"filas_repetidas": repetidos_propios_en_lote})
 
-            if rowids_procesados:
-                marcadores = ",".join("?" for _ in rowids_procesados)
+                metricas_catalogo = {
+                    "filas_evaluadas_sync": len(filas),
+                    "productos_nuevos_confirmados": nuevos_confirmados,
+                    "productos_actualizados_confirmados": actualizados_confirmados,
+                    "productos_ya_existentes": existentes_sin_cambio,
+                    "productos_error_sync": errores_sync,
+                }
+            else:
+                metricas_catalogo = {"filas_evaluadas_sync": len(filas)}
+
+            conteos_estado: Dict[str, int] = defaultdict(int)
+            for rowid, item in auditoria_filas.items():
+                ean_item = str(item.get("ean") or "")
+                estado_catalogo = str(item.get("estado_catalogo") or "PENDIENTE")
+                if estado_catalogo == "PENDIENTE":
+                    estado_catalogo = estado_catalogo_por_ean.get(ean_item, "ERROR_SYNC")
+                estado_local_obs = _obtener_estado_observacion_local(
+                    conn, ean_item, item.get("mercado"), item.get("dominio")
+                )
+                estado_obs = _estado_observacion_auditoria(estado_local_obs)
+
+                _guardar_auditoria_producto_sync(
+                    conn,
+                    rowid,
+                    ean_item,
+                    estado_catalogo,
+                    estado_obs,
+                    item.get("motivos") or (
+                        ["NO_SE_PUDO_CONFIRMAR_UPSERT"] if estado_catalogo == "ERROR_SYNC" else []
+                    ),
+                )
+                conteos_estado[estado_catalogo] += 1
+                conteos_estado["OBS_" + estado_obs] += 1
+
+            metricas_catalogo.update({
+                "productos_rechazados_calidad": conteos_estado["RECHAZADO_CALIDAD"],
+                "productos_revision_mercado": conteos_estado["REVISION_MERCADO"],
+                "productos_fuera_mercado": conteos_estado["FUERA_MERCADO"],
+                "observaciones_pendientes_sync": conteos_estado["OBS_PENDIENTE"],
+                "observaciones_rechazadas": conteos_estado["OBS_RECHAZADA_CALIDAD"],
+            })
+            incrementar_metricas_corrida("catalogo", metricas_catalogo)
+
+            # Legacy marker: classified by the sync pipeline, not proof of a
+            # remote catalog insert. Keep ERROR_SYNC rows unmarked for retry.
+            rowids_clasificados = [
+                rowid for rowid, item in auditoria_filas.items()
+                if item.get("estado_catalogo") != "PENDIENTE"
+                and estado_catalogo_por_ean.get(str(item.get("ean") or ""), item.get("estado_catalogo"))
+                    != "ERROR_SYNC"
+            ]
+            if rowids_clasificados:
+                marcadores = ",".join("?" for _ in rowids_clasificados)
                 cur.execute(
                     f"UPDATE productos SET sincronizado_supabase = 1 WHERE rowid IN ({marcadores})",
-                    rowids_procesados,
+                    rowids_clasificados,
                 )
-                conn.commit()
+            conn.commit()
+
+            if errores_sync:
+                print(
+                    f"[SUPABASE VERIFY] {errores_sync} EANs no aparecen en la tabla "
+                    f"{SUPABASE_TABLA_PRODUCTOS} después del upsert; quedan pendientes de reintento.",
+                    flush=True,
+                )
             if rechazados_lote:
                 total_rechazados_calidad += rechazados_lote
                 print(
