@@ -460,7 +460,7 @@ def _reconciliar_intentos_sync(
             estado_final = "UNATTRIBUTED"
             update = {
                 "sync_status": estado_final,
-                "sync_completed_at": datetime.now(timezone.utc).isoformat(),
+                "sync_completed_at": None,
                 "new_unique_ean_confirmed": None,
                 "products_updated_confirmed": None,
                 "products_existing_no_change": None,
@@ -551,7 +551,7 @@ def _reconciliar_intentos_sync(
                 estado_final = "UNATTRIBUTED"
                 update = {
                     "sync_status": estado_final,
-                    "sync_completed_at": datetime.now(timezone.utc).isoformat(),
+                    "sync_completed_at": None,
                     "new_unique_ean_confirmed": None,
                     "products_updated_confirmed": None,
                     "products_existing_no_change": None,
