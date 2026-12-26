@@ -529,6 +529,7 @@ def cargar_progreso() -> Dict[str, Any]:
         "mercados_tiendas": {},
         "scrapers_cuarentena": {},
         "scrapers_reparaciones": {},
+        "scrapers_metadata": {},
         "entradas_tienda_invalidas": [],
     }
     migrado = False
@@ -624,6 +625,7 @@ def cargar_progreso() -> Dict[str, Any]:
             "mercados_tiendas",
             "scrapers_cuarentena",
             "scrapers_reparaciones",
+            "scrapers_metadata",
         )
         for clave in mapas_dominio:
             mapa_dominios = progreso.get(clave)
