@@ -2,6 +2,7 @@ import unittest
 
 import requests
 from bs4 import BeautifulSoup
+from unittest.mock import Mock
 
 import core.scraper_runner as scraper_runner
 from core.scraper_url_policy import (
@@ -15,9 +16,11 @@ class ScraperUrlPolicyTests(unittest.TestCase):
         cases = {
             "https://api.whatsapp.com/send?text=x": "whatsapp.com",
             "https://web.whatsapp.com/": "whatsapp.com",
+            "https://www.whatsappbusiness.com/": "whatsappbusiness.com",
             "https://wa.me/5491112345678": "wa.me",
             "https://www.facebook.com/sharer.php": "facebook.com",
             "https://www.instagram.com/": "instagram.com",
+            "https://www.threads.com/": "threads.com",
             "https://www.tiktok.com/": "tiktok.com",
             "https://www.youtube.com/watch?v=123": "youtube.com",
             "https://youtu.be/123": "youtu.be",
@@ -76,12 +79,15 @@ class ScraperUrlPolicyTests(unittest.TestCase):
         original_request = requests.sessions.Session.request
         original_send = requests.sessions.Session.send
         original_counters = dict(scraper_runner.CONTADORES)
+        blocked_network_send = Mock(side_effect=AssertionError("La red no debe ser invocada"))
         try:
+            requests.sessions.Session.send = blocked_network_send
             self.assertTrue(scraper_runner._instalar_interceptor_requests())
             response = requests.get("https://api.whatsapp.com/send?text=producto", timeout=1)
             self.assertEqual(response.status_code, 204)
             self.assertEqual(response.content, b"")
             self.assertGreater(scraper_runner.CONTADORES["blocked_share_requests"], 0)
+            blocked_network_send.assert_not_called()
         finally:
             requests.sessions.Session.request = original_request
             requests.sessions.Session.send = original_send
