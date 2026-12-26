@@ -339,7 +339,7 @@ class ScraperObservabilityTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             scraper = os.path.join(tmp, "scraper_store_example_com_ar.py")
             with open(scraper, "w", encoding="utf-8") as f:
-                f.write("# validated scraper\\n")
+                f.write("# validated scraper")
             progreso = {
                 "scrapers_validados": ["store.example.com.ar"],
                 "cola_ejecucion": [],
@@ -376,7 +376,7 @@ class ScraperObservabilityTests(unittest.TestCase):
             for dominio in dominios:
                 slug = procesos.slug_dominio(dominio)
                 with open(os.path.join(tmp, f"scraper_{slug}.py"), "w", encoding="utf-8") as f:
-                    f.write("# validated scraper\\n")
+                f.write("# validated scraper")
 
             progreso = {
                 "scrapers_validados": dominios,
@@ -431,7 +431,7 @@ class ScraperObservabilityTests(unittest.TestCase):
             dominio = "store.example.com"
             scraper = os.path.join(tmp, f"scraper_{procesos.slug_dominio(dominio)}.py")
             with open(scraper, "w", encoding="utf-8") as f:
-                f.write("# validated scraper\\n")
+                f.write("# validated scraper")
             progreso = {
                 "scrapers_validados": [dominio],
                 "cola_ejecucion": [],
@@ -444,12 +444,12 @@ class ScraperObservabilityTests(unittest.TestCase):
                     dominio: {"engine_fingerprint": "sha256:engine-v1"}
                 },
             }
-            with patch("core.procesos.OUT_DIR", tmp), \\
-                 patch("core.procesos.cargar_progreso", return_value=progreso), \\
-                 patch("core.procesos.guardar_progreso") as guardar, \\
-                 patch("core.procesos.obtener_scrapers_activos", return_value={}), \\
-                 patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \\
-                 patch("core.procesos.cargar_mapa_mercados", return_value={}), \\
+            with patch("core.procesos.OUT_DIR", tmp), \
+                 patch("core.procesos.cargar_progreso", return_value=progreso), \
+                 patch("core.procesos.guardar_progreso") as guardar, \
+                 patch("core.procesos.obtener_scrapers_activos", return_value={}), \
+                 patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \
+                 patch("core.procesos.cargar_mapa_mercados", return_value={}), \
                  patch("core.procesos.clasificar_dominio", return_value={
                      "mercado": "EC",
                      "estado": "INTERNACIONAL",
@@ -470,7 +470,7 @@ class ScraperObservabilityTests(unittest.TestCase):
             dominio = "store.example.com.ar"
             scraper = os.path.join(tmp, f"scraper_{procesos.slug_dominio(dominio)}.py")
             with open(scraper, "w", encoding="utf-8") as f:
-                f.write("# validated scraper\\n")
+                f.write("# validated scraper")
             progreso = {
                 "scrapers_validados": [dominio],
                 "cola_ejecucion": [],
@@ -551,7 +551,7 @@ class ScraperObservabilityTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             scraper = os.path.join(tmp, "scraper_store_example_com_ar.py")
             with open(scraper, "w", encoding="utf-8") as f:
-                f.write("# validated scraper\n")
+                f.write("# validated scraper")
             progreso = {
                 "scrapers_validados": ["store.example.com.ar"],
                 "cola_ejecucion": [],
