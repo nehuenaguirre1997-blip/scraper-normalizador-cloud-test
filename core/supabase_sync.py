@@ -179,7 +179,7 @@ def _obtener_lock_sync_db(db_path: str) -> threading.RLock:
 
 def _conectar_sqlite_sync(db_path: str) -> sqlite3.Connection:
     conn = sqlite3.connect(db_path, timeout=30.0)
-    conn.execute("PRAGMA busy_timeout = 30000")
+    conn.execute("PRAGMA busy_timeout = 60000")
     return conn
 
 
