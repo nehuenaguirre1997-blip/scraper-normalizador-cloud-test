@@ -165,17 +165,28 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
             and fn.value.id in collections_aliases
         )
 
+    def carga_historial_sqlite(valor: ast.AST) -> bool:
+        if not isinstance(valor, ast.Call):
+            return False
+        fn = valor.func
+        if not isinstance(fn, ast.Name) or fn.id not in cargar_visitadas_aliases:
+            return False
+        if len(valor.args) != 1 or not isinstance(valor.args[0], ast.Call):
+            return False
+        origen = valor.args[0].func
+        return (
+            isinstance(origen, ast.Attribute)
+            and origen.attr == "fetchall"
+            and isinstance(origen.value, ast.Name)
+        )
+
     variables_visitadas_cargadas: set[str] = set()
     for nodo in ast.walk(tree):
-        if isinstance(nodo, ast.Assign) and isinstance(nodo.value, ast.Call):
-            fn = nodo.value.func
-            if isinstance(fn, ast.Name) and fn.id in cargar_visitadas_aliases:
-                for destino in nodo.targets:
-                    variables_visitadas_cargadas.update(_nombres_destino_ast(destino))
-        elif isinstance(nodo, ast.AnnAssign) and isinstance(nodo.value, ast.Call):
-            fn = nodo.value.func
-            if isinstance(fn, ast.Name) and fn.id in cargar_visitadas_aliases:
-                variables_visitadas_cargadas.update(_nombres_destino_ast(nodo.target))
+        if isinstance(nodo, ast.Assign) and carga_historial_sqlite(nodo.value):
+            for destino in nodo.targets:
+                variables_visitadas_cargadas.update(_nombres_destino_ast(destino))
+        elif isinstance(nodo, ast.AnnAssign) and carga_historial_sqlite(nodo.value):
+            variables_visitadas_cargadas.update(_nombres_destino_ast(nodo.target))
 
     def es_constructor_cola_deduplicada(valor: ast.AST) -> bool:
         return (
