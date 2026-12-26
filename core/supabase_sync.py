@@ -558,7 +558,7 @@ def _reconciliar_intentos_sync(
                     "products_market_review": None,
                     "products_out_of_market": None,
                     "products_sync_errors": sync_errors,
-                    "error_text": (
+                    "sync_error_text": (
                         f"ROWID_RANGE_MISMATCH expected={esperado} actual={total_rows} "
                         f"audited={audited_rows} db={db_key} range={rowid_start}:{rowid_end}"
                     )[:1200],
@@ -582,7 +582,7 @@ def _reconciliar_intentos_sync(
                     "products_market_review": market_review,
                     "products_out_of_market": out_of_market,
                     "products_sync_errors": sync_errors,
-                    "error_text": None if completo else (
+                    "sync_error_text": None if completo else (
                         f"SYNC_PENDING unresolved={unresolved_rows} unaudited={unaudited_rows} "
                         f"errors={sync_errors} expected={esperado}"
                     )[:1200],
