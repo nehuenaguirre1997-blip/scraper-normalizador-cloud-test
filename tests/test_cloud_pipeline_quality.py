@@ -154,6 +154,59 @@ class TestCloudPipelineQualityGateTests(unittest.TestCase):
         self.assertEqual(len(progreso["saltados_historial"]), 4)
         self.assertEqual(progreso["saltados"], [domains[-1]])
 
+    def test_triage_respects_skip_budget_already_consumed_by_queue_seeding(self):
+        domain = "store.example.com.ar"
+        progreso = {
+            "scrapers_validados": [],
+            "completados": [],
+            "saltados": [domain],
+            "saltados_detalle": {},
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+            "cola_internacional": [],
+            "cola_revision_mercado": [],
+            "cola_ejecucion": [],
+            "saltados_revalidacion_workflow_id": "github:run-shared-budget:1",
+            "saltados_revalidacion_workflow_count": 4,
+        }
+        patches = self._patch_triaje_ar(progreso)
+        with patch.dict("os.environ", {"GITHUB_RUN_ID": "run-shared-budget", "GITHUB_RUN_ATTEMPT": "1"}):
+            with patches[0], patches[1] as save, patches[2], patches[3], patches[4], patches[5]:
+                pendientes = triaje.obtener_pendientes_ordenadas([self._triage_store(domain)], {})
+        self.assertEqual(pendientes, [])
+        self.assertIn(domain, progreso["saltados"])
+        self.assertEqual(progreso["saltados_revalidacion_workflow_count"], 4)
+        save.assert_not_called()
+
+    def test_triage_respects_quarantine_budget_already_consumed_by_queue_seeding(self):
+        domain = "quarantined.example.com.ar"
+        progreso = {
+            "scrapers_validados": [],
+            "completados": [],
+            "saltados": [],
+            "saltados_detalle": {},
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {
+                domain: {
+                    "actualizado_en": "2026-12-24T00:00:00Z",
+                    "motivo": "legacy quarantine",
+                }
+            },
+            "cola_internacional": [],
+            "cola_revision_mercado": [],
+            "cola_ejecucion": [],
+            "cuarentena_revalidacion_workflow_id": "github:run-shared-quarantine:1",
+            "cuarentena_revalidacion_workflow_count": 8,
+        }
+        patches = self._patch_triaje_ar(progreso)
+        with patch.dict("os.environ", {"GITHUB_RUN_ID": "run-shared-quarantine", "GITHUB_RUN_ATTEMPT": "1"}):
+            with patches[0], patches[1] as save, patches[2], patches[3], patches[4], patches[5]:
+                pendientes = triaje.obtener_pendientes_ordenadas([self._triage_store(domain)], {})
+        self.assertEqual(pendientes, [])
+        self.assertIn(domain, progreso["scrapers_cuarentena"])
+        self.assertEqual(progreso["cuarentena_revalidacion_workflow_count"], 8)
+        save.assert_not_called()
+
     def test_triage_does_not_revalidate_skips_outside_argentina(self):
         domain = "store.example.com"
         progreso = {
