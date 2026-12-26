@@ -425,3 +425,52 @@ Además, la documentación README del repositorio auditor está desactualizada r
 4. Correlacionar por EAN las 110 filas confirmadas por el run #265 con las filas reabiertas por `trg_proteger_auditado` y con las 66 pendientes posteriores.
 5. Conservar el trigger de vigencia y la comprobación `expected_source`; no resolver el backlog desactivando las protecciones ni marcando masivamente filas como auditadas.
 
+## 16. Propuesta de coordinación post-sync entre scraper y auditor — PRs borrador, 26 de diciembre de 2026
+
+Para corregir el desfase demostrado entre el cierre SQLite→Supabase y la auditoría, se abrieron dos PRs coordinados. **Ninguno está fusionado ni activo en producción.**
+
+### Receptor del evento en el auditor
+
+PR [`nehuenaguirre2002/auditor#2`](https://github.com/nehuenaguirre2002/auditor/pull/2), rama `fix/post-scraper-sync-dispatch`, HEAD `1a428edd3f31d5fc56452dd0e09a36d6dfc258bb`.
+
+- Agrega `repository_dispatch.types: [scraper_sync_completed]`.
+- El job solo acepta el evento cuando `github.event.action` coincide, `client_payload.source_repo` es exactamente `nehuenaguirre1997-blip/scraper-normalizador-cloud-test` y `client_payload.confirmar_escrituras` es booleano `true`.
+- El cron de respaldo conserva su política actual de escrituras. Las ejecuciones manuales continúan en DRY RUN por defecto.
+- Se corrigió `tests/test_controlled_trial.py`: las antiguas expresiones entre paréntesis eran tuplas sueltas, no assertions.
+- README alineado con el workflow real: cron de 15 minutos, `contents: read`, concurrencia y nueva integración.
+
+CI del PR: run #266, ID `51921224720`, resultado **success**. Compilación Python y pruebas unitarias exitosas. El job `auditar-normalizar` quedó omitido por ser un evento de pull request; esta ejecución no escribió datos en Supabase.
+
+### Emisor post-sync en el scraper
+
+PR [`scraper-normalizador-cloud-test#291`](https://github.com/nehuenaguirre1997-blip/scraper-normalizador-cloud-test/pull/291), rama `feat/notify-auditor-after-sync`, HEAD `cbf6f01fa1a2f71fe1049b247ec2f217a30567c5`.
+
+- Agrega un paso después de que `supervisor_guardian.py` termina, después de que el cierre limpio sincronizó las bases activas y publicó los diagnósticos.
+- Solo se ejecuta cuando el job conserva estado exitoso. El supervisor devuelve código 0 solo si las integraciones esenciales —incluida Supabase y SQLite— están sanas.
+- Envía `scraper_sync_completed` al repositorio auditor con repositorio de origen, run ID, número de corrida y `confirmar_escrituras: true`.
+- Si falta el secret o falla la llamada API, muestra una advertencia sin romper la corrida de scraping; el cron queda como respaldo.
+
+CI del PR: run #1344, ID `51921239317`, resultado **success**.
+
+### Activación requerida — aún pendiente
+
+1. Fusionar primero el PR #2 del repositorio auditor, para que el workflow en la rama predeterminada ya reciba el evento.
+2. Crear un fine-grained PAT con acceso únicamente al repositorio `nehuenaguirre2002/auditor` y permiso `Contents: write` (requisito de GitHub para crear un `repository_dispatch`).
+3. Guardar ese token como secret `AUDITOR_DISPATCH_TOKEN` en `nehuenaguirre1997-blip/scraper-normalizador-cloud-test`. El token no debe compartirse por chat, comentarios ni commits.
+4. Revisar/fusionar el PR #291 del scraper.
+5. Verificar un ciclo real: run del scraper con sincronización limpia → evento recibido en el auditor → auditoría de filas pendientes → conteo real de filas aplicadas y pendientes en Supabase.
+
+El evento `repository_dispatch` solo activa el workflow si el archivo receptor ya está presente en la rama por defecto del auditor. El cron puede retrasarse en periodos de alta carga de GitHub Actions, por lo que se conserva como mecanismo de respaldo; el evento post-sync será el mecanismo inmediato de coordinación.
+
+### Estado al cierre de esta revisión
+
+- Auditor identificado: sí.
+- Causa del desfase entre auditor #265 y scraper #1190: confirmada por horarios y logs.
+- PR receptor auditor: borrador abierto; CI success.
+- PR emisor scraper: borrador abierto; CI success.
+- Token/secreto cross-repo: pendiente de creación/configuración por el propietario.
+- PRs fusionados: ninguno.
+- Cambios de producción en Supabase: ninguno.
+- Trigger `trg_proteger_auditado` y validación `expected_source`: preservados.
+- Telemetría persistente por corrida (run ID, heartbeat, inicio/fin, filas leídas/aplicadas/omitidas/rechazadas): sigue pendiente; los logs de GitHub no la reemplazan como historial consultable en Supabase.
+
