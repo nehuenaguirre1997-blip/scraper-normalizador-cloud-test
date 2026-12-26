@@ -331,6 +331,14 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
         keys_n = diagnostico_keys["claves_unicas"]
         prog_actual = cargar_progreso()
         en_cola = len(prog_actual.get("cola_ejecucion", []))
+        try:
+            pendientes_generacion = max(0, int(prog_actual.get("pendientes_generacion", 0) or 0))
+        except (TypeError, ValueError, OverflowError):
+            pendientes_generacion = 0
+            registrar_log(
+                "[AUTO-CONTINUACIÓN] Valor inválido en pendientes_generacion; "
+                "se toma 0 para evitar un dispatch corrupto."
+            )
         validados_tot = len(prog_actual.get("scrapers_validados", []))
         saltados_tot = len(prog_actual.get("saltados", []))
         descartados_tot = len(prog_actual.get("descartados_triaje", []))
@@ -352,6 +360,7 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             estado_continuacion = escribir_estado_continuacion(
                 pendientes=en_cola,
                 motivo=motivo,
+                pendientes_generacion=pendientes_generacion,
             )
             estado_txt = (
                 "SIGUIENTE WORKFLOW REQUERIDO"
@@ -360,7 +369,8 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             )
             registrar_log(
                 f"[AUTO-CONTINUACIÓN] {estado_txt} | "
-                f"pendientes={estado_continuacion['pendientes']} | "
+                f"pendientes={estado_continuacion['pendientes']} "
+                f"(cola_scrapers={en_cola}, generación={pendientes_generacion}) | "
                 f"run_id={estado_continuacion.get('run_id') or 'local'}"
             )
         except Exception as exc_continuacion:
@@ -403,7 +413,7 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             f"⏸️ <b>Corte Limpio Cloud</b> ({motivo})\n"
             f"⏱️ <b>Tiempo:</b> {resumen_tiempo()}\n"
             f"🛑 <b>Scrapers pausados y reencolados:</b> {detenidos} ({reencolados} listos para próxima corrida)\n"
-            f"📋 <b>Estado tiendas:</b> {validados_tot} scrapers validados (histórico) | {activos_antes_cierre} activos al cierre | {en_cola} en cola | {saltados_tot} saltados | {descartados_tot} descartados\n"
+            f"📋 <b>Estado tiendas:</b> {validados_tot} scrapers validados (histórico) | {activos_antes_cierre} activos al cierre | {en_cola} cola scrapers | {pendientes_generacion} pendientes generación | {saltados_tot} saltados | {descartados_tot} descartados\n"
             f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
             f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (corrida: {nuevos_tot} nuevos reales / {repetidos_tot} repetidos | {st_sb['lotes_enviados']} lotes)\n"
             f"📊 <b>Extracción local:</b> {diagnostico_scrapers['productos_locales']} filas en {diagnostico_scrapers['bases_con_productos']}/{diagnostico_scrapers['bases_detectadas']} DBs | {diagnostico_scrapers['urls_visitadas']} URLs registradas\n"
