@@ -516,7 +516,8 @@ def bucle_supervisor_worker() -> None:
         f"sin archivo={estado_cola_inicial['sin_archivo']} | "
         f"fuera de AR={estado_cola_inicial['fuera_mercado']} | "
         f"omitidos={estado_cola_inicial['omitidos']} | "
-        f"en cuarentena={estado_cola_inicial.get('en_cuarentena', 0)}"
+        f"en cuarentena={estado_cola_inicial.get('en_cuarentena', 0)} | "
+        f"revalidados por cambio de motor={estado_cola_inicial.get('revalidaciones_por_motor', 0)}"
     )
 
     activos_init = gestionar_cola_slots()
