@@ -22,7 +22,7 @@ REGLAS_SCRAPER_PROMPT = """
 Eres un ingeniero senior de Web Scraping en Python. Genera un scraper completo, rápido, profundo y anti-trampas para esta tienda NO-VTEX.
 
 REGLAS OBLIGATORIAS:
-1. Librerías permitidas: `requests`, `bs4` (BeautifulSoup), `sqlite3`, `re`, `json`, `time`, `datetime` (`datetime.now(timezone.utc).isoformat()`), `urllib.parse`, `argparse`, `collections`.
+1. Librerías permitidas: `requests`, `bs4` (BeautifulSoup), `sqlite3`, `re`, `json`, `time`, `datetime` (`datetime.now(timezone.utc).isoformat()`), `urllib.parse`, `argparse`, `collections` y `from core.crawler_queue import ColaURLsDeduplicada` (cola compartida obligatoria del proyecto).
 2. Implementar `def extraer_producto(url: str, html: str) -> list[dict] | dict | None:` devolviendo un dict o una LISTA de dicts (si la ficha tiene múltiples variantes/tonos/presentaciones con distintos EAN en JSON-LD `hasVariant`/`offers`, `__NEXT_DATA__` o estado JS). Cada variante debe tener:
    - `ean`: string numérico REAL extraído del HTML/JSON-LD/meta de la tienda y válido por GS1 Módulo 10 (8, 12, 13 o 14 dígitos). Excluir balanza/internos (EAN-13 que empiece con 20..29, o EAN-8/12 que empiece con 2). Conservar ISBN (`978`/`979`). PROHIBIDO calcular o fabricar EANs sintéticos a partir de IDs/SKUs; si el producto no trae EAN real en la página, devolver `None`.
    - `nombre`: nombre limpio del producto (incluyendo variante/tono/gramaje si hay varias).
@@ -57,7 +57,7 @@ REGLAS OBLIGATORIAS:
 
 
 REGLAS REFORZADAS CONTRA ERRORES HISTÓRICOS:
-8. La cola debe implementar prioridad REAL: sembrar URLs de muestra con appendleft() y descubrimientos/paginación con append(). Deben ser llamadas ejecutables, no comentarios.
+8. La cola debe implementar prioridad REAL y deduplicación verificable: usar `ColaURLsDeduplicada` del proyecto, sembrar URLs de muestra con `appendleft()` y descubrimientos/paginación con `append()` sobre la misma instancia. El validador AST rechaza `deque` sin deduplicación pendiente (`QUEUE_DEDUP_REQUIRED`).
 9. Justificar selectores con evidencias de radiografía. Priorizar Product/Offer/brand/gtin en JSON-LD, meta itemprop, data-* y nodos cercanos al EAN. No asumir estructuras por plataforma.
 10. Si el EAN de referencia aparece en el HTML de la ficha, extraer ese producto; no devolver un producto genérico de una grilla.
 11. Buscar marca en JSON-LD, meta/itemprop, nodo explícito o especificaciones. No inferirla del nombre sin evidencia.
