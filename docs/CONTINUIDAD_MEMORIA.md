@@ -522,3 +522,40 @@ El workflow conserva `REPO2_TOKEN` como Secret. Su valor no es visible desde la 
 
 La corrección de Cerebro ya está en `main`; la observabilidad real con Secrets y el disparo post-sync aún necesitan la prueba en producción.
 
+
+
+## 18. Sistema de continuidad del asistente: bootstrap + escritura append-only — 26 de diciembre de 2026
+
+Se implementó una vía única para recuperar y mantener el contexto operativo, sin crear otra base de memoria ni alterar `public.pipeline_estado`.
+
+### Funciones instaladas en Supabase
+
+- `assistant_memory.bootstrap_context(project_key, recent_limit, work_limit)`: entrega `latest_snapshot`, `latest_session_summary`, `active_objective`, `open_work`, `active_decisions` y `recent_activity` en un único JSON.
+- `assistant_memory.append_record(...)`: inserta un registro estructurado en `assistant_memory.records`; conserva la política append-only y permite enlazar cambios de estado mediante `supersedes_id`.
+- Ambas funciones están en el esquema privado. La ejecución se revocó a `PUBLIC`, `anon` y `authenticated`, y se concedió a `service_role`.
+- Migración versionada: `supabase/migrations/20261226100000_assistant_memory_bootstrap_continuity.sql`.
+
+### Prueba de permisos y resultado
+
+Consulta ejecutada en Supabase:
+- resultado de bootstrap: tipo JSON `object`;
+- `service_role` puede ejecutar bootstrap: `true`;
+- `anon` puede ejecutar bootstrap: `false`;
+- `authenticated` puede ejecutar append: `false`.
+
+La migración fue aplicada correctamente. No se crearon tablas nuevas ni se tocaron tablas del catálogo.
+
+### Contrato de trabajo
+
+- Arranque: leer `AGENTS.md` y continuidad, luego ejecutar una sola consulta bootstrap antes de explorar el repo.
+- Durante el trabajo: guardar cambios de conocimiento, decisiones, causas raíz, pruebas, resultados productivos y cambios de estado al completar cada hito.
+- Cierre: insertar `session_summary` y `project_snapshot`; ejecutar bootstrap otra vez para confirmar lectura.
+- Los cambios de estado son nuevos registros enlazados, nunca UPDATE/DELETE.
+- Guardar evidencia verificable, referencias, límites y próximo paso; no guardar secretos ni razonamiento privado literal.
+- Si el snapshot está vigente, inspeccionar solo lo necesario para ejecutar el próximo paso; no repetir una auditoría general por defecto.
+
+### Limitación explícita
+
+La base no puede iniciar por sí sola una consulta dentro de cada nueva conversación de ChatGPT. El intercambio se realiza mediante las herramientas conectadas y queda convertido en procedimiento obligatorio de este repositorio por `AGENTS.md`. No afirmar que el contexto fue recuperado o guardado sin ejecutar y verificar la operación correspondiente.
+
+Documentación operativa completa: `docs/ASISTENTE_MEMORIA_OPERATIVA.md`.
