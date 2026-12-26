@@ -533,12 +533,36 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             rowid_end = None
             eans_nuevos_confirmados = None
 
+        candidate = estado.get("learning_candidate")
+        if not isinstance(candidate, dict):
+            candidate = {}
+        candidate_id = str(candidate.get("candidate_id") or "").strip()
+        candidate_hash = str(candidate.get("scraper_sha256") or "")
+        scraper_hash = str(estado.get("scraper_sha256") or "")
+        candidate_valido = bool(
+            candidate_id
+            and candidate_hash
+            and scraper_hash
+            and candidate_hash == scraper_hash
+            and str(candidate.get("domain") or "").strip().lower().removeprefix("www.")
+                == domain.strip().lower().removeprefix("www.")
+            and str(candidate.get("learning_status") or "") == "PENDING"
+        )
+        if not candidate_valido:
+            candidate = {}
+            candidate_id = ""
+
         fila = {
             "attempt_id": attempt_id,
             "run_id": str(estado.get("run_id") or ""),
             "domain_name": domain,
             "script_name": str(estado.get("script") or ""),
-            "scraper_sha256": str(estado.get("scraper_sha256") or "") or None,
+            "scraper_sha256": scraper_hash or None,
+            "learning_candidate_id": candidate_id or None,
+            "platform": str(candidate.get("platform") or estado.get("platform") or "") or None,
+            "strategy": str(candidate.get("strategy") or estado.get("strategy") or "") or None,
+            "learning_candidate": candidate,
+            "learning_status": "PENDING" if candidate_valido else "NO_CANDIDATE",
             "db_key": db_key or None,
             "rowid_start": rowid_start,
             "rowid_end": rowid_end,
