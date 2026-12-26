@@ -304,7 +304,21 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
                     "errores_sync": 0,
                     "revision_mercado": 0,
                 },
-                "observaciones": {"pendientes": 0},
+                "observaciones": {
+                    "sincronizadas": 0,
+                    "pendientes": 0,
+                    "revision": 0,
+                    "rechazadas_calidad": 0,
+                },
+                "metricas_corrida": {
+                    "scraping": {
+                        "scrapers_finalizados": 0,
+                        "filas_sqlite_nuevas": 0,
+                        "productos_ingesta_validos": 0,
+                        "productos_catalogo_validos": 0,
+                        "productos_rechazados_ingesta": 0,
+                    }
+                },
                 "bases_con_error_lectura": 1,
             }
             registrar_log(f"[DIAGNÓSTICO SCRAPERS] No se pudo generar snapshot: {exc_diag}")
@@ -393,6 +407,7 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
             f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (corrida: {nuevos_tot} nuevos reales / {repetidos_tot} repetidos | {st_sb['lotes_enviados']} lotes)\n"
             f"📊 <b>Extracción local:</b> {diagnostico_scrapers['productos_locales']} filas en {diagnostico_scrapers['bases_con_productos']}/{diagnostico_scrapers['bases_detectadas']} DBs | {diagnostico_scrapers['urls_visitadas']} URLs registradas\n"
+            f"🧪 <b>Extracción de esta corrida:</b> {diagnostico_scrapers['metricas_corrida']['scraping'].get('filas_sqlite_nuevas', 0)} filas nuevas | {diagnostico_scrapers['metricas_corrida']['scraping'].get('productos_ingesta_validos', 0)} válidas ingesta | {diagnostico_scrapers['metricas_corrida']['scraping'].get('productos_catalogo_validos', 0)} válidas catálogo | {diagnostico_scrapers['metricas_corrida']['scraping'].get('productos_rechazados_ingesta', 0)} rechazadas\n"
             f"📦 <b>Catálogo principal Supabase:</b> {diagnostico_scrapers['catalogo']['nuevos_confirmados']} nuevos | {diagnostico_scrapers['catalogo']['actualizados_confirmados']} actualizados | {diagnostico_scrapers['catalogo']['ya_existentes']} existentes | {diagnostico_scrapers['catalogo']['rechazados_calidad']} rechazados | {diagnostico_scrapers['catalogo']['revision_mercado']} revisión | {diagnostico_scrapers['catalogo']['errores_sync']} errores de sync\n"
             f"🧾 <b>Observaciones:</b> {diagnostico_scrapers['observaciones']['sincronizadas']} sincronizadas | {diagnostico_scrapers['observaciones']['pendientes']} pendientes | {diagnostico_scrapers['observaciones']['revision']} revisión | {diagnostico_scrapers['observaciones']['rechazadas_calidad']} rechazadas\n"
             f"🔎 <b>Cola local de sync:</b> {diagnostico_scrapers['filas_pendientes_clasificacion_sync']} filas sin clasificar\n"
