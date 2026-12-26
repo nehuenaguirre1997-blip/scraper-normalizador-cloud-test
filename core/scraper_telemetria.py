@@ -504,7 +504,12 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             rowid_start is not None and rowid_end is not None
             and rowid_end >= rowid_start
         )
-        sin_filas_nuevas = filas_evaluadas == 0
+        sin_filas_nuevas = (
+            isinstance(filas_evaluadas, int)
+            and not isinstance(filas_evaluadas, bool)
+            and filas_evaluadas == 0
+            and not tiene_rango
+        )
         if sin_filas_nuevas:
             sync_status = "COMPLETE"
             rowid_start = None
