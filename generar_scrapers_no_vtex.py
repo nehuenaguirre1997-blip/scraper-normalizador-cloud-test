@@ -11,6 +11,7 @@ from bs4 import XMLParsedAsHTMLWarning
 
 from config import EXIT_CODE_INCIDENTE_SCRAPER, INCIDENTE_FILE, OUT_DIR
 from core.memoria_evolutiva import (cargar_progreso, guardar_progreso, respaldar_todos_los_estados_cloud, registrar_error_recurrente)
+from core.pipeline_continuation import actualizar_estado_generacion
 from core.procesos import gestionar_cola_slots, quitar_www, slug_dominio
 from core.supabase_sync import respaldar_scrapers_generados_cloud
 from core.tiempo_cloud import debe_iniciar_cierre_limpio, resumen_tiempo
@@ -54,6 +55,9 @@ def registrar_incidente_y_salir(
         "logs_ejecucion": logs_ejecucion[-1800:],
         "radiografia_compacta": radiografia,
     }
+    # El Guardián reinicia el worker tras este incidente. Persistir el backlog
+    # antes de salir evita que la próxima corrida crea que terminó la generación.
+    guardar_progreso(cargar_progreso(), sync_nube=True)
     with open(INCIDENTE_FILE, "w", encoding="utf-8") as f:
         json.dump(incidente, f, ensure_ascii=False, indent=2)
     sys.exit(EXIT_CODE_INCIDENTE_SCRAPER)
@@ -67,24 +71,42 @@ def main() -> None:
     memoria = cargar_memoria_patrones()
     todas_tiendas = normalizar_tiendas_entrada(data)
     if not todas_tiendas:
+        progreso = cargar_progreso()
+        actualizar_estado_generacion(progreso, 0)
+        guardar_progreso(progreso, sync_nube=True)
         print("No se encontraron tiendas NO-VTEX en el JSON.", flush=True)
         return
 
     gestionar_cola_slots()
     pendientes = obtener_pendientes_ordenadas(todas_tiendas, memoria)
     if not pendientes:
+        progreso = cargar_progreso()
+        actualizar_estado_generacion(progreso, 0)
+        guardar_progreso(progreso, sync_nube=True)
         print("Todas las tiendas NO-VTEX convenientes ya fueron procesadas.", flush=True)
         return
+
+    # Conservar el total original para que el corte incluya también las tiendas
+    # que puedan quedar fuera de un lote interactivo.
+    total_pendientes_generacion = len(pendientes)
+    progreso = cargar_progreso()
+    actualizar_estado_generacion(progreso, total_pendientes_generacion)
+    guardar_progreso(progreso, sync_nube=True)
 
     if not modo_auto:
         limite_str = input(f"Hay {len(pendientes)} tiendas convenientes. ¿Cuántas procesar? [Enter = todas]: ").strip()
         if limite_str.isdigit():
             pendientes = pendientes[: int(limite_str)]
 
-    progreso = cargar_progreso()
     reporte = cargar_reporte()
 
     for idx, (sc_tienda, motivo_sc, tienda) in enumerate(pendientes, 1):
+        progreso = cargar_progreso()
+        dom = tienda["dominio"]
+        restantes_generacion = max(0, total_pendientes_generacion - idx + 1)
+        actualizar_estado_generacion(progreso, restantes_generacion, dominio_actual=dom)
+        guardar_progreso(progreso, sync_nube=False)
+
         if debe_iniciar_cierre_limpio():
             print(f"\n[CORTE PREVENTIVO] Deteniendo generación limpiamente ({resumen_tiempo()}).", flush=True)
             guardar_progreso(progreso, sync_nube=True)
@@ -94,7 +116,6 @@ def main() -> None:
             return
 
         gestionar_cola_slots()
-        dom = tienda["dominio"]
         plat = str(tienda.get("plataforma", "Desconocida"))
         slug = slug_dominio(dom)
         ruta_scraper = os.path.join(OUT_DIR, f"scraper_{slug}.py")
@@ -244,7 +265,16 @@ def main() -> None:
         if idx < len(pendientes):
             time.sleep(PAUSA_ENTRE_TIENDAS)
 
-    print("\nTodas las tiendas convenientes fueron procesadas.", flush=True)
+    progreso = cargar_progreso()
+    # En modo interactivo pueden quedar tiendas fuera del lote elegido.
+    no_seleccionadas = max(0, total_pendientes_generacion - len(pendientes))
+    actualizar_estado_generacion(progreso, no_seleccionadas)
+    guardar_progreso(progreso, sync_nube=True)
+    print(
+        "\nTodas las tiendas seleccionadas fueron procesadas. "
+        f"Pendientes de generación={no_seleccionadas}.",
+        flush=True,
+    )
 
 
 if __name__ == "__main__":
