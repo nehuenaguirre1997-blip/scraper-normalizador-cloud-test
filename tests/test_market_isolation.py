@@ -374,7 +374,7 @@ class SupabaseMarketIsolationTests(unittest.TestCase):
                 for batch in observation_batches
                 for row in batch
             }
-            self.assertEqual(observed_markets, {"AR", "CL"})
+            self.assertEqual(set(observed_markets), {"AR", "CL"})
 
             conn = sqlite3.connect(db_path)
             estados = conn.execute(
