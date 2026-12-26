@@ -167,3 +167,18 @@ PR #276 propone marcar `auditado=false` a partir de cada observación. Para la m
 - Supervisor: `supervisor_guardian.py`.
 - Estado cloud y memoria evolutiva: `public.pipeline_estado`.
 - Memoria del desarrollo: `assistant_memory.records`.
+
+
+## 10. Incidente confirmado: métricas de scraping de procesos hijos (PR #278)
+
+**Causa raíz:** `core/procesos.py` inicia cada scraper con `cwd=OUT_DIR` (`scrapers_generados`), mientras que `core/metricas_corrida.py` construía `METRICS_FILE` usando `OUT_DIR` relativo. El supervisor, cuyo cwd es la raíz del repositorio, leía `scrapers_generados/metricas_corrida_...`; los hijos resolvían el mismo valor relativo desde el directorio `scrapers_generados`, y por tanto escribían en `scrapers_generados/scrapers_generados/metricas_corrida_...`. Así la telemetría de cada hijo mostraba productos válidos/rechazados, pero el archivo raíz consultado por el supervisor conservaba los contadores de scraping en cero.
+
+**Evidencia:** artefactos de los workflows #1158 y #1159 mostraron este patrón. En #1158, Forrajería registró 25 productos válidos de ingesta y 261 rechazos; Tienda ROY registró 267 válidos de ingesta y 218 rechazos. En #1159 las cifras fueron 25/233 y 267/226 respectivamente. Ambos runs finalizaron con cierre intencional (exit 143) y telemetría persistida; no aparecía el mensaje de error al incrementar métricas globales. En ambos archivos globales, todos los contadores de `scraping` quedaron en cero. La ruta relativa distinta explica la divergencia.
+
+**Corrección:** PR #278 fue fusionada en `main` el 2026-12-26 como commit `1c83ee98ef27fb2ecb55573cc2d4a862713cb3ea`. `METRICS_FILE` ahora se normaliza respecto a la raíz del repositorio, con independencia del cwd del proceso. Las rutas relativas configuradas mediante `PIPELINE_METRICS_FILE` también se anclan a la raíz; las absolutas se respetan.
+
+**Pruebas:** CI #1284 sobre la cabeza de PR terminó en success; agregó una prueba de integración que ejecuta el módulo desde un cwd igual a `scrapers_generados` y comprueba que el hijo actualiza el único archivo global, sin crear un subdirectorio duplicado. CI posterior al merge #1285 quedó encolada al momento del registro.
+
+**Validación productiva pendiente:** el workflow #1160 ya estaba en curso sobre el commit anterior `a29c201`; no contiene la corrección. El primer workflow que arranque desde `1c83ee9` o posterior debe mostrar `scraping.scrapers_finalizados > 0` y contadores coherentes con los archivos `telemetria_scrapers/*/estado.json`. No extrapolar ni reconstruir contadores históricos; validar con el nuevo artefacto.
+
+Este incidente explica una falla de observabilidad, no demuestra por sí solo un aumento de productos ni resuelve la baja conversión del EAN buscador hacia el catálogo.
