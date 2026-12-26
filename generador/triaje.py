@@ -281,10 +281,12 @@ def calcular_score_conveniencia(tienda: Dict[str, Any], memoria: Dict[str, Any])
     score += min(45, n_muestras * 9)
     razones.append(f"{n_muestras} muestras EAN")
 
-    exitos_plat = int(memoria.get("plataformas", {}).get(plat, {}).get("exitos", 0))
+    exitos_plat = int(
+        memoria.get("plataformas", {}).get(plat, {}).get("exitos_confirmados", 0)
+    )
     if exitos_plat > 0:
         score += min(35, 15 + exitos_plat * 3)
-        razones.append(f"{plat} ({exitos_plat} éxitos)")
+        razones.append(f"{plat} ({exitos_plat} éxitos de producción confirmados)")
     elif plat in ("WooCommerce", "PrestaShop", "Tienda Nube", "Magento", "Shopify"):
         score += 20
         razones.append(plat)
