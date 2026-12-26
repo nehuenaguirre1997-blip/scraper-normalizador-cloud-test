@@ -244,9 +244,11 @@ class CandidateCreationTests(unittest.TestCase):
                 1,
                 False,
                 productos_prueba=10,
+                url_muestra="https://tienda.example/productos/1234567890123/",
             )
 
         self.assertEqual(candidate["domain"], "tienda.example")
+        self.assertEqual(candidate["sample_url"], "https://tienda.example/productos/1234567890123/")
         self.assertEqual(candidate["platform"], "Shopify")
         self.assertEqual(candidate["productos_prueba"], 10)
         self.assertEqual(candidate["fuentes_datos"], ["JSON-LD", "BREADCRUMBS"])

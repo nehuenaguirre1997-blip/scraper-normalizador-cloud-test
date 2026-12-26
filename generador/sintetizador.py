@@ -72,6 +72,11 @@ REGLAS REFORZADAS CONTRA ERRORES HISTÓRICOS:
 17. `cat1` y `cat2` deben ser categorías del producto y formar una jerarquía real. PROHIBIDO extraer `Marcas`, menús, filtros, breadcrumbs globales, títulos del sitio, EAN/GTIN o el nombre del producto como categoría. No emparejar categorías hermanas (ej. Aceites > Sal). Si no se puede demostrar la relación padre-hijo, devolver None y no guardar esa fila.
 18. Antes de insertar en SQLite, validar cada dict/list item de forma independiente: EAN GS1, nombre comercial, marca real, cat1 y cat2 coherentes. Rechazar la fila completa ante cualquier campo desplazado o dudoso; nunca completar campos con valores de otra columna ni inventarlos.
 
+19. CONTRATO CLI DEL RUNTIME:
+    - Las únicas opciones CLI requeridas son --max-productos (int, default 0) y --db (str, default derivado del slug).
+    - PROHIBIDO declarar --base-url, --muestra-url u otras opciones adicionales como obligatorias (required=True).
+    - Si el código acepta --base-url o --muestra-url, deben ser opcionales y tener defaults derivados de RADIOGRAFIA. El scraper debe poder ejecutarse en producción con solo --db y --max-productos.
+
 FORMATO DE RESPUESTA OBLIGATORIO:
 ===ESTRATEGIA===
 (1 línea)
