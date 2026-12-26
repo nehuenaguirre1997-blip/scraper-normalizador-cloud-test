@@ -26,6 +26,7 @@ ARCHIVOS_FINGERPRINT_MOTOR = (
     "generador/radiografia.py",
     "generador/triaje.py",
     "core/scraper_runner.py",
+    "core/scraper_url_policy.py",
     "core/scraper_telemetria.py",
     "core/validacion_producto.py",
     "core/mercados.py",
