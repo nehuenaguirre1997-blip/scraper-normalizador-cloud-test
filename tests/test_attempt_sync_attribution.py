@@ -175,10 +175,10 @@ class AttemptSyncReconciliationTests(unittest.TestCase):
             conn.execute(
                 """
                 INSERT INTO auditoria_productos_sync
-                    (rowid_producto,ean,estado_catalogo,estado_observacion)
-                VALUES (?,?,?,?)
+                    (rowid_producto,ean,estado_catalogo,estado_observacion,actualizado_en)
+                VALUES (?,?,?,?,?)
                 """,
-                (rowid, ean, state, "NO_APLICA"),
+                (rowid, ean, state, "NO_APLICA", "2026-12-26T09:00:00+00:00"),
             )
         conn.commit()
         return path, conn
