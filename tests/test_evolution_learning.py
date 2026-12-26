@@ -12,6 +12,7 @@ from core.memoria_evolutiva import (
     clasificar_error_scraping,
     motivo_revalidacion_cuarentena,
     registrar_error_recurrente,
+    reservar_cupo_revalidacion_saltado,
 )
 from core import memoria_evolutiva
 from generador import radiografia
@@ -56,6 +57,26 @@ class EvolutionLearningTests(unittest.TestCase):
             motivo_revalidacion_cuarentena(registro, "sha256:engine-v2"),
             "MOTOR_COMPARTIDO_ACTUALIZADO",
         )
+
+    def test_skip_revalidation_budget_is_shared_within_one_github_workflow(self):
+        progreso = {}
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "123456", "GITHUB_RUN_ATTEMPT": "1"}):
+            self.assertTrue(reservar_cupo_revalidacion_saltado(progreso))
+            self.assertTrue(reservar_cupo_revalidacion_saltado(progreso))
+            self.assertTrue(reservar_cupo_revalidacion_saltado(progreso))
+            self.assertTrue(reservar_cupo_revalidacion_saltado(progreso))
+            self.assertFalse(reservar_cupo_revalidacion_saltado(progreso))
+            self.assertEqual(progreso["saltados_revalidacion_workflow_count"], 4)
+
+    def test_skip_revalidation_budget_resets_only_for_a_new_workflow_attempt(self):
+        progreso = {}
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "123456", "GITHUB_RUN_ATTEMPT": "1"}):
+            for _ in range(4):
+                self.assertTrue(reservar_cupo_revalidacion_saltado(progreso))
+            self.assertFalse(reservar_cupo_revalidacion_saltado(progreso))
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "123457", "GITHUB_RUN_ATTEMPT": "1"}):
+            self.assertTrue(reservar_cupo_revalidacion_saltado(progreso))
+            self.assertEqual(progreso["saltados_revalidacion_workflow_count"], 1)
 
     def test_merge_keeps_existing_platform_patterns(self):
         local = {
