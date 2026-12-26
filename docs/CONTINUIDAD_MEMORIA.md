@@ -249,3 +249,21 @@ La rama `fix/runtime-min-http-interval` agrega un límite independiente del scra
 - Una prueba con reloj simulado demuestra que el runtime aplica el intervalo aunque el scraper generado indique un delay inferior.
 
 El límite evita la aceleración por debajo de la política; no resuelve por sí solo la expansión de URLs internas que llenó la cola de AutoServicios Santa Ana. Esa expansión debe investigarse de forma separada revisando el sitemap, los parámetros conservados por `normalizar_url`, la deduplicación y el origen de URLs nuevas.
+
+
+## 14. Cola de rastreo deduplicada y límite de pendientes
+
+El artefacto del workflow #1163 de AutoServicios Santa Ana registró 482 solicitudes y 474 URLs distintas visitadas, pero la cola llegó al límite de 80.000 pendientes. El código guardaba solamente las URLs ya visitadas; no mantenía un conjunto de URLs que ya estaban esperando en la cola. Por eso las mismas categorías/productos podían volver a agregarse mientras seguían pendientes. El sitemap también podía aportar grandes lotes sin un límite suficientemente bajo.
+
+Se detectó además un error en el patrón de carga de historial SQLite: iterar `cursor.fetchall()` y agregar directamente cada `row` al set conserva tuplas `(url,)`, mientras las URLs que se encolan son strings. Esas claves nunca coinciden, por lo que la deduplicación entre ejecuciones falla.
+
+La rama `fix/shared-deduplicated-crawler-queue` incorpora:
+
+- `core.crawler_queue.ColaURLsDeduplicada`: mantiene una `deque` priorizada y un set de pendientes; rechaza URLs ya visitadas o ya en cola y limita los pendientes.
+- Tope de 10.000 URLs pendientes por scraper en lugar de 80.000/100.000.
+- `cargar_urls_visitadas(cursor.fetchall())` para transformar filas SQLite a strings y evitar el set de tuplas.
+- Prompt del generador que exige el helper compartido y el límite.
+- Validador AST que rechaza scrapers con `deque` directa o sin ambos argumentos `visitadas` y `max_pendientes <= 10000`.
+- Pruebas de deduplicación en ambas prioridades, URLs ya visitadas, prioridad, límite y carga de filas SQLite.
+
+La nueva política afecta scrapers que se generen o regeneren con el motor actualizado. Los scrapers antiguos que ya están guardados en `scrapers_codigo` no incorporan el helper automáticamente; su regeneración debe gestionarse como una migración controlada, acotada y verificable, sin reemplazar masivamente código en producción sin smoke tests.
