@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T03:36:43.401837+00:00",
-  "total_eans_buscados": 35553,
-  "total_urls_candidatas_visitadas": 151911,
-  "total_urls_con_ean_verificado": 14432,
-  "total_tiendas_distintas": 1622,
+  "updated_at": "2026-12-26T03:51:43.295267+00:00",
+  "total_eans_buscados": 35593,
+  "total_urls_candidatas_visitadas": 152062,
+  "total_urls_con_ean_verificado": 14435,
+  "total_tiendas_distintas": 1624,
   "total_urls_en_revision": 172,
   "total_urls_descartadas": 1753,
   "tiendas_agrupadas": [
@@ -86487,7 +86487,7 @@
     {
       "dominio": "woopylibreria.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 95,
+      "cantidad_urls_verificadas": 96,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -88378,6 +88378,27 @@
           ],
           "evidencia_ean": {
             "7794008001666": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.woopylibreria.com.ar/productos/paper-clips-mooving-50-mm-neon/",
+          "ean": "7798166469696",
+          "eans_asociados": [
+            "7798166469696"
+          ],
+          "producto": "Clips Mooving 50 Mm Amarillo Fluo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798166469696": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -324218,6 +324239,112 @@
           "https://puntoled.com.ar/categoria/decoracion/navidad/",
           "https://puntoled.com.ar/categoria/colgantes/",
           "https://puntoled.com.ar/categoria/iluminacion-exterior/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "gamecitycomics.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.gamecitycomics.com.ar/productos/signos-2-0-top-toys-0802/",
+          "ean": "7796819008025",
+          "eans_asociados": [
+            "7796819008025"
+          ],
+          "producto": "Signos 2.0",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796819008025": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7796819008025",
+          "nombre": "Signos 2.0",
+          "marca": "Top Toys",
+          "precio": "No detectado en fragmento",
+          "cat1": "Juegos de mesa y juegos de cartas",
+          "cat2": "Juguetes",
+          "imagen": "No detectado en fragmento"
+        },
+        "urls_categorias_muestra": [
+          "https://www.gamecitycomics.com.ar/productos1/comics/",
+          "https://www.gamecitycomics.com.ar/productos1/mangas/",
+          "https://www.gamecitycomics.com.ar/productos1/juegos-de-mesa-y-cartas1/",
+          "https://www.gamecitycomics.com.ar/productos1/munecos-y-coleccionables/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "uni-cosmetics.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://uni-cosmetics.com/en/products/nina-ricci-luna-50ml-parfum-per-femra",
+          "ean": "3137370321521",
+          "eans_asociados": [
+            "3137370321521"
+          ],
+          "producto": "Perfume De Mujer Nina Ricci Luna 50 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "3137370321521": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "3137370321521",
+          "nombre": "NINA RICCI LUNA 50ML",
+          "marca": "NINA RICCI",
+          "precio": "82.99",
+          "cat1": "Parfume për femra",
+          "cat2": "N/A",
+          "imagen": "https://uni-cosmetics.com/cdn/shop/products/3137370321521_1024x.jpg?v=1575919396"
+        },
+        "urls_categorias_muestra": [
+          "/en/collections/oferta-festive",
+          "/en/collections/rreth-flokeve",
+          "/en/collections/shampona",
+          "/en/collections/rreth-thonjve"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -831764,6 +831891,128 @@
       ],
       "evidencia_ean": {
         "7796374865897": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.gamecitycomics.com.ar/productos/signos-2-0-top-toys-0802/",
+      "dominio": "www.gamecitycomics.com.ar",
+      "dominio_raiz": "gamecitycomics.com.ar",
+      "ean_buscado": "7796819008025",
+      "producto_referencia": "Signos 2.0",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796819008025"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796819008025",
+          "producto": "Signos 2.0",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796819008025": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://uni-cosmetics.com/en/products/nina-ricci-luna-50ml-parfum-per-femra",
+      "dominio": "uni-cosmetics.com",
+      "dominio_raiz": "uni-cosmetics.com",
+      "ean_buscado": "3137370321521",
+      "producto_referencia": "Perfume De Mujer Nina Ricci Luna 50 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3137370321521"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3137370321521",
+          "producto": "Perfume De Mujer Nina Ricci Luna 50 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3137370321521": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.woopylibreria.com.ar/productos/paper-clips-mooving-50-mm-neon/",
+      "dominio": "www.woopylibreria.com.ar",
+      "dominio_raiz": "woopylibreria.com.ar",
+      "ean_buscado": "7798166469696",
+      "producto_referencia": "Clips Mooving 50 Mm Amarillo Fluo",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798166469696"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798166469696",
+          "producto": "Clips Mooving 50 Mm Amarillo Fluo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798166469696": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
