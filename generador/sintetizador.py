@@ -8,9 +8,13 @@ from core.gemini_pool import consultar_gemini_con_pool
 from core.memoria_evolutiva import LOCK_ESTADO, _leer_o_hidratar_json
 from generador.radiografia import cargar_sensores_evolutivos
 
+GENERATOR_PROMPT_VERSION = "scraper-generator-v2-2026-12-26"
+
 DEFAULT_MEMORIA: Dict[str, Any] = {
-    "version": 3,
+    "version": 4,
     "total_exitos": 0,
+    "total_exitos_confirmados": 0,
+    "legacy_total_exitos_smoke": 0,
     "plataformas": {},
     "patrones_globales": [],
     "anti_patrones": {},
