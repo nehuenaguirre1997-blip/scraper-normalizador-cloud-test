@@ -1001,13 +1001,18 @@ def promover_aprendizajes_intentos_completos(limite: int = 50) -> Dict[str, int]
 
             if not promovido_existente:
                 try:
-                    guardar_estado_cloud("memoria_patrones", memoria)
+                    guardado_cloud = guardar_estado_cloud("memoria_patrones", memoria)
+                    if guardado_cloud is False:
+                        raise RuntimeError("guardar_estado_cloud devolvió False")
                 except Exception as exc:
+                    resultado["errores"] += 1
                     print(
-                        f"[APRENDIZAJE] Memoria local promovida; sync cloud pendiente para "
-                        f"{attempt_id}: {type(exc).__name__}: {str(exc)[:160]}",
+                        f"[APRENDIZAJE] No se marca {attempt_id}: la memoria todavía no quedó "
+                        f"persistida en Supabase ({type(exc).__name__}: {str(exc)[:160]}).",
                         flush=True,
                     )
+                    # Leave the ledger row PENDING so another cycle can retry safely.
+                    continue
 
             progreso = cargar_progreso()
             metadatos = progreso.setdefault("scrapers_metadata", {})
