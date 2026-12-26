@@ -487,7 +487,7 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
         fila = {
             "attempt_id": attempt_id,
             "run_id": str(estado.get("run_id") or ""),
-            "domain": domain,
+            "domain_name": domain,
             "script_name": str(estado.get("script") or ""),
             "scraper_sha256": str(estado.get("scraper_sha256") or "") or None,
             "started_at": inicio or None,
@@ -507,6 +507,7 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             "products_ingest_valid": db_fin.get("productos_ingesta_validos_nuevos"),
             "products_catalog_valid": db_fin.get("productos_catalogo_validos_nuevos"),
             "products_ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
+            "new_unique_ean_confirmed": None,  # Requires rowid-range reconciliation during Supabase sync.
             "rows_evaluated": db_fin.get("filas_nuevas_evaluadas"),
             "quality_measurement": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
             "quality_metrics": {
