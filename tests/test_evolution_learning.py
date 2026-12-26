@@ -116,7 +116,7 @@ class EvolutionLearningTests(unittest.TestCase):
     def test_prompt_requires_deduplicated_bounded_queue(self):
         self.assertIn("ColaURLsDeduplicada", REGLAS_SCRAPER_PROMPT)
         self.assertIn("max_pendientes=10000", REGLAS_SCRAPER_PROMPT)
-        self.assertIn("row[0]", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("cargar_urls_visitadas(cursor.fetchall())", REGLAS_SCRAPER_PROMPT)
         self.assertIn("QUEUE_DEDUP_REQUIRED", REGLAS_SCRAPER_PROMPT)
 
     def test_vtex_is_archived_but_not_returned_to_scraping(self):
@@ -155,11 +155,12 @@ class EvolutionLearningTests(unittest.TestCase):
 
     def test_validator_uses_ast_and_requires_executable_queue_calls(self):
         good = """
-from core.crawler_queue import ColaURLsDeduplicada
+from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 def extraer_producto(url, html):
     return None
 def recorrer():
     visitadas_set = set()
+    visitadas_set = cargar_urls_visitadas([])
     cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
@@ -234,7 +235,8 @@ from core.crawler_queue import ColaURLsDeduplicada
 def extraer_producto(url, html):
     return None
 def recorrer():
-    cola = ColaURLsDeduplicada(max_pendientes=10000)
+    visitadas_set = cargar_urls_visitadas([])
+    cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
 """
@@ -244,7 +246,8 @@ def extraer_producto(url, html):
     return None
 def recorrer():
     visitadas_set = set()
-    cola = ColaURLsDeduplicada(visitadas=visitadas_set)
+    visitadas_set = cargar_urls_visitadas([])
+    cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
 """
