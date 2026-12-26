@@ -21,3 +21,6 @@ create index if not exists scraper_attempts_db_rowid_idx
 
 comment on column public.scraper_attempts.new_unique_ean_confirmed is
   'Count of distinct EANs whose NUEVO status was persisted and read back from Supabase for this attempt rowid range. Only final when sync_status=COMPLETE.';
+
+alter table public.scraper_attempts
+  add column if not exists sync_error_text text;
