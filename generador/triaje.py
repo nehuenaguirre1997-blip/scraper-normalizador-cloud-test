@@ -7,7 +7,17 @@ from typing import Any, Dict, List, Tuple
 from urllib.parse import urlparse
 
 from config import REPORTE_FILE, VTEX_ARCHIVE_FILE
-from core.memoria_evolutiva import cargar_progreso, guardar_progreso
+from core.memoria_evolutiva import (
+    MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW,
+    cargar_progreso,
+    calcular_fingerprint_motor_scrapers,
+    guardar_progreso,
+    motivo_revalidacion_cuarentena,
+    registrar_revalidacion_scraper_cuarentena,
+    registrar_revalidacion_scraper_saltado,
+    reservar_cupo_revalidacion_cuarentena,
+    reservar_cupo_revalidacion_saltado,
+)
 from core.procesos import quitar_www
 from core.supabase_sync import cargar_estado_cloud, guardar_estado_cloud
 from core.mercados import (
@@ -251,20 +261,29 @@ def obtener_pendientes_ordenadas(
     memoria: Dict[str, Any],
 ) -> List[Tuple[int, str, Dict[str, Any]]]:
     progreso = cargar_progreso()
-    ya_procesadas = (
-        set(progreso.get("scrapers_validados", []))
-        | set(progreso.get("completados", []))
-        | set(progreso.get("saltados", []))
-        | set(progreso.get("descartados_triaje", []))
-        | set((progreso.get("scrapers_cuarentena") or {}).keys())
-    )
+    validados = {quitar_www(d) for d in progreso.get("scrapers_validados", [])}
+    completados = {quitar_www(d) for d in progreso.get("completados", [])}
+    saltados = {quitar_www(d) for d in progreso.get("saltados", [])}
+    descartados = {quitar_www(d) for d in progreso.get("descartados_triaje", [])}
+    cuarentena = progreso.get("scrapers_cuarentena") or {}
+    if not isinstance(cuarentena, dict):
+        cuarentena = {}
+    dominios_cuarentena = {quitar_www(d) for d in cuarentena}
+    detalles_saltados = progreso.get("saltados_detalle") or {}
+    if not isinstance(detalles_saltados, dict):
+        detalles_saltados = {}
+
+    ya_procesadas = validados | completados | saltados | descartados | dominios_cuarentena
     cola_internacional = progreso.setdefault("cola_internacional", [])
     cola_revision = progreso.setdefault("cola_revision_mercado", [])
     clasificaciones = progreso.setdefault("mercados_tiendas", {})
     evaluadas: List[Tuple[int, str, Dict[str, Any]]] = []
     cambio_prog = False
     conteo_mercados = {"AR": 0, "INTERNACIONAL": 0, "UNKNOWN": 0}
+    revalidaciones_cuarentena = 0
+    revalidaciones_saltados = 0
     mapa = cargar_mapa_mercados(remoto=True)
+    fingerprint_motor = calcular_fingerprint_motor_scrapers()
 
     def agregar_unico(lista: List[str], dominio: str) -> None:
         if dominio not in lista:
@@ -272,6 +291,15 @@ def obtener_pendientes_ordenadas(
 
     def quitar_de_lista(lista: List[str], dominio: str) -> List[str]:
         return [d for d in lista if quitar_www(str(d)) != dominio]
+
+    def obtener_detalle_saltado(dominio: str):
+        return next(
+            (
+                registro for clave, registro in detalles_saltados.items()
+                if quitar_www(str(clave)) == dominio
+            ),
+            None,
+        )
 
     for tienda in todas_tiendas:
         dominio = quitar_www(tienda["dominio"])
@@ -311,18 +339,100 @@ def obtener_pendientes_ordenadas(
             cambio_prog = True
             continue
 
+        # A domain explicitly classified as non-AR never reaches this point.
+        # Permanent triage discard is deliberately not reversible here.
         cola_internacional[:] = quitar_de_lista(cola_internacional, dominio)
         cola_revision[:] = quitar_de_lista(cola_revision, dominio)
+        if dominio in descartados or dominio in validados or dominio in completados:
+            continue
+
+        # Reopen an old quarantine only after a shared-engine change or the
+        # one-time legacy age threshold. The budget is shared with queue seeding.
+        if dominio in dominios_cuarentena:
+            registro = next(
+                (value for key, value in cuarentena.items() if quitar_www(str(key)) == dominio),
+                None,
+            )
+            motivo = motivo_revalidacion_cuarentena(registro, fingerprint_motor)
+            if (
+                motivo
+                and reservar_cupo_revalidacion_cuarentena(
+                    progreso,
+                    limite=MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW,
+                )
+            ):
+                historico = registrar_revalidacion_scraper_cuarentena(
+                    progreso,
+                    dominio,
+                    fingerprint_motor,
+                    motivo,
+                )
+                if historico:
+                    dominios_cuarentena.discard(dominio)
+                    saltados.discard(dominio)
+                    ya_procesadas.discard(dominio)
+                    cambio_prog = True
+                    revalidaciones_cuarentena += 1
+                    print(
+                        f"[CUARENTENA REVALIDADA PARA TRIAJE] {dominio} | motivo={motivo} | "
+                        f"fingerprint={fingerprint_motor[:20]}",
+                        flush=True,
+                    )
+            if dominio in dominios_cuarentena:
+                continue
+
+        # Automatic skips are not permanent: reconsider them only when their
+        # shared-engine fingerprint changed, or when new discovery data arrives
+        # for a legacy skip that predates the metadata. The current input itself
+        # contains a verified EAN URL, so it is fresh evidence for that domain.
+        if dominio in saltados:
+            detalle = obtener_detalle_saltado(dominio)
+            motivo = (
+                motivo_revalidacion_cuarentena(detalle, fingerprint_motor)
+                if detalle is not None
+                else "SALTADO_LEGACY_REVALIDADO_POR_NUEVA_EVIDENCIA"
+            )
+            if (
+                motivo
+                and reservar_cupo_revalidacion_saltado(progreso)
+            ):
+                historico = registrar_revalidacion_scraper_saltado(
+                    progreso,
+                    dominio,
+                    fingerprint_motor,
+                    motivo,
+                )
+                if historico:
+                    saltados.discard(dominio)
+                    ya_procesadas.discard(dominio)
+                    cambio_prog = True
+                    revalidaciones_saltados += 1
+                    print(
+                        f"[SALTADO REVALIDADO PARA TRIAJE] {dominio} | motivo={motivo} | "
+                        f"fingerprint={fingerprint_motor[:20]}",
+                        flush=True,
+                    )
+            if dominio in saltados:
+                continue
+
         if dominio in ya_procesadas:
             continue
+
         sc, motivo = calcular_score_conveniencia(tienda, memoria)
         if sc < 0:
             agregar_unico(progreso.setdefault("descartados_triaje", []), dominio)
+            descartados.add(dominio)
             cambio_prog = True
             continue
         evaluadas.append((sc, motivo, tienda))
 
     if cambio_prog:
+        progreso["revalidaciones_triaje"] = {
+            "workflow_id": progreso.get("saltados_revalidacion_workflow_id") or "",
+            "cuarentenas_revalidadas": revalidaciones_cuarentena,
+            "saltados_revalidados": revalidaciones_saltados,
+            "fingerprint_motor": fingerprint_motor,
+        }
         guardar_progreso(progreso, sync_nube=True)
 
     print(
@@ -330,13 +440,14 @@ def obtener_pendientes_ordenadas(
         f"AR={conteo_mercados['AR']} | "
         f"Internacionales={conteo_mercados['INTERNACIONAL']} | "
         f"Revisión={conteo_mercados['UNKNOWN']} | "
-        f"Total={sum(conteo_mercados.values())}.",
+        f"Total={sum(conteo_mercados.values())} | "
+        f"Cuarentenas revalidadas={revalidaciones_cuarentena} | "
+        f"Saltados revalidados={revalidaciones_saltados}.",
         flush=True,
     )
 
     evaluadas.sort(key=lambda x: x[0], reverse=True)
     return evaluadas
-
 
 
 def cargar_reporte() -> List[Dict[str, Any]]:
