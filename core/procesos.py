@@ -448,6 +448,7 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
                 resultado["en_cuarentena"] += 1
                 continue
 
+            saltado_duplicado = dominio in saltados
             historico = registrar_revalidacion_scraper_cuarentena(
                 progreso,
                 dominio,
@@ -463,7 +464,8 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
             cambio_progreso = True
             revalidaciones_cuarentena_restantes -= 1
             resultado["revalidaciones_por_motor"] += 1
-            resultado["revalidaciones_saltados"] += 1 if dominio in progreso.get("saltados_historial_domains_this_run", []) else 0
+            if saltado_duplicado:
+                resultado["revalidaciones_saltados"] += 1
             print(
                 f"[CUARENTENA REVALIDADA] {dominio} | motivo={motivo_revalidacion} | "
                 f"fingerprint={fingerprint_motor[:20]}",
