@@ -86,3 +86,18 @@ class ColaURLsDeduplicada:
             "descartadas_por_limite": self.descartadas_por_limite,
             "max_pendientes": self.max_pendientes,
         }
+
+def cargar_urls_visitadas(filas: Iterable[object]) -> set[str]:
+    """Convierte filas SQLite (tuplas) a un set de URLs string normalizadas."""
+    resultado: set[str] = set()
+    for fila in filas:
+        if isinstance(fila, dict):
+            valor = fila.get("url")
+        elif isinstance(fila, (tuple, list)):
+            valor = fila[0] if fila else None
+        else:
+            valor = fila
+        url = str(valor or "").strip()
+        if url:
+            resultado.add(url)
+    return resultado
