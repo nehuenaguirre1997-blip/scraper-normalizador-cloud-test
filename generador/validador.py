@@ -20,6 +20,7 @@ from core.gemini_pool import consultar_gemini_con_pool
 from core.validacion_producto import validar_producto_catalogo
 from pydantic import BaseModel, Field
 from core.procesos import lanzar_scraper_dominio, obtener_scrapers_activos, slug_dominio
+from core.scraper_cli import construir_argumentos_contexto, construir_entorno_python
 from core.supabase_sync import sincronizar_db_sqlite_a_supabase
 
 MIN_PRODUCTOS_VALIDACION = 10
@@ -543,8 +544,14 @@ def validar_scraper_en_vivo(
     test_db = os.path.abspath(os.path.join(OUT_DIR, f"test_{slug}.db"))
     eliminar_archivo_seguro(test_db)
 
-    env_sub = os.environ.copy()
-    env_sub["PYTHONIOENCODING"] = "utf-8"
+    env_sub = construir_entorno_python(os.environ.copy())
+    argumentos_contexto = construir_argumentos_contexto(ruta_py, url_muestra)
+    comando_validacion = [
+        sys.executable, "-u", os.path.abspath(ruta_py),
+        "--max-productos", str(MIN_PRODUCTOS_VALIDACION),
+        "--db", test_db,
+        *argumentos_contexto,
+    ]
     inicio = time.time()
 
     # Redirigir a archivo evita bloquear el crawler si se llena un PIPE sin lector.
@@ -555,8 +562,7 @@ def validar_scraper_en_vivo(
     timed_out = False
     with open(log_test_path, "w", encoding="utf-8", errors="replace") as f_log:
         proc = subprocess.Popen(
-            [sys.executable, "-u", os.path.abspath(ruta_py), "--max-productos",
-             str(MIN_PRODUCTOS_VALIDACION), "--db", test_db],
+            comando_validacion,
             cwd=os.path.abspath(OUT_DIR),
             stdin=subprocess.DEVNULL,
             stdout=f_log,
@@ -617,6 +623,7 @@ def evolucionar_tras_exito(
     intentos: int,
     rescatado_guardian: bool,
     productos_prueba: int = 0,
+    url_muestra: str = "",
 ) -> Dict[str, Any]:
     """Construye un candidato provisional; el smoke test jamás incrementa éxitos ni patrones."""
     if not os.path.exists(ruta_scraper):
@@ -651,6 +658,7 @@ def evolucionar_tras_exito(
         "created_at": datetime.now(timezone.utc).isoformat(),
         "score_smoke": round(score_smoke, 1),
         "productos_prueba": max(0, int(productos_prueba or 0)),
+        "sample_url": str(url_muestra or "").strip(),
         "intentos_generacion": max(1, int(intentos or 1)),
         "rescatado_guardian": bool(rescatado_guardian),
         "fuentes_datos": fuentes or ["HTML_BS4"],

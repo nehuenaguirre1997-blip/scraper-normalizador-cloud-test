@@ -208,7 +208,7 @@ def main() -> None:
 
         candidato_aprendizaje = evolucionar_tras_exito(
             dom, plat, estrategia_actual, ruta_scraper, duracion_ok, intentos_usados,
-            retest_parche, productos_prueba=len(muestras_db),
+            retest_parche, productos_prueba=len(muestras_db), url_muestra=url_muestra,
         )
         info_ejec = promover_y_lanzar_scraper(
             dom, slug, learning_candidate=candidato_aprendizaje

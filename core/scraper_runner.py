@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from core.scraper_cli import construir_argumentos_contexto
 from core.scraper_telemetria import (  # noqa: E402
     contar_productos_y_urls,
     contar_productos_validos_desde_rowid,
@@ -487,6 +488,14 @@ def main() -> int:
                 candidato_aprendizaje = candidato_parseado
         except (TypeError, ValueError):
             print("[APRENDIZAJE] Candidato recibido con JSON inválido; no será promovido.", flush=True)
+    if candidato_aprendizaje:
+        args_scraper.extend(
+            construir_argumentos_contexto(
+                script,
+                str(candidato_aprendizaje.get("sample_url") or ""),
+                argumentos_existentes=args_scraper,
+            )
+        )
     _DIR = Path(directorio) if directorio else Path.cwd() / "telemetria_scraper"
     _DIR.mkdir(parents=True, exist_ok=True)
     _LOCK = threading.Lock()
