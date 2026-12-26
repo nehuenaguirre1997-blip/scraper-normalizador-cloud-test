@@ -23,7 +23,7 @@ class ColaURLsDeduplicada:
             limite = int(max_pendientes)
         except (TypeError, ValueError):
             limite = 10_000
-        self.max_pendientes = max(1, min(limite, 50_000))
+        self.max_pendientes = max(1, min(limite, 10_000))
         self._cola: Deque[str] = deque()
         self._pendientes: set[str] = set()
         self.duplicadas = 0
