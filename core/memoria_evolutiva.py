@@ -176,6 +176,7 @@ def registrar_revalidacion_scraper_cuarentena(
 
 MAX_HISTORIAL_SALTADOS = 1000
 MAX_REVALIDACIONES_SALTADOS_POR_WORKFLOW = 4
+MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW = 8
 
 
 def _id_workflow_revalidacion() -> str:
@@ -201,6 +202,24 @@ def reservar_cupo_revalidacion_saltado(
         return False
 
     progreso["saltados_revalidacion_workflow_count"] = usados + 1
+    return True
+
+
+def reservar_cupo_revalidacion_cuarentena(
+    progreso: Dict[str, Any],
+    limite: int = MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW,
+) -> bool:
+    """Límite común de liberaciones de cuarentena entre cola y triaje."""
+    workflow_id = _id_workflow_revalidacion()
+    if progreso.get("cuarentena_revalidacion_workflow_id") != workflow_id:
+        progreso["cuarentena_revalidacion_workflow_id"] = workflow_id
+        progreso["cuarentena_revalidacion_workflow_count"] = 0
+
+    usados = max(0, int(progreso.get("cuarentena_revalidacion_workflow_count", 0) or 0))
+    if usados >= max(0, int(limite)):
+        return False
+
+    progreso["cuarentena_revalidacion_workflow_count"] = usados + 1
     return True
 
 
