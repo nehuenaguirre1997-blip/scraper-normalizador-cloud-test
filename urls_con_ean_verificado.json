@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T18:36:07.166605+00:00",
-  "total_eans_buscados": 37856,
-  "total_urls_candidatas_visitadas": 161113,
-  "total_urls_con_ean_verificado": 15139,
+  "updated_at": "2026-12-26T18:51:48.504248+00:00",
+  "total_eans_buscados": 37896,
+  "total_urls_candidatas_visitadas": 161287,
+  "total_urls_con_ean_verificado": 15144,
   "total_tiendas_distintas": 1667,
   "total_urls_en_revision": 174,
   "total_urls_descartadas": 1753,
@@ -10085,7 +10085,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 354,
+      "cantidad_urls_verificadas": 355,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -16795,6 +16795,28 @@
           ],
           "evidencia_ean": {
             "7790070318282": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/limpiador-ayudin-bano-500cc-doy-pack",
+          "ean": "7793253179236",
+          "eans_asociados": [
+            "7793253179236"
+          ],
+          "producto": "Limpiador De Baño Ayudín Repuesto 500 Ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793253179236": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -58848,7 +58870,7 @@
     {
       "dominio": "supermaxi.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 159,
+      "cantidad_urls_verificadas": 160,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -62194,6 +62216,28 @@
           ],
           "evidencia_ean": {
             "8001665700047": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/cuchara-de-pastas-nylon-rosa-areia-free-home-1-pieza-1854790",
+          "ean": "7792281001458",
+          "eans_asociados": [
+            "7792281001458"
+          ],
+          "producto": "Cuchara De Pastas De Nylon, Color Rosa Linea A",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792281001458": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -161951,6 +161995,744 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "pardo.com.ar",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 37,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-2-plazas-serta-nixa-130x190-12471/p",
+          "ean": "7796448067561",
+          "producto": "Sommier y Colchón de Resortes 2 Plazas Serta Nixa 130x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/caja-organizadora-27x15-8x5-5-12005/p",
+          "ean": "7798173040147",
+          "producto": "Caja Organizadora 27x15,8 Cm",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-1-2-plaza-zafiro-imori-100x190-11190/p",
+          "ean": "7796448073258",
+          "producto": "Colchón de Resortes 1 plaza y 1/2 Zafiro Imori 100x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-2-plazas-zafiro-linde-premium-130x190-16319/p",
+          "ean": "7796448081079",
+          "producto": "Colchón de Espuma 2 plazas Zafiro Linde Premium 130x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-en-caja-2-plazas-king-koil-g24-140x190-8265/p",
+          "ean": "7796448989368",
+          "producto": "Colchón compactado de espuma King Koil G24 de 2 plazas 140x190 cm",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-queen-size-zafiro-iridio-160x200-11170/p",
+          "ean": "7796448073333",
+          "producto": "Sommier y Colchón de Resortes Queen Size Zafiro Iridio 160x200",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/aire-acondicionado-portatil-noblex-nxp26hc9bn-frio-calor-2650-w-blanco-45979/p",
+          "ean": "7796962040187",
+          "producto": "Aire Acondicionado Portatil Noblex 2650 W Frio/Calor NXP26HC9BN",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/juego-de-sabanas-1-1-2-plaza-gabby-dollhouse-112180/p?skuId=133215&seller=pinata",
+          "ean": "7796384058371",
+          "producto": "Juego de Sábanas 1 1/2 plaza Gabby DollHouse",
+          "rubro": "Textil y Blanco > Blanco de Dormitorio",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/lampara-led-spot-dicroica-50w-calida-10623/p",
+          "ean": "8718699675578",
+          "eans_asociados": [
+            "8718699675578"
+          ],
+          "producto": "Lampara Led Dicroica Ecohome Philips 50w Cal",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8718699675578": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-1-plaza-y-media-zafiro-jaspe-100x200-14442/p",
+          "ean": "7796448069596",
+          "eans_asociados": [
+            "7796448069596"
+          ],
+          "producto": "Colchón de espuma 1 plaza y media Zafiro Jaspe 100x200",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448069596": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/conjunto-sommier-en-caja-y-colchon-zafiro-express-light-de-2-plazas-140x190-20801/p",
+          "ean": "7796448100077",
+          "eans_asociados": [
+            "7796448100077"
+          ],
+          "producto": "Conjunto Sommier en caja + Colchón compactado Zafiro Light de 2 plazas 140x190 cm",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448100077": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/parlante-aiwa-inalambrico-resistente-al-agua-aw-pp265-6-5w/p",
+          "ean": "7798111355173",
+          "eans_asociados": [
+            "7798111355173"
+          ],
+          "producto": "Parlante Aiwa portatil aw pp265",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798111355173": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/celular-samsung-galaxy-z-fold7-512gb-negro/p",
+          "ean": "8806097432425",
+          "eans_asociados": [
+            "8806097432425"
+          ],
+          "producto": "Celular Galaxy Z Fold7 512 GB Jetblack Samsung",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806097432425": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-1-plaza-zafiro-linde-premium-80x190-16313/p",
+          "ean": "7796448983922",
+          "eans_asociados": [
+            "7796448983922"
+          ],
+          "producto": "Colchón de Espuma 1 plaza Zafiro Linde Premium 80x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448983922": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/sommier-plegable-zafiro-de-2-plazas-140x190-102256/p",
+          "ean": "7796448106987",
+          "eans_asociados": [
+            "7796448106987"
+          ],
+          "producto": "Sommier Plegable Zafiro de 2 plazas 140x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448106987": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/olla-paris-texture-antiadherente-grafito-con-tapa-de-vidrio-18-cm-21-l-103775/p",
+          "ean": "7891112281431",
+          "eans_asociados": [
+            "7891112281431"
+          ],
+          "producto": "Olla Tramontina paris 18 cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891112281431": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-king-size-zafiro-linde-premium-180x200-16315/p",
+          "ean": "7796448081093",
+          "eans_asociados": [
+            "7796448081093"
+          ],
+          "producto": "Colchón de Espuma King Size Zafiro Linde Premium 180x200",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448081093": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/anafe-de-induccion-whirlpool-60-cm-11335/p",
+          "ean": "8003437628627",
+          "eans_asociados": [
+            "8003437628627"
+          ],
+          "producto": "Anafe De Inducción Negro 60 Cm Whirlpool",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003437628627": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-1-plaza-serta-nixa-80x190-12503/p",
+          "ean": "7796448067622",
+          "eans_asociados": [
+            "7796448067622"
+          ],
+          "producto": "Sommier y Colchón de Resortes 1 Plaza Serta Nixa 80x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448067622": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/caloventor-mod-ptc617-liliana/p",
+          "ean": "7793862008965",
+          "eans_asociados": [
+            "7793862008965"
+          ],
+          "producto": "Caloventor Liliana Forzahot Ptc617",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862008965": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/auriculares-in-ear-c-microfono-philips-taue101bk-00-negro/p",
+          "ean": "4895229100589",
+          "eans_asociados": [
+            "4895229100589"
+          ],
+          "producto": "Auricular Philips In Ear Taue101bk/00",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4895229100589": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/celular-tecno-camon-30s-pro-256gb-8gb-dorado/p",
+          "ean": "4894947036507",
+          "eans_asociados": [
+            "4894947036507"
+          ],
+          "producto": "Tecno Camon 30S Pro Pearl Gold",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4894947036507": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-branson-90x190-12490/p",
+          "ean": "7796448067004",
+          "eans_asociados": [
+            "7796448067004"
+          ],
+          "producto": "Colchón de Resortes 1 Plaza Serta Branson 90x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448067004": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-monett-confort-80x190-12492/p",
+          "ean": "7796448067110",
+          "eans_asociados": [
+            "7796448067110"
+          ],
+          "producto": "Colchón de Resortes 1 Plaza Serta Monett Confort 80x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448067110": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/juego-de-cubierto-tramontina-new-kolor-25-piezas-acero-inox-negro/p",
+          "ean": "7891112194458",
+          "eans_asociados": [
+            "7891112194458"
+          ],
+          "producto": "Juego Cubiertoscubiertera Tramontina",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891112194458": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/heladera-whirlpool-negra-xpert-ai-no-frost-inverter-472-518-lts-103960/p",
+          "ean": "7891129604179",
+          "eans_asociados": [
+            "7891129604179"
+          ],
+          "producto": "Heladera Xpert Ai N/f Inv 472 L Whirlpool",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891129604179": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/hidrolavadora-motor-a-explosion-4t-6-5hp-190-bar-104260/p",
+          "ean": "7798333208158",
+          "eans_asociados": [
+            "7798333208158"
+          ],
+          "producto": "Hidrolavadora A Explosión 4T 190 Bar 196Cc",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798333208158": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-2-plazas-serta-nixa-europillow-130x190-12491/p",
+          "ean": "7796448066823",
+          "eans_asociados": [
+            "7796448066823"
+          ],
+          "producto": "Colchón de Resortes 2 Plazas Serta Nixa Europillow 130x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448066823": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/caja-de-herramientas-13-con-bandeja-104810/p",
+          "ean": "7798173040079",
+          "eans_asociados": [
+            "7798173040079"
+          ],
+          "producto": "Caja de herramientas Kasse 13\" tapa alta con bandeja interior",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798173040079": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/pava-electrica-kanji-corte-para-mate-cafe-18-litros/p",
+          "ean": "8107370149055",
+          "eans_asociados": [
+            "8107370149055"
+          ],
+          "producto": "Pava Eléctrica Kanji Home Mate 1.8l Pe15002",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8107370149055": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/lavarropas-whirlpool-carga-superior-10-kg-titanio-11112/p",
+          "ean": "7891129558083",
+          "eans_asociados": [
+            "7891129558083"
+          ],
+          "producto": "Lavarropas Whirlpool Carga Superior 10kg Titan",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891129558083": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-compactado-de-resortes-king-koil-grand-pocket-de-2-plazas-130x190-cm-102624/p",
+          "ean": "7796448108561",
+          "eans_asociados": [
+            "7796448108561"
+          ],
+          "producto": "Colchón compactado de resortes King Koil Grand Pocket de 2 plazas 130x190 cm",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448108561": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-queen-size-serta-branson-160x200-12515/p",
+          "ean": "7796448066946",
+          "eans_asociados": [
+            "7796448066946"
+          ],
+          "producto": "Colchón de Resortes Queen Size Serta Branson 160x200",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448066946": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/plancha-a-vapor-atma-pav7271pi-2200w-base-ceramica-45643/p",
+          "ean": "7799111690363",
+          "eans_asociados": [
+            "7799111690363"
+          ],
+          "producto": "Plancha A Vapor De Ceramica Atma 2200w",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111690363": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/martillo-demoledor-30mm-18-joules-1300w-104206/p",
+          "ean": "7798284184198",
+          "eans_asociados": [
+            "7798284184198"
+          ],
+          "producto": "Martillo Demoledor 30Mm 18 Joules 1300W",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798284184198": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-2-plazas-zafiro-express-hybrid-130x190-15968/p",
+          "ean": "7796448082564",
+          "eans_asociados": [
+            "7796448082564"
+          ],
+          "producto": "Colchón compactado de resortes Zafiro Express Hybrid de 2 plazas 130x190 cm",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448082564": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-branson-80x190-12508/p",
+          "ean": "7796448066991",
+          "eans_asociados": [
+            "7796448066991"
+          ],
+          "producto": "Colchón de Resortes 1 Plaza Serta Branson 80x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796448066991": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7796448067561",
+          "nombre": "Sommier y Colchón de Resortes 2 Plazas Serta Nixa 130x190",
+          "marca": "Serta",
+          "precio": "928999.00",
+          "cat1": "Colchones",
+          "cat2": "Sommiers",
+          "imagen": "https://pardohogar.vtexassets.com/arquivos/ids/189751/image-4c10997a05c746f9985f46c29935995a-34101.jpg?v=639307933148930000"
+        },
+        "urls_categorias_muestra": [
+          "https://www.pardo.com.ar/electrodomesticos",
+          "https://www.pardo.com.ar/pequenos-electrodomesticos/pequenos-cocina",
+          "https://www.pardo.com.ar/hogar/bazar/iluminacion/focos",
+          "https://www.pardo.com.ar/jardin/piletas/piletas/estructurales",
+          "https://www.pardo.com.ar/bebes-y-ninos/juguetes/juegos-aire-libre"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "redcolon.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 36,
@@ -165615,723 +166397,6 @@
         "urls_categorias_muestra": [
           "/shop",
           "/product/by/category/esponjas"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "pardo.com.ar",
-      "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 36,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-2-plazas-serta-nixa-130x190-12471/p",
-          "ean": "7796448067561",
-          "producto": "Sommier y Colchón de Resortes 2 Plazas Serta Nixa 130x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/caja-organizadora-27x15-8x5-5-12005/p",
-          "ean": "7798173040147",
-          "producto": "Caja Organizadora 27x15,8 Cm",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-1-2-plaza-zafiro-imori-100x190-11190/p",
-          "ean": "7796448073258",
-          "producto": "Colchón de Resortes 1 plaza y 1/2 Zafiro Imori 100x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-2-plazas-zafiro-linde-premium-130x190-16319/p",
-          "ean": "7796448081079",
-          "producto": "Colchón de Espuma 2 plazas Zafiro Linde Premium 130x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-en-caja-2-plazas-king-koil-g24-140x190-8265/p",
-          "ean": "7796448989368",
-          "producto": "Colchón compactado de espuma King Koil G24 de 2 plazas 140x190 cm",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-queen-size-zafiro-iridio-160x200-11170/p",
-          "ean": "7796448073333",
-          "producto": "Sommier y Colchón de Resortes Queen Size Zafiro Iridio 160x200",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/aire-acondicionado-portatil-noblex-nxp26hc9bn-frio-calor-2650-w-blanco-45979/p",
-          "ean": "7796962040187",
-          "producto": "Aire Acondicionado Portatil Noblex 2650 W Frio/Calor NXP26HC9BN",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/juego-de-sabanas-1-1-2-plaza-gabby-dollhouse-112180/p?skuId=133215&seller=pinata",
-          "ean": "7796384058371",
-          "producto": "Juego de Sábanas 1 1/2 plaza Gabby DollHouse",
-          "rubro": "Textil y Blanco > Blanco de Dormitorio",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/lampara-led-spot-dicroica-50w-calida-10623/p",
-          "ean": "8718699675578",
-          "eans_asociados": [
-            "8718699675578"
-          ],
-          "producto": "Lampara Led Dicroica Ecohome Philips 50w Cal",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8718699675578": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-1-plaza-y-media-zafiro-jaspe-100x200-14442/p",
-          "ean": "7796448069596",
-          "eans_asociados": [
-            "7796448069596"
-          ],
-          "producto": "Colchón de espuma 1 plaza y media Zafiro Jaspe 100x200",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448069596": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/conjunto-sommier-en-caja-y-colchon-zafiro-express-light-de-2-plazas-140x190-20801/p",
-          "ean": "7796448100077",
-          "eans_asociados": [
-            "7796448100077"
-          ],
-          "producto": "Conjunto Sommier en caja + Colchón compactado Zafiro Light de 2 plazas 140x190 cm",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448100077": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/parlante-aiwa-inalambrico-resistente-al-agua-aw-pp265-6-5w/p",
-          "ean": "7798111355173",
-          "eans_asociados": [
-            "7798111355173"
-          ],
-          "producto": "Parlante Aiwa portatil aw pp265",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798111355173": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/celular-samsung-galaxy-z-fold7-512gb-negro/p",
-          "ean": "8806097432425",
-          "eans_asociados": [
-            "8806097432425"
-          ],
-          "producto": "Celular Galaxy Z Fold7 512 GB Jetblack Samsung",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806097432425": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-1-plaza-zafiro-linde-premium-80x190-16313/p",
-          "ean": "7796448983922",
-          "eans_asociados": [
-            "7796448983922"
-          ],
-          "producto": "Colchón de Espuma 1 plaza Zafiro Linde Premium 80x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448983922": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/sommier-plegable-zafiro-de-2-plazas-140x190-102256/p",
-          "ean": "7796448106987",
-          "eans_asociados": [
-            "7796448106987"
-          ],
-          "producto": "Sommier Plegable Zafiro de 2 plazas 140x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448106987": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/olla-paris-texture-antiadherente-grafito-con-tapa-de-vidrio-18-cm-21-l-103775/p",
-          "ean": "7891112281431",
-          "eans_asociados": [
-            "7891112281431"
-          ],
-          "producto": "Olla Tramontina paris 18 cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891112281431": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-espuma-de-alta-densidad-king-size-zafiro-linde-premium-180x200-16315/p",
-          "ean": "7796448081093",
-          "eans_asociados": [
-            "7796448081093"
-          ],
-          "producto": "Colchón de Espuma King Size Zafiro Linde Premium 180x200",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448081093": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/anafe-de-induccion-whirlpool-60-cm-11335/p",
-          "ean": "8003437628627",
-          "eans_asociados": [
-            "8003437628627"
-          ],
-          "producto": "Anafe De Inducción Negro 60 Cm Whirlpool",
-          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8003437628627": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/sommier-y-colchon-de-resortes-1-plaza-serta-nixa-80x190-12503/p",
-          "ean": "7796448067622",
-          "eans_asociados": [
-            "7796448067622"
-          ],
-          "producto": "Sommier y Colchón de Resortes 1 Plaza Serta Nixa 80x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448067622": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/caloventor-mod-ptc617-liliana/p",
-          "ean": "7793862008965",
-          "eans_asociados": [
-            "7793862008965"
-          ],
-          "producto": "Caloventor Liliana Forzahot Ptc617",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862008965": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/auriculares-in-ear-c-microfono-philips-taue101bk-00-negro/p",
-          "ean": "4895229100589",
-          "eans_asociados": [
-            "4895229100589"
-          ],
-          "producto": "Auricular Philips In Ear Taue101bk/00",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4895229100589": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/celular-tecno-camon-30s-pro-256gb-8gb-dorado/p",
-          "ean": "4894947036507",
-          "eans_asociados": [
-            "4894947036507"
-          ],
-          "producto": "Tecno Camon 30S Pro Pearl Gold",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4894947036507": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-branson-90x190-12490/p",
-          "ean": "7796448067004",
-          "eans_asociados": [
-            "7796448067004"
-          ],
-          "producto": "Colchón de Resortes 1 Plaza Serta Branson 90x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448067004": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-monett-confort-80x190-12492/p",
-          "ean": "7796448067110",
-          "eans_asociados": [
-            "7796448067110"
-          ],
-          "producto": "Colchón de Resortes 1 Plaza Serta Monett Confort 80x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448067110": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/juego-de-cubierto-tramontina-new-kolor-25-piezas-acero-inox-negro/p",
-          "ean": "7891112194458",
-          "eans_asociados": [
-            "7891112194458"
-          ],
-          "producto": "Juego Cubiertoscubiertera Tramontina",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891112194458": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/heladera-whirlpool-negra-xpert-ai-no-frost-inverter-472-518-lts-103960/p",
-          "ean": "7891129604179",
-          "eans_asociados": [
-            "7891129604179"
-          ],
-          "producto": "Heladera Xpert Ai N/f Inv 472 L Whirlpool",
-          "rubro": "Electro y Tecnología > Heladeras y Freezers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891129604179": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/hidrolavadora-motor-a-explosion-4t-6-5hp-190-bar-104260/p",
-          "ean": "7798333208158",
-          "eans_asociados": [
-            "7798333208158"
-          ],
-          "producto": "Hidrolavadora A Explosión 4T 190 Bar 196Cc",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798333208158": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-resortes-2-plazas-serta-nixa-europillow-130x190-12491/p",
-          "ean": "7796448066823",
-          "eans_asociados": [
-            "7796448066823"
-          ],
-          "producto": "Colchón de Resortes 2 Plazas Serta Nixa Europillow 130x190",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448066823": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/caja-de-herramientas-13-con-bandeja-104810/p",
-          "ean": "7798173040079",
-          "eans_asociados": [
-            "7798173040079"
-          ],
-          "producto": "Caja de herramientas Kasse 13\" tapa alta con bandeja interior",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798173040079": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/pava-electrica-kanji-corte-para-mate-cafe-18-litros/p",
-          "ean": "8107370149055",
-          "eans_asociados": [
-            "8107370149055"
-          ],
-          "producto": "Pava Eléctrica Kanji Home Mate 1.8l Pe15002",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8107370149055": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/lavarropas-whirlpool-carga-superior-10-kg-titanio-11112/p",
-          "ean": "7891129558083",
-          "eans_asociados": [
-            "7891129558083"
-          ],
-          "producto": "Lavarropas Whirlpool Carga Superior 10kg Titan",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891129558083": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-compactado-de-resortes-king-koil-grand-pocket-de-2-plazas-130x190-cm-102624/p",
-          "ean": "7796448108561",
-          "eans_asociados": [
-            "7796448108561"
-          ],
-          "producto": "Colchón compactado de resortes King Koil Grand Pocket de 2 plazas 130x190 cm",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448108561": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-resortes-queen-size-serta-branson-160x200-12515/p",
-          "ean": "7796448066946",
-          "eans_asociados": [
-            "7796448066946"
-          ],
-          "producto": "Colchón de Resortes Queen Size Serta Branson 160x200",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448066946": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/plancha-a-vapor-atma-pav7271pi-2200w-base-ceramica-45643/p",
-          "ean": "7799111690363",
-          "eans_asociados": [
-            "7799111690363"
-          ],
-          "producto": "Plancha A Vapor De Ceramica Atma 2200w",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111690363": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/martillo-demoledor-30mm-18-joules-1300w-104206/p",
-          "ean": "7798284184198",
-          "eans_asociados": [
-            "7798284184198"
-          ],
-          "producto": "Martillo Demoledor 30Mm 18 Joules 1300W",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798284184198": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.pardo.com.ar/colchon-de-resortes-2-plazas-zafiro-express-hybrid-130x190-15968/p",
-          "ean": "7796448082564",
-          "eans_asociados": [
-            "7796448082564"
-          ],
-          "producto": "Colchón compactado de resortes Zafiro Express Hybrid de 2 plazas 130x190 cm",
-          "rubro": "Hogar y Bazar > Colchones y Sommiers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796448082564": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7796448067561",
-          "nombre": "Sommier y Colchón de Resortes 2 Plazas Serta Nixa 130x190",
-          "marca": "Serta",
-          "precio": "928999.00",
-          "cat1": "Colchones",
-          "cat2": "Sommiers",
-          "imagen": "https://pardohogar.vtexassets.com/arquivos/ids/189751/image-4c10997a05c746f9985f46c29935995a-34101.jpg?v=639307933148930000"
-        },
-        "urls_categorias_muestra": [
-          "https://www.pardo.com.ar/electrodomesticos",
-          "https://www.pardo.com.ar/pequenos-electrodomesticos/pequenos-cocina",
-          "https://www.pardo.com.ar/hogar/bazar/iluminacion/focos",
-          "https://www.pardo.com.ar/jardin/piletas/piletas/estructurales",
-          "https://www.pardo.com.ar/bebes-y-ninos/juguetes/juegos-aire-libre"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -179164,6 +179229,587 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "rimoldimayorista.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 27,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/poett-desodorante-de-ambiente-360ml-31844.html",
+          "ean": "7793253004231",
+          "producto": "Desodorante de ambiente Poett frescura de lavanda en aerosol 360 ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/bull-dog-regaliz-acido-x-18gr-tutti-frutti-117030.html",
+          "ean": "7798186034751",
+          "producto": "Caramelos Bull Dog Sabor Tutti Frutti 18 G",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/dale-maria-galletitas-livianas-sabor-vainilla-145gr-120090.html",
+          "ean": "7798113151599",
+          "eans_asociados": [
+            "7798113151599"
+          ],
+          "producto": "Galletitas Dale María vainilla 145 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798113151599": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/filgo-acuarela-12u-27976.html",
+          "ean": "7795513075197",
+          "eans_asociados": [
+            "7795513075197"
+          ],
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513075197": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/don-marcos-arroz-1-kg-28420.html",
+          "ean": "7790847060567",
+          "eans_asociados": [
+            "7790847060567"
+          ],
+          "producto": "Arroz Don Marcos Largo Fino 5/0 1kg",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790847060567": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/duravit-duramasa-pote-35751.html",
+          "ean": "7792435007046",
+          "eans_asociados": [
+            "7792435007046"
+          ],
+          "producto": "Masa Duravit 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435007046": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/lina-toallitas-femeninas-x-8u-28358.html",
+          "ean": "7794626996764",
+          "eans_asociados": [
+            "7794626996764"
+          ],
+          "producto": "Toallitas femenina Lina normal 8 u",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626996764": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/croppers-mani-crocante-85gr-jalapeno-117104.html",
+          "ean": "7790524324906",
+          "eans_asociados": [
+            "7790524324906"
+          ],
+          "producto": "Mani Crocante Jalapeño Croppers 85 Gr",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790524324906": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/bel-bombones-bolsa-x-50u-28452.html",
+          "ean": "7896066767017",
+          "eans_asociados": [
+            "7896066767017"
+          ],
+          "producto": "Bocaditos Bel sabores surtidos 50 uni",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896066767017": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/poxipol-pegamento-transparente-16g-31524.html",
+          "ean": "7790400014532",
+          "eans_asociados": [
+            "7790400014532"
+          ],
+          "producto": "Adhesivo Poxipol Articulo Ii St1453",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790400014532": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/felpita-rollo-de-cocina-28009.html",
+          "ean": "7791828900377",
+          "eans_asociados": [
+            "7791828900377"
+          ],
+          "producto": "Rollo Cocina Felpita Dh Blanco 1x200",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791828900377": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/zucar-flakes-cereales-azucarados-200g-28556.html",
+          "ean": "7797599000476",
+          "eans_asociados": [
+            "7797599000476"
+          ],
+          "producto": "Copos azucarados Nutri Foods zucar flakes 200 g",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797599000476": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/andresito-yerba-1-kg-28180.html",
+          "ean": "7798039850590",
+          "eans_asociados": [
+            "7798039850590"
+          ],
+          "producto": "Yerba Mate Normal Andresito 1kg",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798039850590": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/kotex-protectores-diarios-20u-28616.html",
+          "ean": "7794626997327",
+          "eans_asociados": [
+            "7794626997327"
+          ],
+          "producto": "Protector Diario Kotex Antibacterial X 20 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626997327": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/emeth-mermelada-454gr-durazno-frasco-de-vidrio-117174.html",
+          "ean": "7791113000904",
+          "eans_asociados": [
+            "7791113000904"
+          ],
+          "producto": "Mermelada Emeth de durazno frasco 454 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791113000904": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/samantha-escobilla-con-taza-117182.html",
+          "ean": "7790345122002",
+          "eans_asociados": [
+            "7790345122002"
+          ],
+          "producto": "Escobilla Samantha Escobilla Samantha Wc Roll Con Vaso Bolsa 2 U",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790345122002": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/dos-anclas-sal-fina-500g-28428.html",
+          "ean": "7792900000138",
+          "eans_asociados": [
+            "7792900000138"
+          ],
+          "producto": "Sal fina Dos Anclas caja 500 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792900000138": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/frutty-bara-de-cereal-24gr-frutilla-con-yogurt-117235.html",
+          "ean": "7792280006300",
+          "eans_asociados": [
+            "7792280006300"
+          ],
+          "producto": "Barra de cereal Frutty de frutilla con yogur 24 grs",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792280006300": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/arlistan-cafe-instantaneo-100g-28243.html",
+          "ean": "7790070936493",
+          "eans_asociados": [
+            "7790070936493"
+          ],
+          "producto": "Infusión a base de café Arlistan suave 100 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070936493": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/arcor-caramelos-gajos-frutales-485g-28810.html",
+          "ean": "7790580470906",
+          "eans_asociados": [
+            "7790580470906"
+          ],
+          "producto": "Caramelos surtidos gajitos Arcor bolsa 485 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580470906": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/la-hoja-yerba-1-kg-31431.html",
+          "ean": "7791680101103",
+          "eans_asociados": [
+            "7791680101103"
+          ],
+          "producto": "Yerba Mate La Hoja Con Palo 1 Kg",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791680101103": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/nosotras-toallitas-femeninas-clasica-suave-8u-28615.html",
+          "ean": "7790770002870",
+          "eans_asociados": [
+            "7790770002870"
+          ],
+          "producto": "Toalla Nosotras Normal Tela Tipo Algodón X 8 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790770002870": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/kimbies-toallitas-humedas-x-48u-28048.html",
+          "ean": "7794626997617",
+          "eans_asociados": [
+            "7794626997617"
+          ],
+          "producto": "Toallitas húmedas Kimbies x 48 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626997617": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/terrabusi-variedad-galletitas-390g-38335.html",
+          "ean": "7622201804435",
+          "eans_asociados": [
+            "7622201804435"
+          ],
+          "producto": "Galletitas Terrabusi variedad clásicas 410 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201804435": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/pw/catalogo.php?producto_id=38335&sid=31308&tid=5",
+          "ean": "7622201804435",
+          "eans_asociados": [
+            "7622201804435"
+          ],
+          "producto": "Galletitas Terrabusi variedad clásicas 410 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201804435": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/ayudin-bano-500ml-repuesto-28371.html",
+          "ean": "7793253179236",
+          "eans_asociados": [
+            "7793253179236"
+          ],
+          "producto": "Limpiador De Baño Ayudín Repuesto 500 Ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793253179236": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rimoldimayorista.com.ar/categorias/ayudin-bano-450ml-repuesto-28371.html",
+          "ean": "7793253179236",
+          "eans_asociados": [
+            "7793253179236"
+          ],
+          "producto": "Limpiador De Baño Ayudín Repuesto 500 Ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793253179236": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7793253004231",
+          "nombre": "Poett Desodorante de Ambiente 360ml",
+          "marca": "Poett",
+          "precio": "3153.00",
+          "cat1": "Limpieza",
+          "cat2": "Aromatizantes de Ambientes",
+          "imagen": "https://www.rimoldimayorista.com.ar/datos/uploads/poett-aer-614c9caf83887_thumbnail.png"
+        },
+        "urls_categorias_muestra": [
+          "/categorias/fiestas-2026-c5469.html",
+          "/categorias/comestibles-c4788.html",
+          "/categorias/limpieza-c4789.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rayueladistribuidor.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 26,
@@ -182824,545 +183470,6 @@
         "urls_categorias_muestra": [
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/",
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/bebes-y-primera-infancia/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "rimoldimayorista.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 25,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/poett-desodorante-de-ambiente-360ml-31844.html",
-          "ean": "7793253004231",
-          "producto": "Desodorante de ambiente Poett frescura de lavanda en aerosol 360 ml",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/bull-dog-regaliz-acido-x-18gr-tutti-frutti-117030.html",
-          "ean": "7798186034751",
-          "producto": "Caramelos Bull Dog Sabor Tutti Frutti 18 G",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/dale-maria-galletitas-livianas-sabor-vainilla-145gr-120090.html",
-          "ean": "7798113151599",
-          "eans_asociados": [
-            "7798113151599"
-          ],
-          "producto": "Galletitas Dale María vainilla 145 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798113151599": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/filgo-acuarela-12u-27976.html",
-          "ean": "7795513075197",
-          "eans_asociados": [
-            "7795513075197"
-          ],
-          "producto": "Acuarelas Escolares 12 Un Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795513075197": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/don-marcos-arroz-1-kg-28420.html",
-          "ean": "7790847060567",
-          "eans_asociados": [
-            "7790847060567"
-          ],
-          "producto": "Arroz Don Marcos Largo Fino 5/0 1kg",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790847060567": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/duravit-duramasa-pote-35751.html",
-          "ean": "7792435007046",
-          "eans_asociados": [
-            "7792435007046"
-          ],
-          "producto": "Masa Duravit 1 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435007046": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/lina-toallitas-femeninas-x-8u-28358.html",
-          "ean": "7794626996764",
-          "eans_asociados": [
-            "7794626996764"
-          ],
-          "producto": "Toallitas femenina Lina normal 8 u",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626996764": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/croppers-mani-crocante-85gr-jalapeno-117104.html",
-          "ean": "7790524324906",
-          "eans_asociados": [
-            "7790524324906"
-          ],
-          "producto": "Mani Crocante Jalapeño Croppers 85 Gr",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790524324906": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/bel-bombones-bolsa-x-50u-28452.html",
-          "ean": "7896066767017",
-          "eans_asociados": [
-            "7896066767017"
-          ],
-          "producto": "Bocaditos Bel sabores surtidos 50 uni",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896066767017": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/poxipol-pegamento-transparente-16g-31524.html",
-          "ean": "7790400014532",
-          "eans_asociados": [
-            "7790400014532"
-          ],
-          "producto": "Adhesivo Poxipol Articulo Ii St1453",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790400014532": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/felpita-rollo-de-cocina-28009.html",
-          "ean": "7791828900377",
-          "eans_asociados": [
-            "7791828900377"
-          ],
-          "producto": "Rollo Cocina Felpita Dh Blanco 1x200",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791828900377": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/zucar-flakes-cereales-azucarados-200g-28556.html",
-          "ean": "7797599000476",
-          "eans_asociados": [
-            "7797599000476"
-          ],
-          "producto": "Copos azucarados Nutri Foods zucar flakes 200 g",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797599000476": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/andresito-yerba-1-kg-28180.html",
-          "ean": "7798039850590",
-          "eans_asociados": [
-            "7798039850590"
-          ],
-          "producto": "Yerba Mate Normal Andresito 1kg",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798039850590": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/kotex-protectores-diarios-20u-28616.html",
-          "ean": "7794626997327",
-          "eans_asociados": [
-            "7794626997327"
-          ],
-          "producto": "Protector Diario Kotex Antibacterial X 20 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626997327": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/emeth-mermelada-454gr-durazno-frasco-de-vidrio-117174.html",
-          "ean": "7791113000904",
-          "eans_asociados": [
-            "7791113000904"
-          ],
-          "producto": "Mermelada Emeth de durazno frasco 454 g",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791113000904": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/samantha-escobilla-con-taza-117182.html",
-          "ean": "7790345122002",
-          "eans_asociados": [
-            "7790345122002"
-          ],
-          "producto": "Escobilla Samantha Escobilla Samantha Wc Roll Con Vaso Bolsa 2 U",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790345122002": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/dos-anclas-sal-fina-500g-28428.html",
-          "ean": "7792900000138",
-          "eans_asociados": [
-            "7792900000138"
-          ],
-          "producto": "Sal fina Dos Anclas caja 500 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792900000138": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/frutty-bara-de-cereal-24gr-frutilla-con-yogurt-117235.html",
-          "ean": "7792280006300",
-          "eans_asociados": [
-            "7792280006300"
-          ],
-          "producto": "Barra de cereal Frutty de frutilla con yogur 24 grs",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792280006300": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/arlistan-cafe-instantaneo-100g-28243.html",
-          "ean": "7790070936493",
-          "eans_asociados": [
-            "7790070936493"
-          ],
-          "producto": "Infusión a base de café Arlistan suave 100 g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070936493": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/arcor-caramelos-gajos-frutales-485g-28810.html",
-          "ean": "7790580470906",
-          "eans_asociados": [
-            "7790580470906"
-          ],
-          "producto": "Caramelos surtidos gajitos Arcor bolsa 485 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580470906": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/la-hoja-yerba-1-kg-31431.html",
-          "ean": "7791680101103",
-          "eans_asociados": [
-            "7791680101103"
-          ],
-          "producto": "Yerba Mate La Hoja Con Palo 1 Kg",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791680101103": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/nosotras-toallitas-femeninas-clasica-suave-8u-28615.html",
-          "ean": "7790770002870",
-          "eans_asociados": [
-            "7790770002870"
-          ],
-          "producto": "Toalla Nosotras Normal Tela Tipo Algodón X 8 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790770002870": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/kimbies-toallitas-humedas-x-48u-28048.html",
-          "ean": "7794626997617",
-          "eans_asociados": [
-            "7794626997617"
-          ],
-          "producto": "Toallitas húmedas Kimbies x 48 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626997617": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/categorias/terrabusi-variedad-galletitas-390g-38335.html",
-          "ean": "7622201804435",
-          "eans_asociados": [
-            "7622201804435"
-          ],
-          "producto": "Galletitas Terrabusi variedad clásicas 410 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7622201804435": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rimoldimayorista.com.ar/pw/catalogo.php?producto_id=38335&sid=31308&tid=5",
-          "ean": "7622201804435",
-          "eans_asociados": [
-            "7622201804435"
-          ],
-          "producto": "Galletitas Terrabusi variedad clásicas 410 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7622201804435": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7793253004231",
-          "nombre": "Poett Desodorante de Ambiente 360ml",
-          "marca": "Poett",
-          "precio": "3153.00",
-          "cat1": "Limpieza",
-          "cat2": "Aromatizantes de Ambientes",
-          "imagen": "https://www.rimoldimayorista.com.ar/datos/uploads/poett-aer-614c9caf83887_thumbnail.png"
-        },
-        "urls_categorias_muestra": [
-          "/categorias/fiestas-2026-c5469.html",
-          "/categorias/comestibles-c4788.html",
-          "/categorias/limpieza-c4789.html"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -877438,6 +877545,213 @@
         "4711387717585": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/cuchara-de-pastas-nylon-rosa-areia-free-home-1-pieza-1854790",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "7792281001458",
+      "producto_referencia": "Cuchara De Pastas De Nylon, Color Rosa Linea A",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792281001458"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792281001458",
+          "producto": "Cuchara De Pastas De Nylon, Color Rosa Linea A",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792281001458": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.pardo.com.ar/colchon-de-resortes-1-plaza-serta-branson-80x190-12508/p",
+      "dominio": "www.pardo.com.ar",
+      "dominio_raiz": "pardo.com.ar",
+      "ean_buscado": "7796448066991",
+      "producto_referencia": "Colchón de Resortes 1 Plaza Serta Branson 80x190",
+      "rubro": "Hogar y Bazar > Colchones y Sommiers",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796448066991"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796448066991",
+          "producto": "Colchón de Resortes 1 Plaza Serta Branson 80x190",
+          "rubro": "Hogar y Bazar > Colchones y Sommiers",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796448066991": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/limpiador-ayudin-bano-500cc-doy-pack",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7793253179236",
+      "producto_referencia": "Limpiador De Baño Ayudín Repuesto 500 Ml",
+      "rubro": "Limpieza > Limpieza de Baño",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793253179236"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793253179236",
+          "producto": "Limpiador De Baño Ayudín Repuesto 500 Ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793253179236": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.rimoldimayorista.com.ar/categorias/ayudin-bano-500ml-repuesto-28371.html",
+      "dominio": "www.rimoldimayorista.com.ar",
+      "dominio_raiz": "rimoldimayorista.com.ar",
+      "ean_buscado": "7793253179236",
+      "producto_referencia": "Limpiador De Baño Ayudín Repuesto 500 Ml",
+      "rubro": "Limpieza > Limpieza de Baño",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793253179236"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793253179236",
+          "producto": "Limpiador De Baño Ayudín Repuesto 500 Ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793253179236": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.rimoldimayorista.com.ar/categorias/ayudin-bano-450ml-repuesto-28371.html",
+      "dominio": "www.rimoldimayorista.com.ar",
+      "dominio_raiz": "rimoldimayorista.com.ar",
+      "ean_buscado": "7793253179236",
+      "producto_referencia": "Limpiador De Baño Ayudín Repuesto 500 Ml",
+      "rubro": "Limpieza > Limpieza de Baño",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793253179236"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793253179236",
+          "producto": "Limpiador De Baño Ayudín Repuesto 500 Ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793253179236": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
