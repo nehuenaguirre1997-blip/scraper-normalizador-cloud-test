@@ -55,6 +55,59 @@ def normalizar_dominio(valor: Any) -> str:
     return host
 
 
+def normalizar_host_tienda(valor: Any) -> str:
+    """
+    Devuelve un host DNS válido o string vacío.
+
+    El campo 'dominio' acepta un hostname o una URL raíz HTTP(S), pero nunca
+    rutas, nombres de archivo, esquemas no HTTP, credenciales ni query strings.
+    Las URLs de producto deben extraer su netloc antes de llamar esta función.
+    """
+    bruto = str(valor or "").strip()
+    if not bruto or any(ch.isspace() for ch in bruto):
+        return ""
+
+    try:
+        if "://" in bruto:
+            partes = urlsplit(bruto)
+            if partes.scheme.lower() not in {"http", "https"}:
+                return ""
+            if partes.path not in {"", "/"} or partes.query or partes.fragment:
+                return ""
+        else:
+            if any(ch in bruto for ch in ("/", "\\", "?", "#")):
+                return ""
+            partes = urlsplit("//" + bruto)
+
+        if partes.username or partes.password:
+            return ""
+        _ = partes.port  # Fuerza la validación del puerto cuando está presente.
+        if not partes.hostname:
+            return ""
+        host = normalizar_dominio(partes.hostname)
+    except ValueError:
+        return ""
+
+    if not host or len(host) > 253 or "." not in host:
+        return ""
+    # Common file/artifact suffixes are not accepted as store hostnames.
+    # Do not impose a country-TLD allowlist: legitimate international shops
+    # can use generic or newer TLDs.
+    extensiones_archivo = {
+        "json", "jsonl", "js", "mjs", "cjs",
+        "html", "htm", "xml", "txt", "md", "yml", "yaml", "csv",
+        "xlsx", "xls", "db", "sqlite", "sqlite3", "log", "css",
+        "pdf", "tmp", "bak",
+    }
+    etiquetas = host.split(".")
+    if etiquetas[-1] in extensiones_archivo:
+        return ""
+    patron_etiqueta = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$")
+    if any(not patron_etiqueta.fullmatch(etiqueta) for etiqueta in etiquetas):
+        return ""
+    return host
+
+
 def _normalizar_pais(valor: Any) -> str:
     pais = str(valor or "").strip().upper()
     pais = _ALIAS_PAIS.get(pais, pais)
@@ -260,10 +313,13 @@ def _fusionar_mapas(local: Dict[str, Any], remoto: Dict[str, Any]) -> Dict[str, 
         for dominio, registro in dominios.items():
             if not isinstance(registro, dict):
                 continue
-            anterior = salida["dominios"].get(dominio, {})
+            host = normalizar_host_tienda(dominio)
+            if not host:
+                continue
+            anterior = salida["dominios"].get(host, {})
             if anterior.get("fuente") == "manual" and registro.get("fuente") != "manual":
                 continue
-            salida["dominios"][dominio] = copy.deepcopy(registro)
+            salida["dominios"][host] = copy.deepcopy(registro)
     return salida
 
 

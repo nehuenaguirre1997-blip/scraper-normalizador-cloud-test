@@ -3,6 +3,7 @@ from __future__ import annotations
 import copy
 import json
 import os
+from datetime import datetime, timezone
 from typing import Any, Dict, List, Tuple
 from urllib.parse import urlparse
 
@@ -15,6 +16,7 @@ from core.mercados import (
     clasificar_dominio,
     registrar_clasificacion_verificada,
     guardar_mapa_mercados,
+    normalizar_host_tienda,
 )
 
 RUBROS_ALTO_VALOR = (
@@ -76,7 +78,16 @@ def normalizar_tiendas_entrada(
     agrupadas: Dict[str, Dict[str, Any]] = {}
     vtex_tiendas: List[Dict[str, Any]] = []
     vtex_registros: List[Dict[str, Any]] = []
+    rechazos_entrada: List[Dict[str, str]] = []
     mapa = mapa_mercados or cargar_mapa_mercados(remoto=True)
+
+    def registrar_rechazo(valor: Any, origen: str, motivo: str) -> None:
+        limpio = str(valor or "").split("?", 1)[0].strip()[:160]
+        rechazos_entrada.append({
+            "valor": limpio,
+            "origen": origen,
+            "motivo": motivo,
+        })
 
     def es_vtex(item: Dict[str, Any]) -> bool:
         return str(item.get("plataforma", "")).strip().upper() == "VTEX"
@@ -125,8 +136,10 @@ def normalizar_tiendas_entrada(
         if es_vtex(tienda):
             vtex_tiendas.append(copy.deepcopy(tienda))
             continue
-        dominio = quitar_www(str(tienda.get("dominio") or ""))
+        dominio_original = str(tienda.get("dominio") or "").strip()
+        dominio = normalizar_host_tienda(dominio_original)
         if not dominio:
+            registrar_rechazo(dominio_original, "tiendas_agrupadas", "DOMINIO_NO_HOST_VALIDO")
             continue
         bucket = obtener_bucket(dominio, tienda)
         urls_existentes = {m.get("url") for m in bucket["urls_muestra"]}
@@ -149,8 +162,18 @@ def normalizar_tiendas_entrada(
             ean = str(item.get("ean") or item.get("ean_buscado") or "").strip()
             if not url or not ean:
                 continue
-            dominio = quitar_www(urlparse(url).netloc)
+            partes_url = urlparse(url)
+            if (
+                partes_url.scheme.lower() not in {"http", "https"}
+                or not partes_url.netloc
+                or partes_url.username
+                or partes_url.password
+            ):
+                registrar_rechazo(url, clave, "URL_PRODUCTO_NO_ABSOLUTA_HTTP")
+                continue
+            dominio = normalizar_host_tienda(partes_url.netloc)
             if not dominio:
+                registrar_rechazo(url, clave, "HOST_URL_PRODUCTO_INVALIDO")
                 continue
             bucket = obtener_bucket(dominio, item)
             if url not in {m.get("url") for m in bucket["urls_muestra"]}:
@@ -162,6 +185,39 @@ def normalizar_tiendas_entrada(
                     "ubicacion_ean": item.get("ubicacion_ean", []),
                     "mercado": item.get("mercado", bucket.get("mercado", "UNKNOWN")),
                 })
+
+    if rechazos_entrada:
+        progreso = cargar_progreso()
+        historial = progreso.setdefault("entradas_tienda_invalidas", [])
+        for rechazo in rechazos_entrada:
+            previo = next(
+                (
+                    item for item in reversed(historial)
+                    if isinstance(item, dict)
+                    and item.get("origen") == rechazo["origen"]
+                    and item.get("valor") == rechazo["valor"]
+                    and item.get("motivo") == rechazo["motivo"]
+                ),
+                None,
+            )
+            ahora = datetime.now(timezone.utc).isoformat()
+            if previo is not None:
+                previo["veces"] = int(previo.get("veces", 1)) + 1
+                previo["ultima_vez"] = ahora
+            else:
+                historial.append({
+                    **rechazo,
+                    "veces": 1,
+                    "detectado_en": ahora,
+                    "ultima_vez": ahora,
+                })
+        progreso["entradas_tienda_invalidas"] = historial[-200:]
+        guardar_progreso(progreso, sync_nube=True)
+        print(
+            f"[TRIAJE HOSTS] Rechazadas {len(rechazos_entrada)} entradas sin host válido; "
+            f"historial={len(progreso['entradas_tienda_invalidas'])}.",
+            flush=True,
+        )
 
     mapa_actualizado = mapa
     for tienda in agrupadas.values():

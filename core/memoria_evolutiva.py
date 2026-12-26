@@ -482,8 +482,12 @@ def cargar_progreso() -> Dict[str, Any]:
         "saltados": [],
         "descartados_triaje": [],
         "cola_ejecucion": [],
+        "cola_internacional": [],
+        "cola_revision_mercado": [],
+        "mercados_tiendas": {},
         "scrapers_cuarentena": {},
         "scrapers_reparaciones": {},
+        "entradas_tienda_invalidas": [],
     }
     migrado = False
     with LOCK_ESTADO:
@@ -501,15 +505,115 @@ def cargar_progreso() -> Dict[str, Any]:
                     vistos.add(limpio.lower())
             # El campo antiguo contaba scrapers generados/validados, no crawls terminados.
             progreso["completados"] = []
-            _escribir_json_atomico(PROGRESO_FILE, progreso)
             migrado = True
         progreso.setdefault("saltados", [])
         progreso.setdefault("descartados_triaje", [])
         progreso.setdefault("cola_ejecucion", [])
+        progreso.setdefault("cola_internacional", [])
+        progreso.setdefault("cola_revision_mercado", [])
+        progreso.setdefault("mercados_tiendas", {})
         progreso.setdefault("scrapers_cuarentena", {})
         progreso.setdefault("scrapers_reparaciones", {})
+        historial = progreso.setdefault("entradas_tienda_invalidas", [])
+        if not isinstance(historial, list):
+            historial = []
+            progreso["entradas_tienda_invalidas"] = historial
+
+        # Todo estado que represente un dominio debe contener un host real.
+        # Las rutas/archivos históricos se archivan y dejan de ser ejecutables.
+        from core.mercados import normalizar_host_tienda
+
+        def archivar_invalida(origen: str, valor: Any) -> None:
+            limpio = str(valor or "").split("?", 1)[0].strip()[:160]
+            if not limpio:
+                return
+            previo = next(
+                (
+                    item for item in reversed(historial)
+                    if isinstance(item, dict)
+                    and item.get("origen") == origen
+                    and item.get("valor") == limpio
+                ),
+                None,
+            )
+            ahora = datetime.now(timezone.utc).isoformat()
+            if previo is not None:
+                previo["veces"] = int(previo.get("veces", 1)) + 1
+                previo["ultima_vez"] = ahora
+            else:
+                historial.append({
+                    "origen": origen,
+                    "valor": limpio,
+                    "motivo": "ENTRADA_NO_ES_HOST_VALIDO",
+                    "veces": 1,
+                    "detectado_en": ahora,
+                    "ultima_vez": ahora,
+                })
+
+        listas_dominio = (
+            "scrapers_validados",
+            "completados",
+            "saltados",
+            "descartados_triaje",
+            "cola_ejecucion",
+            "cola_internacional",
+            "cola_revision_mercado",
+        )
+        for clave in listas_dominio:
+            lista = progreso.get(clave)
+            if not isinstance(lista, list):
+                continue
+            limpia = []
+            vistos = set()
+            for valor in lista:
+                host = normalizar_host_tienda(valor)
+                if not host:
+                    archivar_invalida(clave, valor)
+                    migrado = True
+                    continue
+                if host not in vistos:
+                    limpia.append(host)
+                    vistos.add(host)
+            if limpia != lista:
+                progreso[clave] = limpia
+                migrado = True
+
+        mapas_dominio = (
+            "mercados_tiendas",
+            "scrapers_cuarentena",
+            "scrapers_reparaciones",
+        )
+        for clave in mapas_dominio:
+            mapa_dominios = progreso.get(clave)
+            if not isinstance(mapa_dominios, dict):
+                continue
+            limpio = {}
+            for valor, registro in mapa_dominios.items():
+                host = normalizar_host_tienda(valor)
+                if not host:
+                    archivar_invalida(clave, valor)
+                    migrado = True
+                    continue
+                if host not in limpio or not isinstance(limpio[host], dict):
+                    limpio[host] = registro
+            if limpio != mapa_dominios:
+                progreso[clave] = limpio
+                migrado = True
+
+        if len(historial) > 200:
+            progreso["entradas_tienda_invalidas"] = historial[-200:]
+            migrado = True
+
+        progreso["sanitizacion_hosts_version"] = 1
+        if migrado:
+            _escribir_json_atomico(PROGRESO_FILE, progreso)
     if migrado:
         guardar_estado_cloud("progreso_scrapers", progreso)
+        print(
+            f"[TRIAJE HOSTS] Estado de tiendas saneado; "
+            f"muestras archivadas={len(progreso.get('entradas_tienda_invalidas') or [])}.",
+            flush=True,
+        )
     return progreso
 
 
