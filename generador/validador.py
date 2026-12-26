@@ -1,4 +1,5 @@
 import ast
+import hashlib
 from collections import Counter, deque
 from typing import Literal
 import importlib.util
@@ -17,11 +18,21 @@ from config import MEMORIA_PATRONES_FILE, OUT_DIR
 from core.gemini_pool import consultar_gemini_con_pool
 from core.validacion_producto import validar_producto_catalogo
 from pydantic import BaseModel, Field
-from core.memoria_evolutiva import LOCK_ESTADO, _leer_o_hidratar_json, _escribir_json_atomico
+from core.memoria_evolutiva import (
+    LOCK_ESTADO,
+    _leer_o_hidratar_json,
+    _escribir_json_atomico,
+    cargar_progreso,
+    guardar_progreso,
+)
 from core.procesos import lanzar_scraper_dominio, obtener_scrapers_activos, slug_dominio
 from core.supabase_sync import guardar_estado_cloud, sincronizar_db_sqlite_a_supabase
 from generador.radiografia import cargar_sensores_evolutivos, guardar_sensores_evolutivos, registrar_exito_sensor
-from generador.sintetizador import DEFAULT_MEMORIA
+from generador.sintetizador import (
+    DEFAULT_MEMORIA,
+    GENERATOR_PROMPT_VERSION,
+    construir_contexto_memoria_compacto,
+)
 
 MIN_PRODUCTOS_VALIDACION = 10
 TIMEOUT_PRUEBA_SEG = 95
@@ -609,7 +620,7 @@ def validar_scraper_en_vivo(
     ), muestras_ok, logs_txt, duracion
 
 
-def evolucionar_tras_exito(
+def registrar_candidato_aprendizaje(
     dominio: str,
     plataforma: str,
     estrategia: str,
@@ -617,13 +628,20 @@ def evolucionar_tras_exito(
     tiempo_seg: int,
     intentos: int,
     rescatado_guardian: bool,
-) -> None:
-    if not os.path.exists(ruta_scraper):
-        return
+) -> Dict[str, Any]:
+    """
+    Registra evidencia provisional del smoke test sin promoverla a aprendizaje.
+
+    La memoria de éxito solo se actualiza cuando el ledger confirma la ejecución
+    real y la sincronización completa de este mismo hash de scraper.
+    """
+    if not os.path.isfile(ruta_scraper):
+        return {}
     with open(ruta_scraper, "r", encoding="utf-8") as f:
         codigo_py = f.read()
 
     plat_key = (plataforma or "Desconocida").strip()
+    codigo_sha = hashlib.sha256(codigo_py.encode("utf-8")).hexdigest()
     fuentes: List[str] = []
     if "ld+json" in codigo_py or "json.loads" in codigo_py:
         fuentes.append("JSON-LD")
@@ -632,40 +650,65 @@ def evolucionar_tras_exito(
     if "breadcrumb" in codigo_py.lower():
         fuentes.append("BREADCRUMBS")
 
-    selectores = list(dict.fromkeys(re.findall(r'\.select(?:_one)?\(\s*["\']([^"\']{2,70})["\']', codigo_py)))[:10]
+    selectores = list(dict.fromkeys(
+        re.findall(r'\.select(?:_one)?\(\s*["\']([^"\']{2,70})["\']', codigo_py)
+    ))[:10]
     m_fn = re.search(r"(def extraer_producto\(.*?)(?=\ndef |\Z)", codigo_py, flags=re.DOTALL)
     snippet = (m_fn.group(1).strip()[:1000]) if m_fn else ""
+    contexto_memoria = construir_contexto_memoria_compacto(plat_key)
+    memoria_hash = hashlib.sha256(contexto_memoria.encode("utf-8")).hexdigest()
+    generado_en = datetime.now(timezone.utc).isoformat()
+    candidate_id = hashlib.sha256(
+        f"{dominio}|{codigo_sha}|{generado_en}".encode("utf-8")
+    ).hexdigest()[:24]
 
-    score = 100.0 + (30.0 if intentos == 1 and not rescatado_guardian else 15.0) - min(40.0, tiempo_seg * 0.5)
+    candidato = {
+        "candidate_id": candidate_id,
+        "domain": dominio,
+        "platform": plat_key,
+        "strategy": estrategia[:160],
+        "scraper_sha256": codigo_sha,
+        "generator_prompt_version": GENERATOR_PROMPT_VERSION,
+        "memory_hash": memoria_hash,
+        "memory_version": int(DEFAULT_MEMORIA.get("version", 1)),
+        "generated_at": generado_en,
+        "smoke_test": {
+            "products_validated": MIN_PRODUCTOS_VALIDACION,
+            "duration_seconds": max(0, int(tiempo_seg)),
+            "generation_attempts": max(1, int(intentos)),
+            "recovered_by_guardian": bool(rescatado_guardian),
+        },
+        "sources": fuentes or ["HTML_BS4"],
+        "css_selectors": selectores,
+        "extractor_snippet": snippet,
+        "learning_status": "PENDING",
+    }
 
-    with LOCK_ESTADO:
-        memoria = _leer_o_hidratar_json(MEMORIA_PATRONES_FILE, "memoria_patrones", DEFAULT_MEMORIA)
-        memoria["total_exitos"] = int(memoria.get("total_exitos", 0)) + 1
-        bucket = memoria["plataformas"].setdefault(plat_key, {"exitos": 0, "patrones": []})
-        bucket["exitos"] += 1
+    progreso = cargar_progreso()
+    metadatos = progreso.setdefault("scrapers_metadata", {})
+    metadatos[dominio] = candidato
+    guardar_progreso(progreso, sync_nube=True)
+    print(
+        f"[APRENDIZAJE PROVISIONAL] {dominio}: smoke test aprobado; "
+        f"candidate_id={candidate_id}. Todavía no cuenta como éxito aprendido.",
+        flush=True,
+    )
+    return candidato
 
-        nuevo_patron = {
-            "dominio_origen": dominio,
-            "fecha": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-            "score": round(score, 1),
-            "estrategia": estrategia[:160],
-            "fuentes_datos": fuentes or ["HTML_BS4"],
-            "selectores_css": selectores,
-            "snippet_extractor": snippet,
-        }
-        bucket["patrones"] = [p for p in bucket["patrones"] if p.get("dominio_origen") != dominio]
-        bucket["patrones"].append(nuevo_patron)
-        bucket["patrones"].sort(key=lambda x: x.get("score", 0), reverse=True)
-        bucket["patrones"] = bucket["patrones"][:5]
 
-        _escribir_json_atomico(MEMORIA_PATRONES_FILE, memoria)
-
-    guardar_estado_cloud("memoria_patrones", memoria)
-
-    sensores = cargar_sensores_evolutivos()
-    sensores["corridas_analizadas"] = int(sensores.get("corridas_analizadas", 0)) + 1
-    guardar_sensores_evolutivos(sensores, sync_nube=True)
-    registrar_exito_sensor(plat_key, fuentes or ["HTML_BS4"])
+def evolucionar_tras_exito(
+    dominio: str,
+    plataforma: str,
+    estrategia: str,
+    ruta_scraper: str,
+    tiempo_seg: int,
+    intentos: int,
+    rescatado_guardian: bool,
+) -> Dict[str, Any]:
+    """Compatibilidad: devuelve un candidato provisional, nunca un éxito confirmado."""
+    return registrar_candidato_aprendizaje(
+        dominio, plataforma, estrategia, ruta_scraper, tiempo_seg, intentos, rescatado_guardian
+    )
 
 
 def fusionar_db_prueba_en_final(db_prueba: str, db_final: str) -> Dict[str, int]:
