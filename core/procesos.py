@@ -12,7 +12,13 @@ import uuid
 from typing import Dict
 
 from config import MAX_PROCESOS_SIMULTANEOS, OUT_DIR, PROGRESO_FILE, REPORTE_FILE
-from core.memoria_evolutiva import cargar_progreso, guardar_progreso
+from core.memoria_evolutiva import (
+    calcular_fingerprint_motor_scrapers,
+    cargar_progreso,
+    guardar_progreso,
+    motivo_revalidacion_cuarentena,
+    registrar_revalidacion_scraper_cuarentena,
+)
 from core.mercados import cargar_mapa_mercados, clasificar_dominio
 from core.scraper_telemetria import (
     directorio_intento,
@@ -22,6 +28,10 @@ from core.scraper_telemetria import (
 
 _LOCK_PROC = threading.Lock()
 _PROCESOS_HIJOS: Dict[str, subprocess.Popen] = {}
+
+# Revalidar una cantidad acotada por workflow evita reactivar de golpe todas
+# las tiendas bloqueadas; el supervisor mantiene el límite real de concurrencia.
+MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW = 8
 
 _CIERRE_EN_CURSO = threading.Event()
 
@@ -311,12 +321,11 @@ def _registrar_cuarentena_mercado(
 
 def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
     """
-    Recupera el trabajo de scraping en cada ejecución programada.
+    Recupera trabajo validado y reabre cuarentenas solo cuando cambió el motor
+    compartido o cuando una cuarentena legacy ya superó su período de espera.
 
-    scrapers_validados significa que el código superó la prueba inicial; no
-    significa que el catálogo ya se haya rastreado. Por eso esos scrapers deben
-    volver a entrar en cola en cada corrida, salvo que estén activos, ya
-    encolados, explícitamente saltados/descartados o fuera del mercado AR.
+    La revalidación es limitada por workflow, preserva el historial y mantiene
+    las reglas de mercado y los topes normales de ejecución.
     """
     progreso = cargar_progreso()
     cola_actual = [
@@ -327,11 +336,13 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
     cola_normalizada = set(cola_actual)
     activos = set(obtener_scrapers_activos())
     cuarentena = progreso.get("scrapers_cuarentena") or {}
+    if not isinstance(cuarentena, dict):
+        cuarentena = {}
     dominios_cuarentena = {
         quitar_www(str(dominio))
         for dominio in cuarentena.keys()
         if quitar_www(str(dominio))
-    } if isinstance(cuarentena, dict) else set()
+    }
     omitidos = {
         quitar_www(str(dominio))
         for clave in ("saltados", "descartados_triaje")
@@ -339,6 +350,8 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
         if quitar_www(str(dominio))
     }
     mapa_mercados = cargar_mapa_mercados(remoto=True)
+    fingerprint_motor = calcular_fingerprint_motor_scrapers()
+    revalidaciones_restantes = max(0, int(MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW))
     cambio_progreso = False
 
     resultado = {
@@ -350,6 +363,7 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
         "fuera_mercado": 0,
         "omitidos": 0,
         "en_cuarentena": 0,
+        "revalidaciones_por_motor": 0,
     }
 
     for dominio_original in progreso.get("scrapers_validados", []):
@@ -359,8 +373,61 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
         resultado["validados"] += 1
 
         if dominio in dominios_cuarentena:
-            resultado["en_cuarentena"] += 1
-            continue
+            if revalidaciones_restantes <= 0:
+                resultado["en_cuarentena"] += 1
+                continue
+
+            ruta_scraper = os.path.join(
+                os.path.abspath(OUT_DIR),
+                f"scraper_{slug_dominio(dominio)}.py",
+            )
+            if not os.path.isfile(ruta_scraper):
+                resultado["en_cuarentena"] += 1
+                resultado["sin_archivo"] += 1
+                continue
+
+            clasificacion = clasificar_dominio(dominio, mapa_mercados)
+            if clasificacion.get("mercado") != "AR":
+                _registrar_cuarentena_mercado(progreso, dominio, clasificacion)
+                cambio_progreso = True
+                resultado["fuera_mercado"] += 1
+                continue
+
+            registro_cuarentena = next(
+                (
+                    registro for clave, registro in cuarentena.items()
+                    if quitar_www(str(clave)) == dominio
+                ),
+                None,
+            )
+            motivo_revalidacion = motivo_revalidacion_cuarentena(
+                registro_cuarentena,
+                fingerprint_motor,
+            )
+            if not motivo_revalidacion:
+                resultado["en_cuarentena"] += 1
+                continue
+
+            historico = registrar_revalidacion_scraper_cuarentena(
+                progreso,
+                dominio,
+                fingerprint_motor,
+                motivo_revalidacion,
+            )
+            if not historico:
+                resultado["en_cuarentena"] += 1
+                continue
+
+            dominios_cuarentena.discard(dominio)
+            revalidaciones_restantes -= 1
+            cambio_progreso = True
+            resultado["revalidaciones_por_motor"] += 1
+            print(
+                f"[CUARENTENA REVALIDADA] {dominio} | motivo={motivo_revalidacion} | "
+                f"fingerprint={fingerprint_motor[:20]}",
+                flush=True,
+            )
+
         if dominio in omitidos:
             resultado["omitidos"] += 1
             continue
@@ -390,7 +457,12 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
         cola_normalizada.add(dominio)
         resultado["encolados"] += 1
 
-    if resultado["encolados"] or cambio_progreso or cola_actual != progreso.get("cola_ejecucion", []):
+    if (
+        resultado["encolados"]
+        or resultado["revalidaciones_por_motor"]
+        or cambio_progreso
+        or cola_actual != progreso.get("cola_ejecucion", [])
+    ):
         progreso["cola_ejecucion"] = cola_actual
         guardar_progreso(progreso, sync_nube=False)
 
