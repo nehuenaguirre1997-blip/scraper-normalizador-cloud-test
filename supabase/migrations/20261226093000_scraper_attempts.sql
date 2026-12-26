@@ -38,6 +38,7 @@ create table if not exists public.scraper_attempts (
   sync_status text not null default 'PENDING'
     check (sync_status in ('PENDING','PARTIAL','COMPLETE','UNATTRIBUTED')),
   sync_completed_at timestamptz,
+  sync_error_text text,
   quality_measurement text not null default 'UNKNOWN'
     check (quality_measurement in ('KNOWN_POSITIVE','KNOWN_ZERO','UNKNOWN')),
   new_unique_ean_confirmed bigint check (new_unique_ean_confirmed is null or new_unique_ean_confirmed >= 0),
