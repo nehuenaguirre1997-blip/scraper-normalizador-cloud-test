@@ -1,0 +1,166 @@
+# Continuidad y memoria operativa del proyecto
+
+**Repositorio:** `nehuenaguirre1997-blip/scraper-normalizador-cloud-test`  
+**Proyecto Supabase:** `paxfgswmfaozapgwojgn`  
+**Memoria persistente:** `assistant_memory.records`  
+**Notebook de referencia:** [Memoria operativa en Supabase](https://supabase.com/dashboard/project/paxfgswmfaozapgwojgn/explorer/notebook/02329966-b031-40b8-bdb9-1f3c7bf8a027)
+
+Este documento define cómo retomar el desarrollo sin depender del historial de una conversación. La base persistente es la fuente de continuidad; este archivo explica el procedimiento y los criterios técnicos.
+
+## 1. Protocolo obligatorio al comenzar
+
+Antes de diagnosticar o cambiar código:
+
+1. Leer este archivo y las instrucciones de `AGENTS.md`.
+2. Consultar `assistant_memory.records` para `project_key = 'scraper-normalizador-cloud-test'`.
+3. Recuperar primero objetivos activos, tareas pendientes/bloqueadas, problemas abiertos, hipótesis sin verificar, decisiones y validaciones recientes.
+4. Contrastar el snapshot guardado con el estado vivo de `main`, GitHub Actions, PR abiertas y Supabase. Nunca asumir que el estado de una sesión anterior sigue vigente.
+5. Diferenciar los registros `confirmed`, `observed`, `inferred`, `hypothesis` y `unverified`. No elevar una hipótesis a hecho sin evidencia.
+
+Consulta de arranque:
+
+```sql
+select id, record_type, title, summary, details, status, confidence,
+       source_type, source_ref, created_at
+from assistant_memory.records
+where project_key = 'scraper-normalizador-cloud-test'
+  and status in ('active','pending','in_progress','blocked','needs_verification','observed')
+order by priority nulls last, created_at desc;
+```
+
+Para buscar por texto:
+
+```sql
+select id, record_type, title, summary, status, confidence, source_ref, created_at
+from assistant_memory.records
+where project_key = 'scraper-normalizador-cloud-test'
+  and search_vector @@ websearch_to_tsquery('spanish', 'términos de búsqueda')
+order by ts_rank(search_vector, websearch_to_tsquery('spanish', 'términos de búsqueda')) desc,
+         created_at desc
+limit 50;
+```
+
+## 2. Protocolo obligatorio al terminar
+
+Registrar nuevos hechos mediante `INSERT`; nunca actualizar ni borrar historia. Cada registro relevante debe incluir:
+
+- Tipo de registro, título y resumen claro.
+- Estado y prioridad cuando corresponda.
+- Nivel de confianza.
+- Evidencia concreta: commit, PR, workflow, consulta SQL, artefacto o prueba.
+- `details` JSONB con métricas y archivos importantes.
+- `supersedes_id` cuando una nueva conclusión sustituya una anterior.
+
+Al terminar una sesión, dejar al menos un `session_summary` con: qué se inspeccionó, qué se modificó, qué pruebas se ejecutaron, qué quedó demostrado, qué no se pudo demostrar y cuál es el próximo paso.
+
+No guardar pensamientos privados literales. Guardar resúmenes técnicos accionables, decisiones, fundamentos, hipótesis diferenciadas, experimentos y evidencias. No persistir secretos, claves, tokens ni contraseñas.
+
+## 3. Esquema y seguridad de la memoria
+
+- Esquema PostgreSQL privado: `assistant_memory`.
+- Tabla: `assistant_memory.records`.
+- Clave estable: `scraper-normalizador-cloud-test`.
+- RLS está habilitado.
+- `anon` y `authenticated` no tienen USAGE del esquema ni privilegios sobre la tabla.
+- `service_role` tiene únicamente SELECT e INSERT explícitos en la tabla y USAGE del esquema. Mantener esa clave solo en backend/CI; no exponerla en frontend, prompts, archivos, logs o repositorio.
+- Un trigger bloquea UPDATE y DELETE. La historia es append-only.
+- Índices: proyecto/fecha, tipo/fecha, tags, JSONB, búsqueda de texto en español y referencia `supersedes_id`.
+- La prueba transaccional con `SET LOCAL ROLE service_role` confirmó lectura/escritura y fue revertida; el recuento de registros quedó en cinco.
+- La tabla no está expuesta a la Data API. No agregar `assistant_memory` a los esquemas expuestos ni conceder acceso a `anon`/ `authenticated`.
+
+La creación inicial se ejecutó directamente en PostgreSQL y quedó verificada en la base, pero todavía debe convertirse en una migración versionada dentro del flujo de migraciones del repositorio antes de considerar el esquema totalmente reproducible en otros entornos.
+
+## 4. Separación de memorias: no confundirlas
+
+El pipeline ya posee memoria evolutiva propia dentro de `public.pipeline_estado`, con claves como:
+
+- `memoria_patrones`
+- `sensores_radiografia`
+- `auditor_memoria_aprendizaje_v1`
+- `cerebro_vigilancia_estado`
+- `progreso_scrapers`
+
+Esa memoria es utilizada por el código de scraping para adaptar generación, radiografía y supervisión. **No reemplazarla ni sobrescribirla con esta memoria conversacional.**
+
+`assistant_memory.records` tiene otro propósito: recordar el contexto de ingeniería, acuerdos, arquitectura, decisiones, avances, pruebas, riesgos y próximos pasos entre sesiones del asistente y del equipo.
+
+Ambas memorias pueden enlazarse mediante commit, workflow, archivo o identificador de ejecución, pero sus responsabilidades deben permanecer separadas.
+
+## 5. Principio rector de ingeniería
+
+Priorizar la mejora generalizada del sistema que descubre, clasifica, extrae, valida, persiste y supervisa scrapers. No convertir cada fallo de tienda en un parche permanente individual.
+
+Procedimiento al investigar una tienda fallida:
+
+1. Usar la tienda y su HTML/telemetría como caso reproducible.
+2. Identificar qué componente compartido permitió el fallo.
+3. Corregir descubrimiento, clasificador, contrato, extractor común, validador, runtime, persistencia, sincronizador, auditor o supervisor.
+4. Añadir una prueba de regresión basada en la evidencia real.
+5. Ejecutar pruebas relevantes y comprobar efectos adversos en otros patrones/plataformas.
+6. Regenerar o reparar scrapers solo después de validar la mejora generalizada.
+
+No relajar reglas de calidad para aumentar artificialmente métricas. No aceptar que el mero aumento de filas SQLite, URLs visitadas, `Guardadas`, `PROCESSED`, lotes enviados o cero pendientes equivalga a productos incorporados.
+
+## 6. Definición de progreso real
+
+Seguir cada artículo a través de etapas independientes:
+
+`URL descubierta → ficha de producto clasificada → producto extraído → validación de calidad → SQLite → sincronización → confirmación en public.productos`.
+
+La métrica principal es el delta de EAN únicos válidos confirmados en `public.productos`, medido antes y después de la ejecución. Separar explícitamente:
+
+- Filas SQLite brutas.
+- Productos con extracción válida.
+- Rechazos por calidad y motivo.
+- Observaciones en revisión/cuarentena.
+- Errores de sincronización.
+- Productos nuevos/actualizados/existentes en catálogo.
+- EAN únicos efectivamente confirmados en Supabase.
+
+La validación de Supabase debe consultar las claves persistidas en la tabla de destino; una respuesta exitosa del upsert no sustituye la lectura de confirmación.
+
+## 7. Snapshot vivo inicial (25 de diciembre de 2026, aproximadamente 21:58 ART)
+
+Este snapshot se guarda como evidencia histórica inicial, no como estado perpetuo:
+
+### Supabase
+
+- Proyecto activo: `paxfgswmfaozapgwojgn`, región `sa-east-1`, PostgreSQL 17.
+- `public.productos`: 106.511 filas y 106.511 EAN distintos en la consulta realizada.
+- `max(scraped_at)` de `public.productos`: 2026-12-25 22:39:59 UTC (19:39:59 ART). Esto indica que el timestamp más reciente del catálogo era anterior a la hora de la consulta; debe investigarse contra escrituras/upserts recientes antes de atribuir una causa.
+- Estado persistente del pipeline se actualizó alrededor de 00:54–00:58 UTC del 26/12: `progreso_scrapers`, `urls_vtex_analisis`, `mapa_mercados_tiendas`, `sensores_radiografia`, `memoria_patrones` y `cerebro_vigilancia_estado`.
+- La memoria evolutiva propia del scraper continúa escribiéndose; la clave `auditor_memoria_aprendizaje_v1` era más antigua (22:41 UTC del 25/12).
+
+### GitHub
+
+- `main` tenía como commit más reciente visible `4fa2b43c5a55b586b94888db4615c814a6243d3a` (2026-12-26 00:51 UTC), mensaje: actualización de URLs y estado persistente del extractor.
+- El commit de auditoría de extremo a extremo de la PR #275 es `b5a99cc88200291ca0e299532341ece0f7f2c76f`; aparece en el historial de main.
+- La rama `main` tiene varios commits automáticos posteriores que actualizan estado/URLs del buscador. No confundir esos cambios de estado con commits de código funcional.
+- Había PRs automáticas abiertas y sin fusionar; entre ellas #276, #273, #272, #271, #270, #269 y varias anteriores. Hay propuestas repetidas sobre estancamiento, timeout y sincronización. Revisar cada diff, base, cabeza y pruebas; no fusionarlas en bloque.
+- PR #276 modifica solo `core/supabase_sync.py`: agrega un loop que ejecuta `UPDATE public.productos SET auditado=false` para cada EAN de los `payloads` de observaciones. Esto podría volver a marcar productos principales como pendientes a partir de observaciones y debe revisarse contra el aislamiento de mercados y el flujo de auditoría antes de aceptar. Estaba abierta, sin fusionar y GitHub indicaba `mergeable=false`; su base era el commit anterior a las actualizaciones posteriores de main.
+- PR #272 reemplaza `MAX_REPETIDOS_PROPIOS` por un valor fijo `30`; no fusionar sin justificar el umbral y sus efectos en la rotación.
+
+### Lectura provisional
+
+El estado del buscador y la memoria evolutiva seguían actualizándose, mientras el catálogo principal tenía un `max(scraped_at)` anterior. Esto es una señal para investigar la conversión final del pipeline, no una demostración aislada de la causa. Revalidar el estado actual en cada sesión.
+
+## 8. Próximo orden de trabajo
+
+1. Revisar la salud y las ejecuciones actuales de GitHub Actions, no asumir que el estado de workflows de snapshots anteriores sigue vigente.
+2. Auditar los PR automáticos abiertos y agruparlos por causa común; detectar propuestas repetidas y cambios sin evidencia.
+3. Analizar el flujo actual de `core/supabase_sync.py`, especialmente el upsert de observaciones, la confirmación de catálogo, el campo `auditado` y el aislamiento por mercado.
+4. Comparar las métricas de descubrimiento con el delta real de EAN en `public.productos`.
+5. Validar que la instrumentación de la PR #275 permite distinguir extracción válida, rechazo, observación y alta confirmada.
+6. Mantener esta memoria actualizada con hallazgos y pruebas.
+7. Convertir el DDL de `assistant_memory` en una migración versionada reproducible, sin modificar tablas existentes de producto.
+
+## 9. Referencia rápida
+
+- Workflow principal: `.github/workflows/pipeline_cloud.yml`.
+- Sincronización: `core/supabase_sync.py`.
+- Telemetría: `core/scraper_telemetria.py`.
+- Auditor vivo: `supervisor/auditor_vivo.py`.
+- Generador: `generador/`.
+- Supervisor: `supervisor_guardian.py`.
+- Estado cloud y memoria evolutiva: `public.pipeline_estado`.
+- Memoria del desarrollo: `assistant_memory.records`.
