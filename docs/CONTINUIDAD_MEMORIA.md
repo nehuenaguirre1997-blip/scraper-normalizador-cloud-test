@@ -303,3 +303,32 @@ Se dejaron comentarios de revisión en las siguientes propuestas:
 3. Auditar la cobertura de las tiendas que generan los 110 productos pendientes de auditoría y medir cuántos se validan finalmente.
 4. Mantener separadas la sincronización de observaciones y la sincronización del catálogo; jamás permitir que el éxito de una observación marque como sincronizado el producto principal.
 5. Revaluar PR #276/#288/#287/#289 cuando sus autores actualicen los diffs; los comentarios actuales se basan en los patches revisados el 26/12/2026.
+
+
+## 11. Semántica real de la cola y estado del auditor de catálogo
+
+### `progreso_scrapers` no es un contador de finalización
+
+La consulta de `public.pipeline_estado.progreso_scrapers` mostró que `cola_ejecucion` y `scrapers_validados` son arrays de dominios (strings). La implementación actual aclara su semántica:
+
+- `scrapers_validados`: scrapers generados y validados (no equivale a scrapers que terminaron su crawl).
+- `cola_ejecucion`: dominios pendientes de lanzar o reanudables; no equivale a procesos simultáneos.
+- `gestionar_cola_slots()` inicia dominios mientras haya slots, elimina de la cola los que se inician o ya están activos, y conserva los que quedan esperando.
+- En el cierre limpio, `_reencolar_scrapers_activos()` vuelve a poner en `cola_ejecucion` los scrapers que estaban activos para que el próximo workflow los retome.
+- `cargar_progreso()` contiene una migración explícita que copia el antiguo campo `completados` a `scrapers_validados` y luego vacía `completados`, porque históricamente ese campo contaba scrapers generados/validados y no crawls terminados.
+
+Por eso, un snapshot con 287 validados y 204 en cola no demuestra 83 terminados ni 204 procesos activos. Para medir finalización real hay que consultar telemetría por dominio/attempt y distinguir `running`, `completed`, `failed`, cantidad de productos válidos y confirmaciones de catálogo.
+
+### Frescura del snapshot cloud
+
+En el corte de las 07:57 UTC, `progreso_scrapers` tenía `updated_at=07:44:37 UTC`, mientras `public.productos` ya mostraba `MAX(scraped_at)=07:56:55 UTC`. El código actual guarda varios cambios de cola con `guardar_progreso(..., sync_nube=False)`; por tanto, el estado remoto puede quedar atrasado respecto del estado local durante la ejecución. No presentar el tamaño de la cola remota como contador en tiempo real. Debe mostrarse su `updated_at` y compararse con la última telemetría/cierre del workflow.
+
+En ese snapshot remoto había 204 dominios en cola, 287 validados, 545 saltados, 154 descartados en triaje y 58 en cuarentena. Un cruce exploratorio encontró 161 dominios en cola con productos históricos, 43 sin filas de catálogo y cinco con `scraped_at` de las últimas dos horas; el cruce combina timestamps distintos y solo sirve para orientar investigación, no para afirmar que todos esos dominios estaban activos.
+
+### Auditoría de catálogo pendiente
+
+En la medición consolidada de las 07:57:53 UTC había 110 productos con `auditado=false`, todos sin `auditado_at`; el `MAX(auditado_at)` de la tabla era 07:13:12 UTC. Esto requiere seguir el traspaso al auditor externo, pero no prueba por sí solo que esté detenido: podrían ser altas recientes en espera.
+
+La inspección de los repositorios actualmente visibles en la integración GitHub (`lunatec-showroom`, `scraper-normalizador-cloud-test` y `dataean-pro`) y de las Edge Functions de este proyecto Supabase no permitió identificar un worker separado que consuma el backlog de auditoría. `dataean-pro` parece ser el front-end estático del catálogo, no se confirmó que sea el servicio auditor. No atribuir el problema a ese repositorio ni modificarlo sin identificar primero el worker real.
+
+**Siguiente validación necesaria:** encontrar el repositorio/servicio que consume `auditado=false`, comprobar su último run/heartbeat y medir el paso de esos 110 registros a `auditado=true` o a un estado explícito de rechazo/revisión.
