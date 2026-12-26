@@ -3,6 +3,7 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 import test_cloud_pipeline as cloud_pipeline
+from generador import triaje
 
 
 class FakeQuery:
@@ -40,6 +41,187 @@ def producto(**overrides):
 
 
 class TestCloudPipelineQualityGateTests(unittest.TestCase):
+    def _triage_store(self, domain):
+        return {
+            "dominio": domain,
+            "plataforma": "Shopify",
+            "urls_muestra": [{
+                "url": f"https://{domain}/products/sample",
+                "ean": "4006381333931",
+                "tiene_precio_visible": True,
+            }],
+        }
+
+    def _patch_triaje_ar(self, progreso, score=(90, "evidencia comercial")):
+        return (
+            patch.object(triaje, "cargar_progreso", return_value=progreso),
+            patch.object(triaje, "guardar_progreso") ,
+            patch.object(triaje, "cargar_mapa_mercados", return_value={}),
+            patch.object(
+                triaje,
+                "clasificar_dominio",
+                return_value={
+                    "mercado": "AR",
+                    "estado": "AR_ACTIVO",
+                    "confianza": 1.0,
+                    "fuente": "evidencia_html",
+                    "evidencias": ["EAN y precio observados"],
+                },
+            ),
+            patch.object(triaje, "calcular_score_conveniencia", return_value=score),
+            patch.object(triaje, "calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"),
+        )
+
+    def test_triage_revalidates_legacy_automatic_skips_with_new_verified_evidence(self):
+        domain = "store.example.com.ar"
+        progreso = {
+            "scrapers_validados": [],
+            "completados": [],
+            "saltados": [domain],
+            "saltados_detalle": {},
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+            "cola_internacional": [],
+            "cola_revision_mercado": [],
+            "cola_ejecucion": [],
+        }
+        patches = self._patch_triaje_ar(progreso)
+        with patch.dict("os.environ", {"GITHUB_RUN_ID": "run-triage-legacy", "GITHUB_RUN_ATTEMPT": "1"}):
+            with patches[0], patches[1] as save, patches[2], patches[3], patches[4], patches[5]:
+                pendientes = triaje.obtener_pendientes_ordenadas([self._triage_store(domain)], {})
+        self.assertEqual(len(pendientes), 1)
+        self.assertEqual(pendientes[0][2]["dominio"], domain)
+        self.assertNotIn(domain, progreso["saltados"])
+        self.assertEqual(len(progreso["saltados_historial"]), 1)
+        self.assertEqual(
+            progreso["saltados_historial"][0]["motivo_revalidacion"],
+            "SALTADO_LEGACY_REVALIDADO_POR_NUEVA_EVIDENCIA",
+        )
+        self.assertEqual(progreso["saltados_revalidacion_workflow_count"], 1)
+        save.assert_called_once()
+
+    def test_triage_keeps_skip_when_shared_engine_fingerprint_has_not_changed(self):
+        domain = "store.example.com.ar"
+        progreso = {
+            "scrapers_validados": [],
+            "completados": [],
+            "saltados": [domain],
+            "saltados_detalle": {
+                domain: {
+                    "engine_fingerprint": "sha256:engine-v2",
+                    "actualizado_en": "2026-12-26T00:00:00Z",
+                    "motivo": "sin mejora",
+                }
+            },
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+            "cola_internacional": [],
+            "cola_revision_mercado": [],
+            "cola_ejecucion": [],
+        }
+        patches = self._patch_triaje_ar(progreso)
+        with patch.dict("os.environ", {"GITHUB_RUN_ID": "run-triage-same", "GITHUB_RUN_ATTEMPT": "1"}):
+            with patches[0], patches[1] as save, patches[2], patches[3], patches[4], patches[5]:
+                pendientes = triaje.obtener_pendientes_ordenadas([self._triage_store(domain)], {})
+        self.assertEqual(pendientes, [])
+        self.assertIn(domain, progreso["saltados"])
+        self.assertFalse(progreso.get("saltados_historial"))
+        self.assertFalse(progreso.get("saltados_revalidacion_workflow_count"))
+        save.assert_not_called()
+
+    def test_triage_reopens_at_most_four_legacy_skips_per_workflow(self):
+        domains = [f"store-{index}.com.ar" for index in range(5)]
+        progreso = {
+            "scrapers_validados": [],
+            "completados": [],
+            "saltados": domains.copy(),
+            "saltados_detalle": {},
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+            "cola_internacional": [],
+            "cola_revision_mercado": [],
+            "cola_ejecucion": [],
+        }
+        patches = self._patch_triaje_ar(progreso)
+        with patch.dict("os.environ", {"GITHUB_RUN_ID": "run-triage-cap", "GITHUB_RUN_ATTEMPT": "1"}):
+            with patches[0], patches[1], patches[2], patches[3], patches[4], patches[5]:
+                pendientes = triaje.obtener_pendientes_ordenadas(
+                    [self._triage_store(domain) for domain in domains],
+                    {},
+                )
+        self.assertEqual(len(pendientes), 4)
+        self.assertEqual(progreso["saltados_revalidacion_workflow_count"], 4)
+        self.assertEqual(len(progreso["saltados_historial"]), 4)
+        self.assertEqual(progreso["saltados"], [domains[-1]])
+
+    def test_triage_does_not_revalidate_skips_outside_argentina(self):
+        domain = "store.example.com"
+        progreso = {
+            "scrapers_validados": [],
+            "completados": [],
+            "saltados": [domain],
+            "saltados_detalle": {},
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+            "cola_internacional": [],
+            "cola_revision_mercado": [],
+            "cola_ejecucion": [],
+        }
+        patches = list(self._patch_triaje_ar(progreso))
+        patches[3] = patch.object(
+            triaje,
+            "clasificar_dominio",
+            return_value={
+                "mercado": "EC",
+                "estado": "INTERNACIONAL",
+                "confianza": 1.0,
+                "fuente": "tld",
+                "evidencias": [".com sin evidencia argentina"],
+            },
+        )
+        with patch.dict("os.environ", {"GITHUB_RUN_ID": "run-triage-non-ar", "GITHUB_RUN_ATTEMPT": "1"}):
+            with patches[0], patches[1] as save, patches[2], patches[3], patches[4], patches[5]:
+                pendientes = triaje.obtener_pendientes_ordenadas([self._triage_store(domain)], {})
+        self.assertEqual(pendientes, [])
+        self.assertIn(domain, progreso["saltados"])
+        self.assertIn(domain, progreso["cola_internacional"])
+        self.assertFalse(progreso.get("saltados_revalidacion_workflow_count"))
+        save.assert_called_once()
+
+    def test_triage_revalidates_only_old_quarantines_and_clears_duplicate_skip(self):
+        from datetime import datetime, timedelta, timezone
+
+        domain = "oldstore.example.com.ar"
+        old_timestamp = (datetime.now(timezone.utc) - timedelta(hours=48)).isoformat()
+        progreso = {
+            "scrapers_validados": [],
+            "completados": [],
+            "saltados": [domain],
+            "saltados_detalle": {},
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {
+                domain: {
+                    "motivo": "dos reparaciones fallidas",
+                    "actualizado_en": old_timestamp,
+                }
+            },
+            "scrapers_reparaciones": {domain: {"fallos_consecutivos": 2}},
+            "cola_internacional": [],
+            "cola_revision_mercado": [],
+            "cola_ejecucion": [],
+        }
+        patches = self._patch_triaje_ar(progreso)
+        with patch.dict("os.environ", {"GITHUB_RUN_ID": "run-triage-quarantine", "GITHUB_RUN_ATTEMPT": "1"}):
+            with patches[0], patches[1] as save, patches[2], patches[3], patches[4], patches[5]:
+                pendientes = triaje.obtener_pendientes_ordenadas([self._triage_store(domain)], {})
+        self.assertEqual(len(pendientes), 1)
+        self.assertNotIn(domain, progreso["scrapers_cuarentena"])
+        self.assertNotIn(domain, progreso["saltados"])
+        self.assertEqual(len(progreso["scrapers_cuarentena_historial"]), 1)
+        self.assertEqual(len(progreso["saltados_historial"]), 1)
+        self.assertEqual(progreso["cuarentena_revalidacion_workflow_count"], 1)
+        save.assert_called_once()
+
     def _patch_config(self, fake, decisiones, qa_ok=True, mensaje="GEMINI_QA_LOTE"):
         return (
             patch.object(cloud_pipeline, "SUPABASE_URL", "https://example.supabase.co"),
