@@ -158,8 +158,8 @@ class EvolutionLearningTests(unittest.TestCase):
 from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 def extraer_producto(url, html):
     return None
-def recorrer():
-    visitadas_set = cargar_urls_visitadas([])
+def recorrer(cursor):
+    visitadas_set = cargar_urls_visitadas(cursor.fetchall())
     cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
@@ -243,8 +243,8 @@ def recorrer():
 from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 def extraer_producto(url, html):
     return None
-def recorrer():
-    visitadas_set = cargar_urls_visitadas([])
+def recorrer(cursor):
+    visitadas_set = cargar_urls_visitadas(cursor.fetchall())
     cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10001)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
@@ -263,8 +263,8 @@ def recorrer():
 from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 def extraer_producto(url, html):
     return None
-def recorrer():
-    visitadas_set = cargar_urls_visitadas([])
+def recorrer(cursor):
+    visitadas_set = cargar_urls_visitadas(cursor.fetchall())
     otra_set = set()
     cola = ColaURLsDeduplicada(visitadas=otra_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
