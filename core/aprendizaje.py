@@ -210,11 +210,15 @@ def procesar_candidatos_aprendizaje_complete(
                 "learning_candidate_id,platform,strategy,learning_candidate,learning_status"
             )
             .eq("db_key", db_key)
-            .eq("sync_status", "COMPLETE")
             .eq("learning_status", "PENDING")
             .execute()
         )
-        intentos = respuesta.data or []
+        # COMPLETE puede promoverse; UNATTRIBUTED cierra el candidato sin
+        # aprender; PENDING/PARTIAL siguen esperando reconciliación.
+        intentos = [
+            row for row in (respuesta.data or [])
+            if str(row.get("sync_status") or "").upper() in {"COMPLETE", "UNATTRIBUTED"}
+        ]
     except Exception as exc:
         print(
             f"[APRENDIZAJE] No se pudieron leer candidatos COMPLETE de {db_key}: "
