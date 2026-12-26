@@ -468,6 +468,7 @@ def _reconciliar_intentos_sync(
                 "products_market_review": None,
                 "products_out_of_market": None,
                 "products_sync_errors": None,
+                "sync_error_text": "No hay un rango rowid íntegro para reconciliar este intento.",
             }
         else:
             try:
@@ -568,6 +569,7 @@ def _reconciliar_intentos_sync(
                     audited_rows == esperado
                     and unaudited_rows == 0
                     and unresolved_rows == 0
+                    and sync_errors == 0
                 )
                 estado_final = "COMPLETE" if completo else "PARTIAL"
                 update = {
