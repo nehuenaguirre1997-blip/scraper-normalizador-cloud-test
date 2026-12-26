@@ -1,0 +1,75 @@
+import unittest
+
+from bs4 import BeautifulSoup
+
+from core.scraper_url_policy import (
+    dominio_compartir_bloqueado,
+    filtrar_enlaces_compartir_html,
+)
+
+
+class ScraperUrlPolicyTests(unittest.TestCase):
+    def test_blocks_share_hosts_and_their_subdomains(self):
+        cases = {
+            "https://api.whatsapp.com/send?text=x": "whatsapp.com",
+            "https://web.whatsapp.com/": "whatsapp.com",
+            "https://wa.me/5491112345678": "wa.me",
+            "https://www.facebook.com/sharer.php": "facebook.com",
+            "https://www.instagram.com/": "instagram.com",
+            "https://www.tiktok.com/": "tiktok.com",
+            "https://www.youtube.com/watch?v=123": "youtube.com",
+            "https://youtu.be/123": "youtu.be",
+            "https://twitter.com/share": "twitter.com",
+            "https://x.com/intent/post": "x.com",
+            "https://pinterest.com/pin/create/button/": "pinterest.com",
+            "https://www.linkedin.com/shareArticle": "linkedin.com",
+            "https://t.me/share/url": "t.me",
+            "https://telegram.me/share/url": "telegram.me",
+        }
+        for url, expected in cases.items():
+            with self.subTest(url=url):
+                self.assertEqual(dominio_compartir_bloqueado(url), expected)
+
+    def test_domain_match_is_boundary_aware(self):
+        self.assertIsNone(dominio_compartir_bloqueado("https://notwhatsapp.com/send"))
+        self.assertIsNone(dominio_compartir_bloqueado("https://whatsapp.com.example.org/"))
+        self.assertIsNone(dominio_compartir_bloqueado("https://facebook.com.evil.example/"))
+        self.assertEqual(dominio_compartir_bloqueado("https://cdn.api.whatsapp.com/"), "whatsapp.com")
+
+    def test_invalid_and_non_http_urls_do_not_match(self):
+        for url in ("", "not a URL", "mailto:ventas@example.com", "tel:+5491112345678"):
+            with self.subTest(url=url):
+                self.assertIsNone(dominio_compartir_bloqueado(url))
+
+    def test_html_filter_removes_social_share_hrefs_but_keeps_catalog_links(self):
+        html = """
+        <html><body>
+          <a href="https://api.whatsapp.com/send?text=producto">WhatsApp</a>
+          <a href="https://www.facebook.com/sharer.php">Facebook</a>
+          <a href="https://tiendaroy.com.ar/producto/juguete">Producto</a>
+          <a href="/categoria/alimentos">Categoría</a>
+          <a href="mailto:ventas@tiendaroy.com.ar">Email</a>
+        </body></html>
+        """
+        cleaned, removed = filtrar_enlaces_compartir_html(
+            html,
+            "https://tiendaroy.com.ar/producto/ejemplo",
+        )
+        soup = BeautifulSoup(cleaned, "html.parser")
+        hrefs = [a["href"] for a in soup.find_all("a", href=True)]
+
+        self.assertEqual(removed, 2)
+        self.assertIn("https://tiendaroy.com.ar/producto/juguete", hrefs)
+        self.assertIn("/categoria/alimentos", hrefs)
+        self.assertIn("mailto:ventas@tiendaroy.com.ar", hrefs)
+        self.assertFalse(any("whatsapp.com" in href or "facebook.com" in href for href in hrefs))
+
+    def test_html_filter_is_noop_when_there_are_no_share_hosts(self):
+        html = '<a href="/producto/1">Producto</a><a href="/categoria">Categoría</a>'
+        cleaned, removed = filtrar_enlaces_compartir_html(html, "https://tienda.com.ar/")
+        self.assertEqual(cleaned, html)
+        self.assertEqual(removed, 0)
+
+
+if __name__ == "__main__":
+    unittest.main()
