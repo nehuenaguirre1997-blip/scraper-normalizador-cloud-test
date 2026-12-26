@@ -37,7 +37,7 @@ REGLAS OBLIGATORIAS:
 4. SITEMAPS Y PAGINACIÓN:
    - En URLs `.xml` o contenido `<?xml`/`<urlset`/`<sitemapindex`, extraer `<loc>` con `re.findall(r'<loc>\\s*(https?://[^<\\s]+)\\s*</loc>', resp.text, re.I)`, nunca con `html.parser`.
    - `normalizar_url(u)` eliminando `#` y params basura (`utm_*`, `fbclid`, `gclid`, `orderby`, `order`, `dir`, `sort`, `limit`, `view`, `mode`, `filter*`, `filtro*`, `color`, `talle`, `size`, `min_price`, `max_price`), conservando solo estructurales (`p`, `page`, `pagina`, `offset`, `start`, `id`, `Pr`, `sku`, `categoria`).
-   - Limitar paginación <= 400 y tope 100.000 URLs. Sembrar fichas/muestras al frente (`appendleft`) y navegación/sitemaps al final (`append`).
+    - Limitar paginación <= 400 y cola pendiente máxima de 10.000 URLs. No usar `collections.deque` directamente: crear `cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)`. Sembrar fichas/muestras al frente (`appendleft`) y navegación/sitemaps al final (`append`) sobre esa misma instancia. La cola descarta automáticamente las URLs que ya están visitadas o que ya están pendientes.
    - Encolar únicamente páginas HTTP/HTTPS del host de la tienda (permitiendo subdominios propios cuando correspondan). Resolver enlaces con `urljoin(url_actual, href)`; nunca concatenar `BASE_URL + href`.
     - Antes de cada append/appendleft, resolver con `urljoin`, analizar `urlsplit(...).hostname` y aceptar solo el dominio raíz de la tienda o subdominios propios; respetar límites DNS exactos. Rechazar enlaces externos aunque respondan HTTP 200.
     - No encolar dominios externos de compartir/redes: whatsapp.com, whatsappbusiness.com, wa.me, facebook.com, fb.me, instagram.com, threads.net, threads.com, twitter.com, x.com, tiktok.com, youtube.com, youtu.be, pinterest.com, linkedin.com, telegram.me y t.me; tampoco esquemas `mailto:`/`tel:`. El runtime común vuelve a bloquear estas peticiones y filtra sus href, pero el scraper debe evitar agregarlas a la cola desde el inicio.
@@ -46,7 +46,9 @@ REGLAS OBLIGATORIAS:
    - Con `--max-productos > 0`: `delay = 0.50` y cortar al llegar a `max_productos`.
    - Con `--max-productos == 0`: iniciar `delay = 0.90`, nunca bajar de `0.75` segundos por solicitud; acelerar suavemente `max(0.75, round(delay * 0.97, 3))` cada 35 HTTP 200 seguidos; ante 429/403/503/timeout frenar `min(8.0, max(1.5, round(delay * 2.5, 3)))` y esperar al menos 15s antes de reintentar.
 4.1. FILTRADO DE URLS Y PROGRESO REAL:
-   - Antes de encolar, normalizar la URL, validar host/esquema/extensión, deduplicar URLs normalizadas y no superar nunca el tope global de cola.
+   - Antes de encolar, normalizar la URL, validar host/esquema/extensión y llamar solo a `cola.append(...)` o `cola.appendleft(...)`; no mantener otra deque paralela ni agregar directamente a una lista. No se puede volver a encolar una URL que ya esté pendiente aunque todavía no haya sido visitada.
+   - Cargar historial SQLite correctamente: `visitadas_set = {str(row[0]).strip() for row in cursor.fetchall()}`. No agregar las tuplas completas de SQLite al set; cada clave debe ser una URL normalizada de tipo string.
+   - Antes de cada extracción, ejecutar `url_actual = cola.popleft()`; luego añadir esa URL string a `visitadas_set` y persistirla en `urls_visitadas` al terminar la descarga.
    - `Guardadas` debe contar únicamente filas nuevas que realmente quedaron persistidas en SQLite después de validar los campos; no contar enlaces descubiertos, productos sólo parseados ni EAN repetidos.
 6. SQLITE Y CLI:
    - Soportar `--max-productos` (int, default `0`) y `--db` (str, default `"datos_{slug}.db"`).
