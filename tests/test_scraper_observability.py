@@ -15,7 +15,7 @@ from core.scraper_telemetria import (
     evaluar_rendimiento_intento,
     reiniciar_historial_urls_para_corrida,
 )
-from supervisor.auditor_vivo import diagnosticar_terminales
+from supervisor.auditor_vivo import diagnosticar_terminales, _reiniciar_contadores_si_cambio_motor
 from supervisor.reparador import probar_extractor_con_evidencia
 
 
@@ -322,7 +322,8 @@ class ScraperObservabilityTests(unittest.TestCase):
                 }, f)
             with patch.object(memoria_evolutiva, "PROGRESO_FILE", path), \
                  patch.object(memoria_evolutiva, "sincronizar_aprendizaje_desde_cloud"), \
-                 patch.object(memoria_evolutiva, "guardar_estado_cloud"):
+                 patch.object(memoria_evolutiva, "guardar_estado_cloud"), \
+                 patch.object(memoria_evolutiva, "calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v1"):
                 registro = memoria_evolutiva.marcar_scraper_en_cuarentena(
                     "www.store.example.com.ar",
                     "Dos reparaciones fallidas",
@@ -330,8 +331,145 @@ class ScraperObservabilityTests(unittest.TestCase):
                 )
                 progreso = memoria_evolutiva.cargar_progreso()
             self.assertEqual(registro["motivo"], "Dos reparaciones fallidas")
+            self.assertEqual(registro["engine_fingerprint"], "sha256:engine-v1")
             self.assertEqual(progreso["cola_ejecucion"], ["other.example.com.ar"])
             self.assertIn("store.example.com.ar", progreso["scrapers_cuarentena"])
+
+    def test_queue_keeps_quarantine_blocked_when_shared_engine_is_unchanged(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            scraper = os.path.join(tmp, "scraper_store_example_com_ar.py")
+            with open(scraper, "w", encoding="utf-8") as f:
+                f.write("# validated scraper\\n")
+            progreso = {
+                "scrapers_validados": ["store.example.com.ar"],
+                "cola_ejecucion": [],
+                "saltados": [],
+                "descartados_triaje": [],
+                "scrapers_cuarentena": {
+                    "store.example.com.ar": {
+                        "motivo": "no extrae productos",
+                        "engine_fingerprint": "sha256:engine-v1",
+                    }
+                },
+            }
+            with patch("core.procesos.OUT_DIR", tmp), \
+                 patch("core.procesos.cargar_progreso", return_value=progreso), \
+                 patch("core.procesos.guardar_progreso") as guardar, \
+                 patch("core.procesos.obtener_scrapers_activos", return_value={}), \
+                 patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v1"), \
+                 patch("core.procesos.cargar_mapa_mercados", return_value={}), \
+                 patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
+                resultado = procesos.encolar_scrapers_validados_pendientes()
+            self.assertEqual(resultado["en_cuarentena"], 1)
+            self.assertEqual(resultado["revalidaciones_por_motor"], 0)
+            self.assertEqual(resultado["encolados"], 0)
+            self.assertEqual(progreso["cola_ejecucion"], [])
+            guardar.assert_not_called()
+
+    def test_engine_change_revalidates_only_bounded_quarantine_batch_and_preserves_history(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dominios = [
+                "store-one.example.com.ar",
+                "store-two.example.com.ar",
+                "store-three.example.com.ar",
+            ]
+            for dominio in dominios:
+                slug = procesos.slug_dominio(dominio)
+                with open(os.path.join(tmp, f"scraper_{slug}.py"), "w", encoding="utf-8") as f:
+                    f.write("# validated scraper\\n")
+
+            progreso = {
+                "scrapers_validados": dominios,
+                "cola_ejecucion": [],
+                "saltados": [],
+                "descartados_triaje": [],
+                "scrapers_cuarentena": {
+                    dominio: {
+                        "motivo": "dos intentos de reparación fallidos",
+                        "engine_fingerprint": "sha256:engine-v1",
+                        "actualizado_en": "2026-12-20T10:00:00Z",
+                        "detalles": {"urls_delta": 40},
+                    }
+                    for dominio in dominios
+                },
+                "scrapers_reparaciones": {
+                    dominio: {
+                        "fallos_consecutivos": 2,
+                        "cuarentena_recomendada": True,
+                        "pendiente_verificacion": True,
+                    }
+                    for dominio in dominios
+                },
+            }
+
+            with patch("core.procesos.OUT_DIR", tmp), \
+                 patch("core.procesos.MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW", 2), \
+                 patch("core.procesos.cargar_progreso", return_value=progreso), \
+                 patch("core.procesos.guardar_progreso") as guardar, \
+                 patch("core.procesos.obtener_scrapers_activos", return_value={}), \
+                 patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \
+                 patch("core.procesos.cargar_mapa_mercados", return_value={}), \
+                 patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
+                resultado = procesos.encolar_scrapers_validados_pendientes()
+
+            self.assertEqual(resultado["revalidaciones_por_motor"], 2)
+            self.assertEqual(resultado["encolados"], 2)
+            self.assertEqual(resultado["en_cuarentena"], 1)
+            self.assertEqual(progreso["cola_ejecucion"], dominios[:2])
+            self.assertEqual(set(progreso["scrapers_cuarentena"]), {dominios[2]})
+            self.assertEqual(len(progreso["scrapers_cuarentena_historial"]), 2)
+            for dominio in dominios[:2]:
+                reparacion = progreso["scrapers_reparaciones"][dominio]
+                self.assertEqual(reparacion["fallos_consecutivos"], 0)
+                self.assertFalse(reparacion["cuarentena_recomendada"])
+                self.assertEqual(reparacion["revalidacion_motor_fingerprint"], "sha256:engine-v2")
+            self.assertEqual(progreso["scrapers_reparaciones"][dominios[2]]["fallos_consecutivos"], 2)
+            guardar.assert_called_once()
+
+    def test_explicitly_skipped_store_is_not_released_from_quarantine(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dominio = "store.example.com.ar"
+            scraper = os.path.join(tmp, f"scraper_{procesos.slug_dominio(dominio)}.py")
+            with open(scraper, "w", encoding="utf-8") as f:
+                f.write("# validated scraper\\n")
+            progreso = {
+                "scrapers_validados": [dominio],
+                "cola_ejecucion": [],
+                "saltados": [dominio],
+                "descartados_triaje": [],
+                "scrapers_cuarentena": {
+                    dominio: {"engine_fingerprint": "sha256:engine-v1"}
+                },
+            }
+            with patch("core.procesos.OUT_DIR", tmp), \
+                 patch("core.procesos.cargar_progreso", return_value=progreso), \
+                 patch("core.procesos.guardar_progreso") as guardar, \
+                 patch("core.procesos.obtener_scrapers_activos", return_value={}), \
+                 patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \
+                 patch("core.procesos.cargar_mapa_mercados", return_value={}), \
+                 patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
+                resultado = procesos.encolar_scrapers_validados_pendientes()
+            self.assertEqual(resultado["omitidos"], 1)
+            self.assertIn(dominio, progreso["scrapers_cuarentena"])
+            self.assertFalse(progreso.get("scrapers_cuarentena_historial"))
+            guardar.assert_not_called()
+
+    def test_auditor_resets_previous_rescue_counters_only_once_per_engine_fingerprint(self):
+        estado = {
+            "rescates": 2,
+            "fallos_reparacion": 2,
+            "sin_avance": 5,
+            "ultimo_attempt_rescatado": "old-attempt",
+        }
+        reparacion = {"revalidacion_motor_fingerprint": "sha256:engine-v2", "revalidacion_motor_en": "2026-12-26T01:00:00Z"}
+        self.assertTrue(_reiniciar_contadores_si_cambio_motor(estado, reparacion))
+        self.assertEqual(estado["rescates"], 0)
+        self.assertEqual(estado["fallos_reparacion"], 0)
+        self.assertEqual(estado["sin_avance"], 0)
+        self.assertEqual(estado["motor_fingerprint"], "sha256:engine-v2")
+        estado["rescates"] = 1
+        self.assertFalse(_reiniciar_contadores_si_cambio_motor(estado, reparacion))
+        self.assertEqual(estado["rescates"], 1)
 
     def test_repair_failures_are_persisted_across_attempts(self):
         with tempfile.TemporaryDirectory() as tmp:
