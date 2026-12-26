@@ -238,6 +238,12 @@ def _fusionar_memorias(local_mem: Dict[str, Any], remoto_mem: Dict[str, Any]) ->
     if not isinstance(remoto_mem, dict):
         return fusion
 
+    ids_promovidos = list(fusion.get("promoted_learning_candidate_ids") or [])
+    ids_promovidos.extend(remoto_mem.get("promoted_learning_candidate_ids") or [])
+    fusion["promoted_learning_candidate_ids"] = list(dict.fromkeys(
+        str(x) for x in ids_promovidos if str(x).strip()
+    ))[-2000:]
+
     for regla in remoto_mem.get("reglas_evolutivas_globales") or []:
         if isinstance(regla, str) and regla.strip() and regla not in fusion["reglas_evolutivas_globales"]:
             fusion["reglas_evolutivas_globales"].append(regla)
@@ -414,6 +420,10 @@ def _fusionar_sensores(local: Dict[str, Any], remoto: Dict[str, Any]) -> Dict[st
                     destino[k] = max(destino[k], v)
                 elif k not in destino:
                     destino[k] = copy.deepcopy(v)
+        elif clave == "promoted_learning_candidate_ids" and isinstance(valor, list):
+            combinado[clave] = list(dict.fromkeys(
+                list(combinado.get(clave) or []) + valor
+            ))[-2000:]
         elif clave in ("aprendizaje_fallos", "fuentes_exitosas_por_plataforma"):
             destino = combinado.setdefault(clave, {})
             for plataforma, datos in (valor or {}).items():

@@ -484,6 +484,30 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
         except (TypeError, ValueError):
             pass
 
+        candidato = estado.get("learning_candidate")
+        candidato = candidato if isinstance(candidato, dict) else {}
+        candidate_id = str(candidato.get("candidate_id") or "").strip()
+        platform = str(candidato.get("platform") or "").strip()
+        strategy = str(candidato.get("strategy") or "").strip()
+        candidate_domain = str(candidato.get("domain") or "").strip().lower().removeprefix("www.")
+        current_domain = domain.strip().lower().removeprefix("www.")
+        candidate_hash = str(candidato.get("scraper_sha256") or "").strip()
+        current_hash = str(estado.get("scraper_sha256") or "").strip()
+        candidato_invalido = bool(candidato) and not (
+            candidate_id and platform and strategy
+            and candidate_domain == current_domain
+            and candidate_hash and candidate_hash == current_hash
+        )
+        if not candidato:
+            learning_status = "NO_CANDIDATE"
+            learning_error = None
+        elif candidato_invalido:
+            learning_status = "UNATTRIBUTED"
+            learning_error = "El candidato no coincide con dominio, estrategia o hash del scraper ejecutado."
+        else:
+            learning_status = "PENDING"
+            learning_error = None
+
         db_inicio = estado.get("db_inicio") or {}
         rowid_inicio = db_inicio.get("rowid_max")
         rowid_fin = db_fin.get("rowid_max")
@@ -535,6 +559,12 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
 
         fila = {
             "attempt_id": attempt_id,
+            "learning_candidate_id": candidate_id or None,
+            "platform": platform or None,
+            "strategy": strategy or None,
+            "learning_candidate": candidato,
+            "learning_status": learning_status,
+            "learning_error_text": learning_error,
             "run_id": str(estado.get("run_id") or ""),
             "domain_name": domain,
             "script_name": str(estado.get("script") or ""),

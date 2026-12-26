@@ -478,6 +478,15 @@ def main() -> int:
     attempt_id = os.environ.get("SCRAPER_ATTEMPT_ID", "sin-intento")
     directorio = os.environ.get("SCRAPER_TELEMETRY_DIR", "")
     db_path = os.environ.get("SCRAPER_DB_PATH", "")
+    candidato_aprendizaje = {}
+    candidato_raw = os.environ.get("SCRAPER_LEARNING_CANDIDATE", "")
+    if candidato_raw:
+        try:
+            candidato_parseado = json.loads(candidato_raw)
+            if isinstance(candidato_parseado, dict):
+                candidato_aprendizaje = candidato_parseado
+        except (TypeError, ValueError):
+            print("[APRENDIZAJE] Candidato recibido con JSON inválido; no será promovido.", flush=True)
     _DIR = Path(directorio) if directorio else Path.cwd() / "telemetria_scraper"
     _DIR.mkdir(parents=True, exist_ok=True)
     _LOCK = threading.Lock()
@@ -494,6 +503,7 @@ def main() -> int:
         if Path(script).is_file() else "",
         "run_id": os.environ.get("SCRAPER_RUN_ID", "local"),
         "attempt_id": attempt_id,
+        "learning_candidate": candidato_aprendizaje,
         "started_at": _ahora(),
         "status": "running",
         "db_path": db_path,

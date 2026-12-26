@@ -25,6 +25,7 @@ HEADERS_HTTP = {
 DEFAULT_SENSORES: Dict[str, Any] = {
     "version": 3,
     "corridas_analizadas": 0,
+    "promoted_learning_candidate_ids": [],
     "keywords_nodos": {
         "brand": 10, "marca": 10, "ean": 10, "gtin": 10, "barcode": 9,
         "codigo": 8, "sku": 7, "manufacturer": 8, "fabricante": 8,

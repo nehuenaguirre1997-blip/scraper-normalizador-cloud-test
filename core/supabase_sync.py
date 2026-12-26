@@ -418,6 +418,10 @@ def _reconciliar_intentos_sync(
         "intentos_completados": 0,
         "intentos_parciales": 0,
         "intentos_no_atribuibles": 0,
+        "aprendizajes_promovidos": 0,
+        "aprendizajes_sin_ganancia": 0,
+        "aprendizajes_no_atribuibles": 0,
+        "errores_aprendizaje": 0,
     }
     db_key = os.path.basename(os.path.abspath(db_path))
     try:
@@ -608,6 +612,24 @@ def _reconciliar_intentos_sync(
             resultado["intentos_parciales"] += 1
         else:
             resultado["intentos_no_atribuibles"] += 1
+
+    # La promoción también revisa intentos que ya nacieron COMPLETE
+    # (por ejemplo, una ejecución válida sin filas SQLite nuevas).
+    try:
+        from core.aprendizaje import procesar_candidatos_aprendizaje_complete
+
+        aprendizaje = procesar_candidatos_aprendizaje_complete(sb, db_key)
+        resultado["aprendizajes_promovidos"] = aprendizaje["promovidos"]
+        resultado["aprendizajes_sin_ganancia"] = aprendizaje["sin_ganancia"]
+        resultado["aprendizajes_no_atribuibles"] = aprendizaje["no_atribuibles"]
+        resultado["errores_aprendizaje"] = aprendizaje["errores"]
+    except Exception as exc:
+        resultado["errores_aprendizaje"] += 1
+        print(
+            f"[APRENDIZAJE] No se procesaron candidatos de {db_key}: "
+            f"{type(exc).__name__}: {str(exc)[:180]}",
+            flush=True,
+        )
 
     if resultado["intentos_encontrados"]:
         print(
