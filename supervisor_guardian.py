@@ -35,6 +35,7 @@ from core.metricas_corrida import reservar_reparacion_guardian
 from core.pipeline_continuation import escribir_estado_continuacion
 from core.diagnostico_scrapers import generar_diagnostico_scrapers
 from core.memoria_evolutiva import (
+    calcular_fingerprint_motor_scrapers,
     cargar_progreso,
     clasificar_error_scraping,
     guardar_progreso,
@@ -454,13 +455,30 @@ def _lector_stream(stream: Any, cola: queue.Queue[Optional[str]]) -> None:
         cola.put(None)
 
 
-def _marcar_tienda_saltada(dominio: str) -> None:
+def _marcar_tienda_saltada(
+    dominio: str,
+    motivo: str = "SIN_MEJORA_REITERADA",
+    detalles: Optional[Dict[str, Any]] = None,
+) -> None:
     if not dominio:
         return
     prog = cargar_progreso()
-    if dominio not in prog.get("saltados", []):
-        prog.setdefault("saltados", []).append(dominio)
-        guardar_progreso(prog, sync_nube=True)
+    saltados = prog.setdefault("saltados", [])
+    host = str(dominio).strip().lower().removeprefix("www.")
+    if host not in {str(d).strip().lower().removeprefix("www.") for d in saltados}:
+        saltados.append(host)
+
+    detalle = prog.setdefault("saltados_detalle", {})
+    if not isinstance(detalle, dict):
+        detalle = {}
+        prog["saltados_detalle"] = detalle
+    detalle[host] = {
+        "motivo": str(motivo or "SIN_MEJORA_REITERADA")[:240],
+        "actualizado_en": datetime.utcnow().replace(microsecond=0).isoformat() + "Z",
+        "engine_fingerprint": calcular_fingerprint_motor_scrapers(),
+        "detalles": dict(detalles or {}),
+    }
+    guardar_progreso(prog, sync_nube=True)
 
 
 def _puntaje_avance(incidente: Dict[str, Any]) -> Tuple[int, int]:
@@ -648,7 +666,20 @@ def bucle_supervisor_worker() -> None:
                 st["sin_mejora"] += 1
 
             if st["sin_mejora"] > MAX_INTENTOS_SIN_MEJORA or st["totales"] > MAX_INTENTOS_TOTALES_CON_PROGRESO:
-                _marcar_tienda_saltada(dominio)
+                _marcar_tienda_saltada(
+                    dominio,
+                    motivo=(
+                        "SIN_MEJORA_REITERADA"
+                        if st["sin_mejora"] > MAX_INTENTOS_SIN_MEJORA
+                        else "LIMITE_INTENTOS_CON_PROGRESO"
+                    ),
+                    detalles={
+                        "intentos_totales": st["totales"],
+                        "intentos_sin_mejora": st["sin_mejora"],
+                        "mejor_puntaje": st["mejor_pts"],
+                        "puntaje_actual": pts_act,
+                    },
+                )
                 if os.path.exists(INCIDENTE_FILE):
                     os.remove(INCIDENTE_FILE)
                 registrar_log(f"[GUARDIÁN] Tienda saltada tras reintentos: {dominio}")
@@ -694,7 +725,14 @@ def bucle_supervisor_worker() -> None:
             dominio or "__GENERAL__", huella_reparacion, max_por_tienda=2
         ):
             if dominio:
-                _marcar_tienda_saltada(dominio)
+                _marcar_tienda_saltada(
+                    dominio,
+                    motivo="HUELLA_REPETIDA_O_LIMITE_REPARACIONES",
+                    detalles={
+                        "huella_reparacion": huella_reparacion,
+                        "error_clasificado": clave_error,
+                    },
+                )
             if os.path.exists(INCIDENTE_FILE):
                 os.remove(INCIDENTE_FILE)
             registrar_log(
