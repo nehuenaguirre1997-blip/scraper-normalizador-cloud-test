@@ -21,12 +21,6 @@ class PipelineMetricsTests(unittest.TestCase):
                     "supabase",
                     {"filas_subidas": 7, "filas_repetidas": 3, "lotes_enviados": 2},
                 )
-                metricas = metricas_corrida.obtener_metricas_corrida()
-            self.assertEqual(metricas["gemini"]["llamadas"], 2)
-            self.assertEqual(metricas["gemini"]["tokens_in"], 120)
-            self.assertEqual(metricas["supabase"]["filas_subidas"], 7)
-            self.assertEqual(metricas["supabase"]["filas_repetidas"], 3)
-
                 metricas_corrida.incrementar_metricas_corrida(
                     "scraping",
                     {"filas_sqlite_nuevas": 12, "productos_ingesta_validos": 8},
@@ -36,6 +30,10 @@ class PipelineMetricsTests(unittest.TestCase):
                     {"productos_nuevos_confirmados": 5, "productos_rechazados_calidad": 2},
                 )
                 metricas = metricas_corrida.obtener_metricas_corrida()
+            self.assertEqual(metricas["gemini"]["llamadas"], 2)
+            self.assertEqual(metricas["gemini"]["tokens_in"], 120)
+            self.assertEqual(metricas["supabase"]["filas_subidas"], 7)
+            self.assertEqual(metricas["supabase"]["filas_repetidas"], 3)
             self.assertEqual(metricas["scraping"]["filas_sqlite_nuevas"], 12)
             self.assertEqual(metricas["scraping"]["productos_ingesta_validos"], 8)
             self.assertEqual(metricas["catalogo"]["productos_nuevos_confirmados"], 5)
