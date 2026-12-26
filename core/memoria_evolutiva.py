@@ -159,6 +159,18 @@ def registrar_revalidacion_scraper_cuarentena(
     reparacion["revalidacion_motor_fingerprint"] = fingerprint_actual
     reparacion["revalidacion_motor_en"] = ahora
     reparacion["ultimo_resultado"] = "REVALIDACION_MOTOR"
+    # A domain can carry both legacy automatic-skip and quarantine markers.
+    # When quarantine is legitimately released, clear the duplicate skip too.
+    saltados = progreso.get("saltados", [])
+    if isinstance(saltados, list) and any(
+        str(item).strip().lower().removeprefix("www.") == host for item in saltados
+    ):
+        registrar_revalidacion_scraper_saltado(
+            progreso,
+            host,
+            fingerprint_actual,
+            f"CUARENTENA_REVALIDADA:{motivo}",
+        )
     return historico
 
 
