@@ -3,8 +3,10 @@ from __future__ import annotations
 import atexit
 import hashlib
 import json
+import math
 import os
 import re
+import threading
 import runpy
 import signal
 import sys
@@ -44,6 +46,7 @@ CONTADORES = {
     "product_candidates": 0,
     "blocked_share_requests": 0,
     "filtered_share_links": 0,
+    "rate_limit_wait_seconds": 0.0,
 }
 _MAX_EVENTOS = 5000
 _MAX_SNAPSHOTS = 8
@@ -53,6 +56,52 @@ _RUTA_EVENTOS: Path | None = None
 _DIR: Path | None = None
 _ORIGINAL_REQUEST = None
 _ORIGINAL_SEND = None
+_LOCK_INTERVALO_HTTP = threading.Lock()
+_ULTIMA_SOLICITUD_MONOTONIC: float | None = None
+
+
+def _intervalo_minimo_http() -> float:
+    """Pacing mínimo por proceso; evita que el código generado acelere sin límite."""
+    try:
+        valor = float(os.environ.get("SCRAPER_MIN_HTTP_INTERVAL_SECONDS", "0.75"))
+    except (TypeError, ValueError):
+        valor = 0.75
+    if not math.isfinite(valor):
+        valor = 0.75
+    return max(0.0, min(10.0, valor))
+
+
+def _esperar_intervalo_minimo_http(url: str = "") -> float:
+    """Garantiza el intervalo mínimo real entre requests que salen del proceso."""
+    global _ULTIMA_SOLICITUD_MONOTONIC
+    intervalo = _intervalo_minimo_http()
+    if intervalo <= 0:
+        return 0.0
+
+    with _LOCK_INTERVALO_HTTP:
+        ahora = time.monotonic()
+        espera = 0.0
+        if _ULTIMA_SOLICITUD_MONOTONIC is not None:
+            espera = max(
+                0.0,
+                intervalo - (ahora - _ULTIMA_SOLICITUD_MONOTONIC),
+            )
+        if espera > 0:
+            time.sleep(espera)
+        _ULTIMA_SOLICITUD_MONOTONIC = time.monotonic()
+
+        if espera > 0:
+            CONTADORES["rate_limit_wait_seconds"] = round(
+                float(CONTADORES["rate_limit_wait_seconds"]) + espera,
+                3,
+            )
+            _escribir_evento({
+                "time": _ahora(),
+                "url": limpiar_url_para_log(url),
+                "rate_limit_wait_seconds": round(espera, 3),
+                "minimum_interval_seconds": intervalo,
+            })
+        return espera
 
 
 def _ahora() -> str:
@@ -242,6 +291,7 @@ def _instalar_interceptor_requests() -> bool:
             ESTADO["http"] = dict(CONTADORES)
             return response
 
+        _esperar_intervalo_minimo_http(url_request)
         response = _ORIGINAL_SEND(self, request, **kwargs)
         try:
             content_type = str((getattr(response, "headers", {}) or {}).get("Content-Type") or "")
@@ -350,6 +400,7 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
         f"excepciones={CONTADORES['exceptions']} | HTML={CONTADORES['html_responses']} | "
         f"share_bloqueados={CONTADORES['blocked_share_requests']} | "
         f"enlaces_share_filtrados={CONTADORES['filtered_share_links']} | "
+        f"espera_min_http={CONTADORES['rate_limit_wait_seconds']:.2f}s | "
         f"muestras_HTML={CONTADORES['snapshots']} | "
         f"productos_delta={ESTADO.get('productos_delta')} | "
         f"productos_validos_ingesta={fin.get('productos_ingesta_validos_nuevos')} | "
@@ -403,7 +454,7 @@ class _CapturadorProgreso:
 
 
 def main() -> int:
-    global _LOCK, _RUTA_EVENTOS, _DIR
+    global _LOCK, _RUTA_EVENTOS, _DIR, _ULTIMA_SOLICITUD_MONOTONIC
     if len(sys.argv) < 2:
         print("[TELEMETRIA] Uso: scraper_runner.py RUTA_SCRAPER [ARGS...]", flush=True)
         return 64
@@ -416,8 +467,10 @@ def main() -> int:
     db_path = os.environ.get("SCRAPER_DB_PATH", "")
     _DIR = Path(directorio) if directorio else Path.cwd() / "telemetria_scraper"
     _DIR.mkdir(parents=True, exist_ok=True)
-    _LOCK = __import__("threading").Lock()
+    _LOCK = threading.Lock()
     _RUTA_EVENTOS = _DIR / "requests.jsonl"
+    with _LOCK_INTERVALO_HTTP:
+        _ULTIMA_SOLICITUD_MONOTONIC = None
 
     ESTADO.update({
         "version": 1,
@@ -430,6 +483,10 @@ def main() -> int:
         "db_path": db_path,
         "db_inicio": contar_productos_y_urls(db_path),
         "http": dict(CONTADORES),
+        "http_rate_limit": {
+            "min_interval_seconds": _intervalo_minimo_http(),
+            "wait_seconds": 0.0,
+        },
         "snapshots": [],
     })
     guardar_json_atomico(_DIR / "estado.json", ESTADO)
@@ -473,6 +530,7 @@ def main() -> int:
     finally:
         sys.stdout.flush()
         sys.stdout = stdout_original
+        ESTADO["http_rate_limit"]["wait_seconds"] = CONTADORES["rate_limit_wait_seconds"]
         _finalizar(exit_code, status, error)
 
     return exit_code
