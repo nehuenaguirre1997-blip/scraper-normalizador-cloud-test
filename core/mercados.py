@@ -94,10 +94,10 @@ def normalizar_host_tienda(valor: Any) -> str:
     # Do not impose a country-TLD allowlist: legitimate international shops
     # can use generic or newer TLDs.
     extensiones_archivo = {
-        "py", "pyc", "pyo", "json", "jsonl", "js", "mjs", "cjs",
+        "json", "jsonl", "js", "mjs", "cjs",
         "html", "htm", "xml", "txt", "md", "yml", "yaml", "csv",
         "xlsx", "xls", "db", "sqlite", "sqlite3", "log", "css",
-        "pdf", "zip", "gz", "tar", "tmp", "bak",
+        "pdf", "tmp", "bak",
     }
     etiquetas = host.split(".")
     if etiquetas[-1] in extensiones_archivo:
