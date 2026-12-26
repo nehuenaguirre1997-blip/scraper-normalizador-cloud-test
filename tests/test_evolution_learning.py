@@ -234,7 +234,8 @@ from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 def extraer_producto(url, html):
     return None
 def recorrer():
-    cola = ColaURLsDeduplicada(max_pendientes=10000)
+    visitadas_set = set()
+    cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
 """
@@ -256,6 +257,26 @@ def recorrer():
                 ok, message = verificar_soporte_paginacion(path)
                 self.assertFalse(ok)
                 self.assertIn("QUEUE_DEDUP_REQUIRED", message)
+
+    def test_validator_requires_loaded_visited_set_to_be_passed_to_queue(self):
+        wrong_set = """
+from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
+def extraer_producto(url, html):
+    return None
+def recorrer():
+    visitadas_set = cargar_urls_visitadas([])
+    otra_set = set()
+    cola = ColaURLsDeduplicada(visitadas=otra_set, max_pendientes=10000)
+    cola.appendleft('/producto/1')
+    cola.append('/categoria?page=2')
+"""
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "wrong_set.py")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(wrong_set)
+            ok, message = verificar_soporte_paginacion(path)
+        self.assertFalse(ok)
+        self.assertIn("QUEUE_DEDUP_REQUIRED", message)
 
     def test_gs1_validation(self):
         self.assertEqual(validar_ean_gs1("4006381333931"), "4006381333931")
