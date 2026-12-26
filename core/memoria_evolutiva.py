@@ -1002,8 +1002,8 @@ def promover_aprendizajes_intentos_completos(limite: int = 50) -> Dict[str, int]
             if not promovido_existente:
                 try:
                     guardado_cloud = guardar_estado_cloud("memoria_patrones", memoria)
-                    if guardado_cloud is False:
-                        raise RuntimeError("guardar_estado_cloud devolvió False")
+                    if not guardado_cloud:
+                        raise RuntimeError("guardar_estado_cloud no confirmó la escritura")
                 except Exception as exc:
                     resultado["errores"] += 1
                     print(
