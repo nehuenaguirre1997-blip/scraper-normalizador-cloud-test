@@ -237,7 +237,16 @@ def main() -> None:
             dom, plat, estrategia_actual, ruta_scraper,
             duracion_ok, intentos_usados, retest_parche,
         )
+        # Refresh because registering the candidate updates shared progress.
+        # Reusing the older loop snapshot here would overwrite scrapers_metadata.
+        progreso = cargar_progreso()
         info_ejec = promover_y_lanzar_scraper(dom, slug)
+        if candidato_aprendizaje:
+            print(
+                f"[APRENDIZAJE PROVISIONAL] {dom}: candidato "
+                f"{candidato_aprendizaje.get('candidate_id')} enlazado al lanzamiento.",
+                flush=True,
+            )
         respaldar_scrapers_generados_cloud()
         print(f"  -> [EJECUCIÓN] {info_ejec}", flush=True)
 
