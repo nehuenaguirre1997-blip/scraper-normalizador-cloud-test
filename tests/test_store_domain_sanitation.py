@@ -34,7 +34,7 @@ class StrictStoreHostTests(unittest.TestCase):
         invalid = [
             "generador/sintetizador.py",
             "generar_scrapers_no_vtex.py",
-            "archivo.py",
+            "archivo_de_reporte.py",
             "informe.json",
             "tienda.com.ar/productos",
             "https://tienda.com.ar/productos",
