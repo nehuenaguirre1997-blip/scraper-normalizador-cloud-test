@@ -27,6 +27,7 @@ from core.scraper_telemetria import (  # noqa: E402
     es_candidata_producto,
     limpiar_url_para_log,
     guardar_json_atomico,
+    persistir_resultado_intento_supabase,
 )
 from core.scraper_url_policy import (
     dominio_compartir_bloqueado,
@@ -392,6 +393,18 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
         guardar_json_atomico(_DIR / "estado.json", ESTADO)
     except Exception as exc:
         print(f"[TELEMETRIA] No se pudo guardar estado final: {exc}", flush=True)
+    guardado_supabase, detalle_supabase = persistir_resultado_intento_supabase(ESTADO)
+    if guardado_supabase:
+        print(
+            f"[TELEMETRIA SUPABASE] Intento {ESTADO.get('attempt_id')} persistido.",
+            flush=True,
+        )
+    else:
+        print(
+            f"[TELEMETRIA SUPABASE] No se pudo persistir {ESTADO.get('attempt_id')}: "
+            f"{detalle_supabase}",
+            flush=True,
+        )
     print(
         "[TELEMETRIA RESUMEN] "
         f"dominio={ESTADO.get('domain')} | status={status} | exit={exit_code} | "
@@ -476,6 +489,9 @@ def main() -> int:
         "version": 1,
         "domain": dominio,
         "script": os.path.basename(script),
+        "script_path": script,
+        "scraper_sha256": hashlib.sha256(Path(script).read_bytes()).hexdigest()
+        if Path(script).is_file() else "",
         "run_id": os.environ.get("SCRAPER_RUN_ID", "local"),
         "attempt_id": attempt_id,
         "started_at": _ahora(),
