@@ -7,6 +7,7 @@ from core.scraper_telemetria import (
     evaluar_rendimiento_intento,
     persistir_resultado_intento_supabase,
 )
+from supervisor.auditor_vivo import diagnosticar_terminales
 
 
 class QualityMeasurementTests(unittest.TestCase):
@@ -82,6 +83,39 @@ class QualityMeasurementTests(unittest.TestCase):
 
         self.assertEqual(resultado["estado_medicion_calidad"], "UNKNOWN")
         self.assertEqual(resultado["anomalia"], "SCRAPER_EXIT_ERROR")
+
+    def test_live_guardian_does_not_use_raw_rows_when_quality_measurement_is_missing(self):
+        domain = "tienda.example.com.ar"
+        telemetry = {
+            "run_id": "run-123",
+            "attempt_id": "attempt-123",
+            "status": "running",
+            "db_inicio": {"productos": 10, "urls_visitadas": 10, "rowid_max": 10},
+            "db_fin": {"productos_ingesta_validos_nuevos": None},
+            "http": {"requests": 120},
+            "progreso_scraper": {"guardadas": 2},
+        }
+        stats = {
+            "total": 12,
+            "visitadas": 130,
+            "marcas_genericas": 0,
+            "segundos_sin_escribir": 5,
+            "productos_ingesta_validos_nuevos": None,
+            "productos_rechazados_ingesta_nuevos": None,
+        }
+
+        with (
+            patch("supervisor.auditor_vivo.ultimo_estado_por_dominio", return_value={domain: telemetry}),
+            patch("supervisor.auditor_vivo.inspeccionar_db_solo_lectura", return_value=stats),
+            patch("supervisor.auditor_vivo.OUT_DIR", "unused"),
+            patch("supervisor.auditor_vivo.slug_dominio", return_value="tienda"),
+        ):
+            diagnosticos = diagnosticar_terminales({domain: 123})
+
+        self.assertEqual(len(diagnosticos), 1)
+        self.assertEqual(diagnosticos[0]["productos_delta"], 2)
+        self.assertIsNone(diagnosticos[0]["productos_validos_delta"])
+        self.assertEqual(diagnosticos[0]["anomalia"], "")
 
 
 class PersistentAttemptLedgerTests(unittest.TestCase):
