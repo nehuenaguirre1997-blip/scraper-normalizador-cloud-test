@@ -26,12 +26,12 @@ class EvolutionLearningTests(unittest.TestCase):
             os.makedirs(os.path.join(tmp, "core"))
             path = os.path.join(tmp, "core", "engine.py")
             with open(path, "w", encoding="utf-8") as f:
-                f.write("VERSION = 1\\n")
+                f.write("VERSION = 1")
             first = calcular_fingerprint_motor_scrapers(tmp, ["core/engine.py"])
             second = calcular_fingerprint_motor_scrapers(tmp, ["core/engine.py"])
             self.assertEqual(first, second)
             with open(path, "w", encoding="utf-8") as f:
-                f.write("VERSION = 2\\n")
+                f.write("VERSION = 2")
             changed = calcular_fingerprint_motor_scrapers(tmp, ["core/engine.py"])
             self.assertNotEqual(first, changed)
 
