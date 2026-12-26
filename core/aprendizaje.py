@@ -164,9 +164,7 @@ def _persistir_aprendizaje_confirmado(sb: Any, intento: Dict[str, Any]) -> None:
         _subir_estado(sb, "memoria_patrones", memoria)
 
         sensores = _leer_o_hidratar_json(
-            DEFAULT_SENSORES.get("_ruta_local", "") or _ruta_sensores(),
-            "sensores_radiografia",
-            DEFAULT_SENSORES,
+            _ruta_sensores(), "sensores_radiografia", DEFAULT_SENSORES
         )
         sensores_ids = list(sensores.get("promoted_learning_candidate_ids") or [])
         if candidate_id not in sensores_ids:

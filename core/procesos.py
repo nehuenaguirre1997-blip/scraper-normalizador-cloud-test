@@ -205,6 +205,9 @@ def lanzar_scraper_dominio(
         progreso["candidatos_aprendizaje_pendientes"] = candidatos
     if isinstance(candidato_aprendizaje, dict) and candidato_aprendizaje.get("candidate_id"):
         candidatos[dom_clean] = dict(candidato_aprendizaje)
+        # Persistir antes de intentar Popen: una excepción o cierre no debe
+        # desacoplar el candidato de la próxima ejecución del dominio.
+        guardar_progreso(progreso, sync_nube=False)
     candidato = candidatos.get(dom_clean)
 
     def conservar_en_cola() -> None:
@@ -247,6 +250,9 @@ def lanzar_scraper_dominio(
     log_file = os.path.join(out_abs, f"log_{slug}.txt")
 
     if not os.path.exists(ruta_py):
+        if candidato:
+            candidatos.pop(dom_clean, None)
+            guardar_progreso(progreso, sync_nube=False)
         return False
 
     env_sub = os.environ.copy()
@@ -268,11 +274,17 @@ def lanzar_scraper_dominio(
 
     with _LOCK_PROC:
         if cierre_en_curso():
+            if candidato:
+                conservar_en_cola()
             return False
         registrados = {d: p for d, p in _leer_pids_disco().items() if _pid_vivo(p)}
         if dom_clean in registrados:
+            if candidato:
+                conservar_en_cola()
+                return False
             return True
         if respetar_tope and len(registrados) >= MAX_PROCESOS_SIMULTANEOS:
+            conservar_en_cola()
             return False
 
         try:
