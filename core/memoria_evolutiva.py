@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
 import os
 import re
 import threading
 import time
+from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List, Optional
 
 from config import MEMORIA_PATRONES_FILE, PROGRESO_FILE, SENSORES_RADIOGRAFIA_FILE
@@ -15,6 +17,145 @@ LOCK_ESTADO = threading.RLock()
 _ULTIMA_SYNC_APRENDIZAJE = 0.0
 _INTERVALO_SYNC_SEG = 45.0
 _ULTIMO_ERROR_SYNC_LOG: Dict[str, float] = {}
+
+# A quarantine is tied to this shared engine fingerprint, not to an individual
+# scraper patch. A changed fingerprint allows a small, controlled revalidation.
+ARCHIVOS_FINGERPRINT_MOTOR = (
+    "generador/sintetizador.py",
+    "generador/validador.py",
+    "generador/radiografia.py",
+    "generador/triaje.py",
+    "core/scraper_runner.py",
+    "core/scraper_telemetria.py",
+    "core/validacion_producto.py",
+    "core/mercados.py",
+    "core/procesos.py",
+    "core/memoria_evolutiva.py",
+    "core/supabase_sync.py",
+    "supervisor/auditor_vivo.py",
+    "supervisor/reparador.py",
+    "supervisor_guardian.py",
+)
+ANTIGUEDAD_CUARENTENA_LEGACY_HORAS = 24
+MAX_HISTORIAL_CUARENTENA = 1000
+
+
+def calcular_fingerprint_motor_scrapers(
+    root_dir: Optional[str] = None,
+    archivos: Optional[List[str]] = None,
+) -> str:
+    """Fingerprint reproducible de los componentes compartidos del scraper."""
+    raiz = os.path.abspath(
+        root_dir or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    )
+    digest = hashlib.sha256()
+    digest.update(b"scraper-engine-fingerprint-v1\\0")
+    for relativo in (archivos if archivos is not None else ARCHIVOS_FINGERPRINT_MOTOR):
+        ruta_relativa = str(relativo).replace("\\\\", "/").lstrip("./")
+        digest.update(ruta_relativa.encode("utf-8"))
+        digest.update(b"\\0")
+        ruta = os.path.join(raiz, *ruta_relativa.split("/"))
+        try:
+            with open(ruta, "rb") as archivo:
+                contenido = archivo.read()
+            digest.update(b"present\\0")
+            digest.update(len(contenido).to_bytes(8, "big"))
+            digest.update(contenido)
+        except OSError:
+            digest.update(b"missing\\0")
+        digest.update(b"\\0")
+    return f"sha256:{digest.hexdigest()}"
+
+
+def motivo_revalidacion_cuarentena(
+    registro: Optional[Dict[str, Any]],
+    fingerprint_actual: str,
+    ahora: Optional[datetime] = None,
+    antiguedad_legacy_horas: int = ANTIGUEDAD_CUARENTENA_LEGACY_HORAS,
+) -> Optional[str]:
+    """Decide si una cuarentena puede revalidarse tras un cambio compartido."""
+    if not isinstance(registro, dict) or not fingerprint_actual:
+        return None
+
+    fingerprint_anterior = str(registro.get("engine_fingerprint") or "").strip()
+    if fingerprint_anterior:
+        if fingerprint_anterior != fingerprint_actual:
+            return "MOTOR_COMPARTIDO_ACTUALIZADO"
+        return None
+
+    # Quarantine records created before fingerprinting are migrated once,
+    # but only after a minimum age to avoid immediately retrying fresh failures.
+    actualizado = str(registro.get("actualizado_en") or "").strip()
+    if not actualizado:
+        return None
+    try:
+        fecha = datetime.fromisoformat(actualizado.replace("Z", "+00:00"))
+        if fecha.tzinfo is None:
+            fecha = fecha.replace(tzinfo=timezone.utc)
+    except (TypeError, ValueError):
+        return None
+
+    ahora = ahora or datetime.now(timezone.utc)
+    if ahora.tzinfo is None:
+        ahora = ahora.replace(tzinfo=timezone.utc)
+    if ahora - fecha.astimezone(timezone.utc) >= timedelta(hours=max(1, int(antiguedad_legacy_horas))):
+        return "CUARENTENA_LEGACY_REVALIDADA_POR_ANTIGUEDAD"
+    return None
+
+
+def registrar_revalidacion_scraper_cuarentena(
+    progreso: Dict[str, Any],
+    dominio: str,
+    fingerprint_actual: str,
+    motivo: str,
+) -> Optional[Dict[str, Any]]:
+    """Mueve una cuarentena al historial y reinicia solo los contadores de rescate."""
+    host = str(dominio or "").strip().lower().removeprefix("www.")
+    if not host:
+        return None
+
+    cuarentena = progreso.setdefault("scrapers_cuarentena", {})
+    if not isinstance(cuarentena, dict):
+        return None
+    clave = next(
+        (k for k in cuarentena if str(k).strip().lower().removeprefix("www.") == host),
+        None,
+    )
+    if clave is None:
+        return None
+
+    registro = cuarentena.pop(clave)
+    ahora = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    historico = dict(registro) if isinstance(registro, dict) else {"registro_original": registro}
+    historico.update({
+        "dominio": host,
+        "revalidado_en": ahora,
+        "motivo_revalidacion": str(motivo or ""),
+        "fingerprint_anterior": (
+            str(registro.get("engine_fingerprint") or "")
+            if isinstance(registro, dict) else ""
+        ),
+        "fingerprint_actual": fingerprint_actual,
+    })
+    historial = progreso.setdefault("scrapers_cuarentena_historial", [])
+    if not isinstance(historial, list):
+        historial = []
+    historial.append(historico)
+    progreso["scrapers_cuarentena_historial"] = historial[-MAX_HISTORIAL_CUARENTENA:]
+
+    reparaciones = progreso.setdefault("scrapers_reparaciones", {})
+    if not isinstance(reparaciones, dict):
+        reparaciones = {}
+        progreso["scrapers_reparaciones"] = reparaciones
+    reparacion = reparaciones.setdefault(host, {})
+    reparacion["fallos_consecutivos"] = 0
+    reparacion["cuarentena_recomendada"] = False
+    reparacion["pendiente_verificacion"] = False
+    reparacion["revalidacion_motor_fingerprint"] = fingerprint_actual
+    reparacion["revalidacion_motor_en"] = ahora
+    reparacion["ultimo_resultado"] = "REVALIDACION_MOTOR"
+    return historico
+
 
 DEFAULT_MEMORIA: Dict[str, Any] = {
     "version": 3,
@@ -465,6 +606,7 @@ def marcar_scraper_en_cuarentena(
         "motivo": str(motivo or "Extracción sin resultados tras reparaciones")[:700],
         "intentos_cuarentena": int(anterior.get("intentos_cuarentena", 0)) + 1,
         "actualizado_en": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "engine_fingerprint": calcular_fingerprint_motor_scrapers(),
         "detalles": dict(detalles or {}),
     }
     cuarentena[host] = registro
