@@ -54,6 +54,18 @@ class FakeSupabase:
         return FakeQuery(self, table_name)
 
 
+class MissingReadbackQuery(FakeQuery):
+    def execute(self):
+        if self.table_name == "productos" and self.payload is None and "ean" in self.filters:
+            return SimpleNamespace(data=[])
+        return super().execute()
+
+
+class MissingReadbackSupabase(FakeSupabase):
+    def table(self, table_name):
+        return MissingReadbackQuery(self, table_name)
+
+
 class ExistingProductQuery(FakeQuery):
     def execute(self):
         if self.table_name == "productos":
@@ -380,6 +392,71 @@ class ProductSyncAuditTests(unittest.TestCase):
 
     def tearDown(self):
         supabase_sync._OBSERVACIONES_SYNC_DESHABILITADA = self._old_disabled
+
+    def test_missing_readback_keeps_row_retryable_and_marks_integration_degraded(self):
+        fake = MissingReadbackSupabase()
+        old_health = {
+            key: (list(value) if isinstance(value, list) else value)
+            for key, value in supabase_sync._ESTADO_INTEGRACION_SUPABASE.items()
+        }
+        supabase_sync._ESTADO_INTEGRACION_SUPABASE.update({
+            "error_configuracion": False,
+            "error_observaciones": False,
+            "error_productos": False,
+            "error_estado": False,
+            "error_respaldo": False,
+            "error_sqlite": False,
+            "errores": [],
+        })
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                db_path = os.path.join(tmp, "sin_readback.db")
+                conn = sqlite3.connect(db_path)
+                conn.execute("""
+                    CREATE TABLE productos (
+                        ean TEXT, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT,
+                        precio REAL, url TEXT, scraped_at TEXT
+                    )
+                """)
+                conn.execute(
+                    "INSERT INTO productos VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                    (
+                        "4006381333931", "Auriculares Bluetooth Modelo X", "Sony",
+                        "Electrónica", "Audio", 1200,
+                        "https://tienda.example.com.ar/producto/auriculares",
+                        "2026-12-26T00:00:00Z",
+                    ),
+                )
+                conn.commit()
+                conn.close()
+
+                with (
+                    patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake),
+                    patch("core.supabase_sync.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}),
+                    patch("core.supabase_sync.clasificar_url_o_tienda", return_value={
+                        "mercado": "AR", "dominio": "tienda.example.com.ar"
+                    }),
+                    patch("core.supabase_sync.incrementar_metricas_corrida"),
+                ):
+                    supabase_sync.sincronizar_db_sqlite_a_supabase(
+                        db_path, tienda_origen="tienda.example.com.ar", permitir_rotacion=False
+                    )
+
+                conn = sqlite3.connect(db_path)
+                ledger = conn.execute(
+                    "SELECT estado_catalogo FROM auditoria_productos_sync"
+                ).fetchone()[0]
+                flag = conn.execute(
+                    "SELECT COALESCE(sincronizado_supabase, 0) FROM productos"
+                ).fetchone()[0]
+                conn.close()
+
+                self.assertEqual(ledger, "ERROR_SYNC")
+                self.assertEqual(flag, 0)
+                self.assertTrue(supabase_sync.obtener_estado_integracion_supabase()["error_productos"])
+        finally:
+            supabase_sync._ESTADO_INTEGRACION_SUPABASE.clear()
+            supabase_sync._ESTADO_INTEGRACION_SUPABASE.update(old_health)
 
     def test_sync_audit_separates_confirmed_catalog_product_from_quality_rejection(self):
         fake = FakeSupabase()
