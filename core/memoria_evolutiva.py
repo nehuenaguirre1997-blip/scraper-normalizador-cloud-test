@@ -263,21 +263,51 @@ def _fusionar_memorias(local_mem: Dict[str, Any], remoto_mem: Dict[str, Any]) ->
     for plat, remoto in (remoto_mem.get("plataformas") or {}).items():
         if not isinstance(remoto, dict):
             continue
-        local = plataformas.setdefault(plat, {"exitos": 0, "patrones": []})
+        local = plataformas.setdefault(
+            plat, {"exitos": 0, "exitos_confirmados": 0, "patrones": []}
+        )
+        # 'exitos' is retained as historical smoke-test data. New prioritization
+        # and generation learning must use only production-confirmed outcomes.
         local["exitos"] = max(int(local.get("exitos", 0)), int(remoto.get("exitos", 0)))
+        local["exitos_confirmados"] = max(
+            int(local.get("exitos_confirmados", 0)),
+            int(remoto.get("exitos_confirmados", 0)),
+        )
         mapa = {}
         for patron in (local.get("patrones") or []) + (remoto.get("patrones") or []):
             if not isinstance(patron, dict):
                 continue
+            attempt_id = str(patron.get("attempt_id") or "")
+            candidate_id = str(patron.get("candidate_id") or "")
             clave = (
-                str(patron.get("dominio_origen", "")),
-                str(patron.get("fecha", "")),
-                str(patron.get("estrategia", "")),
+                ("attempt", attempt_id) if attempt_id
+                else ("candidate", candidate_id) if candidate_id
+                else (
+                    "legacy",
+                    str(patron.get("dominio_origen", "")),
+                    str(patron.get("fecha", "")),
+                    str(patron.get("estrategia", "")),
+                )
             )
-            if clave not in mapa or float(patron.get("score", 0) or 0) > float(mapa[clave].get("score", 0) or 0):
+            previo = mapa.get(clave)
+            if previo is None or (
+                float(patron.get("score", 0) or 0),
+                str(patron.get("fecha", "")),
+                str(patron.get("attempt_id") or ""),
+            ) > (
+                float(previo.get("score", 0) or 0),
+                str(previo.get("fecha", "")),
+                str(previo.get("attempt_id") or ""),
+            ):
                 mapa[clave] = copy.deepcopy(patron)
         local["patrones"] = sorted(
-            mapa.values(), key=lambda p: float(p.get("score", 0) or 0), reverse=True
+            mapa.values(),
+            key=lambda p: (
+                float(p.get("score", 0) or 0),
+                str(p.get("fecha", "")),
+                str(p.get("attempt_id") or ""),
+            ),
+            reverse=True,
         )[:8]
 
     errores = fusion.setdefault("errores_recurrentes", [])
@@ -300,8 +330,20 @@ def _fusionar_memorias(local_mem: Dict[str, Any], remoto_mem: Dict[str, Any]) ->
     fusion["errores_recurrentes"] = sorted(
         indice.values(), key=lambda x: str(x.get("ultima_vez", "")), reverse=True
     )[:40]
-    fusion["total_exitos"] = max(int(fusion.get("total_exitos", 0)), int(remoto_mem.get("total_exitos", 0)))
-    fusion["version"] = 3
+    fusion["total_exitos"] = max(
+        int(fusion.get("total_exitos", 0)),
+        int(remoto_mem.get("total_exitos", 0)),
+    )
+    fusion["total_exitos_confirmados"] = max(
+        int(fusion.get("total_exitos_confirmados", 0)),
+        int(remoto_mem.get("total_exitos_confirmados", 0)),
+    )
+    fusion["legacy_total_exitos_smoke"] = max(
+        int(fusion.get("legacy_total_exitos_smoke", 0)),
+        int(remoto_mem.get("legacy_total_exitos_smoke", 0)),
+        int(fusion.get("total_exitos", 0)),
+    )
+    fusion["version"] = 4
     return fusion
 
 
