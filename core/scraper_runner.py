@@ -485,13 +485,43 @@ def main() -> int:
     with _LOCK_INTERVALO_HTTP:
         _ULTIMA_SOLICITUD_MONOTONIC = None
 
+    scraper_sha256 = (
+        hashlib.sha256(Path(script).read_bytes()).hexdigest()
+        if Path(script).is_file() else ""
+    )
+    candidato_aprendizaje = None
+    raw_candidate = os.environ.get("SCRAPER_LEARNING_CANDIDATE_JSON", "")
+    if raw_candidate:
+        try:
+            candidato_parseado = json.loads(raw_candidate)
+            if (
+                isinstance(candidato_parseado, dict)
+                and str(candidato_parseado.get("learning_status") or "") == "PENDING"
+                and str(candidato_parseado.get("domain") or "").strip().lower().removeprefix("www.")
+                    == str(dominio or "").strip().lower().removeprefix("www.")
+                and str(candidato_parseado.get("scraper_sha256") or "") == scraper_sha256
+            ):
+                candidato_aprendizaje = candidato_parseado
+            else:
+                print(
+                    "[APRENDIZAJE] Candidato descartado: dominio, estado o SHA no coincide.",
+                    flush=True,
+                )
+        except (TypeError, ValueError) as exc:
+            print(
+                f"[APRENDIZAJE] Candidato JSON inválido; se ejecuta sin promoción: {exc}",
+                flush=True,
+            )
+
     ESTADO.update({
         "version": 1,
         "domain": dominio,
         "script": os.path.basename(script),
         "script_path": script,
-        "scraper_sha256": hashlib.sha256(Path(script).read_bytes()).hexdigest()
-        if Path(script).is_file() else "",
+        "scraper_sha256": scraper_sha256,
+        "platform": str(os.environ.get("SCRAPER_PLATFORM") or ""),
+        "strategy": str(os.environ.get("SCRAPER_STRATEGY") or ""),
+        "learning_candidate": candidato_aprendizaje or {},
         "run_id": os.environ.get("SCRAPER_RUN_ID", "local"),
         "attempt_id": attempt_id,
         "started_at": _ahora(),
