@@ -182,3 +182,19 @@ PR #276 propone marcar `auditado=false` a partir de cada observación. Para la m
 **Validación productiva pendiente:** el workflow #1160 ya estaba en curso sobre el commit anterior `a29c201`; no contiene la corrección. El primer workflow que arranque desde `1c83ee9` o posterior debe mostrar `scraping.scrapers_finalizados > 0` y contadores coherentes con los archivos `telemetria_scrapers/*/estado.json`. No extrapolar ni reconstruir contadores históricos; validar con el nuevo artefacto.
 
 Este incidente explica una falla de observabilidad, no demuestra por sí solo un aumento de productos ni resuelve la baja conversión del EAN buscador hacia el catálogo.
+
+
+## 11. Cuarentena versionada y revalidación controlada del motor
+
+La cuarentena de un scraper ya no debe considerarse un bloqueo eterno ni tampoco una invitación a repetir los mismos rescates.
+
+- Al poner un scraper en cuarentena, guardar `engine_fingerprint`: SHA-256 del contenido de los componentes compartidos de descubrimiento, generación, validación, runtime, telemetría, persistencia, mercado, sincronización, auditoría y supervisor.
+- Si el fingerprint actual coincide con el guardado, el scraper permanece en cuarentena. No se repiten intentos bajo el mismo motor.
+- Si cambia el fingerprint, se permite una revalidación controlada: máximo 8 dominios por workflow, siempre que exista el archivo del scraper y la clasificación actual confirme mercado AR.
+- Los registros legacy sin fingerprint solo se revalidan si tienen `actualizado_en` válido y llevan al menos 24 horas; los que no tienen fecha válida permanecen bloqueados.
+- Un dominio en `saltados` o `descartados_triaje` nunca se libera de cuarentena por un cambio de motor.
+- Las cuarentenas liberadas se trasladan a `scrapers_cuarentena_historial` con motivo, fingerprint anterior/nuevo y fecha; no se elimina la evidencia.
+- Los contadores de reparación se reinician para el nuevo motor. El auditor reinicia también sus contadores locales de rescate una sola vez al detectar el nuevo fingerprint.
+- La cola mantiene su capacidad y concurrencia normal; la revalidación no crea procesos fuera del supervisor.
+
+Pruebas de regresión requeridas: mismo fingerprint mantiene bloqueo; fingerprint nuevo habilita revalidación; límite por workflow; legacy requiere antigüedad; skips explícitos y mercados no argentinos no se reactivan. La revalidación no prueba extracción exitosa: solo autoriza un nuevo intento bajo el motor cambiado. El éxito debe medirse en productos válidos extraídos y EAN realmente confirmados en `public.productos`.
