@@ -35,6 +35,12 @@ class EvolutionLearningTests(unittest.TestCase):
             changed = calcular_fingerprint_motor_scrapers(tmp, ["core/engine.py"])
             self.assertNotEqual(first, changed)
 
+    def test_engine_fingerprint_tracks_runtime_url_policy(self):
+        self.assertIn(
+            "core/scraper_url_policy.py",
+            memoria_evolutiva.ARCHIVOS_FINGERPRINT_MOTOR,
+        )
+
     def test_legacy_quarantine_requires_minimum_age_before_revalidation(self):
         from datetime import datetime, timedelta, timezone
 
@@ -257,6 +263,9 @@ def recorrer():
     def test_scraper_prompt_filters_assets_and_uses_polite_request_rate(self):
         self.assertIn("urljoin(url_actual, href)", REGLAS_SCRAPER_PROMPT)
         self.assertIn("facebook.com", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("whatsappbusiness.com", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("threads.com", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("límites DNS exactos", REGLAS_SCRAPER_PROMPT)
         self.assertIn("No descubrir URLs desde", REGLAS_SCRAPER_PROMPT)
         self.assertIn("nunca bajar de `0.75`", REGLAS_SCRAPER_PROMPT)
         self.assertNotIn("max(0.06", REGLAS_SCRAPER_PROMPT)
