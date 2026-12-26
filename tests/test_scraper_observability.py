@@ -426,6 +426,45 @@ class ScraperObservabilityTests(unittest.TestCase):
             self.assertEqual(progreso["scrapers_reparaciones"][dominios[2]]["fallos_consecutivos"], 2)
             guardar.assert_called_once()
 
+    def test_quarantined_non_ar_store_is_not_revalidated_by_engine_change(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dominio = "store.example.com"
+            scraper = os.path.join(tmp, f"scraper_{procesos.slug_dominio(dominio)}.py")
+            with open(scraper, "w", encoding="utf-8") as f:
+                f.write("# validated scraper\\n")
+            progreso = {
+                "scrapers_validados": [dominio],
+                "cola_ejecucion": [],
+                "saltados": [],
+                "descartados_triaje": [],
+                "cola_internacional": [],
+                "cola_revision_mercado": [],
+                "mercados_tiendas": {},
+                "scrapers_cuarentena": {
+                    dominio: {"engine_fingerprint": "sha256:engine-v1"}
+                },
+            }
+            with patch("core.procesos.OUT_DIR", tmp), \\
+                 patch("core.procesos.cargar_progreso", return_value=progreso), \\
+                 patch("core.procesos.guardar_progreso") as guardar, \\
+                 patch("core.procesos.obtener_scrapers_activos", return_value={}), \\
+                 patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \\
+                 patch("core.procesos.cargar_mapa_mercados", return_value={}), \\
+                 patch("core.procesos.clasificar_dominio", return_value={
+                     "mercado": "EC",
+                     "estado": "INTERNACIONAL",
+                     "confianza": 1.0,
+                     "fuente": "test",
+                     "evidencias": [".com foreign market"],
+                 }):
+                resultado = procesos.encolar_scrapers_validados_pendientes()
+            self.assertEqual(resultado["revalidaciones_por_motor"], 0)
+            self.assertEqual(resultado["fuera_mercado"], 1)
+            self.assertIn(dominio, progreso["scrapers_cuarentena"])
+            self.assertIn(dominio, progreso["cola_internacional"])
+            self.assertFalse(progreso["cola_ejecucion"])
+            guardar.assert_called_once()
+
     def test_explicitly_skipped_store_is_not_released_from_quarantine(self):
         with tempfile.TemporaryDirectory() as tmp:
             dominio = "store.example.com.ar"
