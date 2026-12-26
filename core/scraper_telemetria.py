@@ -484,12 +484,64 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
         except (TypeError, ValueError):
             pass
 
+        db_inicio = estado.get("db_inicio") or {}
+        rowid_inicio = db_inicio.get("rowid_max")
+        rowid_fin = db_fin.get("rowid_max")
+        filas_evaluadas = db_fin.get("filas_nuevas_evaluadas")
+        db_path = str(estado.get("db_path") or "")
+        db_key = Path(db_path).name if db_path else ""
+        rowid_start = (
+            int(rowid_inicio) + 1
+            if isinstance(rowid_inicio, int) and not isinstance(rowid_inicio, bool)
+            else None
+        )
+        rowid_end = (
+            int(rowid_fin)
+            if isinstance(rowid_fin, int) and not isinstance(rowid_fin, bool)
+            else None
+        )
+        tiene_rango = (
+            rowid_start is not None and rowid_end is not None
+            and rowid_end >= rowid_start
+        )
+        filas_evaluadas_validas = (
+            isinstance(filas_evaluadas, int)
+            and not isinstance(filas_evaluadas, bool)
+            and filas_evaluadas >= 0
+        )
+        sin_filas_nuevas = (
+            filas_evaluadas_validas
+            and filas_evaluadas == 0
+            and not tiene_rango
+        )
+        rango_pendiente = (
+            filas_evaluadas_validas
+            and filas_evaluadas > 0
+            and tiene_rango
+        )
+        if sin_filas_nuevas:
+            sync_status = "COMPLETE"
+            rowid_start = None
+            rowid_end = None
+            eans_nuevos_confirmados = 0
+        elif rango_pendiente:
+            sync_status = "PENDING"
+            eans_nuevos_confirmados = None
+        else:
+            sync_status = "UNATTRIBUTED"
+            rowid_start = None
+            rowid_end = None
+            eans_nuevos_confirmados = None
+
         fila = {
             "attempt_id": attempt_id,
             "run_id": str(estado.get("run_id") or ""),
             "domain_name": domain,
             "script_name": str(estado.get("script") or ""),
             "scraper_sha256": str(estado.get("scraper_sha256") or "") or None,
+            "db_key": db_key or None,
+            "rowid_start": rowid_start,
+            "rowid_end": rowid_end,
             "started_at": inicio or None,
             "finished_at": fin or None,
             "status": str(estado.get("status") or "unknown"),
@@ -507,14 +559,17 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             "products_ingest_valid": db_fin.get("productos_ingesta_validos_nuevos"),
             "products_catalog_valid": db_fin.get("productos_catalogo_validos_nuevos"),
             "products_ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
-            "new_unique_ean_confirmed": None,  # Requires rowid-range reconciliation during Supabase sync.
-            "rows_evaluated": db_fin.get("filas_nuevas_evaluadas"),
+            "new_unique_ean_confirmed": eans_nuevos_confirmados,
+            "rows_evaluated": filas_evaluadas,
+            "sync_status": sync_status,
+            "sync_completed_at": datetime.now().astimezone().isoformat()
+            if sync_status == "COMPLETE" else None,
             "quality_measurement": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
             "quality_metrics": {
                 "ingest_valid": db_fin.get("productos_ingesta_validos_nuevos"),
                 "catalog_valid": db_fin.get("productos_catalogo_validos_nuevos"),
                 "ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
-                "rows_evaluated": db_fin.get("filas_nuevas_evaluadas"),
+                "rows_evaluated": filas_evaluadas,
                 "measurement_status": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
             },
             "http_metrics": dict(http),

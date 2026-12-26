@@ -26,6 +26,19 @@ create table if not exists public.scraper_attempts (
   products_catalog_valid bigint check (products_catalog_valid is null or products_catalog_valid >= 0),
   products_ingest_rejected bigint check (products_ingest_rejected is null or products_ingest_rejected >= 0),
   rows_evaluated bigint check (rows_evaluated is null or rows_evaluated >= 0),
+  db_key text,
+  rowid_start bigint,
+  rowid_end bigint,
+  products_updated_confirmed bigint,
+  products_existing_no_change bigint,
+  products_quality_rejected bigint,
+  products_market_review bigint,
+  products_out_of_market bigint,
+  products_sync_errors bigint,
+  sync_status text not null default 'PENDING'
+    check (sync_status in ('PENDING','PARTIAL','COMPLETE','UNATTRIBUTED')),
+  sync_completed_at timestamptz,
+  sync_error_text text,
   quality_measurement text not null default 'UNKNOWN'
     check (quality_measurement in ('KNOWN_POSITIVE','KNOWN_ZERO','UNKNOWN')),
   new_unique_ean_confirmed bigint check (new_unique_ean_confirmed is null or new_unique_ean_confirmed >= 0),
@@ -41,6 +54,9 @@ create index if not exists scraper_attempts_domain_started_idx
   on public.scraper_attempts (domain_name, started_at desc);
 create index if not exists scraper_attempts_quality_started_idx
   on public.scraper_attempts (quality_measurement, started_at desc);
+create index if not exists scraper_attempts_db_rowid_idx
+  on public.scraper_attempts (db_key, rowid_start, rowid_end)
+  where db_key is not null and rowid_start is not null and rowid_end is not null;
 
 alter table public.scraper_attempts enable row level security;
 revoke all on table public.scraper_attempts from public, anon, authenticated;
