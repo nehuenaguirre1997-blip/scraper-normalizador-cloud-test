@@ -104,8 +104,22 @@ def _contar_db(ruta: str) -> Dict[str, Any]:
                 "SELECT COUNT(*) FROM auditoria_productos_sync"
             ).fetchone()[0])
             catalogo["sin_auditoria"] = max(0, resultado["productos"] - total_auditado)
+            if "sincronizado_supabase" in columnas:
+                legacy_no_auditadas = int(conn.execute(
+                    """
+                    SELECT COUNT(*)
+                    FROM productos p
+                    LEFT JOIN auditoria_productos_sync a ON a.rowid_producto = p.rowid
+                    WHERE COALESCE(p.sincronizado_supabase, 0) = 1
+                      AND a.rowid_producto IS NULL
+                    """
+                ).fetchone()[0])
+                catalogo["legacy_sin_detalle"] += legacy_no_auditadas
         else:
             resultado["catalogo"]["sin_auditoria"] = resultado["productos"]
+            resultado["catalogo"]["legacy_sin_detalle"] = int(
+                resultado["filas_clasificadas_sync"] or 0
+            )
 
         if "observaciones_mercado_pendientes" in tablas:
             estados_obs = conn.execute(
