@@ -533,7 +533,7 @@ Se implementó una vía única para recuperar y mantener el contexto operativo, 
 - `assistant_memory.bootstrap_context(project_key, recent_limit, work_limit)`: entrega `latest_snapshot`, `latest_session_summary`, `active_objective`, `open_work`, `active_decisions` y `recent_activity` en un único JSON.
 - `assistant_memory.append_record(...)`: inserta un registro estructurado en `assistant_memory.records`; conserva la política append-only y permite enlazar cambios de estado mediante `supersedes_id`.
 - Ambas funciones están en el esquema privado. La ejecución se revocó a `PUBLIC`, `anon` y `authenticated`, y se concedió a `service_role`.
-- Migración versionada: `supabase/migrations/20261226100000_assistant_memory_bootstrap_continuity.sql`.
+- Migración versionada: `supabase/migrations/20261226095821_assistant_memory_bootstrap_continuity.sql`.
 
 ### Prueba de permisos y resultado
 

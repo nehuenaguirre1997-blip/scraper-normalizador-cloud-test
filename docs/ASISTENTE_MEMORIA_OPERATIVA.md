@@ -192,7 +192,7 @@ Después, ejecutar de nuevo el bootstrap para comprobar que ambos registros se l
 
 Las funciones viven en el esquema privado `assistant_memory`. La migración revoca ejecución de `PUBLIC`, `anon` y `authenticated`, y la concede a `service_role`. El esquema sigue fuera de los esquemas expuestos de la Data API. Mantener la service-role key únicamente en backend/CI; nunca usarla desde frontend ni escribirla en memoria.
 
-Migración: `supabase/migrations/20261226100000_assistant_memory_bootstrap_continuity.sql`.
+Migración: `supabase/migrations/20261226095821_assistant_memory_bootstrap_continuity.sql`.
 
 Pruebas de seguridad realizadas sobre producción:
 - `bootstrap_context` devuelve un objeto JSON.
@@ -207,4 +207,4 @@ La función es genérica y acepta distintos `project_key`; el protocolo de este 
 
 La vista `recent_activity` omite cualquier fila que tenga un registro posterior que la referencie mediante `supersedes_id`. Los hechos anteriores permanecen en la tabla, pero el paquete de reanudación no presenta como vigente una tarea reemplazada.
 
-Migración adicional: `supabase/migrations/20261226101500_assistant_memory_hide_superseded_activity.sql`.
+Migración adicional: `supabase/migrations/20261226100230_assistant_memory_hide_superseded_activity.sql`.
