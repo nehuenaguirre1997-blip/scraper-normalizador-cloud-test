@@ -2,7 +2,7 @@ import unittest
 
 import requests
 from bs4 import BeautifulSoup
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 import core.scraper_runner as scraper_runner
 from core.scraper_url_policy import (
@@ -95,6 +95,26 @@ class ScraperUrlPolicyTests(unittest.TestCase):
         self.assertIn('window.productUrl = "/producto/2";', cleaned)
         self.assertIn('<a class="share">Compartir</a>', cleaned)
         self.assertIn('<a class="product" href="/producto/1" data-id="1">Producto</a>', cleaned)
+
+    def test_runtime_enforces_minimum_interval_even_if_generated_scraper_sets_fast_delay(self):
+        ultima_original = scraper_runner._ULTIMA_SOLICITUD_MONOTONIC
+        espera_original = scraper_runner.CONTADORES["rate_limit_wait_seconds"]
+        scraper_runner._ULTIMA_SOLICITUD_MONOTONIC = None
+        scraper_runner.CONTADORES["rate_limit_wait_seconds"] = 0.0
+        try:
+            with patch.object(scraper_runner, "_intervalo_minimo_http", return_value=0.75):
+                with patch.object(scraper_runner.time, "monotonic", side_effect=[100.0, 100.0, 100.2, 100.75]):
+                    with patch.object(scraper_runner.time, "sleep") as dormir:
+                        primera = scraper_runner._esperar_intervalo_minimo_http("https://tienda.com.ar/a")
+                        segunda = scraper_runner._esperar_intervalo_minimo_http("https://tienda.com.ar/b")
+            self.assertEqual(primera, 0.0)
+            self.assertAlmostEqual(segunda, 0.55)
+            dormir.assert_called_once()
+            self.assertAlmostEqual(dormir.call_args.args[0], 0.55)
+            self.assertAlmostEqual(scraper_runner.CONTADORES["rate_limit_wait_seconds"], 0.55)
+        finally:
+            scraper_runner._ULTIMA_SOLICITUD_MONOTONIC = ultima_original
+            scraper_runner.CONTADORES["rate_limit_wait_seconds"] = espera_original
 
     def test_runtime_scrubs_html_before_generated_scraper_receives_it(self):
         original_request = requests.sessions.Session.request

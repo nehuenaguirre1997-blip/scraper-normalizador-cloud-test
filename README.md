@@ -146,7 +146,9 @@ Un scraper que no supera la validación no se incorpora a la ejecución normal. 
 
 ### 6. Ejecución concurrente
 
-Una vez validado, el scraper se promueve y se lanza como subproceso independiente. `core/procesos.py` administra:
+Una vez validado, el scraper se promueve y se lanza como subproceso independiente. Todos los scrapers de producción pasan por `core/scraper_runner.py`, que captura telemetría, bloquea destinos sociales/de compartir y aplica un intervalo mínimo HTTP de 0,75 s por proceso. Se puede ajustar con `SCRAPER_MIN_HTTP_INTERVAL_SECONDS` (rango 0–10 s); el valor predeterminado protege también a scrapers generados que no respeten el delay indicado por el prompt. El tiempo agregado de espera queda registrado en `rate_limit_wait_seconds`.
+
+`core/procesos.py` administra:
 
 - Máximo de procesos simultáneos.
 - Cola de tiendas pendientes.
