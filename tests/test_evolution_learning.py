@@ -159,7 +159,6 @@ from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 def extraer_producto(url, html):
     return None
 def recorrer():
-    visitadas_set = set()
     visitadas_set = cargar_urls_visitadas([])
     cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
