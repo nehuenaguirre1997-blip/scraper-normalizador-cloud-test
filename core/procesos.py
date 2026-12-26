@@ -229,9 +229,8 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
 
     # Only attach the candidate produced by the smoke test when it still
     # describes the exact scraper bytes that are about to be launched.
-    hash_codigo_actual = hashlib.sha256(
-        open(ruta_py, "rb").read()
-    ).hexdigest()
+    with open(ruta_py, "rb") as archivo_scraper:
+        hash_codigo_actual = hashlib.sha256(archivo_scraper.read()).hexdigest()
     progreso_aprendizaje = cargar_progreso()
     candidatos = progreso_aprendizaje.get("scrapers_metadata") or {}
     candidato = candidatos.get(dom_clean) if isinstance(candidatos, dict) else None
