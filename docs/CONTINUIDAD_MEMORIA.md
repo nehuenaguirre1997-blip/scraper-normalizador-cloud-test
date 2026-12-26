@@ -67,6 +67,7 @@ No guardar pensamientos privados literales. Guardar resúmenes técnicos acciona
 - Índices: proyecto/fecha, tipo/fecha, tags, JSONB, búsqueda de texto en español y referencia `supersedes_id`.
 - La prueba transaccional con `SET LOCAL ROLE service_role` confirmó lectura/escritura y fue revertida; el recuento de registros quedó en cinco.
 - La tabla no está expuesta a la Data API. No agregar `assistant_memory` a los esquemas expuestos ni conceder acceso a `anon`/ `authenticated`.
+- Referencia SQL versionada en el repositorio: `supabase/reference/assistant_memory_schema.sql` (baseline de referencia, no migración aplicada).
 
 La creación inicial se ejecutó directamente en PostgreSQL y quedó verificada en la base, pero todavía debe convertirse en una migración versionada dentro del flujo de migraciones del repositorio antes de considerar el esquema totalmente reproducible en otros entornos.
 
@@ -142,7 +143,9 @@ Este snapshot se guarda como evidencia histórica inicial, no como estado perpet
 
 ### Lectura provisional
 
-El estado del buscador y la memoria evolutiva seguían actualizándose, mientras el catálogo principal tenía un `max(scraped_at)` anterior. Esto es una señal para investigar la conversión final del pipeline, no una demostración aislada de la causa. Revalidar el estado actual en cada sesión.
+El estado del buscador y la memoria evolutiva seguían actualizándose, mientras el catálogo principal tenía un `max(scraped_at)` anterior. En una consulta adicional, las observaciones de las últimas seis horas aportaron 342 filas y 342 EAN distintos; todos esos EAN ya existían en `public.productos`, todos los productos principales estaban `auditado=true`, los 342 precios comparables coincidían y no había diferencias de marca/categoría (ocho nombres variaban). Esto confirma que, al menos en esa muestra, se estaban registrando observaciones de productos ya conocidos y no nuevas altas de catálogo. La causa global de los 314 ciclos todavía debe demostrarse. Revalidar el estado actual en cada sesión.
+
+PR #276 propone marcar `auditado=false` a partir de cada observación. Para la muestra de las 342 observaciones, eso no agregaría EAN nuevos ni reflejaría cambios de precio; potencialmente volvería a poner esos productos en una cola de auditoría. Antes de aprobarlo, confirmar con el consumidor de auditoría si toda observación nueva debe forzar una revisión, cómo se evita reprocesar sin cambios y si se necesita limpiar `auditado_at`.
 
 ## 8. Próximo orden de trabajo
 
