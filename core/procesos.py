@@ -287,6 +287,9 @@ def lanzar_scraper_dominio(
         if respetar_tope and len(registrados) >= MAX_PROCESOS_SIMULTANEOS:
             conservar_en_cola()
             return False
+        # Forzar limpieza de caché de URLs si detectamos estancamiento persistente
+        if ciclos_consecutivos_sin_crecimiento >= 3:
+            reiniciar_historial_urls_para_corrida(final_db)
 
         try:
             urls_reiniciadas = reiniciar_historial_urls_para_corrida(final_db)
