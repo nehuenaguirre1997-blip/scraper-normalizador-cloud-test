@@ -15,6 +15,8 @@ _DOMINIOS_COMPARTIR_BLOQUEADOS = frozenset({
     "fb.me",
     "instagram.com",
     "threads.net",
+    "threads.com",
+    "whatsappbusiness.com",
     "tiktok.com",
     "youtube.com",
     "youtu.be",
