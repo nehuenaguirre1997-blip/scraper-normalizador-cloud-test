@@ -96,22 +96,39 @@ def construir_contexto_memoria_compacto(plataforma: str) -> str:
     plat_key = (plataforma or "Desconocida").strip()
     bloques: List[str] = []
 
-    patrones_plat = memoria.get("plataformas", {}).get(plat_key, {}).get("patrones", []) or []
-    patrones_globales = memoria.get("patrones_globales", []) or []
+    patrones_plat_raw = memoria.get("plataformas", {}).get(plat_key, {}).get("patrones", []) or []
+    patrones_plat = [
+        patron for patron in patrones_plat_raw
+        if isinstance(patron, dict)
+        and patron.get("sync_status") == "COMPLETE"
+        and patron.get("learning_status") == "PROMOTED"
+        and patron.get("attempt_id")
+    ]
+    patrones_globales_raw = memoria.get("patrones_globales", []) or []
+    patrones_globales = [
+        patron for patron in patrones_globales_raw
+        if isinstance(patron, dict)
+        and patron.get("sync_status") == "COMPLETE"
+        and patron.get("learning_status") == "PROMOTED"
+        and patron.get("attempt_id")
+    ]
     patrones = (patrones_plat[:4] + patrones_globales[:2])[:6]
     if patrones:
         resumen = []
         for i, patron in enumerate(patrones, 1):
-            if not isinstance(patron, dict):
-                resumen.append(f"#{i} regla global={str(patron)[:500]}")
-                continue
             selectores = patron.get("selectores_css") or []
+            metricas = patron.get("metricas_produccion") or {}
             resumen.append(
                 f"#{i} dominio={patron.get('dominio_origen', '?')} score={patron.get('score', '?')} "
-                f"fuentes={patron.get('fuentes_datos', [])} selectores={selectores[:8]}\n"
+                f"fuentes={patron.get('fuentes_datos', [])} selectores={selectores[:8]} "
+                f"EAN_nuevos={metricas.get('nuevos_ean_confirmados')} "
+                f"actualizados={metricas.get('productos_actualizados_confirmados')}\n"
                 f"{str(patron.get('snippet_extractor', ''))[:650]}"
             )
-        bloques.append("PATRONES VALIDADOS (referencias, no copiar a ciegas):\n" + "\n---\n".join(resumen))
+        bloques.append(
+            "PATRONES CON RESULTADO DE PRODUCCIÓN CONFIRMADO "
+            "(referencias, no copiar a ciegas):\n" + "\n---\n".join(resumen)
+        )
 
     evitar = (
         (memoria.get("anti_patrones", {}).get(plat_key, []) or [])[-6:]
