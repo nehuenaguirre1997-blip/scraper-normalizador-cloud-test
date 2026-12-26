@@ -192,28 +192,54 @@ def detener_todos_los_scrapers() -> int:
     return len(activos)
 
 
-def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
+def lanzar_scraper_dominio(
+    dominio: str,
+    respetar_tope: bool = True,
+    candidato_aprendizaje: Dict | None = None,
+) -> bool:
     dom_clean = quitar_www(dominio)
+    progreso = cargar_progreso()
+    candidatos = progreso.setdefault("candidatos_aprendizaje_pendientes", {})
+    if not isinstance(candidatos, dict):
+        candidatos = {}
+        progreso["candidatos_aprendizaje_pendientes"] = candidatos
+    if isinstance(candidato_aprendizaje, dict) and candidato_aprendizaje.get("candidate_id"):
+        candidatos[dom_clean] = dict(candidato_aprendizaje)
+        # Persistir antes de intentar Popen: una excepción o cierre no debe
+        # desacoplar el candidato de la próxima ejecución del dominio.
+        guardar_progreso(progreso, sync_nube=False)
+    candidato = candidatos.get(dom_clean)
+
+    def conservar_en_cola() -> None:
+        cola_actual = progreso.setdefault("cola_ejecucion", [])
+        if dom_clean not in {quitar_www(str(x)) for x in cola_actual}:
+            cola_actual.append(dom_clean)
+        guardar_progreso(progreso, sync_nube=False)
+
     if cierre_en_curso():
+        if candidato:
+            conservar_en_cola()
         return False
     clasificacion = clasificar_dominio(dom_clean, cargar_mapa_mercados(remoto=True))
     if clasificacion["mercado"] != "AR":
+        candidatos.pop(dom_clean, None)
         print(
             f"[CUARENTENA MERCADO] No se lanza {dom_clean}: "
             f"{clasificacion['mercado']} / {clasificacion['estado']}.",
             flush=True,
         )
+        if candidato:
+            guardar_progreso(progreso, sync_nube=False)
         return False
     activos = obtener_scrapers_activos()
     if dom_clean in activos:
+        if candidato:
+            conservar_en_cola()
+            return False
         return True
 
     if respetar_tope and len(activos) >= MAX_PROCESOS_SIMULTANEOS:
-        prog = cargar_progreso()
-        cola = prog.setdefault("cola_ejecucion", [])
-        if dom_clean not in {quitar_www(d) for d in cola}:
-            cola.append(dom_clean)
-            guardar_progreso(prog, sync_nube=False)
+        conservar_en_cola()
         return False
 
     slug = slug_dominio(dom_clean)
@@ -224,9 +250,13 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
     log_file = os.path.join(out_abs, f"log_{slug}.txt")
 
     if not os.path.exists(ruta_py):
+        if candidato:
+            candidatos.pop(dom_clean, None)
+            guardar_progreso(progreso, sync_nube=False)
         return False
 
     env_sub = os.environ.copy()
+    env_sub.pop("SCRAPER_LEARNING_CANDIDATE", None)
     env_sub["PYTHONIOENCODING"] = "utf-8"
     run_id = obtener_run_id()
     attempt_id = uuid.uuid4().hex[:12]
@@ -238,14 +268,24 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
     env_sub["SCRAPER_OUT_DIR"] = out_abs
     env_sub["SCRAPER_DB_PATH"] = final_db
     env_sub["SCRAPER_TELEMETRY_DIR"] = str(telemetria_dir)
+    if isinstance(candidato, dict) and candidato:
+        env_sub["SCRAPER_LEARNING_CANDIDATE"] = json.dumps(
+            candidato, ensure_ascii=False, separators=(",", ":")
+        )
 
     with _LOCK_PROC:
         if cierre_en_curso():
+            if candidato:
+                conservar_en_cola()
             return False
         registrados = {d: p for d, p in _leer_pids_disco().items() if _pid_vivo(p)}
         if dom_clean in registrados:
+            if candidato:
+                conservar_en_cola()
+                return False
             return True
         if respetar_tope and len(registrados) >= MAX_PROCESOS_SIMULTANEOS:
+            conservar_en_cola()
             return False
 
         try:
@@ -281,6 +321,16 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
                 start_new_session=True,
                 close_fds=True,
             )
+        except Exception as exc:
+            if candidato:
+                conservar_en_cola()
+            print(
+                f"[SCRAPER LAUNCH ERROR] {dom_clean} | "
+                f"{type(exc).__name__}: {str(exc)[:180]}. "
+                "El candidato queda pendiente para reintento.",
+                flush=True,
+            )
+            return False
         finally:
             f_log.close()
 
@@ -292,6 +342,9 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
             flush=True,
         )
         _guardar_pids_disco(registrados)
+        if candidato:
+            candidatos.pop(dom_clean, None)
+            guardar_progreso(progreso, sync_nube=False)
         time.sleep(0.3)
         return True
 
@@ -507,25 +560,30 @@ def gestionar_cola_slots() -> Dict[str, int]:
     cola = progreso.get("cola_ejecucion", [])
     pendientes: list[str] = []
 
+    candidatos_aprendizaje = progreso.get("candidatos_aprendizaje_pendientes") or {}
     for dominio in cola:
         dominio_limpio = quitar_www(dominio)
         clasificacion = clasificar_dominio(dominio_limpio, mapa)
         if clasificacion["mercado"] != "AR":
             _registrar_cuarentena_mercado(progreso, dominio_limpio, clasificacion)
+            candidatos_aprendizaje.pop(dominio_limpio, None)
             cambio = True
             continue
 
         if dominio_limpio in activos:
+            if dominio_limpio in candidatos_aprendizaje:
+                pendientes.append(dominio_limpio)
             cambio = True
             continue
 
         if len(activos) < MAX_PROCESOS_SIMULTANEOS:
             if lanzar_scraper_dominio(dominio_limpio, respetar_tope=True):
+                candidatos_aprendizaje.pop(dominio_limpio, None)
                 activos = obtener_scrapers_activos()
                 cambio = True
             else:
                 activos = obtener_scrapers_activos()
-                if dominio_limpio not in activos:
+                if dominio_limpio not in activos or dominio_limpio in candidatos_aprendizaje:
                     pendientes.append(dominio_limpio)
                 cambio = True
         else:

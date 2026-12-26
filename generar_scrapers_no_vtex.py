@@ -206,8 +206,16 @@ def main() -> None:
             print(f"  [ESCALANDO AL GUARDIÁN] {msg}", flush=True)
             registrar_incidente_y_salir(dom, ruta_scraper, url_muestra, msg, radiografia, logs_run)
 
-        evolucionar_tras_exito(dom, plat, estrategia_actual, ruta_scraper, duracion_ok, intentos_usados, retest_parche)
-        info_ejec = promover_y_lanzar_scraper(dom, slug)
+        candidato_aprendizaje = evolucionar_tras_exito(
+            dom, plat, estrategia_actual, ruta_scraper, duracion_ok, intentos_usados,
+            retest_parche, productos_prueba=len(muestras_db),
+        )
+        info_ejec = promover_y_lanzar_scraper(
+            dom, slug, learning_candidate=candidato_aprendizaje
+        )
+        # Si no hay slots, el candidato queda asociado al dominio en la cola.
+        # Recargar evita pisarlo con el snapshot de progreso anterior al lanzamiento.
+        progreso = cargar_progreso()
         respaldar_scrapers_generados_cloud()
         print(f"  -> [EJECUCIÓN] {info_ejec}", flush=True)
 
