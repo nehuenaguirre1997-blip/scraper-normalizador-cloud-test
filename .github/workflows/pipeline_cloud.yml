@@ -112,6 +112,41 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
+      - name: Notificar auditor después de sincronización limpia
+        if: success()
+        env:
+          AUDITOR_DISPATCH_TOKEN: ${{ secrets.AUDITOR_DISPATCH_TOKEN }}
+          SOURCE_REPO: ${{ github.repository }}
+          SOURCE_RUN_ID: ${{ github.run_id }}
+          SOURCE_RUN_NUMBER: ${{ github.run_number }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [[ -z "${AUDITOR_DISPATCH_TOKEN:-}" ]]; then
+            echo "::warning::Falta el secret AUDITOR_DISPATCH_TOKEN; el auditor seguirá dependiendo del cron de respaldo."
+            exit 0
+          fi
+
+          payload="$(jq -cn \
+            --arg source_repo "${SOURCE_REPO}" \
+            --arg source_run_id "${SOURCE_RUN_ID}" \
+            --argjson source_run_number "${SOURCE_RUN_NUMBER}" \
+            '{event_type:"scraper_sync_completed",client_payload:{source_repo:$source_repo,source_run_id:$source_run_id,source_run_number:$source_run_number,confirmar_escrituras:true}}')"
+
+          if curl --silent --show-error --fail-with-body \
+            --request POST \
+            --header "Accept: application/vnd.github+json" \
+            --header "Authorization: Bearer ${AUDITOR_DISPATCH_TOKEN}" \
+            --header "X-GitHub-Api-Version: 2022-11-28" \
+            --header "Content-Type: application/json" \
+            --data "${payload}" \
+            "https://api.github.com/repos/nehuenaguirre2002/auditor/dispatches"; then
+            echo "[AUDITOR DISPATCH] Auditor notificado después de la sincronización limpia (run ${SOURCE_RUN_NUMBER})."
+          else
+            echo "::warning::No se pudo notificar al auditor; se conserva el cron de respaldo."
+          fi
+
       - name: Detectar si queda trabajo en la cola
         id: continuidad
         if: success()
