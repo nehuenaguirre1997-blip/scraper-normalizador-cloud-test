@@ -52,7 +52,7 @@ class StrictStoreHostTests(unittest.TestCase):
     def test_converts_idn_hostname_to_ascii_punycode(self):
         self.assertEqual(
             mercados.normalizar_host_tienda("tiendaniñez.com.ar"),
-            "xn--tiendaniez-19a.com.ar",
+            "xn--tiendaniez-09a.com.ar",
         )
 
     def test_market_map_merge_drops_non_host_keys_and_normalizes_www(self):
@@ -147,7 +147,7 @@ class StoreInputSanitationTests(unittest.TestCase):
                 {
                     "tienda.com.ar",
                     "shop.com.ar",
-                    "xn--tiendaniez-19a.com.ar",
+                    "xn--tiendaniez-09a.com.ar",
                     "farmacia.com.ar",
                 },
             )
