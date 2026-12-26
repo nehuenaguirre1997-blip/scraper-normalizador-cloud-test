@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T20:37:26.517042+00:00",
-  "total_eans_buscados": 38173,
-  "total_urls_candidatas_visitadas": 162167,
-  "total_urls_con_ean_verificado": 15204,
+  "updated_at": "2026-12-26T20:52:42.238253+00:00",
+  "total_eans_buscados": 38213,
+  "total_urls_candidatas_visitadas": 162211,
+  "total_urls_con_ean_verificado": 15205,
   "total_tiendas_distintas": 1670,
   "total_urls_en_revision": 174,
   "total_urls_descartadas": 1753,
@@ -100801,7 +100801,7 @@
     {
       "dominio": "angelitagolosinas.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 93,
+      "cantidad_urls_verificadas": 94,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -102599,6 +102599,28 @@
           ],
           "evidencia_ean": {
             "7798186032511": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.angelitagolosinas.com.ar/Crocante_De_Mani_Arcor_80Gr_Cod_6532_-6532.shtml",
+          "ean": "7790580326500",
+          "eans_asociados": [
+            "7790580326500"
+          ],
+          "producto": "Crocante Arcor de mani bolsa 80 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580326500": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -881596,6 +881618,48 @@
       ],
       "evidencia_ean": {
         "7796777014014": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.angelitagolosinas.com.ar/Crocante_De_Mani_Arcor_80Gr_Cod_6532_-6532.shtml",
+      "dominio": "www.angelitagolosinas.com.ar",
+      "dominio_raiz": "angelitagolosinas.com.ar",
+      "ean_buscado": "7790580326500",
+      "producto_referencia": "Crocante Arcor de mani bolsa 80 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790580326500"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790580326500",
+          "producto": "Crocante Arcor de mani bolsa 80 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790580326500": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
