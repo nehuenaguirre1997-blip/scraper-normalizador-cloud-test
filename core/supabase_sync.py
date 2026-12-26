@@ -634,7 +634,8 @@ def _sincronizar_db_sqlite_a_supabase_impl(
             _sincronizar_observaciones_pendientes(sb, conn)
 
             errores_sync = 0
-            existentes: Dict[str, Dict[str, Any]] = {}
+            eans_verificados: set[str] = set()
+            existentes: Dict[str, Dict[str, Any]] = {};
             if candidatos_ar:
                 respuesta_existentes = (
                     sb.table(SUPABASE_TABLA_PRODUCTOS)
