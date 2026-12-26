@@ -275,9 +275,16 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
                 "[DIAGNÓSTICO SCRAPERS] "
                 f"DBs={diagnostico_scrapers['bases_detectadas']} | "
                 f"con productos={diagnostico_scrapers['bases_con_productos']} | "
-                f"productos locales={diagnostico_scrapers['productos_locales']} | "
-                f"URLs visitadas={diagnostico_scrapers['urls_visitadas']} | "
-                f"pendientes Supabase={diagnostico_scrapers['productos_pendientes_supabase']} | "
+                f"filas locales={diagnostico_scrapers['productos_locales']} | "
+                f"URLs registradas={diagnostico_scrapers['urls_visitadas']} | "
+                f"catálogo confirmado={diagnostico_scrapers['catalogo']['confirmados']} "
+                f"(nuevos={diagnostico_scrapers['catalogo']['nuevos_confirmados']}, "
+                f"actualizados={diagnostico_scrapers['catalogo']['actualizados_confirmados']}, "
+                f"existentes={diagnostico_scrapers['catalogo']['ya_existentes']}) | "
+                f"rechazados={diagnostico_scrapers['catalogo']['rechazados_calidad']} | "
+                f"errores sync={diagnostico_scrapers['catalogo']['errores_sync']} | "
+                f"obs. pendientes={diagnostico_scrapers['observaciones']['pendientes']} | "
+                f"filas sin clasificar={diagnostico_scrapers['filas_pendientes_clasificacion_sync']} | "
                 f"DBs con error={diagnostico_scrapers['bases_con_error_lectura']}"
             )
         except Exception as exc_diag:
@@ -287,6 +294,31 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
                 "productos_locales": 0,
                 "urls_visitadas": 0,
                 "productos_pendientes_supabase": 0,
+                "filas_pendientes_clasificacion_sync": 0,
+                "catalogo": {
+                    "confirmados": 0,
+                    "nuevos_confirmados": 0,
+                    "actualizados_confirmados": 0,
+                    "ya_existentes": 0,
+                    "rechazados_calidad": 0,
+                    "errores_sync": 0,
+                    "revision_mercado": 0,
+                },
+                "observaciones": {
+                    "sincronizadas": 0,
+                    "pendientes": 0,
+                    "revision": 0,
+                    "rechazadas_calidad": 0,
+                },
+                "metricas_corrida": {
+                    "scraping": {
+                        "scrapers_finalizados": 0,
+                        "filas_sqlite_nuevas": 0,
+                        "productos_ingesta_validos": 0,
+                        "productos_catalogo_validos": 0,
+                        "productos_rechazados_ingesta": 0,
+                    }
+                },
                 "bases_con_error_lectura": 1,
             }
             registrar_log(f"[DIAGNÓSTICO SCRAPERS] No se pudo generar snapshot: {exc_diag}")
@@ -374,7 +406,11 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
             f"📋 <b>Estado tiendas:</b> {validados_tot} scrapers validados (histórico) | {activos_antes_cierre} activos al cierre | {en_cola} en cola | {saltados_tot} saltados | {descartados_tot} descartados\n"
             f"💾 <b>Scrapers respaldados en nube:</b> {scrapers_respaldados}\n"
             f"🗄️ <b>Supabase delta:</b> +{subidas} en cierre (corrida: {nuevos_tot} nuevos reales / {repetidos_tot} repetidos | {st_sb['lotes_enviados']} lotes)\n"
-            f"📊 <b>Extracción local:</b> {diagnostico_scrapers['productos_locales']} productos en {diagnostico_scrapers['bases_con_productos']}/{diagnostico_scrapers['bases_detectadas']} DBs | {diagnostico_scrapers['urls_visitadas']} URLs visitadas | {diagnostico_scrapers['productos_pendientes_supabase']} pendientes de sincronizar\n"
+            f"📊 <b>Extracción local:</b> {diagnostico_scrapers['productos_locales']} filas en {diagnostico_scrapers['bases_con_productos']}/{diagnostico_scrapers['bases_detectadas']} DBs | {diagnostico_scrapers['urls_visitadas']} URLs registradas\n"
+            f"🧪 <b>Extracción de esta corrida:</b> {diagnostico_scrapers['metricas_corrida']['scraping'].get('filas_sqlite_nuevas', 0)} filas nuevas | {diagnostico_scrapers['metricas_corrida']['scraping'].get('productos_ingesta_validos', 0)} válidas ingesta | {diagnostico_scrapers['metricas_corrida']['scraping'].get('productos_catalogo_validos', 0)} válidas catálogo | {diagnostico_scrapers['metricas_corrida']['scraping'].get('productos_rechazados_ingesta', 0)} rechazadas\n"
+            f"📦 <b>Catálogo principal Supabase:</b> {diagnostico_scrapers['catalogo']['nuevos_confirmados']} nuevos | {diagnostico_scrapers['catalogo']['actualizados_confirmados']} actualizados | {diagnostico_scrapers['catalogo']['ya_existentes']} existentes | {diagnostico_scrapers['catalogo']['rechazados_calidad']} rechazados | {diagnostico_scrapers['catalogo']['revision_mercado']} revisión | {diagnostico_scrapers['catalogo']['errores_sync']} errores de sync\n"
+            f"🧾 <b>Observaciones:</b> {diagnostico_scrapers['observaciones']['sincronizadas']} sincronizadas | {diagnostico_scrapers['observaciones']['pendientes']} pendientes | {diagnostico_scrapers['observaciones']['revision']} revisión | {diagnostico_scrapers['observaciones']['rechazadas_calidad']} rechazadas\n"
+            f"🔎 <b>Cola local de sync:</b> {diagnostico_scrapers['filas_pendientes_clasificacion_sync']} filas sin clasificar\n"
             f"🔌 <b>Integraciones:</b> {estado_integraciones_txt}\n"
             f"🧠 <b>Gemini ({keys_n} claves únicas):</b> {st_tok['llamadas']} llamadas ({st_tok['cache_hits']} caché) | "
             f"In: {st_tok['tokens_in']} / Out: {st_tok['tokens_out']} tokens"

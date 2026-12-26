@@ -43,6 +43,27 @@ def _metricas_vacias() -> Dict[str, Any]:
         "run_id": RUN_ID,
         "gemini": {"llamadas": 0, "cache_hits": 0, "tokens_in": 0, "tokens_out": 0},
         "supabase": {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0},
+        "scraping": {
+            "scrapers_finalizados": 0,
+            "filas_sqlite_nuevas": 0,
+            "urls_registradas": 0,
+            "productos_ingesta_validos": 0,
+            "productos_catalogo_validos": 0,
+            "productos_rechazados_ingesta": 0,
+        },
+        "catalogo": {
+            "filas_evaluadas_sync": 0,
+            "productos_nuevos_confirmados": 0,
+            "productos_actualizados_confirmados": 0,
+            "productos_ya_existentes": 0,
+            "productos_rechazados_calidad": 0,
+            "productos_revision_mercado": 0,
+            "productos_fuera_mercado": 0,
+            "productos_error_sync": 0,
+            "observaciones_pendientes_sync": 0,
+            "observaciones_rechazadas": 0,
+            "observaciones_sincronizadas": 0,
+        },
         "guardian": {"reparaciones_por_tienda": {}, "firmas_reparacion": {}},
     }
 
@@ -66,7 +87,7 @@ def _leer_metricas() -> Dict[str, Any]:
         with open(METRICS_FILE, "r", encoding="utf-8") as f:
             guardadas = json.load(f)
         if isinstance(guardadas, dict) and guardadas.get("run_id") == RUN_ID:
-            for seccion in ("gemini", "supabase", "guardian"):
+            for seccion in ("gemini", "supabase", "scraping", "catalogo", "guardian"):
                 if isinstance(guardadas.get(seccion), dict):
                     data[seccion].update(guardadas[seccion])
     except (OSError, ValueError, TypeError):
@@ -98,7 +119,7 @@ def obtener_metricas_corrida() -> Dict[str, Any]:
 
 
 def incrementar_metricas_corrida(seccion: str, incrementos: Dict[str, int]) -> Dict[str, Any]:
-    if seccion not in {"gemini", "supabase"}:
+    if seccion not in {"gemini", "supabase", "scraping", "catalogo"}:
         raise ValueError(f"Sección de métricas no permitida: {seccion}")
     with _LOCK:
         with _bloqueo_archivo():

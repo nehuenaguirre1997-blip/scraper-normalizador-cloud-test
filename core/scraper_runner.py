@@ -253,6 +253,23 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
         a, b = inicio.get(clave), fin.get(clave)
         ESTADO[campo] = max(0, b - a) if isinstance(a, int) and isinstance(b, int) else None
     try:
+        from core.metricas_corrida import incrementar_metricas_corrida
+
+        incrementar_metricas_corrida("scraping", {
+            "scrapers_finalizados": 1,
+            "filas_sqlite_nuevas": int(ESTADO.get("productos_delta") or 0),
+            "urls_registradas": int(ESTADO.get("urls_delta") or 0),
+            "productos_ingesta_validos": int(fin.get("productos_ingesta_validos_nuevos") or 0),
+            "productos_catalogo_validos": int(fin.get("productos_catalogo_validos_nuevos") or 0),
+            "productos_rechazados_ingesta": int(fin.get("productos_rechazados_ingesta_nuevos") or 0),
+        })
+    except Exception as exc:
+        print(
+            f"[TELEMETRIA] No se pudieron agregar métricas globales: "
+            f"{type(exc).__name__}: {str(exc)[:160]}",
+            flush=True,
+        )
+    try:
         guardar_json_atomico(_DIR / "estado.json", ESTADO)
     except Exception as exc:
         print(f"[TELEMETRIA] No se pudo guardar estado final: {exc}", flush=True)
