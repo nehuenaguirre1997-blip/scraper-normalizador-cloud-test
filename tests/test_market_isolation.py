@@ -58,13 +58,17 @@ class ExistingProductQuery(FakeQuery):
     def execute(self):
         if self.table_name == "productos":
             eans = self.filters.get("ean", [])
+            encontrados = []
             if "4006381333931" in eans:
-                return SimpleNamespace(data=[{
+                encontrados.append({
                     "ean": "4006381333931",
                     "precio": 240240,
                     "tienda": "",
                     "url": "https://tienda.example.com.ar/producto/set-arte",
-                }])
+                })
+            otros = super().execute().data or []
+            por_ean = {str(row.get("ean")): row for row in encontrados + otros}
+            return SimpleNamespace(data=list(por_ean.values()))
         return super().execute()
 
 
