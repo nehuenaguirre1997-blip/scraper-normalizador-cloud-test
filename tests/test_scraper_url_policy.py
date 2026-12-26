@@ -1,7 +1,9 @@
 import unittest
 
+import requests
 from bs4 import BeautifulSoup
 
+import core.scraper_runner as scraper_runner
 from core.scraper_url_policy import (
     dominio_compartir_bloqueado,
     filtrar_enlaces_compartir_html,
@@ -69,6 +71,24 @@ class ScraperUrlPolicyTests(unittest.TestCase):
         cleaned, removed = filtrar_enlaces_compartir_html(html, "https://tienda.com.ar/")
         self.assertEqual(cleaned, html)
         self.assertEqual(removed, 0)
+
+    def test_runtime_returns_empty_response_without_network_for_share_hosts(self):
+        original_request = requests.sessions.Session.request
+        original_send = requests.sessions.Session.send
+        original_counters = dict(scraper_runner.CONTADORES)
+        try:
+            self.assertTrue(scraper_runner._instalar_interceptor_requests())
+            response = requests.get("https://api.whatsapp.com/send?text=producto", timeout=1)
+            self.assertEqual(response.status_code, 204)
+            self.assertEqual(response.content, b"")
+            self.assertGreater(scraper_runner.CONTADORES["blocked_share_requests"], 0)
+        finally:
+            requests.sessions.Session.request = original_request
+            requests.sessions.Session.send = original_send
+            scraper_runner.CONTADORES.clear()
+            scraper_runner.CONTADORES.update(original_counters)
+            scraper_runner._ORIGINAL_REQUEST = None
+            scraper_runner._ORIGINAL_SEND = None
 
 
 if __name__ == "__main__":
