@@ -146,6 +146,10 @@ Un scraper que no supera la validación no se incorpora a la ejecución normal. 
 
 ### 6. Ejecución concurrente
 
+Una vez validado, el scraper se promueve y se lanza como subproceso independiente. Los nuevos scrapers deben usar `core.crawler_queue.ColaURLsDeduplicada` para mantener una cola priorizada, deduplicar URLs ya pendientes/visitadas y limitar la cola a 10.000 URLs. El historial SQLite debe cargarse con `cargar_urls_visitadas(cursor.fetchall())` para trabajar siempre con claves string. El validador AST rechaza el uso de una `deque` sin deduplicación.
+
+
+
 Una vez validado, el scraper se promueve y se lanza como subproceso independiente. Todos los scrapers de producción pasan por `core/scraper_runner.py`, que captura telemetría, bloquea destinos sociales/de compartir y aplica un intervalo mínimo HTTP de 0,75 s por proceso. Se puede ajustar con `SCRAPER_MIN_HTTP_INTERVAL_SECONDS` (rango 0–10 s); el valor predeterminado protege también a scrapers generados que no respeten el delay indicado por el prompt. El tiempo agregado de espera queda registrado en `rate_limit_wait_seconds`.
 
 `core/procesos.py` administra:

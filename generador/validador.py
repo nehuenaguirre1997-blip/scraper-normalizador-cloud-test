@@ -121,7 +121,7 @@ def _nombres_destino_ast(nodo: ast.AST) -> set[str]:
 
 
 def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -> Tuple[bool, str]:
-    """Exige una misma collections.deque con prioridad de muestras y paginación ejecutable."""
+    """Exige cola compartida deduplicada, prioridad real y señal de paginación."""
     try:
         tree = ast.parse(src, filename=filename)
     except SyntaxError as exc:
@@ -133,11 +133,20 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
 
     deque_aliases: set[str] = set()
     collections_aliases: set[str] = set()
+    cola_deduplicada_aliases: set[str] = set()
+    cargar_visitadas_aliases: set[str] = set()
     for nodo in ast.walk(tree):
-        if isinstance(nodo, ast.ImportFrom) and nodo.module == "collections":
-            for alias in nodo.names:
-                if alias.name == "deque":
-                    deque_aliases.add(alias.asname or "deque")
+        if isinstance(nodo, ast.ImportFrom):
+            if nodo.module == "collections":
+                for alias in nodo.names:
+                    if alias.name == "deque":
+                        deque_aliases.add(alias.asname or "deque")
+            elif nodo.module == "core.crawler_queue":
+                for alias in nodo.names:
+                    if alias.name == "ColaURLsDeduplicada":
+                        cola_deduplicada_aliases.add(alias.asname or "ColaURLsDeduplicada")
+                    elif alias.name == "cargar_urls_visitadas":
+                        cargar_visitadas_aliases.add(alias.asname or "cargar_urls_visitadas")
         elif isinstance(nodo, ast.Import):
             for alias in nodo.names:
                 if alias.name == "collections":
@@ -156,13 +165,76 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
             and fn.value.id in collections_aliases
         )
 
-    variables_deque: set[str] = set()
+    def carga_historial_sqlite(valor: ast.AST) -> bool:
+        if not isinstance(valor, ast.Call):
+            return False
+        fn = valor.func
+        if not isinstance(fn, ast.Name) or fn.id not in cargar_visitadas_aliases:
+            return False
+        if len(valor.args) != 1 or not isinstance(valor.args[0], ast.Call):
+            return False
+        origen = valor.args[0].func
+        return (
+            isinstance(origen, ast.Attribute)
+            and origen.attr == "fetchall"
+            and isinstance(origen.value, ast.Name)
+        )
+
+    variables_visitadas_cargadas: set[str] = set()
     for nodo in ast.walk(tree):
-        if isinstance(nodo, ast.Assign) and es_constructor_deque(nodo.value):
+        if isinstance(nodo, ast.Assign) and carga_historial_sqlite(nodo.value):
             for destino in nodo.targets:
-                variables_deque.update(_nombres_destino_ast(destino))
-        elif isinstance(nodo, ast.AnnAssign) and es_constructor_deque(nodo.value):
-            variables_deque.update(_nombres_destino_ast(nodo.target))
+                variables_visitadas_cargadas.update(_nombres_destino_ast(destino))
+        elif isinstance(nodo, ast.AnnAssign) and carga_historial_sqlite(nodo.value):
+            variables_visitadas_cargadas.update(_nombres_destino_ast(nodo.target))
+
+    def es_constructor_cola_deduplicada(valor: ast.AST) -> bool:
+        return (
+            isinstance(valor, ast.Call)
+            and isinstance(valor.func, ast.Name)
+            and valor.func.id in cola_deduplicada_aliases
+        )
+
+    def es_constructor_cola_valida(valor: ast.AST) -> bool:
+        if not es_constructor_cola_deduplicada(valor):
+            return False
+        argumentos = {kw.arg: kw.value for kw in valor.keywords if kw.arg}
+        if not {"visitadas", "max_pendientes"}.issubset(argumentos):
+            return False
+        visitadas_arg = argumentos["visitadas"]
+        maximo = argumentos["max_pendientes"]
+        return (
+            isinstance(visitadas_arg, ast.Name)
+            and visitadas_arg.id in variables_visitadas_cargadas
+            and isinstance(maximo, ast.Constant)
+            and type(maximo.value) is int
+            and 1 <= maximo.value <= 10_000
+        )
+
+    variables_deque: set[str] = set()
+    variables_cola_deduplicada: set[str] = set()
+    variables_cola_valida: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.Assign):
+            if es_constructor_deque(nodo.value):
+                for destino in nodo.targets:
+                    variables_deque.update(_nombres_destino_ast(destino))
+            if es_constructor_cola_deduplicada(nodo.value):
+                for destino in nodo.targets:
+                    nombres_destino = _nombres_destino_ast(destino)
+                    variables_deque.update(nombres_destino)
+                    variables_cola_deduplicada.update(nombres_destino)
+                    if es_constructor_cola_valida(nodo.value):
+                        variables_cola_valida.update(nombres_destino)
+        elif isinstance(nodo, ast.AnnAssign):
+            if es_constructor_deque(nodo.value):
+                variables_deque.update(_nombres_destino_ast(nodo.target))
+            if es_constructor_cola_deduplicada(nodo.value):
+                nombres_destino = _nombres_destino_ast(nodo.target)
+                variables_deque.update(nombres_destino)
+                variables_cola_deduplicada.update(nombres_destino)
+                if es_constructor_cola_valida(nodo.value):
+                    variables_cola_valida.update(nombres_destino)
 
     variables_appendleft: set[str] = set()
     variables_append: set[str] = set()
@@ -193,8 +265,19 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
 
     if not (variables_appendleft & variables_append):
         return False, (
-            "NO_PRIORITY_QUEUE: se requiere collections.deque y llamadas ejecutables "
+            "NO_PRIORITY_QUEUE: se requiere una cola priorizada y llamadas ejecutables "
             "appendleft() y append() sobre la misma cola."
+        )
+
+    if not cola_deduplicada_aliases or not cargar_visitadas_aliases or not (
+        variables_appendleft & variables_append & variables_cola_deduplicada
+    ) or not (
+        variables_appendleft & variables_append & variables_cola_valida
+    ):
+        return False, (
+            "QUEUE_DEDUP_REQUIRED: importar ColaURLsDeduplicada y cargar_urls_visitadas "
+            "desde core.crawler_queue; cargar el historial SQLite con la utilidad y usar "
+            "una misma cola con visitadas y max_pendientes literal <= 10000."
         )
 
     señales_paginacion = {
