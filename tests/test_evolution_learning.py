@@ -231,23 +231,21 @@ def recorrer():
 
     def test_validator_rejects_deduplicated_queue_without_visited_set_or_cap(self):
         no_visited_set = """
-from core.crawler_queue import ColaURLsDeduplicada
+from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 def extraer_producto(url, html):
     return None
 def recorrer():
-    visitadas_set = cargar_urls_visitadas([])
-    cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
+    cola = ColaURLsDeduplicada(max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
 """
         no_cap = """
-from core.crawler_queue import ColaURLsDeduplicada
+from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 def extraer_producto(url, html):
     return None
 def recorrer():
-    visitadas_set = set()
     visitadas_set = cargar_urls_visitadas([])
-    cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
+    cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10001)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
 """
