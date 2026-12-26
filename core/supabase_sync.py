@@ -132,6 +132,7 @@ def obtener_estadisticas_supabase() -> Dict[str, Any]:
         "lotes_enviados": int(persistidas.get("lotes_enviados", 0)),
         "scraping": dict(metricas.get("scraping", {})),
         "catalogo": dict(metricas.get("catalogo", {})),
+        "alerta_estancamiento_activo": True,
     }
 
 
