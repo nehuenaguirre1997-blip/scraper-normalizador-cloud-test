@@ -248,20 +248,9 @@ def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
         CREATE INDEX IF NOT EXISTS idx_auditoria_productos_sync_catalogo
         ON auditoria_productos_sync (estado_catalogo)
     """)
-    # El flag histórico solo indicaba que la fila fue procesada; no probaba
-    # que hubiera sido incorporada al catálogo remoto.
-    conn.execute(
-        """
-        INSERT OR IGNORE INTO auditoria_productos_sync
-            (rowid_producto, ean, estado_catalogo, estado_observacion, motivos_json, actualizado_en)
-        SELECT rowid, COALESCE(ean, ''),
-            CASE WHEN COALESCE(sincronizado_supabase, 0) = 1
-                 THEN 'LEGACY_PROCESADO_SIN_DETALLE' ELSE 'PENDIENTE' END,
-            'LEGACY_SIN_DETALLE', '[]', ?
-        FROM productos
-        """,
-        (datetime.now(timezone.utc).isoformat(),),
-    )
+    # No backfillear todo el histórico: una DB puede contener cientos de miles
+    # de filas. Las filas históricas sin ledger se reportan como legacy en el
+    # diagnóstico; solo se auditan fila por fila al pasar por el sync actual.
     conn.commit()
 
 
