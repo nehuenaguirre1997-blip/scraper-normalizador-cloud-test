@@ -10,7 +10,13 @@ from typing import Any, Dict
 from bs4 import XMLParsedAsHTMLWarning
 
 from config import EXIT_CODE_INCIDENTE_SCRAPER, INCIDENTE_FILE, OUT_DIR
-from core.memoria_evolutiva import (cargar_progreso, guardar_progreso, respaldar_todos_los_estados_cloud, registrar_error_recurrente)
+from core.memoria_evolutiva import (
+    cargar_progreso,
+    guardar_progreso,
+    respaldar_todos_los_estados_cloud,
+    registrar_error_recurrente,
+    promover_aprendizajes_intentos_completos,
+)
 from core.procesos import gestionar_cola_slots, quitar_www, slug_dominio
 from core.supabase_sync import respaldar_scrapers_generados_cloud
 from core.tiempo_cloud import debe_iniciar_cierre_limpio, resumen_tiempo
@@ -26,7 +32,7 @@ from generador.triaje import (
 from generador.validador import (
     MIN_PRODUCTOS_VALIDACION,
     eliminar_archivo_seguro,
-    evolucionar_tras_exito,
+    registrar_candidato_aprendizaje,
     promover_y_lanzar_scraper,
     validar_scraper_en_vivo,
 )
@@ -62,6 +68,27 @@ def registrar_incidente_y_salir(
 def main() -> None:
     modo_auto = "--auto" in sys.argv
     os.makedirs(OUT_DIR, exist_ok=True)
+
+    # Antes de generar, incorporar solo resultados de producción COMPLETE
+    # que hayan quedado pendientes desde ciclos anteriores.
+    try:
+        aprendizaje = promover_aprendizajes_intentos_completos(limite=50)
+        if aprendizaje.get("consultados"):
+            print(
+                "[APRENDIZAJE CONFIRMADO] "
+                f"consultados={aprendizaje.get('consultados')} | "
+                f"promovidos={aprendizaje.get('promovidos')} | "
+                f"sin_ganancia={aprendizaje.get('sin_ganancia')} | "
+                f"no_atribuibles={aprendizaje.get('no_atribuibles')} | "
+                f"errores={aprendizaje.get('errores')}",
+                flush=True,
+            )
+    except Exception as exc:
+        print(
+            f"[APRENDIZAJE CONFIRMADO] Promoción pospuesta: "
+            f"{type(exc).__name__}: {str(exc)[:180]}",
+            flush=True,
+        )
 
     data = cargar_datos_entrada()
     memoria = cargar_memoria_patrones()
@@ -206,7 +233,10 @@ def main() -> None:
             print(f"  [ESCALANDO AL GUARDIÁN] {msg}", flush=True)
             registrar_incidente_y_salir(dom, ruta_scraper, url_muestra, msg, radiografia, logs_run)
 
-        evolucionar_tras_exito(dom, plat, estrategia_actual, ruta_scraper, duracion_ok, intentos_usados, retest_parche)
+        candidato_aprendizaje = registrar_candidato_aprendizaje(
+            dom, plat, estrategia_actual, ruta_scraper,
+            duracion_ok, intentos_usados, retest_parche,
+        )
         info_ejec = promover_y_lanzar_scraper(dom, slug)
         respaldar_scrapers_generados_cloud()
         print(f"  -> [EJECUCIÓN] {info_ejec}", flush=True)
