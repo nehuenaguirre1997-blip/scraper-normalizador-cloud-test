@@ -325,10 +325,18 @@ En el corte de las 07:57 UTC, `progreso_scrapers` tenía `updated_at=07:44:37 UT
 
 En ese snapshot remoto había 204 dominios en cola, 287 validados, 545 saltados, 154 descartados en triaje y 58 en cuarentena. Un cruce exploratorio encontró 161 dominios en cola con productos históricos, 43 sin filas de catálogo y cinco con `scraped_at` de las últimas dos horas; el cruce combina timestamps distintos y solo sirve para orientar investigación, no para afirmar que todos esos dominios estaban activos.
 
-### Auditoría de catálogo pendiente
+### Auditoría de catálogo: backlog drenado, worker aún sin identificar
 
-En la medición consolidada de las 07:57:53 UTC había 110 productos con `auditado=false`, todos sin `auditado_at`; el `MAX(auditado_at)` de la tabla era 07:13:12 UTC. Esto requiere seguir el traspaso al auditor externo, pero no prueba por sí solo que esté detenido: podrían ser altas recientes en espera.
+La medición posterior, ejecutada a las **08:02:23 UTC**, comprobó:
 
-La inspección de los repositorios actualmente visibles en la integración GitHub (`lunatec-showroom`, `scraper-normalizador-cloud-test` y `dataean-pro`) y de las Edge Functions de este proyecto Supabase no permitió identificar un worker separado que consuma el backlog de auditoría. `dataean-pro` parece ser el front-end estático del catálogo, no se confirmó que sea el servicio auditor. No atribuir el problema a ese repositorio ni modificarlo sin identificar primero el worker real.
+- `public.productos`: 106.941 productos.
+- `auditado=true`: **106.941**.
+- `auditado=false`: **0**.
+- `auditado_at` más reciente: 08:00:40 UTC.
+- Desde el anterior máximo auditado (07:13:12 UTC), 112 filas recibieron un `auditado_at` dentro de la ventana.
 
-**Siguiente validación necesaria:** encontrar el repositorio/servicio que consume `auditado=false`, comprobar su último run/heartbeat y medir el paso de esos 110 registros a `auditado=true` o a un estado explícito de rechazo/revisión.
+Por lo tanto, los 110 productos que estaban pendientes en el corte de las 07:57 UTC ya fueron procesados. El backlog no está bloqueado en este momento.
+
+La inspección de los repositorios visibles en la integración GitHub (`lunatec-showroom`, `scraper-normalizador-cloud-test` y `dataean-pro`) y de las Edge Functions del proyecto Supabase no permitió identificar con certeza qué servicio realizó esa auditoría. `dataean-pro` parece ser el front-end del catálogo; no atribuirle la auditoría sin evidencia.
+
+**Siguiente validación:** identificar el worker que escribió los últimos `auditado_at`, su repositorio/servicio, heartbeat y workflow. El objetivo ya no es destrabar el backlog actual, sino hacer observable y verificable su ejecución futura.
