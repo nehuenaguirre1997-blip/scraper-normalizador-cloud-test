@@ -619,12 +619,12 @@ class ScraperObservabilityTests(unittest.TestCase):
                 "scrapers_reparaciones": {dominio: {"fallos_consecutivos": 2}},
             }
             with patch.dict(os.environ, {"GITHUB_RUN_ID": "run-queue-skip", "GITHUB_RUN_ATTEMPT": "1"}):
-                with patch("core.procesos.OUT_DIR", tmp), \\
-                     patch("core.procesos.cargar_progreso", return_value=progreso), \\
-                     patch("core.procesos.guardar_progreso") as guardar, \\
-                     patch("core.procesos.obtener_scrapers_activos", return_value={}), \\
-                     patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \\
-                     patch("core.procesos.cargar_mapa_mercados", return_value={}), \\
+                with patch("core.procesos.OUT_DIR", tmp), \
+                     patch("core.procesos.cargar_progreso", return_value=progreso), \
+                     patch("core.procesos.guardar_progreso") as guardar, \
+                     patch("core.procesos.obtener_scrapers_activos", return_value={}), \
+                     patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \
+                     patch("core.procesos.cargar_mapa_mercados", return_value={}), \
                      patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
                     resultado = procesos.encolar_scrapers_validados_pendientes()
             self.assertEqual(resultado["revalidaciones_saltados"], 1)
@@ -653,12 +653,12 @@ class ScraperObservabilityTests(unittest.TestCase):
                 "scrapers_cuarentena": {},
             }
             with patch.dict(os.environ, {"GITHUB_RUN_ID": "run-queue-skip-same", "GITHUB_RUN_ATTEMPT": "1"}):
-                with patch("core.procesos.OUT_DIR", tmp), \\
-                     patch("core.procesos.cargar_progreso", return_value=progreso), \\
-                     patch("core.procesos.guardar_progreso") as guardar, \\
-                     patch("core.procesos.obtener_scrapers_activos", return_value={}), \\
-                     patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \\
-                     patch("core.procesos.cargar_mapa_mercados", return_value={}), \\
+                with patch("core.procesos.OUT_DIR", tmp), \
+                     patch("core.procesos.cargar_progreso", return_value=progreso), \
+                     patch("core.procesos.guardar_progreso") as guardar, \
+                     patch("core.procesos.obtener_scrapers_activos", return_value={}), \
+                     patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \
+                     patch("core.procesos.cargar_mapa_mercados", return_value={}), \
                      patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
                     resultado = procesos.encolar_scrapers_validados_pendientes()
             self.assertEqual(resultado["revalidaciones_saltados"], 0)
@@ -690,12 +690,12 @@ class ScraperObservabilityTests(unittest.TestCase):
                 },
             }
             with patch.dict(os.environ, {"GITHUB_RUN_ID": "run-quarantine-duplicate", "GITHUB_RUN_ATTEMPT": "1"}):
-                with patch("core.procesos.OUT_DIR", tmp), \\
-                     patch("core.procesos.cargar_progreso", return_value=progreso), \\
-                     patch("core.procesos.guardar_progreso") as guardar, \\
-                     patch("core.procesos.obtener_scrapers_activos", return_value={}), \\
-                     patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \\
-                     patch("core.procesos.cargar_mapa_mercados", return_value={}), \\
+                with patch("core.procesos.OUT_DIR", tmp), \
+                     patch("core.procesos.cargar_progreso", return_value=progreso), \
+                     patch("core.procesos.guardar_progreso") as guardar, \
+                     patch("core.procesos.obtener_scrapers_activos", return_value={}), \
+                     patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \
+                     patch("core.procesos.cargar_mapa_mercados", return_value={}), \
                      patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
                     resultado = procesos.encolar_scrapers_validados_pendientes()
             self.assertEqual(resultado["revalidaciones_por_motor"], 1)
