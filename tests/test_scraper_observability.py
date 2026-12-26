@@ -376,7 +376,7 @@ class ScraperObservabilityTests(unittest.TestCase):
             for dominio in dominios:
                 slug = procesos.slug_dominio(dominio)
                 with open(os.path.join(tmp, f"scraper_{slug}.py"), "w", encoding="utf-8") as f:
-                f.write("# validated scraper")
+                    f.write("# validated scraper")
 
             progreso = {
                 "scrapers_validados": dominios,
