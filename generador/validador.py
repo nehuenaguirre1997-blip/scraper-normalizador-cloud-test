@@ -178,11 +178,14 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
                 variables_visitadas_cargadas.update(_nombres_destino_ast(nodo.target))
 
     def es_constructor_cola_deduplicada(valor: ast.AST) -> bool:
-        if not (
+        return (
             isinstance(valor, ast.Call)
             and isinstance(valor.func, ast.Name)
             and valor.func.id in cola_deduplicada_aliases
-        ):
+        )
+
+    def es_constructor_cola_valida(valor: ast.AST) -> bool:
+        if not es_constructor_cola_deduplicada(valor):
             return False
         argumentos = {kw.arg: kw.value for kw in valor.keywords if kw.arg}
         if not {"visitadas", "max_pendientes"}.issubset(argumentos):
@@ -199,6 +202,7 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
 
     variables_deque: set[str] = set()
     variables_cola_deduplicada: set[str] = set()
+    variables_cola_valida: set[str] = set()
     for nodo in ast.walk(tree):
         if isinstance(nodo, ast.Assign):
             if es_constructor_deque(nodo.value):
@@ -209,6 +213,8 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
                     nombres_destino = _nombres_destino_ast(destino)
                     variables_deque.update(nombres_destino)
                     variables_cola_deduplicada.update(nombres_destino)
+                    if es_constructor_cola_valida(nodo.value):
+                        variables_cola_valida.update(nombres_destino)
         elif isinstance(nodo, ast.AnnAssign):
             if es_constructor_deque(nodo.value):
                 variables_deque.update(_nombres_destino_ast(nodo.target))
@@ -216,6 +222,8 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
                 nombres_destino = _nombres_destino_ast(nodo.target)
                 variables_deque.update(nombres_destino)
                 variables_cola_deduplicada.update(nombres_destino)
+                if es_constructor_cola_valida(nodo.value):
+                    variables_cola_valida.update(nombres_destino)
 
     variables_appendleft: set[str] = set()
     variables_append: set[str] = set()
@@ -252,11 +260,8 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
 
     if not cola_deduplicada_aliases or not cargar_visitadas_aliases or not (
         variables_appendleft & variables_append & variables_cola_deduplicada
-    ) or not any(
-        isinstance(nodo, ast.Call)
-        and isinstance(nodo.func, ast.Name)
-        and nodo.func.id in cargar_visitadas_aliases
-        for nodo in ast.walk(tree)
+    ) or not (
+        variables_appendleft & variables_append & variables_cola_valida
     ):
         return False, (
             "QUEUE_DEDUP_REQUIRED: importar ColaURLsDeduplicada y cargar_urls_visitadas "
