@@ -162,6 +162,97 @@ def registrar_revalidacion_scraper_cuarentena(
     return historico
 
 
+MAX_HISTORIAL_SALTADOS = 1000
+MAX_REVALIDACIONES_SALTADOS_POR_WORKFLOW = 4
+
+
+def _id_workflow_revalidacion() -> str:
+    run_id = str(os.getenv("GITHUB_RUN_ID") or "").strip()
+    intento = str(os.getenv("GITHUB_RUN_ATTEMPT") or "1").strip()
+    if run_id:
+        return f"github:{run_id}:{intento}"
+    return f"local:{os.getpid()}:{datetime.now(timezone.utc).date().isoformat()}"
+
+
+def reservar_cupo_revalidacion_saltado(
+    progreso: Dict[str, Any],
+    limite: int = MAX_REVALIDACIONES_SALTADOS_POR_WORKFLOW,
+) -> bool:
+    """Comparte un presupuesto acotado entre cola y triaje durante el workflow."""
+    workflow_id = _id_workflow_revalidacion()
+    if progreso.get("saltados_revalidacion_workflow_id") != workflow_id:
+        progreso["saltados_revalidacion_workflow_id"] = workflow_id
+        progreso["saltados_revalidacion_workflow_count"] = 0
+
+    usados = max(0, int(progreso.get("saltados_revalidacion_workflow_count", 0) or 0))
+    if usados >= max(0, int(limite)):
+        return False
+
+    progreso["saltados_revalidacion_workflow_count"] = usados + 1
+    return True
+
+
+def registrar_revalidacion_scraper_saltado(
+    progreso: Dict[str, Any],
+    dominio: str,
+    fingerprint_actual: str,
+    motivo: str,
+) -> Optional[Dict[str, Any]]:
+    """Retira un salto automático, conserva historial y reinicia contadores antiguos."""
+    host = str(dominio or "").strip().lower().removeprefix("www.")
+    if not host:
+        return None
+
+    saltados = progreso.setdefault("saltados", [])
+    if not isinstance(saltados, list):
+        return None
+    clave = next(
+        (item for item in saltados if str(item).strip().lower().removeprefix("www.") == host),
+        None,
+    )
+    if clave is None:
+        return None
+
+    saltados[:] = [
+        item for item in saltados
+        if str(item).strip().lower().removeprefix("www.") != host
+    ]
+    detalles = progreso.setdefault("saltados_detalle", {})
+    if not isinstance(detalles, dict):
+        detalles = {}
+        progreso["saltados_detalle"] = detalles
+    registro = detalles.pop(clave, None) or detalles.pop(host, None) or {}
+    ahora = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    historico = dict(registro) if isinstance(registro, dict) else {"registro_original": registro}
+    historico.update({
+        "dominio": host,
+        "revalidado_en": ahora,
+        "motivo_revalidacion": str(motivo or ""),
+        "fingerprint_anterior": (
+            str(registro.get("engine_fingerprint") or "")
+            if isinstance(registro, dict) else ""
+        ),
+        "fingerprint_actual": fingerprint_actual,
+    })
+    historial = progreso.setdefault("saltados_historial", [])
+    if not isinstance(historial, list):
+        historial = []
+    historial.append(historico)
+    progreso["saltados_historial"] = historial[-MAX_HISTORIAL_SALTADOS:]
+
+    reparaciones = progreso.setdefault("scrapers_reparaciones", {})
+    if not isinstance(reparaciones, dict):
+        reparaciones = {}
+        progreso["scrapers_reparaciones"] = reparaciones
+    reparacion = reparaciones.setdefault(host, {})
+    reparacion["fallos_consecutivos"] = 0
+    reparacion["pendiente_verificacion"] = False
+    reparacion["revalidacion_motor_fingerprint"] = fingerprint_actual
+    reparacion["revalidacion_motor_en"] = ahora
+    reparacion["ultimo_resultado"] = "REVALIDACION_SALTADO"
+    return historico
+
+
 DEFAULT_MEMORIA: Dict[str, Any] = {
     "version": 3,
     "total_exitos": 0,
