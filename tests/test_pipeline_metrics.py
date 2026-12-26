@@ -1,5 +1,8 @@
 import json
 import os
+import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -38,6 +41,61 @@ class PipelineMetricsTests(unittest.TestCase):
             self.assertEqual(metricas["scraping"]["productos_ingesta_validos"], 8)
             self.assertEqual(metricas["catalogo"]["productos_nuevos_confirmados"], 5)
             self.assertEqual(metricas["catalogo"]["productos_rechazados_calidad"], 2)
+
+
+    def test_child_working_directory_uses_the_same_metrics_file(self):
+        # Real scrapers run with cwd=OUT_DIR. The metrics path must remain
+        # anchored to the project root instead of creating OUT_DIR/OUT_DIR/...
+        with tempfile.TemporaryDirectory() as tmp:
+            project_root = os.path.join(tmp, "project")
+            core_dir = os.path.join(project_root, "core")
+            scraper_cwd = os.path.join(project_root, "scrapers_generados")
+            os.makedirs(core_dir)
+            os.makedirs(scraper_cwd)
+
+            source_root = os.path.dirname(os.path.dirname(os.path.abspath(metricas_corrida.__file__)))
+            shutil.copy2(os.path.join(source_root, "config.py"), os.path.join(project_root, "config.py"))
+            shutil.copy2(
+                os.path.join(source_root, "core", "metricas_corrida.py"),
+                os.path.join(core_dir, "metricas_corrida.py"),
+            )
+            with open(os.path.join(core_dir, "__init__.py"), "w", encoding="utf-8") as f:
+                f.write("")
+
+            env = os.environ.copy()
+            env.pop("PIPELINE_METRICS_FILE", None)
+            env["GITHUB_RUN_ID"] = "test-child-cwd"
+            env["GITHUB_RUN_ATTEMPT"] = "1"
+            env["PYTHONPATH"] = project_root + os.pathsep + env.get("PYTHONPATH", "")
+            script = (
+                "from core.metricas_corrida import METRICS_FILE, incrementar_metricas_corrida; "
+                "incrementar_metricas_corrida('scraping', "
+                "{'scrapers_finalizados': 1, 'productos_ingesta_validos': 7}); "
+                "print(METRICS_FILE)"
+            )
+            completed = subprocess.run(
+                [sys.executable, "-c", script],
+                cwd=scraper_cwd,
+                env=env,
+                check=True,
+                capture_output=True,
+                text=True,
+                timeout=15,
+            )
+
+            expected = os.path.join(
+                project_root,
+                "scrapers_generados",
+                "metricas_corrida_github-test-child-cwd-attempt-1.json",
+            )
+            self.assertEqual(os.path.normpath(completed.stdout.strip()), os.path.normpath(expected))
+            self.assertTrue(os.path.isfile(expected))
+            with open(expected, "r", encoding="utf-8") as f:
+                metrics = json.load(f)
+            self.assertEqual(metrics["scraping"]["scrapers_finalizados"], 1)
+            self.assertEqual(metrics["scraping"]["productos_ingesta_validos"], 7)
+            nested = os.path.join(scraper_cwd, "scrapers_generados")
+            self.assertFalse(os.path.exists(nested))
 
     def test_repair_reservation_blocks_same_patch_and_caps_per_store(self):
         with tempfile.TemporaryDirectory() as tmp:
