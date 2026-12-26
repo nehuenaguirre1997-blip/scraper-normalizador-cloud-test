@@ -49,21 +49,24 @@ def calcular_fingerprint_motor_scrapers(
         root_dir or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     )
     digest = hashlib.sha256()
-    digest.update(b"scraper-engine-fingerprint-v1\\0")
+    digest.update(b"scraper-engine-fingerprint-v1")
+    digest.update(bytes((0,)))
     for relativo in (archivos if archivos is not None else ARCHIVOS_FINGERPRINT_MOTOR):
-        ruta_relativa = str(relativo).replace("\\\\", "/").lstrip("./")
+        ruta_relativa = str(relativo).replace(chr(92), "/").lstrip("./")
         digest.update(ruta_relativa.encode("utf-8"))
-        digest.update(b"\\0")
+        digest.update(bytes((0,)))
         ruta = os.path.join(raiz, *ruta_relativa.split("/"))
         try:
             with open(ruta, "rb") as archivo:
                 contenido = archivo.read()
-            digest.update(b"present\\0")
+            digest.update(b"present")
+            digest.update(bytes((0,)))
             digest.update(len(contenido).to_bytes(8, "big"))
             digest.update(contenido)
         except OSError:
-            digest.update(b"missing\\0")
-        digest.update(b"\\0")
+            digest.update(b"missing")
+            digest.update(bytes((0,)))
+        digest.update(bytes((0,)))
     return f"sha256:{digest.hexdigest()}"
 
 
@@ -98,7 +101,9 @@ def motivo_revalidacion_cuarentena(
     ahora = ahora or datetime.now(timezone.utc)
     if ahora.tzinfo is None:
         ahora = ahora.replace(tzinfo=timezone.utc)
-    if ahora - fecha.astimezone(timezone.utc) >= timedelta(hours=max(1, int(antiguedad_legacy_horas))):
+    if ahora - fecha.astimezone(timezone.utc) >= timedelta(
+        hours=max(1, int(antiguedad_legacy_horas))
+    ):
         return "CUARENTENA_LEGACY_REVALIDADA_POR_ANTIGUEDAD"
     return None
 
