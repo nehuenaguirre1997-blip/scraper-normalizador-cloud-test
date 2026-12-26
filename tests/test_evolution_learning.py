@@ -228,6 +228,35 @@ def recorrer():
         self.assertFalse(ok)
         self.assertIn("QUEUE_DEDUP_REQUIRED", message)
 
+    def test_validator_rejects_deduplicated_queue_without_visited_set_or_cap(self):
+        no_visited_set = """
+from core.crawler_queue import ColaURLsDeduplicada
+def extraer_producto(url, html):
+    return None
+def recorrer():
+    cola = ColaURLsDeduplicada(max_pendientes=10000)
+    cola.appendleft('/producto/1')
+    cola.append('/categoria?page=2')
+"""
+        no_cap = """
+from core.crawler_queue import ColaURLsDeduplicada
+def extraer_producto(url, html):
+    return None
+def recorrer():
+    visitadas_set = set()
+    cola = ColaURLsDeduplicada(visitadas=visitadas_set)
+    cola.appendleft('/producto/1')
+    cola.append('/categoria?page=2')
+"""
+        with tempfile.TemporaryDirectory() as tmp:
+            for nombre, codigo in (("no_visited.py", no_visited_set), ("no_cap.py", no_cap)):
+                path = os.path.join(tmp, nombre)
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(codigo)
+                ok, message = verificar_soporte_paginacion(path)
+                self.assertFalse(ok)
+                self.assertIn("QUEUE_DEDUP_REQUIRED", message)
+
     def test_gs1_validation(self):
         self.assertEqual(validar_ean_gs1("4006381333931"), "4006381333931")
         self.assertIsNone(validar_ean_gs1("4006381333932"))
