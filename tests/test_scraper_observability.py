@@ -335,6 +335,36 @@ class ScraperObservabilityTests(unittest.TestCase):
             self.assertEqual(progreso["cola_ejecucion"], ["other.example.com.ar"])
             self.assertIn("store.example.com.ar", progreso["scrapers_cuarentena"])
 
+    def test_quarantine_removes_stale_entry_from_execution_queue(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dominio = "store.example.com.ar"
+            scraper = os.path.join(tmp, f"scraper_{procesos.slug_dominio(dominio)}.py")
+            with open(scraper, "w", encoding="utf-8") as f:
+                f.write("# validated scraper")
+            progreso = {
+                "scrapers_validados": [dominio],
+                "cola_ejecucion": [dominio],
+                "saltados": [],
+                "descartados_triaje": [],
+                "scrapers_cuarentena": {
+                    dominio: {"engine_fingerprint": "sha256:engine-v1"}
+                },
+            }
+            with patch("core.procesos.OUT_DIR", tmp), \\
+                 patch("core.procesos.cargar_progreso", return_value=progreso), \\
+                 patch("core.procesos.guardar_progreso") as guardar, \\
+                 patch("core.procesos.obtener_scrapers_activos", return_value={}), \\
+                 patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v1"), \\
+                 patch("core.procesos.cargar_mapa_mercados", return_value={}), \\
+                 patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
+                resultado = procesos.encolar_scrapers_validados_pendientes()
+            self.assertEqual(resultado["en_cuarentena"], 1)
+            self.assertEqual(resultado["revalidaciones_por_motor"], 0)
+            self.assertEqual(resultado["encolados"], 0)
+            self.assertFalse(progreso["cola_ejecucion"])
+            self.assertIn(dominio, progreso["scrapers_cuarentena"])
+            guardar.assert_called_once()
+
     def test_queue_keeps_quarantine_blocked_when_shared_engine_is_unchanged(self):
         with tempfile.TemporaryDirectory() as tmp:
             scraper = os.path.join(tmp, "scraper_store_example_com_ar.py")
