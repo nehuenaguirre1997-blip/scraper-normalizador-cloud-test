@@ -321,6 +321,16 @@ def lanzar_scraper_dominio(
                 start_new_session=True,
                 close_fds=True,
             )
+        except Exception as exc:
+            if candidato:
+                conservar_en_cola()
+            print(
+                f"[SCRAPER LAUNCH ERROR] {dom_clean} | "
+                f"{type(exc).__name__}: {str(exc)[:180]}. "
+                "El candidato queda pendiente para reintento.",
+                flush=True,
+            )
+            return False
         finally:
             f_log.close()
 

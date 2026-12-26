@@ -6,8 +6,10 @@ import os
 import tempfile
 import unittest
 from unittest.mock import patch
+from pathlib import Path
 
 import config
+import core.procesos as procesos
 from core.aprendizaje import (
     evaluar_candidato_aprendizaje,
     procesar_candidatos_aprendizaje_complete,
@@ -214,6 +216,14 @@ class LearningPersistenceTests(unittest.TestCase):
         self.assertEqual(statuses["attempt-interrupted"], "UNATTRIBUTED")
         self.assertFalse(fake.state_writes)
 
+    def test_unattributed_sync_closes_candidate_without_learning(self):
+        row = intento_base(sync_status="UNATTRIBUTED")
+        fake = FakeSupabase([row])
+        result = procesar_candidatos_aprendizaje_complete(fake, "datos_tienda.db")
+        self.assertEqual(result["no_atribuibles"], 1)
+        self.assertEqual(fake.attempts[0]["learning_status"], "UNATTRIBUTED")
+        self.assertFalse(fake.state_writes)
+
 
 class CandidateCreationTests(unittest.TestCase):
     def test_smoke_success_only_builds_a_candidate_without_promoting_memory(self):
@@ -242,6 +252,52 @@ class CandidateCreationTests(unittest.TestCase):
         self.assertEqual(candidate["fuentes_datos"], ["JSON-LD", "BREADCRUMBS"])
         self.assertEqual(len(candidate["scraper_sha256"]), 64)
         self.assertTrue(candidate["candidate_id"])
+
+
+
+class CandidateLaunchRecoveryTests(unittest.TestCase):
+    def test_os_spawn_error_preserves_candidate_and_requeues_domain(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            script = os.path.join(tmp, "scraper_tienda_example.py")
+            with open(script, "w", encoding="utf-8") as f:
+                f.write("print('scraper')\n")
+
+            candidate = candidato_base()
+            progress = {"cola_ejecucion": []}
+            saved = []
+
+            with (
+                patch.object(procesos, "OUT_DIR", tmp),
+                patch.object(procesos, "cargar_progreso", return_value=progress),
+                patch.object(
+                    procesos,
+                    "guardar_progreso",
+                    side_effect=lambda value, sync_nube=False: saved.append(copy.deepcopy(value)),
+                ),
+                patch.object(procesos, "cierre_en_curso", return_value=False),
+                patch.object(procesos, "cargar_mapa_mercados", return_value={}),
+                patch.object(
+                    procesos,
+                    "clasificar_dominio",
+                    return_value={"mercado": "AR", "estado": "VALIDADO"},
+                ),
+                patch.object(procesos, "obtener_scrapers_activos", return_value={}),
+                patch.object(procesos, "directorio_intento", return_value=Path(tmp) / "telemetria"),
+                patch.object(procesos, "obtener_run_id", return_value="run-test"),
+                patch.object(procesos, "reiniciar_historial_urls_para_corrida", return_value=0),
+                patch.object(procesos, "_leer_pids_disco", return_value={}),
+                patch.object(procesos.subprocess, "Popen", side_effect=OSError("cannot fork")),
+            ):
+                launched = procesos.lanzar_scraper_dominio(
+                    "tienda.example",
+                    respetar_tope=True,
+                    candidato_aprendizaje=candidate,
+                )
+
+        self.assertFalse(launched)
+        self.assertEqual(progress["candidatos_aprendizaje_pendientes"]["tienda.example"], candidate)
+        self.assertIn("tienda.example", progress["cola_ejecucion"])
+        self.assertGreaterEqual(len(saved), 2)
 
 
 class CandidateTelemetryTests(unittest.TestCase):
