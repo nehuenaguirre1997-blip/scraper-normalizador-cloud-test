@@ -112,6 +112,13 @@ class EvolutionLearningTests(unittest.TestCase):
             "SQLITE_LOCK",
         )
 
+
+    def test_prompt_requires_deduplicated_bounded_queue(self):
+        self.assertIn("ColaURLsDeduplicada", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("max_pendientes=10000", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("row[0]", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("QUEUE_DEDUP_REQUIRED", REGLAS_SCRAPER_PROMPT)
+
     def test_vtex_is_archived_but_not_returned_to_scraping(self):
         with tempfile.TemporaryDirectory() as tmp:
             archive = os.path.join(tmp, "urls_vtex_analisis.json")
@@ -148,11 +155,12 @@ class EvolutionLearningTests(unittest.TestCase):
 
     def test_validator_uses_ast_and_requires_executable_queue_calls(self):
         good = """
-from collections import deque
+from core.crawler_queue import ColaURLsDeduplicada
 def extraer_producto(url, html):
     return None
 def recorrer():
-    cola = deque()
+    visitadas_set = set()
+    cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
 """
@@ -201,6 +209,24 @@ def recorrer():
                 ok, message = verificar_soporte_paginacion(path)
                 self.assertFalse(ok)
                 self.assertIn("NO_PRIORITY_QUEUE", message)
+
+    def test_validator_rejects_unbounded_deque_even_with_priority_calls(self):
+        legacy_deque = """
+from collections import deque
+def extraer_producto(url, html):
+    return None
+def recorrer():
+    cola = deque()
+    cola.appendleft('/producto/1')
+    cola.append('/categoria?page=2')
+"""
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "legacy_deque.py")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(legacy_deque)
+            ok, message = verificar_soporte_paginacion(path)
+        self.assertFalse(ok)
+        self.assertIn("QUEUE_DEDUP_REQUIRED", message)
 
     def test_gs1_validation(self):
         self.assertEqual(validar_ean_gs1("4006381333931"), "4006381333931")
