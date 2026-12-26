@@ -34,7 +34,7 @@ El resultado tiene estas claves:
 | `active_objective` | Objetivo principal vigente. |
 | `open_work` | Última versión conocida de tareas, problemas, hipótesis, validaciones y avances no cerrados. |
 | `active_decisions` | Decisiones vigentes que condicionan el trabajo. |
-| `recent_activity` | Últimos eventos persistidos para detectar cambios recientes. |
+| `recent_activity` | Últimos eventos vigentes para detectar cambios recientes; los registros con un sucesor (`supersedes_id`) se excluyen de esta vista, pero siguen guardados en el historial. |
 
 **Regla anti-reconstrucción:** si el snapshot es reciente y coincide con GitHub/Supabase en los puntos que afectan al próximo paso, continuar desde `next_action`. No releer todo el repo, no reabrir auditorías ya cerradas y no repetir búsquedas de contexto por costumbre. Verificar solo los datos volátiles que cambian la decisión (rama actual, PR, workflow activo, tablas o contadores relevantes).
 
@@ -89,7 +89,7 @@ select assistant_memory.append_record(
     'next_action', '<siguiente paso concreto>'
   ),
   p_status => 'needs_verification',
-  p_priority => 1,
+  p_priority => 1::smallint,
   p_confidence => 'observed',
   p_source_type => 'github',
   p_source_ref => '<url o ID de evidencia>',
@@ -201,3 +201,10 @@ Pruebas de seguridad realizadas sobre producción:
 - `authenticated` no puede ejecutar `append_record`.
 
 La función es genérica y acepta distintos `project_key`; el protocolo de este repositorio utiliza `scraper-normalizador-cloud-test`.
+
+
+### Corrección de registros supersedidos
+
+La vista `recent_activity` omite cualquier fila que tenga un registro posterior que la referencie mediante `supersedes_id`. Los hechos anteriores permanecen en la tabla, pero el paquete de reanudación no presenta como vigente una tarea reemplazada.
+
+Migración adicional: `supabase/migrations/20261226101500_assistant_memory_hide_superseded_activity.sql`.

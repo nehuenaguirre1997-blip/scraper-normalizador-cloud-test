@@ -44,7 +44,7 @@ select assistant_memory.append_record(
     'next_action', '<paso siguiente>'
   ),
   p_status => 'active',
-  p_priority => 1,
+  p_priority => 1::smallint,
   p_confidence => 'observed',
   p_source_type => 'github',
   p_source_ref => '<commit, PR o workflow>',

@@ -559,3 +559,16 @@ La migración fue aplicada correctamente. No se crearon tablas nuevas ni se toca
 La base no puede iniciar por sí sola una consulta dentro de cada nueva conversación de ChatGPT. El intercambio se realiza mediante las herramientas conectadas y queda convertido en procedimiento obligatorio de este repositorio por `AGENTS.md`. No afirmar que el contexto fue recuperado o guardado sin ejecutar y verificar la operación correspondiente.
 
 Documentación operativa completa: `docs/ASISTENTE_MEMORIA_OPERATIVA.md`.
+
+
+### 18.1. Limpieza de actividad reciente supersedida — 26 de diciembre de 2026
+
+Se aplicó la migración `20261226101500_assistant_memory_hide_superseded_activity` para que `bootstrap_context` excluya de `recent_activity` cualquier registro que tenga un sucesor que lo referencie mediante `supersedes_id`. El historial original sigue append-only y no se modifica.
+
+Prueba posterior a la migración:
+- Snapshot recuperado: `Snapshot operativo principal — scraper-normalizador-cloud-test`.
+- Resumen recuperado: `Cierre de sesión — creación del circuito de memoria y continuidad`.
+- `open_work`: 20 elementos; las tareas cerradas no aparecen como abiertas.
+- La tarea anterior del ledger (ID `82b22a9a-2ee6-45c4-8cfc-4337f131bf2f`) no aparece en `open_work` ni en `recent_activity`; su reemplazo con estado `done` permanece como estado vigente.
+
+Los ejemplos de escritura de `AGENTS.md` y del documento operativo usan ahora `p_priority => 1::smallint`, que coincide con la firma de la función.
