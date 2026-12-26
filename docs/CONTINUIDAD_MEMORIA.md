@@ -267,3 +267,39 @@ La rama `fix/shared-deduplicated-crawler-queue` incorpora:
 - Pruebas de deduplicación en ambas prioridades, URLs ya visitadas, prioridad, límite y carga de filas SQLite.
 
 La nueva política afecta scrapers que se generen o regeneren con el motor actualizado. Los scrapers antiguos que ya están guardados en `scrapers_codigo` no incorporan el helper automáticamente; su regeneración debe gestionarse como una migración controlada, acotada y verificable, sin reemplazar masivamente código en producción sin smoke tests.
+
+
+## 10. Reanudación y medición viva — 26 de diciembre de 2026, 04:57 ART
+
+Consulta SQL consolidada de Supabase ejecutada a las **07:57:53 UTC**:
+
+- `public.productos`: **106.941 filas y 106.941 EAN únicos**.
+- Comparado con el snapshot anterior de 106.511 EAN, hay un incremento neto de **430 EAN**. Esto sí es crecimiento del catálogo, no solo actividad de scraping.
+- 110 productos estaban `auditado=false`; 106.831 estaban `auditado=true`.
+- El `scraped_at` máximo era 07:56:55 UTC; `auditado_at` máximo era 07:13:12 UTC.
+- En la última hora había 4.912 filas de observaciones y 4.771 EAN distintos, repartidos en 8 dominios. Todos los EAN de esa ventana ya existían en `public.productos`; no había EAN sin correspondencia en el catálogo. Esto incluye tanto EAN recién incorporados antes de su observación como productos ya existentes; no contar esos registros de observación como nuevas altas.
+- La auditoría Cerebro se actualizó a 07:53:02 UTC y registraba 4 ciclos sin crecimiento y 106.935 productos. En la consulta de 07:57:53 el catálogo tenía 106.941: **diferencia de 6 EAN**, compatible con retraso de actualización de su contador, no evidencia de fallo de upsert.
+- `progreso_scrapers` estaba actualizado a 07:44:37 UTC y reportaba 196 elementos en `cola_ejecucion` y 287 en `scrapers_validados`. No asumir que los 196 son necesariamente scrapers ejecutándose simultáneamente; interpretar el contenido de la cola antes de llamarlos activos.
+- Los 110 productos pendientes de auditoría se distribuían en: anikashop_com_ar 47, menorprecio_com_ar 47, puntofarma_com_ar 9, autoserviciosantaana_com_ar 4 y forrajeriahernandarias_com_ar 3.
+
+### Conclusión actualizada
+
+El estancamiento de 314 ciclos del snapshot anterior ya no describe el estado vigente. El contador bajó a 4 y el catálogo creció en 430 EAN netos entre snapshots. Los 3.813 EAN con `scraped_at` posterior al timestamp histórico no son 3.813 altas: esa métrica también incluye filas existentes vueltas a raspar/actualizar. Usar el delta entre conteos de EAN únicos como métrica de crecimiento neto y conservar cada snapshot para comparar.
+
+### Revisión de PRs automáticas (sin fusionar)
+
+Se dejaron comentarios de revisión en las siguientes propuestas:
+
+- **#288:** peligrosa. Su patch marca `productos.sincronizado_supabase=1` después de subir observaciones, antes de hacer el upsert/read-back en `public.productos`. El sincronizador selecciona luego solo filas con `sincronizado_supabase=0`; podría saltarse productos válidos nuevos. Además no filtra AR ni calidad. No fusionar.
+- **#276:** marca `auditado=false` para cada EAN de observaciones, sin mercado ni cambio de datos. Puede reabrir auditorías para observaciones internacionales o idénticas. En la muestra anterior de 342 EAN, precios/marcas/categorías coincidían; solo ocho nombres diferían. No fusionar sin comparación de cambios validada y deduplicación por EAN.
+- **#287:** el título dice `INSUFFICIENT_PRODUCTS`, pero el diff solo aumenta los timeouts SQLite a 60s y activa WAL. No soluciona extracción 0/10. No fusionar bajo ese diagnóstico.
+- **#289:** solo cambia el test para esperar 60.000ms, mientras `main` sigue configurando 30.000ms en `_conectar_sqlite_sync()`. Fusionarla sola desalinearía test y producción. No fusionar.
+- El CI `CI - Tests y sintaxis` del commit `5be77f1e5894670625e3631b185ac77aebb9e4a9` terminó con éxito (run #1335). Esto no equivale a confirmar el workflow cloud de scraping.
+
+### Próximo orden de trabajo
+
+1. Mantener snapshots de `COUNT(DISTINCT ean)` en `public.productos` y del contador Cerebro con timestamp de medición para medir latencia y crecimiento real.
+2. Confirmar el significado/estructura de `cola_ejecucion` (196 elementos) y separar tiendas pendientes, en ejecución, completadas y validadas.
+3. Auditar la cobertura de las tiendas que generan los 110 productos pendientes de auditoría y medir cuántos se validan finalmente.
+4. Mantener separadas la sincronización de observaciones y la sincronización del catálogo; jamás permitir que el éxito de una observación marque como sincronizado el producto principal.
+5. Revaluar PR #276/#288/#287/#289 cuando sus autores actualicen los diffs; los comentarios actuales se basan en los patches revisados el 26/12/2026.
