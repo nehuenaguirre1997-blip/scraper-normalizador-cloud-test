@@ -1,6 +1,6 @@
 import unittest
 
-from core.crawler_queue import ColaURLsDeduplicada
+from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 
 
 class ColaURLsDeduplicadaTests(unittest.TestCase):
@@ -37,6 +37,24 @@ class ColaURLsDeduplicadaTests(unittest.TestCase):
         self.assertFalse(cola.append("https://tienda.com.ar/3"))
         self.assertEqual(len(cola), 2)
         self.assertEqual(cola.metricas()["descartadas_por_limite"], 1)
+
+
+    def test_loads_sqlite_tuple_rows_as_string_urls(self):
+        filas = [
+            ("https://tienda.com.ar/producto/1",),
+            ("https://tienda.com.ar/categoria/a", 123),
+            ("",),
+            ("https://tienda.com.ar/producto/1",),
+        ]
+        visitadas = cargar_urls_visitadas(filas)
+        self.assertEqual(
+            visitadas,
+            {
+                "https://tienda.com.ar/producto/1",
+                "https://tienda.com.ar/categoria/a",
+            },
+        )
+        self.assertTrue(all(isinstance(url, str) for url in visitadas))
 
     def test_empty_urls_are_ignored_and_constructor_clamps_limit(self):
         cola = ColaURLsDeduplicada(max_pendientes=0)
