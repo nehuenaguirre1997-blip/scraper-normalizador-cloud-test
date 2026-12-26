@@ -26,6 +26,10 @@ from core.scraper_telemetria import (  # noqa: E402
     limpiar_url_para_log,
     guardar_json_atomico,
 )
+from core.scraper_url_policy import (
+    dominio_compartir_bloqueado,
+    filtrar_enlaces_compartir_html,
+)
 
 ESTADO: Dict[str, Any] = {}
 CONTADORES = {
@@ -38,6 +42,8 @@ CONTADORES = {
     "html_responses": 0,
     "snapshots": 0,
     "product_candidates": 0,
+    "blocked_share_requests": 0,
+    "filtered_share_links": 0,
 }
 _MAX_EVENTOS = 5000
 _MAX_SNAPSHOTS = 8
@@ -46,6 +52,7 @@ _LOCK = None
 _RUTA_EVENTOS: Path | None = None
 _DIR: Path | None = None
 _ORIGINAL_REQUEST = None
+_ORIGINAL_SEND = None
 
 
 def _ahora() -> str:
@@ -97,6 +104,9 @@ def _extraer_resumen_html(html: str) -> Dict[str, Any]:
 
 def _capturar_respuesta(method: str, url: str, response: Any, elapsed_ms: int) -> None:
     try:
+        if getattr(response, "_scraper_share_request_blocked", False):
+            ESTADO["http"] = dict(CONTADORES)
+            return
         status = int(response.status_code)
         headers = getattr(response, "headers", {}) or {}
         content_type = str(headers.get("Content-Type") or "")[:120]
@@ -197,7 +207,7 @@ def _capturar_respuesta(method: str, url: str, response: Any, elapsed_ms: int) -
 
 
 def _instalar_interceptor_requests() -> bool:
-    global _ORIGINAL_REQUEST
+    global _ORIGINAL_REQUEST, _ORIGINAL_SEND
     try:
         import requests
     except Exception as exc:
@@ -205,6 +215,65 @@ def _instalar_interceptor_requests() -> bool:
         return False
 
     _ORIGINAL_REQUEST = requests.sessions.Session.request
+    _ORIGINAL_SEND = requests.sessions.Session.send
+
+    def send_interceptado(self, request, **kwargs):
+        url_request = str(getattr(request, "url", "") or "")
+        dominio_bloqueado = dominio_compartir_bloqueado(url_request)
+        if dominio_bloqueado:
+            CONTADORES["blocked_share_requests"] += 1
+            _escribir_evento({
+                "time": _ahora(),
+                "method": str(getattr(request, "method", "GET")).upper(),
+                "url": limpiar_url_para_log(url_request),
+                "blocked": True,
+                "blocked_reason": "external_share_domain",
+                "blocked_domain": dominio_bloqueado,
+            })
+            response = requests.Response()
+            response.status_code = 204
+            response.reason = "No Content"
+            response.url = url_request
+            response.request = request
+            response.headers["Content-Length"] = "0"
+            response._content = b""
+            response._content_consumed = True
+            response._scraper_share_request_blocked = True
+            ESTADO["http"] = dict(CONTADORES)
+            return response
+
+        response = _ORIGINAL_SEND(self, request, **kwargs)
+        try:
+            content_type = str((getattr(response, "headers", {}) or {}).get("Content-Type") or "")
+            if "html" in content_type.lower():
+                html = response.text or ""
+                html_filtrado, cantidad = filtrar_enlaces_compartir_html(
+                    html,
+                    str(getattr(response, "url", "") or url_request),
+                )
+                if cantidad:
+                    encoding = response.encoding or response.apparent_encoding or "utf-8"
+                    response._content = html_filtrado.encode(encoding, errors="replace")
+                    response.encoding = encoding
+                    CONTADORES["filtered_share_links"] += cantidad
+                    ESTADO["http"] = dict(CONTADORES)
+                    _escribir_evento({
+                        "time": _ahora(),
+                        "method": str(getattr(request, "method", "GET")).upper(),
+                        "url": limpiar_url_para_log(url_request),
+                        "share_links_filtered": cantidad,
+                        "filter_reason": "external_share_domain",
+                    })
+        except Exception as exc:
+            _escribir_evento({
+                "time": _ahora(),
+                "method": str(getattr(request, "method", "GET")).upper(),
+                "url": limpiar_url_para_log(url_request),
+                "share_filter_error": f"{type(exc).__name__}: {str(exc)[:180]}",
+            })
+        return response
+
+    requests.sessions.Session.send = send_interceptado
 
     def request_interceptado(self, method, url, *args, **kwargs):
         inicio = time.monotonic()
@@ -279,6 +348,8 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
         f"HTTP={CONTADORES['requests']} | 2xx={CONTADORES['http_2xx']} | "
         f"4xx={CONTADORES['http_4xx']} | 5xx={CONTADORES['http_5xx']} | "
         f"excepciones={CONTADORES['exceptions']} | HTML={CONTADORES['html_responses']} | "
+        f"share_bloqueados={CONTADORES['blocked_share_requests']} | "
+        f"enlaces_share_filtrados={CONTADORES['filtered_share_links']} | "
         f"muestras_HTML={CONTADORES['snapshots']} | "
         f"productos_delta={ESTADO.get('productos_delta')} | "
         f"productos_validos_ingesta={fin.get('productos_ingesta_validos_nuevos')} | "
