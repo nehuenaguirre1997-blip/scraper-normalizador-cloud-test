@@ -165,6 +165,18 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
             and fn.value.id in collections_aliases
         )
 
+    variables_visitadas_cargadas: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.Assign) and isinstance(nodo.value, ast.Call):
+            fn = nodo.value.func
+            if isinstance(fn, ast.Name) and fn.id in cargar_visitadas_aliases:
+                for destino in nodo.targets:
+                    variables_visitadas_cargadas.update(_nombres_destino_ast(destino))
+        elif isinstance(nodo, ast.AnnAssign) and isinstance(nodo.value, ast.Call):
+            fn = nodo.value.func
+            if isinstance(fn, ast.Name) and fn.id in cargar_visitadas_aliases:
+                variables_visitadas_cargadas.update(_nombres_destino_ast(nodo.target))
+
     def es_constructor_cola_deduplicada(valor: ast.AST) -> bool:
         if not (
             isinstance(valor, ast.Call)
@@ -175,10 +187,13 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
         argumentos = {kw.arg: kw.value for kw in valor.keywords if kw.arg}
         if not {"visitadas", "max_pendientes"}.issubset(argumentos):
             return False
+        visitadas_arg = argumentos["visitadas"]
         maximo = argumentos["max_pendientes"]
         return (
-            isinstance(maximo, ast.Constant)
-            and isinstance(maximo.value, int)
+            isinstance(visitadas_arg, ast.Name)
+            and visitadas_arg.id in variables_visitadas_cargadas
+            and isinstance(maximo, ast.Constant)
+            and type(maximo.value) is int
             and 1 <= maximo.value <= 10_000
         )
 
