@@ -504,18 +504,27 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             rowid_start is not None and rowid_end is not None
             and rowid_end >= rowid_start
         )
-        sin_filas_nuevas = (
+        filas_evaluadas_validas = (
             isinstance(filas_evaluadas, int)
             and not isinstance(filas_evaluadas, bool)
+            and filas_evaluadas >= 0
+        )
+        sin_filas_nuevas = (
+            filas_evaluadas_validas
             and filas_evaluadas == 0
             and not tiene_rango
+        )
+        rango_pendiente = (
+            filas_evaluadas_validas
+            and filas_evaluadas > 0
+            and tiene_rango
         )
         if sin_filas_nuevas:
             sync_status = "COMPLETE"
             rowid_start = None
             rowid_end = None
             eans_nuevos_confirmados = 0
-        elif tiene_rango:
+        elif rango_pendiente:
             sync_status = "PENDING"
             eans_nuevos_confirmados = None
         else:
