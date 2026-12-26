@@ -216,3 +216,23 @@ La cuarentena de un scraper ya no debe considerarse un bloqueo eterno ni tampoco
 - La revalidación no cambia la concurrencia normal ni crea procesos fuera del supervisor.
 
 Pruebas de regresión requeridas: mismo fingerprint mantiene bloqueo; fingerprint nuevo habilita revalidación; límite por workflow; legacy requiere antigüedad; skips explícitos, colas residuales y mercados no argentinos no se reactivan. La revalidación solo autoriza un nuevo intento: no demuestra extracción exitosa. El éxito debe medirse en productos válidos extraídos y EAN realmente confirmados en `public.productos`.
+
+
+## 12. Recuperación controlada de `saltados` desde cola y triaje (PR #280)
+
+El estado `saltados` se genera automáticamente en el Guardián cuando se agotan los intentos sin mejora o se detecta una huella de reparación repetida. No es un descarte manual. Antes de esta mejora, el triaje excluía estos dominios para siempre, aunque aparecieran nuevas URLs/EAN o se actualizara el motor compartido.
+
+La recuperación nueva mantiene estos criterios:
+
+- Al marcar un dominio como saltado, guardar motivo, timestamp, fingerprint del motor y detalles de los intentos en `saltados_detalle`.
+- Si el fingerprint no cambió, mantener el bloqueo. Si cambió, permitir reconsideración bajo el motor actualizado.
+- Las entradas legacy sin metadatos pueden reconsiderarse una sola vez cuando vuelve a aparecer evidencia nueva en `urls_con_ean_verificado.json`; la evidencia debe seguir pasando la clasificación actual de mercado AR.
+- Los dominios saltados ya validados se recuperan en la cola de ejecución; los no validados se reconsideran desde `generador.triaje`.
+- El presupuesto es compartido entre cola y triaje por `GITHUB_RUN_ID` + `GITHUB_RUN_ATTEMPT`: máximo cuatro saltados por workflow y máximo ocho cuarentenas por workflow. Ninguna etapa obtiene un presupuesto adicional independiente.
+- Las liberaciones se guardan en `saltados_historial` (máximo 1000) o `scrapers_cuarentena_historial`; no se elimina la evidencia original.
+- Si un dominio está simultáneamente en cuarentena y `saltados`, la liberación válida de cuarentena limpia ambos marcadores y conserva ambos historiales.
+- El filtro de mercado se ejecuta antes de la recuperación. Internacionales y mercado desconocido siguen en sus colas respectivas.
+- `descartados_triaje` permanece como bloqueo separado y no se reactiva mediante esta lógica. Su semántica debe auditarse en un trabajo posterior; no confundirlo con saltos automáticos del Guardián.
+- Revalidar significa volver a permitir evaluación/generación; no demuestra que el scraper extraiga correctamente ni aumenta por sí mismo el catálogo. Medir extracción válida y EAN nuevos confirmados en `public.productos`.
+
+Pruebas de regresión: saltado legacy con nueva evidencia, fingerprint no cambiado, límite de cuatro por workflow, límite compartido entre etapas, mercados no argentinos, cuarentena antigua junto con saltado duplicado y preservación de descartes permanentes.
