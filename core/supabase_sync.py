@@ -633,6 +633,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
             conn.commit()
             _sincronizar_observaciones_pendientes(sb, conn)
 
+            errores_sync = 0
             existentes: Dict[str, Dict[str, Any]] = {}
             if candidatos_ar:
                 respuesta_existentes = (
@@ -751,11 +752,13 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                 metricas_catalogo = {"filas_evaluadas_sync": len(filas)}
 
             conteos_estado: Dict[str, int] = defaultdict(int)
+            estados_finales_por_rowid: Dict[int, str] = {}
             for rowid, item in auditoria_filas.items():
                 ean_item = str(item.get("ean") or "")
                 estado_catalogo = str(item.get("estado_catalogo") or "PENDIENTE")
                 if estado_catalogo == "PENDIENTE":
                     estado_catalogo = estado_catalogo_por_ean.get(ean_item, "ERROR_SYNC")
+                estados_finales_por_rowid[rowid] = estado_catalogo
                 estado_local_obs = _obtener_estado_observacion_local(
                     conn, ean_item, item.get("mercado"), item.get("dominio")
                 )
@@ -786,10 +789,8 @@ def _sincronizar_db_sqlite_a_supabase_impl(
             # Legacy marker: classified by the sync pipeline, not proof of a
             # remote catalog insert. Keep ERROR_SYNC rows unmarked for retry.
             rowids_clasificados = [
-                rowid for rowid, item in auditoria_filas.items()
-                if item.get("estado_catalogo") != "PENDIENTE"
-                and estado_catalogo_por_ean.get(str(item.get("ean") or ""), item.get("estado_catalogo"))
-                    != "ERROR_SYNC"
+                rowid for rowid, estado in estados_finales_por_rowid.items()
+                if estado != "ERROR_SYNC"
             ]
             if rowids_clasificados:
                 marcadores = ",".join("?" for _ in rowids_clasificados)
@@ -812,6 +813,11 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                     f"{rechazados_lote} filas rechazadas; conservadas en SQLite como RECHAZADO_CALIDAD.",
                     flush=True,
                 )
+
+            if errores_sync:
+                # The failed rows keep their legacy marker at 0; stop this DB
+                # for the current pass so the same batch is not retried in a hot loop.
+                break
 
             if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= umbral_tienda:
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
