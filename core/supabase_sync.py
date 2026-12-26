@@ -302,8 +302,10 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Forzar validación de unicidad antes del upsert para evitar reescrituras redundantes
+        payloads_unicos = { (p['ean'], p['mercado'], p['dominio_origen']): p for p in payloads }.values()
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
-            payloads,
+            list(payloads_unicos),
             on_conflict="ean,mercado,dominio_origen",
             returning="minimal",
         ).execute()
