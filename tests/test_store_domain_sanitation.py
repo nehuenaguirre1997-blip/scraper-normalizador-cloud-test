@@ -171,7 +171,7 @@ class StoreInputSanitationTests(unittest.TestCase):
             "descartados_triaje": [],
             "cola_ejecucion": ["generador/sintetizador.py", "tienda.com.ar"],
             "cola_internacional": ["tienda.cl"],
-            "cola_revision_mercado": ["archivo.py", "tienda-ambigua.com"],
+            "cola_revision_mercado": ["archivo_de_reporte.py", "tienda-ambigua.com"],
             "mercados_tiendas": {
                 "tienda.com.ar": {"mercado": "AR"},
                 "generador/sintetizador.py": {"mercado": "UNKNOWN"},
