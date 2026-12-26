@@ -1227,10 +1227,10 @@ def cargar_estado_cloud(clave: str) -> Optional[Dict[str, Any]]:
     return None
 
 
-def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> None:
+def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> bool:
     sb = obtener_cliente_supabase()
     if sb is None:
-        return
+        return False
     try:
         sb.table(SUPABASE_TABLA_ESTADO).upsert(
             {
@@ -1241,9 +1241,11 @@ def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> None:
             on_conflict="clave",
             returning="minimal",
         ).execute()
+        return True
     except Exception as e:
         _registrar_error_integracion_supabase("error_estado", e)
         print(f"[SUPABASE ERROR guardar_estado ({clave})]: {e}", flush=True)
+        return False
 
 
 def respaldar_scrapers_generados_cloud() -> int:
