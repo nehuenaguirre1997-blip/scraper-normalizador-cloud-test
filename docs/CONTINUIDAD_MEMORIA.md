@@ -340,3 +340,88 @@ Por lo tanto, los 110 productos que estaban pendientes en el corte de las 07:57 
 La inspección de los repositorios visibles en la integración GitHub (`lunatec-showroom`, `scraper-normalizador-cloud-test` y `dataean-pro`) y de las Edge Functions del proyecto Supabase no permitió identificar con certeza qué servicio realizó esa auditoría. `dataean-pro` parece ser el front-end del catálogo; no atribuirle la auditoría sin evidencia.
 
 **Siguiente validación:** identificar el worker que escribió los últimos `auditado_at`, su repositorio/servicio, heartbeat y workflow. El objetivo ya no es destrabar el backlog actual, sino hacer observable y verificable su ejecución futura.
+
+## 15. Auditor de catálogo identificado y desfase con la sincronización de scrapers — 26 de diciembre de 2026
+
+### Worker identificado
+
+El worker que procesa `public.productos.auditado = false` está en el repositorio **[`nehuenaguirre2002/auditor`](https://github.com/nehuenaguirre2002/auditor)**, cuenta GitHub nueva. Es un repositorio independiente del scraper y tiene el workflow `.github/workflows/auditor_cloud.yml`, que ejecuta `python main_auditor.py`.
+
+El flujo principal está confirmado en el código:
+
+1. `leer_productos_pendientes_auditoria()` lee `productos` filtrando `auditado = false`.
+2. `main_auditor.py` normaliza marca, categorías, presentación y unidad.
+3. `actualizar_productos_auditados()` llama la RPC `aplicar_auditoria_lote` en lotes de 300 y valida que la respuesta sea un entero dentro del rango del lote.
+4. La función SQL desplegada `public.aplicar_auditoria_lote(jsonb)` actualiza los campos normalizados, pone `auditado = TRUE` y asigna `auditado_at = now()`. También verifica `expected_source` contra la versión de origen leída por el auditor y aplica una defensa semántica para no clasificar productos de cuidado personal como alimentos.
+
+### Evidencia de la ejecución #265
+
+- Auditor run **#265**, ID `51918696780`, evento `schedule`: comenzó el **2026-12-26 07:58:57 UTC** y finalizó exitosamente a las **08:11:30 UTC**.
+- Su job `auditar-normalizar` inició el worker a las 07:59:51 UTC.
+- A las 08:00:27 leyó **110 productos pendientes**.
+- A las 08:00:46 registró **`Guardados: 110`**. El log muestra una sola ronda con ese lote; después consultó repetidamente y registró 0 pendientes.
+- La base informó un máximo `auditado_at = 2026-12-26 08:00:40.73996+00`.
+
+Esto identifica con evidencia de código y logs al worker que procesó el backlog de 110. El estado verde del workflow por sí solo no habría sido suficiente; la línea `Guardados: 110` y la RPC desplegada aportan la confirmación del propio proceso.
+
+### Causa del nuevo backlog: el auditor terminó antes de la sincronización de cierre
+
+El workflow scraper **#1190**, ID `51918643172`, corrió entre **07:58:23 y 08:14:12 UTC**. Durante la ejecución:
+
+- Lanzó ocho bases de scraper y reportó que esas bases activas se omitían de la sincronización periódica para no interferir con sus procesos SQLite.
+- El supervisor registró repetidamente `[SUPABASE SYNC] Se omitieron 8 bases de scrapers activos; se sincronizarán cuando terminen o durante el cierre limpio`.
+- La sincronización de cierre comenzó a las **08:12:10 UTC**, después del cierre del auditor #265 (**08:11:30 UTC**).
+- El diagnóstico final del scraper se registró a las 08:13:54 UTC.
+
+Por tanto, el auditor #265 pudo procesar los 110 registros visibles al inicio, pero terminó antes de que las bases SQLite activas se publicaran en Supabase. El polling cada 45 segundos no podía encontrar filas que todavía no habían sido sincronizadas. El scraper publicó esas filas durante su cierre limpio, después de la última lectura del auditor.
+
+En la consulta posterior, Supabase mostraba **66 pendientes**:
+
+| Tienda | Pendientes |
+|---|---:|
+| menorprecio_com_ar | 36 |
+| puntofarma_com_ar | 24 |
+| anikashop_com_ar | 4 |
+| autoserviciosantaana_com_ar | 2 |
+| **Total** | **66** |
+
+Los cuatro dominios estaban entre los ocho scrapers activos del workflow #1190. El campo `scraped_at` refleja el momento de extracción local; no debe interpretarse como prueba de que la fila ya estaba publicada en Supabase en ese instante.
+
+### Trigger que protege la vigencia de la auditoría
+
+Supabase tiene el trigger `trg_proteger_auditado` sobre `public.productos`, ejecutado antes de INSERT o UPDATE mediante `fn_proteger_auditado()`:
+
+- En INSERT fuerza `auditado = false`, `auditado_at = NULL` y limpia los campos normalizados.
+- En UPDATE, si cambia cualquiera de `nombre, marca, cat1, cat2, url, tienda`, vuelve a poner `auditado = false`, limpia `auditado_at` y limpia los campos normalizados.
+- Si el scraper omite `auditado` y no cambió la fuente semántica, conserva el estado anterior.
+
+Esta protección es correcta y **no debe desactivarse**: una auditoría de una versión anterior del producto deja de ser confiable cuando cambian los datos fuente.
+
+La consulta posterior al run #265 encontró 50 filas que aún conservaban exactamente el timestamp 08:00:40.73996 UTC; el resto de las filas afectadas puede haber sido invalidado por el trigger tras cambios de fuente o coexistir con nuevas inserciones. La diferencia de 60 respecto de las 110 confirmadas debe reconciliarse por EAN antes de atribuirla a un fallo de la RPC. No asumir que `Guardados: 110` significa que las 110 filas continúan auditadas después de la sincronización posterior.
+
+### Snapshot actualizado y límites de interpretación
+
+En la consulta posterior al cierre del scraper #1190:
+
+- `public.productos`: **106.943 filas**.
+- `auditado = true`: **106.877**.
+- `auditado = false`: **66**.
+- `MAX(auditado_at)`: continúa en **08:00:40.73996 UTC**.
+- Contra el snapshot previo de 106.941 filas, el crecimiento neto observado es de **2 filas**, no de 66. Los 66 pendientes son estado de auditoría y no deben contarse como altas netas.
+
+### Configuración actual y observabilidad faltante
+
+El workflow del auditor está activo y declara `schedule: "*/15 * * * *"`, pero no declara `repository_dispatch` ni recibe un evento cuando el scraper termina de sincronizar. La ejecución manual es DRY RUN por defecto; el cron programado habilita escrituras. El grupo de concurrencia es `auditor-normalizador-cloud`. El run #265 fue el más reciente visible al consultar la API a las 08:16 UTC; el disparo de 08:15 todavía podía estar demorado, por lo que no se concluye que el scheduler esté deshabilitado.
+
+El auditor no persiste un heartbeat ni un resumen de corrida con `GITHUB_RUN_ID`, inicio/fin, pendientes leídos, filas aplicadas, filas rechazadas/omitidas y errores de RPC. Hoy esas evidencias quedan principalmente en los logs de GitHub Actions y, si hubo filas guardadas, en el mensaje de Telegram.
+
+Además, la documentación README del repositorio auditor está desactualizada respecto del workflow: describe un cron de 25 minutos y permisos `contents: write`, mientras el YAML actual declara 15 minutos y `contents: read`, sin un paso de commit/push de los JSON de memoria. En `tests/test_controlled_trial.py`, varias comprobaciones del workflow aparecen como tuplas sueltas en vez de `self.assertIn(...)`; esas líneas no validan los valores que aparentan probar.
+
+### Corrección sistémica recomendada
+
+1. Incorporar una notificación de fin de sincronización desde el scraper hacia el auditor (por ejemplo, `repository_dispatch`), de modo que el auditor vuelva a consultar la cola después de que SQLite haya sido sincronizado a Supabase. Mantener el cron como respaldo.
+2. Para ese evento, exigir un token acotado al repositorio auditor y un payload explícito que autorice la corrida de producción; no hacer que cualquier ejecución manual escriba.
+3. Persistir en Supabase un resumen por corrida con run ID, estado, inicio/fin, duración, pendientes encontrados, filas confirmadas por RPC, rechazos por snapshot/semántica y error de sincronización. Registrar también corridas que procesen cero filas.
+4. Correlacionar por EAN las 110 filas confirmadas por el run #265 con las filas reabiertas por `trg_proteger_auditado` y con las 66 pendientes posteriores.
+5. Conservar el trigger de vigencia y la comprobación `expected_source`; no resolver el backlog desactivando las protecciones ni marcando masivamente filas como auditadas.
+
