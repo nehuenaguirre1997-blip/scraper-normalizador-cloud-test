@@ -784,6 +784,253 @@ def marcar_scraper_en_cuarentena(
     return registro
 
 
+def promover_aprendizajes_intentos_completos(limite: int = 50) -> Dict[str, int]:
+    """
+    Promueve únicamente candidatos ligados a intentos COMPLETE y medidos.
+
+    El smoke test nunca incrementa contadores ni patrones confirmados. La
+    promoción es idempotente por attempt_id y candidate_id: si falla el update
+    final del ledger, el siguiente ciclo reconoce el patrón ya persistido y
+    termina de marcar el intento sin duplicar el aprendizaje.
+    """
+    resultado = {
+        "consultados": 0,
+        "promovidos": 0,
+        "sin_ganancia": 0,
+        "no_atribuibles": 0,
+        "errores": 0,
+    }
+    try:
+        from core.supabase_sync import obtener_cliente_supabase
+
+        cliente = obtener_cliente_supabase()
+        if cliente is None:
+            resultado["errores"] += 1
+            print("[APRENDIZAJE] Supabase no disponible; se pospone la promoción.", flush=True)
+            return resultado
+
+        respuesta = (
+            cliente.table("scraper_attempts")
+            .select("*")
+            .eq("sync_status", "COMPLETE")
+            .eq("learning_status", "PENDING")
+            .order("sync_completed_at")
+            .limit(max(1, min(int(limite), 200)))
+            .execute()
+        )
+        intentos = respuesta.data or []
+        resultado["consultados"] = len(intentos)
+
+        def marcar(attempt_id: str, estado: str, detalle: str = "") -> bool:
+            payload = {"learning_status": estado}
+            if detalle:
+                payload["learning_error_text"] = detalle[:1000]
+            try:
+                cliente.table("scraper_attempts").update(payload).eq(
+                    "attempt_id", attempt_id
+                ).eq("learning_status", "PENDING").execute()
+                return True
+            except Exception as exc:
+                resultado["errores"] += 1
+                print(
+                    f"[APRENDIZAJE] No se pudo marcar {attempt_id} como {estado}: "
+                    f"{type(exc).__name__}: {str(exc)[:160]}",
+                    flush=True,
+                )
+                return False
+
+        for intento in intentos:
+            attempt_id = str(intento.get("attempt_id") or "").strip()
+            candidato = intento.get("learning_candidate")
+            if not isinstance(candidato, dict):
+                candidato = {}
+            candidate_id = str(
+                intento.get("learning_candidate_id") or candidato.get("candidate_id") or ""
+            ).strip()
+            dominio = str(intento.get("domain_name") or candidato.get("domain") or "").strip()
+            plataforma = str(intento.get("platform") or candidato.get("platform") or "Desconocida").strip()
+            estrategia = str(intento.get("strategy") or candidato.get("strategy") or "").strip()
+            sha_ledger = str(intento.get("scraper_sha256") or "")
+            sha_candidato = str(candidato.get("scraper_sha256") or "")
+            calidad = str(intento.get("quality_measurement") or "UNKNOWN")
+            nuevo = intento.get("new_unique_ean_confirmed")
+            actualizado = intento.get("products_updated_confirmed")
+            rechazado = intento.get("products_quality_rejected")
+            evaluados = intento.get("rows_evaluated")
+            urls = intento.get("urls_delta")
+            duracion = intento.get("duration_seconds")
+
+            if (
+                not attempt_id or not candidate_id or not dominio
+                or not isinstance(candidato, dict) or not candidato
+                or str(candidato.get("learning_status") or "") != "PENDING"
+                or not sha_ledger or sha_ledger != sha_candidato
+                or calidad not in {"KNOWN_POSITIVE", "KNOWN_ZERO"}
+                or not isinstance(nuevo, int) or isinstance(nuevo, bool) or nuevo < 0
+                or not isinstance(actualizado, int) or isinstance(actualizado, bool) or actualizado < 0
+                or not isinstance(rechazado, int) or isinstance(rechazado, bool) or rechazado < 0
+                or not isinstance(evaluados, int) or isinstance(evaluados, bool) or evaluados < 0
+            ):
+                if attempt_id and marcar(
+                    attempt_id, "UNATTRIBUTED",
+                    "Candidato ausente/inconsistente, SHA distinto o métricas de calidad incompletas.",
+                ):
+                    resultado["no_atribuibles"] += 1
+                continue
+
+            utiles = int(nuevo) + int(actualizado)
+            if utiles <= 0:
+                if marcar(
+                    attempt_id, "NO_GAIN",
+                    "Sync COMPLETE, pero no hubo EAN nuevos confirmados ni productos actualizados.",
+                ):
+                    progreso = cargar_progreso()
+                    meta = progreso.setdefault("scrapers_metadata", {}).get(dominio)
+                    if isinstance(meta, dict) and meta.get("candidate_id") == candidate_id:
+                        meta["learning_status"] = "NO_GAIN"
+                        meta["last_attempt_id"] = attempt_id
+                        guardar_progreso(progreso, sync_nube=True)
+                    resultado["sin_ganancia"] += 1
+                continue
+
+            try:
+                segundos = max(1.0, float(duracion or 0))
+                urls_n = max(0, int(urls or 0))
+                tasa_hora = round(utiles * 3600.0 / segundos, 4)
+                yield_100_urls = round(utiles * 100.0 / max(1, urls_n), 4)
+                tasa_rechazo = round(int(rechazado) / max(1, int(evaluados)), 6)
+                score = round(tasa_hora + yield_100_urls - (100.0 * tasa_rechazo), 4)
+            except (TypeError, ValueError, OverflowError):
+                if marcar(attempt_id, "UNATTRIBUTED", "No se pudieron calcular métricas de rendimiento reproducibles."):
+                    resultado["no_atribuibles"] += 1
+                continue
+
+            promovido_existente = False
+            with LOCK_ESTADO:
+                memoria_local = _leer_o_hidratar_json(
+                    MEMORIA_PATRONES_FILE, "memoria_patrones", DEFAULT_MEMORIA
+                )
+                memoria_remota = cargar_estado_cloud("memoria_patrones")
+                memoria = _fusionar_memorias(
+                    memoria_local,
+                    memoria_remota if isinstance(memoria_remota, dict) else {},
+                )
+                memoria["legacy_total_exitos_smoke"] = max(
+                    int(memoria.get("legacy_total_exitos_smoke", 0)),
+                    int(memoria.get("total_exitos", 0)),
+                )
+                plataformas = memoria.setdefault("plataformas", {})
+                bucket = plataformas.setdefault(
+                    plataforma,
+                    {"exitos": 0, "exitos_confirmados": 0, "patrones": []},
+                )
+                bucket.setdefault("exitos_confirmados", 0)
+                bucket.setdefault("patrones", [])
+
+                patrones_globales = memoria.setdefault("patrones_globales", [])
+                patrones_actuales = list(bucket.get("patrones") or [])
+                legacy = list(bucket.get("patrones_legacy_no_verificados") or [])
+                confirmados = []
+                for patron_prev in patrones_actuales:
+                    if (
+                        isinstance(patron_prev, dict)
+                        and patron_prev.get("sync_status") == "COMPLETE"
+                        and patron_prev.get("learning_status") == "PROMOTED"
+                    ):
+                        confirmados.append(patron_prev)
+                    elif patron_prev not in legacy:
+                        legacy.append(patron_prev)
+                bucket["patrones_legacy_no_verificados"] = legacy[-100:]
+
+                if any(
+                    isinstance(p, dict)
+                    and (
+                        str(p.get("attempt_id") or "") == attempt_id
+                        or str(p.get("candidate_id") or "") == candidate_id
+                    )
+                    for p in confirmados + patrones_globales
+                ):
+                    promovido_existente = True
+                else:
+                    patron = {
+                        "attempt_id": attempt_id,
+                        "candidate_id": candidate_id,
+                        "dominio_origen": dominio,
+                        "fecha": str(intento.get("sync_completed_at") or datetime.now(timezone.utc).isoformat())[:10],
+                        "score": score,
+                        "estrategia": estrategia[:160],
+                        "fuentes_datos": list(candidato.get("sources") or ["HTML_BS4"]),
+                        "selectores_css": list(candidato.get("css_selectors") or [])[:10],
+                        "snippet_extractor": str(candidato.get("extractor_snippet") or "")[:1000],
+                        "scraper_sha256": sha_ledger,
+                        "generator_prompt_version": candidato.get("generator_prompt_version"),
+                        "memory_hash": candidato.get("memory_hash"),
+                        "memory_version": candidato.get("memory_version"),
+                        "sync_status": "COMPLETE",
+                        "learning_status": "PROMOTED",
+                        "quality_measurement": calidad,
+                        "metricas_produccion": {
+                            "nuevos_ean_confirmados": int(nuevo),
+                            "productos_actualizados_confirmados": int(actualizado),
+                            "productos_utiles_confirmados": utiles,
+                            "urls_recorridas": urls_n,
+                            "duracion_segundos": segundos,
+                            "productos_rechazados_calidad": int(rechazado),
+                            "filas_evaluadas": int(evaluados),
+                            "utiles_por_hora": tasa_hora,
+                            "utiles_por_100_urls": yield_100_urls,
+                            "tasa_rechazo": tasa_rechazo,
+                        },
+                    }
+                    confirmados.append(patron)
+                    confirmados.sort(
+                        key=lambda p: (
+                            float(p.get("score", 0) or 0),
+                            str(p.get("fecha", "")),
+                            str(p.get("attempt_id") or ""),
+                        ),
+                        reverse=True,
+                    )
+                    bucket["patrones"] = confirmados[:8]
+                    bucket["exitos_confirmados"] = int(bucket.get("exitos_confirmados", 0)) + 1
+                    memoria["total_exitos_confirmados"] = int(
+                        memoria.get("total_exitos_confirmados", 0)
+                    ) + 1
+                    memoria["version"] = 4
+                    _escribir_json_atomico(MEMORIA_PATRONES_FILE, memoria)
+
+            if not promovido_existente:
+                try:
+                    guardar_estado_cloud("memoria_patrones", memoria)
+                except Exception as exc:
+                    print(
+                        f"[APRENDIZAJE] Memoria local promovida; sync cloud pendiente para "
+                        f"{attempt_id}: {type(exc).__name__}: {str(exc)[:160]}",
+                        flush=True,
+                    )
+
+            progreso = cargar_progreso()
+            metadatos = progreso.setdefault("scrapers_metadata", {})
+            meta = metadatos.get(dominio)
+            if isinstance(meta, dict) and meta.get("candidate_id") == candidate_id:
+                meta["learning_status"] = "PROMOTED"
+                meta["promoted_attempt_id"] = attempt_id
+                meta["score_produccion"] = score
+                guardar_progreso(progreso, sync_nube=True)
+
+            if marcar(attempt_id, "PROMOTED"):
+                resultado["promovidos"] += 1
+
+    except Exception as exc:
+        resultado["errores"] += 1
+        print(
+            f"[APRENDIZAJE] Promotor de resultados COMPLETE falló: "
+            f"{type(exc).__name__}: {str(exc)[:220]}",
+            flush=True,
+        )
+    return resultado
+
+
 def registrar_aprendizaje_evolutivo(
     plataforma: str,
     regla_preventiva: str,
