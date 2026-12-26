@@ -121,7 +121,7 @@ def _nombres_destino_ast(nodo: ast.AST) -> set[str]:
 
 
 def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -> Tuple[bool, str]:
-    """Exige una misma collections.deque con prioridad de muestras y paginación ejecutable."""
+    """Exige cola compartida deduplicada, prioridad real y señal de paginación."""
     try:
         tree = ast.parse(src, filename=filename)
     except SyntaxError as exc:
@@ -133,11 +133,17 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
 
     deque_aliases: set[str] = set()
     collections_aliases: set[str] = set()
+    cola_deduplicada_aliases: set[str] = set()
     for nodo in ast.walk(tree):
-        if isinstance(nodo, ast.ImportFrom) and nodo.module == "collections":
-            for alias in nodo.names:
-                if alias.name == "deque":
-                    deque_aliases.add(alias.asname or "deque")
+        if isinstance(nodo, ast.ImportFrom):
+            if nodo.module == "collections":
+                for alias in nodo.names:
+                    if alias.name == "deque":
+                        deque_aliases.add(alias.asname or "deque")
+            elif nodo.module == "core.crawler_queue":
+                for alias in nodo.names:
+                    if alias.name == "ColaURLsDeduplicada":
+                        cola_deduplicada_aliases.add(alias.asname or "ColaURLsDeduplicada")
         elif isinstance(nodo, ast.Import):
             for alias in nodo.names:
                 if alias.name == "collections":
@@ -156,13 +162,33 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
             and fn.value.id in collections_aliases
         )
 
+    def es_constructor_cola_deduplicada(valor: ast.AST) -> bool:
+        return (
+            isinstance(valor, ast.Call)
+            and isinstance(valor.func, ast.Name)
+            and valor.func.id in cola_deduplicada_aliases
+        )
+
     variables_deque: set[str] = set()
+    variables_cola_deduplicada: set[str] = set()
     for nodo in ast.walk(tree):
-        if isinstance(nodo, ast.Assign) and es_constructor_deque(nodo.value):
-            for destino in nodo.targets:
-                variables_deque.update(_nombres_destino_ast(destino))
-        elif isinstance(nodo, ast.AnnAssign) and es_constructor_deque(nodo.value):
-            variables_deque.update(_nombres_destino_ast(nodo.target))
+        if isinstance(nodo, ast.Assign):
+            for constructor, destino in (
+                (es_constructor_deque(nodo.value), nodo.targets),
+                (es_constructor_cola_deduplicada(nodo.value), nodo.targets),
+            ):
+                if constructor:
+                    for nombre_destino in destino:
+                        variables_deque.update(_nombres_destino_ast(nombre_destino))
+                        variables_cola_deduplicada.update(
+                            _nombres_destino_ast(nombre_destino)
+                        ) if es_constructor_cola_deduplicada(nodo.value) else None
+        elif isinstance(nodo, ast.AnnAssign):
+            if es_constructor_deque(nodo.value):
+                variables_deque.update(_nombres_destino_ast(nodo.target))
+            if es_constructor_cola_deduplicada(nodo.value):
+                variables_deque.update(_nombres_destino_ast(nodo.target))
+                variables_cola_deduplicada.update(_nombres_destino_ast(nodo.target))
 
     variables_appendleft: set[str] = set()
     variables_append: set[str] = set()
@@ -193,8 +219,17 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
 
     if not (variables_appendleft & variables_append):
         return False, (
-            "NO_PRIORITY_QUEUE: se requiere collections.deque y llamadas ejecutables "
+            "NO_PRIORITY_QUEUE: se requiere una cola priorizada y llamadas ejecutables "
             "appendleft() y append() sobre la misma cola."
+        )
+
+    if not cola_deduplicada_aliases or not (
+        variables_appendleft & variables_append & variables_cola_deduplicada
+    ):
+        return False, (
+            "QUEUE_DEDUP_REQUIRED: importar core.crawler_queue.ColaURLsDeduplicada "
+            "y usar la misma instancia para appendleft() y append(); la cola debe "
+            "recibir visitadas_set y un max_pendientes acotado."
         )
 
     señales_paginacion = {
