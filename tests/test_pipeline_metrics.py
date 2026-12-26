@@ -27,6 +27,20 @@ class PipelineMetricsTests(unittest.TestCase):
             self.assertEqual(metricas["supabase"]["filas_subidas"], 7)
             self.assertEqual(metricas["supabase"]["filas_repetidas"], 3)
 
+                metricas_corrida.incrementar_metricas_corrida(
+                    "scraping",
+                    {"filas_sqlite_nuevas": 12, "productos_ingesta_validos": 8},
+                )
+                metricas_corrida.incrementar_metricas_corrida(
+                    "catalogo",
+                    {"productos_nuevos_confirmados": 5, "productos_rechazados_calidad": 2},
+                )
+                metricas = metricas_corrida.obtener_metricas_corrida()
+            self.assertEqual(metricas["scraping"]["filas_sqlite_nuevas"], 12)
+            self.assertEqual(metricas["scraping"]["productos_ingesta_validos"], 8)
+            self.assertEqual(metricas["catalogo"]["productos_nuevos_confirmados"], 5)
+            self.assertEqual(metricas["catalogo"]["productos_rechazados_calidad"], 2)
+
     def test_repair_reservation_blocks_same_patch_and_caps_per_store(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = os.path.join(tmp, "metrics.json")
