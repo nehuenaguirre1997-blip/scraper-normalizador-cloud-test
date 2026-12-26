@@ -75,6 +75,62 @@ class ScraperUrlPolicyTests(unittest.TestCase):
         self.assertEqual(cleaned, html)
         self.assertEqual(removed, 0)
 
+
+    def test_filter_preserves_scripts_jsonld_and_unaffected_markup(self):
+        html = (
+            '<!doctype html><html lang="es"><head>'
+            '<script type="application/ld+json">{"@type":"Product","name":"A &amp; B"}</script>'
+            '</head><body><a class="share" href="https://api.whatsapp.com/send">Compartir</a>'
+            '<a class="product" href="/producto/1" data-id="1">Producto</a>'
+            '<script>window.productUrl = "/producto/2";</script>'
+            '</body></html>'
+        )
+        cleaned, removed = filtrar_enlaces_compartir_html(
+            html,
+            "https://tiendaroy.com.ar/producto/ejemplo",
+        )
+        self.assertEqual(removed, 1)
+        self.assertIn('<!doctype html>', cleaned)
+        self.assertIn('{"@type":"Product","name":"A &amp; B"}', cleaned)
+        self.assertIn('window.productUrl = "/producto/2";', cleaned)
+        self.assertIn('<a class="share">Compartir</a>', cleaned)
+        self.assertIn('<a class="product" href="/producto/1" data-id="1">Producto</a>', cleaned)
+
+    def test_runtime_scrubs_html_before_generated_scraper_receives_it(self):
+        original_request = requests.sessions.Session.request
+        original_send = requests.sessions.Session.send
+        original_counters = dict(scraper_runner.CONTADORES)
+        html = (
+            '<html><body><a href="https://api.whatsapp.com/send">Share</a>'
+            '<a href="/producto/1">Product</a></body></html>'
+        )
+
+        def fake_send(session, request, **kwargs):
+            response = requests.Response()
+            response.status_code = 200
+            response.url = request.url
+            response.request = request
+            response.headers["Content-Type"] = "text/html; charset=utf-8"
+            response.encoding = "utf-8"
+            response._content = html.encode("utf-8")
+            response._content_consumed = True
+            return response
+
+        try:
+            requests.sessions.Session.send = fake_send
+            self.assertTrue(scraper_runner._instalar_interceptor_requests())
+            response = requests.get("https://tiendaroy.com.ar/producto/ejemplo", timeout=1)
+            self.assertNotIn("api.whatsapp.com", response.text)
+            self.assertIn('href="/producto/1"', response.text)
+            self.assertEqual(scraper_runner.CONTADORES["filtered_share_links"], 1)
+        finally:
+            requests.sessions.Session.request = original_request
+            requests.sessions.Session.send = original_send
+            scraper_runner.CONTADORES.clear()
+            scraper_runner.CONTADORES.update(original_counters)
+            scraper_runner._ORIGINAL_REQUEST = None
+            scraper_runner._ORIGINAL_SEND = None
+
     def test_runtime_returns_empty_response_without_network_for_share_hosts(self):
         original_request = requests.sessions.Session.request
         original_send = requests.sessions.Session.send
