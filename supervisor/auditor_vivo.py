@@ -599,7 +599,7 @@ def ejecutar_bucle_auditor(
                 else:
                     reg["sin_avance"] = int(reg.get("sin_avance", 0)) + 1
 
-                estado_reparacion = obtener_estado_reparacion_scraper(dom)
+                estado_reparacion = estado_revalidacion
                 pendiente_verificacion = bool(estado_reparacion.get("pendiente_verificacion"))
                 attempt_parche = str(estado_reparacion.get("attempt_id_parche") or "")
                 if pendiente_verificacion and attempt_id and attempt_id != attempt_parche:
