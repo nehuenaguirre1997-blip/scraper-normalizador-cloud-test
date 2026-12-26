@@ -163,32 +163,34 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
         )
 
     def es_constructor_cola_deduplicada(valor: ast.AST) -> bool:
-        return (
+        if not (
             isinstance(valor, ast.Call)
             and isinstance(valor.func, ast.Name)
             and valor.func.id in cola_deduplicada_aliases
-        )
+        ):
+            return False
+        argumentos = {kw.arg for kw in valor.keywords if kw.arg}
+        return {"visitadas", "max_pendientes"}.issubset(argumentos)
 
     variables_deque: set[str] = set()
     variables_cola_deduplicada: set[str] = set()
     for nodo in ast.walk(tree):
         if isinstance(nodo, ast.Assign):
-            for constructor, destino in (
-                (es_constructor_deque(nodo.value), nodo.targets),
-                (es_constructor_cola_deduplicada(nodo.value), nodo.targets),
-            ):
-                if constructor:
-                    for nombre_destino in destino:
-                        variables_deque.update(_nombres_destino_ast(nombre_destino))
-                        variables_cola_deduplicada.update(
-                            _nombres_destino_ast(nombre_destino)
-                        ) if es_constructor_cola_deduplicada(nodo.value) else None
+            if es_constructor_deque(nodo.value):
+                for destino in nodo.targets:
+                    variables_deque.update(_nombres_destino_ast(destino))
+            if es_constructor_cola_deduplicada(nodo.value):
+                for destino in nodo.targets:
+                    nombres_destino = _nombres_destino_ast(destino)
+                    variables_deque.update(nombres_destino)
+                    variables_cola_deduplicada.update(nombres_destino)
         elif isinstance(nodo, ast.AnnAssign):
             if es_constructor_deque(nodo.value):
                 variables_deque.update(_nombres_destino_ast(nodo.target))
             if es_constructor_cola_deduplicada(nodo.value):
-                variables_deque.update(_nombres_destino_ast(nodo.target))
-                variables_cola_deduplicada.update(_nombres_destino_ast(nodo.target))
+                nombres_destino = _nombres_destino_ast(nodo.target)
+                variables_deque.update(nombres_destino)
+                variables_cola_deduplicada.update(nombres_destino)
 
     variables_appendleft: set[str] = set()
     variables_append: set[str] = set()
