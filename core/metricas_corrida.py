@@ -30,11 +30,27 @@ def _obtener_id_corrida() -> str:
     return f"local-{local_id}"
 
 
+# The supervisor starts scraper_runner.py with cwd=OUT_DIR.  Resolve every
+# metrics path against the repository root so parent and child processes share
+# exactly one file regardless of their current working directory.
+_REPOSITORY_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _resolver_ruta_desde_raiz(ruta: str) -> str:
+    ruta = os.path.expanduser(str(ruta or "").strip())
+    if not ruta:
+        raise ValueError("La ruta de métricas no puede estar vacía.")
+    if os.path.isabs(ruta):
+        return os.path.normpath(ruta)
+    return os.path.abspath(os.path.join(_REPOSITORY_ROOT, ruta))
+
+
 RUN_ID = _obtener_id_corrida()
 _RUN_ID_SAFE = re.sub(r"[^a-zA-Z0-9_.-]", "_", RUN_ID)
-METRICS_FILE = os.getenv(
-    "PIPELINE_METRICS_FILE",
-    os.path.join(OUT_DIR, f"metricas_corrida_{_RUN_ID_SAFE}.json"),
+_RUTA_METRICAS_CONFIGURADA = os.getenv("PIPELINE_METRICS_FILE", "").strip()
+METRICS_FILE = _resolver_ruta_desde_raiz(
+    _RUTA_METRICAS_CONFIGURADA
+    or os.path.join(OUT_DIR, f"metricas_corrida_{_RUN_ID_SAFE}.json")
 )
 
 
