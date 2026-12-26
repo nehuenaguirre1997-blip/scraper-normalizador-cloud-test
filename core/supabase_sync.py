@@ -47,6 +47,7 @@ MAX_REPETIDOS_PROPIOS = 120
 _CLIENTE_SB: Optional[Client] = None
 _STATS_SB = {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0}
 _REPETIDOS_PROPIOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
+_UMBRAL_CRITICO_REPETIDOS = 150
 _MARGEN_TIENDA_CACHE: Dict[str, int] = {}
 _OBSERVACIONES_SYNC_DESHABILITADA = False
 
