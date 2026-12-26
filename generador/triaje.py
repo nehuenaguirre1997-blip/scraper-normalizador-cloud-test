@@ -361,6 +361,7 @@ def obtener_pendientes_ordenadas(
                     limite=MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW,
                 )
             ):
+                saltado_duplicado = dominio in saltados
                 historico = registrar_revalidacion_scraper_cuarentena(
                     progreso,
                     dominio,
@@ -373,6 +374,8 @@ def obtener_pendientes_ordenadas(
                     ya_procesadas.discard(dominio)
                     cambio_prog = True
                     revalidaciones_cuarentena += 1
+                    if saltado_duplicado:
+                        revalidaciones_saltados += 1
                     print(
                         f"[CUARENTENA REVALIDADA PARA TRIAJE] {dominio} | motivo={motivo} | "
                         f"fingerprint={fingerprint_motor[:20]}",
