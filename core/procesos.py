@@ -256,6 +256,7 @@ def lanzar_scraper_dominio(
         return False
 
     env_sub = os.environ.copy()
+    env_sub.pop("SCRAPER_LEARNING_CANDIDATE", None)
     env_sub["PYTHONIOENCODING"] = "utf-8"
     run_id = obtener_run_id()
     attempt_id = uuid.uuid4().hex[:12]
@@ -555,6 +556,7 @@ def gestionar_cola_slots() -> Dict[str, int]:
         clasificacion = clasificar_dominio(dominio_limpio, mapa)
         if clasificacion["mercado"] != "AR":
             _registrar_cuarentena_mercado(progreso, dominio_limpio, clasificacion)
+            candidatos_aprendizaje.pop(dominio_limpio, None)
             cambio = True
             continue
 
@@ -571,7 +573,7 @@ def gestionar_cola_slots() -> Dict[str, int]:
                 cambio = True
             else:
                 activos = obtener_scrapers_activos()
-                if dominio_limpio not in activos:
+                if dominio_limpio not in activos or dominio_limpio in candidatos_aprendizaje:
                     pendientes.append(dominio_limpio)
                 cambio = True
         else:

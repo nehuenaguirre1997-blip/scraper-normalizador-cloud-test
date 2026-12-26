@@ -52,6 +52,8 @@ def evaluar_candidato_aprendizaje(intento: Dict[str, Any]) -> Tuple[str, str]:
         return "UNATTRIBUTED", "La medición de calidad de producción es desconocida."
     if calidad == "KNOWN_ZERO":
         return "NO_GAIN", "La ejecución terminó, pero no produjo productos válidos de ingesta."
+    if calidad != "KNOWN_POSITIVE":
+        return "UNATTRIBUTED", f"Medición de calidad no reconocida: {calidad}."
 
     productos_catalogo = intento.get("products_catalog_valid")
     nuevos = intento.get("new_unique_ean_confirmed")
