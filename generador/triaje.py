@@ -3,6 +3,7 @@ from __future__ import annotations
 import copy
 import json
 import os
+from datetime import datetime, timezone
 from typing import Any, Dict, List, Tuple
 from urllib.parse import urlparse
 
@@ -199,9 +200,7 @@ def normalizar_tiendas_entrada(
                 ),
                 None,
             )
-            ahora = __import__("datetime").datetime.now(
-                __import__("datetime").timezone.utc
-            ).isoformat()
+            ahora = datetime.now(timezone.utc).isoformat()
             if previo is not None:
                 previo["veces"] = int(previo.get("veces", 1)) + 1
                 previo["ultima_vez"] = ahora
