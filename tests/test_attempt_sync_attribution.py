@@ -261,7 +261,7 @@ class AttemptSyncReconciliationTests(unittest.TestCase):
         update = fake.updates["attempt-sync-01"]
         self.assertEqual(update["sync_status"], "UNATTRIBUTED")
         self.assertIsNone(update["new_unique_ean_confirmed"])
-        self.assertIn("ROWID_RANGE_MISMATCH", update["error_text"])
+        self.assertIn("ROWID_RANGE_MISMATCH", update["sync_error_text"])
 
     def test_rejected_rows_are_counted_but_not_as_new_catalog_eans(self):
         with tempfile.TemporaryDirectory() as tmp:
