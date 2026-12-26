@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T19:38:23.396276+00:00",
-  "total_eans_buscados": 38014,
-  "total_urls_candidatas_visitadas": 161587,
-  "total_urls_con_ean_verificado": 15163,
+  "updated_at": "2026-12-26T19:50:59.708258+00:00",
+  "total_eans_buscados": 38054,
+  "total_urls_candidatas_visitadas": 161742,
+  "total_urls_con_ean_verificado": 15172,
   "total_tiendas_distintas": 1667,
   "total_urls_en_revision": 174,
   "total_urls_descartadas": 1753,
@@ -10107,7 +10107,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 356,
+      "cantidad_urls_verificadas": 357,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -16861,6 +16861,28 @@
           ],
           "evidencia_ean": {
             "7790950133271": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/galletitas-ceral-avena-y-pasas-180g",
+          "ean": "7794767789287",
+          "eans_asociados": [
+            "7794767789287"
+          ],
+          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794767789287": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -46011,7 +46033,7 @@
     {
       "dominio": "dipa.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 207,
+      "cantidad_urls_verificadas": 209,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -49854,6 +49876,48 @@
           ],
           "evidencia_ean": {
             "7790260002236": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cordoba.dipa.ar/blancos/42594-killka-sauvignon-blanc-750cc-7798074862756.html",
+          "ean": "7798074862756",
+          "eans_asociados": [
+            "7798074862756"
+          ],
+          "producto": "Vino blanco Sauvignon Blanc Killka 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798074862756": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://rosario.dipa.ar/vinos/42594-killka-sauvignon-blanc-750cc-7798074862756.html",
+          "ean": "7798074862756",
+          "eans_asociados": [
+            "7798074862756"
+          ],
+          "producto": "Vino blanco Sauvignon Blanc Killka 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798074862756": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -155383,790 +155447,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmaciasanmartin.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 39,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/cabrales-cafe-molido-torrado-x-500-gr-WS2167803",
-          "ean": "7790550000164",
-          "producto": "Café La Planta De Café Molido 500 Gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/cafe-molido-la-planta-de-cafe-cabrales-x-250-gr-WS2167820",
-          "ean": "7790550000157",
-          "producto": "Café Molido La Planta De Café Torrado 250 Gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/premezcla-chipa-lucchetti-x-400-gr-WS2167833",
-          "ean": "7790070562074",
-          "producto": "Premezcla chipá Lucchetti fortificada 400 g",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/lucchetti-mostachol-x-500-gr-WS2167811",
-          "ean": "7790070336149",
-          "producto": "Fideos mostacholes N52 Lucchetti rayado 500 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/plenitud-panal-adultos-protect-m-8u-xg-WS1659453",
-          "ean": "7794626004551",
-          "producto": "Pañales Descartables Para Adultos Plenitud Control De Olores 8 U",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/biferdil-bano-de-crema-con-keratina-vegetal-100-vegano-125-ml-WS1027137",
-          "ean": "7791001009842",
-          "producto": "Baño de crema Biferdil vegano 200 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/cif-detergente-active-gel-limon-verde-doypack-450-ml-WS2012594",
-          "ean": "7791290792586",
-          "producto": "Detergente Cif Limón Verde 450 Ml Recarga",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/algabo-gel-ducha-cocomiel-x350-WS1115799",
-          "ean": "7791274199578",
-          "eans_asociados": [
-            "7791274199578"
-          ],
-          "producto": "Gel de ducha Algabi coco y miel 350 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274199578": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/banderas-power-of-seduction-cofre-edt-presentacion-100-ml-WS2222751",
-          "ean": "8411061067468",
-          "eans_asociados": [
-            "8411061067468"
-          ],
-          "producto": "Set De Hombre Antonio Banderas Power Of Sedu Edt 100ml + Desodorante 150ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8411061067468": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/vogue-labial-colorissimo-barra-fresa-chic-WS1114757",
-          "ean": "7509552840506",
-          "eans_asociados": [
-            "7509552840506"
-          ],
-          "producto": "Lapiz Labial Vogue 4g Fresa",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552840506": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/elvive-crema-de-tratamiento-reparacion-total-300-gr-WS1114792",
-          "ean": "7899026485167",
-          "eans_asociados": [
-            "7899026485167"
-          ],
-          "producto": "Tratamiento Elvive Rep Total 5 300gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7899026485167": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/lysoform-desinfectante-aerosol-original-360-ml-WS1550124",
-          "ean": "7790520010322",
-          "eans_asociados": [
-            "7790520010322"
-          ],
-          "producto": "Desinfectante De Ambientes Lysoform Desinfectante De Ambiente Lysoform Original 450 Cc",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520010322": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/capilatis-tratamiento-para-cabellos-secos-linea-ecologica-200-gr-WS1028362",
-          "ean": "7792640002362",
-          "eans_asociados": [
-            "7792640002362"
-          ],
-          "producto": "Tratamiento Capilar Capilatis Seco 200 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792640002362": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/exquisita-gelatina-frambuesa-x-40-gr-WS2167806",
-          "ean": "7790070413055",
-          "eans_asociados": [
-            "7790070413055"
-          ],
-          "producto": "Gelatina Exquisita Frambuesa 40g",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070413055": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/algabo-discos-de-algodon-x-80-WS1115835",
-          "ean": "7791274197512",
-          "eans_asociados": [
-            "7791274197512"
-          ],
-          "producto": "Discos desmasquillantes de algodón Algabo 80 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274197512": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/philips-avent-set-mamadera-anticolicos-y-tetinas-scd80915-WS1116419",
-          "ean": "8710103940562",
-          "eans_asociados": [
-            "8710103940562"
-          ],
-          "producto": "Set de mamadera anticólicos y tetinas Philips SCD809/15",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8710103940562": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/mac-gregor-edp-lovely-pure-x-100-WS1116328",
-          "ean": "7798349420056",
-          "eans_asociados": [
-            "7798349420056"
-          ],
-          "producto": "Perfume Mac Gregor Lovely Pure, Women",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798349420056": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/elvive-acondicionador-kera-liso-230o-200-ml-WS1028518",
-          "ean": "7509552791426",
-          "eans_asociados": [
-            "7509552791426"
-          ],
-          "producto": "Acondicionador Elvive Kera-liso 230° 200ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552791426": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/diversion-galletitas-surtidas-x-398-gr-WS2168928",
-          "ean": "7790040711105",
-          "eans_asociados": [
-            "7790040711105"
-          ],
-          "producto": "Galletitas Arcor surtido diversión 400 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790040711105": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/tratamiento-capilar-biferdil-beauty-box-con-aceite-de-coco-x-20-ml-WS1028978",
-          "ean": "7791001010565",
-          "eans_asociados": [
-            "7791001010565"
-          ],
-          "producto": "Tratamiento Capilar Biferdil Con Aceite De Coco N4 20gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791001010565": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/nivea-desodorante-antitranspirante-men-deep-original-spray-150-ml-WS1113900",
-          "ean": "4005900901378",
-          "eans_asociados": [
-            "4005900901378"
-          ],
-          "producto": "Desodorante Nivea Men Deep Original 150 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4005900901378": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/garnier-kit-coloracion-permanente-nutrisse-clasicos-x-45-g-40-moca-WS1115142",
-          "ean": "7509552812701",
-          "eans_asociados": [
-            "7509552812701"
-          ],
-          "producto": "Coloracion Nutrisse Nutricolor Permanente Moca 40",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552812701": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/glade-canasta-solida-para-inodoro-repuesto-1-unidad-WS1550141",
-          "ean": "7790520987112",
-          "eans_asociados": [
-            "7790520987112"
-          ],
-          "producto": "Canasta Sólida Para Inodoro Glade Repuesto X 27.5 Gr",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520987112": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/biferdil-balsamo-4-aceite-de-coco-295-ml-WS1115872",
-          "ean": "7791001010879",
-          "eans_asociados": [
-            "7791001010879"
-          ],
-          "producto": "Bálsamo con aceite de coco Biferdil 295 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791001010879": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/maybelline-labial-liquido-superstay-matte-ink-5-ml-15-lover-WS3104648",
-          "ean": "3600531411107",
-          "eans_asociados": [
-            "3600531411107"
-          ],
-          "producto": "Labial Líquido Maybelline Superstay Matte Ink 15 Lover 5 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3600531411107": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/scotch-esponja-multiuso-x-1-WS1314862",
-          "ean": "7891040001316",
-          "eans_asociados": [
-            "7891040001316"
-          ],
-          "producto": "Esponja Scotch Brite Multiuso x 1un",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891040001316": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/nivea-antitranspirante-femenino-black-white-invisible-fresh-spray-150-ml-WS1113929",
-          "ean": "4005900901354",
-          "eans_asociados": [
-            "4005900901354"
-          ],
-          "producto": "Desodorante Fem Nivea B&w 150 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4005900901354": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/axe-antitranspirante-black-90-gr-WS1316618",
-          "ean": "7791293041032",
-          "eans_asociados": [
-            "7791293041032"
-          ],
-          "producto": "Desodorante Antitranspirante Axe Black En Aerosol 150 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293041032": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/dove-desodorante-antitranspirante-men-care-clinical-110-ml-WS1114822",
-          "ean": "7791293046754",
-          "eans_asociados": [
-            "7791293046754"
-          ],
-          "producto": "Antitranspirante Dove clinical en aerosol cuidado total 110 cc",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293046754": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/colgate-crema-dental-maxima-proteccion-anticaries-90-gr-WS2168926",
-          "ean": "7509546665887",
-          "eans_asociados": [
-            "7509546665887"
-          ],
-          "producto": "Crema Dental Colgate Anticaries 90g",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509546665887": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/elvive-crema-de-tratatamiento-kera-liso-brillo-300-gr-WS2252485",
-          "ean": "7899026487093",
-          "eans_asociados": [
-            "7899026487093"
-          ],
-          "producto": "Tratamiento Elvive Keraliso Brillo 300gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7899026487093": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/acondicionador-johnsons-baby-ph-balanceado-x-400-ml-WS1239857",
-          "ean": "7790010915410",
-          "eans_asociados": [
-            "7790010915410"
-          ],
-          "producto": "Acondicionador Para Bebé Johnson's® Ph Balanceado X 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010915410": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/nosotras-protectores-diarios-largos-15-unidades-WS2228424",
-          "ean": "7790770003976",
-          "eans_asociados": [
-            "7790770003976"
-          ],
-          "producto": "Protectores Diarios Nosotras Largo 15 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790770003976": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/gatorade-naranja-bebida-isotonica-x-500-ml-WS1028082",
-          "ean": "7792170042012",
-          "eans_asociados": [
-            "7792170042012"
-          ],
-          "producto": "Bebida isotónica Gatorade Naranja 500 ml",
-          "rubro": "Bebidas > Energizantes e Isotónicas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792170042012": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/fructis-acondicionador-aloe-hidra-bomb-200-ml-WS1028832",
-          "ean": "7509552831016",
-          "eans_asociados": [
-            "7509552831016"
-          ],
-          "producto": "Acondicionador Garnier Fructis aloe hidra bomb 200 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552831016": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/nivea-protector-solar-sun-bronze-fps-15-200-ml-WS1027745",
-          "ean": "4005808555604",
-          "eans_asociados": [
-            "4005808555604"
-          ],
-          "producto": "Protector Solar Nivea Sun Protect & Bronze Fps 20 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4005808555604": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/nutrisse-kit-colorissimo-121-azahar-WS1114993",
-          "ean": "7899706119948",
-          "eans_asociados": [
-            "7899706119948"
-          ],
-          "producto": "Tintura permanente Garnier Nutrisse Coloríssimos tono 121 1 u",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7899706119948": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/excellence-kit-coloracion-6-rubio-oscuro-WS1027262",
-          "ean": "7896014195176",
-          "eans_asociados": [
-            "7896014195176"
-          ],
-          "producto": "Coloracion Excellence Keratina-rubio-cja",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896014195176": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciasanmartin.ar/shop/product/nina-ricci-nina-fleur-edt-50-ml-WS1027554",
-          "ean": "3137370357322",
-          "eans_asociados": [
-            "3137370357322"
-          ],
-          "producto": "Perfume De Mujer Nina Ricci Nina Fleur 50 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3137370357322": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790550000164",
-          "nombre": "Cabrales Café Molido Torrado x 500 Gr",
-          "marca": "Cabrales",
-          "precio": "9570.00",
-          "cat1": "Almacén",
-          "cat2": "Café",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_84499613324e4df4b12e70900b1d2838_638573317953937954_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/almacen-PC22457",
-          "/shop/bebe-maternidad-PC20407",
-          "/shop/cuidado-de-adulto-PC20455",
-          "/shop/cuidado-de-la-salud-PC20390",
-          "/shop/cuidado-personal-PC20378"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "peluffo.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 39,
+      "cantidad_urls_verificadas": 40,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -156971,6 +156254,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://peluffo.ar/escolar/6002-carpeta-no5-con-cordon-licencia-quitapesares-7798302935849.html",
+          "ean": "7798302935849",
+          "eans_asociados": [
+            "7798302935849"
+          ],
+          "producto": "Carpeta Escolar N5 Quitapesares Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798302935849": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -156988,6 +156293,787 @@
         },
         "urls_categorias_muestra": [
           "https://peluffo.ar/11-escolar"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmaciasanmartin.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 39,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/cabrales-cafe-molido-torrado-x-500-gr-WS2167803",
+          "ean": "7790550000164",
+          "producto": "Café La Planta De Café Molido 500 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/cafe-molido-la-planta-de-cafe-cabrales-x-250-gr-WS2167820",
+          "ean": "7790550000157",
+          "producto": "Café Molido La Planta De Café Torrado 250 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/premezcla-chipa-lucchetti-x-400-gr-WS2167833",
+          "ean": "7790070562074",
+          "producto": "Premezcla chipá Lucchetti fortificada 400 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/lucchetti-mostachol-x-500-gr-WS2167811",
+          "ean": "7790070336149",
+          "producto": "Fideos mostacholes N52 Lucchetti rayado 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/plenitud-panal-adultos-protect-m-8u-xg-WS1659453",
+          "ean": "7794626004551",
+          "producto": "Pañales Descartables Para Adultos Plenitud Control De Olores 8 U",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/biferdil-bano-de-crema-con-keratina-vegetal-100-vegano-125-ml-WS1027137",
+          "ean": "7791001009842",
+          "producto": "Baño de crema Biferdil vegano 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/cif-detergente-active-gel-limon-verde-doypack-450-ml-WS2012594",
+          "ean": "7791290792586",
+          "producto": "Detergente Cif Limón Verde 450 Ml Recarga",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/algabo-gel-ducha-cocomiel-x350-WS1115799",
+          "ean": "7791274199578",
+          "eans_asociados": [
+            "7791274199578"
+          ],
+          "producto": "Gel de ducha Algabi coco y miel 350 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274199578": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/banderas-power-of-seduction-cofre-edt-presentacion-100-ml-WS2222751",
+          "ean": "8411061067468",
+          "eans_asociados": [
+            "8411061067468"
+          ],
+          "producto": "Set De Hombre Antonio Banderas Power Of Sedu Edt 100ml + Desodorante 150ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8411061067468": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/vogue-labial-colorissimo-barra-fresa-chic-WS1114757",
+          "ean": "7509552840506",
+          "eans_asociados": [
+            "7509552840506"
+          ],
+          "producto": "Lapiz Labial Vogue 4g Fresa",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552840506": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/elvive-crema-de-tratamiento-reparacion-total-300-gr-WS1114792",
+          "ean": "7899026485167",
+          "eans_asociados": [
+            "7899026485167"
+          ],
+          "producto": "Tratamiento Elvive Rep Total 5 300gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899026485167": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/lysoform-desinfectante-aerosol-original-360-ml-WS1550124",
+          "ean": "7790520010322",
+          "eans_asociados": [
+            "7790520010322"
+          ],
+          "producto": "Desinfectante De Ambientes Lysoform Desinfectante De Ambiente Lysoform Original 450 Cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520010322": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/capilatis-tratamiento-para-cabellos-secos-linea-ecologica-200-gr-WS1028362",
+          "ean": "7792640002362",
+          "eans_asociados": [
+            "7792640002362"
+          ],
+          "producto": "Tratamiento Capilar Capilatis Seco 200 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792640002362": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/exquisita-gelatina-frambuesa-x-40-gr-WS2167806",
+          "ean": "7790070413055",
+          "eans_asociados": [
+            "7790070413055"
+          ],
+          "producto": "Gelatina Exquisita Frambuesa 40g",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070413055": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/algabo-discos-de-algodon-x-80-WS1115835",
+          "ean": "7791274197512",
+          "eans_asociados": [
+            "7791274197512"
+          ],
+          "producto": "Discos desmasquillantes de algodón Algabo 80 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274197512": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/philips-avent-set-mamadera-anticolicos-y-tetinas-scd80915-WS1116419",
+          "ean": "8710103940562",
+          "eans_asociados": [
+            "8710103940562"
+          ],
+          "producto": "Set de mamadera anticólicos y tetinas Philips SCD809/15",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8710103940562": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/mac-gregor-edp-lovely-pure-x-100-WS1116328",
+          "ean": "7798349420056",
+          "eans_asociados": [
+            "7798349420056"
+          ],
+          "producto": "Perfume Mac Gregor Lovely Pure, Women",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798349420056": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/elvive-acondicionador-kera-liso-230o-200-ml-WS1028518",
+          "ean": "7509552791426",
+          "eans_asociados": [
+            "7509552791426"
+          ],
+          "producto": "Acondicionador Elvive Kera-liso 230° 200ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552791426": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/diversion-galletitas-surtidas-x-398-gr-WS2168928",
+          "ean": "7790040711105",
+          "eans_asociados": [
+            "7790040711105"
+          ],
+          "producto": "Galletitas Arcor surtido diversión 400 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790040711105": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/tratamiento-capilar-biferdil-beauty-box-con-aceite-de-coco-x-20-ml-WS1028978",
+          "ean": "7791001010565",
+          "eans_asociados": [
+            "7791001010565"
+          ],
+          "producto": "Tratamiento Capilar Biferdil Con Aceite De Coco N4 20gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791001010565": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/nivea-desodorante-antitranspirante-men-deep-original-spray-150-ml-WS1113900",
+          "ean": "4005900901378",
+          "eans_asociados": [
+            "4005900901378"
+          ],
+          "producto": "Desodorante Nivea Men Deep Original 150 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4005900901378": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/garnier-kit-coloracion-permanente-nutrisse-clasicos-x-45-g-40-moca-WS1115142",
+          "ean": "7509552812701",
+          "eans_asociados": [
+            "7509552812701"
+          ],
+          "producto": "Coloracion Nutrisse Nutricolor Permanente Moca 40",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552812701": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/glade-canasta-solida-para-inodoro-repuesto-1-unidad-WS1550141",
+          "ean": "7790520987112",
+          "eans_asociados": [
+            "7790520987112"
+          ],
+          "producto": "Canasta Sólida Para Inodoro Glade Repuesto X 27.5 Gr",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520987112": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/biferdil-balsamo-4-aceite-de-coco-295-ml-WS1115872",
+          "ean": "7791001010879",
+          "eans_asociados": [
+            "7791001010879"
+          ],
+          "producto": "Bálsamo con aceite de coco Biferdil 295 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791001010879": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/maybelline-labial-liquido-superstay-matte-ink-5-ml-15-lover-WS3104648",
+          "ean": "3600531411107",
+          "eans_asociados": [
+            "3600531411107"
+          ],
+          "producto": "Labial Líquido Maybelline Superstay Matte Ink 15 Lover 5 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3600531411107": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/scotch-esponja-multiuso-x-1-WS1314862",
+          "ean": "7891040001316",
+          "eans_asociados": [
+            "7891040001316"
+          ],
+          "producto": "Esponja Scotch Brite Multiuso x 1un",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891040001316": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/nivea-antitranspirante-femenino-black-white-invisible-fresh-spray-150-ml-WS1113929",
+          "ean": "4005900901354",
+          "eans_asociados": [
+            "4005900901354"
+          ],
+          "producto": "Desodorante Fem Nivea B&w 150 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4005900901354": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/axe-antitranspirante-black-90-gr-WS1316618",
+          "ean": "7791293041032",
+          "eans_asociados": [
+            "7791293041032"
+          ],
+          "producto": "Desodorante Antitranspirante Axe Black En Aerosol 150 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293041032": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/dove-desodorante-antitranspirante-men-care-clinical-110-ml-WS1114822",
+          "ean": "7791293046754",
+          "eans_asociados": [
+            "7791293046754"
+          ],
+          "producto": "Antitranspirante Dove clinical en aerosol cuidado total 110 cc",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293046754": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/colgate-crema-dental-maxima-proteccion-anticaries-90-gr-WS2168926",
+          "ean": "7509546665887",
+          "eans_asociados": [
+            "7509546665887"
+          ],
+          "producto": "Crema Dental Colgate Anticaries 90g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546665887": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/elvive-crema-de-tratatamiento-kera-liso-brillo-300-gr-WS2252485",
+          "ean": "7899026487093",
+          "eans_asociados": [
+            "7899026487093"
+          ],
+          "producto": "Tratamiento Elvive Keraliso Brillo 300gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899026487093": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/acondicionador-johnsons-baby-ph-balanceado-x-400-ml-WS1239857",
+          "ean": "7790010915410",
+          "eans_asociados": [
+            "7790010915410"
+          ],
+          "producto": "Acondicionador Para Bebé Johnson's® Ph Balanceado X 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010915410": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/nosotras-protectores-diarios-largos-15-unidades-WS2228424",
+          "ean": "7790770003976",
+          "eans_asociados": [
+            "7790770003976"
+          ],
+          "producto": "Protectores Diarios Nosotras Largo 15 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790770003976": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/gatorade-naranja-bebida-isotonica-x-500-ml-WS1028082",
+          "ean": "7792170042012",
+          "eans_asociados": [
+            "7792170042012"
+          ],
+          "producto": "Bebida isotónica Gatorade Naranja 500 ml",
+          "rubro": "Bebidas > Energizantes e Isotónicas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792170042012": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/fructis-acondicionador-aloe-hidra-bomb-200-ml-WS1028832",
+          "ean": "7509552831016",
+          "eans_asociados": [
+            "7509552831016"
+          ],
+          "producto": "Acondicionador Garnier Fructis aloe hidra bomb 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552831016": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/nivea-protector-solar-sun-bronze-fps-15-200-ml-WS1027745",
+          "ean": "4005808555604",
+          "eans_asociados": [
+            "4005808555604"
+          ],
+          "producto": "Protector Solar Nivea Sun Protect & Bronze Fps 20 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4005808555604": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/nutrisse-kit-colorissimo-121-azahar-WS1114993",
+          "ean": "7899706119948",
+          "eans_asociados": [
+            "7899706119948"
+          ],
+          "producto": "Tintura permanente Garnier Nutrisse Coloríssimos tono 121 1 u",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899706119948": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/excellence-kit-coloracion-6-rubio-oscuro-WS1027262",
+          "ean": "7896014195176",
+          "eans_asociados": [
+            "7896014195176"
+          ],
+          "producto": "Coloracion Excellence Keratina-rubio-cja",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896014195176": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasanmartin.ar/shop/product/nina-ricci-nina-fleur-edt-50-ml-WS1027554",
+          "ean": "3137370357322",
+          "eans_asociados": [
+            "3137370357322"
+          ],
+          "producto": "Perfume De Mujer Nina Ricci Nina Fleur 50 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3137370357322": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790550000164",
+          "nombre": "Cabrales Café Molido Torrado x 500 Gr",
+          "marca": "Cabrales",
+          "precio": "9570.00",
+          "cat1": "Almacén",
+          "cat2": "Café",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_84499613324e4df4b12e70900b1d2838_638573317953937954_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/almacen-PC22457",
+          "/shop/bebe-maternidad-PC20407",
+          "/shop/cuidado-de-adulto-PC20455",
+          "/shop/cuidado-de-la-salud-PC20390",
+          "/shop/cuidado-personal-PC20378"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -158554,6 +158640,874 @@
           "/shop/bebe-maternidad-PC29597",
           "/shop/cuidado-de-salud-PC29605",
           "/shop/cuidado-personal-PC29594"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "laconcepcionera.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 38,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7798100967073-tiza-escolar-blanca-filgo-x10-en-blister-z6m4o/",
+          "ean": "7798100967073",
+          "eans_asociados": [
+            "7798100967073"
+          ],
+          "producto": "Tizas escolares Filgo Pinto blancas 10 uni",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798100967073": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7450077120577-muneca-tiny-pastelera-c-accesorios-en-caja-55859-9jt42/",
+          "ean": "7450077120577",
+          "eans_asociados": [
+            "7450077120577"
+          ],
+          "producto": "Muñeca Tiniy Pastelera Con Accesorios Sebigus",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077120577": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7795513075197-acuarelas-filgo-x12-a7sf0/",
+          "ean": "7795513075197",
+          "eans_asociados": [
+            "7795513075197"
+          ],
+          "producto": "Acuarelas Escolares 12 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513075197": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7891155047155-copa-nadir-brunello-champagne-225ml-1xtcj/",
+          "ean": "7891155047155",
+          "eans_asociados": [
+            "7891155047155"
+          ],
+          "producto": "Copa Champagne Brunello Transparente Vidrio 225 Ml 23,5 Cm Nadir",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891155047155": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822370893-vaso-rigolleau-pub-ab052/",
+          "ean": "7791822370893",
+          "eans_asociados": [
+            "7791822370893"
+          ],
+          "producto": "Vaso Vidrio Linea Pub 300 Ml",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822370893": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7751079250140-juego-de-ciencia-volcan-en-erupcion-en-caja-57373-e6c8h/",
+          "ean": "7751079250140",
+          "eans_asociados": [
+            "7751079250140"
+          ],
+          "producto": "Juego De Ciencia Volcán Kids Lab",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7751079250140": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7891155008194-copa-nadir-windsor-agua-300ml-1p9h9/",
+          "ean": "7891155008194",
+          "eans_asociados": [
+            "7891155008194"
+          ],
+          "producto": "Copa Windsor Vidrio X 1 Un Copa Windsor Vidrio X 1 Un. Para Agua 7028/12",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891155008194": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7891155047131-copa-nadir-brunello-agua-490ml-161el/",
+          "ean": "7891155047131",
+          "eans_asociados": [
+            "7891155047131"
+          ],
+          "producto": "Copa Brunello Transparente Vidrio 490 Ml 22,8 Cm Nadir",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891155047131": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7450077116853-super-burbujero-tiny-a-pila-41cm-55052-1sv11/",
+          "ean": "7450077116853",
+          "eans_asociados": [
+            "7450077116853"
+          ],
+          "producto": "Burbujero a pila Tiny (Modelos Surtidos)",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077116853": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822625009-plato-playo-acquamarine-1j197/",
+          "ean": "7791822625009",
+          "eans_asociados": [
+            "7791822625009"
+          ],
+          "producto": "Plato Playo Aquamarine Flint",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822625009": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7798118415009-plato-durax-playo-orquidea-wldyq/",
+          "ean": "7798118415009",
+          "eans_asociados": [
+            "7798118415009"
+          ],
+          "producto": "Playo Durax Orquidea-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798118415009": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7751079247188-rompecabezas-3d-el-monumental-143pcs-57232-89t6u/",
+          "ean": "7751079247188",
+          "eans_asociados": [
+            "7751079247188"
+          ],
+          "producto": "Rompecabezas 3D Estadio Monumental x 143 Un Sebigus",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7751079247188": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7453105020306-gimnasio-interactivo-unicornio-c-musica-en-caja-76cm-55059-7ogw0/",
+          "ean": "7453105020306",
+          "eans_asociados": [
+            "7453105020306"
+          ],
+          "producto": "Gimnasio Babygus interactivo",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453105020306": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7450077137469-pistola-de-agua-40x20x8cm-8232-m9use/",
+          "ean": "7450077137469",
+          "eans_asociados": [
+            "7450077137469"
+          ],
+          "producto": "Super Pistola De Agua B 39cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077137469": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822675370-ensaladera-rigolleau-primavera-flint-chica-1000ml-6jmht/",
+          "ean": "7791822675370",
+          "eans_asociados": [
+            "7791822675370"
+          ],
+          "producto": "Ensaladera De Vidrio Primavera Chica Rigolleau",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822675370": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7450077061474-pistola-burbujero-dinosaurio-a-pila-en-caja-55841-g6629/",
+          "ean": "7450077061474",
+          "eans_asociados": [
+            "7450077061474"
+          ],
+          "producto": "Burbujero A Pilas Dinosaurio Sebigus",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077061474": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7891023559377-termo-termolar-personal-1lt-azul-tech-g827d/",
+          "ean": "7891023559377",
+          "eans_asociados": [
+            "7891023559377"
+          ],
+          "producto": "Termo Termolar personal azul 1 l",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891023559377": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7453077224078-pony-tiny-c-accesorios-en-caja-52673-1rxnb/",
+          "ean": "7453077224078",
+          "eans_asociados": [
+            "7453077224078"
+          ],
+          "producto": "Pony Con Accesorios",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453077224078": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7792281087209-cacerola-carol-antiadherente-granito-negro-20cm-8720-gib84/",
+          "ean": "7792281087209",
+          "eans_asociados": [
+            "7792281087209"
+          ],
+          "producto": "Cacerola Antiadherente ø 20 Cm Carol",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792281087209": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822605971-fuente-rigolleau-rectangular-c-tapa-660ml-1bcqu/",
+          "ean": "7791822605971",
+          "eans_asociados": [
+            "7791822605971"
+          ],
+          "producto": "Contenedor Con Tapa Rigolleau Cierre Hermético 660 Ml",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822605971": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7795513049594-lapices-de-colores-filgo-x24-1r457/",
+          "ean": "7795513049594",
+          "eans_asociados": [
+            "7795513049594"
+          ],
+          "producto": "Lápices de Colores x 24 Un Pinto Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513049594": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822623005-plato-playo-gourmet-11i65/",
+          "ean": "7791822623005",
+          "eans_asociados": [
+            "7791822623005"
+          ],
+          "producto": "Plato Playo Vidrio Gourmet X 1 U - Varios Colores Rigolleau",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822623005": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7798118410141-plato-durax-hondo-fenix-lxplo/",
+          "ean": "7798118410141",
+          "eans_asociados": [
+            "7798118410141"
+          ],
+          "producto": "Plato Hondo Fenix 1un",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798118410141": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7453105014213-rompecabezas-infantil-de-la-selva-24pcs-57055-l4evr/",
+          "ean": "7453105014213",
+          "eans_asociados": [
+            "7453105014213"
+          ],
+          "producto": "Rompecabezas Selva 24pzs. Sebigus",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453105014213": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7450077064116-set-de-maquillaje-carterita-3330-1jxdy/",
+          "ean": "7450077064116",
+          "eans_asociados": [
+            "7450077064116"
+          ],
+          "producto": "Set de maquillaje Tiny carterita",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077064116": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7798118413333-vaso-durax-coraline-trago-corto-250cc-oyide/",
+          "ean": "7798118413333",
+          "eans_asociados": [
+            "7798118413333"
+          ],
+          "producto": "Vaso De Trago Corto Coraline",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798118413333": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822609016-plato-hondo-antillas-17nz1/",
+          "ean": "7791822609016",
+          "eans_asociados": [
+            "7791822609016"
+          ],
+          "producto": "Plato Hondo Rigolleau Antilla 21cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822609016": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7453105014084-rompecabezas-infantil-mundo-maritimo-24pcs-57054-1wwfq/",
+          "ean": "7453105014084",
+          "eans_asociados": [
+            "7453105014084"
+          ],
+          "producto": "Rompecabezas Marino 24pzs. Sebigus",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453105014084": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7798118410776-vaso-durax-cobra-350cc-1ml31/",
+          "ean": "7798118410776",
+          "eans_asociados": [
+            "7798118410776"
+          ],
+          "producto": "Vaso Durax cobra 350 cc",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798118410776": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822685591-vaso-barcelona-t-l-370ml-1md1w/",
+          "ean": "7791822685591",
+          "eans_asociados": [
+            "7791822685591"
+          ],
+          "producto": "Vaso De Vidrio Trago Largo Barcelona",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822685591": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7795513049617-lapices-de-colores-filgo-mini-x12-1bysr/",
+          "ean": "7795513049617",
+          "eans_asociados": [
+            "7795513049617"
+          ],
+          "producto": "Lapices Colores X12 Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513049617": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7453077215175-camioneta-policia-4x4-a-friccion-en-caja-50139-1pa3n/",
+          "ean": "7453077215175",
+          "eans_asociados": [
+            "7453077215175"
+          ],
+          "producto": "Camioneta a fricción de 19 cm modelo 2",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453077215175": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7891155040903-copa-nadir-barone-champagne-190ml-wmb5d/",
+          "ean": "7891155040903",
+          "eans_asociados": [
+            "7891155040903"
+          ],
+          "producto": "Copa Champagne Transparente Vidrio 190 Ml Nadir",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891155040903": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791231120003-organizador-plastico-starbox-7-5lts-1j8uy/",
+          "ean": "7791231120003",
+          "eans_asociados": [
+            "7791231120003"
+          ],
+          "producto": "Caja Organizadora Starbox 7,5 L",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791231120003": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822388966-vaso-rigolleau-espiral-conyuntura-azul-300ml-193p8/",
+          "ean": "7791822388966",
+          "eans_asociados": [
+            "7791822388966"
+          ],
+          "producto": "Vaso Espiral Coyuntura-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822388966": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822600631-chopp-rigolleau-holandes-350ml-19p4i/",
+          "ean": "7791822600631",
+          "eans_asociados": [
+            "7791822600631"
+          ],
+          "producto": "Chopp de cerveza holandes 350 cc",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822600631": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791822676452-bowl-postre-galaxia-flint-425ml-1dzpe/",
+          "ean": "7791822676452",
+          "eans_asociados": [
+            "7791822676452"
+          ],
+          "producto": "Bowl De Vidrio Galaxia Rigolleau",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822676452": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laconcepcionera.com.ar/productos/7791231494005-organizador-plastico-starbox-23-5lts-5rik3/",
+          "ean": "7791231494005",
+          "eans_asociados": [
+            "7791231494005"
+          ],
+          "producto": "Starbox 23,5l Surt",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791231494005": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798100967073",
+          "nombre": "7798100967073 - TIZA ESCOLAR BLANCA FILGO X10 EN BLISTER",
+          "marca": "FILGO",
+          "precio": "587,00",
+          "cat1": "LIBRERÍA",
+          "cat2": "LÁPICES / LAPICERAS / CRAYONES",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/003/824/316/products/7798100967073-3947b6a40d69caa72f17913229316913-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.laconcepcionera.com.ar/libreria/",
+          "https://www.laconcepcionera.com.ar/libreria/lapices-y-lapiceras/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -162922,852 +163876,6 @@
           "https://www.pardo.com.ar/hogar/bazar/iluminacion/focos",
           "https://www.pardo.com.ar/jardin/piletas/piletas/estructurales",
           "https://www.pardo.com.ar/bebes-y-ninos/juguetes/juegos-aire-libre"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "laconcepcionera.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 37,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7798100967073-tiza-escolar-blanca-filgo-x10-en-blister-z6m4o/",
-          "ean": "7798100967073",
-          "eans_asociados": [
-            "7798100967073"
-          ],
-          "producto": "Tizas escolares Filgo Pinto blancas 10 uni",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798100967073": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7450077120577-muneca-tiny-pastelera-c-accesorios-en-caja-55859-9jt42/",
-          "ean": "7450077120577",
-          "eans_asociados": [
-            "7450077120577"
-          ],
-          "producto": "Muñeca Tiniy Pastelera Con Accesorios Sebigus",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077120577": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7795513075197-acuarelas-filgo-x12-a7sf0/",
-          "ean": "7795513075197",
-          "eans_asociados": [
-            "7795513075197"
-          ],
-          "producto": "Acuarelas Escolares 12 Un Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795513075197": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7891155047155-copa-nadir-brunello-champagne-225ml-1xtcj/",
-          "ean": "7891155047155",
-          "eans_asociados": [
-            "7891155047155"
-          ],
-          "producto": "Copa Champagne Brunello Transparente Vidrio 225 Ml 23,5 Cm Nadir",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891155047155": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822370893-vaso-rigolleau-pub-ab052/",
-          "ean": "7791822370893",
-          "eans_asociados": [
-            "7791822370893"
-          ],
-          "producto": "Vaso Vidrio Linea Pub 300 Ml",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822370893": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7751079250140-juego-de-ciencia-volcan-en-erupcion-en-caja-57373-e6c8h/",
-          "ean": "7751079250140",
-          "eans_asociados": [
-            "7751079250140"
-          ],
-          "producto": "Juego De Ciencia Volcán Kids Lab",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7751079250140": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7891155008194-copa-nadir-windsor-agua-300ml-1p9h9/",
-          "ean": "7891155008194",
-          "eans_asociados": [
-            "7891155008194"
-          ],
-          "producto": "Copa Windsor Vidrio X 1 Un Copa Windsor Vidrio X 1 Un. Para Agua 7028/12",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891155008194": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7891155047131-copa-nadir-brunello-agua-490ml-161el/",
-          "ean": "7891155047131",
-          "eans_asociados": [
-            "7891155047131"
-          ],
-          "producto": "Copa Brunello Transparente Vidrio 490 Ml 22,8 Cm Nadir",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891155047131": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7450077116853-super-burbujero-tiny-a-pila-41cm-55052-1sv11/",
-          "ean": "7450077116853",
-          "eans_asociados": [
-            "7450077116853"
-          ],
-          "producto": "Burbujero a pila Tiny (Modelos Surtidos)",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077116853": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822625009-plato-playo-acquamarine-1j197/",
-          "ean": "7791822625009",
-          "eans_asociados": [
-            "7791822625009"
-          ],
-          "producto": "Plato Playo Aquamarine Flint",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822625009": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7798118415009-plato-durax-playo-orquidea-wldyq/",
-          "ean": "7798118415009",
-          "eans_asociados": [
-            "7798118415009"
-          ],
-          "producto": "Playo Durax Orquidea-s/e",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798118415009": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7751079247188-rompecabezas-3d-el-monumental-143pcs-57232-89t6u/",
-          "ean": "7751079247188",
-          "eans_asociados": [
-            "7751079247188"
-          ],
-          "producto": "Rompecabezas 3D Estadio Monumental x 143 Un Sebigus",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7751079247188": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7453105020306-gimnasio-interactivo-unicornio-c-musica-en-caja-76cm-55059-7ogw0/",
-          "ean": "7453105020306",
-          "eans_asociados": [
-            "7453105020306"
-          ],
-          "producto": "Gimnasio Babygus interactivo",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7453105020306": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7450077137469-pistola-de-agua-40x20x8cm-8232-m9use/",
-          "ean": "7450077137469",
-          "eans_asociados": [
-            "7450077137469"
-          ],
-          "producto": "Super Pistola De Agua B 39cm",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077137469": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822675370-ensaladera-rigolleau-primavera-flint-chica-1000ml-6jmht/",
-          "ean": "7791822675370",
-          "eans_asociados": [
-            "7791822675370"
-          ],
-          "producto": "Ensaladera De Vidrio Primavera Chica Rigolleau",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822675370": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7450077061474-pistola-burbujero-dinosaurio-a-pila-en-caja-55841-g6629/",
-          "ean": "7450077061474",
-          "eans_asociados": [
-            "7450077061474"
-          ],
-          "producto": "Burbujero A Pilas Dinosaurio Sebigus",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077061474": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7891023559377-termo-termolar-personal-1lt-azul-tech-g827d/",
-          "ean": "7891023559377",
-          "eans_asociados": [
-            "7891023559377"
-          ],
-          "producto": "Termo Termolar personal azul 1 l",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891023559377": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7453077224078-pony-tiny-c-accesorios-en-caja-52673-1rxnb/",
-          "ean": "7453077224078",
-          "eans_asociados": [
-            "7453077224078"
-          ],
-          "producto": "Pony Con Accesorios",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7453077224078": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7792281087209-cacerola-carol-antiadherente-granito-negro-20cm-8720-gib84/",
-          "ean": "7792281087209",
-          "eans_asociados": [
-            "7792281087209"
-          ],
-          "producto": "Cacerola Antiadherente ø 20 Cm Carol",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792281087209": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822605971-fuente-rigolleau-rectangular-c-tapa-660ml-1bcqu/",
-          "ean": "7791822605971",
-          "eans_asociados": [
-            "7791822605971"
-          ],
-          "producto": "Contenedor Con Tapa Rigolleau Cierre Hermético 660 Ml",
-          "rubro": "Hogar y Bazar > Organización del Hogar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822605971": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7795513049594-lapices-de-colores-filgo-x24-1r457/",
-          "ean": "7795513049594",
-          "eans_asociados": [
-            "7795513049594"
-          ],
-          "producto": "Lápices de Colores x 24 Un Pinto Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795513049594": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822623005-plato-playo-gourmet-11i65/",
-          "ean": "7791822623005",
-          "eans_asociados": [
-            "7791822623005"
-          ],
-          "producto": "Plato Playo Vidrio Gourmet X 1 U - Varios Colores Rigolleau",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822623005": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7798118410141-plato-durax-hondo-fenix-lxplo/",
-          "ean": "7798118410141",
-          "eans_asociados": [
-            "7798118410141"
-          ],
-          "producto": "Plato Hondo Fenix 1un",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798118410141": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7453105014213-rompecabezas-infantil-de-la-selva-24pcs-57055-l4evr/",
-          "ean": "7453105014213",
-          "eans_asociados": [
-            "7453105014213"
-          ],
-          "producto": "Rompecabezas Selva 24pzs. Sebigus",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7453105014213": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7450077064116-set-de-maquillaje-carterita-3330-1jxdy/",
-          "ean": "7450077064116",
-          "eans_asociados": [
-            "7450077064116"
-          ],
-          "producto": "Set de maquillaje Tiny carterita",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077064116": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7798118413333-vaso-durax-coraline-trago-corto-250cc-oyide/",
-          "ean": "7798118413333",
-          "eans_asociados": [
-            "7798118413333"
-          ],
-          "producto": "Vaso De Trago Corto Coraline",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798118413333": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822609016-plato-hondo-antillas-17nz1/",
-          "ean": "7791822609016",
-          "eans_asociados": [
-            "7791822609016"
-          ],
-          "producto": "Plato Hondo Rigolleau Antilla 21cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822609016": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7453105014084-rompecabezas-infantil-mundo-maritimo-24pcs-57054-1wwfq/",
-          "ean": "7453105014084",
-          "eans_asociados": [
-            "7453105014084"
-          ],
-          "producto": "Rompecabezas Marino 24pzs. Sebigus",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7453105014084": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7798118410776-vaso-durax-cobra-350cc-1ml31/",
-          "ean": "7798118410776",
-          "eans_asociados": [
-            "7798118410776"
-          ],
-          "producto": "Vaso Durax cobra 350 cc",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798118410776": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822685591-vaso-barcelona-t-l-370ml-1md1w/",
-          "ean": "7791822685591",
-          "eans_asociados": [
-            "7791822685591"
-          ],
-          "producto": "Vaso De Vidrio Trago Largo Barcelona",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822685591": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7795513049617-lapices-de-colores-filgo-mini-x12-1bysr/",
-          "ean": "7795513049617",
-          "eans_asociados": [
-            "7795513049617"
-          ],
-          "producto": "Lapices Colores X12 Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795513049617": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7453077215175-camioneta-policia-4x4-a-friccion-en-caja-50139-1pa3n/",
-          "ean": "7453077215175",
-          "eans_asociados": [
-            "7453077215175"
-          ],
-          "producto": "Camioneta a fricción de 19 cm modelo 2",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7453077215175": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7891155040903-copa-nadir-barone-champagne-190ml-wmb5d/",
-          "ean": "7891155040903",
-          "eans_asociados": [
-            "7891155040903"
-          ],
-          "producto": "Copa Champagne Transparente Vidrio 190 Ml Nadir",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891155040903": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791231120003-organizador-plastico-starbox-7-5lts-1j8uy/",
-          "ean": "7791231120003",
-          "eans_asociados": [
-            "7791231120003"
-          ],
-          "producto": "Caja Organizadora Starbox 7,5 L",
-          "rubro": "Hogar y Bazar > Organización del Hogar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791231120003": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822388966-vaso-rigolleau-espiral-conyuntura-azul-300ml-193p8/",
-          "ean": "7791822388966",
-          "eans_asociados": [
-            "7791822388966"
-          ],
-          "producto": "Vaso Espiral Coyuntura-s/e",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822388966": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822600631-chopp-rigolleau-holandes-350ml-19p4i/",
-          "ean": "7791822600631",
-          "eans_asociados": [
-            "7791822600631"
-          ],
-          "producto": "Chopp de cerveza holandes 350 cc",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822600631": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laconcepcionera.com.ar/productos/7791822676452-bowl-postre-galaxia-flint-425ml-1dzpe/",
-          "ean": "7791822676452",
-          "eans_asociados": [
-            "7791822676452"
-          ],
-          "producto": "Bowl De Vidrio Galaxia Rigolleau",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822676452": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798100967073",
-          "nombre": "7798100967073 - TIZA ESCOLAR BLANCA FILGO X10 EN BLISTER",
-          "marca": "FILGO",
-          "precio": "587,00",
-          "cat1": "LIBRERÍA",
-          "cat2": "LÁPICES / LAPICERAS / CRAYONES",
-          "imagen": "https://dcdn-us.mitiendanube.com/stores/003/824/316/products/7798100967073-3947b6a40d69caa72f17913229316913-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.laconcepcionera.com.ar/libreria/",
-          "https://www.laconcepcionera.com.ar/libreria/lapices-y-lapiceras/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -207290,6 +207398,369 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "laeditorial.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.laeditorial.com.ar/artistica/4819-craquelador-alba-gel-x-100ml-7796374011003",
+          "ean": "7796374011003",
+          "producto": "Craquelador Universal Gel 100ml",
+          "rubro": "Almacén > Kiosco y Tabaco",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/53457-acuarela-alba-x-12-colores-surtidos-7792833260548",
+          "ean": "7792833260548",
+          "producto": "Acuarela Colores Surtido Alba 12 U",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/48598-agenda-mooving-pocket-sv-spring-2027-7798166461607",
+          "ean": "7798166461607",
+          "eans_asociados": [
+            "7798166461607"
+          ],
+          "producto": "Agenda Pocket Ink-s/e",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798166461607": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/comercial/534-talonario-husares-recibo-chico-7792564019026",
+          "ean": "7792564019026",
+          "eans_asociados": [
+            "7792564019026"
+          ],
+          "producto": "Talonario Husares Ch Recibí",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7792564019026": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/2352-crayon-maped-color-peps-x-24-colores-3154148610137",
+          "ean": "3154148610137",
+          "eans_asociados": [
+            "3154148610137"
+          ],
+          "producto": "Crayones de Cera Maped Color'Peps Triangulares x 24 Un Crayones Cera X 24 Maped Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "3154148610137": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/comercial/43955-abrochadora-maped-essential-pocket-n-10-3154143526112",
+          "ean": "3154143526112",
+          "eans_asociados": [
+            "3154143526112"
+          ],
+          "producto": "Abrochadora N10 Maped",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "3154143526112": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/30092-brillantina-sifap-con-forma-brillo-insuperable-x-5-bolsitas-7792533877572",
+          "ean": "7792533877572",
+          "eans_asociados": [
+            "7792533877572"
+          ],
+          "producto": "Brillantina Con Formas Brillo",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7792533877572": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/50509-caratula-mooving-carta-zombie-infection-7798302930622",
+          "ean": "7798302930622",
+          "eans_asociados": [
+            "7798302930622"
+          ],
+          "producto": "Separadores Escolar Zombie Infection 6 U",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798302930622": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/comercial/47886-perforadora-maped-6-8h-essentials-3154144522113",
+          "ean": "3154144522113",
+          "eans_asociados": [
+            "3154144522113"
+          ],
+          "producto": "Perforadora Maped metal 6/8 H 1 u",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "3154144522113": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/37840-carpeta-mooving-colors-3a-x-40-variados-7798166460099",
+          "ean": "7798166460099",
+          "eans_asociados": [
+            "7798166460099"
+          ],
+          "producto": "Carpeta Escolar N°3",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798166460099": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/62024-lapiz-pizzini-x-12-colores-largos-supermina-7793198571201",
+          "ean": "7793198571201",
+          "eans_asociados": [
+            "7793198571201"
+          ],
+          "producto": "Lápices De Colores Triangulares X 12 Un Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7793198571201": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/comercial/2289-cutter-maped-maxi-18mm-3154140182113",
+          "ean": "3154140182113",
+          "eans_asociados": [
+            "3154140182113"
+          ],
+          "producto": "Cutter Start 18mm Maped",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "3154140182113": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/18-repuesto-exito-x-48-hojas-cuadriculado-7791762486371",
+          "ean": "7791762486371",
+          "eans_asociados": [
+            "7791762486371"
+          ],
+          "producto": "Repuesto Ecologico Exito Cuadriculado Tipo Cuadriculado Ecologico",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7791762486371": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/37322-portamina-pizzini-punta-fija-05-mm-7793198143118",
+          "ean": "7793198143118",
+          "eans_asociados": [
+            "7793198143118"
+          ],
+          "producto": "Lapiz Mecanico Pizzini 0,5 Punta Fija 0,5 S/e 1 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7793198143118": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/artistica/8659-oleo-maped-x-12-colores-3154148640103",
+          "ean": "3154148640103",
+          "eans_asociados": [
+            "3154148640103"
+          ],
+          "producto": "Crayones al Óleo Maped Color'Peps Oil Pastels x 12 Un Crayones Al Oleo - Estuche X 12 Maped Pizzini",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "3154148640103": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.laeditorial.com.ar/escolar/61760-carpeta-mooving-dibujo-n5-quitapesares-7798302935849",
+          "ean": "7798302935849",
+          "eans_asociados": [
+            "7798302935849"
+          ],
+          "producto": "Carpeta Escolar N5 Quitapesares Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798302935849": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7796374011003",
+          "nombre": "Craquelador Alba Gel x 100ml",
+          "marca": "Alba",
+          "precio": "null",
+          "cat1": "Artistica",
+          "cat2": "null",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "https://www.laeditorial.com.ar/artistica"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "holleysfinefoods.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 15,
@@ -209914,347 +210385,6 @@
         "urls_categorias_muestra": [
           "https://marybe.com.ar/es-ar/11-limpieza-del-hogar-limpieza-del-hogar",
           "https://marybe.com.ar/es-ar/bano-y-cocina"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "laeditorial.com.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 15,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Product identifier meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.laeditorial.com.ar/artistica/4819-craquelador-alba-gel-x-100ml-7796374011003",
-          "ean": "7796374011003",
-          "producto": "Craquelador Universal Gel 100ml",
-          "rubro": "Almacén > Kiosco y Tabaco",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/53457-acuarela-alba-x-12-colores-surtidos-7792833260548",
-          "ean": "7792833260548",
-          "producto": "Acuarela Colores Surtido Alba 12 U",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/48598-agenda-mooving-pocket-sv-spring-2027-7798166461607",
-          "ean": "7798166461607",
-          "eans_asociados": [
-            "7798166461607"
-          ],
-          "producto": "Agenda Pocket Ink-s/e",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798166461607": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/comercial/534-talonario-husares-recibo-chico-7792564019026",
-          "ean": "7792564019026",
-          "eans_asociados": [
-            "7792564019026"
-          ],
-          "producto": "Talonario Husares Ch Recibí",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7792564019026": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/2352-crayon-maped-color-peps-x-24-colores-3154148610137",
-          "ean": "3154148610137",
-          "eans_asociados": [
-            "3154148610137"
-          ],
-          "producto": "Crayones de Cera Maped Color'Peps Triangulares x 24 Un Crayones Cera X 24 Maped Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "3154148610137": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/comercial/43955-abrochadora-maped-essential-pocket-n-10-3154143526112",
-          "ean": "3154143526112",
-          "eans_asociados": [
-            "3154143526112"
-          ],
-          "producto": "Abrochadora N10 Maped",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "3154143526112": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/30092-brillantina-sifap-con-forma-brillo-insuperable-x-5-bolsitas-7792533877572",
-          "ean": "7792533877572",
-          "eans_asociados": [
-            "7792533877572"
-          ],
-          "producto": "Brillantina Con Formas Brillo",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7792533877572": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/50509-caratula-mooving-carta-zombie-infection-7798302930622",
-          "ean": "7798302930622",
-          "eans_asociados": [
-            "7798302930622"
-          ],
-          "producto": "Separadores Escolar Zombie Infection 6 U",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798302930622": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/comercial/47886-perforadora-maped-6-8h-essentials-3154144522113",
-          "ean": "3154144522113",
-          "eans_asociados": [
-            "3154144522113"
-          ],
-          "producto": "Perforadora Maped metal 6/8 H 1 u",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "3154144522113": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/37840-carpeta-mooving-colors-3a-x-40-variados-7798166460099",
-          "ean": "7798166460099",
-          "eans_asociados": [
-            "7798166460099"
-          ],
-          "producto": "Carpeta Escolar N°3",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798166460099": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/62024-lapiz-pizzini-x-12-colores-largos-supermina-7793198571201",
-          "ean": "7793198571201",
-          "eans_asociados": [
-            "7793198571201"
-          ],
-          "producto": "Lápices De Colores Triangulares X 12 Un Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7793198571201": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/comercial/2289-cutter-maped-maxi-18mm-3154140182113",
-          "ean": "3154140182113",
-          "eans_asociados": [
-            "3154140182113"
-          ],
-          "producto": "Cutter Start 18mm Maped",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "3154140182113": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/18-repuesto-exito-x-48-hojas-cuadriculado-7791762486371",
-          "ean": "7791762486371",
-          "eans_asociados": [
-            "7791762486371"
-          ],
-          "producto": "Repuesto Ecologico Exito Cuadriculado Tipo Cuadriculado Ecologico",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7791762486371": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/escolar/37322-portamina-pizzini-punta-fija-05-mm-7793198143118",
-          "ean": "7793198143118",
-          "eans_asociados": [
-            "7793198143118"
-          ],
-          "producto": "Lapiz Mecanico Pizzini 0,5 Punta Fija 0,5 S/e 1 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7793198143118": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.laeditorial.com.ar/artistica/8659-oleo-maped-x-12-colores-3154148640103",
-          "ean": "3154148640103",
-          "eans_asociados": [
-            "3154148640103"
-          ],
-          "producto": "Crayones al Óleo Maped Color'Peps Oil Pastels x 12 Un Crayones Al Oleo - Estuche X 12 Maped Pizzini",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "3154148640103": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7796374011003",
-          "nombre": "Craquelador Alba Gel x 100ml",
-          "marca": "Alba",
-          "precio": "null",
-          "cat1": "Artistica",
-          "cat2": "null",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "https://www.laeditorial.com.ar/artistica"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -252472,6 +252602,362 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "acaciadietetica.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://acaciadietetica.com/producto/dulce-de-membrillo-sin-azucar-x-400gr-orieta-copia/",
+          "ean": "7792260639801",
+          "eans_asociados": [
+            "7792260639801"
+          ],
+          "producto": "Dulce De Batata Prodiabet X 400 Grs Light Bja 400 Gr",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792260639801": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://acaciadietetica.com/producto/yerba-mate-con-coco-en-escamas-x-500-grs-god-blees-you/",
+          "ean": "7798318388011",
+          "eans_asociados": [
+            "7798318388011"
+          ],
+          "producto": "Yerba Mate Con Coco En Escamas God Bless You 500 G",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798318388011": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://acaciadietetica.com/producto/chucrut-x-310-gr-cristo-de-los-cerros/",
+          "ean": "7791479000327",
+          "eans_asociados": [
+            "7791479000327"
+          ],
+          "producto": "Pickles Alcaraz Chucrut 310g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791479000327": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://acaciadietetica.com/producto/galletitas-limon-y-amapolas-integra-x-200gr/",
+          "ean": "7798343752146",
+          "eans_asociados": [
+            "7798343752146"
+          ],
+          "producto": "Galletitas Integra Limon Y Amapolas 200gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798343752146": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://acaciadietetica.com/producto/yerba-mate-canarias-edicion-especial-500-grs/",
+          "ean": "7730241003715",
+          "eans_asociados": [
+            "7730241003715"
+          ],
+          "producto": "Yerba mate sin palo Canarias edición especial 500 g",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7730241003715": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://acaciadietetica.com/producto/ghee-manteca-clarificada-entre-nuts-300gr/",
+          "ean": "7798446310137",
+          "eans_asociados": [
+            "7798446310137"
+          ],
+          "producto": "Manteca Clarificada Entrenuts Ghee 300ml",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798446310137": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://acaciadietetica.com/producto/galletitas-integrales-ceral-avena-y-pasas-x-180-gr/",
+          "ean": "7794767789287",
+          "eans_asociados": [
+            "7794767789287"
+          ],
+          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794767789287": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7792260639801",
+          "nombre": "Dulce de Batata sin azucar x 400gr. Orieta",
+          "marca": "Orieta",
+          "precio": "4000",
+          "cat1": "Sin categorizar",
+          "cat2": "",
+          "imagen": "https://acaciadietetica.com/wp-content/uploads/2025/09/batata.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://acaciadietetica.com/categoria-producto/alacena/",
+          "https://acaciadietetica.com/categoria-producto/alacena/aceites-vinagres-y-salsas/",
+          "https://acaciadietetica.com/categoria-producto/freezer/",
+          "https://acaciadietetica.com/categoria-producto/freezer/carne-vegetal/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "lepanemrosario.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://lepanemrosario.com.ar/productos/wakas-risoni-de-zanahoria-7798031470574/",
+          "ean": "7798031470574",
+          "producto": "Pasta risoni alubias arroz zanahoria Wakas 300 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/harina-de-lentejas-dicomere-7793323004970/",
+          "ean": "7793323004970",
+          "eans_asociados": [
+            "7793323004970"
+          ],
+          "producto": "Harina De Lentejas Dicomere Sin Tacc 450g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793323004970": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/sr-kefir-sabor-original-7798366550019/",
+          "ean": "7798366550019",
+          "eans_asociados": [
+            "7798366550019"
+          ],
+          "producto": "Jugo Original 870 Ml Sr. Kéfir",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798366550019": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/galletitas-smams-chocolate-7798181510014/",
+          "ean": "7798181510014",
+          "eans_asociados": [
+            "7798181510014"
+          ],
+          "producto": "Galletitas de chocolate Smams rellenas 105 g. sin TACC",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798181510014": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/fideos-de-arroz-tradicional-fino-soyarroz-300-gr-7798094170268/",
+          "ean": "7798094170268",
+          "eans_asociados": [
+            "7798094170268"
+          ],
+          "producto": "Fideos Soyarroz sin TACC arroz 300 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798094170268": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/aceite-de-oliva-organico-zuelo-500ml-7791728242720/",
+          "ean": "7791728242720",
+          "eans_asociados": [
+            "7791728242720"
+          ],
+          "producto": "Aceite de oliva Zuelo extra virgen orgánico en botella 500 cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791728242720": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/galletitas-integrales-de-avena-y-pasas-ceral-7794767789287/",
+          "ean": "7794767789287",
+          "eans_asociados": [
+            "7794767789287"
+          ],
+          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794767789287": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798031470574",
+          "nombre": "WAKAS RISONI DE ZANAHORIA",
+          "marca": "WAKAS",
+          "precio": "6500",
+          "cat1": "Alacena",
+          "cat2": "Arroces y pastas secas",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/008/173/726/products/caja-de-risoni-con-zanahoria-y-proteana-64395b94174bb376d117968750245777-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://lepanemrosario.com.ar/almacen1/",
+          "https://lepanemrosario.com.ar/almacen1/arroces-hzn6a/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "icbc.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 6,
@@ -253911,165 +254397,6 @@
           "/shop/cuidado-del-adulto-PC13363",
           "/shop/electro-PC13218",
           "/shop/hogar-PC13344"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "acaciadietetica.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://acaciadietetica.com/producto/dulce-de-membrillo-sin-azucar-x-400gr-orieta-copia/",
-          "ean": "7792260639801",
-          "eans_asociados": [
-            "7792260639801"
-          ],
-          "producto": "Dulce De Batata Prodiabet X 400 Grs Light Bja 400 Gr",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792260639801": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://acaciadietetica.com/producto/yerba-mate-con-coco-en-escamas-x-500-grs-god-blees-you/",
-          "ean": "7798318388011",
-          "eans_asociados": [
-            "7798318388011"
-          ],
-          "producto": "Yerba Mate Con Coco En Escamas God Bless You 500 G",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798318388011": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://acaciadietetica.com/producto/chucrut-x-310-gr-cristo-de-los-cerros/",
-          "ean": "7791479000327",
-          "eans_asociados": [
-            "7791479000327"
-          ],
-          "producto": "Pickles Alcaraz Chucrut 310g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791479000327": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://acaciadietetica.com/producto/galletitas-limon-y-amapolas-integra-x-200gr/",
-          "ean": "7798343752146",
-          "eans_asociados": [
-            "7798343752146"
-          ],
-          "producto": "Galletitas Integra Limon Y Amapolas 200gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798343752146": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://acaciadietetica.com/producto/yerba-mate-canarias-edicion-especial-500-grs/",
-          "ean": "7730241003715",
-          "eans_asociados": [
-            "7730241003715"
-          ],
-          "producto": "Yerba mate sin palo Canarias edición especial 500 g",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7730241003715": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://acaciadietetica.com/producto/ghee-manteca-clarificada-entre-nuts-300gr/",
-          "ean": "7798446310137",
-          "eans_asociados": [
-            "7798446310137"
-          ],
-          "producto": "Manteca Clarificada Entrenuts Ghee 300ml",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798446310137": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7792260639801",
-          "nombre": "Dulce de Batata sin azucar x 400gr. Orieta",
-          "marca": "Orieta",
-          "precio": "4000",
-          "cat1": "Sin categorizar",
-          "cat2": "",
-          "imagen": "https://acaciadietetica.com/wp-content/uploads/2025/09/batata.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://acaciadietetica.com/categoria-producto/alacena/",
-          "https://acaciadietetica.com/categoria-producto/alacena/aceites-vinagres-y-salsas/",
-          "https://acaciadietetica.com/categoria-producto/freezer/",
-          "https://acaciadietetica.com/categoria-producto/freezer/carne-vegetal/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -255845,160 +256172,6 @@
         "urls_categorias_muestra": [
           "https://www.bmimport.com.ar/organizacion/",
           "https://www.bmimport.com.ar/organizacion/linea-moolti/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "lepanemrosario.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://lepanemrosario.com.ar/productos/wakas-risoni-de-zanahoria-7798031470574/",
-          "ean": "7798031470574",
-          "producto": "Pasta risoni alubias arroz zanahoria Wakas 300 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/harina-de-lentejas-dicomere-7793323004970/",
-          "ean": "7793323004970",
-          "eans_asociados": [
-            "7793323004970"
-          ],
-          "producto": "Harina De Lentejas Dicomere Sin Tacc 450g",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793323004970": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/sr-kefir-sabor-original-7798366550019/",
-          "ean": "7798366550019",
-          "eans_asociados": [
-            "7798366550019"
-          ],
-          "producto": "Jugo Original 870 Ml Sr. Kéfir",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798366550019": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/galletitas-smams-chocolate-7798181510014/",
-          "ean": "7798181510014",
-          "eans_asociados": [
-            "7798181510014"
-          ],
-          "producto": "Galletitas de chocolate Smams rellenas 105 g. sin TACC",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798181510014": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/fideos-de-arroz-tradicional-fino-soyarroz-300-gr-7798094170268/",
-          "ean": "7798094170268",
-          "eans_asociados": [
-            "7798094170268"
-          ],
-          "producto": "Fideos Soyarroz sin TACC arroz 300 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798094170268": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/aceite-de-oliva-organico-zuelo-500ml-7791728242720/",
-          "ean": "7791728242720",
-          "eans_asociados": [
-            "7791728242720"
-          ],
-          "producto": "Aceite de oliva Zuelo extra virgen orgánico en botella 500 cc",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791728242720": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798031470574",
-          "nombre": "WAKAS RISONI DE ZANAHORIA",
-          "marca": "WAKAS",
-          "precio": "6500",
-          "cat1": "Alacena",
-          "cat2": "Arroces y pastas secas",
-          "imagen": "https://dcdn-us.mitiendanube.com/stores/008/173/726/products/caja-de-risoni-con-zanahoria-y-proteana-64395b94174bb376d117968750245777-480-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://lepanemrosario.com.ar/almacen1/",
-          "https://lepanemrosario.com.ar/almacen1/arroces-hzn6a/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -258004,6 +258177,152 @@
         },
         "urls_categorias_muestra": [
           "/on/demandware.store/Sites-YPF-Site/default/Search-Show?cgid=all-prisma-categories"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "santetiendadealimentosreales.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.santetiendadealimentosreales.com/chips-de-papas-y-sal-marina-x-80-grs-gauchitas",
+          "ean": "7793126001954",
+          "producto": "Papas fritas Gauchitas con sal marina 80 grs",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.santetiendadealimentosreales.com/barrita-proteica-vegana-sabor-salted-caramel-not-co",
+          "ean": "7798342151827",
+          "eans_asociados": [
+            "7798342151827"
+          ],
+          "producto": "Barra proteica Not Protein almond salted 45 grs",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798342151827": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.santetiendadealimentosreales.com/barrita-proteica-de-arandanos-y-jengibre-sin-tacc-barra-brava",
+          "ean": "7798424300099",
+          "eans_asociados": [
+            "7798424300099"
+          ],
+          "producto": "Barra proteica Brava de chocolate y arándanos 45 grs",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798424300099": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.santetiendadealimentosreales.com/index.php?product_id=2453&route=product%2Fproduct",
+          "ean": "7798327950032",
+          "eans_asociados": [
+            "7798327950032"
+          ],
+          "producto": "Yogur Entero Con Pulpa De Fruta 160 Gr Familia Beaudroit",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327950032": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.santetiendadealimentosreales.com/barritas-proteicas-naranja-bnb",
+          "ean": "7798040465127",
+          "eans_asociados": [
+            "7798040465127"
+          ],
+          "producto": "Barrita Bnb B3st! Protein Naranja 60g",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798040465127": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.santetiendadealimentosreales.com/galletitas-integrales-de-avena-y-pasas-sin-azucar-x-180-grs-ceral",
+          "ean": "7794767789287",
+          "eans_asociados": [
+            "7794767789287"
+          ],
+          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794767789287": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7793126001954",
+          "nombre": "Chips De Papas Y Sal Marina X 80 Grs Gauchitas",
+          "marca": "Gauchitas",
+          "precio": "3817.01",
+          "cat1": "",
+          "cat2": "",
+          "imagen": "https://www.santetiendadealimentosreales.com/image/cache/catalog/tienda/aplv/gauchitas-papas-salmarina1-6529bf4c86f00f1d0f15897275312384-640-0-1-1920x1080.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.santetiendadealimentosreales.com/index.php?route=product/category&path=1000000_102"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -260796,131 +261115,6 @@
           "https://farmaciashospitalitaliano.com.ar/cuidado-personal/",
           "https://farmaciashospitalitaliano.com.ar/cuidado-personal/cuidado-facial/",
           "https://farmaciashospitalitaliano.com.ar/cuidado-personal/productos-basicos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "santetiendadealimentosreales.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.santetiendadealimentosreales.com/chips-de-papas-y-sal-marina-x-80-grs-gauchitas",
-          "ean": "7793126001954",
-          "producto": "Papas fritas Gauchitas con sal marina 80 grs",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.santetiendadealimentosreales.com/barrita-proteica-vegana-sabor-salted-caramel-not-co",
-          "ean": "7798342151827",
-          "eans_asociados": [
-            "7798342151827"
-          ],
-          "producto": "Barra proteica Not Protein almond salted 45 grs",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798342151827": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.santetiendadealimentosreales.com/barrita-proteica-de-arandanos-y-jengibre-sin-tacc-barra-brava",
-          "ean": "7798424300099",
-          "eans_asociados": [
-            "7798424300099"
-          ],
-          "producto": "Barra proteica Brava de chocolate y arándanos 45 grs",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798424300099": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.santetiendadealimentosreales.com/index.php?product_id=2453&route=product%2Fproduct",
-          "ean": "7798327950032",
-          "eans_asociados": [
-            "7798327950032"
-          ],
-          "producto": "Yogur Entero Con Pulpa De Fruta 160 Gr Familia Beaudroit",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798327950032": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.santetiendadealimentosreales.com/barritas-proteicas-naranja-bnb",
-          "ean": "7798040465127",
-          "eans_asociados": [
-            "7798040465127"
-          ],
-          "producto": "Barrita Bnb B3st! Protein Naranja 60g",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798040465127": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7793126001954",
-          "nombre": "Chips De Papas Y Sal Marina X 80 Grs Gauchitas",
-          "marca": "Gauchitas",
-          "precio": "3817.01",
-          "cat1": "",
-          "cat2": "",
-          "imagen": "https://www.santetiendadealimentosreales.com/image/cache/catalog/tienda/aplv/gauchitas-papas-salmarina1-6529bf4c86f00f1d0f15897275312384-640-0-1-1920x1080.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.santetiendadealimentosreales.com/index.php?route=product/category&path=1000000_102"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -878942,6 +879136,380 @@
       "evidencia_ean": {
         "7792951009708": {
           "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://peluffo.ar/escolar/6002-carpeta-no5-con-cordon-licencia-quitapesares-7798302935849.html",
+      "dominio": "peluffo.ar",
+      "dominio_raiz": "peluffo.ar",
+      "ean_buscado": "7798302935849",
+      "producto_referencia": "Carpeta Escolar N5 Quitapesares Mooving",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798302935849"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798302935849",
+          "producto": "Carpeta Escolar N5 Quitapesares Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798302935849": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.laeditorial.com.ar/escolar/61760-carpeta-mooving-dibujo-n5-quitapesares-7798302935849",
+      "dominio": "www.laeditorial.com.ar",
+      "dominio_raiz": "laeditorial.com.ar",
+      "ean_buscado": "7798302935849",
+      "producto_referencia": "Carpeta Escolar N5 Quitapesares Mooving",
+      "rubro": "Librería y Papelería > Cuadernos y Papelería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798302935849"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798302935849",
+          "producto": "Carpeta Escolar N5 Quitapesares Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798302935849": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cordoba.dipa.ar/blancos/42594-killka-sauvignon-blanc-750cc-7798074862756.html",
+      "dominio": "cordoba.dipa.ar",
+      "dominio_raiz": "dipa.ar",
+      "ean_buscado": "7798074862756",
+      "producto_referencia": "Vino blanco Sauvignon Blanc Killka 750 ml",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798074862756"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798074862756",
+          "producto": "Vino blanco Sauvignon Blanc Killka 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798074862756": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://rosario.dipa.ar/vinos/42594-killka-sauvignon-blanc-750cc-7798074862756.html",
+      "dominio": "rosario.dipa.ar",
+      "dominio_raiz": "dipa.ar",
+      "ean_buscado": "7798074862756",
+      "producto_referencia": "Vino blanco Sauvignon Blanc Killka 750 ml",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798074862756"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798074862756",
+          "producto": "Vino blanco Sauvignon Blanc Killka 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798074862756": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.laconcepcionera.com.ar/productos/7791231494005-organizador-plastico-starbox-23-5lts-5rik3/",
+      "dominio": "www.laconcepcionera.com.ar",
+      "dominio_raiz": "laconcepcionera.com.ar",
+      "ean_buscado": "7791231494005",
+      "producto_referencia": "Starbox 23,5l Surt",
+      "rubro": "Hogar y Bazar > Organización del Hogar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791231494005"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791231494005",
+          "producto": "Starbox 23,5l Surt",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791231494005": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://lepanemrosario.com.ar/productos/galletitas-integrales-de-avena-y-pasas-ceral-7794767789287/",
+      "dominio": "lepanemrosario.com.ar",
+      "dominio_raiz": "lepanemrosario.com.ar",
+      "ean_buscado": "7794767789287",
+      "producto_referencia": "Galletitas integral Ceral de avena y pasas 180 g",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794767789287"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794767789287",
+          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794767789287": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.santetiendadealimentosreales.com/galletitas-integrales-de-avena-y-pasas-sin-azucar-x-180-grs-ceral",
+      "dominio": "www.santetiendadealimentosreales.com",
+      "dominio_raiz": "santetiendadealimentosreales.com",
+      "ean_buscado": "7794767789287",
+      "producto_referencia": "Galletitas integral Ceral de avena y pasas 180 g",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794767789287"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794767789287",
+          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794767789287": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/galletitas-ceral-avena-y-pasas-180g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7794767789287",
+      "producto_referencia": "Galletitas integral Ceral de avena y pasas 180 g",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794767789287"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794767789287",
+          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794767789287": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://acaciadietetica.com/producto/galletitas-integrales-ceral-avena-y-pasas-x-180-gr/",
+      "dominio": "acaciadietetica.com",
+      "dominio_raiz": "acaciadietetica.com",
+      "ean_buscado": "7794767789287",
+      "producto_referencia": "Galletitas integral Ceral de avena y pasas 180 g",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794767789287"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794767789287",
+          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794767789287": {
+          "method": "structured_product_identifier",
           "confidence": "high"
         }
       }
