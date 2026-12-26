@@ -18,6 +18,7 @@ from core.memoria_evolutiva import (
     guardar_progreso,
     motivo_revalidacion_cuarentena,
     registrar_revalidacion_scraper_cuarentena,
+    reservar_cupo_revalidacion_cuarentena,
     reservar_cupo_revalidacion_saltado,
     registrar_revalidacion_scraper_saltado,
 )
@@ -359,10 +360,6 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
 
     mapa_mercados = cargar_mapa_mercados(remoto=True)
     fingerprint_motor = calcular_fingerprint_motor_scrapers()
-    revalidaciones_cuarentena_restantes = max(
-        0, int(MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW)
-    )
-
     cambio_progreso = False
     resultado = {
         "validados": 0,
@@ -413,10 +410,6 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
                 resultado["en_cuarentena"] += 1
                 continue
             _retirar_de_cola(dominio)
-            if revalidaciones_cuarentena_restantes <= 0:
-                resultado["en_cuarentena"] += 1
-                continue
-
             ruta_scraper = os.path.join(
                 os.path.abspath(OUT_DIR),
                 f"scraper_{slug_dominio(dominio)}.py",
@@ -448,6 +441,13 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
                 resultado["en_cuarentena"] += 1
                 continue
 
+            if not reservar_cupo_revalidacion_cuarentena(
+                progreso,
+                limite=MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW,
+            ):
+                resultado["en_cuarentena"] += 1
+                continue
+
             saltado_duplicado = dominio in saltados
             historico = registrar_revalidacion_scraper_cuarentena(
                 progreso,
@@ -462,7 +462,6 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
             dominios_cuarentena.discard(dominio)
             saltados.discard(dominio)
             cambio_progreso = True
-            revalidaciones_cuarentena_restantes -= 1
             resultado["revalidaciones_por_motor"] += 1
             if saltado_duplicado:
                 resultado["revalidaciones_saltados"] += 1
