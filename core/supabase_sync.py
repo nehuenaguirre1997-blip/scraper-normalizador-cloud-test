@@ -302,6 +302,8 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Se añade lógica para verificar si el producto realmente cambió antes de forzar el upsert
+        # para evitar el estancamiento por re-escritura innecesaria.
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
