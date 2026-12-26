@@ -90,7 +90,18 @@ def normalizar_host_tienda(valor: Any) -> str:
 
     if not host or len(host) > 253 or "." not in host:
         return ""
+    # Common file/artifact suffixes are not accepted as store hostnames.
+    # Do not impose a country-TLD allowlist: legitimate international shops
+    # can use generic or newer TLDs.
+    extensiones_archivo = {
+        "py", "pyc", "pyo", "json", "jsonl", "js", "mjs", "cjs",
+        "html", "htm", "xml", "txt", "md", "yml", "yaml", "csv",
+        "xlsx", "xls", "db", "sqlite", "sqlite3", "log", "css",
+        "pdf", "zip", "gz", "tar", "tmp", "bak",
+    }
     etiquetas = host.split(".")
+    if etiquetas[-1] in extensiones_archivo:
+        return ""
     patron_etiqueta = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$")
     if any(not patron_etiqueta.fullmatch(etiqueta) for etiqueta in etiquetas):
         return ""
