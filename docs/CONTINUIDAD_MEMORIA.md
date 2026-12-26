@@ -234,3 +234,18 @@ La rama `fix/runtime-block-external-share-links` introduce una defensa en profun
 - La lista de archivos del fingerprint de motor incluye `core/scraper_url_policy.py`, por lo que una variación futura de esta política activa revalidación controlada de cuarentenas.
 
 Las pruebas cubren dominios/subdominios, límites DNS, enlaces HTML legítimos y bloqueo de red sin invocar el destino externo. La corrección aún debe superar CI antes de fusionarse y su efecto en producción debe validarse con una nueva telemetría: solicitudes a WhatsApp/redes bloqueadas, cola acotada y productos válidos nuevos confirmados.
+
+
+## 13. Límite mínimo de frecuencia HTTP en el runtime
+
+El artefacto del workflow #1163 registró que `scraper_autoserviciosantaana_com_ar.py` inició con `delay=0.45` y redujo su espera hasta `0.06` segundos tras respuestas HTTP exitosas, pese a la política del generador que prohíbe bajar de `0.75` segundos en el rastreo completo. La cola local alcanzó 80.000 URLs y todas las solicitudes observadas pertenecían al dominio de la tienda; no debe atribuirse esa cola al tráfico de WhatsApp.
+
+La rama `fix/runtime-min-http-interval` agrega un límite independiente del scraper generado en `core/scraper_runner.py`:
+
+- Por defecto garantiza al menos 0,75 s entre envíos HTTP reales por proceso.
+- Se configura mediante `SCRAPER_MIN_HTTP_INTERVAL_SECONDS`, limitado entre 0 y 10 s.
+- Las solicitudes bloqueadas por la política social no consumen el intervalo porque no salen a la red.
+- La telemetría registra `rate_limit_wait_seconds`, el mínimo configurado y el tiempo total agregado de espera.
+- Una prueba con reloj simulado demuestra que el runtime aplica el intervalo aunque el scraper generado indique un delay inferior.
+
+El límite evita la aceleración por debajo de la política; no resuelve por sí solo la expansión de URLs internas que llenó la cola de AutoServicios Santa Ana. Esa expansión debe investigarse de forma separada revisando el sitemap, los parámetros conservados por `normalizar_url`, la deduplicación y el origen de URLs nuevas.
