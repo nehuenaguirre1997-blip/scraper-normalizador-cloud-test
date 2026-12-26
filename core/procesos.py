@@ -248,6 +248,11 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
         if respetar_tope and len(registrados) >= MAX_PROCESOS_SIMULTANEOS:
             return False
 
+        # Forzar validación de crecimiento antes de lanzar nueva corrida
+        if not _verificar_potencial_crecimiento(dom_clean):
+             print(f"[SCRAPER SKIP] {dom_clean}: sin potencial de crecimiento detectado.", flush=True)
+             return False
+
         try:
             urls_reiniciadas = reiniciar_historial_urls_para_corrida(final_db)
         except Exception as exc:
