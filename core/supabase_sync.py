@@ -123,12 +123,15 @@ def obtener_cliente_supabase() -> Optional[Client]:
     return _CLIENTE_SB
 
 
-def obtener_estadisticas_supabase() -> Dict[str, int]:
-    persistidas = obtener_metricas_corrida().get("supabase", {})
+def obtener_estadisticas_supabase() -> Dict[str, Any]:
+    metricas = obtener_metricas_corrida()
+    persistidas = metricas.get("supabase", {})
     return {
         "filas_subidas": int(persistidas.get("filas_subidas", 0)),
         "filas_repetidas": int(persistidas.get("filas_repetidas", 0)),
         "lotes_enviados": int(persistidas.get("lotes_enviados", 0)),
+        "scraping": dict(metricas.get("scraping", {})),
+        "catalogo": dict(metricas.get("catalogo", {})),
     }
 
 
@@ -231,6 +234,34 @@ def _asegurar_columna_sync(conn: sqlite3.Connection) -> None:
             PRIMARY KEY (ean, mercado, dominio_origen)
         )
     """)
+    conn.execute("""
+        CREATE TABLE IF NOT EXISTS auditoria_productos_sync (
+            rowid_producto INTEGER PRIMARY KEY,
+            ean TEXT NOT NULL DEFAULT '',
+            estado_catalogo TEXT NOT NULL,
+            estado_observacion TEXT NOT NULL,
+            motivos_json TEXT NOT NULL DEFAULT '[]',
+            actualizado_en TEXT NOT NULL
+        )
+    """)
+    conn.execute("""
+        CREATE INDEX IF NOT EXISTS idx_auditoria_productos_sync_catalogo
+        ON auditoria_productos_sync (estado_catalogo)
+    """)
+    # El flag histórico solo indicaba que la fila fue procesada; no probaba
+    # que hubiera sido incorporada al catálogo remoto.
+    conn.execute(
+        """
+        INSERT OR IGNORE INTO auditoria_productos_sync
+            (rowid_producto, ean, estado_catalogo, estado_observacion, motivos_json, actualizado_en)
+        SELECT rowid, COALESCE(ean, ''),
+            CASE WHEN COALESCE(sincronizado_supabase, 0) = 1
+                 THEN 'LEGACY_PROCESADO_SIN_DETALLE' ELSE 'PENDIENTE' END,
+            'LEGACY_SIN_DETALLE', '[]', ?
+        FROM productos
+        """,
+        (datetime.now(timezone.utc).isoformat(),),
+    )
     conn.commit()
 
 
@@ -308,7 +339,87 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
         [(ahora, *clave) for clave in claves],
     )
     conn.commit()
+    try:
+        incrementar_metricas_corrida(
+            "catalogo", {"observaciones_sincronizadas": len(payloads)}
+        )
+    except Exception as exc:
+        print(
+            f"[METRICAS] No se pudieron contar observaciones sincronizadas: {str(exc)[:140]}",
+            flush=True,
+        )
     return len(payloads)
+
+
+def _guardar_auditoria_producto_sync(
+    conn: sqlite3.Connection,
+    rowid_producto: int,
+    ean: Any,
+    estado_catalogo: str,
+    estado_observacion: str,
+    motivos: Optional[List[str]] = None,
+) -> None:
+    conn.execute(
+        """
+        INSERT INTO auditoria_productos_sync
+            (rowid_producto, ean, estado_catalogo, estado_observacion, motivos_json, actualizado_en)
+        VALUES (?, ?, ?, ?, ?, ?)
+        ON CONFLICT(rowid_producto) DO UPDATE SET
+            ean = excluded.ean,
+            estado_catalogo = excluded.estado_catalogo,
+            estado_observacion = excluded.estado_observacion,
+            motivos_json = excluded.motivos_json,
+            actualizado_en = excluded.actualizado_en
+        """,
+        (
+            int(rowid_producto), str(ean or ""), str(estado_catalogo or "PENDIENTE"),
+            str(estado_observacion or "PENDIENTE"),
+            json.dumps(list(motivos or []), ensure_ascii=False),
+            datetime.now(timezone.utc).isoformat(),
+        ),
+    )
+
+
+def _obtener_estado_observacion_local(
+    conn: sqlite3.Connection, ean: Any, mercado: Any, dominio_origen: Any
+) -> str:
+    fila = conn.execute(
+        """
+        SELECT estado FROM observaciones_mercado_pendientes
+        WHERE ean = ? AND mercado = ? AND dominio_origen = ?
+        """,
+        (str(ean or ""), str(mercado or "UNKNOWN"), str(dominio_origen or "UNKNOWN")),
+    ).fetchone()
+    return str(fila[0]) if fila else "NO_APLICA"
+
+
+def _verificar_eans_en_supabase(sb: Client, eans: List[str]) -> set[str]:
+    """Lee de vuelta EANs después del upsert: solo los visibles cuentan como confirmados."""
+    verificados: set[str] = set()
+    if not eans:
+        return verificados
+    tam_lote = max(1, SUPABASE_BATCH_SIZE)
+    for inicio in range(0, len(eans), tam_lote):
+        lote = eans[inicio:inicio + tam_lote]
+        respuesta = (
+            sb.table(SUPABASE_TABLA_PRODUCTOS).select("ean").in_("ean", lote).execute()
+        )
+        for fila in respuesta.data or []:
+            ean = str(fila.get("ean") or "").strip()
+            if ean:
+                verificados.add(ean)
+    return verificados
+
+
+def _estado_observacion_auditoria(estado_local: str) -> str:
+    return {
+        "SINCRONIZADA": "SINCRONIZADA",
+        "PENDIENTE": "PENDIENTE",
+        "REVISION": "REVISION",
+        "RECHAZADO_CALIDAD": "RECHAZADA_CALIDAD",
+        "RECHAZADO_CALIDAD_GEMINI": "RECHAZADA_CALIDAD",
+        "REVISION_GEMINI": "REVISION",
+    }.get(estado_local, "NO_APLICA")
 
 
 def _resolver_dominio_tienda(tienda: str, mapa_slugs: Optional[Dict[str, str]] = None) -> str:
