@@ -388,8 +388,6 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
                 cola_actual = [d for d in cola_actual if d != dominio]
                 cola_normalizada.discard(dominio)
                 cambio_progreso = True
-                resultado["en_cuarentena"] += 1
-                continue
             if revalidaciones_restantes <= 0:
                 resultado["en_cuarentena"] += 1
                 continue
