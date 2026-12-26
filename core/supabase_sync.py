@@ -1034,6 +1034,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
             if tienda_norm and _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] >= umbral_tienda:
                 _REPETIDOS_PROPIOS_CONSECUTIVOS[tienda_norm] = 0
                 if permitir_rotacion:
+                    _reconciliar_intentos_sync(sb, conn, db_path)
                     conn.close()
                     conn = None
                     _rotar_tienda_repetida(tienda_norm, umbral_tienda)
@@ -1046,6 +1047,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                 )
 
         if conn is not None:
+            _reconciliar_intentos_sync(sb, conn, db_path)
             conn.close()
     except Exception as e:
         if isinstance(e, sqlite3.Error):
@@ -1088,6 +1090,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                             rowids_ok,
                         )
                     conn.commit()
+                _reconciliar_intentos_sync(sb, conn, db_path)
             except Exception as audit_exc:
                 print(
                     f"[AUDITORIA SYNC] No se pudo persistir el resultado del fallo: "
