@@ -400,6 +400,224 @@ def _verificar_eans_en_supabase(sb: Client, eans: List[str]) -> set[str]:
     return verificados
 
 
+def _reconciliar_intentos_sync(
+    sb: Client,
+    conn: sqlite3.Connection,
+    db_path: str,
+) -> Dict[str, int]:
+    """
+    Reconcilia rangos rowid de intentos contra la auditoría local de sync.
+
+    Solo marca COMPLETE cuando todos los rowids esperados tienen un resultado
+    persistido y sus decisiones están confirmadas por el marcador de sync. Los
+    conteos de intentos parciales son provisionales; los consumidores de
+    aprendizaje deben usar new_unique_ean_confirmed solo con sync_status COMPLETE.
+    """
+    resultado = {
+        "intentos_encontrados": 0,
+        "intentos_completados": 0,
+        "intentos_parciales": 0,
+        "intentos_no_atribuibles": 0,
+    }
+    db_key = os.path.basename(os.path.abspath(db_path))
+    try:
+        respuesta = (
+            sb.table("scraper_attempts")
+            .select(
+                "attempt_id,rowid_start,rowid_end,rows_evaluated,sync_status"
+            )
+            .eq("db_key", db_key)
+            .in_("sync_status", ["PENDING", "PARTIAL"])
+            .execute()
+        )
+        intentos = respuesta.data or []
+    except Exception as exc:
+        print(
+            f"[SCRAPER ATTEMPTS] No se pudieron leer intentos pendientes de "
+            f"{db_key}: {type(exc).__name__}: {str(exc)[:180]}",
+            flush=True,
+        )
+        return resultado
+
+    resultado["intentos_encontrados"] = len(intentos)
+    for intento in intentos:
+        attempt_id = str(intento.get("attempt_id") or "").strip()
+        esperado = intento.get("rows_evaluated")
+        rowid_start = intento.get("rowid_start")
+        rowid_end = intento.get("rowid_end")
+
+        if (
+            not attempt_id
+            or not isinstance(esperado, int)
+            or isinstance(esperado, bool)
+            or esperado <= 0
+            or not isinstance(rowid_start, int)
+            or isinstance(rowid_start, bool)
+            or not isinstance(rowid_end, int)
+            or isinstance(rowid_end, bool)
+            or rowid_end < rowid_start
+        ):
+            estado_final = "UNATTRIBUTED"
+            update = {
+                "sync_status": estado_final,
+                "sync_completed_at": datetime.now(timezone.utc).isoformat(),
+                "new_unique_ean_confirmed": None,
+                "products_updated_confirmed": None,
+                "products_existing_no_change": None,
+                "products_quality_rejected": None,
+                "products_market_review": None,
+                "products_out_of_market": None,
+                "products_sync_errors": None,
+            }
+        else:
+            try:
+                agregado = conn.execute(
+                    """
+                    SELECT
+                        COUNT(p.rowid) AS total_rows,
+                        COUNT(a.rowid_producto) AS audited_rows,
+                        COALESCE(SUM(
+                            CASE WHEN COALESCE(p.sincronizado_supabase, 0) = 0
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS unresolved_rows,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'NUEVO'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS new_confirmed,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'ACTUALIZADO'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS updated_confirmed,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'EXISTENTE'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS existing_no_change,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'RECHAZADO_CALIDAD'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS quality_rejected,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'REVISION_MERCADO'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS market_review,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'FUERA_MERCADO'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS out_of_market,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'ERROR_SYNC'
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS sync_errors,
+                        COALESCE(SUM(
+                            CASE WHEN a.rowid_producto IS NULL
+                                      OR a.estado_catalogo = 'PENDIENTE'
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS unaudited_rows
+                    FROM productos AS p
+                    LEFT JOIN auditoria_productos_sync AS a
+                      ON a.rowid_producto = p.rowid
+                    WHERE p.rowid BETWEEN ? AND ?
+                    """,
+                    (int(rowid_start), int(rowid_end)),
+                ).fetchone()
+            except sqlite3.Error as exc:
+                print(
+                    f"[SCRAPER ATTEMPTS] No se pudo reconciliar {attempt_id} "
+                    f"en {db_key}: {type(exc).__name__}: {str(exc)[:180]}",
+                    flush=True,
+                )
+                continue
+
+            total_rows = int(agregado[0] or 0)
+            audited_rows = int(agregado[1] or 0)
+            unresolved_rows = int(agregado[2] or 0)
+            new_confirmed = int(agregado[3] or 0)
+            updated_confirmed = int(agregado[4] or 0)
+            existing_no_change = int(agregado[5] or 0)
+            quality_rejected = int(agregado[6] or 0)
+            market_review = int(agregado[7] or 0)
+            out_of_market = int(agregado[8] or 0)
+            sync_errors = int(agregado[9] or 0)
+            unaudited_rows = int(agregado[10] or 0)
+
+            if total_rows != esperado:
+                estado_final = "UNATTRIBUTED"
+                update = {
+                    "sync_status": estado_final,
+                    "sync_completed_at": datetime.now(timezone.utc).isoformat(),
+                    "new_unique_ean_confirmed": None,
+                    "products_updated_confirmed": None,
+                    "products_existing_no_change": None,
+                    "products_quality_rejected": None,
+                    "products_market_review": None,
+                    "products_out_of_market": None,
+                    "products_sync_errors": sync_errors,
+                    "error_text": (
+                        f"ROWID_RANGE_MISMATCH expected={esperado} actual={total_rows} "
+                        f"audited={audited_rows} db={db_key} range={rowid_start}:{rowid_end}"
+                    )[:1200],
+                }
+            else:
+                completo = (
+                    audited_rows == esperado
+                    and unaudited_rows == 0
+                    and unresolved_rows == 0
+                )
+                estado_final = "COMPLETE" if completo else "PARTIAL"
+                update = {
+                    "sync_status": estado_final,
+                    "sync_completed_at": (
+                        datetime.now(timezone.utc).isoformat() if completo else None
+                    ),
+                    "new_unique_ean_confirmed": new_confirmed,
+                    "products_updated_confirmed": updated_confirmed,
+                    "products_existing_no_change": existing_no_change,
+                    "products_quality_rejected": quality_rejected,
+                    "products_market_review": market_review,
+                    "products_out_of_market": out_of_market,
+                    "products_sync_errors": sync_errors,
+                    "error_text": None if completo else (
+                        f"SYNC_PENDING unresolved={unresolved_rows} unaudited={unaudited_rows} "
+                        f"errors={sync_errors} expected={esperado}"
+                    )[:1200],
+                }
+
+        try:
+            sb.table("scraper_attempts").update(update).eq(
+                "attempt_id", attempt_id
+            ).execute()
+        except Exception as exc:
+            print(
+                f"[SCRAPER ATTEMPTS] No se pudo actualizar {attempt_id}: "
+                f"{type(exc).__name__}: {str(exc)[:180]}",
+                flush=True,
+            )
+            continue
+
+        if estado_final == "COMPLETE":
+            resultado["intentos_completados"] += 1
+        elif estado_final == "PARTIAL":
+            resultado["intentos_parciales"] += 1
+        else:
+            resultado["intentos_no_atribuibles"] += 1
+
+    if resultado["intentos_encontrados"]:
+        print(
+            f"[SCRAPER ATTEMPTS] {db_key} | reconciliados="
+            f"{resultado['intentos_completados']} completos / "
+            f"{resultado['intentos_parciales']} parciales / "
+            f"{resultado['intentos_no_atribuibles']} no atribuibles.",
+            flush=True,
+        )
+    return resultado
+
+
 def _estado_observacion_auditoria(estado_local: str) -> str:
     return {
         "SINCRONIZADA": "SINCRONIZADA",
