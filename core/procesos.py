@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -226,6 +227,28 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
     if not os.path.exists(ruta_py):
         return False
 
+    # Only attach the candidate produced by the smoke test when it still
+    # describes the exact scraper bytes that are about to be launched.
+    hash_codigo_actual = hashlib.sha256(
+        open(ruta_py, "rb").read()
+    ).hexdigest()
+    progreso_aprendizaje = cargar_progreso()
+    candidatos = progreso_aprendizaje.get("scrapers_metadata") or {}
+    candidato = candidatos.get(dom_clean) if isinstance(candidatos, dict) else None
+    if not isinstance(candidato, dict):
+        candidato = None
+    if candidato is not None and (
+        str(candidato.get("learning_status") or "") != "PENDING"
+        or str(candidato.get("domain") or "").strip().lower().removeprefix("www.") != dom_clean
+        or str(candidato.get("scraper_sha256") or "") != hash_codigo_actual
+    ):
+        candidato = None
+        print(
+            f"[APRENDIZAJE] {dom_clean}: candidato no adjuntado; "
+            "el estado/hash ya no coincide con el scraper que se ejecutará.",
+            flush=True,
+        )
+
     env_sub = os.environ.copy()
     env_sub["PYTHONIOENCODING"] = "utf-8"
     run_id = obtener_run_id()
@@ -238,6 +261,12 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
     env_sub["SCRAPER_OUT_DIR"] = out_abs
     env_sub["SCRAPER_DB_PATH"] = final_db
     env_sub["SCRAPER_TELEMETRY_DIR"] = str(telemetria_dir)
+    if candidato is not None:
+        env_sub["SCRAPER_LEARNING_CANDIDATE_JSON"] = json.dumps(
+            candidato, ensure_ascii=False, separators=(",", ":")
+        )
+        env_sub["SCRAPER_PLATFORM"] = str(candidato.get("platform") or "")
+        env_sub["SCRAPER_STRATEGY"] = str(candidato.get("strategy") or "")
 
     with _LOCK_PROC:
         if cierre_en_curso():
