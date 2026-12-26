@@ -216,3 +216,21 @@ La cuarentena de un scraper ya no debe considerarse un bloqueo eterno ni tampoco
 - La revalidación no cambia la concurrencia normal ni crea procesos fuera del supervisor.
 
 Pruebas de regresión requeridas: mismo fingerprint mantiene bloqueo; fingerprint nuevo habilita revalidación; límite por workflow; legacy requiere antigüedad; skips explícitos, colas residuales y mercados no argentinos no se reactivan. La revalidación solo autoriza un nuevo intento: no demuestra extracción exitosa. El éxito debe medirse en productos válidos extraídos y EAN realmente confirmados en `public.productos`.
+
+
+## 12. Protección común contra enlaces externos de compartir
+
+El workflow #1161 dejó evidencia de que `scraper_tiendaroy_com_ar.py` recorrió enlaces sociales en lugar de limitarse al catálogo de la tienda. En sus eventos HTTP aparecían 40 peticiones a `api.whatsapp.com`, 20 a `www.whatsapp.com`, 4 a `wa.me`, 2 a `web.whatsapp.com` y enlaces de Facebook, Instagram, Threads, X y YouTube. En la telemetría se observó una cola de hasta 13.854 enlaces cuando el scraper llevaba 773 URLs visitadas.
+
+El HTML de las tiendas se entregaba al scraper generado sin eliminar estos enlaces, y el bucle de descubrimiento aceptaba cualquier `a[href]` aunque perteneciera a otro dominio. El prompt ya pedía restringir enlaces al host de la tienda, pero el scraper generado no cumplía esa regla.
+
+La rama `fix/runtime-block-external-share-links` introduce una defensa en profundidad:
+
+- `core/scraper_url_policy.py` identifica dominios sociales/share con coincidencia DNS por límite de host, evitando falsos positivos como `notwhatsapp.com`.
+- El wrapper común `core/scraper_runner.py` intercepta `requests.Session.send` y responde localmente con HTTP 204 vacío para dominios de compartir, sin enviar la petición a Internet.
+- Antes de entregar HTML al scraper, elimina los `href` que apuntan a esos dominios; preserva los enlaces relativos y los enlaces del catálogo.
+- La telemetría agrega `blocked_share_requests` y `filtered_share_links`, con eventos explícitos de bloqueo/filtrado.
+- El prompt del generador refuerza la frontera de dominio y mantiene la responsabilidad de no encolar externos desde el origen.
+- La lista de archivos del fingerprint de motor incluye `core/scraper_url_policy.py`, por lo que una variación futura de esta política activa revalidación controlada de cuarentenas.
+
+Las pruebas cubren dominios/subdominios, límites DNS, enlaces HTML legítimos y bloqueo de red sin invocar el destino externo. La corrección aún debe superar CI antes de fusionarse y su efecto en producción debe validarse con una nueva telemetría: solicitudes a WhatsApp/redes bloqueadas, cola acotada y productos válidos nuevos confirmados.
