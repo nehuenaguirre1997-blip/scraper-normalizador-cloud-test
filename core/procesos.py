@@ -372,6 +372,16 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
             continue
         resultado["validados"] += 1
 
+        if dominio in omitidos:
+            resultado["omitidos"] += 1
+            continue
+        if dominio in activos:
+            resultado["ya_activos"] += 1
+            continue
+        if dominio in cola_normalizada:
+            resultado["ya_en_cola"] += 1
+            continue
+
         if dominio in dominios_cuarentena:
             if revalidaciones_restantes <= 0:
                 resultado["en_cuarentena"] += 1
@@ -427,16 +437,6 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
                 f"fingerprint={fingerprint_motor[:20]}",
                 flush=True,
             )
-
-        if dominio in omitidos:
-            resultado["omitidos"] += 1
-            continue
-        if dominio in activos:
-            resultado["ya_activos"] += 1
-            continue
-        if dominio in cola_normalizada:
-            resultado["ya_en_cola"] += 1
-            continue
 
         ruta_scraper = os.path.join(
             os.path.abspath(OUT_DIR),
