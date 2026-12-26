@@ -212,7 +212,7 @@ def lanzar_scraper_dominio(dominio: str, respetar_tope: bool = True) -> bool:
         prog = cargar_progreso()
         cola = prog.setdefault("cola_ejecucion", [])
         if dom_clean not in {quitar_www(d) for d in cola}:
-            cola.append(dom_clean)
+            cola.insert(0, dom_clean)
             guardar_progreso(prog, sync_nube=False)
         return False
 
