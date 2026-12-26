@@ -870,6 +870,9 @@ def promover_aprendizajes_intentos_completos(limite: int = 50) -> Dict[str, int]
                 or not isinstance(actualizado, int) or isinstance(actualizado, bool) or actualizado < 0
                 or not isinstance(rechazado, int) or isinstance(rechazado, bool) or rechazado < 0
                 or not isinstance(evaluados, int) or isinstance(evaluados, bool) or evaluados < 0
+                or not isinstance(urls, int) or isinstance(urls, bool) or urls < 0
+                or not isinstance(duracion, (int, float)) or isinstance(duracion, bool)
+                or not __import__("math").isfinite(float(duracion)) or float(duracion) <= 0
             ):
                 if attempt_id and marcar(
                     attempt_id, "UNATTRIBUTED",
@@ -894,8 +897,8 @@ def promover_aprendizajes_intentos_completos(limite: int = 50) -> Dict[str, int]
                 continue
 
             try:
-                segundos = max(1.0, float(duracion or 0))
-                urls_n = max(0, int(urls or 0))
+                segundos = float(duracion)
+                urls_n = int(urls)
                 tasa_hora = round(utiles * 3600.0 / segundos, 4)
                 yield_100_urls = round(utiles * 100.0 / max(1, urls_n), 4)
                 tasa_rechazo = round(int(rechazado) / max(1, int(evaluados)), 6)
