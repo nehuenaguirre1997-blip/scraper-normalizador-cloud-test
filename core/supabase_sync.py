@@ -801,9 +801,13 @@ def _sincronizar_db_sqlite_a_supabase_impl(
             conn.commit()
 
             if errores_sync:
+                mensaje_verificacion = (
+                    f"SUPABASE_VERIFY_MISSING: {errores_sync} EANs no aparecen en "
+                    f"{SUPABASE_TABLA_PRODUCTOS} después del upsert."
+                )
+                _registrar_error_integracion_supabase("error_productos", mensaje_verificacion)
                 print(
-                    f"[SUPABASE VERIFY] {errores_sync} EANs no aparecen en la tabla "
-                    f"{SUPABASE_TABLA_PRODUCTOS} después del upsert; quedan pendientes de reintento.",
+                    f"[SUPABASE VERIFY] {mensaje_verificacion} Quedan pendientes de reintento.",
                     flush=True,
                 )
             if rechazados_lote:
@@ -843,6 +847,45 @@ def _sincronizar_db_sqlite_a_supabase_impl(
             _registrar_error_integracion_supabase("error_productos", e)
             print(f"[SUPABASE ERROR productos ({tienda_norm})]: {e}", flush=True)
         if conn is not None:
+            try:
+                # Leave unresolved product writes auditable and retryable.
+                if isinstance(locals().get("auditoria_filas"), dict):
+                    rowids_ok = []
+                    for rowid, item in auditoria_filas.items():
+                        ean_item = str(item.get("ean") or "")
+                        estado_catalogo = str(item.get("estado_catalogo") or "PENDIENTE")
+                        if estado_catalogo == "PENDIENTE":
+                            estado_catalogo = estado_catalogo_por_ean.get(ean_item, "ERROR_SYNC")
+                        if estado_catalogo in {"NUEVO", "ACTUALIZADO"}:
+                            verificados = locals().get("eans_verificados", set())
+                            if ean_item not in verificados:
+                                estado_catalogo = "ERROR_SYNC"
+                        estado_local_obs = _obtener_estado_observacion_local(
+                            conn, ean_item, item.get("mercado"), item.get("dominio")
+                        )
+                        _guardar_auditoria_producto_sync(
+                            conn,
+                            rowid,
+                            ean_item,
+                            estado_catalogo,
+                            _estado_observacion_auditoria(estado_local_obs),
+                            item.get("motivos") or [f"ERROR_SYNC: {str(e)[:180]}"],
+                        )
+                        if estado_catalogo != "ERROR_SYNC":
+                            rowids_ok.append(int(rowid))
+                    if rowids_ok:
+                        marcadores = ",".join("?" for _ in rowids_ok)
+                        conn.execute(
+                            f"UPDATE productos SET sincronizado_supabase = 1 WHERE rowid IN ({marcadores})",
+                            rowids_ok,
+                        )
+                    conn.commit()
+            except Exception as audit_exc:
+                print(
+                    f"[AUDITORIA SYNC] No se pudo persistir el resultado del fallo: "
+                    f"{str(audit_exc)[:160]}",
+                    flush=True,
+                )
             try:
                 conn.close()
             except Exception:
