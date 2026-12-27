@@ -268,6 +268,94 @@ def _validar_namespace_argparse_ast(tree: ast.AST) -> Tuple[bool, str]:
     return True, "OK"
 
 
+def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") -> Tuple[bool, str]:
+    """Exige que los scrapers nuevos usen el almacén común y no reemplacen filas."""
+    try:
+        tree = ast.parse(src, filename=filename)
+    except SyntaxError as exc:
+        return False, f"SQLITE_STORE_AST_ERROR: {exc}"
+
+    aliases: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.ImportFrom) and nodo.module == "core.sqlite_product_store":
+            for alias in nodo.names:
+                if alias.name == "AlmacenProductosSQLite":
+                    aliases.add(alias.asname or alias.name)
+    if not aliases:
+        return False, (
+            "SQLITE_STORE_IMPORT_REQUIRED: importar "
+            "AlmacenProductosSQLite desde core.sqlite_product_store."
+        )
+
+    variables_almacen: set[str] = set()
+    instancias = 0
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.Assign) and isinstance(nodo.value, ast.Call):
+            llamada = nodo.value
+            if isinstance(llamada.func, ast.Name) and llamada.func.id in aliases:
+                instancias += 1
+                for destino in nodo.targets:
+                    variables_almacen.update(_nombres_destino_ast(destino))
+        elif isinstance(nodo, ast.AnnAssign) and isinstance(nodo.value, ast.Call):
+            llamada = nodo.value
+            if isinstance(llamada.func, ast.Name) and llamada.func.id in aliases:
+                instancias += 1
+                variables_almacen.update(_nombres_destino_ast(nodo.target))
+
+    if instancias != 1 or not variables_almacen:
+        return False, (
+            "SQLITE_STORE_INSTANCE_REQUIRED: inicializar exactamente una instancia "
+            "de AlmacenProductosSQLite(conn) y asignarla a una variable."
+        )
+
+    usa_guardar = any(
+        isinstance(nodo, ast.Call)
+        and isinstance(nodo.func, ast.Attribute)
+        and nodo.func.attr == "guardar"
+        and isinstance(nodo.func.value, ast.Name)
+        and nodo.func.value.id in variables_almacen
+        for nodo in ast.walk(tree)
+    )
+    if not usa_guardar:
+        return False, (
+            "SQLITE_STORE_SAVE_REQUIRED: persistir los productos mediante "
+            "almacen_productos.guardar(item)."
+        )
+
+    patron_escritura_productos = re.compile(
+        r"\\b(?:INSERT(?:\\s+OR\\s+(?:REPLACE|IGNORE))?\\s+INTO|"
+        r"UPDATE|DELETE\\s+FROM)\\s+['\\"]?PRODUCTOS\\b",
+        re.IGNORECASE,
+    )
+    for nodo in ast.walk(tree):
+        if not (
+            isinstance(nodo, ast.Call)
+            and isinstance(nodo.func, ast.Attribute)
+            and nodo.func.attr in {"execute", "executemany"}
+            and nodo.args
+        ):
+            continue
+        sql = nodo.args[0]
+        if isinstance(sql, ast.Constant) and isinstance(sql.value, str):
+            if patron_escritura_productos.search(sql.value):
+                return False, (
+                    "SQLITE_DIRECT_PRODUCT_WRITE: escribir en productos solo mediante "
+                    "AlmacenProductosSQLite.guardar(); no usar INSERT/UPDATE/DELETE directo."
+                )
+        elif isinstance(sql, ast.JoinedStr):
+            partes = [
+                parte.value for parte in sql.values
+                if isinstance(parte, ast.Constant) and isinstance(parte.value, str)
+            ]
+            if patron_escritura_productos.search(" ".join(partes)):
+                return False, (
+                    "SQLITE_DIRECT_PRODUCT_WRITE: no construir SQL dinámico de escritura "
+                    "sobre productos; usar AlmacenProductosSQLite.guardar()."
+                )
+
+    return True, "OK"
+
+
 def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -> Tuple[bool, str]:
     """Exige cola compartida deduplicada, prioridad real y señal de paginación."""
     try:
