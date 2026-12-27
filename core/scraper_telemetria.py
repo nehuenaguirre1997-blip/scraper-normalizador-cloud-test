@@ -341,11 +341,22 @@ def contar_cambios_producto_attempt(
 
         uri = "file:" + str(Path(db_path).resolve()) + "?mode=ro"
         conexion = sqlite3.connect(uri, uri=True, timeout=2.0)
-        existe = conexion.execute(
-            "SELECT 1 FROM sqlite_master WHERE type='table' "
-            "AND name='scraper_product_changes'"
+        tablas = {
+            str(fila[0])
+            for fila in conexion.execute(
+                "SELECT name FROM sqlite_master WHERE type='table'"
+            ).fetchall()
+        }
+        if not {
+            "scraper_product_changes",
+            "scraper_product_change_attempts",
+        }.issubset(tablas):
+            return resultado
+        intento_registrado = conexion.execute(
+            "SELECT 1 FROM scraper_product_change_attempts WHERE attempt_id = ?",
+            (str(attempt_id),),
         ).fetchone()
-        if not existe:
+        if not intento_registrado:
             return resultado
         filas = conexion.execute(
             """
