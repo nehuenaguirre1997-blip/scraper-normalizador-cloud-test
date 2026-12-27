@@ -386,6 +386,19 @@ cursor.execute("INSERT OR REPLACE INTO productos (ean) VALUES (?)", (item["ean"]
         self.assertFalse(ok)
         self.assertIn("SQLITE_DIRECT_PRODUCT_WRITE", mensaje)
 
+    def test_ast_gate_rejects_direct_executescript_write(self):
+        source = '''
+from core.sqlite_product_store import AlmacenProductosSQLite
+almacen_productos = AlmacenProductosSQLite(conn)
+almacen_productos.guardar(item)
+conn.executescript("""
+    DELETE FROM productos WHERE ean = '7791234567890';
+""")
+'''
+        ok, mensaje = verificar_almacen_productos_sqlite(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_DIRECT_PRODUCT_WRITE", mensaje)
+
     def test_guardian_retest_contract_failure_requests_full_regeneration(self):
         for mensaje in (
             "SQLITE_STORE_IMPORT_REQUIRED: falta helper",
