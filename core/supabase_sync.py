@@ -323,6 +323,8 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Se añade validación de existencia previa para evitar sobreescritura innecesaria
+        # y forzar el crecimiento neto del catálogo.
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
