@@ -4,6 +4,7 @@ import os
 import re
 import sqlite3
 import threading
+import time
 from contextlib import contextmanager
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -45,6 +46,9 @@ CATEGORIAS_INVALIDAS_SYNC = CATEGORIAS_INVALIDAS
 MAX_REPETIDOS_PROPIOS = 120
 
 _CLIENTE_SB: Optional[Client] = None
+_LOCK_CLIENTE_SB = threading.Lock()
+_MAX_REINTENTOS_ESTADO_SB = 3
+_BACKOFF_ESTADO_SB_SEG = (0.5, 1.5)
 _STATS_SB = {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0}
 _REPETIDOS_PROPIOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
 _MARGEN_TIENDA_CACHE: Dict[str, int] = {}
@@ -113,14 +117,31 @@ def obtener_cliente_supabase() -> Optional[Client]:
         )
         print("[SUPABASE AVISO] Faltan SUPABASE_URL o SUPABASE_KEY en el entorno.", flush=True)
         return None
-    if _CLIENTE_SB is None:
+    if _CLIENTE_SB is not None:
+        return _CLIENTE_SB
+    with _LOCK_CLIENTE_SB:
+        if _CLIENTE_SB is not None:
+            return _CLIENTE_SB
         try:
             _CLIENTE_SB = create_client(SUPABASE_URL, SUPABASE_KEY)
         except Exception as exc:
             _registrar_error_integracion_supabase("error_configuracion", exc)
             print(f"[SUPABASE ERROR cliente]: {str(exc)[:220]}", flush=True)
             return None
-    return _CLIENTE_SB
+        return _CLIENTE_SB
+
+
+def _invalidar_cliente_supabase() -> None:
+    """Descarta el cliente tras un error de transporte para recrear su pool."""
+    global _CLIENTE_SB
+    with _LOCK_CLIENTE_SB:
+        _CLIENTE_SB = None
+
+
+def _esperar_reintento_estado_supabase(intento: int) -> None:
+    """Backoff corto y determinista; intento es el número que acaba de fallar."""
+    if 1 <= intento <= len(_BACKOFF_ESTADO_SB_SEG):
+        time.sleep(_BACKOFF_ESTADO_SB_SEG[intento - 1])
 
 
 def obtener_estadisticas_supabase() -> Dict[str, Any]:
@@ -1236,36 +1257,83 @@ def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
 
 
 def cargar_estado_cloud(clave: str) -> Optional[Dict[str, Any]]:
-    sb = obtener_cliente_supabase()
-    if sb is None:
-        return None
-    try:
-        resp = sb.table(SUPABASE_TABLA_ESTADO).select("payload").eq("clave", clave).limit(1).execute()
-        if resp.data and isinstance(resp.data[0].get("payload"), dict):
-            return resp.data[0]["payload"]
-    except Exception as e:
-        _registrar_error_integracion_supabase("error_estado", e)
-        print(f"[SUPABASE ERROR cargar_estado ({clave})]: {e}", flush=True)
+    ultimo_error: Optional[Exception] = None
+    for intento in range(1, _MAX_REINTENTOS_ESTADO_SB + 1):
+        sb = obtener_cliente_supabase()
+        if sb is None:
+            return None
+        try:
+            resp = (
+                sb.table(SUPABASE_TABLA_ESTADO)
+                .select("payload")
+                .eq("clave", clave)
+                .limit(1)
+                .execute()
+            )
+            if resp.data and isinstance(resp.data[0].get("payload"), dict):
+                return resp.data[0]["payload"]
+            return None
+        except Exception as exc:
+            ultimo_error = exc
+            _invalidar_cliente_supabase()
+            if intento < _MAX_REINTENTOS_ESTADO_SB:
+                espera = _BACKOFF_ESTADO_SB_SEG[intento - 1]
+                print(
+                    f"[SUPABASE REINTENTO cargar_estado ({clave})] "
+                    f"intento {intento}/{_MAX_REINTENTOS_ESTADO_SB}; "
+                    f"se recreará el cliente en {espera:.1f}s: "
+                    f"{type(exc).__name__}: {str(exc)[:160]}",
+                    flush=True,
+                )
+                _esperar_reintento_estado_supabase(intento)
+    _registrar_error_integracion_supabase("error_estado", ultimo_error)
+    print(
+        f"[SUPABASE ERROR cargar_estado ({clave})] "
+        f"{_MAX_REINTENTOS_ESTADO_SB} intentos agotados: {ultimo_error}",
+        flush=True,
+    )
     return None
 
 
-def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> None:
-    sb = obtener_cliente_supabase()
-    if sb is None:
-        return
-    try:
-        sb.table(SUPABASE_TABLA_ESTADO).upsert(
-            {
-                "clave": clave,
-                "payload": payload,
-                "updated_at": datetime.now(timezone.utc).isoformat(),
-            },
-            on_conflict="clave",
-            returning="minimal",
-        ).execute()
-    except Exception as e:
-        _registrar_error_integracion_supabase("error_estado", e)
-        print(f"[SUPABASE ERROR guardar_estado ({clave})]: {e}", flush=True)
+def guardar_estado_cloud(clave: str, payload: Dict[str, Any]) -> bool:
+    """Guarda estado con reintentos; upsert por clave hace segura la repetición."""
+    ultimo_error: Optional[Exception] = None
+    registro = {
+        "clave": clave,
+        "payload": payload,
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+    }
+    for intento in range(1, _MAX_REINTENTOS_ESTADO_SB + 1):
+        sb = obtener_cliente_supabase()
+        if sb is None:
+            return False
+        try:
+            sb.table(SUPABASE_TABLA_ESTADO).upsert(
+                registro,
+                on_conflict="clave",
+                returning="minimal",
+            ).execute()
+            return True
+        except Exception as exc:
+            ultimo_error = exc
+            _invalidar_cliente_supabase()
+            if intento < _MAX_REINTENTOS_ESTADO_SB:
+                espera = _BACKOFF_ESTADO_SB_SEG[intento - 1]
+                print(
+                    f"[SUPABASE REINTENTO guardar_estado ({clave})] "
+                    f"intento {intento}/{_MAX_REINTENTOS_ESTADO_SB}; "
+                    f"se recreará el cliente en {espera:.1f}s: "
+                    f"{type(exc).__name__}: {str(exc)[:160]}",
+                    flush=True,
+                )
+                _esperar_reintento_estado_supabase(intento)
+    _registrar_error_integracion_supabase("error_estado", ultimo_error)
+    print(
+        f"[SUPABASE ERROR guardar_estado ({clave})] "
+        f"{_MAX_REINTENTOS_ESTADO_SB} intentos agotados: {ultimo_error}",
+        flush=True,
+    )
+    return False
 
 
 def respaldar_scrapers_generados_cloud() -> int:
