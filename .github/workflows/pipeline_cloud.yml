@@ -10,6 +10,10 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/pipeline_cloud.yml"
+      - "core/**"
+      - "generador/**"
+      - "supervisor/**"
+      - "config.py"
       - "core/pipeline_continuation.py"
       - "core/scraper_telemetria.py"
       - "core/supabase_sync.py"
