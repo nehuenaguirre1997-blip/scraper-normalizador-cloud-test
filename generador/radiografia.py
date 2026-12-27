@@ -233,38 +233,134 @@ def _gtins_de_nodo_producto(nodo: Dict[str, Any]) -> set[str]:
     return codigos
 
 
+
+def _es_bloque_recomendado(nodo: Any) -> bool:
+    # BeautifulSoup decompose() clears attrs on removed tags. The fallback
+    # keeps a snapshot of descendants, so tolerate already-decomposed nodes.
+    atributos = getattr(nodo, "attrs", None) or {}
+    clases = atributos.get("class") or []
+    if isinstance(clases, str):
+        clases = [clases]
+    firma = (
+        " ".join(str(x) for x in clases)
+        + " " + str(atributos.get("id") or "")
+    ).lower()
+    return bool(
+        re.search(
+            r"(related|recomend|similar|complement|carousel|sugerid|cross.?sell|upsell)",
+            firma,
+        )
+    )
+
+
+def _itemprop_tokens(nodo: Any) -> set[str]:
+    return {
+        token.strip().lower()
+        for token in re.split(r"\s+", str(nodo.get("itemprop") or ""))
+        if token.strip()
+    }
+
+
+def _valor_itemprop(nodo: Any) -> str:
+    return str(
+        nodo.get("href") or nodo.get("content") or nodo.get("value")
+        or nodo.get("data-url") or nodo.get_text(" ", strip=True) or ""
+    ).strip()
+
+
+def _scope_microdata_es_producto_principal(
+    nodo_gtin: Any,
+    url: str,
+    titulo: str,
+) -> bool:
+    scope = None
+    for ancestro in [nodo_gtin, *nodo_gtin.parents]:
+        if not ancestro.has_attr("itemscope"):
+            continue
+        tipos = str(ancestro.get("itemtype") or "").split()
+        if any(
+            tipo.rstrip("/").split("/")[-1].split(":")[-1].lower() == "product"
+            for tipo in tipos
+        ):
+            scope = ancestro
+            break
+    if scope is None:
+        return False
+
+    # Any related/recommended ancestor invalidates this product scope.
+    for ancestro in [scope, *scope.parents]:
+        if _es_bloque_recomendado(ancestro):
+            return False
+        if getattr(ancestro, "name", "") in {"body", "html"}:
+            break
+
+    ruta_actual = _normalizar_ruta_producto(url)
+    nombre_scope = ""
+    url_scope = ""
+    for campo in scope.find_all(attrs={"itemprop": True}):
+        tokens = _itemprop_tokens(campo)
+        if "name" in tokens and not nombre_scope:
+            nombre_scope = _valor_itemprop(campo)
+        if "url" in tokens and not url_scope:
+            url_scope = _valor_itemprop(campo)
+    url_coincide = bool(
+        url_scope
+        and _normalizar_ruta_producto(urljoin(url, url_scope)) == ruta_actual
+    )
+    nombre_coincide = bool(
+        nombre_scope
+        and _normalizar_texto_producto(nombre_scope)
+        == _normalizar_texto_producto(titulo)
+    )
+    return url_coincide or nombre_coincide
+
+
+def _texto_contenedor_sin_recomendaciones(nodo: Any) -> str:
+    # Some templates put the related-products carousel inside the same large
+    # product wrapper. Remove those descendants before scanning for the GTIN.
+    copia = BeautifulSoup(str(nodo), "html.parser")
+    for descendiente in list(copia.find_all(True)):
+        if _es_bloque_recomendado(descendiente):
+            descendiente.decompose()
+    return copia.get_text(" ", strip=True)
+
+
 def _ean_en_contexto_producto(
     soup: BeautifulSoup,
     url: str,
     ean: str,
     titulo_producto: str = "",
 ) -> str:
-    """Vincula un EAN al producto principal; una coincidencia global no alcanza."""
+    """Vincula el GTIN al Product principal; coincidencias globales no alcanzan."""
     esperado = re.sub(r"\D", "", str(ean or ""))
     if not esperado:
         return ""
 
+    h1_tag = soup.find("h1")
+    h1 = h1_tag.get_text(" ", strip=True) if h1_tag else str(titulo_producto or "")
     claves_meta = {"product:gtin", "product:ean", "gtin", "gtin8", "gtin12", "gtin13", "gtin14", "ean"}
     for meta in soup.find_all("meta"):
-        clave = str(meta.get("property") or meta.get("name") or meta.get("itemprop") or "").strip().lower()
+        # Open Graph/name metadata belongs to the page head. Do not treat an
+        # itemprop meta in an unrelated microdata Product as page-level metadata.
+        clave = str(meta.get("property") or meta.get("name") or "").strip().lower()
         contenido = re.sub(r"\D", "", str(meta.get("content") or ""))
         if (clave in claves_meta or clave.endswith(":gtin")) and contenido == esperado:
             return "meta_producto"
 
     for nodo in soup.find_all(attrs={"itemprop": True}):
-        itemprops = str(nodo.get("itemprop") or "").lower()
-        if not re.search(r"(?:gtin|ean|barcode)", itemprops):
+        itemprops = _itemprop_tokens(nodo)
+        if not any(re.search(r"(?:gtin|ean|barcode)", token) for token in itemprops):
             continue
         valor = (
             nodo.get("content") or nodo.get("value")
             or nodo.get("data-gtin") or nodo.get("data-ean")
             or nodo.get_text(" ", strip=True)
         )
-        if re.sub(r"\D", "", str(valor or "")) == esperado:
+        if re.sub(r"\D", "", str(valor or "")) != esperado:
+            continue
+        if _scope_microdata_es_producto_principal(nodo, url, h1):
             return "itemprop_producto"
 
-    h1_tag = soup.find("h1")
-    h1 = h1_tag.get_text(" ", strip=True) if h1_tag else str(titulo_producto or "")
     ruta_actual = _normalizar_ruta_producto(url)
     for script in soup.find_all("script", attrs={"type": re.compile(r"ld\+json", re.I)}):
         texto = script.string or script.get_text() or ""
@@ -293,15 +389,11 @@ def _ean_en_contexto_producto(
         for padre in h1_tag.parents:
             if getattr(padre, "name", "") in {"body", "html"}:
                 break
-            firma = (
-                " ".join(padre.get("class") or [])
-                + " " + str(padre.get("id") or "")
-            ).lower()
-            if re.search(r"(related|recomend|similar|complement|carousel|sugerid)", firma):
+            if _es_bloque_recomendado(padre):
                 continue
             if len(padre.find_all("h1")) > 1:
                 continue
-            texto_padre = padre.get_text(" ", strip=True)
+            texto_padre = _texto_contenedor_sin_recomendaciones(padre)
             if len(texto_padre) > 5000:
                 break
             if patron.search(texto_padre):

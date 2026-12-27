@@ -64,6 +64,60 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         )
         self.assertEqual(metodo, "jsonld_url_producto")
 
+
+    def test_related_microdata_product_is_not_main_product_ean(self):
+        html = f"""
+        <html><body>
+          <main class="product-detail">
+            <h1>{self.PRODUCT}</h1>
+            <section class="related-products">
+              <article itemscope itemtype="https://schema.org/Product">
+                <span itemprop="name">Otro producto solar FPS30</span>
+                <meta itemprop="gtin13" content="{self.EAN_RELATED}">
+                <link itemprop="url" href="/otro-producto">
+              </article>
+            </section>
+          </main>
+        </body></html>
+        """
+        soup = BeautifulSoup(html, "html.parser")
+        metodo = radiografia._ean_en_contexto_producto(
+            soup, self.URL, self.EAN_RELATED, self.PRODUCT
+        )
+        self.assertEqual(metodo, "")
+
+    def test_main_product_microdata_scope_is_accepted(self):
+        html = f"""
+        <html><body>
+          <main class="product-detail" itemscope itemtype="https://schema.org/Product">
+            <h1>{self.PRODUCT}</h1>
+            <meta itemprop="gtin13" content="{self.EAN_PAGE}">
+            <link itemprop="url" href="{self.URL}">
+            <span itemprop="name">{self.PRODUCT}</span>
+          </main>
+        </body></html>
+        """
+        soup = BeautifulSoup(html, "html.parser")
+        metodo = radiografia._ean_en_contexto_producto(
+            soup, self.URL, self.EAN_PAGE, self.PRODUCT
+        )
+        self.assertEqual(metodo, "itemprop_producto")
+
+    def test_related_block_inside_product_wrapper_is_removed_from_text_fallback(self):
+        html = f"""
+        <html><body>
+          <main class="product-detail">
+            <h1>{self.PRODUCT}</h1>
+            <section class="related-products"><div>EAN {self.EAN_RELATED}</div></section>
+          </main>
+        </body></html>
+        """
+        soup = BeautifulSoup(html, "html.parser")
+        metodo = radiografia._ean_en_contexto_producto(
+            soup, self.URL, self.EAN_RELATED, self.PRODUCT
+        )
+        self.assertEqual(metodo, "")
+
     def test_product_reference_matches_h1_after_normalization(self):
         self.assertTrue(
             radiografia._coincide_producto_con_titulo(
