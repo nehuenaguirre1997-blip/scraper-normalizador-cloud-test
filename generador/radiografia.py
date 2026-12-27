@@ -250,7 +250,7 @@ def _es_bloque_recomendado(nodo: Any) -> bool:
 def _itemprop_tokens(nodo: Any) -> set[str]:
     return {
         token.strip().lower()
-        for token in re.split(r"\\s+", str(nodo.get("itemprop") or ""))
+        for token in re.split(r"\s+", str(nodo.get("itemprop") or ""))
         if token.strip()
     }
 
@@ -326,7 +326,7 @@ def _ean_en_contexto_producto(
     titulo_producto: str = "",
 ) -> str:
     """Vincula el GTIN al Product principal; coincidencias globales no alcanzan."""
-    esperado = re.sub(r"\\D", "", str(ean or ""))
+    esperado = re.sub(r"\D", "", str(ean or ""))
     if not esperado:
         return ""
 
@@ -337,7 +337,7 @@ def _ean_en_contexto_producto(
         # Open Graph/name metadata belongs to the page head. Do not treat an
         # itemprop meta in an unrelated microdata Product as page-level metadata.
         clave = str(meta.get("property") or meta.get("name") or "").strip().lower()
-        contenido = re.sub(r"\\D", "", str(meta.get("content") or ""))
+        contenido = re.sub(r"\D", "", str(meta.get("content") or ""))
         if (clave in claves_meta or clave.endswith(":gtin")) and contenido == esperado:
             return "meta_producto"
 
@@ -350,13 +350,13 @@ def _ean_en_contexto_producto(
             or nodo.get("data-gtin") or nodo.get("data-ean")
             or nodo.get_text(" ", strip=True)
         )
-        if re.sub(r"\\D", "", str(valor or "")) != esperado:
+        if re.sub(r"\D", "", str(valor or "")) != esperado:
             continue
         if _scope_microdata_es_producto_principal(nodo, url, h1):
             return "itemprop_producto"
 
     ruta_actual = _normalizar_ruta_producto(url)
-    for script in soup.find_all("script", attrs={"type": re.compile(r"ld\\+json", re.I)}):
+    for script in soup.find_all("script", attrs={"type": re.compile(r"ld\+json", re.I)}):
         texto = script.string or script.get_text() or ""
         if not texto.strip():
             continue
@@ -379,7 +379,7 @@ def _ean_en_contexto_producto(
                 return "jsonld_nombre_producto"
 
     if h1_tag:
-        patron = re.compile(r"(?<!\\d)" + re.escape(esperado) + r"(?!\\d)")
+        patron = re.compile(r"(?<!\d)" + re.escape(esperado) + r"(?!\d)")
         for padre in h1_tag.parents:
             if getattr(padre, "name", "") in {"body", "html"}:
                 break
