@@ -97,6 +97,81 @@ class PipelineMetricsTests(unittest.TestCase):
             nested = os.path.join(scraper_cwd, "scrapers_generados")
             self.assertFalse(os.path.exists(nested))
 
+    def test_sync_db_metrics_are_aggregated_by_db_and_scope_with_recent_rowid_ranges(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "metrics.json")
+            with patch.object(metricas_corrida, "METRICS_FILE", path):
+                metricas_corrida.registrar_resultado_sync_db(
+                    "datos_tienda.db",
+                    "tienda",
+                    "global_sweep",
+                    {
+                        "rows_evaluated": 10,
+                        "new_unique_ean": 2,
+                        "updated": 3,
+                        "existing": 4,
+                        "quality_rejected": 1,
+                        "rowid_start": 101,
+                        "rowid_end": 110,
+                    },
+                )
+                metricas_corrida.registrar_resultado_sync_db(
+                    "datos_tienda.db",
+                    "tienda",
+                    "global_sweep",
+                    {
+                        "rows_evaluated": 5,
+                        "new_unique_ean": 0,
+                        "updated": 1,
+                        "existing": 3,
+                        "sync_errors": 1,
+                        "rowid_start": 111,
+                        "rowid_end": 115,
+                    },
+                )
+                metricas_corrida.registrar_resultado_sync_db(
+                    "datos_tienda.db",
+                    "tienda",
+                    "direct",
+                    {
+                        "rows_evaluated": 2,
+                        "new_unique_ean": 1,
+                        "rowid_start": 116,
+                        "rowid_end": 117,
+                    },
+                )
+                metrics = metricas_corrida.obtener_metricas_corrida()
+
+            record = metrics["sync_por_db"]["datos_tienda.db"]
+            self.assertEqual(record["tienda"], "tienda")
+            self.assertEqual(record["scopes"]["global_sweep"]["batches"], 2)
+            self.assertEqual(record["scopes"]["global_sweep"]["rows_evaluated"], 15)
+            self.assertEqual(record["scopes"]["global_sweep"]["new_unique_ean"], 2)
+            self.assertEqual(record["scopes"]["global_sweep"]["updated"], 4)
+            self.assertEqual(record["scopes"]["global_sweep"]["existing"], 7)
+            self.assertEqual(record["scopes"]["global_sweep"]["quality_rejected"], 1)
+            self.assertEqual(record["scopes"]["global_sweep"]["sync_errors"], 1)
+            self.assertEqual(record["scopes"]["global_sweep"]["rowid_start_min"], 101)
+            self.assertEqual(record["scopes"]["global_sweep"]["rowid_end_max"], 115)
+            self.assertEqual(record["scopes"]["direct"]["batches"], 1)
+            self.assertEqual(record["scopes"]["direct"]["rows_evaluated"], 2)
+            self.assertEqual(
+                [(batch["rowid_start"], batch["rowid_end"]) for batch in record["rowid_ranges"]],
+                [(101, 110), (111, 115), (116, 117)],
+            )
+
+    def test_sync_db_metrics_rejects_invalid_rowid_range(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "metrics.json")
+            with patch.object(metricas_corrida, "METRICS_FILE", path):
+                with self.assertRaises(ValueError):
+                    metricas_corrida.registrar_resultado_sync_db(
+                        "datos_tienda.db",
+                        "tienda",
+                        "global_sweep",
+                        {"rows_evaluated": 2, "rowid_start": 20, "rowid_end": 10},
+                    )
+
     def test_repair_reservation_blocks_same_patch_and_caps_per_store(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = os.path.join(tmp, "metrics.json")
