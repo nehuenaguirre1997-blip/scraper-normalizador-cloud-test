@@ -64,6 +64,13 @@ def validar_ean_gs1(codigo: Any) -> Optional[str]:
     suma = sum(int(ch) * (3 if idx % 2 == 0 else 1) for idx, ch in enumerate(reversed(cuerpo)))
     return digitos if ((10 - (suma % 10)) % 10) == verificador else None
 
+def normalizar_gtin_gs1_equivalente(codigo: Any) -> Optional[str]:
+    """Canonical 14-digit form for comparing valid GTIN-8/12/13/14 without changing storage."""
+    validado = validar_ean_gs1(codigo)
+    return validado.zfill(14) if validado else None
+
+
+
 
 def eliminar_archivo_seguro(ruta: str, reintentos: int = 5) -> None:
     if not os.path.exists(ruta):
@@ -712,16 +719,22 @@ def validar_scraper_en_vivo(
 
         esperado = validar_ean_gs1(ean_esperado) if ean_esperado else None
         if esperado:
+            esperado_canonico = normalizar_gtin_gs1_equivalente(esperado)
             eans_encontrados = {
                 validar_ean_gs1(cand.get("ean"))
                 for cand in candidatos if isinstance(cand, dict)
             }
-            if esperado not in eans_encontrados:
+            eans_equivalentes = {
+                normalizar_gtin_gs1_equivalente(codigo)
+                for codigo in eans_encontrados if codigo
+            }
+            if esperado_canonico not in eans_equivalentes:
                 detalle = diagnosticar_extraccion_vacia(
                     url_muestra, html_muestra, esperado, contexto_respuesta
                 )
                 return False, (
-                    f"EAN_REFERENCE_MISMATCH: la ficha debía extraer {esperado}, "
+                    f"EAN_REFERENCE_MISMATCH: la ficha debía extraer {esperado} "
+                    f"(GTIN-14 canónico {esperado_canonico}), "
                     f"pero devolvió {sorted(x for x in eans_encontrados if x)}. {detalle}"
                 ), [], "", 0
     except Exception as e:
