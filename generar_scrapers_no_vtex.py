@@ -31,6 +31,7 @@ from generador.validador import (
     promover_y_lanzar_scraper,
     validar_scraper_en_vivo,
     verificar_almacen_productos_sqlite,
+    requiere_regeneracion_por_contrato_sqlite,
 )
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
@@ -165,7 +166,16 @@ def main() -> None:
             ok, msg, muestras_db, logs_run, duracion_ok = validar_scraper_en_vivo(
                 ruta_scraper, slug, url_muestra, html_muestra, radiografia.get("ean_esperado_muestra_1"), contexto_respuesta=radiografia
             )
-        else:
+            if not ok and requiere_regeneracion_por_contrato_sqlite(msg):
+                # El parche heredado no puede corregir de forma fiable una incompatibilidad
+                # estructural del almacén: regenerar con Gemini y validar el contrato completo.
+                retest_parche = False
+                print(
+                    f"  [MIGRACIÓN SQLITE] {msg} | se regenera el scraper desde radiografía.",
+                    flush=True,
+                )
+
+        if not retest_parche:
             ok, msg, muestras_db, logs_run = False, "", [], ""
             for intento in range(1, MAX_INTENTOS_INTERNOS + 1):
                 if debe_iniciar_cierre_limpio():
