@@ -328,6 +328,221 @@ def _validar_contrato_scraper_actual(
     return False, registro["reason"], cambio
 
 
+def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
+    """
+    Audits restored scraper_*.py files independently of the volatile execution queue.
+
+    The archive may contain hundreds of scripts no longer present in scrapers_validados.
+    Audit is static-only, bounded per workflow, and cached by code SHA + engine fingerprint.
+    No source or SQLite file is changed or deleted.
+    """
+    progreso = cargar_progreso()
+    auditoria = progreso.setdefault("scrapers_auditoria_contrato_archivos", {})
+    if not isinstance(auditoria, dict):
+        auditoria = {}
+        progreso["scrapers_auditoria_contrato_archivos"] = auditoria
+
+    if not os.path.isdir(OUT_DIR):
+        resultado = {
+            "inventario": 0,
+            "auditados": 0,
+            "pendientes": 0,
+            "conformes": 0,
+            "requieren_migracion": 0,
+            "sin_dominio": 0,
+            "procesados_lote": 0,
+            "completo": 1,
+        }
+        progreso["scrapers_auditoria_contrato"] = resultado
+        guardar_progreso(progreso, sync_nube=True)
+        return resultado
+
+    # Build a domain index from the durable market map and the known progress lists.
+    # The market map is important: scrapers_validados may legitimately be empty.
+    dominios_por_slug: Dict[str, str] = {}
+    mapa_mercados = progreso.get("mercados_tiendas", {})
+    if isinstance(mapa_mercados, dict):
+        dominios_conocidos = list(mapa_mercados.keys())
+    else:
+        dominios_conocidos = []
+    for clave in ("scrapers_validados", "completados", "cola_ejecucion"):
+        valores = progreso.get(clave, [])
+        if isinstance(valores, list):
+            dominios_conocidos.extend(valores)
+    tiendas = progreso.get("tiendas_agrupadas", [])
+    if isinstance(tiendas, list):
+        dominios_conocidos.extend(
+            tienda.get("dominio", "")
+            for tienda in tiendas
+            if isinstance(tienda, dict)
+        )
+    for dominio in dominios_conocidos:
+        host = quitar_www(str(dominio or ""))
+        if host:
+            dominios_por_slug[slug_dominio(host)] = host
+
+    try:
+        nombres = sorted(
+            nombre for nombre in os.listdir(OUT_DIR)
+            if nombre.startswith("scraper_") and nombre.endswith(".py")
+            and os.path.isfile(os.path.join(OUT_DIR, nombre))
+        )
+    except OSError as exc:
+        resultado = {
+            "inventario": 0,
+            "auditados": 0,
+            "pendientes": 0,
+            "conformes": 0,
+            "requieren_migracion": 0,
+            "sin_dominio": 0,
+            "procesados_lote": 0,
+            "completo": 0,
+            "error": f"NO_SE_PUDO_LISTAR_OUT_DIR:{type(exc).__name__}",
+        }
+        progreso["scrapers_auditoria_contrato"] = resultado
+        guardar_progreso(progreso, sync_nube=True)
+        return resultado
+
+    fingerprint_motor = calcular_fingerprint_motor_scrapers() if nombres else ""
+    migracion = progreso.setdefault("scrapers_migracion_contrato", {})
+    if not isinstance(migracion, dict):
+        migracion = {}
+        progreso["scrapers_migracion_contrato"] = migracion
+
+    pendientes_auditoria = []
+    hashes_actuales: Dict[str, str] = {}
+    dominios_archivo: Dict[str, str] = {}
+    for nombre in nombres:
+        ruta = os.path.join(OUT_DIR, nombre)
+        try:
+            digest = hashlib.sha256()
+            with open(ruta, "rb") as archivo:
+                for bloque in iter(lambda: archivo.read(1024 * 1024), b""):
+                    digest.update(bloque)
+            codigo_sha = digest.hexdigest()
+        except OSError:
+            codigo_sha = ""
+        dominio = dominios_por_slug.get(nombre[len("scraper_"):-3], "")
+        hashes_actuales[nombre] = codigo_sha
+        dominios_archivo[nombre] = dominio
+
+        previo = auditoria.get(nombre)
+        cache_valida = (
+            isinstance(previo, dict)
+            and previo.get("code_sha256") == codigo_sha
+            and previo.get("engine_fingerprint") == fingerprint_motor
+        )
+        if cache_valida and previo.get("status") in {
+            "CONFORME_CONTRATO",
+            "SIN_DOMINIO_CONFORME",
+            "PENDIENTE_MIGRACION",
+            "SIN_DOMINIO_PENDIENTE_MIGRACION",
+            "ERROR_VALIDACION",
+        }:
+            # A blocked mapped domain must still be removed from any stale queue.
+            if dominio and (
+                previo.get("status") == "PENDIENTE_MIGRACION"
+                or dominio in migracion
+            ):
+                _validar_contrato_scraper_actual(
+                    progreso, dominio, ruta, fingerprint_motor
+                )
+            continue
+        pendientes_auditoria.append(nombre)
+
+    try:
+        limite = max(1, min(500, int(limite_archivos)))
+    except (TypeError, ValueError, OverflowError):
+        limite = 150
+    procesar = pendientes_auditoria[:limite]
+    ahora = datetime.now(timezone.utc).isoformat()
+    archivos_procesados = []
+
+    for nombre in procesar:
+        ruta = os.path.join(OUT_DIR, nombre)
+        dominio = dominios_archivo[nombre]
+        codigo_sha = hashes_actuales[nombre]
+        if dominio:
+            valido, motivo, cambio_migracion = _validar_contrato_scraper_actual(
+                progreso, dominio, ruta, fingerprint_motor
+            )
+            estado = "CONFORME_CONTRATO" if valido else "PENDIENTE_MIGRACION"
+        else:
+            try:
+                from generador.validador import verificar_soporte_paginacion
+
+                valido, motivo = verificar_soporte_paginacion(ruta)
+                estado = "SIN_DOMINIO_CONFORME" if valido else "SIN_DOMINIO_PENDIENTE_MIGRACION"
+            except Exception as exc:
+                valido = False
+                motivo = f"CONTRACT_VALIDATOR_ERROR:{type(exc).__name__}:{str(exc)[:180]}"
+                estado = "ERROR_VALIDACION"
+
+        auditoria[nombre] = {
+            "dominio": dominio or None,
+            "status": estado,
+            "reason": str(motivo or "OK")[:500],
+            "code_sha256": codigo_sha,
+            "engine_fingerprint": fingerprint_motor,
+            "audited_at": ahora,
+        }
+        archivos_procesados.append(nombre)
+
+    # Count only file records whose code and engine fingerprints match this snapshot.
+    auditados = sum(
+        1 for nombre in nombres
+        if isinstance(auditoria.get(nombre), dict)
+        and auditoria[nombre].get("code_sha256") == hashes_actuales[nombre]
+        and auditoria[nombre].get("engine_fingerprint") == fingerprint_motor
+    )
+    estados_vigentes = [
+        auditoria[nombre]["status"]
+        for nombre in nombres
+        if nombre in auditoria
+        and auditoria[nombre].get("code_sha256") == hashes_actuales[nombre]
+        and auditoria[nombre].get("engine_fingerprint") == fingerprint_motor
+    ]
+    conformes = sum(
+        estado in {"CONFORME_CONTRATO", "SIN_DOMINIO_CONFORME"}
+        for estado in estados_vigentes
+    )
+    requieren_migracion = sum(
+        estado in {
+            "PENDIENTE_MIGRACION",
+            "SIN_DOMINIO_PENDIENTE_MIGRACION",
+            "ERROR_VALIDACION",
+        }
+        for estado in estados_vigentes
+    )
+    sin_dominio = sum(not dominios_archivo[nombre] for nombre in nombres)
+    pendientes = max(0, len(nombres) - auditados)
+    resultado = {
+        "inventario": len(nombres),
+        "auditados": auditados,
+        "pendientes": pendientes,
+        "conformes": conformes,
+        "requieren_migracion": requieren_migracion,
+        "sin_dominio": sin_dominio,
+        "procesados_lote": len(archivos_procesados),
+        "lote_limite": limite,
+        "completo": int(pendientes == 0),
+        "engine_fingerprint": fingerprint_motor,
+        "ultimo_lote": archivos_procesados,
+        "auditado_at": ahora,
+    }
+    progreso["scrapers_auditoria_contrato"] = resultado
+    guardar_progreso(progreso, sync_nube=True)
+    print(
+        "[AUDITORÍA CONTRATO ARCHIVO] "
+        f"inventario={resultado['inventario']} | auditados={auditados} | "
+        f"pendientes={pendientes} | conformes={conformes} | "
+        f"requieren_migración={requieren_migracion} | sin_dominio={sin_dominio} | "
+        f"lote={len(archivos_procesados)}/{limite} | completo={bool(resultado['completo'])}",
+        flush=True,
+    )
+    return resultado
+
+
 def detener_scraper_dominio(dominio: str) -> None:
     dom_clean = quitar_www(dominio)
     with _LOCK_PROC:
