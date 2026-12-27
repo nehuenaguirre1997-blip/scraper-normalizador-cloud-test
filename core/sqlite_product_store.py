@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import math
+import os
 import sqlite3
 from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation
@@ -61,10 +62,17 @@ class AlmacenProductosSQLite:
     cambios conserva su estado de sincronización y su rowid.
     """
 
-    def __init__(self, conn: sqlite3.Connection) -> None:
+    def __init__(
+        self,
+        conn: sqlite3.Connection,
+        attempt_id: str | None = None,
+    ) -> None:
         if not isinstance(conn, sqlite3.Connection):
             raise TypeError("conn debe ser una sqlite3.Connection")
         self.conn = conn
+        self.attempt_id = str(
+            attempt_id or os.environ.get("SCRAPER_ATTEMPT_ID") or ""
+        ).strip()
         self._asegurar_esquema()
 
     def _asegurar_esquema(self) -> None:
@@ -89,6 +97,61 @@ class AlmacenProductosSQLite:
                 "ALTER TABLE productos ADD COLUMN sincronizado_supabase INTEGER NOT NULL DEFAULT 0"
             )
             self.conn.commit()
+
+        self.conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS scraper_product_changes (
+                change_id INTEGER PRIMARY KEY AUTOINCREMENT,
+                attempt_id TEXT NOT NULL,
+                product_rowid INTEGER NOT NULL,
+                ean TEXT NOT NULL,
+                operation TEXT NOT NULL CHECK (operation IN ('INSERTED', 'UPDATED')),
+                changed_at TEXT NOT NULL,
+                UNIQUE (attempt_id, product_rowid)
+            )
+            """
+        )
+        self.conn.execute(
+            """
+            CREATE INDEX IF NOT EXISTS idx_scraper_product_changes_attempt
+            ON scraper_product_changes (attempt_id, operation)
+            """
+        )
+        self.conn.commit()
+
+    def _registrar_cambio(
+        self,
+        rowid_producto: int,
+        ean: str,
+        operation: str,
+    ) -> None:
+        if not self.attempt_id:
+            return
+        if operation not in {"INSERTED", "UPDATED"}:
+            raise ValueError(f"Operación de cambio no válida: {operation}")
+        self.conn.execute(
+            """
+            INSERT INTO scraper_product_changes (
+                attempt_id, product_rowid, ean, operation, changed_at
+            )
+            VALUES (?, ?, ?, ?, ?)
+            ON CONFLICT(attempt_id, product_rowid) DO UPDATE SET
+                ean = excluded.ean,
+                operation = CASE
+                    WHEN scraper_product_changes.operation = 'INSERTED'
+                    THEN 'INSERTED'
+                    ELSE excluded.operation
+                END,
+                changed_at = excluded.changed_at
+            """,
+            (
+                self.attempt_id,
+                int(rowid_producto),
+                ean,
+                operation,
+                datetime.now(timezone.utc).isoformat(),
+            ),
+        )
 
     @staticmethod
     def _normalizar_producto(producto: Mapping[str, Any]) -> dict[str, Any]:
@@ -140,7 +203,7 @@ class AlmacenProductosSQLite:
         ).fetchone()
 
         if previo is None:
-            self.conn.execute(
+            cursor = self.conn.execute(
                 """
                 INSERT INTO productos (
                     ean, nombre, marca, cat1, cat2, precio, url,
@@ -159,6 +222,7 @@ class AlmacenProductosSQLite:
                     item["scraped_at"],
                 ),
             )
+            self._registrar_cambio(int(cursor.lastrowid), item["ean"], "INSERTED")
             return "INSERTED"
 
         _rowid, nombre, marca, cat1, cat2, precio, url = previo
@@ -196,12 +260,13 @@ class AlmacenProductosSQLite:
                     item["marca"],
                     item["cat1"],
                     item["cat2"],
-                    item["precio"],
-                    item["url"],
+                    precio_nuevo,
+                    url_nueva,
                     item["scraped_at"],
                     item["ean"],
                 ),
             )
+            self._registrar_cambio(int(_rowid), item["ean"], "UPDATED")
             return "UPDATED"
 
         self.conn.execute(
