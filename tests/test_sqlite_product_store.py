@@ -1,0 +1,187 @@
+import sqlite3
+import unittest
+
+from core.sqlite_product_store import AlmacenProductosSQLite
+from generador.sintetizador import REGLAS_SCRAPER_PROMPT
+
+
+def producto(**overrides):
+    item = {
+        "ean": "4006381333931",
+        "nombre": "Set de arte Kurecolor",
+        "marca": "Kurecolor",
+        "cat1": "ARTISTICA",
+        "cat2": "LAPICES Y MARCADORES ARTISTICOS",
+        "precio": 1250.50,
+        "url": "https://tienda.example.com.ar/producto/set-arte",
+        "scraped_at": "2026-12-27T12:00:00+00:00",
+    }
+    item.update(overrides)
+    return item
+
+
+def nueva_conexion(con_sync=True):
+    conn = sqlite3.connect(":memory:")
+    sync = ", sincronizado_supabase INTEGER NOT NULL DEFAULT 0" if con_sync else ""
+    conn.execute(
+        f"""
+        CREATE TABLE productos (
+            ean TEXT PRIMARY KEY,
+            nombre TEXT,
+            marca TEXT,
+            cat1 TEXT,
+            cat2 TEXT,
+            precio REAL,
+            url TEXT,
+            scraped_at TEXT
+            {sync}
+        )
+        """
+    )
+    return conn
+
+
+class AlmacenProductosSQLiteTests(unittest.TestCase):
+    def test_new_ean_is_inserted_once_and_marked_for_sync(self):
+        conn = nueva_conexion()
+        try:
+            almacen = AlmacenProductosSQLite(conn)
+            self.assertEqual(almacen.guardar(producto()), "INSERTED")
+            conn.commit()
+            row = conn.execute(
+                "SELECT rowid, ean, sincronizado_supabase FROM productos"
+            ).fetchone()
+            self.assertEqual(row[1], "4006381333931")
+            self.assertEqual(row[2], 0)
+            self.assertEqual(almacen.guardar(producto()), "UNCHANGED")
+            self.assertEqual(
+                conn.execute("SELECT COUNT(*) FROM productos").fetchone()[0],
+                1,
+            )
+        finally:
+            conn.close()
+
+    def test_changed_existing_ean_updates_in_place_and_resets_sync_flag(self):
+        conn = nueva_conexion()
+        try:
+            almacen = AlmacenProductosSQLite(conn)
+            self.assertEqual(almacen.guardar(producto()), "INSERTED")
+            conn.commit()
+            before = conn.execute(
+                "SELECT rowid FROM productos WHERE ean = ?",
+                ("4006381333931",),
+            ).fetchone()[0]
+            conn.execute(
+                "UPDATE productos SET sincronizado_supabase = 1 WHERE ean = ?",
+                ("4006381333931",),
+            )
+            conn.commit()
+
+            self.assertEqual(
+                almacen.guardar(producto(precio=1399.90)),
+                "UPDATED",
+            )
+            conn.commit()
+            after, price, sync_flag = conn.execute(
+                "SELECT rowid, precio, sincronizado_supabase "
+                "FROM productos WHERE ean = ?",
+                ("4006381333931",),
+            ).fetchone()
+            self.assertEqual(after, before)
+            self.assertAlmostEqual(price, 1399.90)
+            self.assertEqual(sync_flag, 0)
+        finally:
+            conn.close()
+
+    def test_unchanged_existing_ean_preserves_rowid_and_sync_flag(self):
+        conn = nueva_conexion()
+        try:
+            almacen = AlmacenProductosSQLite(conn)
+            almacen.guardar(producto())
+            conn.commit()
+            rowid_before = conn.execute(
+                "SELECT rowid FROM productos WHERE ean = ?",
+                ("4006381333931",),
+            ).fetchone()[0]
+            conn.execute(
+                "UPDATE productos SET sincronizado_supabase = 1 WHERE ean = ?",
+                ("4006381333931",),
+            )
+            conn.commit()
+
+            self.assertEqual(
+                almacen.guardar(producto(scraped_at="2026-12-27T13:00:00+00:00")),
+                "UNCHANGED",
+            )
+            conn.commit()
+            rowid_after, sync_flag = conn.execute(
+                "SELECT rowid, sincronizado_supabase FROM productos WHERE ean = ?",
+                ("4006381333931",),
+            ).fetchone()
+            self.assertEqual(rowid_after, rowid_before)
+            self.assertEqual(sync_flag, 1)
+        finally:
+            conn.close()
+
+    def test_legacy_database_gets_sync_column_without_replacing_rows(self):
+        conn = nueva_conexion(con_sync=False)
+        try:
+            conn.execute(
+                """
+                INSERT INTO productos
+                    (ean, nombre, marca, cat1, cat2, precio, url, scraped_at)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    "4006381333931",
+                    "Set de arte Kurecolor",
+                    "Kurecolor",
+                    "ARTISTICA",
+                    "LAPICES Y MARCADORES ARTISTICOS",
+                    1250.50,
+                    "https://tienda.example.com.ar/producto/set-arte",
+                    "2026-12-27T12:00:00+00:00",
+                ),
+            )
+            conn.commit()
+            rowid_before = conn.execute(
+                "SELECT rowid FROM productos"
+            ).fetchone()[0]
+
+            almacen = AlmacenProductosSQLite(conn)
+            self.assertEqual(
+                almacen.guardar(producto(precio=1299.90)),
+                "UPDATED",
+            )
+            conn.commit()
+            rowid_after, sync_flag = conn.execute(
+                "SELECT rowid, sincronizado_supabase FROM productos"
+            ).fetchone()
+            self.assertEqual(rowid_after, rowid_before)
+            self.assertEqual(sync_flag, 0)
+        finally:
+            conn.close()
+
+    def test_incomplete_product_is_rejected_before_sql_write(self):
+        conn = nueva_conexion()
+        try:
+            almacen = AlmacenProductosSQLite(conn)
+            with self.assertRaisesRegex(ValueError, "marca"):
+                almacen.guardar(producto(marca=""))
+            self.assertEqual(
+                conn.execute("SELECT COUNT(*) FROM productos").fetchone()[0],
+                0,
+            )
+        finally:
+            conn.close()
+
+    def test_prompt_requires_in_place_product_storage(self):
+        self.assertIn("AlmacenProductosSQLite", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("INSERTED", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("UPDATED", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("INSERT OR REPLACE INTO productos", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("sincronizado_supabase", REGLAS_SCRAPER_PROMPT)
+
+
+if __name__ == "__main__":
+    unittest.main()
