@@ -419,6 +419,30 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
             "con cola.popleft(); no reemplazarlo por pop() ni por otra cola."
         )
 
+    # ColaURLsDeduplicada.pendientes is a frozenset of URL strings, not a count.
+    # Catch generated guards such as `while cola.pendientes > 0` before runtime.
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, ast.Compare):
+            continue
+        operandos = [nodo.left, *nodo.comparators]
+        usa_conjunto_pendientes = any(
+            isinstance(operando, ast.Attribute)
+            and operando.attr == "pendientes"
+            and isinstance(operando.value, ast.Name)
+            and operando.value.id in variables_cola_deduplicada
+            for operando in operandos
+        )
+        compara_con_numero = any(
+            isinstance(operando, ast.Constant)
+            and type(operando.value) in (int, float)
+            for operando in operandos
+        )
+        if usa_conjunto_pendientes and compara_con_numero:
+            return False, (
+                "QUEUE_PENDING_COUNT_MISMATCH: cola.pendientes es un conjunto de URLs, "
+                "no un contador; usar while cola: o while len(cola) > 0."
+            )
+
     señales_paginacion = {
         "page", "pagina", "paginacion", "pagination", "next", "next_page",
         "next_url", "offset", "start", "cursor", "sitemap", "iterparse",
