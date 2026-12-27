@@ -337,7 +337,7 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
         if not (
             isinstance(nodo, ast.Call)
             and isinstance(nodo.func, ast.Attribute)
-            and nodo.func.attr in {"execute", "executemany"}
+            and nodo.func.attr in {"execute", "executemany", "executescript"}
             and nodo.args
         ):
             continue
