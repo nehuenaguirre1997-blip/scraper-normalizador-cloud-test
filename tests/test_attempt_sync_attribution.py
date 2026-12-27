@@ -131,13 +131,16 @@ class AttemptPersistenceTests(unittest.TestCase):
                 "productos_catalogo_validos_nuevos": 0,
                 "productos_rechazados_ingesta_nuevos": 0,
                 "filas_nuevas_evaluadas": 0,
-                "productos_validos_observados": 2,
+                "productos_validos_observados": 4,
+                "productos_catalogo_validos_observados": 4,
                 "productos_actualizados_intento": 2,
                 "cambios_producto_intento": {
                     "tracked": True,
                     "rows": 3,
+                    "observed": 4,
                     "inserted": 1,
                     "updated": 2,
+                    "unchanged": 1,
                 },
             },
             "http": {"requests": 12},
@@ -153,10 +156,13 @@ class AttemptPersistenceTests(unittest.TestCase):
         self.assertEqual(row["sync_status"], "PENDING")
         self.assertIsNone(row["rowid_start"])
         self.assertIsNone(row["rowid_end"])
-        self.assertEqual(row["products_ingest_valid"], 2)
+        self.assertEqual(row["products_ingest_valid"], 4)
+        self.assertEqual(row["products_catalog_valid"], 4)
         self.assertEqual(row["quality_metrics"]["products_updated_local"], 2)
+        self.assertEqual(row["quality_metrics"]["products_unchanged_local"], 1)
         self.assertEqual(row["http_metrics"]["product_change_ledger"]["inserted"], 1)
         self.assertEqual(row["http_metrics"]["product_change_ledger"]["updated"], 2)
+        self.assertEqual(row["http_metrics"]["product_change_ledger"]["unchanged"], 1)
         self.assertEqual(row["http_metrics"]["scraper_progress"]["actualizadas"], 2)
 
     def test_zero_new_rows_are_complete_without_waiting_for_sync(self):
