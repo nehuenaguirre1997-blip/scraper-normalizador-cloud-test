@@ -688,11 +688,9 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
                 "productos_validos_observados",
                 db_fin.get("productos_ingesta_validos_nuevos"),
             ),
-            "products_catalog_valid": (
-                int(db_fin.get("productos_catalogo_validos_nuevos") or 0)
-                + int(db_fin.get("productos_actualizados_intento") or 0)
-                if ledger_tracked
-                else db_fin.get("productos_catalogo_validos_nuevos")
+            "products_catalog_valid": db_fin.get(
+                "productos_catalogo_validos_observados",
+                db_fin.get("productos_catalogo_validos_nuevos"),
             ),
             "products_ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
             "new_unique_ean_confirmed": eans_nuevos_confirmados,
@@ -706,11 +704,9 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
                     "productos_validos_observados",
                     db_fin.get("productos_ingesta_validos_nuevos"),
                 ),
-                "catalog_valid": (
-                    int(db_fin.get("productos_catalogo_validos_nuevos") or 0)
-                    + int(db_fin.get("productos_actualizados_intento") or 0)
-                    if ledger_tracked
-                    else db_fin.get("productos_catalogo_validos_nuevos")
+                "catalog_valid": db_fin.get(
+                    "productos_catalogo_validos_observados",
+                    db_fin.get("productos_catalogo_validos_nuevos"),
                 ),
                 "ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
                 "rows_evaluated": filas_evaluadas,
