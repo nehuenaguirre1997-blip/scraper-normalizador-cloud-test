@@ -304,6 +304,7 @@ class AttemptSyncReconciliationTests(unittest.TestCase):
             path, conn = self._db(tmp, [
                 (2, "4006381333931", "ACTUALIZADO", 1),
                 (11, "5901234123457", "NUEVO", 1),
+                (12, "9780306406157", "EXISTENTE", 1),
             ])
             conn.execute(
                 "INSERT INTO scraper_product_change_attempts VALUES (?,?)",
@@ -318,6 +319,7 @@ class AttemptSyncReconciliationTests(unittest.TestCase):
                 [
                     ("attempt-change-ledger-01", 2, "4006381333931", "UPDATED", "2026-12-27T10:00:01+00:00"),
                     ("attempt-change-ledger-01", 11, "5901234123457", "INSERTED", "2026-12-27T10:00:02+00:00"),
+                    ("attempt-change-ledger-01", 12, "9780306406157", "UPDATED", "2026-12-27T10:00:03+00:00"),
                 ],
             )
             conn.commit()
@@ -326,14 +328,14 @@ class AttemptSyncReconciliationTests(unittest.TestCase):
                 "db_key": "datos_tienda.db",
                 "rowid_start": None,
                 "rowid_end": None,
-                "rows_evaluated": 2,
+                "rows_evaluated": 3,
                 "sync_status": "PENDING",
                 "http_metrics": {
                     "product_change_ledger": {
                         "tracked": True,
-                        "rows": 2,
+                        "rows": 3,
                         "inserted": 1,
-                        "updated": 1,
+                        "updated": 2,
                     }
                 },
             }
@@ -348,6 +350,7 @@ class AttemptSyncReconciliationTests(unittest.TestCase):
         self.assertEqual(update["sync_status"], "COMPLETE")
         self.assertEqual(update["new_unique_ean_confirmed"], 1)
         self.assertEqual(update["products_updated_confirmed"], 1)
+        self.assertEqual(update["products_existing_no_change"], 1)
         self.assertEqual(update["products_sync_errors"], 0)
 
     def test_unresolved_sync_error_keeps_attempt_partial_and_retries(self):
