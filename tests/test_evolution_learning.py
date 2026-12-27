@@ -163,6 +163,7 @@ def recorrer(cursor):
     cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
+     url_actual = cola.popleft()
 """
         bad = """
 def extraer_producto(url, html):
