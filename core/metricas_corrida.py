@@ -61,6 +61,8 @@ def _metricas_vacias() -> Dict[str, Any]:
         "supabase": {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0},
         "scraping": {
             "scrapers_finalizados": 0,
+            "scrapers_interrumpidos": 0,
+            "scrapers_fallidos": 0,
             "filas_sqlite_nuevas": 0,
             "urls_registradas": 0,
             "productos_ingesta_validos": 0,

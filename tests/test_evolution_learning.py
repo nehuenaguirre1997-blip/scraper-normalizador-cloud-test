@@ -163,6 +163,7 @@ def recorrer(cursor):
     cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
+    url_actual = cola.popleft()
 """
         bad = """
 def extraer_producto(url, html):
@@ -204,7 +205,8 @@ def recorrer():
                 f.write(split_queues)
             with open(attribute_path, "w", encoding="utf-8") as f:
                 f.write(attribute_only)
-            self.assertTrue(verificar_soporte_paginacion(good_path)[0])
+            ok, message = verificar_soporte_paginacion(good_path)
+            self.assertTrue(ok, message)
             for path in (bad_path, split_path, attribute_path):
                 ok, message = verificar_soporte_paginacion(path)
                 self.assertFalse(ok)

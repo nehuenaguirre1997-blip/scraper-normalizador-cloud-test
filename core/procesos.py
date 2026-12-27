@@ -32,6 +32,8 @@ _PROCESOS_HIJOS: Dict[str, subprocess.Popen] = {}
 # Revalidar una cantidad acotada por workflow evita reactivar de golpe todas
 # las tiendas bloqueadas; el supervisor mantiene el límite real de concurrencia.
 MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW = 8
+# The runner writes its final telemetry and Supabase attempt row after SIGTERM.
+GRACIA_CIERRE_SCRAPER_SEG = 7.0
 
 _CIERRE_EN_CURSO = threading.Event()
 
@@ -146,24 +148,46 @@ def obtener_scrapers_activos() -> Dict[str, int]:
     return activos
 
 
-def _terminar_grupo_pid(pid: int) -> None:
+def _esperar_salida_pid(pid: int, timeout_seg: float) -> bool:
+    """Wait for the runner's finally block to persist telemetry after SIGTERM."""
+    limite = time.monotonic() + max(0.0, float(timeout_seg))
+    while _pid_vivo(pid):
+        restante = limite - time.monotonic()
+        if restante <= 0:
+            return False
+        time.sleep(min(0.1, restante))
+    return True
+
+
+def _terminar_grupo_pid(
+    pid: int,
+    timeout_gracia: float = GRACIA_CIERRE_SCRAPER_SEG,
+) -> None:
     if pid <= 0:
         return
     if os.name != "nt" and hasattr(os, "killpg"):
         try:
             pgid = os.getpgid(pid)
             os.killpg(pgid, signal.SIGTERM)
-            time.sleep(0.4)
-            if _pid_vivo(pid):
-                os.killpg(pgid, signal.SIGKILL)
+        except ProcessLookupError:
             return
         except Exception:
             pass
+        else:
+            if not _esperar_salida_pid(pid, timeout_gracia):
+                try:
+                    os.killpg(pgid, signal.SIGKILL)
+                except ProcessLookupError:
+                    pass
+                except Exception:
+                    pass
+            return
     try:
         os.kill(pid, signal.SIGTERM)
-        time.sleep(0.4)
-        if _pid_vivo(pid):
+        if not _esperar_salida_pid(pid, timeout_gracia):
             os.kill(pid, signal.SIGKILL if hasattr(signal, "SIGKILL") else signal.SIGTERM)
+    except ProcessLookupError:
+        pass
     except Exception:
         pass
 
@@ -186,9 +210,28 @@ def detener_scraper_dominio(dominio: str) -> None:
 
 
 def detener_todos_los_scrapers() -> int:
+    """Stop all active runners concurrently and allow their orderly finalization."""
     activos = list(obtener_scrapers_activos().keys())
-    for dom in activos:
-        detener_scraper_dominio(dom)
+    if not activos:
+        return 0
+
+    hilos = [
+        threading.Thread(
+            target=detener_scraper_dominio,
+            args=(dom,),
+            name=f"shutdown-scraper-{slug_dominio(dom)}",
+            daemon=True,
+        )
+        for dom in activos
+    ]
+    for hilo in hilos:
+        hilo.start()
+
+    # Stop requests run in parallel: the close deadline must not grow with the
+    # number of active slots. Normal concurrency is capped at eight runners.
+    limite = time.monotonic() + GRACIA_CIERRE_SCRAPER_SEG + 2.0
+    for hilo in hilos:
+        hilo.join(timeout=max(0.0, limite - time.monotonic()))
     return len(activos)
 
 

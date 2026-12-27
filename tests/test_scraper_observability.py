@@ -288,6 +288,44 @@ class ScraperObservabilityTests(unittest.TestCase):
             self.assertTrue(resultado["ok"])
             self.assertEqual(resultado["productos_validos"], 1)
 
+    def test_interrupted_attempt_is_not_counted_as_completed_scraper(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            estado = {
+                "attempt_id": "interrupted-attempt",
+                "domain": "store.example.com.ar",
+                "status": "running",
+                "db_path": "",
+                "db_inicio": {"productos": 0, "urls_visitadas": 0, "rowid_max": 0},
+                "http": {},
+            }
+            db_fin = {
+                "productos": 0,
+                "urls_visitadas": 0,
+                "rowid_max": 0,
+                "filas_nuevas_evaluadas": 0,
+                "productos_ingesta_validos_nuevos": 0,
+                "productos_catalogo_validos_nuevos": 0,
+                "productos_rechazados_ingesta_nuevos": 0,
+            }
+            with patch.dict(scraper_runner.ESTADO, estado, clear=True), \
+                 patch.object(scraper_runner, "_DIR", Path(tmp)), \
+                 patch.object(scraper_runner, "contar_productos_y_urls", return_value=db_fin), \
+                 patch.object(scraper_runner, "contar_productos_validos_desde_rowid", return_value={}), \
+                 patch.object(scraper_runner, "persistir_resultado_intento_supabase", return_value=(True, "OK")), \
+                 patch("core.metricas_corrida.incrementar_metricas_corrida") as incrementar:
+                scraper_runner._finalizar(
+                    143,
+                    "interrupted",
+                    "Proceso detenido mediante SIGTERM",
+                )
+
+            incrementar.assert_called_once()
+            seccion, metricas = incrementar.call_args.args
+            self.assertEqual(seccion, "scraping")
+            self.assertEqual(metricas["scrapers_finalizados"], 0)
+            self.assertEqual(metricas["scrapers_interrumpidos"], 1)
+            self.assertEqual(metricas["scrapers_fallidos"], 0)
+
     def test_completed_scraper_without_quality_measurement_is_unknown(self):
         estado = {
             "domain": "store.example.com.ar",

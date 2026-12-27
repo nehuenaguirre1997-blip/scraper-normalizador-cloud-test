@@ -1,9 +1,43 @@
 import unittest
 
 from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
+from generador.validador import verificar_codigo_soporte_paginacion
+
+
+VALID_SCRAPER_QUEUE_CONSUMER = """
+from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
+
+visitadas_set = cargar_urls_visitadas(cursor.fetchall())
+cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
+cola.appendleft("https://tienda.example/producto/muestra")
+cola.append("https://tienda.example/page/2")
+
+def extraer_producto(url, html):
+    return None
+
+def recorrer():
+    page = 2
+    url_actual = cola.popleft()
+"""
 
 
 class ColaURLsDeduplicadaTests(unittest.TestCase):
+    def test_ast_validator_accepts_the_shared_queue_fifo_consumer(self):
+        ok, message = verificar_codigo_soporte_paginacion(VALID_SCRAPER_QUEUE_CONSUMER)
+        self.assertTrue(ok, message)
+
+    def test_ast_validator_rejects_pop_on_the_shared_queue(self):
+        source = VALID_SCRAPER_QUEUE_CONSUMER.replace("cola.popleft()", "cola.pop()")
+        ok, message = verificar_codigo_soporte_paginacion(source)
+        self.assertFalse(ok)
+        self.assertIn("QUEUE_POP_UNSUPPORTED", message)
+
+    def test_ast_validator_requires_popleft_on_the_shared_queue(self):
+        source = VALID_SCRAPER_QUEUE_CONSUMER.replace("    url_actual = cola.popleft()\n", "")
+        ok, message = verificar_codigo_soporte_paginacion(source)
+        self.assertFalse(ok)
+        self.assertIn("QUEUE_CONSUMER_REQUIRED", message)
+
     def test_deduplicates_urls_already_pending_across_both_priorities(self):
         cola = ColaURLsDeduplicada(max_pendientes=10)
         self.assertTrue(cola.append("https://tienda.com.ar/categoria/a"))
