@@ -115,6 +115,29 @@ class LegacyScraperContractGateTests(unittest.TestCase):
             self.assertIn(domain, progress["scrapers_migracion_contrato"])
             save.assert_called_once()
 
+    def test_missing_legacy_file_is_recorded_without_removing_validation_history(self):
+        domain = "missing.example.com.ar"
+        progress = {"cola_ejecucion": [domain], "candidatos_aprendizaje_pendientes": {}}
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, "scraper_missing_example_com_ar.py")
+            with patch.object(
+                procesos,
+                "calcular_fingerprint_motor_scrapers",
+                return_value="sha256:engine-v-current",
+            ):
+                valid, reason, changed = procesos._validar_contrato_scraper_actual(
+                    progress, domain, path
+                )
+
+            self.assertFalse(valid)
+            self.assertEqual(reason, "SCRAPER_FILE_MISSING")
+            self.assertTrue(changed)
+            self.assertEqual(progress["cola_ejecucion"], [])
+            record = progress["scrapers_migracion_contrato"][domain]
+            self.assertEqual(record["status"], "MISSING_FILE")
+            self.assertEqual(record["code_sha256"], "")
+            self.assertEqual(progress["scrapers_migracion_historial"][-1]["evento"], "MISSING_FILE")
+
     def test_direct_launch_blocks_legacy_script_before_popen(self):
         domain = "store.example.com.ar"
         progress = {"cola_ejecucion": [domain], "candidatos_aprendizaje_pendientes": {}}
