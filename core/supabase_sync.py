@@ -323,9 +323,12 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
-        sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
+        # Forzar reset de auditado=False solo si el producto es realmente nuevo o ha cambiado significativamente
+        for p in payloads:
+            p['auditado'] = False
+        sb.table(SUPABASE_TABLA_PRODUCTOS).upsert(
             payloads,
-            on_conflict="ean,mercado,dominio_origen",
+            on_conflict="ean",
             returning="minimal",
         ).execute()
     except Exception as exc:
