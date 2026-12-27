@@ -124,6 +124,34 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
         finally:
             conn.close()
 
+    def test_missing_optional_fields_do_not_erase_existing_price_or_url(self):
+        conn = nueva_conexion()
+        try:
+            almacen = AlmacenProductosSQLite(conn)
+            almacen.guardar(producto())
+            conn.commit()
+            conn.execute(
+                "UPDATE productos SET sincronizado_supabase = 1 WHERE ean = ?",
+                ("4006381333931",),
+            )
+            conn.commit()
+
+            self.assertEqual(
+                almacen.guardar(producto(precio=None, url="")),
+                "UNCHANGED",
+            )
+            conn.commit()
+            price, url, sync_flag = conn.execute(
+                "SELECT precio, url, sincronizado_supabase FROM productos "
+                "WHERE ean = ?",
+                ("4006381333931",),
+            ).fetchone()
+            self.assertAlmostEqual(price, 1250.50)
+            self.assertEqual(url, "https://tienda.example.com.ar/producto/set-arte")
+            self.assertEqual(sync_flag, 1)
+        finally:
+            conn.close()
+
     def test_legacy_database_gets_sync_column_without_replacing_rows(self):
         conn = nueva_conexion(con_sync=False)
         try:
