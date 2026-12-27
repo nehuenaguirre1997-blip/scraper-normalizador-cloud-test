@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T08:21:24.353532+00:00",
-  "total_eans_buscados": 39950,
-  "total_urls_candidatas_visitadas": 168296,
-  "total_urls_con_ean_verificado": 15660,
-  "total_tiendas_distintas": 1696,
+  "updated_at": "2026-12-27T08:36:36.524250+00:00",
+  "total_eans_buscados": 39988,
+  "total_urls_candidatas_visitadas": 168444,
+  "total_urls_con_ean_verificado": 15665,
+  "total_tiendas_distintas": 1698,
   "total_urls_en_revision": 174,
   "total_urls_descartadas": 1753,
   "tiendas_agrupadas": [
@@ -100629,7 +100629,7 @@
     {
       "dominio": "unmundodecosas.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 99,
+      "cantidad_urls_verificadas": 100,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -102641,6 +102641,27 @@
           ],
           "evidencia_ean": {
             "7794008513206": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://unmundodecosas.com.ar/productos/luma-block-de-dibujo-color-n-6-x-24-hojas/",
+          "ean": "7796893000663",
+          "eans_asociados": [
+            "7796893000663"
+          ],
+          "producto": "Block Color Luma Nº6",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796893000663": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -108652,7 +108673,7 @@
     {
       "dominio": "franpapel.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 90,
+      "cantidad_urls_verificadas": 91,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -110382,6 +110403,26 @@
           ],
           "evidencia_ean": {
             "7799133001703": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://franpapel.com/producto/block-luma-dibujo-color-nro-6-cj-x-30/",
+          "ean": "7796893000663",
+          "eans_asociados": [
+            "7796893000663"
+          ],
+          "producto": "Block Color Luma Nº6",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796893000663": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -202491,6 +202532,455 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "eliocell.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 20,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.eliocell.com.ar/es/productos/marcador-resaltador-metal-glitter-x4-colores/",
+          "ean": "3154147420003",
+          "producto": "Resaltador Glitter 1-5 Mm x 4 Un Maped",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/productos/set-50-marcadores-super-soft-faber-castell-punta-pincel/",
+          "ean": "7754111029766",
+          "eans_asociados": [
+            "7754111029766"
+          ],
+          "producto": "Marcador Faber Castell supersoft x 20 uni",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7754111029766": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/productos/tijera-oficina-escolar-maped-advanced-17-cm-acero-inox-3d/",
+          "ean": "3154144961103",
+          "eans_asociados": [
+            "3154144961103"
+          ],
+          "producto": "Tijera Maped Universal 17 Cm",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154144961103": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/marcador-doble-punta-filgo-duo-brush-clasicos-pack-x-6",
+          "ean": "7798100963808",
+          "eans_asociados": [
+            "7798100963808"
+          ],
+          "producto": "Marcador Clásico X 6 Un Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798100963808": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/block-de-hojas-avon-borrador-liso-oficio-x-80-hs-avon-p-carp",
+          "ean": "7791762814983",
+          "eans_asociados": [
+            "7791762814983"
+          ],
+          "producto": "Block Liso Oficio Avon 80 Hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762814983": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/repuesto-de-hojas-cuadriculado-grande-para-carpeta-n3",
+          "ean": "7791762001345",
+          "eans_asociados": [
+            "7791762001345"
+          ],
+          "producto": "Repuestos N°3 Exito 96 Hojas Cuadriculado 40u",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7791762001345": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/faber-castell-marcadores-fiesta-estuche-x-60-colores",
+          "ean": "7754111022316",
+          "eans_asociados": [
+            "7754111022316"
+          ],
+          "producto": "Marcadores Escolares x 60 Un Fiesta Faber-Castell",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7754111022316": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/productos/cutter-trincheta-cortante-maped-18-mm-repuestos/",
+          "ean": "3154140182113",
+          "eans_asociados": [
+            "3154140182113"
+          ],
+          "producto": "Cutter Start 18mm Maped",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154140182113": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/cutter-trincheta-cortante-maped-18-mm-repuestos",
+          "ean": "3154140182113",
+          "eans_asociados": [
+            "3154140182113"
+          ],
+          "producto": "Cutter Start 18mm Maped",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154140182113": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/productos/repuesto-de-calcar-numero-5/",
+          "ean": "7796893000847",
+          "eans_asociados": [
+            "7796893000847"
+          ],
+          "producto": "Papel De Calcar Repuesto N°5 Pack X8",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7796893000847": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/repuesto-de-calcar-numero-5",
+          "ean": "7796893000847",
+          "eans_asociados": [
+            "7796893000847"
+          ],
+          "producto": "Papel De Calcar Repuesto N°5 Pack X8",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7796893000847": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/productos/separadores-de-materia-para-carpeta-n3-x8-hojas/",
+          "ean": "7792216042143",
+          "eans_asociados": [
+            "7792216042143"
+          ],
+          "producto": "Separadores de Materias N°3 Colores Surtidos 8 Hojas Rivadavia",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216042143": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/productos/cuaderno-gloria-tapa-blanda-flexible-48-hojas-lisa-raya-cuad/",
+          "ean": "7791762110078",
+          "eans_asociados": [
+            "7791762110078"
+          ],
+          "producto": "Cuaderno Gloria Tapa Fina Rayado 16x21 48 Hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7791762110078": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/lapiz-lapices-filgo-sigma-color-caja-x-24-colores-largos-color-no-aplica",
+          "ean": "7795513049594",
+          "eans_asociados": [
+            "7795513049594"
+          ],
+          "producto": "Lápices de Colores x 24 Un Pinto Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513049594": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/productos/repuesto-de-hojas-cuadriculada-p-carpeta-n3-100grs-x48-hjs/",
+          "ean": "7791762486487",
+          "eans_asociados": [
+            "7791762486487"
+          ],
+          "producto": "Repuesto Ecologico Exito Cuadriculado Tipo Cuadriculado Ecologico",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7791762486487": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/productos/marcador-turbo-maxi-x6-colores-surtidos-giotto/",
+          "ean": "8000825452505",
+          "eans_asociados": [
+            "8000825452505"
+          ],
+          "producto": "Marcador Giotto Turbo Maxi 6 Colores-bts 2016",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "8000825452505": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/marcador-turbo-maxi-x6-colores-surtidos-giotto",
+          "ean": "8000825452505",
+          "eans_asociados": [
+            "8000825452505"
+          ],
+          "producto": "Marcador Giotto Turbo Maxi 6 Colores-bts 2016",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "8000825452505": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/lapiz-lapices-de-colores-faciles-de-borrar-filgo-x-12-cortos",
+          "ean": "7795513049617",
+          "eans_asociados": [
+            "7795513049617"
+          ],
+          "producto": "Lapices Colores X12 Filgo",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513049617": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/productos/lapices-faber-castell-eco-lapiz-x-60-colores-estuche-carton/",
+          "ean": "7891360641711",
+          "eans_asociados": [
+            "7891360641711"
+          ],
+          "producto": "Ecolápiz X60 Largos Faber Castell",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891360641711": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.eliocell.com.ar/ar/productos/block-papel-dibujo-luma-numero-6-color-x-24-hojas-118gr",
+          "ean": "7796893000663",
+          "eans_asociados": [
+            "7796893000663"
+          ],
+          "producto": "Block Color Luma Nº6",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796893000663": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "3154147420003",
+          "nombre": "Marcador Resaltador Metal Gliter x4",
+          "marca": "Maped",
+          "precio": "No detectado en fragmento",
+          "cat1": "Productos",
+          "cat2": "Marcadores",
+          "imagen": "//acdn-us.mitiendanube.com/stores/001/425/927/products/d_932044-mla76036016401_042024-o-225efa12abf4a414d117144396498770-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.eliocell.com.ar/es/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "tiendamitre.com.ar",
       "plataforma": "PrestaShop",
       "cantidad_urls_verificadas": 19,
@@ -203289,433 +203779,6 @@
           "https://panaleradelta.com.ar/product-category/higiene/",
           "https://panaleradelta.com.ar/product-category/higiene/higiene-oleo-calcareo/",
           "https://panaleradelta.com.ar/product-category/panales-de-bebes/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "eliocell.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 19,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.eliocell.com.ar/es/productos/marcador-resaltador-metal-glitter-x4-colores/",
-          "ean": "3154147420003",
-          "producto": "Resaltador Glitter 1-5 Mm x 4 Un Maped",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/productos/set-50-marcadores-super-soft-faber-castell-punta-pincel/",
-          "ean": "7754111029766",
-          "eans_asociados": [
-            "7754111029766"
-          ],
-          "producto": "Marcador Faber Castell supersoft x 20 uni",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7754111029766": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/productos/tijera-oficina-escolar-maped-advanced-17-cm-acero-inox-3d/",
-          "ean": "3154144961103",
-          "eans_asociados": [
-            "3154144961103"
-          ],
-          "producto": "Tijera Maped Universal 17 Cm",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154144961103": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/ar/productos/marcador-doble-punta-filgo-duo-brush-clasicos-pack-x-6",
-          "ean": "7798100963808",
-          "eans_asociados": [
-            "7798100963808"
-          ],
-          "producto": "Marcador Clásico X 6 Un Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798100963808": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/ar/productos/block-de-hojas-avon-borrador-liso-oficio-x-80-hs-avon-p-carp",
-          "ean": "7791762814983",
-          "eans_asociados": [
-            "7791762814983"
-          ],
-          "producto": "Block Liso Oficio Avon 80 Hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762814983": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/ar/productos/repuesto-de-hojas-cuadriculado-grande-para-carpeta-n3",
-          "ean": "7791762001345",
-          "eans_asociados": [
-            "7791762001345"
-          ],
-          "producto": "Repuestos N°3 Exito 96 Hojas Cuadriculado 40u",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7791762001345": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/ar/productos/faber-castell-marcadores-fiesta-estuche-x-60-colores",
-          "ean": "7754111022316",
-          "eans_asociados": [
-            "7754111022316"
-          ],
-          "producto": "Marcadores Escolares x 60 Un Fiesta Faber-Castell",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7754111022316": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/productos/cutter-trincheta-cortante-maped-18-mm-repuestos/",
-          "ean": "3154140182113",
-          "eans_asociados": [
-            "3154140182113"
-          ],
-          "producto": "Cutter Start 18mm Maped",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154140182113": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/ar/productos/cutter-trincheta-cortante-maped-18-mm-repuestos",
-          "ean": "3154140182113",
-          "eans_asociados": [
-            "3154140182113"
-          ],
-          "producto": "Cutter Start 18mm Maped",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154140182113": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/productos/repuesto-de-calcar-numero-5/",
-          "ean": "7796893000847",
-          "eans_asociados": [
-            "7796893000847"
-          ],
-          "producto": "Papel De Calcar Repuesto N°5 Pack X8",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7796893000847": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/ar/productos/repuesto-de-calcar-numero-5",
-          "ean": "7796893000847",
-          "eans_asociados": [
-            "7796893000847"
-          ],
-          "producto": "Papel De Calcar Repuesto N°5 Pack X8",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7796893000847": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/productos/separadores-de-materia-para-carpeta-n3-x8-hojas/",
-          "ean": "7792216042143",
-          "eans_asociados": [
-            "7792216042143"
-          ],
-          "producto": "Separadores de Materias N°3 Colores Surtidos 8 Hojas Rivadavia",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216042143": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/productos/cuaderno-gloria-tapa-blanda-flexible-48-hojas-lisa-raya-cuad/",
-          "ean": "7791762110078",
-          "eans_asociados": [
-            "7791762110078"
-          ],
-          "producto": "Cuaderno Gloria Tapa Fina Rayado 16x21 48 Hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7791762110078": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/ar/productos/lapiz-lapices-filgo-sigma-color-caja-x-24-colores-largos-color-no-aplica",
-          "ean": "7795513049594",
-          "eans_asociados": [
-            "7795513049594"
-          ],
-          "producto": "Lápices de Colores x 24 Un Pinto Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795513049594": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/productos/repuesto-de-hojas-cuadriculada-p-carpeta-n3-100grs-x48-hjs/",
-          "ean": "7791762486487",
-          "eans_asociados": [
-            "7791762486487"
-          ],
-          "producto": "Repuesto Ecologico Exito Cuadriculado Tipo Cuadriculado Ecologico",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7791762486487": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/productos/marcador-turbo-maxi-x6-colores-surtidos-giotto/",
-          "ean": "8000825452505",
-          "eans_asociados": [
-            "8000825452505"
-          ],
-          "producto": "Marcador Giotto Turbo Maxi 6 Colores-bts 2016",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "8000825452505": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/ar/productos/marcador-turbo-maxi-x6-colores-surtidos-giotto",
-          "ean": "8000825452505",
-          "eans_asociados": [
-            "8000825452505"
-          ],
-          "producto": "Marcador Giotto Turbo Maxi 6 Colores-bts 2016",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "8000825452505": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/ar/productos/lapiz-lapices-de-colores-faciles-de-borrar-filgo-x-12-cortos",
-          "ean": "7795513049617",
-          "eans_asociados": [
-            "7795513049617"
-          ],
-          "producto": "Lapices Colores X12 Filgo",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795513049617": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.eliocell.com.ar/productos/lapices-faber-castell-eco-lapiz-x-60-colores-estuche-carton/",
-          "ean": "7891360641711",
-          "eans_asociados": [
-            "7891360641711"
-          ],
-          "producto": "Ecolápiz X60 Largos Faber Castell",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891360641711": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "3154147420003",
-          "nombre": "Marcador Resaltador Metal Gliter x4",
-          "marca": "Maped",
-          "precio": "No detectado en fragmento",
-          "cat1": "Productos",
-          "cat2": "Marcadores",
-          "imagen": "//acdn-us.mitiendanube.com/stores/001/425/927/products/d_932044-mla76036016401_042024-o-225efa12abf4a414d117144396498770-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.eliocell.com.ar/es/productos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -352736,6 +352799,110 @@
         "urls_categorias_muestra": [
           "https://ligavniche.com/shop/",
           "https://ligavniche.com/produkt-kategoriya/stolcheta-za-hranene/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "inzoneuae.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://inzoneuae.com/product/uniball-um-151-signo-dx-fine-07mm-gel-pen-blue-pkt12pc",
+          "ean": "4902778920107",
+          "eans_asociados": [
+            "4902778920107"
+          ],
+          "producto": "Lapicera ' Uni Signo' Tinta Gel Grip Go Tipo Ii Tinta Gel Grip Goma Color Azul",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4902778920107": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4902778920107",
+          "nombre": "h1",
+          "marca": ".brand-name",
+          "precio": ".product-price",
+          "cat1": ".breadcrumb-item:nth-child(2)",
+          "cat2": ".breadcrumb-item:nth-child(3)",
+          "imagen": ".product-gallery img"
+        },
+        "urls_categorias_muestra": [
+          "https://inzoneuae.com/category/office-supplies--stationery-yb55z",
+          "https://inzoneuae.com/category/consumer%20electronics",
+          "https://inzoneuae.com/category/computers--laptops-botoc"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "thegoodplace.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://thegoodplace.com.ar/product/block-de-dibujo-color-n6-luma-20-hjs/",
+          "ean": "7796893000663",
+          "eans_asociados": [
+            "7796893000663"
+          ],
+          "producto": "Block Color Luma Nº6",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796893000663": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7796893000663",
+          "nombre": "Block de Dibujo COLOR N°6 LUMA 20 Hjs",
+          "marca": "LUMA",
+          "precio": "",
+          "cat1": "POR RUBRO DE MATERIAL",
+          "cat2": "BLOCKS",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://thegoodplace.com.ar/categoria-producto/por-rubro-de-material/mochis/",
+          "https://thegoodplace.com.ar/categoria-producto/por-rubro-de-material/cartu/",
+          "https://thegoodplace.com.ar/categoria-producto/por-rubro-de-material/blocks/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -910999,6 +911166,210 @@
       ],
       "evidencia_ean": {
         "8412497227402": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.eliocell.com.ar/ar/productos/block-papel-dibujo-luma-numero-6-color-x-24-hojas-118gr",
+      "dominio": "www.eliocell.com.ar",
+      "dominio_raiz": "eliocell.com.ar",
+      "ean_buscado": "7796893000663",
+      "producto_referencia": "Block Color Luma Nº6",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796893000663"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796893000663",
+          "producto": "Block Color Luma Nº6",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796893000663": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://unmundodecosas.com.ar/productos/luma-block-de-dibujo-color-n-6-x-24-hojas/",
+      "dominio": "unmundodecosas.com.ar",
+      "dominio_raiz": "unmundodecosas.com.ar",
+      "ean_buscado": "7796893000663",
+      "producto_referencia": "Block Color Luma Nº6",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796893000663"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796893000663",
+          "producto": "Block Color Luma Nº6",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796893000663": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://franpapel.com/producto/block-luma-dibujo-color-nro-6-cj-x-30/",
+      "dominio": "franpapel.com",
+      "dominio_raiz": "franpapel.com",
+      "ean_buscado": "7796893000663",
+      "producto_referencia": "Block Color Luma Nº6",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796893000663"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796893000663",
+          "producto": "Block Color Luma Nº6",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796893000663": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://inzoneuae.com/product/uniball-um-151-signo-dx-fine-07mm-gel-pen-blue-pkt12pc",
+      "dominio": "inzoneuae.com",
+      "dominio_raiz": "inzoneuae.com",
+      "ean_buscado": "4902778920107",
+      "producto_referencia": "Lapicera ' Uni Signo' Tinta Gel Grip Go Tipo Ii Tinta Gel Grip Goma Color Azul",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4902778920107"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4902778920107",
+          "producto": "Lapicera ' Uni Signo' Tinta Gel Grip Go Tipo Ii Tinta Gel Grip Goma Color Azul",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4902778920107": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://thegoodplace.com.ar/product/block-de-dibujo-color-n6-luma-20-hjs/",
+      "dominio": "thegoodplace.com.ar",
+      "dominio_raiz": "thegoodplace.com.ar",
+      "ean_buscado": "7796893000663",
+      "producto_referencia": "Block Color Luma Nº6",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796893000663"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796893000663",
+          "producto": "Block Color Luma Nº6",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796893000663": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
