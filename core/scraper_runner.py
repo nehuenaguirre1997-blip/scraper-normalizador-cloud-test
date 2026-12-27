@@ -377,16 +377,22 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
         db_path,
         str(ESTADO.get("attempt_id") or ""),
     )
-    fin["productos_validos_observados"] = (
-        int(fin.get("productos_ingesta_validos_nuevos") or 0)
-        + int(fin["cambios_producto_intento"].get("updated") or 0)
+    ledger = fin["cambios_producto_intento"]
+    insertados = int(ledger.get("inserted") or 0)
+    actualizados = int(ledger.get("updated") or 0)
+    sin_cambios = int(ledger.get("unchanged") or 0)
+    nuevos_validos = int(fin.get("productos_ingesta_validos_nuevos") or 0)
+    catalogo_nuevos_validos = int(fin.get("productos_catalogo_validos_nuevos") or 0)
+    if ledger.get("tracked"):
+        nuevos_validos = min(nuevos_validos, insertados)
+        catalogo_nuevos_validos = min(catalogo_nuevos_validos, insertados)
+    fin["productos_validos_observados"] = nuevos_validos + actualizados + sin_cambios
+    fin["productos_catalogo_validos_observados"] = (
+        catalogo_nuevos_validos + actualizados + sin_cambios
     )
-    fin["productos_actualizados_intento"] = int(
-        fin["cambios_producto_intento"].get("updated") or 0
-    )
-    fin["productos_insertados_intento"] = int(
-        fin["cambios_producto_intento"].get("inserted") or 0
-    )
+    fin["productos_actualizados_intento"] = actualizados
+    fin["productos_insertados_intento"] = insertados
+    fin["productos_sin_cambios_intento"] = sin_cambios
     ESTADO["db_fin"] = fin
     for clave, campo in (("productos", "productos_delta"), ("urls_visitadas", "urls_delta")):
         a, b = inicio.get(clave), fin.get(clave)
@@ -403,10 +409,8 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
             "productos_ingesta_validos": int(fin.get("productos_validos_observados") or 0),
             "productos_actualizados": int(fin.get("productos_actualizados_intento") or 0),
             "productos_insertados": int(fin.get("productos_insertados_intento") or 0),
-            "productos_catalogo_validos": (
-                int(fin.get("productos_catalogo_validos_nuevos") or 0)
-                + int(fin.get("productos_actualizados_intento") or 0)
-            ),
+            "productos_sin_cambios": int(fin.get("productos_sin_cambios_intento") or 0),
+            "productos_catalogo_validos": int(fin.get("productos_catalogo_validos_observados") or 0),
             "productos_rechazados_ingesta": int(fin.get("productos_rechazados_ingesta_nuevos") or 0),
         }
         incrementar_metricas_corrida("scraping", metricas_scraping)
@@ -445,6 +449,7 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
         f"productos_delta={ESTADO.get('productos_delta')} | "
         f"productos_validos_ingesta={fin.get('productos_validos_observados')} | "
         f"productos_actualizados={fin.get('productos_actualizados_intento')} | "
+        f"productos_sin_cambios={fin.get('productos_sin_cambios_intento')} | "
         f"filas_rechazadas={fin.get('productos_rechazados_ingesta_nuevos')} | "
         f"urls_delta={ESTADO.get('urls_delta')}",
         flush=True,
@@ -463,13 +468,15 @@ class _CapturadorProgreso:
             linea, self.buffer = self.buffer.split("\n", 1)
             visitadas = re.search(r"Visitadas\s*:\s*(\d+)", linea, re.I)
             guardadas = re.search(r"Guardadas\s*:\s*(\d+)", linea, re.I)
-            actualizadas = re.search(r"Actualizadas\s*:\s*(\d+)", linea, re.I)
-            if visitadas or guardadas or actualizadas:
+            actualizadas = re.search(r"Actualizadas\\s*:\\s*(\\d+)", linea, re.I)
+            sin_cambios = re.search(r"Sin cambios\\s*:\\s*(\\d+)", linea, re.I)
+            if visitadas or guardadas or actualizadas or sin_cambios:
                 anterior = ESTADO.get("progreso_scraper") or {}
                 ESTADO["progreso_scraper"] = {
                     "visitadas": int(visitadas.group(1)) if visitadas else int(anterior.get("visitadas") or 0),
                     "guardadas": int(guardadas.group(1)) if guardadas else int(anterior.get("guardadas") or 0),
                     "actualizadas": int(actualizadas.group(1)) if actualizadas else int(anterior.get("actualizadas") or 0),
+                    "sin_cambios": int(sin_cambios.group(1)) if sin_cambios else int(anterior.get("sin_cambios") or 0),
                     "linea": linea[:300],
                     "actualizado_en": _ahora(),
                 }
