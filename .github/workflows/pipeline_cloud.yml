@@ -54,7 +54,16 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Verificar protecciones de cierre
-        run: python -m unittest discover -s tests -v
+        run: |
+          if [ -e progreso_scrapers.json ]; then
+            echo "::error::El runner ya contiene progreso_scrapers.json antes de los tests; se aborta para proteger el estado operativo."
+            exit 1
+          fi
+          python -m unittest discover -s tests -v
+          if [ -e progreso_scrapers.json ]; then
+            echo "::error::La suite creó progreso_scrapers.json; aislar el test que usa cargar_progreso antes de iniciar el supervisor."
+            exit 1
+          fi
 
       - name: Ejecutar Supervisor Guardián Cloud
         env:
