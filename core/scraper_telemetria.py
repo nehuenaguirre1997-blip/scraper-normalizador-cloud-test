@@ -597,6 +597,12 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             rowid_start is not None and rowid_end is not None
             and rowid_end >= rowid_start
         )
+        if ledger_tracked:
+            # El ledger usa IDs de intento y rowid de producto individual;
+            # no se debe presentar como un rango consecutivo de rowids.
+            rowid_start = None
+            rowid_end = None
+            tiene_rango = False
         filas_evaluadas_validas = (
             isinstance(filas_evaluadas, int)
             and not isinstance(filas_evaluadas, bool)
