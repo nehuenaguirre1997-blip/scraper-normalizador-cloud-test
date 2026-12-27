@@ -14,7 +14,11 @@ class ShutdownGuardTests(unittest.TestCase):
 
     def test_lanzar_scraper_is_blocked_during_shutdown(self):
         procesos.activar_modo_cierre()
-        with patch.object(procesos, "obtener_scrapers_activos") as activos:
+        # lanzar_scraper_dominio loads progress before checking the shutdown
+        # flag. Keep this unit test hermetic and prevent it from creating the
+        # production progress file when CI runs without Supabase credentials.
+        with patch.object(procesos, "cargar_progreso", return_value={}), \
+             patch.object(procesos, "obtener_scrapers_activos") as activos:
             self.assertFalse(procesos.lanzar_scraper_dominio("tienda.example"))
             activos.assert_not_called()
 
