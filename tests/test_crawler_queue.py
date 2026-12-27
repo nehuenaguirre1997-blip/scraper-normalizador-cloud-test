@@ -27,6 +27,16 @@ class ColaURLsDeduplicadaTests(unittest.TestCase):
         ok, message = verificar_codigo_soporte_paginacion(VALID_SCRAPER_QUEUE_CONSUMER)
         self.assertTrue(ok, message)
 
+    def test_ast_validator_accepts_chained_sqlite_execute_fetchall(self):
+        # Forma usada por scrapers generados: execute(...).fetchall() es
+        # equivalente a cursor.execute(...); cursor.fetchall().
+        source = VALID_SCRAPER_QUEUE_CONSUMER.replace(
+            "cargar_urls_visitadas(cursor.fetchall())",
+            'cargar_urls_visitadas(cursor.execute("SELECT url FROM urls_visitadas").fetchall())',
+        )
+        ok, message = verificar_codigo_soporte_paginacion(source)
+        self.assertTrue(ok, message)
+
     def test_ast_validator_rejects_numeric_comparison_of_pending_url_set(self):
         source = VALID_SCRAPER_QUEUE_CONSUMER.replace(
             "while cola:",
