@@ -2,6 +2,7 @@ import sqlite3
 import unittest
 
 from core.sqlite_product_store import AlmacenProductosSQLite
+from core.scraper_telemetria import contar_cambios_producto_attempt
 from generador.sintetizador import REGLAS_SCRAPER_PROMPT
 from generador.validador import verificar_almacen_productos_sqlite
 
@@ -137,8 +138,12 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
             conn.commit()
 
             self.assertEqual(
-                almacen.guardar(producto(precio=None, url="")),
-                "UNCHANGED",
+                almacen.guardar(producto(
+                    precio=None,
+                    url="",
+                    nombre="Set de arte Kurecolor edición nueva",
+                )),
+                "UPDATED",
             )
             conn.commit()
             price, url, sync_flag = conn.execute(
@@ -148,8 +153,90 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
             ).fetchone()
             self.assertAlmostEqual(price, 1250.50)
             self.assertEqual(url, "https://tienda.example.com.ar/producto/set-arte")
-            self.assertEqual(sync_flag, 1)
+            self.assertEqual(sync_flag, 0)
         finally:
+            conn.close()
+
+    def test_attempt_change_ledger_counts_inserts_and_updates_without_rowid_replacement(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db = os.path.join(tmp, "datos_store.db")
+            conn = sqlite3.connect(db)
+            conn.execute(
+                """
+                CREATE TABLE productos (
+                    ean TEXT PRIMARY KEY,
+                    nombre TEXT,
+                    marca TEXT,
+                    cat1 TEXT,
+                    cat2 TEXT,
+                    precio REAL,
+                    url TEXT,
+                    scraped_at TEXT,
+                    sincronizado_supabase INTEGER NOT NULL DEFAULT 0
+                )
+                """
+            )
+            existing = producto()
+            conn.execute(
+                """
+                INSERT INTO productos
+                    (ean,nombre,marca,cat1,cat2,precio,url,scraped_at,sincronizado_supabase)
+                VALUES (?,?,?,?,?,?,?,?,1)
+                """,
+                tuple(existing[key] for key in (
+                    "ean", "nombre", "marca", "cat1", "cat2",
+                    "precio", "url", "scraped_at",
+                )),
+            )
+            conn.commit()
+            rowid_before = conn.execute(
+                "SELECT rowid FROM productos WHERE ean = ?",
+                (existing["ean"],),
+            ).fetchone()[0]
+
+            almacen = AlmacenProductosSQLite(conn, attempt_id="attempt-ledger-01")
+            self.assertEqual(
+                almacen.guardar(producto(precio=1499.90)),
+                "UPDATED",
+            )
+            nuevo = producto(ean="5901234123457", nombre="Producto distinto")
+            self.assertEqual(almacen.guardar(nuevo), "INSERTED")
+            self.assertEqual(
+                almacen.guardar(producto(
+                    ean="5901234123457",
+                    nombre="Producto distinto actualizado",
+                )),
+                "UPDATED",
+            )
+            conn.commit()
+
+            rowid_after = conn.execute(
+                "SELECT rowid FROM productos WHERE ean = ?",
+                (existing["ean"],),
+            ).fetchone()[0]
+            self.assertEqual(rowid_after, rowid_before)
+            changes = conn.execute(
+                """
+                SELECT ean, operation
+                FROM scraper_product_changes
+                WHERE attempt_id = ?
+                ORDER BY ean
+                """,
+                ("attempt-ledger-01",),
+            ).fetchall()
+            self.assertEqual(len(changes), 2)
+            self.assertEqual(
+                {ean: operation for ean, operation in changes},
+                {
+                    "4006381333931": "UPDATED",
+                    "5901234123457": "INSERTED",
+                },
+            )
+            resumen = contar_cambios_producto_attempt(db, "attempt-ledger-01")
+            self.assertEqual(
+                resumen,
+                {"tracked": True, "rows": 2, "inserted": 1, "updated": 1},
+            )
             conn.close()
 
     def test_legacy_database_gets_sync_column_without_replacing_rows(self):
