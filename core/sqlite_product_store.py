@@ -154,22 +154,25 @@ class AlmacenProductosSQLite:
                     item["marca"],
                     item["cat1"],
                     item["cat2"],
-                    item["precio"],
-                    item["url"],
+                    precio_nuevo,
+                    url_nueva,
                     item["scraped_at"],
                 ),
             )
             return "INSERTED"
 
         _rowid, nombre, marca, cat1, cat2, precio, url = previo
+        # Los campos opcionales ausentes no deben borrar datos ya conocidos.
+        precio_nuevo = item["precio"] if item["precio"] is not None else precio
+        url_nueva = item["url"] or str(url or "")
         campos_actuales = (nombre, marca, cat1, cat2, precio, url)
         campos_nuevos = (
             item["nombre"],
             item["marca"],
             item["cat1"],
             item["cat2"],
-            item["precio"],
-            item["url"],
+            precio_nuevo,
+            url_nueva,
         )
         cambios = (
             str(campos_actuales[0] or "").strip() != campos_nuevos[0]
