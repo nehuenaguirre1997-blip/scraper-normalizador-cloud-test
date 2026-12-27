@@ -7,6 +7,7 @@ from core.sqlite_product_store import AlmacenProductosSQLite
 from core.scraper_telemetria import contar_cambios_producto_attempt
 from generador.sintetizador import REGLAS_SCRAPER_PROMPT
 from generador.validador import (
+    requiere_regeneracion_por_contrato_sqlite,
     validar_scraper_en_vivo,
     verificar_almacen_productos_sqlite,
     verificar_soporte_paginacion,
