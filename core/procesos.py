@@ -219,25 +219,28 @@ def _validar_contrato_scraper_actual(
         historial = []
         progreso["scrapers_migracion_historial"] = historial
 
-    cola = progreso.setdefault("cola_ejecucion", [])
-    if not isinstance(cola, list):
-        cola = []
-        progreso["cola_ejecucion"] = cola
-    candidatos = progreso.setdefault("candidatos_aprendizaje_pendientes", {})
-    if not isinstance(candidatos, dict):
-        candidatos = {}
-        progreso["candidatos_aprendizaje_pendientes"] = candidatos
+    cambio = False
 
-    cola_filtrada = [
-        item for item in cola
-        if quitar_www(str(item or "")) != host
-    ]
-    cambio = cola_filtrada != cola
-    if cambio:
-        progreso["cola_ejecucion"] = cola_filtrada
-    if host in candidatos:
-        candidatos.pop(host, None)
-        cambio = True
+    def bloquear_ejecucion_pendiente() -> None:
+        nonlocal cambio
+        cola = progreso.setdefault("cola_ejecucion", [])
+        if not isinstance(cola, list):
+            cola = []
+        cola_filtrada = [
+            item for item in cola
+            if quitar_www(str(item or "")) != host
+        ]
+        if cola_filtrada != cola:
+            progreso["cola_ejecucion"] = cola_filtrada
+            cambio = True
+
+        candidatos = progreso.setdefault("candidatos_aprendizaje_pendientes", {})
+        if not isinstance(candidatos, dict):
+            candidatos = {}
+            progreso["candidatos_aprendizaje_pendientes"] = candidatos
+        if host in candidatos:
+            candidatos.pop(host, None)
+            cambio = True
 
     existe = os.path.isfile(ruta_py)
     try:
@@ -258,6 +261,7 @@ def _validar_contrato_scraper_actual(
         and anterior.get("engine_fingerprint") == fingerprint_motor
         and anterior.get("status") in {"PENDING_MIGRATION", "MISSING_FILE"}
     ):
+        bloquear_ejecucion_pendiente()
         return False, str(anterior.get("reason") or "CONTRACT_MIGRATION_PENDING"), cambio
 
     if not existe:
@@ -320,6 +324,7 @@ def _validar_contrato_scraper_actual(
             flush=True,
         )
         cambio = True
+    bloquear_ejecucion_pendiente()
     return False, registro["reason"], cambio
 
 
