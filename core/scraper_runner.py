@@ -439,7 +439,8 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
         f"espera_min_http={CONTADORES['rate_limit_wait_seconds']:.2f}s | "
         f"muestras_HTML={CONTADORES['snapshots']} | "
         f"productos_delta={ESTADO.get('productos_delta')} | "
-        f"productos_validos_ingesta={fin.get('productos_ingesta_validos_nuevos')} | "
+        f"productos_validos_ingesta={fin.get('productos_validos_observados')} | "
+        f"productos_actualizados={fin.get('productos_actualizados_intento')} | "
         f"filas_rechazadas={fin.get('productos_rechazados_ingesta_nuevos')} | "
         f"urls_delta={ESTADO.get('urls_delta')}",
         flush=True,
@@ -456,9 +457,9 @@ class _CapturadorProgreso:
         self.buffer += str(texto)
         while "\n" in self.buffer:
             linea, self.buffer = self.buffer.split("\n", 1)
-            visitadas = re.search(r"Visitadas\\s*:\\s*(\\d+)", linea, re.I)
-            guardadas = re.search(r"Guardadas\\s*:\\s*(\\d+)", linea, re.I)
-            actualizadas = re.search(r"Actualizadas\\s*:\\s*(\\d+)", linea, re.I)
+            visitadas = re.search(r"Visitadas\s*:\s*(\d+)", linea, re.I)
+            guardadas = re.search(r"Guardadas\s*:\s*(\d+)", linea, re.I)
+            actualizadas = re.search(r"Actualizadas\s*:\s*(\d+)", linea, re.I)
             if visitadas or guardadas or actualizadas:
                 anterior = ESTADO.get("progreso_scraper") or {}
                 ESTADO["progreso_scraper"] = {
