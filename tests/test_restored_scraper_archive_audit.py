@@ -332,8 +332,9 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
             self.assertEqual(result["cursor_previo"], os.path.basename(paths[1]))
             self.assertEqual(result["cursor_inicio_lote"], os.path.basename(paths[2]))
             self.assertEqual(result["ultimo_lote"], [os.path.basename(paths[2])])
-            self.assertEqual(result["auditados"], 3)
-            self.assertEqual(result["pendientes"], 1)
+            self.assertEqual(result["auditados"], 1)
+            self.assertEqual(result["pendientes"], 3)
+            self.assertEqual(len(progress["scrapers_auditoria_contrato_archivos"]), 3)
 
 
 if __name__ == "__main__":
