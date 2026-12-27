@@ -88,6 +88,33 @@ class LegacyScraperContractGateTests(unittest.TestCase):
             self.assertNotIn(domain, progress["scrapers_migracion_contrato"])
             self.assertEqual(progress["scrapers_migracion_historial"][-1]["evento"], "REVALIDATED")
 
+    def test_engine_fingerprint_change_rechecks_unchanged_legacy_file(self):
+        domain = "store.example.com.ar"
+        progress = {"cola_ejecucion": [], "candidatos_aprendizaje_pendientes": {}}
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._script(directory, domain, "# unchanged legacy script\n")
+            with patch.object(
+                procesos,
+                "calcular_fingerprint_motor_scrapers",
+                side_effect=["sha256:engine-v1", "sha256:engine-v2"],
+            ), patch(
+                "generador.validador.verificar_soporte_paginacion",
+                side_effect=[
+                    (False, "QUEUE_DEDUP_REQUIRED"),
+                    (True, "OK"),
+                ],
+            ) as validate:
+                first, _, _ = procesos._validar_contrato_scraper_actual(progress, domain, path)
+                second, reason, changed = procesos._validar_contrato_scraper_actual(
+                    progress, domain, path
+                )
+
+            self.assertFalse(first)
+            self.assertTrue(second, reason)
+            self.assertTrue(changed)
+            self.assertNotIn(domain, progress["scrapers_migracion_contrato"])
+            validate.assert_has_calls([unittest.mock.call(path), unittest.mock.call(path)])
+
     def test_enqueue_never_places_legacy_script_in_execution_queue(self):
         domain = "store.example.com.ar"
         progress = {
