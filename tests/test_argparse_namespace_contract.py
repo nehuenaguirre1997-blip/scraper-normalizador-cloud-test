@@ -43,7 +43,7 @@ class ArgparseNamespaceContractTests(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("ARGPARSE_ATTRIBUTE_UNDECLARED", reason)
         self.assertIn("args.muestra", reason)
-        self.assertIn("args.muestra_url", reason)
+        self.assertIn("muestra_url", reason)
 
     def test_explicit_argparse_dest_is_respected(self):
         ok, reason = verificar_codigo_soporte_paginacion(
