@@ -293,7 +293,12 @@ class QueueMarketGuardTests(unittest.TestCase):
             guardar.assert_called_once()
 
     def test_non_argentinian_scraper_cannot_be_launched(self):
-        with patch("core.procesos.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
+        # lanzar_scraper_dominio loads progress before applying the market gate.
+        # Keep this unit test isolated: without Supabase credentials, an unmocked
+        # cargar_progreso would create a local default file that shadows cloud state
+        # when the production supervisor starts later in the same CI workspace.
+        with patch("core.procesos.cargar_progreso", return_value={}), \
+             patch("core.procesos.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
             self.assertFalse(procesos.lanzar_scraper_dominio("scraper.example.cl"))
 
     def test_queue_manager_stops_foreign_active_scraper_and_moves_it_to_foreign_queue(self):
