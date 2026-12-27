@@ -337,5 +337,88 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
             self.assertEqual(len(progress["scrapers_auditoria_contrato_archivos"]), 3)
 
 
+    def test_infers_domain_from_unique_static_url_matching_filename_slug(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._write_scraper(
+                directory,
+                "digit_eyes_com",
+                source='BASE_URL = "https://www.digit-eyes.com/catalog"\n',
+                as_slug=True,
+            )
+            self.assertEqual(
+                procesos._inferir_dominio_desde_codigo(path, "digit_eyes_com"),
+                "digit-eyes.com",
+            )
+
+    def test_infers_registrable_suffix_from_store_subdomain(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._write_scraper(
+                directory,
+                "mayszl_com",
+                source='BASE_URL = "https://artesanales.catalogo.mayszl.com"\n',
+                as_slug=True,
+            )
+            self.assertEqual(
+                procesos._inferir_dominio_desde_codigo(path, "mayszl_com"),
+                "mayszl.com",
+            )
+
+    def test_infers_compact_com_ar_filename_only_from_matching_url_host(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._write_scraper(
+                directory,
+                "ferreteradellitoralsrlcomar",
+                source='BASE_URL = "https://www.ferreteradellitoralsrl.com.ar"\n',
+                as_slug=True,
+            )
+            self.assertEqual(
+                procesos._inferir_dominio_desde_codigo(path, "ferreteradellitoralsrlcomar"),
+                "ferreteradellitoralsrl.com.ar",
+            )
+
+    def test_refuses_ambiguous_source_hosts_with_same_filename_slug(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._write_scraper(
+                directory,
+                "shop_example_com",
+                source=(
+                    'BASE_URL = "https://shop.example.com"\n'
+                    'MIRROR_URL = "https://shop-example.com"\n'
+                ),
+                as_slug=True,
+            )
+            self.assertEqual(
+                procesos._inferir_dominio_desde_codigo(path, "shop_example_com"),
+                "",
+            )
+
+    def test_archive_audit_uses_source_url_only_when_domain_maps_miss(self):
+        progress = {}
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._write_scraper(
+                directory,
+                "canonical_example_com",
+                source='BASE_URL = "https://www.canonical.example.com/store"\n',
+                as_slug=True,
+            )
+            with (
+                patch.object(procesos, "OUT_DIR", directory),
+                patch.object(procesos, "cargar_mapa_mercados", return_value={"dominios": {}}),
+                patch.object(procesos, "cargar_progreso", return_value=progress),
+                patch.object(procesos, "guardar_progreso"),
+                patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="engine-v1"),
+                patch.object(procesos, "_validar_contrato_scraper_actual", return_value=(True, "OK", False)) as validate,
+            ):
+                result = procesos.auditar_scrapers_archivados()
+
+            self.assertEqual(result["sin_dominio"], 0)
+            self.assertEqual(result["conformes"], 1)
+            record = progress["scrapers_auditoria_contrato_archivos"][os.path.basename(path)]
+            self.assertEqual(record["dominio"], "canonical.example.com")
+            self.assertEqual(record["fuente_dominio"], "url_base_codigo")
+            validate.assert_called_once()
+
+
+
 if __name__ == "__main__":
     unittest.main()
