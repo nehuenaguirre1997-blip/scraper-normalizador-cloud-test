@@ -51,6 +51,7 @@ _MAX_REINTENTOS_ESTADO_SB = 3
 _BACKOFF_ESTADO_SB_SEG = (0.5, 1.5)
 _STATS_SB = {"filas_subidas": 0, "filas_repetidas": 0, "lotes_enviados": 0}
 _REPETIDOS_PROPIOS_CONSECUTIVOS: Dict[str, int] = defaultdict(int)
+_UMBRAL_CRITICO_ESTANCAMIENTO = 40
 _MARGEN_TIENDA_CACHE: Dict[str, int] = {}
 _OBSERVACIONES_SYNC_DESHABILITADA = False
 
