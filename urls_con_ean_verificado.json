@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T17:36:58.928289+00:00",
-  "total_eans_buscados": 41359,
-  "total_urls_candidatas_visitadas": 173643,
-  "total_urls_con_ean_verificado": 16116,
-  "total_tiendas_distintas": 1726,
+  "updated_at": "2026-12-27T17:51:47.208735+00:00",
+  "total_eans_buscados": 41398,
+  "total_urls_candidatas_visitadas": 173799,
+  "total_urls_con_ean_verificado": 16127,
+  "total_tiendas_distintas": 1727,
   "total_urls_en_revision": 174,
-  "total_urls_descartadas": 1755,
+  "total_urls_descartadas": 1756,
   "tiendas_agrupadas": [
     {
       "dominio": "centraloeste.com.ar",
@@ -10877,7 +10877,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 381,
+      "cantidad_urls_verificadas": 382,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -18181,6 +18181,28 @@
           ],
           "evidencia_ean": {
             "7622201457396": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/rebozador-preferido-sin-tacc-350g",
+          "ean": "7790070100283",
+          "eans_asociados": [
+            "7790070100283"
+          ],
+          "producto": "Pan rallado Preferido libre de gluten 350 ml",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070100283": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -119412,7 +119434,7 @@
     {
       "dominio": "acsipos.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 78,
+      "cantidad_urls_verificadas": 79,
       "ubicaciones_ean_detectadas": [
         "Meta tag",
         "Script / Variable JS",
@@ -120803,6 +120825,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://luna.acsipos.com.ar/product/7793360131417",
+          "ean": "7793360131417",
+          "eans_asociados": [
+            "7793360131417"
+          ],
+          "producto": "Mermelada de frutilla La Campagnola 454 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7793360131417": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -120831,7 +120875,7 @@
     {
       "dominio": "bazartotal.com.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 78,
+      "cantidad_urls_verificadas": 79,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -122479,6 +122523,28 @@
           ],
           "evidencia_ean": {
             "7797232009378": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazartotal.com.ar/p/hudson-basic-cuchillo-carnicero-8-20cm-41308",
+          "ean": "7798319216252",
+          "eans_asociados": [
+            "7798319216252"
+          ],
+          "producto": "Cuchillo Carnicero Línea Basic 8 Negro X1 U Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798319216252": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -221872,200 +221938,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "doan.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=23111",
-          "ean": "7790416066631",
-          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=49018",
-          "ean": "7790770602865",
-          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50559",
-          "ean": "7790033338203",
-          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/search&search=7791293049588",
-          "ean": "7791293049588",
-          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50561",
-          "ean": "7790033338180",
-          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=214714",
-          "ean": "7791442000712",
-          "producto": "Coloración Nougat Semipermanente Kit X Un",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=999",
-          "ean": "7798092840187",
-          "producto": "Desodorante en aerosol íntimo Dermovagisil odor block 75 cc",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51092",
-          "ean": "7790033342149",
-          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=456826",
-          "ean": "7791001003031",
-          "producto": "Tintura Biferdil Bio Color Shock 8.1",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=26905",
-          "ean": "7702027042010",
-          "producto": "Toallas Nosotras de maternidad 10 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=37351",
-          "ean": "7798332020157",
-          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50293",
-          "ean": "7793008010517",
-          "producto": "Tratamiento Issue saloon soft shine 200 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51185",
-          "ean": "7790740001971",
-          "producto": "Plusbelle kids jabón de tocador Humectación tropical 120 grs",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=48238",
-          "ean": "7899884223833",
-          "producto": "Acondicionador Alta Moda alfakeratin 300 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=35515",
-          "ean": "7791520006421",
-          "producto": "Desodorante suavidad delicada Véritas 305 cc",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51245",
-          "ean": "7509546687810",
-          "producto": "Jabón de Tocador Nutri-Milk 85 Grs x 4 Un Palmolive Jabón En Barra Nutrimilk Pack 85 Grs X 4 Un Palmolive",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790416066631",
-          "nombre": "CUTEX QUITAESM. HIPOALE. 100 m",
-          "marca": "CUTEX",
-          "precio": "",
-          "cat1": "SELECTIVO",
-          "cat2": "MASIVO",
-          "imagen": "https://doan.com.ar/image/cache/catalog/doan/7790416066631-500x500.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://doan.com.ar/index.php?route=product/search&search=&category_id=3&sub_category=true",
-          "https://doan.com.ar/index.php?route=product/search&search=&category_id=4&sub_category=true"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "falherramientas.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 16,
+      "cantidad_urls_verificadas": 17,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -222377,6 +222252,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://falherramientas.com.ar/productos/bomba-de-agua-autocebante-45mts-60l-h-swp-255a-swp-255a",
+          "ean": "7798225221838",
+          "eans_asociados": [
+            "7798225221838"
+          ],
+          "producto": "Bomba Autocebante Lusqtoff SWP255A 1 HP 55 l/min 750w",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798225221838": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -222396,6 +222292,563 @@
           "/?marca=lusqtoff#catalogo",
           "/?marca=total#catalogo",
           "/?marca=black-decker#catalogo"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "menorprecio.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790742192103/",
+          "ean": "7790742192103",
+          "producto": "Leche Descremada 1 Lts Casanto",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790010002653/",
+          "ean": "7790010002653",
+          "producto": "Toallas Siempre Libre Especial x 8un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7702626214825/",
+          "ean": "7702626214825",
+          "producto": "Quitamanchas Vanish polvo rosa repuesto 450 g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790070040015/",
+          "ean": "7790070040015",
+          "producto": "Pizza A La Piedra Sibarita Mozzarella 470g",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7791620187822/",
+          "ean": "7791620187822",
+          "eans_asociados": [
+            "7791620187822"
+          ],
+          "producto": "Margarina Vegetal 200 Grs Margadan Margarina Margadan Vegetal 200g",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791620187822": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790520025753/",
+          "ean": "7790520025753",
+          "eans_asociados": [
+            "7790520025753"
+          ],
+          "producto": "Insecticida Cucarachas Cebo X 6 Un Raid",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520025753": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7798338290028/",
+          "ean": "7798338290028",
+          "eans_asociados": [
+            "7798338290028"
+          ],
+          "producto": "Leche Uat Entera Las Tres Niñas 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798338290028": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7791293043791/",
+          "ean": "7791293043791",
+          "eans_asociados": [
+            "7791293043791"
+          ],
+          "producto": "Desodorante en Aerosol Axe Marine 150 ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293043791": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790625001171/",
+          "ean": "7790625001171",
+          "eans_asociados": [
+            "7790625001171"
+          ],
+          "producto": "Jamón Cocido Cerdo Feteado 150 Grs Lario",
+          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790625001171": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790070417879/",
+          "ean": "7790070417879",
+          "eans_asociados": [
+            "7790070417879"
+          ],
+          "producto": "Postre Exquisita de chocolate 80 g",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070417879": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790742321800/",
+          "ean": "7790742321800",
+          "eans_asociados": [
+            "7790742321800"
+          ],
+          "producto": "Queso untable light Finlandia pote 180 g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790742321800": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7791337010185/",
+          "ean": "7791337010185",
+          "eans_asociados": [
+            "7791337010185"
+          ],
+          "producto": "Yogur Firme Entero Sabor Frutilla 190 Grs La Serenísima",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791337010185": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/8445290648136/",
+          "ean": "8445290648136",
+          "eans_asociados": [
+            "8445290648136"
+          ],
+          "producto": "Nidina etapa 2 leche en polvo 800 grs",
+          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8445290648136": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7622300829728/",
+          "ean": "7622300829728",
+          "eans_asociados": [
+            "7622300829728"
+          ],
+          "producto": "Galletitas dulces Melba rellenas con crema 120 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622300829728": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7795473001229/",
+          "ean": "7795473001229",
+          "eans_asociados": [
+            "7795473001229"
+          ],
+          "producto": "Secarropas Qv 5.5kg Blanco 61x35x35cm Drean",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795473001229": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790894901929/",
+          "ean": "7790894901929",
+          "eans_asociados": [
+            "7790894901929"
+          ],
+          "producto": "Celular Moto G77 Shaded Spruce 8\"56 Gb Motorola",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790894901929": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://menorprecio.com.ar/precios/producto/7790070100283/",
+          "ean": "7790070100283",
+          "eans_asociados": [
+            "7790070100283"
+          ],
+          "producto": "Pan rallado Preferido libre de gluten 350 ml",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070100283": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790742192103",
+          "nombre": "Leche Descrema 1 Ultra P Casanto Sachet X 1Lt",
+          "marca": "Casanto",
+          "precio": "1699.0",
+          "cat1": "Precios",
+          "cat2": "Lácteos",
+          "imagen": "https://menorpreci"
+        },
+        "urls_categorias_muestra": [
+          "https://menorprecio.com.ar/precios/lacteos/",
+          "https://menorprecio.com.ar/precios/zona/catamarca/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "doan.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=23111",
+          "ean": "7790416066631",
+          "producto": "Quita Esmalte Cutex Hipoalergenico Glicerina x 100cc",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=49018",
+          "ean": "7790770602865",
+          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50559",
+          "ean": "7790033338203",
+          "producto": "Shampoo Elvive Glycolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/search&search=7791293049588",
+          "ean": "7791293049588",
+          "producto": "Desodorante Antitranspirante Active Emotion 250 Ml Rexona Desodorante Rexona Active Emotion Women 250 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50561",
+          "ean": "7790033338180",
+          "producto": "Acondicionador Elvive Glicolic Cristal 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=214714",
+          "ean": "7791442000712",
+          "producto": "Coloración Nougat Semipermanente Kit X Un",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=999",
+          "ean": "7798092840187",
+          "producto": "Desodorante en aerosol íntimo Dermovagisil odor block 75 cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51092",
+          "ean": "7790033342149",
+          "producto": "Crema Tratamiento Collagen Lifter 300 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=456826",
+          "ean": "7791001003031",
+          "producto": "Tintura Biferdil Bio Color Shock 8.1",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=26905",
+          "ean": "7702027042010",
+          "producto": "Toallas Nosotras de maternidad 10 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=37351",
+          "ean": "7798332020157",
+          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=50293",
+          "ean": "7793008010517",
+          "producto": "Tratamiento Issue saloon soft shine 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51185",
+          "ean": "7790740001971",
+          "producto": "Plusbelle kids jabón de tocador Humectación tropical 120 grs",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=48238",
+          "ean": "7899884223833",
+          "producto": "Acondicionador Alta Moda alfakeratin 300 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.doan.com.ar/index.php?route=product/product&product_id=35515",
+          "ean": "7791520006421",
+          "producto": "Desodorante suavidad delicada Véritas 305 cc",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://doan.com.ar/index.php?route=product/product&product_id=51245",
+          "ean": "7509546687810",
+          "producto": "Jabón de Tocador Nutri-Milk 85 Grs x 4 Un Palmolive Jabón En Barra Nutrimilk Pack 85 Grs X 4 Un Palmolive",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790416066631",
+          "nombre": "CUTEX QUITAESM. HIPOALE. 100 m",
+          "marca": "CUTEX",
+          "precio": "",
+          "cat1": "SELECTIVO",
+          "cat2": "MASIVO",
+          "imagen": "https://doan.com.ar/image/cache/catalog/doan/7790416066631-500x500.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://doan.com.ar/index.php?route=product/search&search=&category_id=3&sub_category=true",
+          "https://doan.com.ar/index.php?route=product/search&search=&category_id=4&sub_category=true"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -226936,350 +227389,6 @@
           "https://www.elsotano.com/accesorios_subcategoria-juguetes-1",
           "https://www.elsotano.com/accesorios_subcategoria-rompecabezas-3",
           "https://www.elsotano.com/accesorios_subcategoria-separadores-13"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "menorprecio.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790742192103/",
-          "ean": "7790742192103",
-          "producto": "Leche Descremada 1 Lts Casanto",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790010002653/",
-          "ean": "7790010002653",
-          "producto": "Toallas Siempre Libre Especial x 8un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7702626214825/",
-          "ean": "7702626214825",
-          "producto": "Quitamanchas Vanish polvo rosa repuesto 450 g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790070040015/",
-          "ean": "7790070040015",
-          "producto": "Pizza A La Piedra Sibarita Mozzarella 470g",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7791620187822/",
-          "ean": "7791620187822",
-          "eans_asociados": [
-            "7791620187822"
-          ],
-          "producto": "Margarina Vegetal 200 Grs Margadan Margarina Margadan Vegetal 200g",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791620187822": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790520025753/",
-          "ean": "7790520025753",
-          "eans_asociados": [
-            "7790520025753"
-          ],
-          "producto": "Insecticida Cucarachas Cebo X 6 Un Raid",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520025753": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7798338290028/",
-          "ean": "7798338290028",
-          "eans_asociados": [
-            "7798338290028"
-          ],
-          "producto": "Leche Uat Entera Las Tres Niñas 1l",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798338290028": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7791293043791/",
-          "ean": "7791293043791",
-          "eans_asociados": [
-            "7791293043791"
-          ],
-          "producto": "Desodorante en Aerosol Axe Marine 150 ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293043791": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790625001171/",
-          "ean": "7790625001171",
-          "eans_asociados": [
-            "7790625001171"
-          ],
-          "producto": "Jamón Cocido Cerdo Feteado 150 Grs Lario",
-          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790625001171": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790070417879/",
-          "ean": "7790070417879",
-          "eans_asociados": [
-            "7790070417879"
-          ],
-          "producto": "Postre Exquisita de chocolate 80 g",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070417879": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790742321800/",
-          "ean": "7790742321800",
-          "eans_asociados": [
-            "7790742321800"
-          ],
-          "producto": "Queso untable light Finlandia pote 180 g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790742321800": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7791337010185/",
-          "ean": "7791337010185",
-          "eans_asociados": [
-            "7791337010185"
-          ],
-          "producto": "Yogur Firme Entero Sabor Frutilla 190 Grs La Serenísima",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791337010185": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/8445290648136/",
-          "ean": "8445290648136",
-          "eans_asociados": [
-            "8445290648136"
-          ],
-          "producto": "Nidina etapa 2 leche en polvo 800 grs",
-          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8445290648136": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7622300829728/",
-          "ean": "7622300829728",
-          "eans_asociados": [
-            "7622300829728"
-          ],
-          "producto": "Galletitas dulces Melba rellenas con crema 120 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7622300829728": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7795473001229/",
-          "ean": "7795473001229",
-          "eans_asociados": [
-            "7795473001229"
-          ],
-          "producto": "Secarropas Qv 5.5kg Blanco 61x35x35cm Drean",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795473001229": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://menorprecio.com.ar/precios/producto/7790894901929/",
-          "ean": "7790894901929",
-          "eans_asociados": [
-            "7790894901929"
-          ],
-          "producto": "Celular Moto G77 Shaded Spruce 8\"56 Gb Motorola",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790894901929": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790742192103",
-          "nombre": "Leche Descrema 1 Ultra P Casanto Sachet X 1Lt",
-          "marca": "Casanto",
-          "precio": "1699.0",
-          "cat1": "Precios",
-          "cat2": "Lácteos",
-          "imagen": "https://menorpreci"
-        },
-        "urls_categorias_muestra": [
-          "https://menorprecio.com.ar/precios/lacteos/",
-          "https://menorprecio.com.ar/precios/zona/catamarca/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -236688,6 +236797,303 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "arwan.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 14,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://arwan.com.ar/producto/disco-rigido-externo-4-tb-hv320-usb-3-1-adata/",
+          "ean": "4713218469052",
+          "producto": "Disco duro externo Adata - HDD 4TB HV320 Negro",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/generar-placa.php?id=68495",
+          "ean": "4713218469052",
+          "producto": "Disco duro externo Adata - HDD 4TB HV320 Negro",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/auricular-con-microfono-gaming-gxt-310-radius-3-5-plug-trust/",
+          "ean": "8713439211870",
+          "producto": "Auricular Gamer Trust Gxt 310 Radius",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/mouse-genius-blueeye-nx-8000s-bt-blanco-bluetooth/",
+          "ean": "4710268260653",
+          "eans_asociados": [
+            "4710268260653"
+          ],
+          "producto": "Mouse Bluetooth GENIUS NX-8000S Blanco",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268260653": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/teclado-slim-nkb-580-noganet-usb/",
+          "ean": "7798137724243",
+          "eans_asociados": [
+            "7798137724243"
+          ],
+          "producto": "Teclado Noganet Slim Usb Nkb-580 Negro",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798137724243": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/mouse-genius-rs2-ergo-9000s-champagne-titanium-wifi/",
+          "ean": "4710268260998",
+          "eans_asociados": [
+            "4710268260998"
+          ],
+          "producto": "Mouse Bluetooth GENIUS 9000S mini ergonómico Titanio",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268260998": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/cable-tipo-c-1-8m-negro-noganet/",
+          "ean": "7798137717085",
+          "eans_asociados": [
+            "7798137717085"
+          ],
+          "producto": "Cable Noganet Tipo C Negro",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798137717085": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/mouse-genius-blueeye-nx-7123-negro-y-rojo-wifi/",
+          "ean": "4710268262527",
+          "eans_asociados": [
+            "4710268262527"
+          ],
+          "producto": "Mouse Inalámbrico GENIUS NX-7123 USB Rojo",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268262527": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/auricular-con-microfono-bluetooth-wave-buds-2-jbl-blanco/",
+          "ean": "1200130015380",
+          "eans_asociados": [
+            "1200130015380"
+          ],
+          "producto": "Auricular Jbl Wave Buds2 Tws Anc Blanco",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "1200130015380": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/fuente-gigabyte-550w-gp-p550b-80-plus-bronze/",
+          "ean": "4719331551575",
+          "eans_asociados": [
+            "4719331551575"
+          ],
+          "producto": "Fuente GIGABYTE P550B 550w 80 Plus Bronce",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4719331551575": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/teclado-genius-kb-102-smart-usb-espanol-negro/",
+          "ean": "4710268255611",
+          "eans_asociados": [
+            "4710268255611"
+          ],
+          "producto": "Teclado Genius Smart KB-102 negro",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268255611": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/pulsera-smart-band-fitness-ng-sb01-noganet/",
+          "ean": "7798137714763",
+          "eans_asociados": [
+            "7798137714763"
+          ],
+          "producto": "Smartband Fitness Negra Noga",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798137714763": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/auricular-con-microfono-genius-hs-m505x/",
+          "ean": "4710268245674",
+          "eans_asociados": [
+            "4710268245674"
+          ],
+          "producto": "Auriculares GENIUS HS-M505X Aux 3.5mm Negro",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268245674": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://arwan.com.ar/producto/disco-ssd-2-5-240-gb-sata-iii-wave-hiksemi-2/",
+          "ean": "6974202725556",
+          "eans_asociados": [
+            "6974202725556"
+          ],
+          "producto": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6974202725556": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "4713218469052",
+          "nombre": "Disco Rígido Externo 4 Tb HV320 USB 3.1 Adata",
+          "marca": "Adata",
+          "precio": "277171.42",
+          "cat1": "Almacenamiento",
+          "cat2": "Discos Externos",
+          "imagen": "https://arwan.com.ar/wp-content/uploads/2025/04/Disco-Rigido-Externo-4-Tb-HV320-USB-3.1-Adata.png"
+        },
+        "urls_categorias_muestra": [
+          "https://arwan.com.ar/categoria-producto/almacenamiento/",
+          "https://arwan.com.ar/categoria-producto/almacenamiento/discos-externos/",
+          "https://arwan.com.ar/categoria-producto/audio/",
+          "https://arwan.com.ar/categoria-producto/componentes/",
+          "https://arwan.com.ar/categoria-producto/computadoras/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "caferlitoral.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 13,
@@ -239377,282 +239783,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "arwan.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 13,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://arwan.com.ar/producto/disco-rigido-externo-4-tb-hv320-usb-3-1-adata/",
-          "ean": "4713218469052",
-          "producto": "Disco duro externo Adata - HDD 4TB HV320 Negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/generar-placa.php?id=68495",
-          "ean": "4713218469052",
-          "producto": "Disco duro externo Adata - HDD 4TB HV320 Negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/auricular-con-microfono-gaming-gxt-310-radius-3-5-plug-trust/",
-          "ean": "8713439211870",
-          "producto": "Auricular Gamer Trust Gxt 310 Radius",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/mouse-genius-blueeye-nx-8000s-bt-blanco-bluetooth/",
-          "ean": "4710268260653",
-          "eans_asociados": [
-            "4710268260653"
-          ],
-          "producto": "Mouse Bluetooth GENIUS NX-8000S Blanco",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268260653": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/teclado-slim-nkb-580-noganet-usb/",
-          "ean": "7798137724243",
-          "eans_asociados": [
-            "7798137724243"
-          ],
-          "producto": "Teclado Noganet Slim Usb Nkb-580 Negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798137724243": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/mouse-genius-rs2-ergo-9000s-champagne-titanium-wifi/",
-          "ean": "4710268260998",
-          "eans_asociados": [
-            "4710268260998"
-          ],
-          "producto": "Mouse Bluetooth GENIUS 9000S mini ergonómico Titanio",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268260998": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/cable-tipo-c-1-8m-negro-noganet/",
-          "ean": "7798137717085",
-          "eans_asociados": [
-            "7798137717085"
-          ],
-          "producto": "Cable Noganet Tipo C Negro",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798137717085": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/mouse-genius-blueeye-nx-7123-negro-y-rojo-wifi/",
-          "ean": "4710268262527",
-          "eans_asociados": [
-            "4710268262527"
-          ],
-          "producto": "Mouse Inalámbrico GENIUS NX-7123 USB Rojo",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268262527": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/auricular-con-microfono-bluetooth-wave-buds-2-jbl-blanco/",
-          "ean": "1200130015380",
-          "eans_asociados": [
-            "1200130015380"
-          ],
-          "producto": "Auricular Jbl Wave Buds2 Tws Anc Blanco",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "1200130015380": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/fuente-gigabyte-550w-gp-p550b-80-plus-bronze/",
-          "ean": "4719331551575",
-          "eans_asociados": [
-            "4719331551575"
-          ],
-          "producto": "Fuente GIGABYTE P550B 550w 80 Plus Bronce",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4719331551575": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/teclado-genius-kb-102-smart-usb-espanol-negro/",
-          "ean": "4710268255611",
-          "eans_asociados": [
-            "4710268255611"
-          ],
-          "producto": "Teclado Genius Smart KB-102 negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268255611": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/pulsera-smart-band-fitness-ng-sb01-noganet/",
-          "ean": "7798137714763",
-          "eans_asociados": [
-            "7798137714763"
-          ],
-          "producto": "Smartband Fitness Negra Noga",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798137714763": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://arwan.com.ar/producto/auricular-con-microfono-genius-hs-m505x/",
-          "ean": "4710268245674",
-          "eans_asociados": [
-            "4710268245674"
-          ],
-          "producto": "Auriculares GENIUS HS-M505X Aux 3.5mm Negro",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268245674": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "4713218469052",
-          "nombre": "Disco Rígido Externo 4 Tb HV320 USB 3.1 Adata",
-          "marca": "Adata",
-          "precio": "277171.42",
-          "cat1": "Almacenamiento",
-          "cat2": "Discos Externos",
-          "imagen": "https://arwan.com.ar/wp-content/uploads/2025/04/Disco-Rigido-Externo-4-Tb-HV320-USB-3.1-Adata.png"
-        },
-        "urls_categorias_muestra": [
-          "https://arwan.com.ar/categoria-producto/almacenamiento/",
-          "https://arwan.com.ar/categoria-producto/almacenamiento/discos-externos/",
-          "https://arwan.com.ar/categoria-producto/audio/",
-          "https://arwan.com.ar/categoria-producto/componentes/",
-          "https://arwan.com.ar/categoria-producto/computadoras/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "dipal.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 13,
@@ -241940,6 +242070,311 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "xn--lacaadacomputacion-q0b.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 13,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/auricular-bluetooth-xiaomi-original-redmi-buds-3-lite-v5-2-touch/",
+          "ean": "6934177757037",
+          "producto": "Redmi Buds 3 Lite Black",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/teclado-y-mouse-usb-genius-km-170-c-tecla-copilot-1jkpy/",
+          "ean": "4710268258759",
+          "eans_asociados": [
+            "4710268258759"
+          ],
+          "producto": "Kit Teclado y Mouse GENIUS KM-170 Negro",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4710268258759": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/puntero-laser-presentador-multimedia-genius-media-point-100/",
+          "ean": "4710268227564",
+          "eans_asociados": [
+            "4710268227564"
+          ],
+          "producto": "Puntero Laser GENIUS Media Pointer 100 USB",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268227564": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/cable-usb-tipo-c-a-usb-tipo-c-macho-macho-x1-80-metros-noganet/",
+          "ean": "7798137717085",
+          "eans_asociados": [
+            "7798137717085"
+          ],
+          "producto": "Cable Noganet Tipo C Negro",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798137717085": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/mouse-usb-genius-dx-101-negro/",
+          "ean": "4710268260684",
+          "eans_asociados": [
+            "4710268260684"
+          ],
+          "producto": "Mouse GENIUS DX-101 Cableado USB Negro",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268260684": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/mouse-inalambrico-genius-nx-7123-copilot-rojo-negro/",
+          "ean": "4710268262527",
+          "eans_asociados": [
+            "4710268262527"
+          ],
+          "producto": "Mouse Inalámbrico GENIUS NX-7123 USB Rojo",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4710268262527": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/auricular-manos-libres-philips-mod-taue101/",
+          "ean": "4895229100589",
+          "eans_asociados": [
+            "4895229100589"
+          ],
+          "producto": "Auricular Philips In Ear Taue101bk/00",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4895229100589": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/teclado-usb-genius-slimstar-m200/",
+          "ean": "4710268259336",
+          "eans_asociados": [
+            "4710268259336"
+          ],
+          "producto": "Teclado GENIUS USB SlimStar M200 Negro",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268259336": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/parlantes-genius-sp-hf280-usb-6w-wooden/",
+          "ean": "4710268256984",
+          "eans_asociados": [
+            "4710268256984"
+          ],
+          "producto": "Parlante Genius sp hf280 6w usb wood",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268256984": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/mouse-inalambrico-genius-nx-7000-verde/",
+          "ean": "4710268258544",
+          "eans_asociados": [
+            "4710268258544"
+          ],
+          "producto": "Mouse inalámbrico Genius NX-7000 rojo",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268258544": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/cable-hdmi-x3-metros-noga-hdtv-3m-m-1-4/",
+          "ean": "7798137702432",
+          "eans_asociados": [
+            "7798137702432"
+          ],
+          "producto": "Cable Hdmi 3mts 1.4v Bolsa Noga",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798137702432": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/webcam-genius-facecam-1000x-v2-hd-720p-con-microfono/",
+          "ean": "4710268258285",
+          "eans_asociados": [
+            "4710268258285"
+          ],
+          "producto": "Web Cam Genius Facecam 1000x",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268258285": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/disco-ssd-240gb-hiksemi-wave-s/",
+          "ean": "6974202725556",
+          "eans_asociados": [
+            "6974202725556"
+          ],
+          "producto": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "6974202725556": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6934177757037",
+          "nombre": "Auricular Bluetooth XIAOMI Original Redmi Buds 3 Lite v5.2 Touch",
+          "marca": "XIAOMI",
+          "precio": "No disponible en fragmentos",
+          "cat1": "PERIFERICOS",
+          "cat2": "Auriculares",
+          "imagen": "//dcdn-us.mitiendanube.com/stores/001/149/548/products/auricular-bluetooth-redmi-buds-3-lite_01-3f092bf730578fe19116671694775304-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.xn--lacaadacomputacion-q0b.com.ar/perifericos/",
+          "https://www.xn--lacaadacomputacion-q0b.com.ar/perifericos/auriculares/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pedidomarcas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 12,
@@ -242902,290 +243337,6 @@
           "imagen": "null"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "xn--lacaadacomputacion-q0b.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 12,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/auricular-bluetooth-xiaomi-original-redmi-buds-3-lite-v5-2-touch/",
-          "ean": "6934177757037",
-          "producto": "Redmi Buds 3 Lite Black",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/teclado-y-mouse-usb-genius-km-170-c-tecla-copilot-1jkpy/",
-          "ean": "4710268258759",
-          "eans_asociados": [
-            "4710268258759"
-          ],
-          "producto": "Kit Teclado y Mouse GENIUS KM-170 Negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4710268258759": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/puntero-laser-presentador-multimedia-genius-media-point-100/",
-          "ean": "4710268227564",
-          "eans_asociados": [
-            "4710268227564"
-          ],
-          "producto": "Puntero Laser GENIUS Media Pointer 100 USB",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268227564": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/cable-usb-tipo-c-a-usb-tipo-c-macho-macho-x1-80-metros-noganet/",
-          "ean": "7798137717085",
-          "eans_asociados": [
-            "7798137717085"
-          ],
-          "producto": "Cable Noganet Tipo C Negro",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798137717085": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/mouse-usb-genius-dx-101-negro/",
-          "ean": "4710268260684",
-          "eans_asociados": [
-            "4710268260684"
-          ],
-          "producto": "Mouse GENIUS DX-101 Cableado USB Negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268260684": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/mouse-inalambrico-genius-nx-7123-copilot-rojo-negro/",
-          "ean": "4710268262527",
-          "eans_asociados": [
-            "4710268262527"
-          ],
-          "producto": "Mouse Inalámbrico GENIUS NX-7123 USB Rojo",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4710268262527": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/auricular-manos-libres-philips-mod-taue101/",
-          "ean": "4895229100589",
-          "eans_asociados": [
-            "4895229100589"
-          ],
-          "producto": "Auricular Philips In Ear Taue101bk/00",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4895229100589": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/teclado-usb-genius-slimstar-m200/",
-          "ean": "4710268259336",
-          "eans_asociados": [
-            "4710268259336"
-          ],
-          "producto": "Teclado GENIUS USB SlimStar M200 Negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268259336": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/parlantes-genius-sp-hf280-usb-6w-wooden/",
-          "ean": "4710268256984",
-          "eans_asociados": [
-            "4710268256984"
-          ],
-          "producto": "Parlante Genius sp hf280 6w usb wood",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268256984": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/mouse-inalambrico-genius-nx-7000-verde/",
-          "ean": "4710268258544",
-          "eans_asociados": [
-            "4710268258544"
-          ],
-          "producto": "Mouse inalámbrico Genius NX-7000 rojo",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268258544": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/cable-hdmi-x3-metros-noga-hdtv-3m-m-1-4/",
-          "ean": "7798137702432",
-          "eans_asociados": [
-            "7798137702432"
-          ],
-          "producto": "Cable Hdmi 3mts 1.4v Bolsa Noga",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798137702432": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/webcam-genius-facecam-1000x-v2-hd-720p-con-microfono/",
-          "ean": "4710268258285",
-          "eans_asociados": [
-            "4710268258285"
-          ],
-          "producto": "Web Cam Genius Facecam 1000x",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268258285": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6934177757037",
-          "nombre": "Auricular Bluetooth XIAOMI Original Redmi Buds 3 Lite v5.2 Touch",
-          "marca": "XIAOMI",
-          "precio": "No disponible en fragmentos",
-          "cat1": "PERIFERICOS",
-          "cat2": "Auriculares",
-          "imagen": "//dcdn-us.mitiendanube.com/stores/001/149/548/products/auricular-bluetooth-redmi-buds-3-lite_01-3f092bf730578fe19116671694775304-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.xn--lacaadacomputacion-q0b.com.ar/perifericos/",
-          "https://www.xn--lacaadacomputacion-q0b.com.ar/perifericos/auriculares/"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -278169,6 +278320,156 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "provecaex.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://distribucioncash.provecaex.com/inicio/2503-vinagrejerezybarrareserva250ml-8410086704051.html",
+          "ean": "8410086704051",
+          "producto": "Vinagre De Jerez Ybarra 250ml",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": false
+        },
+        {
+          "url": "https://www.provecaex.com/inicio/36936-vinagremodenabalsamicopontib500ml-8001010072188.html",
+          "ean": "8001010072188",
+          "eans_asociados": [
+            "8001010072188"
+          ],
+          "producto": "Aceto Balsámico Di Modena Ponti Igp Botella X",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8001010072188": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.provecaex.com/inicio/24456-caldopollocalnortpastillas12ud120gr-8412164000024.html",
+          "ean": "8412164000024",
+          "eans_asociados": [
+            "8412164000024"
+          ],
+          "producto": "Caldo De Gambas En Cubos 8 Un Calnort",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8412164000024": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.provecaex.com/inicio/36515-tomillocarmencitatc20gr-8413700013263.html",
+          "ean": "8413700013263",
+          "eans_asociados": [
+            "8413700013263"
+          ],
+          "producto": "Tomillo Carmencita X 20g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8413700013263": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.provecaex.com/inicio/35225-romerocarmencitatc25gr-8413700006265.html",
+          "ean": "8413700006265",
+          "eans_asociados": [
+            "8413700006265"
+          ],
+          "producto": "Romero Carmencita Fco 20 Gr",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8413700006265": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.provecaex.com/inicio/48241-mermeladavfabricamelocotontc280grojoo-8410134026494.html",
+          "ean": "8410134026494",
+          "eans_asociados": [
+            "8410134026494"
+          ],
+          "producto": "Mermelada Melocotón X 280 Grs La Vieja Fabrica",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8410134026494": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "8410086704051",
+          "nombre": "VINAGRE JEREZ YBARRA RESERVA 250.ML.",
+          "marca": "YBARRA",
+          "precio": "",
+          "cat1": "Productos Extremeños",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://distribucioncash.provecaex.com/222-productos-extremenos",
+          "https://distribucioncash.provecaex.com/productos-rebajados"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -279815,135 +280116,6 @@
           "https://www.suplexmayor.com/productos1/proteinas/",
           "https://www.suplexmayor.com/productos1/creatina/",
           "https://www.suplexmayor.com/productos1/barras-proteicas/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "provecaex.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://distribucioncash.provecaex.com/inicio/2503-vinagrejerezybarrareserva250ml-8410086704051.html",
-          "ean": "8410086704051",
-          "producto": "Vinagre De Jerez Ybarra 250ml",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": false
-        },
-        {
-          "url": "https://www.provecaex.com/inicio/36936-vinagremodenabalsamicopontib500ml-8001010072188.html",
-          "ean": "8001010072188",
-          "eans_asociados": [
-            "8001010072188"
-          ],
-          "producto": "Aceto Balsámico Di Modena Ponti Igp Botella X",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "8001010072188": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.provecaex.com/inicio/24456-caldopollocalnortpastillas12ud120gr-8412164000024.html",
-          "ean": "8412164000024",
-          "eans_asociados": [
-            "8412164000024"
-          ],
-          "producto": "Caldo De Gambas En Cubos 8 Un Calnort",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "8412164000024": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.provecaex.com/inicio/36515-tomillocarmencitatc20gr-8413700013263.html",
-          "ean": "8413700013263",
-          "eans_asociados": [
-            "8413700013263"
-          ],
-          "producto": "Tomillo Carmencita X 20g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "8413700013263": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.provecaex.com/inicio/35225-romerocarmencitatc25gr-8413700006265.html",
-          "ean": "8413700006265",
-          "eans_asociados": [
-            "8413700006265"
-          ],
-          "producto": "Romero Carmencita Fco 20 Gr",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "8413700006265": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "8410086704051",
-          "nombre": "VINAGRE JEREZ YBARRA RESERVA 250.ML.",
-          "marca": "YBARRA",
-          "precio": "",
-          "cat1": "Productos Extremeños",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://distribucioncash.provecaex.com/222-productos-extremenos",
-          "https://distribucioncash.provecaex.com/productos-rebajados"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -295454,6 +295626,117 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "mexx.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.mexx.com.ar/productos-rubro/almacenamiento/47416-disco-solido-ssd-m2-pci-e-512gb-adata-legend-710.html",
+          "ean": "4711085937834",
+          "eans_asociados": [
+            "4711085937834"
+          ],
+          "producto": "SSD 512G AD LEG710 PCIE NVME",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4711085937834": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mexx.com.ar/productos-rubro/notebooks/53034-notebook-pcbox-ryzen-5-3500u-8gb-ssd-512gb-15.6-win11.html",
+          "ean": "7798360102481",
+          "eans_asociados": [
+            "7798360102481"
+          ],
+          "producto": "Notebook PCBox - PCB-SL15R5 - AMD Ryzen 5 3500U - 8GB + 512GB - 15.6\" FHD IPS - Win11Home",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798360102481": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mexx.com.ar/productos-rubro/monitores/48934-monitor-gamer-27-asus-proart-full-wqhd-ips-75hz-5ms-pa278qv-j.html",
+          "ean": "4711387717585",
+          "eans_asociados": [
+            "4711387717585"
+          ],
+          "producto": "Monitor Asus proart pa278qv-j 27\"-ips-qhd-5ms (90lm05l1-b013y0)",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4711387717585": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mexx.com.ar/productos-rubro/almacenamiento/50917-disco-solido-ssd-240gb-hiksemi-wave.html",
+          "ean": "6974202725556",
+          "eans_asociados": [
+            "6974202725556"
+          ],
+          "producto": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6974202725556": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4711085937834",
+          "nombre": "Adata Legend 710 512 GB",
+          "marca": "Adata",
+          "precio": "No disponible en fragmento",
+          "cat1": "Almacenamiento",
+          "cat2": "No disponible en fragmento",
+          "imagen": "No disponible en fragmento"
+        },
+        "urls_categorias_muestra": [
+          "https://www.mexx.com.ar/productos-rubro/notebooks/",
+          "https://www.mexx.com.ar/productos-rubro/almacenamiento/",
+          "https://www.mexx.com.ar/productos-rubro/placas-de-video/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "clubsoftys.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 3,
@@ -305212,97 +305495,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "mexx.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.mexx.com.ar/productos-rubro/almacenamiento/47416-disco-solido-ssd-m2-pci-e-512gb-adata-legend-710.html",
-          "ean": "4711085937834",
-          "eans_asociados": [
-            "4711085937834"
-          ],
-          "producto": "SSD 512G AD LEG710 PCIE NVME",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4711085937834": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mexx.com.ar/productos-rubro/notebooks/53034-notebook-pcbox-ryzen-5-3500u-8gb-ssd-512gb-15.6-win11.html",
-          "ean": "7798360102481",
-          "eans_asociados": [
-            "7798360102481"
-          ],
-          "producto": "Notebook PCBox - PCB-SL15R5 - AMD Ryzen 5 3500U - 8GB + 512GB - 15.6\" FHD IPS - Win11Home",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798360102481": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mexx.com.ar/productos-rubro/monitores/48934-monitor-gamer-27-asus-proart-full-wqhd-ips-75hz-5ms-pa278qv-j.html",
-          "ean": "4711387717585",
-          "eans_asociados": [
-            "4711387717585"
-          ],
-          "producto": "Monitor Asus proart pa278qv-j 27\"-ips-qhd-5ms (90lm05l1-b013y0)",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4711387717585": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "4711085937834",
-          "nombre": "Adata Legend 710 512 GB",
-          "marca": "Adata",
-          "precio": "No disponible en fragmento",
-          "cat1": "Almacenamiento",
-          "cat2": "No disponible en fragmento",
-          "imagen": "No disponible en fragmento"
-        },
-        "urls_categorias_muestra": [
-          "https://www.mexx.com.ar/productos-rubro/notebooks/",
-          "https://www.mexx.com.ar/productos-rubro/almacenamiento/",
-          "https://www.mexx.com.ar/productos-rubro/placas-de-video/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "tareeqalkawther.com",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 3,
@@ -307695,6 +307887,105 @@
           "https://www.blukoo.com/categories/baby.html",
           "https://www.blukoo.com/categories/beauty.html",
           "https://www.blukoo.com/categories/embarrassing.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "jacomeyortiz.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://jacomeyortiz.com/producto/pizza-inflable-1-88mt-x-1-30mt-%F0%9F%87%AD%F0%9F%87%B0/",
+          "ean": "6942138926040",
+          "eans_asociados": [
+            "6942138926040"
+          ],
+          "producto": "Inflable Bestway Pizza 44038 Inflable Bestway Pizza",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942138926040": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jacomeyortiz.com/producto/rompecabezas-jardin-1000-piezas/",
+          "ean": "6920015160800",
+          "eans_asociados": [
+            "6920015160800"
+          ],
+          "producto": "Robot Gira 360? Con Luz. Sonido Y Movimi Robot Gira 360° Con Luz. Sonido Y Movimi",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6920015160800": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://jacomeyortiz.com/producto/mermelada-melocoton-280g-%F0%9F%87%AA%F0%9F%87%B8/",
+          "ean": "8410134026494",
+          "eans_asociados": [
+            "8410134026494"
+          ],
+          "producto": "Mermelada Melocotón X 280 Grs La Vieja Fabrica",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8410134026494": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6942138926040",
+          "nombre": "Pizza Inflable 1.88mt x 1.30mt 🇭🇰",
+          "marca": "N/A",
+          "precio": "19.22",
+          "cat1": "Hogar",
+          "cat2": "N/A",
+          "imagen": "https://jacomeyortiz.com/wp-content/uploads/2024/07/INFLA0132.png"
+        },
+        "urls_categorias_muestra": [
+          "https://jacomeyortiz.com/categoria-producto/alimentos/",
+          "https://jacomeyortiz.com/categoria-producto/confiteria-y-reposteria/",
+          "https://jacomeyortiz.com/categoria-producto/hogar/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -319398,83 +319689,6 @@
           "/es/collections/fw26-women",
           "/es/collections/womenswear",
           "/es/collections/bolsas-para-mujeres"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "jacomeyortiz.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://jacomeyortiz.com/producto/pizza-inflable-1-88mt-x-1-30mt-%F0%9F%87%AD%F0%9F%87%B0/",
-          "ean": "6942138926040",
-          "eans_asociados": [
-            "6942138926040"
-          ],
-          "producto": "Inflable Bestway Pizza 44038 Inflable Bestway Pizza",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6942138926040": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://jacomeyortiz.com/producto/rompecabezas-jardin-1000-piezas/",
-          "ean": "6920015160800",
-          "eans_asociados": [
-            "6920015160800"
-          ],
-          "producto": "Robot Gira 360? Con Luz. Sonido Y Movimi Robot Gira 360° Con Luz. Sonido Y Movimi",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6920015160800": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6942138926040",
-          "nombre": "Pizza Inflable 1.88mt x 1.30mt 🇭🇰",
-          "marca": "N/A",
-          "precio": "19.22",
-          "cat1": "Hogar",
-          "cat2": "N/A",
-          "imagen": "https://jacomeyortiz.com/wp-content/uploads/2024/07/INFLA0132.png"
-        },
-        "urls_categorias_muestra": [
-          "https://jacomeyortiz.com/categoria-producto/alimentos/",
-          "https://jacomeyortiz.com/categoria-producto/confiteria-y-reposteria/",
-          "https://jacomeyortiz.com/categoria-producto/hogar/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -363409,6 +363623,59 @@
         },
         "urls_categorias_muestra": [
           "/shop"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "riverahogar.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://riverahogar.com.ar/p/024776/ssd-sata-240-gb-25-hiksemi",
+          "ean": "6974202725556",
+          "eans_asociados": [
+            "6974202725556"
+          ],
+          "producto": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6974202725556": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6974202725556",
+          "nombre": "SSD SATA 240 GB 25 Hiksemi",
+          "marca": "HIKVISION",
+          "precio": "97099",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "https://riverahogar.com.ar/fotos/imagenes/jpg/024776_6b1c0840b4bcd.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://riverahogar.com.ar/catalogo"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -940540,6 +940807,462 @@
       ],
       "evidencia_ean": {
         "7891150046559": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://bazartotal.com.ar/p/hudson-basic-cuchillo-carnicero-8-20cm-41308",
+      "dominio": "bazartotal.com.ar",
+      "dominio_raiz": "bazartotal.com.ar",
+      "ean_buscado": "7798319216252",
+      "producto_referencia": "Cuchillo Carnicero Línea Basic 8 Negro X1 U Hudson",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798319216252"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798319216252",
+          "producto": "Cuchillo Carnicero Línea Basic 8 Negro X1 U Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798319216252": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.provecaex.com/inicio/48241-mermeladavfabricamelocotontc280grojoo-8410134026494.html",
+      "dominio": "www.provecaex.com",
+      "dominio_raiz": "provecaex.com",
+      "ean_buscado": "8410134026494",
+      "producto_referencia": "Mermelada Melocotón X 280 Grs La Vieja Fabrica",
+      "rubro": "Almacén > Mermeladas y Dulces",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8410134026494"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8410134026494",
+          "producto": "Mermelada Melocotón X 280 Grs La Vieja Fabrica",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8410134026494": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://jacomeyortiz.com/producto/mermelada-melocoton-280g-%F0%9F%87%AA%F0%9F%87%B8/",
+      "dominio": "jacomeyortiz.com",
+      "dominio_raiz": "jacomeyortiz.com",
+      "ean_buscado": "8410134026494",
+      "producto_referencia": "Mermelada Melocotón X 280 Grs La Vieja Fabrica",
+      "rubro": "Almacén > Mermeladas y Dulces",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8410134026494"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8410134026494",
+          "producto": "Mermelada Melocotón X 280 Grs La Vieja Fabrica",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8410134026494": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://menorprecio.com.ar/precios/producto/7790070100283/",
+      "dominio": "menorprecio.com.ar",
+      "dominio_raiz": "menorprecio.com.ar",
+      "ean_buscado": "7790070100283",
+      "producto_referencia": "Pan rallado Preferido libre de gluten 350 ml",
+      "rubro": "Almacén > Harinas y Rebozadores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790070100283"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790070100283",
+          "producto": "Pan rallado Preferido libre de gluten 350 ml",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790070100283": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/rebozador-preferido-sin-tacc-350g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7790070100283",
+      "producto_referencia": "Pan rallado Preferido libre de gluten 350 ml",
+      "rubro": "Almacén > Harinas y Rebozadores",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790070100283"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790070100283",
+          "producto": "Pan rallado Preferido libre de gluten 350 ml",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790070100283": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://luna.acsipos.com.ar/product/7793360131417",
+      "dominio": "luna.acsipos.com.ar",
+      "dominio_raiz": "acsipos.com.ar",
+      "ean_buscado": "7793360131417",
+      "producto_referencia": "Mermelada de frutilla La Campagnola 454 g",
+      "rubro": "Almacén > Mermeladas y Dulces",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793360131417"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793360131417",
+          "producto": "Mermelada de frutilla La Campagnola 454 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793360131417": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://falherramientas.com.ar/productos/bomba-de-agua-autocebante-45mts-60l-h-swp-255a-swp-255a",
+      "dominio": "falherramientas.com.ar",
+      "dominio_raiz": "falherramientas.com.ar",
+      "ean_buscado": "7798225221838",
+      "producto_referencia": "Bomba Autocebante Lusqtoff SWP255A 1 HP 55 l/min 750w",
+      "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798225221838"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798225221838",
+          "producto": "Bomba Autocebante Lusqtoff SWP255A 1 HP 55 l/min 750w",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798225221838": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.xn--lacaadacomputacion-q0b.com.ar/productos/disco-ssd-240gb-hiksemi-wave-s/",
+      "dominio": "www.xn--lacaadacomputacion-q0b.com.ar",
+      "dominio_raiz": "xn--lacaadacomputacion-q0b.com.ar",
+      "ean_buscado": "6974202725556",
+      "producto_referencia": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6974202725556"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6974202725556",
+          "producto": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6974202725556": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://arwan.com.ar/producto/disco-ssd-2-5-240-gb-sata-iii-wave-hiksemi-2/",
+      "dominio": "arwan.com.ar",
+      "dominio_raiz": "arwan.com.ar",
+      "ean_buscado": "6974202725556",
+      "producto_referencia": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6974202725556"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6974202725556",
+          "producto": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6974202725556": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://riverahogar.com.ar/p/024776/ssd-sata-240-gb-25-hiksemi",
+      "dominio": "riverahogar.com.ar",
+      "dominio_raiz": "riverahogar.com.ar",
+      "ean_buscado": "6974202725556",
+      "producto_referencia": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6974202725556"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6974202725556",
+          "producto": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6974202725556": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.mexx.com.ar/productos-rubro/almacenamiento/50917-disco-solido-ssd-240gb-hiksemi-wave.html",
+      "dominio": "www.mexx.com.ar",
+      "dominio_raiz": "mexx.com.ar",
+      "ean_buscado": "6974202725556",
+      "producto_referencia": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6974202725556"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6974202725556",
+          "producto": "Disco solido interno Hiksemi Wave 240GB 3D NAND SATA III",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6974202725556": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
         }
