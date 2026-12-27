@@ -198,6 +198,7 @@ def _validar_contrato_scraper_actual(
     progreso: Dict,
     dominio: str,
     ruta_py: str,
+    fingerprint_motor: str | None = None,
 ) -> tuple[bool, str, bool]:
     """
     Fail closed: only scripts accepted by the current AST contract may execute.
@@ -249,7 +250,7 @@ def _validar_contrato_scraper_actual(
         existe = False
         codigo_sha = ""
 
-    fingerprint_motor = calcular_fingerprint_motor_scrapers()
+    fingerprint_motor = fingerprint_motor or calcular_fingerprint_motor_scrapers()
     anterior = migracion.get(host)
     if (
         isinstance(anterior, dict)
@@ -702,7 +703,7 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
             continue
 
         contrato_ok, _, cambio_migracion = _validar_contrato_scraper_actual(
-            progreso, dominio, ruta_scraper
+            progreso, dominio, ruta_scraper, fingerprint_motor
         )
         if cambio_migracion:
             cambio_progreso = True
@@ -766,6 +767,7 @@ def gestionar_cola_slots() -> Dict[str, int]:
     activos = obtener_scrapers_activos()
     cola = progreso.get("cola_ejecucion", [])
     pendientes: list[str] = []
+    fingerprint_motor = calcular_fingerprint_motor_scrapers() if cola else ""
 
     candidatos_aprendizaje = progreso.get("candidatos_aprendizaje_pendientes") or {}
     for dominio in cola:
@@ -782,7 +784,7 @@ def gestionar_cola_slots() -> Dict[str, int]:
             f"scraper_{slug_dominio(dominio_limpio)}.py",
         )
         contrato_ok, _, cambio_migracion = _validar_contrato_scraper_actual(
-            progreso, dominio_limpio, ruta_scraper
+            progreso, dominio_limpio, ruta_scraper, fingerprint_motor
         )
         if cambio_migracion:
             cambio = True
