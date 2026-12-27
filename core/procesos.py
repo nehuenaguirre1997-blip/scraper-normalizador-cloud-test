@@ -316,7 +316,7 @@ def _validar_contrato_scraper_actual(
         progreso["scrapers_migracion_historial"] = historial[-1000:]
         print(
             f"[SCRAPER BLOQUEADO CONTRATO] {host} | estado={estado} | "
-            f"motivo={registro['reason'][:180]} | archivo_preservado=si",
+            f"motivo={registro['reason'][:180]} | archivo_preservado={'si' if existe else 'no'}",
             flush=True,
         )
         cambio = True
