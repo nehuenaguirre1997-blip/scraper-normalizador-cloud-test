@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T16:37:40.706489+00:00",
-  "total_eans_buscados": 41206,
-  "total_urls_candidatas_visitadas": 173014,
-  "total_urls_con_ean_verificado": 16071,
+  "updated_at": "2026-12-27T16:51:38.039902+00:00",
+  "total_eans_buscados": 41245,
+  "total_urls_candidatas_visitadas": 173176,
+  "total_urls_con_ean_verificado": 16077,
   "total_tiendas_distintas": 1725,
   "total_urls_en_revision": 174,
   "total_urls_descartadas": 1755,
@@ -10811,7 +10811,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 380,
+      "cantidad_urls_verificadas": 381,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -18093,6 +18093,28 @@
           ],
           "evidencia_ean": {
             "7790070318640": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/chicle-beldent-infinit-spearmint-14u",
+          "ean": "7622201457396",
+          "eans_asociados": [
+            "7622201457396"
+          ],
+          "producto": "Chicles Beldent Infinit mentol 26,6 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201457396": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -100983,7 +101005,7 @@
     {
       "dominio": "silbermarket.com.ar",
       "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 104,
+      "cantidad_urls_verificadas": 105,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -103058,6 +103080,27 @@
           ],
           "evidencia_ean": {
             "7891000392775": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7790380026044",
+          "ean": "7790380026044",
+          "eans_asociados": [
+            "7790380026044"
+          ],
+          "producto": "Postre de maní Nucrem 150 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790380026044": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -141208,7 +141251,7 @@
     {
       "dominio": "napoliweb.com.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 62,
+      "cantidad_urls_verificadas": 63,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -142454,6 +142497,28 @@
           ],
           "evidencia_ean": {
             "7791337009950": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-762220145739",
+          "ean": "7622201457396",
+          "eans_asociados": [
+            "7622201457396"
+          ],
+          "producto": "Chicles Beldent Infinit mentol 26,6 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201457396": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -220813,6 +220878,401 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "fansdelvino.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://fansdelvino.com.ar/espumante-extra-brut/1208-vino-espumante-cruzat-cuvee-reserve-extra-brut-750-ml-7798172810017.html",
+          "ean": "7798172810017",
+          "producto": "Espumante Cruzat cuvée extra brut 750 cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/blend-tinto/628-vino-blend-lopez-montchenot-5-aos-750-ml-7790336034192.html",
+          "ean": "7790336034192",
+          "eans_asociados": [
+            "7790336034192"
+          ],
+          "producto": "Vino Tto. Montchenot 5 Años",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790336034192": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/malbec/22337-vino-malbec-reserva-latente-cuarto-surco-750-ml-7798146690096.html",
+          "ean": "7798146690096",
+          "eans_asociados": [
+            "7798146690096"
+          ],
+          "producto": "Vino Latente Malbec-reserva",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798146690096": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/malbec/3918-vino-malbec-la-posta-pizzella-750-ml-7794450093516.html",
+          "ean": "7794450093516",
+          "eans_asociados": [
+            "7794450093516"
+          ],
+          "producto": "Vino tinto Malbec La Posta Pizzela 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7794450093516": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/viognier/6638-vino-viognier-santa-julia-flores-blancas-750-ml-7791728238037.html",
+          "ean": "7791728238037",
+          "eans_asociados": [
+            "7791728238037"
+          ],
+          "producto": "Vino fino blanco Viognier Flores Blancas 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7791728238037": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/torrontes/955-vino-torrontes-yacochuya-coquena-750-ml-7796138000137.html",
+          "ean": "7796138000137",
+          "eans_asociados": [
+            "7796138000137"
+          ],
+          "producto": "Vino Torrontés 750 Cc Coquena",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7796138000137": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/malbec/756-vino-malbec-cadus-appellation-tupungato-750-ml-7790070778260.html",
+          "ean": "7790070778260",
+          "eans_asociados": [
+            "7790070778260"
+          ],
+          "producto": "Vino tinto malbec Cadus Tupungato Nieto Senetiner 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790070778260": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/espumante-dulce/21023-vino-espumante-salentein-cuvee-doux-750-ml-7798074865054.html",
+          "ean": "7798074865054",
+          "eans_asociados": [
+            "7798074865054"
+          ],
+          "producto": "Espumante Salentein doux en botella 750 cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798074865054": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/inicio/23069-vino-malbec-araucana-rio-de-los-ciervos-750-ml-7798359120069.html",
+          "ean": "7798359120069",
+          "eans_asociados": [
+            "7798359120069"
+          ],
+          "producto": "Vino tinto Malbec Araucana Río de Ciervos 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798359120069": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/malbec/1103-vino-malbec-piattelli-reserva-mendoza-750-ml-7798124010137.html",
+          "ean": "7798124010137",
+          "eans_asociados": [
+            "7798124010137"
+          ],
+          "producto": "Vino tinto Malbec Piatelli reserva mendoza 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798124010137": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/rosado-blend/22502-vino-rosado-escorihuela-gascon-gran-reserva-750-ml-7790415131743.html",
+          "ean": "7790415131743",
+          "eans_asociados": [
+            "7790415131743"
+          ],
+          "producto": "Vino Gran Reserva Rossado 750cc Escorihuela Gascon",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790415131743": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/cabernet-franc/7249-vino-cabernet-franc-catalpa-750-ml-7798143821523.html",
+          "ean": "7798143821523",
+          "eans_asociados": [
+            "7798143821523"
+          ],
+          "producto": "Vino tinto Cabernet Franc Catalpa en botella 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798143821523": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/blend-tinto/21887-vino-blend-weinert-cavas-de-weinert-2013-750-ml-7790417904178.html",
+          "ean": "7790417904178",
+          "eans_asociados": [
+            "7790417904178"
+          ],
+          "producto": "Vino Tinto Blend 750 Cc Cavas de Weinert",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790417904178": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/malbec/1110-vino-malbec-monteviejo-festivo-750-ml-7798104282899.html",
+          "ean": "7798104282899",
+          "eans_asociados": [
+            "7798104282899"
+          ],
+          "producto": "Vino Festivo Malbec 750 Ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798104282899": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/malbec/11230-vino-malbec-catena-zapata-alamos-375-ml-7794450940223.html",
+          "ean": "7794450940223",
+          "eans_asociados": [
+            "7794450940223"
+          ],
+          "producto": "Vino Alamos Malbec X 375cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7794450940223": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/semillon/914-vino-semillon-nieto-senetiner-patrimonial-750-ml-7793440002408.html",
+          "ean": "7793440002408",
+          "eans_asociados": [
+            "7793440002408"
+          ],
+          "producto": "Vino Semillon Nieto Senetiner X750 Ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7793440002408": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://fansdelvino.com.ar/malbec/11318-vino-malbec-colome-lote-especial-el-arenal-750-ml-7798104769284.html",
+          "ean": "7798104769284",
+          "eans_asociados": [
+            "7798104769284"
+          ],
+          "producto": "Colome Single Vineyard Malbec 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798104769284": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798172810017",
+          "nombre": "Vino Espumante Cruzat Cuvee Reserve Extra Brut 750 Ml",
+          "marca": "Cruzat",
+          "precio": "No detectado en fragmentos",
+          "cat1": "Espumante",
+          "cat2": "Extra Brut",
+          "imagen": "No detectado en fragmentos"
+        },
+        "urls_categorias_muestra": [
+          "https://fansdelvino.com.ar/espumante-extra-brut/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "doan.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 16,
@@ -224431,379 +224891,6 @@
           "https://www.newcasmont.com/296-productos-de-bebes",
           "https://www.newcasmont.com/370-productos-de-adolescentes",
           "https://www.newcasmont.com/productos-rebajados"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "fansdelvino.com.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Product identifier meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://fansdelvino.com.ar/espumante-extra-brut/1208-vino-espumante-cruzat-cuvee-reserve-extra-brut-750-ml-7798172810017.html",
-          "ean": "7798172810017",
-          "producto": "Espumante Cruzat cuvée extra brut 750 cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/blend-tinto/628-vino-blend-lopez-montchenot-5-aos-750-ml-7790336034192.html",
-          "ean": "7790336034192",
-          "eans_asociados": [
-            "7790336034192"
-          ],
-          "producto": "Vino Tto. Montchenot 5 Años",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7790336034192": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/malbec/22337-vino-malbec-reserva-latente-cuarto-surco-750-ml-7798146690096.html",
-          "ean": "7798146690096",
-          "eans_asociados": [
-            "7798146690096"
-          ],
-          "producto": "Vino Latente Malbec-reserva",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798146690096": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/malbec/3918-vino-malbec-la-posta-pizzella-750-ml-7794450093516.html",
-          "ean": "7794450093516",
-          "eans_asociados": [
-            "7794450093516"
-          ],
-          "producto": "Vino tinto Malbec La Posta Pizzela 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7794450093516": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/viognier/6638-vino-viognier-santa-julia-flores-blancas-750-ml-7791728238037.html",
-          "ean": "7791728238037",
-          "eans_asociados": [
-            "7791728238037"
-          ],
-          "producto": "Vino fino blanco Viognier Flores Blancas 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7791728238037": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/torrontes/955-vino-torrontes-yacochuya-coquena-750-ml-7796138000137.html",
-          "ean": "7796138000137",
-          "eans_asociados": [
-            "7796138000137"
-          ],
-          "producto": "Vino Torrontés 750 Cc Coquena",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7796138000137": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/malbec/756-vino-malbec-cadus-appellation-tupungato-750-ml-7790070778260.html",
-          "ean": "7790070778260",
-          "eans_asociados": [
-            "7790070778260"
-          ],
-          "producto": "Vino tinto malbec Cadus Tupungato Nieto Senetiner 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7790070778260": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/espumante-dulce/21023-vino-espumante-salentein-cuvee-doux-750-ml-7798074865054.html",
-          "ean": "7798074865054",
-          "eans_asociados": [
-            "7798074865054"
-          ],
-          "producto": "Espumante Salentein doux en botella 750 cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798074865054": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/inicio/23069-vino-malbec-araucana-rio-de-los-ciervos-750-ml-7798359120069.html",
-          "ean": "7798359120069",
-          "eans_asociados": [
-            "7798359120069"
-          ],
-          "producto": "Vino tinto Malbec Araucana Río de Ciervos 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798359120069": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/malbec/1103-vino-malbec-piattelli-reserva-mendoza-750-ml-7798124010137.html",
-          "ean": "7798124010137",
-          "eans_asociados": [
-            "7798124010137"
-          ],
-          "producto": "Vino tinto Malbec Piatelli reserva mendoza 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798124010137": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/rosado-blend/22502-vino-rosado-escorihuela-gascon-gran-reserva-750-ml-7790415131743.html",
-          "ean": "7790415131743",
-          "eans_asociados": [
-            "7790415131743"
-          ],
-          "producto": "Vino Gran Reserva Rossado 750cc Escorihuela Gascon",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7790415131743": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/cabernet-franc/7249-vino-cabernet-franc-catalpa-750-ml-7798143821523.html",
-          "ean": "7798143821523",
-          "eans_asociados": [
-            "7798143821523"
-          ],
-          "producto": "Vino tinto Cabernet Franc Catalpa en botella 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798143821523": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/blend-tinto/21887-vino-blend-weinert-cavas-de-weinert-2013-750-ml-7790417904178.html",
-          "ean": "7790417904178",
-          "eans_asociados": [
-            "7790417904178"
-          ],
-          "producto": "Vino Tinto Blend 750 Cc Cavas de Weinert",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7790417904178": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/malbec/1110-vino-malbec-monteviejo-festivo-750-ml-7798104282899.html",
-          "ean": "7798104282899",
-          "eans_asociados": [
-            "7798104282899"
-          ],
-          "producto": "Vino Festivo Malbec 750 Ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798104282899": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/malbec/11230-vino-malbec-catena-zapata-alamos-375-ml-7794450940223.html",
-          "ean": "7794450940223",
-          "eans_asociados": [
-            "7794450940223"
-          ],
-          "producto": "Vino Alamos Malbec X 375cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7794450940223": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://fansdelvino.com.ar/semillon/914-vino-semillon-nieto-senetiner-patrimonial-750-ml-7793440002408.html",
-          "ean": "7793440002408",
-          "eans_asociados": [
-            "7793440002408"
-          ],
-          "producto": "Vino Semillon Nieto Senetiner X750 Ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7793440002408": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798172810017",
-          "nombre": "Vino Espumante Cruzat Cuvee Reserve Extra Brut 750 Ml",
-          "marca": "Cruzat",
-          "precio": "No detectado en fragmentos",
-          "cat1": "Espumante",
-          "cat2": "Extra Brut",
-          "imagen": "No detectado en fragmentos"
-        },
-        "urls_categorias_muestra": [
-          "https://fansdelvino.com.ar/espumante-extra-brut/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -260101,6 +260188,204 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "matana.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 9,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://matana.com.ar/store/6321",
+          "ean": "7791600778132",
+          "producto": "Desodorante En Aerosol La Martina Bravo X 150 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/store/10398",
+          "ean": "7798332020157",
+          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/store/7413",
+          "ean": "7791600049690",
+          "producto": "Perfume De Mujer Prune Iv 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/perfume-superman-3d-x-200-ml-9560",
+          "ean": "7798327348877",
+          "eans_asociados": [
+            "7798327348877"
+          ],
+          "producto": "Perfume infantil Disney Superman 3D 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327348877": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/soga-para-saltar-frozen-9791",
+          "ean": "7450077069708",
+          "eans_asociados": [
+            "7450077069708"
+          ],
+          "producto": "Soga para saltar frozen",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077069708": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/perfume-x-50ml-en-capsula-batman-tazo-3d-9577",
+          "ean": "7798327345210",
+          "eans_asociados": [
+            "7798327345210"
+          ],
+          "producto": "Perfume infantil Disney capsula batman 50 cc + tazo 3D",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327345210": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/paleta-de-maquillajes-koala-multicolor-con-glitter-10495",
+          "ean": "7450077062983",
+          "eans_asociados": [
+            "7450077062983"
+          ],
+          "producto": "Paleta de maquillajes Tiny Koala multicolor glitter",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077062983": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/paula-cahen-danvers-ninos-agua-de-colonia-100-ml-en-suenos-b-7079",
+          "ean": "7791600043247",
+          "eans_asociados": [
+            "7791600043247"
+          ],
+          "producto": "Perfume De Mujer Paula Cahen D'Anvers En Sueños Agua De Colonia 100 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791600043247": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/pelotas-saltarinas-stitch-6-5cm-12-pcs-display-10839",
+          "ean": "7453077242188",
+          "eans_asociados": [
+            "7453077242188"
+          ],
+          "producto": "Pelotas saltarinas Stitch Modelos surtidos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453077242188": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791600778132",
+          "nombre": "LA MARTINA BRAVO DESODORANTE AEROSOL x 150 ML",
+          "marca": "MATANA DISTRIBUIDORA",
+          "precio": "4253.62",
+          "cat1": "",
+          "cat2": "",
+          "imagen": "https://bunny-cdn.ventasxmayor.com/public/matana.com.ar/wp-content/uploads/2023/05/deo-bravo.gif"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "coca-cola.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 8,
@@ -262042,181 +262327,6 @@
           "/catalogo?categoryId=849bc3ee-5d1d-4498-be5d-51bb30c79425",
           "/catalogo?brandId=51e855e7-b42d-45c8-af38-82d65c0f9a11"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "matana.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 8,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://matana.com.ar/store/6321",
-          "ean": "7791600778132",
-          "producto": "Desodorante En Aerosol La Martina Bravo X 150 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/store/10398",
-          "ean": "7798332020157",
-          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/store/7413",
-          "ean": "7791600049690",
-          "producto": "Perfume De Mujer Prune Iv 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/perfume-superman-3d-x-200-ml-9560",
-          "ean": "7798327348877",
-          "eans_asociados": [
-            "7798327348877"
-          ],
-          "producto": "Perfume infantil Disney Superman 3D 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798327348877": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/soga-para-saltar-frozen-9791",
-          "ean": "7450077069708",
-          "eans_asociados": [
-            "7450077069708"
-          ],
-          "producto": "Soga para saltar frozen",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077069708": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/perfume-x-50ml-en-capsula-batman-tazo-3d-9577",
-          "ean": "7798327345210",
-          "eans_asociados": [
-            "7798327345210"
-          ],
-          "producto": "Perfume infantil Disney capsula batman 50 cc + tazo 3D",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798327345210": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/paleta-de-maquillajes-koala-multicolor-con-glitter-10495",
-          "ean": "7450077062983",
-          "eans_asociados": [
-            "7450077062983"
-          ],
-          "producto": "Paleta de maquillajes Tiny Koala multicolor glitter",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077062983": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/paula-cahen-danvers-ninos-agua-de-colonia-100-ml-en-suenos-b-7079",
-          "ean": "7791600043247",
-          "eans_asociados": [
-            "7791600043247"
-          ],
-          "producto": "Perfume De Mujer Paula Cahen D'Anvers En Sueños Agua De Colonia 100 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791600043247": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791600778132",
-          "nombre": "LA MARTINA BRAVO DESODORANTE AEROSOL x 150 ML",
-          "marca": "MATANA DISTRIBUIDORA",
-          "precio": "4253.62",
-          "cat1": "",
-          "cat2": "",
-          "imagen": "https://bunny-cdn.ventasxmayor.com/public/matana.com.ar/wp-content/uploads/2023/05/deo-bravo.gif"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -322898,6 +323008,80 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "yourspanishcorner.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.yourspanishcorner.com/en/sparkling/2215-cava-ice-freixenet-8410036805807.html",
+          "ean": "8410036805807",
+          "eans_asociados": [
+            "8410036805807"
+          ],
+          "producto": "Espumante Freixenet Cuvee Especial 750 Cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8410036805807": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.yourspanishcorner.com/en/sweets-desserts/1279-gullon-zero-fiber-sugar-free-cookies-170g-8410376009392.html",
+          "ean": "8410376009392",
+          "eans_asociados": [
+            "8410376009392"
+          ],
+          "producto": "Galletitas Gullón fibra integral sin azúcares 170 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8410376009392": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8410036805807",
+          "nombre": "FREIXENET Ice semi-dry D.O. Cava 75cl.",
+          "marca": "No brand",
+          "precio": "15.12",
+          "cat1": "SPANISH SUPERMARKET",
+          "cat2": "SPARKLING",
+          "imagen": "https://www.yourspanishcorner.com/17577-home_default/cava-ice-freixenet.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.yourspanishcorner.com/en/5-spanish-supermarket",
+          "https://www.yourspanishcorner.com/en/55-wine-and-other-beverages",
+          "https://www.yourspanishcorner.com/en/79-sparkling"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "felcanwebshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -336189,59 +336373,6 @@
           "https://oficinadelfuturo.com/116-escritura",
           "https://oficinadelfuturo.com/128-recambios-y-accesorios",
           "https://oficinadelfuturo.com/546-productos-unipapel"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "yourspanishcorner.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.yourspanishcorner.com/en/sparkling/2215-cava-ice-freixenet-8410036805807.html",
-          "ean": "8410036805807",
-          "eans_asociados": [
-            "8410036805807"
-          ],
-          "producto": "Espumante Freixenet Cuvee Especial 750 Cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "8410036805807": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8410036805807",
-          "nombre": "FREIXENET Ice semi-dry D.O. Cava 75cl.",
-          "marca": "No brand",
-          "precio": "15.12",
-          "cat1": "SPANISH SUPERMARKET",
-          "cat2": "SPARKLING",
-          "imagen": "https://www.yourspanishcorner.com/17577-home_default/cava-ice-freixenet.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.yourspanishcorner.com/en/5-spanish-supermarket",
-          "https://www.yourspanishcorner.com/en/55-wine-and-other-beverages",
-          "https://www.yourspanishcorner.com/en/79-sparkling"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -937694,6 +937825,256 @@
         "7794626011863": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://fansdelvino.com.ar/malbec/11318-vino-malbec-colome-lote-especial-el-arenal-750-ml-7798104769284.html",
+      "dominio": "fansdelvino.com.ar",
+      "dominio_raiz": "fansdelvino.com.ar",
+      "ean_buscado": "7798104769284",
+      "producto_referencia": "Colome Single Vineyard Malbec 750 Cc",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798104769284"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798104769284",
+          "producto": "Colome Single Vineyard Malbec 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798104769284": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/chicle-beldent-infinit-spearmint-14u",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7622201457396",
+      "producto_referencia": "Chicles Beldent Infinit mentol 26,6 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622201457396"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622201457396",
+          "producto": "Chicles Beldent Infinit mentol 26,6 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622201457396": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://napoliweb.com.ar/producto/p-762220145739",
+      "dominio": "napoliweb.com.ar",
+      "dominio_raiz": "napoliweb.com.ar",
+      "ean_buscado": "7622201457396",
+      "producto_referencia": "Chicles Beldent Infinit mentol 26,6 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7622201457396"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7622201457396",
+          "producto": "Chicles Beldent Infinit mentol 26,6 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7622201457396": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://silbermarket.com.ar/producto/7790380026044",
+      "dominio": "silbermarket.com.ar",
+      "dominio_raiz": "silbermarket.com.ar",
+      "ean_buscado": "7790380026044",
+      "producto_referencia": "Postre de maní Nucrem 150 g",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790380026044"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790380026044",
+          "producto": "Postre de maní Nucrem 150 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790380026044": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://matana.com.ar/producto/pelotas-saltarinas-stitch-6-5cm-12-pcs-display-10839",
+      "dominio": "matana.com.ar",
+      "dominio_raiz": "matana.com.ar",
+      "ean_buscado": "7453077242188",
+      "producto_referencia": "Pelotas saltarinas Stitch Modelos surtidos",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7453077242188"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7453077242188",
+          "producto": "Pelotas saltarinas Stitch Modelos surtidos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7453077242188": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.yourspanishcorner.com/en/sweets-desserts/1279-gullon-zero-fiber-sugar-free-cookies-170g-8410376009392.html",
+      "dominio": "www.yourspanishcorner.com",
+      "dominio_raiz": "yourspanishcorner.com",
+      "ean_buscado": "8410376009392",
+      "producto_referencia": "Galletitas Gullón fibra integral sin azúcares 170 g",
+      "rubro": "Almacén > Galletitas y Bizcochos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8410376009392"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8410376009392",
+          "producto": "Galletitas Gullón fibra integral sin azúcares 170 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8410376009392": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
