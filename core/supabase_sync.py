@@ -323,11 +323,15 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
-        sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
-            payloads,
-            on_conflict="ean,mercado,dominio_origen",
-            returning="minimal",
-        ).execute()
+        try:
+            sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
+                payloads,
+                on_conflict="ean,mercado,dominio_origen",
+                returning="minimal",
+            ).execute()
+        except Exception as e:
+            _invalidar_cliente_supabase()
+            raise e
     except Exception as exc:
         _OBSERVACIONES_SYNC_DESHABILITADA = True
         _registrar_error_integracion_supabase("error_observaciones", exc)
