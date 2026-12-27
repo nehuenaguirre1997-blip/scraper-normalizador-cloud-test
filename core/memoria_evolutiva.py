@@ -497,6 +497,8 @@ def cargar_progreso() -> Dict[str, Any]:
         "mercados_tiendas": {},
         "scrapers_cuarentena": {},
         "scrapers_reparaciones": {},
+        "scrapers_migracion_contrato": {},
+        "scrapers_migracion_historial": [],
         "entradas_tienda_invalidas": [],
     }
     migrado = False
@@ -524,6 +526,10 @@ def cargar_progreso() -> Dict[str, Any]:
         progreso.setdefault("mercados_tiendas", {})
         progreso.setdefault("scrapers_cuarentena", {})
         progreso.setdefault("scrapers_reparaciones", {})
+        if not isinstance(progreso.setdefault("scrapers_migracion_contrato", {}), dict):
+            progreso["scrapers_migracion_contrato"] = {}
+        if not isinstance(progreso.setdefault("scrapers_migracion_historial", []), list):
+            progreso["scrapers_migracion_historial"] = []
         historial = progreso.setdefault("entradas_tienda_invalidas", [])
         if not isinstance(historial, list):
             historial = []
@@ -592,6 +598,7 @@ def cargar_progreso() -> Dict[str, Any]:
             "mercados_tiendas",
             "scrapers_cuarentena",
             "scrapers_reparaciones",
+            "scrapers_migracion_contrato",
         )
         for clave in mapas_dominio:
             mapa_dominios = progreso.get(clave)

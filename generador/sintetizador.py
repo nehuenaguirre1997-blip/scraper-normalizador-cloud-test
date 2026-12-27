@@ -77,6 +77,7 @@ REGLAS REFORZADAS CONTRA ERRORES HISTÓRICOS:
     - Las únicas opciones CLI requeridas son --max-productos (int, default 0) y --db (str, default derivado del slug).
     - PROHIBIDO declarar --base-url, --muestra-url u otras opciones adicionales como obligatorias (required=True).
     - Si el código acepta --base-url o --muestra-url, deben ser opcionales y tener defaults derivados de RADIOGRAFIA. El scraper debe poder ejecutarse en producción con solo --db y --max-productos.
+   - Los nombres de atributos de argparse convierten guiones en guiones bajos: para `--muestra-url` usar siempre `args.muestra_url`, nunca `args.muestra-url` (Python lo interpreta como una resta). Lo mismo aplica a `--base-url` → `args.base_url`.
 
 FORMATO DE RESPUESTA OBLIGATORIO:
 ===ESTRATEGIA===

@@ -279,7 +279,8 @@ class QueueMarketGuardTests(unittest.TestCase):
                  patch("core.procesos.cargar_progreso", return_value=progreso), \
                  patch("core.procesos.guardar_progreso") as guardar, \
                  patch("core.procesos.obtener_scrapers_activos", return_value={"active.example.com.ar": 123}), \
-                 patch("core.procesos.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}):
+                 patch("core.procesos.cargar_mapa_mercados", return_value={"schema_version": 1, "dominios": {}}), \
+                 patch("generador.validador.verificar_soporte_paginacion", return_value=(True, "OK")):
                 resultado = procesos.encolar_scrapers_validados_pendientes()
 
             self.assertEqual(progreso["cola_ejecucion"], ["store.example.com.ar"])

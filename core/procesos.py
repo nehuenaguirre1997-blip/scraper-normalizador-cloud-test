@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -9,6 +10,7 @@ import sys
 import threading
 import time
 import uuid
+from datetime import datetime, timezone
 from typing import Dict
 
 from config import MAX_PROCESOS_SIMULTANEOS, OUT_DIR, PROGRESO_FILE, REPORTE_FILE
@@ -192,6 +194,140 @@ def _terminar_grupo_pid(
         pass
 
 
+def _validar_contrato_scraper_actual(
+    progreso: Dict,
+    dominio: str,
+    ruta_py: str,
+    fingerprint_motor: str | None = None,
+) -> tuple[bool, str, bool]:
+    """
+    Fail closed: only scripts accepted by the current AST contract may execute.
+    Rejected legacy files are preserved and recorded for an explicit migration.
+    Returns (is_valid, reason, progress_changed).
+    """
+    host = quitar_www(str(dominio or ""))
+    if not host:
+        return False, "EMPTY_DOMAIN", False
+
+    migracion = progreso.setdefault("scrapers_migracion_contrato", {})
+    if not isinstance(migracion, dict):
+        migracion = {}
+        progreso["scrapers_migracion_contrato"] = migracion
+
+    historial = progreso.setdefault("scrapers_migracion_historial", [])
+    if not isinstance(historial, list):
+        historial = []
+        progreso["scrapers_migracion_historial"] = historial
+
+    cambio = False
+
+    def bloquear_ejecucion_pendiente() -> None:
+        nonlocal cambio
+        cola = progreso.setdefault("cola_ejecucion", [])
+        if not isinstance(cola, list):
+            cola = []
+        cola_filtrada = [
+            item for item in cola
+            if quitar_www(str(item or "")) != host
+        ]
+        if cola_filtrada != cola:
+            progreso["cola_ejecucion"] = cola_filtrada
+            cambio = True
+
+        candidatos = progreso.setdefault("candidatos_aprendizaje_pendientes", {})
+        if not isinstance(candidatos, dict):
+            candidatos = {}
+            progreso["candidatos_aprendizaje_pendientes"] = candidatos
+        if host in candidatos:
+            candidatos.pop(host, None)
+            cambio = True
+
+    existe = os.path.isfile(ruta_py)
+    try:
+        if existe:
+            with open(ruta_py, "rb") as archivo:
+                codigo_sha = hashlib.sha256(archivo.read()).hexdigest()
+        else:
+            codigo_sha = ""
+    except OSError:
+        existe = False
+        codigo_sha = ""
+
+    fingerprint_motor = fingerprint_motor or calcular_fingerprint_motor_scrapers()
+    anterior = migracion.get(host)
+    if (
+        isinstance(anterior, dict)
+        and anterior.get("code_sha256", "") == codigo_sha
+        and anterior.get("engine_fingerprint") == fingerprint_motor
+        and anterior.get("status") in {"PENDING_MIGRATION", "MISSING_FILE"}
+    ):
+        bloquear_ejecucion_pendiente()
+        return False, str(anterior.get("reason") or "CONTRACT_MIGRATION_PENDING"), cambio
+
+    if not existe:
+        valido = False
+        motivo = "SCRAPER_FILE_MISSING"
+        estado = "MISSING_FILE"
+    else:
+        try:
+            # Local import avoids the generator -> procesos import cycle at module load.
+            from generador.validador import verificar_soporte_paginacion
+
+            valido, motivo = verificar_soporte_paginacion(ruta_py)
+        except Exception as exc:
+            valido = False
+            motivo = f"CONTRACT_VALIDATOR_ERROR:{type(exc).__name__}:{str(exc)[:180]}"
+        estado = "REVALIDATED" if valido else "PENDING_MIGRATION"
+
+    ahora = datetime.now(timezone.utc).isoformat()
+    if valido:
+        if isinstance(anterior, dict):
+            migracion.pop(host, None)
+            historial.append({
+                "dominio": host,
+                "evento": "REVALIDATED",
+                "code_sha256": codigo_sha,
+                "engine_fingerprint": fingerprint_motor,
+                "motivo_anterior": str(anterior.get("reason") or ""),
+                "fecha": ahora,
+            })
+            progreso["scrapers_migracion_historial"] = historial[-1000:]
+            print(
+                f"[SCRAPER REVALIDADO CONTRATO] {host} | sha256={codigo_sha[:16]}",
+                flush=True,
+            )
+            cambio = True
+        return True, str(motivo or "OK"), cambio
+
+    registro = {
+        "status": estado,
+        "reason": str(motivo or "CONTRACT_REJECTED")[:500],
+        "code_sha256": codigo_sha,
+        "engine_fingerprint": fingerprint_motor,
+        "script_file": os.path.basename(ruta_py),
+        "detected_at": ahora,
+    }
+    if anterior != registro:
+        migracion[host] = registro
+        historial.append({
+            "dominio": host,
+            "evento": estado,
+            "code_sha256": codigo_sha,
+            "engine_fingerprint": fingerprint_motor,
+            "motivo": registro["reason"],
+            "fecha": ahora,
+        })
+        progreso["scrapers_migracion_historial"] = historial[-1000:]
+        print(
+            f"[SCRAPER BLOQUEADO CONTRATO] {host} | estado={estado} | "
+            f"motivo={registro['reason'][:180]} | archivo_preservado={'si' if existe else 'no'}",
+            flush=True,
+        )
+        cambio = True
+    bloquear_ejecucion_pendiente()
+    return False, registro["reason"], cambio
+
+
 def detener_scraper_dominio(dominio: str) -> None:
     dom_clean = quitar_www(dominio)
     with _LOCK_PROC:
@@ -293,9 +429,29 @@ def lanzar_scraper_dominio(
     log_file = os.path.join(out_abs, f"log_{slug}.txt")
 
     if not os.path.exists(ruta_py):
-        if candidato:
-            candidatos.pop(dom_clean, None)
+        _, motivo, cambio_migracion = _validar_contrato_scraper_actual(
+            progreso, dom_clean, ruta_py
+        )
+        if cambio_migracion:
             guardar_progreso(progreso, sync_nube=False)
+        print(
+            f"[SCRAPER BLOQUEADO CONTRATO] {dom_clean} | "
+            f"motivo={motivo} | archivo_preservado=no",
+            flush=True,
+        )
+        return False
+
+    contrato_ok, motivo_contrato, cambio_migracion = _validar_contrato_scraper_actual(
+        progreso, dom_clean, ruta_py
+    )
+    if cambio_migracion:
+        guardar_progreso(progreso, sync_nube=False)
+    if not contrato_ok:
+        print(
+            f"[SCRAPER BLOQUEADO CONTRATO] {dom_clean} | "
+            f"motivo={motivo_contrato} | archivo_preservado=si",
+            flush=True,
+        )
         return False
 
     env_sub = os.environ.copy()
@@ -460,6 +616,7 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
         "omitidos": 0,
         "en_cuarentena": 0,
         "revalidaciones_por_motor": 0,
+        "migracion_contrato": 0,
     }
 
     for dominio_original in progreso.get("scrapers_validados", []):
@@ -539,26 +696,39 @@ def encolar_scrapers_validados_pendientes() -> Dict[str, int]:
                 flush=True,
             )
 
-        if dominio in activos:
-            resultado["ya_activos"] += 1
-            continue
-        if dominio in cola_normalizada:
-            resultado["ya_en_cola"] += 1
-            continue
-
         ruta_scraper = os.path.join(
             os.path.abspath(OUT_DIR),
             f"scraper_{slug_dominio(dominio)}.py",
         )
-        if not os.path.isfile(ruta_scraper):
-            resultado["sin_archivo"] += 1
-            continue
-
         clasificacion = clasificar_dominio(dominio, mapa_mercados)
         if clasificacion.get("mercado") != "AR":
             _registrar_cuarentena_mercado(progreso, dominio, clasificacion)
             cambio_progreso = True
             resultado["fuera_mercado"] += 1
+            continue
+
+        contrato_ok, _, cambio_migracion = _validar_contrato_scraper_actual(
+            progreso, dominio, ruta_scraper, fingerprint_motor
+        )
+        if cambio_migracion:
+            cambio_progreso = True
+        if not contrato_ok:
+            cola_actual = [d for d in cola_actual if quitar_www(str(d)) != dominio]
+            cola_normalizada.discard(dominio)
+            resultado["migracion_contrato"] += 1
+            if not os.path.isfile(ruta_scraper):
+                resultado["sin_archivo"] += 1
+            if dominio in activos:
+                detener_scraper_dominio(dominio)
+                activos.discard(dominio)
+                resultado["ya_activos"] += 1
+            continue
+
+        if dominio in activos:
+            resultado["ya_activos"] += 1
+            continue
+        if dominio in cola_normalizada:
+            resultado["ya_en_cola"] += 1
             continue
 
         cola_actual.append(dominio)
@@ -585,8 +755,10 @@ def gestionar_cola_slots() -> Dict[str, int]:
 
     progreso = cargar_progreso()
     cambio = False
+    fingerprint_motor = calcular_fingerprint_motor_scrapers() if activos else ""
 
-    # Corta scrapers no argentinos que hubieran quedado activos de ejecuciones anteriores.
+    # Revisa todos los procesos recuperados del disco antes de gestionar slots:
+    # legacy activo no debe quedar ejecutándose por estar fuera de cola/cuarentena.
     for dominio in list(activos):
         clasificacion = clasificar_dominio(dominio, mapa)
         if clasificacion["mercado"] != "AR":
@@ -598,10 +770,30 @@ def gestionar_cola_slots() -> Dict[str, int]:
             _registrar_cuarentena_mercado(progreso, dominio, clasificacion)
             detener_scraper_dominio(dominio)
             cambio = True
+            continue
+
+        ruta_activa = os.path.join(
+            os.path.abspath(OUT_DIR),
+            f"scraper_{slug_dominio(dominio)}.py",
+        )
+        contrato_ok, motivo_contrato, cambio_migracion = _validar_contrato_scraper_actual(
+            progreso, dominio, ruta_activa, fingerprint_motor
+        )
+        if cambio_migracion:
+            cambio = True
+        if not contrato_ok:
+            print(
+                f"[SCRAPER ACTIVO BLOQUEADO] {dominio} | motivo={motivo_contrato}",
+                flush=True,
+            )
+            detener_scraper_dominio(dominio)
+            cambio = True
 
     activos = obtener_scrapers_activos()
     cola = progreso.get("cola_ejecucion", [])
     pendientes: list[str] = []
+    if not fingerprint_motor and cola:
+        fingerprint_motor = calcular_fingerprint_motor_scrapers()
 
     candidatos_aprendizaje = progreso.get("candidatos_aprendizaje_pendientes") or {}
     for dominio in cola:
@@ -610,6 +802,22 @@ def gestionar_cola_slots() -> Dict[str, int]:
         if clasificacion["mercado"] != "AR":
             _registrar_cuarentena_mercado(progreso, dominio_limpio, clasificacion)
             candidatos_aprendizaje.pop(dominio_limpio, None)
+            cambio = True
+            continue
+
+        ruta_scraper = os.path.join(
+            os.path.abspath(OUT_DIR),
+            f"scraper_{slug_dominio(dominio_limpio)}.py",
+        )
+        contrato_ok, _, cambio_migracion = _validar_contrato_scraper_actual(
+            progreso, dominio_limpio, ruta_scraper, fingerprint_motor
+        )
+        if cambio_migracion:
+            cambio = True
+        if not contrato_ok:
+            if dominio_limpio in activos:
+                detener_scraper_dominio(dominio_limpio)
+                activos = obtener_scrapers_activos()
             cambio = True
             continue
 

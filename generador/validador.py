@@ -120,12 +120,134 @@ def _nombres_destino_ast(nodo: ast.AST) -> set[str]:
     return set()
 
 
+def _validar_namespace_argparse_ast(tree: ast.AST) -> Tuple[bool, str]:
+    """Checks that args.<attr> matches a declared argparse destination."""
+    module_aliases: set[str] = set()
+    constructor_aliases: set[str] = set()
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                if alias.name == "argparse":
+                    module_aliases.add(alias.asname or "argparse")
+        elif isinstance(node, ast.ImportFrom) and node.module == "argparse":
+            for alias in node.names:
+                if alias.name == "ArgumentParser":
+                    constructor_aliases.add(alias.asname or "ArgumentParser")
+
+    def es_constructor_parser(valor: ast.AST) -> bool:
+        if not isinstance(valor, ast.Call):
+            return False
+        fn = valor.func
+        if isinstance(fn, ast.Name):
+            return fn.id in constructor_aliases
+        return (
+            isinstance(fn, ast.Attribute)
+            and fn.attr == "ArgumentParser"
+            and isinstance(fn.value, ast.Name)
+            and fn.value.id in module_aliases
+        )
+
+    parsers: set[str] = set()
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Assign) and es_constructor_parser(node.value):
+            for target in node.targets:
+                parsers.update(_nombres_destino_ast(target))
+        elif isinstance(node, ast.AnnAssign) and es_constructor_parser(node.value):
+            parsers.update(_nombres_destino_ast(node.target))
+
+    destinos_por_parser: dict[str, set[str]] = {name: set() for name in parsers}
+    for node in ast.walk(tree):
+        if not (
+            isinstance(node, ast.Call)
+            and isinstance(node.func, ast.Attribute)
+            and node.func.attr == "add_argument"
+            and isinstance(node.func.value, ast.Name)
+            and node.func.value.id in parsers
+        ):
+            continue
+
+        parser_name = node.func.value.id
+        destino = next(
+            (
+                kw.value.value
+                for kw in node.keywords
+                if kw.arg == "dest"
+                and isinstance(kw.value, ast.Constant)
+                and isinstance(kw.value.value, str)
+            ),
+            None,
+        )
+        if not destino:
+            opciones = [
+                arg.value for arg in node.args
+                if isinstance(arg, ast.Constant) and isinstance(arg.value, str)
+            ]
+            if opciones:
+                opcion = next(
+                    (item for item in opciones if item.startswith("--")),
+                    opciones[0],
+                )
+                destino = opcion.lstrip("-").replace("-", "_")
+        if destino:
+            destinos_por_parser[parser_name].add(str(destino))
+
+    namespaces: dict[str, str] = {}
+    for node in ast.walk(tree):
+        if not isinstance(node, (ast.Assign, ast.AnnAssign)):
+            continue
+        value = node.value
+        if not (
+            isinstance(value, ast.Call)
+            and isinstance(value.func, ast.Attribute)
+            and value.func.attr in {"parse_args", "parse_known_args"}
+            and isinstance(value.func.value, ast.Name)
+            and value.func.value.id in parsers
+        ):
+            continue
+
+        parser_name = value.func.value.id
+        targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+        for target in targets:
+            if isinstance(target, ast.Name):
+                namespaces[target.id] = parser_name
+            elif (
+                isinstance(value.func, ast.Attribute)
+                and value.func.attr == "parse_known_args"
+                and isinstance(target, (ast.Tuple, ast.List))
+                and target.elts
+                and isinstance(target.elts[0], ast.Name)
+            ):
+                namespaces[target.elts[0].id] = parser_name
+
+    for node in ast.walk(tree):
+        if (
+            isinstance(node, ast.Attribute)
+            and isinstance(node.value, ast.Name)
+            and node.value.id in namespaces
+        ):
+            parser_name = namespaces[node.value.id]
+            destinos = destinos_por_parser.get(parser_name, set())
+            if node.attr not in destinos:
+                disponibles = ", ".join(sorted(destinos)) or "(ninguno detectado)"
+                return False, (
+                    "ARGPARSE_ATTRIBUTE_UNDECLARED: "
+                    f"{node.value.id}.{node.attr} no coincide con ningún dest declarado "
+                    f"por {parser_name}.add_argument(); atributos disponibles: {disponibles}. "
+                    "Los flags como --muestra-url generan args.muestra_url, con guion bajo."
+                )
+    return True, "OK"
+
+
 def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -> Tuple[bool, str]:
     """Exige cola compartida deduplicada, prioridad real y señal de paginación."""
     try:
         tree = ast.parse(src, filename=filename)
     except SyntaxError as exc:
         return False, f"No se pudo analizar AST del scraper: {exc}"
+
+    argumentos_ok, motivo_argumentos = _validar_namespace_argparse_ast(tree)
+    if not argumentos_ok:
+        return False, motivo_argumentos
 
     funciones = {n.name for n in ast.walk(tree) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))}
     if "extraer_producto" not in funciones:
