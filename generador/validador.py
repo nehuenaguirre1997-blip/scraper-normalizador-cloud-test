@@ -238,6 +238,8 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
 
     variables_appendleft: set[str] = set()
     variables_append: set[str] = set()
+    variables_popleft: set[str] = set()
+    variables_pop: set[str] = set()
     nombres: set[str] = set()
     literales: list[str] = []
     prohibidos = {"ean_sintetico", "generar_ean", "calcular_ean", "fake_ean", "synthetic_ean"}
@@ -256,6 +258,10 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
                         variables_appendleft.add(nombre_cola)
                     elif fn.attr == "append":
                         variables_append.add(nombre_cola)
+                    elif fn.attr == "popleft":
+                        variables_popleft.add(nombre_cola)
+                    elif fn.attr == "pop":
+                        variables_pop.add(nombre_cola)
         elif isinstance(nodo, ast.Constant) and isinstance(nodo.value, str):
             literales.append(nodo.value.lower())
 
@@ -278,6 +284,17 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
             "QUEUE_DEDUP_REQUIRED: importar ColaURLsDeduplicada y cargar_urls_visitadas "
             "desde core.crawler_queue; cargar el historial SQLite con la utilidad y usar "
             "una misma cola con visitadas y max_pendientes literal <= 10000."
+        )
+
+    if variables_pop & variables_cola_deduplicada:
+        return False, (
+            "QUEUE_POP_UNSUPPORTED: ColaURLsDeduplicada no implementa pop(); "
+            "usar cola.popleft() para conservar FIFO y la prioridad de las URLs."
+        )
+    if not (variables_popleft & variables_cola_valida):
+        return False, (
+            "QUEUE_CONSUMER_REQUIRED: consumir las URLs de la misma ColaURLsDeduplicada "
+            "con cola.popleft(); no reemplazarlo por pop() ni por otra cola."
         )
 
     señales_paginacion = {
