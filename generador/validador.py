@@ -786,6 +786,21 @@ def validar_scraper_en_vivo(
     ean_esperado: Optional[str] = None,
     contexto_respuesta: Optional[Dict[str, Any]] = None,
 ) -> Tuple[bool, str, List[Dict[str, Any]], str, int]:
+    # Este es el punto común para generaciones nuevas y re-tests de scrapers
+    # reparados por el Guardián. El contrato SQLite debe aplicarse en ambos.
+    try:
+        with open(ruta_py, "r", encoding="utf-8") as archivo_scraper:
+            codigo_scraper = archivo_scraper.read()
+    except OSError as exc:
+        return False, f"No se pudo leer scraper: {exc}", [], "", 0
+
+    ok_store, msg_store = verificar_almacen_productos_sqlite(
+        codigo_scraper,
+        filename=ruta_py,
+    )
+    if not ok_store:
+        return False, msg_store, [], "", 0
+
     ok_pag, msg_pag = verificar_soporte_paginacion(ruta_py)
     if not ok_pag:
         return False, msg_pag, [], "", 0
