@@ -323,8 +323,8 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
         )
 
     patron_escritura_productos = re.compile(
-        r"\\b(?:INSERT(?:\\s+OR\\s+(?:REPLACE|IGNORE))?\\s+INTO|"
-        r"UPDATE|DELETE\\s+FROM)\\s+['\\"]?PRODUCTOS\\b",
+        r"\b(?:INSERT(?:\s+OR\s+(?:REPLACE|IGNORE))?\s+INTO|REPLACE\s+INTO|"
+        r"UPDATE|DELETE\s+FROM)\s+['\"]?PRODUCTOS\b",
         re.IGNORECASE,
     )
     for nodo in ast.walk(tree):
