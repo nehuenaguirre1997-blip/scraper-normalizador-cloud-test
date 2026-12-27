@@ -9,6 +9,7 @@ from generador.sintetizador import REGLAS_SCRAPER_PROMPT
 from generador.validador import (
     validar_scraper_en_vivo,
     verificar_almacen_productos_sqlite,
+    verificar_soporte_paginacion,
 )
 
 
@@ -313,21 +314,44 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
         finally:
             conn.close()
 
-    def test_live_validation_rejects_missing_shared_store_before_runtime(self):
+    def test_contract_wrapper_and_live_retest_reject_missing_shared_store(self):
+        source = """
+from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
+
+def extraer_producto(url, html):
+    return None
+
+cursor = None
+visitadas = cargar_urls_visitadas(
+    cursor.execute("SELECT url FROM urls_visitadas").fetchall()
+)
+cola = ColaURLsDeduplicada(visitadas=visitadas, max_pendientes=100)
+
+def sembrar(cola, url):
+    cola.appendleft(url)
+    cola.append(url)
+    return cola.popleft()
+
+page = 1
+"""
         with tempfile.TemporaryDirectory() as tmp:
             script = os.path.join(tmp, "scraper_sin_store.py")
             with open(script, "w", encoding="utf-8") as archivo:
-                archivo.write("def extraer_producto(url, html):\n    return None\n")
+                archivo.write(source)
 
-            ok, mensaje, productos, logs, duracion = validar_scraper_en_vivo(
+            # La cola cumple el contrato histórico, pero falta el almacén común.
+            ok, mensaje = verificar_soporte_paginacion(script)
+            self.assertFalse(ok)
+            self.assertIn("SQLITE_STORE_IMPORT_REQUIRED", mensaje)
+
+            ok_live, mensaje_live, productos, logs, duracion = validar_scraper_en_vivo(
                 script,
                 "tienda",
                 "https://store.example.com.ar/producto/uno",
                 "<html></html>",
             )
-
-            self.assertFalse(ok)
-            self.assertIn("SQLITE_STORE_IMPORT_REQUIRED", mensaje)
+            self.assertFalse(ok_live)
+            self.assertIn("SQLITE_STORE_IMPORT_REQUIRED", mensaje_live)
             self.assertEqual(productos, [])
             self.assertEqual(logs, "")
             self.assertEqual(duracion, 0)
