@@ -227,7 +227,7 @@ def _gtins_de_nodo_producto(nodo: Dict[str, Any]) -> set[str]:
         valores = valor if isinstance(valor, list) else [valor]
         for item in valores:
             if isinstance(item, (str, int)):
-                limpio = re.sub(r"\\D", "", str(item))
+                limpio = re.sub(r"\D", "", str(item))
                 if limpio:
                     codigos.add(limpio)
     return codigos
@@ -240,14 +240,14 @@ def _ean_en_contexto_producto(
     titulo_producto: str = "",
 ) -> str:
     """Vincula un EAN al producto principal; una coincidencia global no alcanza."""
-    esperado = re.sub(r"\\D", "", str(ean or ""))
+    esperado = re.sub(r"\D", "", str(ean or ""))
     if not esperado:
         return ""
 
     claves_meta = {"product:gtin", "product:ean", "gtin", "gtin8", "gtin12", "gtin13", "gtin14", "ean"}
     for meta in soup.find_all("meta"):
         clave = str(meta.get("property") or meta.get("name") or meta.get("itemprop") or "").strip().lower()
-        contenido = re.sub(r"\\D", "", str(meta.get("content") or ""))
+        contenido = re.sub(r"\D", "", str(meta.get("content") or ""))
         if (clave in claves_meta or clave.endswith(":gtin")) and contenido == esperado:
             return "meta_producto"
 
@@ -260,13 +260,13 @@ def _ean_en_contexto_producto(
             or nodo.get("data-gtin") or nodo.get("data-ean")
             or nodo.get_text(" ", strip=True)
         )
-        if re.sub(r"\\D", "", str(valor or "")) == esperado:
+        if re.sub(r"\D", "", str(valor or "")) == esperado:
             return "itemprop_producto"
 
     h1_tag = soup.find("h1")
     h1 = h1_tag.get_text(" ", strip=True) if h1_tag else str(titulo_producto or "")
     ruta_actual = _normalizar_ruta_producto(url)
-    for script in soup.find_all("script", attrs={"type": re.compile(r"ld\\+json", re.I)}):
+    for script in soup.find_all("script", attrs={"type": re.compile(r"ld\+json", re.I)}):
         texto = script.string or script.get_text() or ""
         if not texto.strip():
             continue
@@ -289,7 +289,7 @@ def _ean_en_contexto_producto(
                 return "jsonld_nombre_producto"
 
     if h1_tag:
-        patron = re.compile(r"(?<!\\d)" + re.escape(esperado) + r"(?!\\d)")
+        patron = re.compile(r"(?<!\d)" + re.escape(esperado) + r"(?!\d)")
         for padre in h1_tag.parents:
             if getattr(padre, "name", "") in {"body", "html"}:
                 break
@@ -335,7 +335,7 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
     # puede aparecer en recomendaciones o productos relacionados.
     for indice, candidata in enumerate(muestras[:4]):
         url_candidata = str(candidata.get("url") or "").strip()
-        ean_candidato = re.sub(r"\\D", "", str(candidata.get("ean") or ""))
+        ean_candidato = re.sub(r"\D", "", str(candidata.get("ean") or ""))
         if not url_candidata:
             continue
         try:
@@ -348,7 +348,7 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
             html_candidato = respuesta.text or ""
             ean_presente_global = bool(
                 ean_candidato and re.search(
-                    r"(?<!\\d)" + re.escape(ean_candidato) + r"(?!\\d)",
+                    r"(?<!\d)" + re.escape(ean_candidato) + r"(?!\d)",
                     html_candidato,
                 )
             )
