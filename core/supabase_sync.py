@@ -1033,16 +1033,17 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                         dominio_existente,
                         mapa,
                     )
-                    existentes[registro["ean"]] = {
-                        "nombre": str(registro.get("nombre") or "").strip(),
-                        "marca": str(registro.get("marca") or "").strip(),
-                        "cat1": str(registro.get("cat1") or "").strip(),
-                        "cat2": str(registro.get("cat2") or "").strip(),
+                    info_existente = {
                         "precio": registro.get("precio"),
                         "tienda": _quitar_www(registro.get("tienda") or ""),
-                        "url": str(registro.get("url") or "").strip(),
                         "mercado": clasif_existente["mercado"],
                     }
+                    for campo in ("nombre", "marca", "cat1", "cat2", "url"):
+                        # Algunas respuestas/compatibilidad pueden omitir campos.
+                        # Solo comparar los que realmente devolvió Supabase.
+                        if campo in registro:
+                            info_existente[campo] = str(registro.get(campo) or "").strip()
+                    existentes[registro["ean"]] = info_existente
 
                 lote_nuevos: List[Dict[str, Any]] = []
                 lote_actualizaciones: List[Dict[str, Any]] = []
@@ -1066,7 +1067,8 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                     precio_viejo = _parsear_precio_seguro(info_ex["precio"])
                     cambio_precio = precio_nuevo is not None and precio_nuevo != precio_viejo
                     cambio_campos = any(
-                        str(info_ex.get(campo) or "").strip()
+                        campo in info_ex
+                        and str(info_ex[campo] or "").strip()
                         != str(item.get(campo) or "").strip()
                         for campo in ("nombre", "marca", "cat1", "cat2", "url")
                     )
