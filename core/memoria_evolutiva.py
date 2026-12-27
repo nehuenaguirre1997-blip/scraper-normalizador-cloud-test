@@ -598,6 +598,7 @@ def cargar_progreso() -> Dict[str, Any]:
             "mercados_tiendas",
             "scrapers_cuarentena",
             "scrapers_reparaciones",
+            "scrapers_migracion_contrato",
         )
         for clave in mapas_dominio:
             mapa_dominios = progreso.get(clave)
