@@ -105,7 +105,7 @@ class AlmacenProductosSQLite:
                 attempt_id TEXT NOT NULL,
                 product_rowid INTEGER NOT NULL,
                 ean TEXT NOT NULL,
-                operation TEXT NOT NULL CHECK (operation IN ('INSERTED', 'UPDATED')),
+                operation TEXT NOT NULL CHECK (operation IN ('INSERTED', 'UPDATED', 'UNCHANGED')),
                 changed_at TEXT NOT NULL,
                 UNIQUE (attempt_id, product_rowid)
             )
@@ -144,7 +144,7 @@ class AlmacenProductosSQLite:
     ) -> None:
         if not self.attempt_id:
             return
-        if operation not in {"INSERTED", "UPDATED"}:
+        if operation not in {"INSERTED", "UPDATED", "UNCHANGED"}:
             raise ValueError(f"Operación de cambio no válida: {operation}")
         self.conn.execute(
             """
@@ -156,8 +156,12 @@ class AlmacenProductosSQLite:
                 ean = excluded.ean,
                 operation = CASE
                     WHEN scraper_product_changes.operation = 'INSERTED'
+                         OR excluded.operation = 'INSERTED'
                     THEN 'INSERTED'
-                    ELSE excluded.operation
+                    WHEN scraper_product_changes.operation = 'UPDATED'
+                         OR excluded.operation = 'UPDATED'
+                    THEN 'UPDATED'
+                    ELSE 'UNCHANGED'
                 END,
                 changed_at = excluded.changed_at
             """,
@@ -290,4 +294,5 @@ class AlmacenProductosSQLite:
             "UPDATE productos SET scraped_at = ? WHERE ean = ?",
             (item["scraped_at"], item["ean"]),
         )
+        self._registrar_cambio(int(_rowid), item["ean"], "UNCHANGED")
         return "UNCHANGED"
