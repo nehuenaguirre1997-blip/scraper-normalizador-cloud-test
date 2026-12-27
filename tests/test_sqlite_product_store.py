@@ -1,4 +1,6 @@
+import os
 import sqlite3
+import tempfile
 import unittest
 
 from core.sqlite_product_store import AlmacenProductosSQLite
