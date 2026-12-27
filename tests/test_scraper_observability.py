@@ -481,7 +481,8 @@ class ScraperObservabilityTests(unittest.TestCase):
                  patch("core.procesos.obtener_scrapers_activos", return_value={}), \
                  patch("core.procesos.calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v2"), \
                  patch("core.procesos.cargar_mapa_mercados", return_value={}), \
-                 patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}):
+                 patch("core.procesos.clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}), \
+                 patch("generador.validador.verificar_soporte_paginacion", return_value=(True, "OK")):
                 resultado = procesos.encolar_scrapers_validados_pendientes()
 
             self.assertEqual(resultado["revalidaciones_por_motor"], 2)
