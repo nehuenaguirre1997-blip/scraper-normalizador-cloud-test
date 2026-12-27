@@ -755,8 +755,10 @@ def gestionar_cola_slots() -> Dict[str, int]:
 
     progreso = cargar_progreso()
     cambio = False
+    fingerprint_motor = calcular_fingerprint_motor_scrapers() if activos else ""
 
-    # Corta scrapers no argentinos que hubieran quedado activos de ejecuciones anteriores.
+    # Revisa todos los procesos recuperados del disco antes de gestionar slots:
+    # legacy activo no debe quedar ejecutándose por estar fuera de cola/cuarentena.
     for dominio in list(activos):
         clasificacion = clasificar_dominio(dominio, mapa)
         if clasificacion["mercado"] != "AR":
@@ -768,11 +770,30 @@ def gestionar_cola_slots() -> Dict[str, int]:
             _registrar_cuarentena_mercado(progreso, dominio, clasificacion)
             detener_scraper_dominio(dominio)
             cambio = True
+            continue
+
+        ruta_activa = os.path.join(
+            os.path.abspath(OUT_DIR),
+            f"scraper_{slug_dominio(dominio)}.py",
+        )
+        contrato_ok, motivo_contrato, cambio_migracion = _validar_contrato_scraper_actual(
+            progreso, dominio, ruta_activa, fingerprint_motor
+        )
+        if cambio_migracion:
+            cambio = True
+        if not contrato_ok:
+            print(
+                f"[SCRAPER ACTIVO BLOQUEADO] {dominio} | motivo={motivo_contrato}",
+                flush=True,
+            )
+            detener_scraper_dominio(dominio)
+            cambio = True
 
     activos = obtener_scrapers_activos()
     cola = progreso.get("cola_ejecucion", [])
     pendientes: list[str] = []
-    fingerprint_motor = calcular_fingerprint_motor_scrapers() if cola else ""
+    if not fingerprint_motor and cola:
+        fingerprint_motor = calcular_fingerprint_motor_scrapers()
 
     candidatos_aprendizaje = progreso.get("candidatos_aprendizaje_pendientes") or {}
     for dominio in cola:
