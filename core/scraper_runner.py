@@ -23,6 +23,7 @@ if str(ROOT) not in sys.path:
 
 from core.scraper_cli import construir_argumentos_contexto
 from core.scraper_telemetria import (  # noqa: E402
+    contar_cambios_producto_attempt,
     contar_productos_y_urls,
     contar_productos_validos_desde_rowid,
     es_candidata_producto,
@@ -365,11 +366,27 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
     ESTADO["db_fin"] = contar_productos_y_urls(str(ESTADO.get("db_path") or ""))
     inicio = ESTADO.get("db_inicio") or {}
     fin = ESTADO.get("db_fin") or {}
+    db_path = str(ESTADO.get("db_path") or "")
     fin.update(contar_productos_validos_desde_rowid(
-        str(ESTADO.get("db_path") or ""),
+        db_path,
         inicio.get("rowid_max"),
         str(ESTADO.get("domain") or ""),
     ))
+    fin["cambios_producto_intento"] = contar_cambios_producto_attempt(
+        db_path,
+        str(ESTADO.get("attempt_id") or ""),
+    )
+    fin["productos_validos_observados"] = (
+        int(fin.get("productos_ingesta_validos_nuevos") or 0)
+        + int(fin["cambios_producto_intento"].get("updated") or 0)
+    )
+    fin["productos_actualizados_intento"] = int(
+        fin["cambios_producto_intento"].get("updated") or 0
+    )
+    fin["productos_insertados_intento"] = int(
+        fin["cambios_producto_intento"].get("inserted") or 0
+    )
+    ESTADO["db_fin"] = fin
     for clave, campo in (("productos", "productos_delta"), ("urls_visitadas", "urls_delta")):
         a, b = inicio.get(clave), fin.get(clave)
         ESTADO[campo] = max(0, b - a) if isinstance(a, int) and isinstance(b, int) else None
@@ -382,7 +399,9 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
             "scrapers_fallidos": int(status not in {"completed", "interrupted"}),
             "filas_sqlite_nuevas": int(ESTADO.get("productos_delta") or 0),
             "urls_registradas": int(ESTADO.get("urls_delta") or 0),
-            "productos_ingesta_validos": int(fin.get("productos_ingesta_validos_nuevos") or 0),
+            "productos_ingesta_validos": int(fin.get("productos_validos_observados") or 0),
+            "productos_actualizados": int(fin.get("productos_actualizados_intento") or 0),
+            "productos_insertados": int(fin.get("productos_insertados_intento") or 0),
             "productos_catalogo_validos": int(fin.get("productos_catalogo_validos_nuevos") or 0),
             "productos_rechazados_ingesta": int(fin.get("productos_rechazados_ingesta_nuevos") or 0),
         }
@@ -437,15 +456,15 @@ class _CapturadorProgreso:
         self.buffer += str(texto)
         while "\n" in self.buffer:
             linea, self.buffer = self.buffer.split("\n", 1)
-            coincidencia = re.search(
-                r"Visitadas\s*:\s*(\d+).*?Guardadas\s*:\s*(\d+)",
-                linea,
-                re.I,
-            )
-            if coincidencia:
+            visitadas = re.search(r"Visitadas\\s*:\\s*(\\d+)", linea, re.I)
+            guardadas = re.search(r"Guardadas\\s*:\\s*(\\d+)", linea, re.I)
+            actualizadas = re.search(r"Actualizadas\\s*:\\s*(\\d+)", linea, re.I)
+            if visitadas or guardadas or actualizadas:
+                anterior = ESTADO.get("progreso_scraper") or {}
                 ESTADO["progreso_scraper"] = {
-                    "visitadas": int(coincidencia.group(1)),
-                    "guardadas": int(coincidencia.group(2)),
+                    "visitadas": int(visitadas.group(1)) if visitadas else int(anterior.get("visitadas") or 0),
+                    "guardadas": int(guardadas.group(1)) if guardadas else int(anterior.get("guardadas") or 0),
+                    "actualizadas": int(actualizadas.group(1)) if actualizadas else int(anterior.get("actualizadas") or 0),
                     "linea": linea[:300],
                     "actualizado_en": _ahora(),
                 }
