@@ -20,6 +20,45 @@ from supervisor.reparador import probar_extractor_con_evidencia
 
 
 class ScraperObservabilityTests(unittest.TestCase):
+    def test_in_place_updates_count_as_valid_extraction_activity(self):
+        estado = {
+            "status": "completed",
+            "exit_code": 0,
+            "db_inicio": {"productos": 12, "urls_visitadas": 100},
+            "db_fin": {
+                "productos": 12,
+                "urls_visitadas": 190,
+                "productos_ingesta_validos_nuevos": 0,
+                "cambios_producto_intento": {
+                    "tracked": True,
+                    "rows": 3,
+                    "inserted": 0,
+                    "updated": 3,
+                },
+            },
+            "http": {"requests": 95, "http_2xx": 92},
+        }
+        resultado = evaluar_rendimiento_intento(estado)
+        self.assertEqual(resultado["productos_validos_delta"], 3)
+        self.assertEqual(resultado["productos_actualizados_delta"], 3)
+        self.assertEqual(resultado["estado_medicion_calidad"], "KNOWN_POSITIVE")
+        self.assertEqual(resultado["anomalia"], "")
+
+    def test_progress_capture_reads_updated_count(self):
+        salida = io.StringIO()
+        with patch.dict(scraper_runner.ESTADO, {}, clear=True), patch.object(
+            scraper_runner, "_DIR", None
+        ):
+            capturador = scraper_runner._CapturadorProgreso(salida)
+            capturador.write(
+                "[PROGRESO] Visitadas: 150 | Guardadas: 4 | "
+                "Actualizadas: 7 | Sin cambios: 9 | Cola: 12 | Delay: 0.9s\n"
+            )
+            self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["visitadas"], 150)
+            self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["guardadas"], 4)
+            self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["actualizadas"], 7)
+            self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["sin_cambios"], 9)
+
     def test_empty_completed_crawl_without_quality_measurement_is_unknown(self):
         estado = {
             "status": "completed",

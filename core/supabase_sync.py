@@ -449,7 +449,7 @@ def _reconciliar_intentos_sync(
         respuesta = (
             sb.table("scraper_attempts")
             .select(
-                "attempt_id,rowid_start,rowid_end,rows_evaluated,sync_status"
+                "attempt_id,rowid_start,rowid_end,rows_evaluated,sync_status,http_metrics"
             )
             .eq("db_key", db_key)
             .in_("sync_status", ["PENDING", "PARTIAL"])
@@ -470,8 +470,141 @@ def _reconciliar_intentos_sync(
         esperado = intento.get("rows_evaluated")
         rowid_start = intento.get("rowid_start")
         rowid_end = intento.get("rowid_end")
+        http_metrics = intento.get("http_metrics") or {}
+        ledger_info = (
+            http_metrics.get("product_change_ledger")
+            if isinstance(http_metrics, dict) else None
+        )
+        ledger_mode = (
+            isinstance(ledger_info, dict)
+            and ledger_info.get("tracked") is True
+        )
 
-        if (
+        if ledger_mode:
+            try:
+                agregado = conn.execute(
+                    """
+                    SELECT
+                        COUNT(DISTINCT c.product_rowid) AS total_rows,
+                        COUNT(DISTINCT a.rowid_producto) AS audited_rows,
+                        COALESCE(SUM(
+                            CASE WHEN p.rowid IS NOT NULL
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 0
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS unresolved_rows,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'NUEVO'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS new_confirmed,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'ACTUALIZADO'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS updated_confirmed,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'EXISTENTE'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS existing_no_change,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'RECHAZADO_CALIDAD'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS quality_rejected,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'REVISION_MERCADO'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS market_review,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'FUERA_MERCADO'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS out_of_market,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'ERROR_SYNC'
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS sync_errors,
+                        COALESCE(SUM(
+                            CASE WHEN p.rowid IS NULL
+                                      OR a.rowid_producto IS NULL
+                                      OR a.estado_catalogo = 'PENDIENTE'
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS unaudited_rows
+                    FROM scraper_product_changes AS c
+                    LEFT JOIN productos AS p
+                      ON p.rowid = c.product_rowid
+                    LEFT JOIN auditoria_productos_sync AS a
+                      ON a.rowid_producto = c.product_rowid
+                    WHERE c.attempt_id = ?
+                      AND c.operation IN ('INSERTED', 'UPDATED')
+                    """,
+                    (attempt_id,),
+                ).fetchone()
+            except sqlite3.Error as exc:
+                print(
+                    f"[SCRAPER ATTEMPTS] No se pudo reconciliar ledger {attempt_id} "
+                    f"en {db_key}: {type(exc).__name__}: {str(exc)[:180]}",
+                    flush=True,
+                )
+                continue
+
+            total_rows = int(agregado[0] or 0)
+            audited_rows = int(agregado[1] or 0)
+            unresolved_rows = int(agregado[2] or 0)
+            new_confirmed = int(agregado[3] or 0)
+            updated_confirmed = int(agregado[4] or 0)
+            existing_no_change = int(agregado[5] or 0)
+            quality_rejected = int(agregado[6] or 0)
+            market_review = int(agregado[7] or 0)
+            out_of_market = int(agregado[8] or 0)
+            sync_errors = int(agregado[9] or 0)
+            unaudited_rows = int(agregado[10] or 0)
+
+            if total_rows != esperado:
+                estado_final = "UNATTRIBUTED"
+                update = {
+                    "sync_status": estado_final,
+                    "sync_completed_at": None,
+                    "new_unique_ean_confirmed": None,
+                    "products_updated_confirmed": None,
+                    "products_existing_no_change": None,
+                    "products_quality_rejected": None,
+                    "products_market_review": None,
+                    "products_out_of_market": None,
+                    "products_sync_errors": sync_errors,
+                    "sync_error_text": (
+                        f"CHANGE_LEDGER_MISMATCH expected={esperado} actual={total_rows} "
+                        f"audited={audited_rows} attempt={attempt_id}"
+                    )[:1200],
+                }
+            else:
+                completo = (
+                    audited_rows == esperado
+                    and unaudited_rows == 0
+                    and unresolved_rows == 0
+                    and sync_errors == 0
+                )
+                estado_final = "COMPLETE" if completo else "PARTIAL"
+                update = {
+                    "sync_status": estado_final,
+                    "sync_completed_at": (
+                        datetime.now(timezone.utc).isoformat() if completo else None
+                    ),
+                    "new_unique_ean_confirmed": new_confirmed,
+                    "products_updated_confirmed": updated_confirmed,
+                    "products_existing_no_change": existing_no_change,
+                    "products_quality_rejected": quality_rejected,
+                    "products_market_review": market_review,
+                    "products_out_of_market": out_of_market,
+                    "products_sync_errors": sync_errors,
+                    "sync_error_text": None if completo else (
+                        f"SYNC_PENDING unresolved={unresolved_rows} unaudited={unaudited_rows} "
+                        f"errors={sync_errors} expected={esperado}"
+                    )[:1200],
+                }
+        elif (
             not attempt_id
             or not isinstance(esperado, int)
             or isinstance(esperado, bool)
@@ -891,7 +1024,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
             if candidatos_ar:
                 respuesta_existentes = (
                     sb.table(SUPABASE_TABLA_PRODUCTOS)
-                    .select("ean,precio,tienda,url")
+                    .select("ean,nombre,marca,cat1,cat2,precio,tienda,url")
                     .in_("ean", list(candidatos_ar.keys()))
                     .execute()
                 )
@@ -905,11 +1038,17 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                         dominio_existente,
                         mapa,
                     )
-                    existentes[registro["ean"]] = {
+                    info_existente = {
                         "precio": registro.get("precio"),
                         "tienda": _quitar_www(registro.get("tienda") or ""),
                         "mercado": clasif_existente["mercado"],
                     }
+                    for campo in ("nombre", "marca", "cat1", "cat2", "url"):
+                        # Algunas respuestas/compatibilidad pueden omitir campos.
+                        # Solo comparar los que realmente devolvió Supabase.
+                        if campo in registro:
+                            info_existente[campo] = str(registro.get(campo) or "").strip()
+                    existentes[registro["ean"]] = info_existente
 
                 lote_nuevos: List[Dict[str, Any]] = []
                 lote_actualizaciones: List[Dict[str, Any]] = []
@@ -932,12 +1071,19 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                     precio_nuevo = item["precio"]
                     precio_viejo = _parsear_precio_seguro(info_ex["precio"])
                     cambio_precio = precio_nuevo is not None and precio_nuevo != precio_viejo
-                    if cambio_precio:
+                    cambio_campos = any(
+                        campo in info_ex
+                        and str(info_ex[campo] or "").strip()
+                        != str(item.get(campo) or "").strip()
+                        for campo in ("nombre", "marca", "cat1", "cat2", "url")
+                    )
+                    cambio_producto = cambio_precio or cambio_campos
+                    if cambio_producto:
                         lote_actualizaciones.append(item)
                         estado_catalogo_por_ean[ean_k] = "ACTUALIZADO"
                     else:
                         estado_catalogo_por_ean[ean_k] = "EXISTENTE"
-                    if info_ex["tienda"] == tienda_norm and not cambio_precio:
+                    if info_ex["tienda"] == tienda_norm and not cambio_producto:
                         repetidos_propios_en_lote += 1
 
                 if lote_nuevos:

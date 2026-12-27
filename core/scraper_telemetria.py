@@ -322,6 +322,72 @@ def contar_productos_validos_desde_rowid(
             conexion.close()
 
 
+def contar_cambios_producto_attempt(
+    db_path: str,
+    attempt_id: str,
+) -> Dict[str, Any]:
+    """Devuelve cambios locales atribuidos al intento actual, sin usar rangos rowid."""
+    resultado: Dict[str, Any] = {
+        "tracked": False,
+        "rows": 0,
+        "inserted": 0,
+        "updated": 0,
+    }
+    if not db_path or not os.path.isfile(db_path) or not attempt_id:
+        return resultado
+    conexion = None
+    try:
+        import sqlite3
+
+        uri = "file:" + str(Path(db_path).resolve()) + "?mode=ro"
+        conexion = sqlite3.connect(uri, uri=True, timeout=2.0)
+        tablas = {
+            str(fila[0])
+            for fila in conexion.execute(
+                "SELECT name FROM sqlite_master WHERE type='table'"
+            ).fetchall()
+        }
+        if not {
+            "scraper_product_changes",
+            "scraper_product_change_attempts",
+        }.issubset(tablas):
+            return resultado
+        intento_registrado = conexion.execute(
+            "SELECT 1 FROM scraper_product_change_attempts WHERE attempt_id = ?",
+            (str(attempt_id),),
+        ).fetchone()
+        if not intento_registrado:
+            return resultado
+        filas = conexion.execute(
+            """
+            SELECT operation, COUNT(*)
+            FROM scraper_product_changes
+            WHERE attempt_id = ?
+            GROUP BY operation
+            """,
+            (str(attempt_id),),
+        ).fetchall()
+        conteos = {str(operacion): int(cantidad or 0) for operacion, cantidad in filas}
+        inserted = conteos.get("INSERTED", 0)
+        updated = conteos.get("UPDATED", 0)
+        unchanged = conteos.get("UNCHANGED", 0)
+        resultado.update({
+            "tracked": True,
+            "rows": inserted + updated,
+            "observed": inserted + updated + unchanged,
+            "inserted": inserted,
+            "updated": updated,
+            "unchanged": unchanged,
+        })
+        return resultado
+    except Exception as exc:
+        resultado["error"] = f"{type(exc).__name__}: {str(exc)[:180]}"
+        return resultado
+    finally:
+        if conexion is not None:
+            conexion.close()
+
+
 def contar_productos_y_urls(db_path: str) -> Dict[str, Optional[int]]:
     resultado: Dict[str, Optional[int]] = {
         "productos": None,
@@ -415,6 +481,24 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
         delta_urls = max(0, urls_fin - urls_inicio)
 
     productos_validos_delta = fin.get("productos_ingesta_validos_nuevos")
+    productos_actualizados_delta = 0
+    productos_sin_cambios_delta = 0
+    ledger = fin.get("cambios_producto_intento") or {}
+    if isinstance(ledger, dict) and ledger.get("tracked"):
+        actualizados = ledger.get("updated", 0)
+        sin_cambios = ledger.get("unchanged", 0)
+        if isinstance(actualizados, int) and not isinstance(actualizados, bool) and actualizados >= 0:
+            productos_actualizados_delta = actualizados
+        if isinstance(sin_cambios, int) and not isinstance(sin_cambios, bool) and sin_cambios >= 0:
+            productos_sin_cambios_delta = sin_cambios
+        productos_validos_delta = fin.get(
+            "productos_validos_observados",
+            (
+                int(fin.get("productos_ingesta_validos_nuevos") or 0)
+                + productos_actualizados_delta
+                + productos_sin_cambios_delta
+            ),
+        )
     if not isinstance(productos_validos_delta, int) or isinstance(productos_validos_delta, bool) or productos_validos_delta < 0:
         productos_validos_delta = None
 
@@ -450,6 +534,8 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
     return {
         "productos_delta": delta_productos,
         "productos_validos_delta": productos_validos_delta,
+        "productos_actualizados_delta": productos_actualizados_delta,
+        "productos_sin_cambios_delta": productos_sin_cambios_delta,
         "urls_delta": delta_urls,
         "estado_medicion_calidad": estado_medicion,
         "anomalia": anomalia,
@@ -511,7 +597,13 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
         db_inicio = estado.get("db_inicio") or {}
         rowid_inicio = db_inicio.get("rowid_max")
         rowid_fin = db_fin.get("rowid_max")
-        filas_evaluadas = db_fin.get("filas_nuevas_evaluadas")
+        ledger = db_fin.get("cambios_producto_intento") or {}
+        ledger_tracked = isinstance(ledger, dict) and bool(ledger.get("tracked"))
+        filas_evaluadas = (
+            int(ledger.get("rows") or 0)
+            if ledger_tracked
+            else db_fin.get("filas_nuevas_evaluadas")
+        )
         db_path = str(estado.get("db_path") or "")
         db_key = Path(db_path).name if db_path else ""
         rowid_start = (
@@ -528,6 +620,12 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             rowid_start is not None and rowid_end is not None
             and rowid_end >= rowid_start
         )
+        if ledger_tracked:
+            # El ledger usa IDs de intento y rowid de producto individual;
+            # no se debe presentar como un rango consecutivo de rowids.
+            rowid_start = None
+            rowid_end = None
+            tiene_rango = False
         filas_evaluadas_validas = (
             isinstance(filas_evaluadas, int)
             and not isinstance(filas_evaluadas, bool)
@@ -536,12 +634,12 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
         sin_filas_nuevas = (
             filas_evaluadas_validas
             and filas_evaluadas == 0
-            and not tiene_rango
+            and (ledger_tracked or not tiene_rango)
         )
         rango_pendiente = (
             filas_evaluadas_validas
             and filas_evaluadas > 0
-            and tiene_rango
+            and (ledger_tracked or tiene_rango)
         )
         if sin_filas_nuevas:
             sync_status = "COMPLETE"
@@ -586,8 +684,14 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             "product_candidates": int(http.get("product_candidates") or 0),
             "sqlite_rows_delta": rendimiento.get("productos_delta"),
             "urls_delta": rendimiento.get("urls_delta"),
-            "products_ingest_valid": db_fin.get("productos_ingesta_validos_nuevos"),
-            "products_catalog_valid": db_fin.get("productos_catalogo_validos_nuevos"),
+            "products_ingest_valid": db_fin.get(
+                "productos_validos_observados",
+                db_fin.get("productos_ingesta_validos_nuevos"),
+            ),
+            "products_catalog_valid": db_fin.get(
+                "productos_catalogo_validos_observados",
+                db_fin.get("productos_catalogo_validos_nuevos"),
+            ),
             "products_ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
             "new_unique_ean_confirmed": eans_nuevos_confirmados,
             "rows_evaluated": filas_evaluadas,
@@ -596,13 +700,27 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             if sync_status == "COMPLETE" else None,
             "quality_measurement": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
             "quality_metrics": {
-                "ingest_valid": db_fin.get("productos_ingesta_validos_nuevos"),
-                "catalog_valid": db_fin.get("productos_catalogo_validos_nuevos"),
+                "ingest_valid": db_fin.get(
+                    "productos_validos_observados",
+                    db_fin.get("productos_ingesta_validos_nuevos"),
+                ),
+                "catalog_valid": db_fin.get(
+                    "productos_catalogo_validos_observados",
+                    db_fin.get("productos_catalogo_validos_nuevos"),
+                ),
                 "ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
                 "rows_evaluated": filas_evaluadas,
+                "products_updated_local": int(ledger.get("updated") or 0) if ledger_tracked else 0,
+                "products_unchanged_local": int(ledger.get("unchanged") or 0) if ledger_tracked else 0,
                 "measurement_status": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
             },
-            "http_metrics": dict(http),
+            "http_metrics": {
+                **dict(http),
+                **({
+                    "product_change_ledger": dict(ledger),
+                    "scraper_progress": dict(estado.get("progreso_scraper") or {}),
+                } if ledger_tracked else {}),
+            },
             "error_text": str(estado.get("error") or "")[:1200] or None,
             "updated_at": datetime.now().astimezone().isoformat(),
         }

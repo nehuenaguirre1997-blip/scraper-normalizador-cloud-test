@@ -30,6 +30,8 @@ from generador.validador import (
     evolucionar_tras_exito,
     promover_y_lanzar_scraper,
     validar_scraper_en_vivo,
+    verificar_almacen_productos_sqlite,
+    requiere_regeneracion_por_contrato_sqlite,
 )
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
@@ -164,7 +166,16 @@ def main() -> None:
             ok, msg, muestras_db, logs_run, duracion_ok = validar_scraper_en_vivo(
                 ruta_scraper, slug, url_muestra, html_muestra, radiografia.get("ean_esperado_muestra_1"), contexto_respuesta=radiografia
             )
-        else:
+            if not ok and requiere_regeneracion_por_contrato_sqlite(msg):
+                # El parche heredado no puede corregir de forma fiable una incompatibilidad
+                # estructural del almacén: regenerar con Gemini y validar el contrato completo.
+                retest_parche = False
+                print(
+                    f"  [MIGRACIÓN SQLITE] {msg} | se regenera el scraper desde radiografía.",
+                    flush=True,
+                )
+
+        if not retest_parche:
             ok, msg, muestras_db, logs_run = False, "", [], ""
             for intento in range(1, MAX_INTENTOS_INTERNOS + 1):
                 if debe_iniciar_cierre_limpio():
@@ -194,6 +205,31 @@ def main() -> None:
                     logs_run = ""
                     print(f"     [ESPERA API {intento}/{MAX_INTENTOS_INTERNOS}] {str(e_api)[:140]}", flush=True)
                     time.sleep(8)
+                    continue
+
+                ok_store, msg_store = verificar_almacen_productos_sqlite(
+                    codigo,
+                    filename=f"<{slug}>",
+                )
+                if not ok_store:
+                    msg = msg_store
+                    logs_run = ""
+                    error_key = registrar_error_recurrente(
+                        plat,
+                        dom,
+                        msg,
+                        prevencion=(
+                            "Importar AlmacenProductosSQLite, inicializarlo una sola vez "
+                            "y guardar los EAN con almacen_productos.guardar(item). "
+                            "No escribir directamente en la tabla productos."
+                        ),
+                    )
+                    registrar_fallo_sensor(plat, error_key, msg)
+                    print(
+                        f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] "
+                        f"[{error_key}] {msg}",
+                        flush=True,
+                    )
                     continue
 
                 estrategia_actual = f"{est} [{modelo_usado}]"
