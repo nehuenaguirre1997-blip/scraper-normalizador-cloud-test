@@ -179,17 +179,22 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
                 """
             )
             existing = producto()
-            conn.execute(
-                """
-                INSERT INTO productos
-                    (ean,nombre,marca,cat1,cat2,precio,url,scraped_at,sincronizado_supabase)
-                VALUES (?,?,?,?,?,?,?,?,1)
-                """,
-                tuple(existing[key] for key in (
-                    "ean", "nombre", "marca", "cat1", "cat2",
-                    "precio", "url", "scraped_at",
-                )),
+            existing_unchanged = producto(
+                ean="5901234123457",
+                nombre="Set de arte ya existente",
             )
+            for item in (existing, existing_unchanged):
+                conn.execute(
+                    """
+                    INSERT INTO productos
+                        (ean,nombre,marca,cat1,cat2,precio,url,scraped_at,sincronizado_supabase)
+                    VALUES (?,?,?,?,?,?,?,?,1)
+                    """,
+                    tuple(item[key] for key in (
+                        "ean", "nombre", "marca", "cat1", "cat2",
+                        "precio", "url", "scraped_at",
+                    )),
+                )
             conn.commit()
             rowid_before = conn.execute(
                 "SELECT rowid FROM productos WHERE ean = ?",
@@ -201,12 +206,16 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
                 almacen.guardar(producto(precio=1499.90)),
                 "UPDATED",
             )
-            nuevo = producto(ean="5901234123457", nombre="Producto distinto")
+            self.assertEqual(
+                almacen.guardar(existing_unchanged),
+                "UNCHANGED",
+            )
+            nuevo = producto(ean="9780306406157", nombre="Libro nuevo ISBN")
             self.assertEqual(almacen.guardar(nuevo), "INSERTED")
             self.assertEqual(
                 almacen.guardar(producto(
-                    ean="5901234123457",
-                    nombre="Producto distinto actualizado",
+                    ean="9780306406157",
+                    nombre="Libro nuevo ISBN actualizado",
                 )),
                 "UPDATED",
             )
@@ -226,18 +235,26 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
                 """,
                 ("attempt-ledger-01",),
             ).fetchall()
-            self.assertEqual(len(changes), 2)
+            self.assertEqual(len(changes), 3)
             self.assertEqual(
                 {ean: operation for ean, operation in changes},
                 {
                     "4006381333931": "UPDATED",
-                    "5901234123457": "INSERTED",
+                    "5901234123457": "UNCHANGED",
+                    "9780306406157": "INSERTED",
                 },
             )
             resumen = contar_cambios_producto_attempt(db, "attempt-ledger-01")
             self.assertEqual(
                 resumen,
-                {"tracked": True, "rows": 2, "inserted": 1, "updated": 1},
+                {
+                    "tracked": True,
+                    "rows": 2,
+                    "observed": 3,
+                    "inserted": 1,
+                    "updated": 1,
+                    "unchanged": 1,
+                },
             )
             conn.close()
 
