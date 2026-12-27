@@ -486,14 +486,35 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
     # cache entries across more than one batch.
     resumen_previo = progreso.get("scrapers_auditoria_contrato", {})
     cursor_previo = ""
+    cursor_origen = "sin_cursor"
     if isinstance(resumen_previo, dict):
         cursor_previo = str(
             resumen_previo.get("cursor_ultimo_archivo") or ""
         ).strip()
+        if cursor_previo:
+            cursor_origen = "resumen_cursor"
         if not cursor_previo:
             lote_previo = resumen_previo.get("ultimo_lote", [])
             if isinstance(lote_previo, list) and lote_previo:
                 cursor_previo = str(lote_previo[-1] or "").strip()
+                if cursor_previo:
+                    cursor_origen = "resumen_ultimo_lote"
+
+    # The per-file manifest is the durable source of truth. Recover continuity
+    # from its newest audited_at timestamp when a concurrent/stale progress
+    # write leaves the aggregate summary missing or incomplete.
+    if not cursor_previo and isinstance(auditoria, dict):
+        marcas_auditoria = [
+            (str(registro.get("audited_at") or "").strip(), str(nombre))
+            for nombre, registro in auditoria.items()
+            if isinstance(registro, dict) and str(registro.get("audited_at") or "").strip()
+        ]
+        if marcas_auditoria:
+            ultima_marca = max(marca for marca, _ in marcas_auditoria)
+            cursor_previo = max(
+                nombre for marca, nombre in marcas_auditoria if marca == ultima_marca
+            )
+            cursor_origen = "manifiesto_audited_at"
 
     cursor_inicio_lote = ""
     if pendientes_auditoria and cursor_previo:
@@ -591,6 +612,8 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
         "lote_limite": limite,
         "completo": int(bool(nombres) and pendientes == 0),
         "engine_fingerprint": fingerprint_motor,
+        "cursor_origen": cursor_origen,
+        "cursor_previo": cursor_previo or None,
         "cursor_inicio_lote": cursor_inicio_lote or None,
         "cursor_ultimo_archivo": (
             archivos_procesados[-1] if archivos_procesados else cursor_previo or None
@@ -605,7 +628,8 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
         f"inventario={resultado['inventario']} | auditados={auditados} | "
         f"pendientes={pendientes} | conformes={conformes} | "
         f"requieren_migración={requieren_migracion} | sin_dominio={sin_dominio} | "
-        f"lote={len(archivos_procesados)}/{limite} | cursor={cursor_inicio_lote or '-'}"
+        f"lote={len(archivos_procesados)}/{limite} | cursor_origen={cursor_origen} "
+        f"| cursor_previo={cursor_previo or '-'} | cursor={cursor_inicio_lote or '-'}"
         f"->{resultado['cursor_ultimo_archivo'] or '-'} | completo={bool(resultado['completo'])}",
         flush=True,
     )
