@@ -68,6 +68,7 @@ def _metricas_vacias() -> Dict[str, Any]:
             "productos_ingesta_validos": 0,
             "productos_actualizados": 0,
             "productos_insertados": 0,
+            "productos_sin_cambios": 0,
             "productos_catalogo_validos": 0,
             "productos_rechazados_ingesta": 0,
         },
