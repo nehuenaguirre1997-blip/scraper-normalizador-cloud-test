@@ -289,5 +289,52 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
             validate.assert_called_once_with(path)
 
 
+    def test_audit_recovers_cursor_from_manifest_when_summary_is_missing(self):
+        domains = [
+            "alpha.example.com",
+            "bravo.example.com",
+            "charlie.example.com",
+            "delta.example.com",
+        ]
+        progress = {
+            "scrapers_auditoria_contrato_archivos": {
+                "scraper_alpha_example_com.py": {
+                    "dominio": domains[0],
+                    "status": "CONFORME_CONTRATO",
+                    "code_sha256": "stale-alpha",
+                    "engine_fingerprint": "engine-v1",
+                    "audited_at": "2026-12-27T01:00:00+00:00",
+                },
+                "scraper_bravo_example_com.py": {
+                    "dominio": domains[1],
+                    "status": "CONFORME_CONTRATO",
+                    "code_sha256": "stale-bravo",
+                    "engine_fingerprint": "engine-v1",
+                    "audited_at": "2026-12-27T01:00:00+00:00",
+                },
+            }
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            paths = [self._write_scraper(directory, domain) for domain in domains]
+            with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(
+                     procesos,
+                     "cargar_mapa_mercados",
+                     return_value={"dominios": {domain: {"mercado": "AR"} for domain in domains}},
+                 ), \
+                 patch.object(procesos, "cargar_progreso", return_value=progress), \
+                 patch.object(procesos, "guardar_progreso"), \
+                 patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="engine-v1"), \
+                 patch("generador.validador.verificar_soporte_paginacion", return_value=(True, "OK")):
+                result = procesos.auditar_scrapers_archivados(limite_archivos=1)
+
+            self.assertEqual(result["cursor_origen"], "manifiesto_audited_at")
+            self.assertEqual(result["cursor_previo"], os.path.basename(paths[1]))
+            self.assertEqual(result["cursor_inicio_lote"], os.path.basename(paths[2]))
+            self.assertEqual(result["ultimo_lote"], [os.path.basename(paths[2])])
+            self.assertEqual(result["auditados"], 3)
+            self.assertEqual(result["pendientes"], 1)
+
+
 if __name__ == "__main__":
     unittest.main()
