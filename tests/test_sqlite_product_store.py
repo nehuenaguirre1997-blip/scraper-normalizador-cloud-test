@@ -385,6 +385,29 @@ cursor.execute("INSERT OR REPLACE INTO productos (ean) VALUES (?)", (item["ean"]
         self.assertFalse(ok)
         self.assertIn("SQLITE_DIRECT_PRODUCT_WRITE", mensaje)
 
+    def test_guardian_retest_contract_failure_requests_full_regeneration(self):
+        for mensaje in (
+            "SQLITE_STORE_IMPORT_REQUIRED: falta helper",
+            "SQLITE_STORE_INSTANCE_REQUIRED: falta instancia",
+            "SQLITE_STORE_SAVE_REQUIRED: falta guardar",
+            "SQLITE_DIRECT_PRODUCT_WRITE: escritura directa",
+            "SQLITE_STORE_AST_ERROR: syntax",
+        ):
+            with self.subTest(mensaje=mensaje):
+                self.assertTrue(requiere_regeneracion_por_contrato_sqlite(mensaje))
+
+    def test_guardian_retest_product_quality_failure_keeps_normal_repair_path(self):
+        self.assertFalse(
+            requiere_regeneracion_por_contrato_sqlite(
+                "PRODUCT_QUALITY_REJECTED: marca genérica"
+            )
+        )
+        self.assertFalse(
+            requiere_regeneracion_por_contrato_sqlite(
+                "NO_PRIORITY_QUEUE: falta appendleft"
+            )
+        )
+
     def test_prompt_requires_in_place_product_storage(self):
         self.assertIn("AlmacenProductosSQLite", REGLAS_SCRAPER_PROMPT)
         self.assertIn("INSERTED", REGLAS_SCRAPER_PROMPT)
