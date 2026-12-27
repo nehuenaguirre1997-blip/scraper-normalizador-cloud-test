@@ -164,6 +164,152 @@ def obtener_pistas_sitemap(base_url: str) -> Dict[str, Any]:
     }
 
 
+
+def _normalizar_texto_producto(valor: Any) -> str:
+    import unicodedata
+
+    texto = unicodedata.normalize("NFKD", str(valor or ""))
+    texto = texto.encode("ascii", "ignore").decode("ascii").lower()
+    return " ".join(re.findall(r"[a-z0-9]+", texto))
+
+
+def _coincide_producto_con_titulo(referencia: Any, titulo: Any) -> bool:
+    ref = _normalizar_texto_producto(referencia)
+    h1 = _normalizar_texto_producto(titulo)
+    if len(ref) < 8 or len(h1) < 8:
+        return False
+    if ref in h1 or h1 in ref:
+        return True
+
+    ignorar = {"de", "del", "la", "las", "los", "el", "para", "con", "por", "x"}
+    tokens_ref = {t for t in ref.split() if len(t) > 2 and t not in ignorar}
+    tokens_h1 = {t for t in h1.split() if len(t) > 2 and t not in ignorar}
+    if not tokens_ref or not tokens_h1:
+        return False
+    comunes = tokens_ref & tokens_h1
+    cobertura_ref = len(comunes) / len(tokens_ref)
+    cobertura_h1 = len(comunes) / len(tokens_h1)
+    return cobertura_ref >= 0.78 and cobertura_h1 >= 0.58
+
+
+def _recorrer_productos_jsonld(valor: Any):
+    if isinstance(valor, list):
+        for elemento in valor:
+            yield from _recorrer_productos_jsonld(elemento)
+        return
+    if not isinstance(valor, dict):
+        return
+
+    tipo = valor.get("@type")
+    tipos = tipo if isinstance(tipo, list) else [tipo]
+    es_producto = any(
+        str(t or "").rstrip("/").split("/")[-1].split(":")[-1].lower() == "product"
+        for t in tipos
+    )
+    if es_producto:
+        yield valor
+
+    for clave in ("@graph", "mainEntity", "hasVariant", "itemListElement"):
+        hijo = valor.get(clave)
+        if isinstance(hijo, (dict, list)):
+            yield from _recorrer_productos_jsonld(hijo)
+
+
+def _normalizar_ruta_producto(url: str) -> str:
+    parsed = urlparse(str(url or ""))
+    return (parsed.path or "/").rstrip("/").lower() or "/"
+
+
+def _gtins_de_nodo_producto(nodo: Dict[str, Any]) -> set[str]:
+    codigos: set[str] = set()
+    for clave in ("gtin", "gtin8", "gtin12", "gtin13", "gtin14", "ean", "barcode"):
+        valor = nodo.get(clave)
+        valores = valor if isinstance(valor, list) else [valor]
+        for item in valores:
+            if isinstance(item, (str, int)):
+                limpio = re.sub(r"\D", "", str(item))
+                if limpio:
+                    codigos.add(limpio)
+    return codigos
+
+
+def _ean_en_contexto_producto(
+    soup: BeautifulSoup,
+    url: str,
+    ean: str,
+    titulo_producto: str = "",
+) -> str:
+    """Vincula un EAN al producto principal; una coincidencia global no alcanza."""
+    esperado = re.sub(r"\D", "", str(ean or ""))
+    if not esperado:
+        return ""
+
+    claves_meta = {"product:gtin", "product:ean", "gtin", "gtin8", "gtin12", "gtin13", "gtin14", "ean"}
+    for meta in soup.find_all("meta"):
+        clave = str(meta.get("property") or meta.get("name") or meta.get("itemprop") or "").strip().lower()
+        contenido = re.sub(r"\D", "", str(meta.get("content") or ""))
+        if (clave in claves_meta or clave.endswith(":gtin")) and contenido == esperado:
+            return "meta_producto"
+
+    for nodo in soup.find_all(attrs={"itemprop": True}):
+        itemprops = str(nodo.get("itemprop") or "").lower()
+        if not re.search(r"(?:gtin|ean|barcode)", itemprops):
+            continue
+        valor = (
+            nodo.get("content") or nodo.get("value")
+            or nodo.get("data-gtin") or nodo.get("data-ean")
+            or nodo.get_text(" ", strip=True)
+        )
+        if re.sub(r"\D", "", str(valor or "")) == esperado:
+            return "itemprop_producto"
+
+    h1_tag = soup.find("h1")
+    h1 = h1_tag.get_text(" ", strip=True) if h1_tag else str(titulo_producto or "")
+    ruta_actual = _normalizar_ruta_producto(url)
+    for script in soup.find_all("script", attrs={"type": re.compile(r"ld\+json", re.I)}):
+        texto = script.string or script.get_text() or ""
+        if not texto.strip():
+            continue
+        try:
+            datos = json.loads(texto)
+        except Exception:
+            continue
+        for producto in _recorrer_productos_jsonld(datos):
+            if esperado not in _gtins_de_nodo_producto(producto):
+                continue
+            rutas = [producto.get("url"), producto.get("@id")]
+            url_coincide = any(
+                valor and _normalizar_ruta_producto(urljoin(url, str(valor))) == ruta_actual
+                for valor in rutas
+            )
+            nombre_coincide = _coincide_producto_con_titulo(producto.get("name"), h1)
+            if url_coincide:
+                return "jsonld_url_producto"
+            if nombre_coincide:
+                return "jsonld_nombre_producto"
+
+    if h1_tag:
+        patron = re.compile(r"(?<!\d)" + re.escape(esperado) + r"(?!\d)")
+        for padre in h1_tag.parents:
+            if getattr(padre, "name", "") in {"body", "html"}:
+                break
+            firma = (
+                " ".join(padre.get("class") or [])
+                + " " + str(padre.get("id") or "")
+            ).lower()
+            if re.search(r"(related|recomend|similar|complement|carousel|sugerid)", firma):
+                continue
+            if len(padre.find_all("h1")) > 1:
+                continue
+            texto_padre = padre.get_text(" ", strip=True)
+            if len(texto_padre) > 5000:
+                break
+            if patron.search(texto_padre):
+                return "contenedor_h1_producto"
+
+    return ""
+
+
 def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[str, Any]]:
     sensores = cargar_sensores_evolutivos()
     pres = sensores["presupuesto_caracteres"]
@@ -175,13 +321,18 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
     if not muestras:
         raise ValueError(f"La tienda {tienda.get('dominio')} no tiene urls_muestra.")
 
-    primera = muestras[0]
+
+    primera = None
     resp = None
     html_raw = ""
+    ean_ref = ""
+    ean_ref_original = ""
+    ean_ref_metodo = ""
+    ean_entrada_presente_html = False
     muestras_probadas: List[Dict[str, Any]] = []
 
-    # Si la primera URL candidata no contiene su EAN, probamos otras fichas conocidas
-    # antes de concluir que la tienda no permite extraer productos.
+    # La presencia global de un EAN no demuestra que pertenezca a la ficha:
+    # puede aparecer en recomendaciones o productos relacionados.
     for indice, candidata in enumerate(muestras[:4]):
         url_candidata = str(candidata.get("url") or "").strip()
         ean_candidato = re.sub(r"\D", "", str(candidata.get("ean") or ""))
@@ -195,7 +346,7 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
             )
             respuesta.raise_for_status()
             html_candidato = respuesta.text or ""
-            ean_presente = bool(
+            ean_presente_global = bool(
                 ean_candidato and re.search(
                     r"(?<!\d)" + re.escape(ean_candidato) + r"(?!\d)",
                     html_candidato,
@@ -206,38 +357,60 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
             h1_candidata = _compactar_espacios(
                 h1_tag.get_text(" ", strip=True)
             ) if h1_tag else ""
+            metodo_ean_contextual = _ean_en_contexto_producto(
+                soup_candidata, url_candidata, ean_candidato, h1_candidata
+            )
+            producto_ref_coincide = _coincide_producto_con_titulo(
+                candidata.get("producto", ""), h1_candidata
+            )
+            seleccionable = bool(metodo_ean_contextual or producto_ref_coincide)
             muestras_probadas.append({
                 "url": url_candidata,
-                "ean_esperado": ean_candidato,
+                "ean_entrada": ean_candidato,
                 "http_status": int(respuesta.status_code),
                 "content_type": str(respuesta.headers.get("Content-Type") or "")[:100],
                 "html_chars": len(html_candidato),
-                "ean_presente_html": ean_presente,
+                "ean_presente_html_global": ean_presente_global,
+                "ean_contextual_producto": bool(metodo_ean_contextual),
+                "ean_contexto_metodo": metodo_ean_contextual or None,
+                "producto_ref_coincide_h1": producto_ref_coincide,
                 "h1": h1_candidata[:120],
+                "seleccionable": seleccionable,
             })
-            if resp is None:
-                primera, resp, html_raw = candidata, respuesta, html_candidato
-            if ean_presente:
-                primera, resp, html_raw = candidata, respuesta, html_candidato
-                break
+            if not seleccionable:
+                continue
+
+            primera = candidata
+            resp = respuesta
+            html_raw = html_candidato
+            ean_ref_original = ean_candidato
+            ean_entrada_presente_html = ean_presente_global
+            if metodo_ean_contextual:
+                ean_ref = ean_candidato
+                ean_ref_metodo = metodo_ean_contextual
+            else:
+                # El H1 confirma la ficha, pero el EAN de entrada no está en
+                # el contexto del producto; no imponerlo como referencia obligatoria.
+                ean_ref = ""
+                ean_ref_metodo = "producto_h1_sin_ean_referencial"
+            break
         except Exception as exc:
             muestras_probadas.append({
                 "url": url_candidata,
-                "ean_esperado": ean_candidato,
+                "ean_entrada": ean_candidato,
                 "error": f"{type(exc).__name__}: {str(exc)[:120]}",
             })
 
-    if resp is None:
+    if resp is None or primera is None:
         detalle = " | ".join(
-            f"{m.get('url', '')}: {m.get('error', 'sin respuesta')}"
+            f"{m.get('url', '')}: {m.get('error') or 'EAN sin contexto del producto y nombre no coincidente con H1'}"
             for m in muestras_probadas
         )
         raise RuntimeError(
-            f"No se pudo descargar ninguna URL de muestra. {detalle[:500]}"
+            f"No se encontró una muestra vinculable al producto principal. {detalle[:700]}"
         )
 
     url_muestra = str(primera["url"])
-    ean_ref = str(primera.get("ean") or "")
     parsed = urlparse(url_muestra)
     base_url = f"{parsed.scheme}://{parsed.netloc}"
     soup = BeautifulSoup(html_raw, "html.parser")
@@ -325,17 +498,15 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
         "url_muestra_1": url_muestra,
         "todas_urls_muestra_conocidas": [m["url"] for m in muestras[:6]],
         "ean_esperado_muestra_1": ean_ref,
+        "ean_entrada_original_muestra_1": ean_ref_original,
+        "ean_ref_presente_html": ean_entrada_presente_html,
+        "ean_ref_contextual_producto": bool(ean_ref),
+        "ean_ref_metodo_contexto": ean_ref_metodo,
         "producto_referencia": primera.get("producto", ""),
         "http_status": int(resp.status_code),
         "content_type": str(resp.headers.get("Content-Type") or "")[:100],
         "url_final": str(resp.url),
         "html_chars": len(html_raw),
-        "ean_ref_presente_html": bool(
-            ean_ref and re.search(
-                r"(?<!\d)" + re.escape(re.sub(r"\D", "", ean_ref)) + r"(?!\d)",
-                html_raw,
-            )
-        ),
         "muestras_probadas": muestras_probadas[:4],
         "h1": h1_list,
         "meta_tags": metas,
