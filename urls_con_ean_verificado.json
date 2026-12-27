@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T01:06:18.368737+00:00",
-  "total_eans_buscados": 38884,
-  "total_urls_candidatas_visitadas": 164298,
-  "total_urls_con_ean_verificado": 15363,
+  "updated_at": "2026-12-27T01:21:20.745804+00:00",
+  "total_eans_buscados": 38923,
+  "total_urls_candidatas_visitadas": 164452,
+  "total_urls_con_ean_verificado": 15366,
   "total_tiendas_distintas": 1679,
   "total_urls_en_revision": 174,
   "total_urls_descartadas": 1753,
@@ -10305,7 +10305,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 364,
+      "cantidad_urls_verificadas": 365,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -17235,6 +17235,28 @@
           ],
           "evidencia_ean": {
             "7790150161500": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/mermelada-emeth-gourmet-frutilla-light-390g",
+          "ean": "7791113002328",
+          "eans_asociados": [
+            "7791113002328"
+          ],
+          "producto": "Mermelada Emeth de frutilla diet frasco 390 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791113002328": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -85849,7 +85871,7 @@
     {
       "dominio": "superguarani.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 114,
+      "cantidad_urls_verificadas": 115,
       "ubicaciones_ean_detectadas": [
         "Script / Variable JS",
         "Texto visible HTML",
@@ -88044,6 +88066,27 @@
           ],
           "evidencia_ean": {
             "7791337003316": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://app.superguarani.com.ar/product/mermelada-emeth-frutilla-frasco",
+          "ean": "7791113002328",
+          "eans_asociados": [
+            "7791113002328"
+          ],
+          "producto": "Mermelada Emeth de frutilla diet frasco 390 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7791113002328": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -90333,7 +90376,7 @@
     {
       "dominio": "masivos.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 106,
+      "cantidad_urls_verificadas": 107,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -92193,6 +92236,26 @@
           ],
           "evidencia_ean": {
             "7790139101695": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/la-gauchita-secador-vidrio-secamax-duo-u-81142",
+          "ean": "7792459000856",
+          "eans_asociados": [
+            "7792459000856"
+          ],
+          "producto": "Limpiavidrios La Gauchita Aquasplash Max",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792459000856": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -891870,6 +891933,129 @@
       ],
       "evidencia_ean": {
         "7799133000959": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://app.superguarani.com.ar/product/mermelada-emeth-frutilla-frasco",
+      "dominio": "app.superguarani.com.ar",
+      "dominio_raiz": "superguarani.com.ar",
+      "ean_buscado": "7791113002328",
+      "producto_referencia": "Mermelada Emeth de frutilla diet frasco 390 g",
+      "rubro": "Almacén > Mermeladas y Dulces",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791113002328"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791113002328",
+          "producto": "Mermelada Emeth de frutilla diet frasco 390 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791113002328": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/mermelada-emeth-gourmet-frutilla-light-390g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7791113002328",
+      "producto_referencia": "Mermelada Emeth de frutilla diet frasco 390 g",
+      "rubro": "Almacén > Mermeladas y Dulces",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791113002328"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791113002328",
+          "producto": "Mermelada Emeth de frutilla diet frasco 390 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791113002328": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.masivos.com/producto/la-gauchita-secador-vidrio-secamax-duo-u-81142",
+      "dominio": "www.masivos.com",
+      "dominio_raiz": "masivos.com",
+      "ean_buscado": "7792459000856",
+      "producto_referencia": "Limpiavidrios La Gauchita Aquasplash Max",
+      "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792459000856"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792459000856",
+          "producto": "Limpiavidrios La Gauchita Aquasplash Max",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792459000856": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
         }
