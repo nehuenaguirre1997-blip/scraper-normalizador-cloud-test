@@ -52,11 +52,12 @@ class ScraperObservabilityTests(unittest.TestCase):
             capturador = scraper_runner._CapturadorProgreso(salida)
             capturador.write(
                 "[PROGRESO] Visitadas: 150 | Guardadas: 4 | "
-                "Actualizadas: 7 | Cola: 12 | Delay: 0.9s\n"
+                "Actualizadas: 7 | Sin cambios: 9 | Cola: 12 | Delay: 0.9s\n"
             )
             self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["visitadas"], 150)
             self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["guardadas"], 4)
             self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["actualizadas"], 7)
+            self.assertEqual(scraper_runner.ESTADO["progreso_scraper"]["sin_cambios"], 9)
 
     def test_empty_completed_crawl_without_quality_measurement_is_unknown(self):
         estado = {
