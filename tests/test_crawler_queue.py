@@ -17,7 +17,8 @@ def extraer_producto(url, html):
 
 def recorrer():
     page = 2
-    url_actual = cola.popleft()
+    while cola:
+        url_actual = cola.popleft()
 """
 
 
@@ -26,6 +27,15 @@ class ColaURLsDeduplicadaTests(unittest.TestCase):
         ok, message = verificar_codigo_soporte_paginacion(VALID_SCRAPER_QUEUE_CONSUMER)
         self.assertTrue(ok, message)
 
+    def test_ast_validator_rejects_numeric_comparison_of_pending_url_set(self):
+        source = VALID_SCRAPER_QUEUE_CONSUMER.replace(
+            "while cola:",
+            "while cola.pendientes > 0:",
+        )
+        ok, message = verificar_codigo_soporte_paginacion(source)
+        self.assertFalse(ok)
+        self.assertIn("QUEUE_PENDING_COUNT_MISMATCH", message)
+
     def test_ast_validator_rejects_pop_on_the_shared_queue(self):
         source = VALID_SCRAPER_QUEUE_CONSUMER.replace("cola.popleft()", "cola.pop()")
         ok, message = verificar_codigo_soporte_paginacion(source)
@@ -33,7 +43,10 @@ class ColaURLsDeduplicadaTests(unittest.TestCase):
         self.assertIn("QUEUE_POP_UNSUPPORTED", message)
 
     def test_ast_validator_requires_popleft_on_the_shared_queue(self):
-        source = VALID_SCRAPER_QUEUE_CONSUMER.replace("    url_actual = cola.popleft()\n", "")
+        source = VALID_SCRAPER_QUEUE_CONSUMER.replace(
+            "        url_actual = cola.popleft()\n",
+            "        pass\n",
+        )
         ok, message = verificar_codigo_soporte_paginacion(source)
         self.assertFalse(ok)
         self.assertIn("QUEUE_CONSUMER_REQUIRED", message)
@@ -57,6 +70,11 @@ class ColaURLsDeduplicadaTests(unittest.TestCase):
         cola = ColaURLsDeduplicada(max_pendientes=10)
         cola.append("https://tienda.com.ar/categoria/a")
         cola.appendleft("https://tienda.com.ar/producto/muestra")
+        self.assertIsInstance(cola.pendientes, frozenset)
+        self.assertEqual(cola.pendientes, {
+            "https://tienda.com.ar/producto/muestra",
+            "https://tienda.com.ar/categoria/a",
+        })
         self.assertEqual(cola.popleft(), "https://tienda.com.ar/producto/muestra")
         self.assertEqual(cola.popleft(), "https://tienda.com.ar/categoria/a")
         self.assertEqual(len(cola), 0)
