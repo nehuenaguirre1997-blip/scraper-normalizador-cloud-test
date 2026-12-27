@@ -370,11 +370,14 @@ def contar_cambios_producto_attempt(
         conteos = {str(operacion): int(cantidad or 0) for operacion, cantidad in filas}
         inserted = conteos.get("INSERTED", 0)
         updated = conteos.get("UPDATED", 0)
+        unchanged = conteos.get("UNCHANGED", 0)
         resultado.update({
             "tracked": True,
             "rows": inserted + updated,
+            "observed": inserted + updated + unchanged,
             "inserted": inserted,
             "updated": updated,
+            "unchanged": unchanged,
         })
         return resultado
     except Exception as exc:
@@ -479,15 +482,23 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
 
     productos_validos_delta = fin.get("productos_ingesta_validos_nuevos")
     productos_actualizados_delta = 0
+    productos_sin_cambios_delta = 0
     ledger = fin.get("cambios_producto_intento") or {}
     if isinstance(ledger, dict) and ledger.get("tracked"):
         actualizados = ledger.get("updated", 0)
+        sin_cambios = ledger.get("unchanged", 0)
         if isinstance(actualizados, int) and not isinstance(actualizados, bool) and actualizados >= 0:
             productos_actualizados_delta = actualizados
-        if isinstance(productos_validos_delta, int) and not isinstance(productos_validos_delta, bool) and productos_validos_delta >= 0:
-            productos_validos_delta += productos_actualizados_delta
-        else:
-            productos_validos_delta = None
+        if isinstance(sin_cambios, int) and not isinstance(sin_cambios, bool) and sin_cambios >= 0:
+            productos_sin_cambios_delta = sin_cambios
+        productos_validos_delta = fin.get(
+            "productos_validos_observados",
+            (
+                int(fin.get("productos_ingesta_validos_nuevos") or 0)
+                + productos_actualizados_delta
+                + productos_sin_cambios_delta
+            ),
+        )
     if not isinstance(productos_validos_delta, int) or isinstance(productos_validos_delta, bool) or productos_validos_delta < 0:
         productos_validos_delta = None
 
@@ -524,6 +535,7 @@ def evaluar_rendimiento_intento(estado: Dict[str, Any]) -> Dict[str, Any]:
         "productos_delta": delta_productos,
         "productos_validos_delta": productos_validos_delta,
         "productos_actualizados_delta": productos_actualizados_delta,
+        "productos_sin_cambios_delta": productos_sin_cambios_delta,
         "urls_delta": delta_urls,
         "estado_medicion_calidad": estado_medicion,
         "anomalia": anomalia,
@@ -703,6 +715,7 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
                 "ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
                 "rows_evaluated": filas_evaluadas,
                 "products_updated_local": int(ledger.get("updated") or 0) if ledger_tracked else 0,
+                "products_unchanged_local": int(ledger.get("unchanged") or 0) if ledger_tracked else 0,
                 "measurement_status": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
             },
             "http_metrics": {
