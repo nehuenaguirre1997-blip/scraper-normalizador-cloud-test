@@ -247,7 +247,14 @@ def registrar_resultado_sync_db(
                 "rowid_end": rowid_end,
                 **incrementos,
             })
-            del rangos[:-50]
+            if len(rangos) > 50:
+                # Keep the first batches (where legacy pending rows usually sit)
+                # and the latest batches, while bounding artifact growth.
+                registro["rowid_ranges_truncated"] = (
+                    int(registro.get("rowid_ranges_truncated", 0) or 0)
+                    + len(rangos) - 50
+                )
+                registro["rowid_ranges"] = rangos[:10] + rangos[-40:]
             _guardar_metricas(data)
             return data
 
