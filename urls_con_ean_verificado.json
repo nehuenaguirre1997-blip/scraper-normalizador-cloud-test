@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T07:37:22.496523+00:00",
-  "total_eans_buscados": 39831,
-  "total_urls_candidatas_visitadas": 167875,
-  "total_urls_con_ean_verificado": 15639,
-  "total_tiendas_distintas": 1694,
+  "updated_at": "2026-12-27T07:51:14.289915+00:00",
+  "total_eans_buscados": 39870,
+  "total_urls_candidatas_visitadas": 167995,
+  "total_urls_con_ean_verificado": 15643,
+  "total_tiendas_distintas": 1695,
   "total_urls_en_revision": 174,
   "total_urls_descartadas": 1753,
   "tiendas_agrupadas": [
@@ -17664,7 +17664,7 @@
     {
       "dominio": "nadirlibros.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 327,
+      "cantidad_urls_verificadas": 328,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -24640,6 +24640,28 @@
           ],
           "evidencia_ean": {
             "9789877388862": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/9789502815725/",
+          "ean": "9789502815725",
+          "eans_asociados": [
+            "9789502815725"
+          ],
+          "producto": "Libro Gato Feliz-mascotas - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789502815725": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -61129,7 +61151,7 @@
     {
       "dominio": "supermaxi.com",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 167,
+      "cantidad_urls_verificadas": 168,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -64651,6 +64673,28 @@
           ],
           "evidencia_ean": {
             "7891000402979": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.supermaxi.com/producto/libro-gato-feliz-grijalbo-125-paginas-1801772",
+          "ean": "9789502815725",
+          "eans_asociados": [
+            "9789502815725"
+          ],
+          "producto": "Libro Gato Feliz-mascotas - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789502815725": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -140432,7 +140476,7 @@
     {
       "dominio": "supercrazy.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 56,
+      "cantidad_urls_verificadas": 57,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -141448,6 +141492,27 @@
           ],
           "evidencia_ean": {
             "7790070103918": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercrazy.com.ar/product/tapa-empanadas-hojaldre-la-saltena-412g-15un/",
+          "ean": "7790236001294",
+          "eans_asociados": [
+            "7790236001294"
+          ],
+          "producto": "Tapa Empanada La Salteña Horno X 412g",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790236001294": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -352226,6 +352291,60 @@
         },
         "urls_categorias_muestra": [
           "/shop"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "sbs.com.ar",
+      "plataforma": "VTEX",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.sbs.com.ar/gato-feliz---marcelo-linares-9502815725/p",
+          "ean": "9789502815725",
+          "eans_asociados": [
+            "9789502815725"
+          ],
+          "producto": "Libro Gato Feliz-mascotas - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789502815725": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_vtex",
+        "campos_detectados": {
+          "ean": "9789502815725",
+          "nombre": "GATO FELIZ - MARCELO LINARES",
+          "marca": "LINARES MARCELO",
+          "precio": "9990",
+          "cat1": "Biografías, literatura y estudios literarios",
+          "cat2": "Biografías y prosa de no ficción",
+          "imagen": "https://sbslibreria.vtexassets.com/arquivos/ids/5082774/5YagMn9aSFa2CMrhhVJB8wamgT0-.jpg?v=638858011452570000"
+        },
+        "urls_categorias_muestra": [
+          "/instituciones-educativas",
+          "/infantil-juvenil-y-educativo/ficcion-infantil---ficcion-juvenil-e-historias-reales/infantil---juvenil--cuestiones-personales-y-sociales/infantil-juvenil--anuarios-antologias-y-poesia/infantil-juvenil-interes-general/libros-para-ninos--ilustrados-de-actividades-y-de-primeros-conceptos-de-aprendizaje/a-partir-de-0-anos/a-partir-de-1-ano/a-partir-de-10-anos/a-partir-de-11-anos/a-partir-de-12-anos/a-partir-de-2-anos/a-partir-de-3-anos/a-partir-de-4-anos/a-partir-de-5-anos/a-partir-de-6-anos/a-partir-de-7-anos/a-partir-de-8-anos/a-partir-de-9-anos/infantil?initialMap=c&initialQuery=infantil-juvenil-y-educativo&map=category-1,category-2,category-2,category-2,category-2,category-2,edad,edad,edad,edad,edad,edad,edad,edad,edad,edad,edad,edad,edad,edad",
+          "/infantil-juvenil-y-educativo/ficcion-infantil---ficcion-juvenil-e-historias-reales/infantil---juvenil--cuestiones-personales-y-sociales/infantil-juvenil--anuarios-antologias-y-poesia/infantil-juvenil-interes-general/libros-para-ninos--ilustrados-de-actividades-y-de-primeros-conceptos-de-aprendizaje/a-partir-de-13-anos/a-partir-de-14-anos/a-partir-de-15-anos/a-partir-de-16-anos/a-partir-de-17-anos?initialMap=c&initialQuery=infantil-juvenil-y-educativo&map=category-1,category-2,category-2,category-2,category-2,category-2,edad,edad,edad,edad,edad&order=OrderByReleaseDateDESC",
+          "/Infantil-juvenil-y-educativo/Material-educativo"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -909624,6 +909743,172 @@
       ],
       "evidencia_ean": {
         "7799059006776": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercrazy.com.ar/product/tapa-empanadas-hojaldre-la-saltena-412g-15un/",
+      "dominio": "supercrazy.com.ar",
+      "dominio_raiz": "supercrazy.com.ar",
+      "ean_buscado": "7790236001294",
+      "producto_referencia": "Tapa Empanada La Salteña Horno X 412g",
+      "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790236001294"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790236001294",
+          "producto": "Tapa Empanada La Salteña Horno X 412g",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790236001294": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/9789502815725/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9789502815725",
+      "producto_referencia": "Libro Gato Feliz-mascotas - Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789502815725"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789502815725",
+          "producto": "Libro Gato Feliz-mascotas - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789502815725": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.sbs.com.ar/gato-feliz---marcelo-linares-9502815725/p",
+      "dominio": "www.sbs.com.ar",
+      "dominio_raiz": "sbs.com.ar",
+      "ean_buscado": "9789502815725",
+      "producto_referencia": "Libro Gato Feliz-mascotas - Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789502815725"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789502815725",
+          "producto": "Libro Gato Feliz-mascotas - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789502815725": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.supermaxi.com/producto/libro-gato-feliz-grijalbo-125-paginas-1801772",
+      "dominio": "www.supermaxi.com",
+      "dominio_raiz": "supermaxi.com",
+      "ean_buscado": "9789502815725",
+      "producto_referencia": "Libro Gato Feliz-mascotas - Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789502815725"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789502815725",
+          "producto": "Libro Gato Feliz-mascotas - Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789502815725": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
