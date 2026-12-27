@@ -288,6 +288,7 @@ class CandidateLaunchRecoveryTests(unittest.TestCase):
                 patch.object(procesos, "obtener_run_id", return_value="run-test"),
                 patch.object(procesos, "reiniciar_historial_urls_para_corrida", return_value=0),
                 patch.object(procesos, "_leer_pids_disco", return_value={}),
+                patch("generador.validador.verificar_soporte_paginacion", return_value=(True, "OK")),
                 patch.object(procesos.subprocess, "Popen", side_effect=OSError("cannot fork")),
             ):
                 launched = procesos.lanzar_scraper_dominio(
