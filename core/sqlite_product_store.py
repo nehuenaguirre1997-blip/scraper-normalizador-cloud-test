@@ -154,8 +154,8 @@ class AlmacenProductosSQLite:
                     item["marca"],
                     item["cat1"],
                     item["cat2"],
-                    precio_nuevo,
-                    url_nueva,
+                    item["precio"],
+                    item["url"],
                     item["scraped_at"],
                 ),
             )
