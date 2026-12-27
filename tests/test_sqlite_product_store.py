@@ -6,7 +6,10 @@ import unittest
 from core.sqlite_product_store import AlmacenProductosSQLite
 from core.scraper_telemetria import contar_cambios_producto_attempt
 from generador.sintetizador import REGLAS_SCRAPER_PROMPT
-from generador.validador import verificar_almacen_productos_sqlite
+from generador.validador import (
+    validar_scraper_en_vivo,
+    verificar_almacen_productos_sqlite,
+)
 
 
 def producto(**overrides):
@@ -309,6 +312,25 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
             )
         finally:
             conn.close()
+
+    def test_live_validation_rejects_missing_shared_store_before_runtime(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            script = os.path.join(tmp, "scraper_sin_store.py")
+            with open(script, "w", encoding="utf-8") as archivo:
+                archivo.write("def extraer_producto(url, html):\\n    return None\\n")
+
+            ok, mensaje, productos, logs, duracion = validar_scraper_en_vivo(
+                script,
+                "tienda",
+                "https://store.example.com.ar/producto/uno",
+                "<html></html>",
+            )
+
+            self.assertFalse(ok)
+            self.assertIn("SQLITE_STORE_IMPORT_REQUIRED", mensaje)
+            self.assertEqual(productos, [])
+            self.assertEqual(logs, "")
+            self.assertEqual(duracion, 0)
 
     def test_ast_gate_accepts_shared_store_and_save_call(self):
         source = """
