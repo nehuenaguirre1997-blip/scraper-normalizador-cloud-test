@@ -653,8 +653,6 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             "http_exceptions": int(http.get("exceptions") or 0),
             "html_responses": int(http.get("html_responses") or 0),
             "product_candidates": int(http.get("product_candidates") or 0),
-            "product_change_ledger": dict(ledger) if ledger_tracked else None,
-            "scraper_progress": dict(estado.get("progreso_scraper") or {}),
             "sqlite_rows_delta": rendimiento.get("productos_delta"),
             "urls_delta": rendimiento.get("urls_delta"),
             "products_ingest_valid": db_fin.get(
@@ -690,7 +688,13 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
                 "products_updated_local": int(ledger.get("updated") or 0) if ledger_tracked else 0,
                 "measurement_status": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
             },
-            "http_metrics": dict(http),
+            "http_metrics": {
+                **dict(http),
+                **({
+                    "product_change_ledger": dict(ledger),
+                    "scraper_progress": dict(estado.get("progreso_scraper") or {}),
+                } if ledger_tracked else {}),
+            },
             "error_text": str(estado.get("error") or "")[:1200] or None,
             "updated_at": datetime.now().astimezone().isoformat(),
         }
