@@ -48,6 +48,7 @@ CONTADORES = {
     "html_responses": 0,
     "snapshots": 0,
     "product_candidates": 0,
+    "product_candidate_snapshots": 0,
     "blocked_share_requests": 0,
     "filtered_share_links": 0,
     "rate_limit_wait_seconds": 0.0,
@@ -194,9 +195,13 @@ def _capturar_respuesta(method: str, url: str, response: Any, elapsed_ms: int) -
         if html:
             CONTADORES["html_responses"] += 1
 
+        if candidata:
+            # La clasificación se cuenta siempre; los snapshots tienen un tope independiente.
+            CONTADORES["product_candidates"] += 1
+
         if html and _DIR is not None:
             capturar = (
-                candidata and CONTADORES["product_candidates"] < 6
+                candidata and CONTADORES["product_candidate_snapshots"] < 6
             ) or (
                 not candidata and status >= 400 and sum(
                     1 for s in ESTADO.get("snapshots", []) if s.get("http_status", 200) >= 400
@@ -211,7 +216,7 @@ def _capturar_respuesta(method: str, url: str, response: Any, elapsed_ms: int) -
                 (_DIR / snapshot_file).write_text(html[:_MAX_HTML_CHARS], encoding="utf-8")
                 CONTADORES["snapshots"] += 1
                 if candidata:
-                    CONTADORES["product_candidates"] += 1
+                    CONTADORES["product_candidate_snapshots"] += 1
                 ESTADO.setdefault("snapshots", []).append({
                     "file": snapshot_file,
                     "url": limpiar_url_para_log(url),
