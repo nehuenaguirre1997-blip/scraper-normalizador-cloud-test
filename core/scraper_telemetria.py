@@ -657,8 +657,16 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             "scraper_progress": dict(estado.get("progreso_scraper") or {}),
             "sqlite_rows_delta": rendimiento.get("productos_delta"),
             "urls_delta": rendimiento.get("urls_delta"),
-            "products_ingest_valid": db_fin.get("productos_ingesta_validos_nuevos"),
-            "products_catalog_valid": db_fin.get("productos_catalogo_validos_nuevos"),
+            "products_ingest_valid": db_fin.get(
+                "productos_validos_observados",
+                db_fin.get("productos_ingesta_validos_nuevos"),
+            ),
+            "products_catalog_valid": (
+                int(db_fin.get("productos_catalogo_validos_nuevos") or 0)
+                + int(db_fin.get("productos_actualizados_intento") or 0)
+                if ledger_tracked
+                else db_fin.get("productos_catalogo_validos_nuevos")
+            ),
             "products_ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
             "new_unique_ean_confirmed": eans_nuevos_confirmados,
             "rows_evaluated": filas_evaluadas,
@@ -667,8 +675,16 @@ def persistir_resultado_intento_supabase(estado: Dict[str, Any]) -> tuple[bool, 
             if sync_status == "COMPLETE" else None,
             "quality_measurement": rendimiento.get("estado_medicion_calidad", "UNKNOWN"),
             "quality_metrics": {
-                "ingest_valid": db_fin.get("productos_ingesta_validos_nuevos"),
-                "catalog_valid": db_fin.get("productos_catalogo_validos_nuevos"),
+                "ingest_valid": db_fin.get(
+                    "productos_validos_observados",
+                    db_fin.get("productos_ingesta_validos_nuevos"),
+                ),
+                "catalog_valid": (
+                    int(db_fin.get("productos_catalogo_validos_nuevos") or 0)
+                    + int(db_fin.get("productos_actualizados_intento") or 0)
+                    if ledger_tracked
+                    else db_fin.get("productos_catalogo_validos_nuevos")
+                ),
                 "ingest_rejected": db_fin.get("productos_rechazados_ingesta_nuevos"),
                 "rows_evaluated": filas_evaluadas,
                 "products_updated_local": int(ledger.get("updated") or 0) if ledger_tracked else 0,
