@@ -323,6 +323,8 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Se requiere implementar una lógica de validación de nuevos EANs antes del upsert para evitar sobreescritura redundante
+        # y forzar la actualización solo si el timestamp es significativamente más reciente.
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
