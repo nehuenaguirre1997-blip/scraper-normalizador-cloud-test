@@ -37,7 +37,7 @@ REGLAS OBLIGATORIAS:
    - PROHIBIDO ejecutar `INSERT OR REPLACE INTO productos` o escribir directamente en esa tabla: SQLite REPLACE borra y recrea la fila, altera rowid y puede reiniciar indebidamente su estado de sincronización. No usar `INSERT OR IGNORE` para ocultar conflictos de productos. Las escrituras en `urls_visitadas` siguen siendo independientes.
 3. COBERTURA COMPLETA Y DISYUNTOR ANTI-BUCLE:
    - No te limites a la categoría de `url_muestra_1`: sembrar `todas_urls_muestra_conocidas` al frente (`appendleft`), y al final (`append`) agregar URLs de `sitemaps` (`<loc>`) más enlaces de categorías, subcategorías y marcas del menú/navegación del dominio.
-   - Si `visitadas >= 150` y `guardadas == 0`, imprimir `[ANOMALIA_CERO_GUARDADAS]` y hacer `break`.
+   - Inicializar `guardadas = 0` y `actualizadas = 0`. Si `visitadas >= 150`, `guardadas == 0` y `actualizadas == 0`, imprimir `[ANOMALIA_CERO_GUARDADAS]` y hacer `break`; no activar el disyuntor cuando sí hubo actualizaciones in-place.
 4. SITEMAPS Y PAGINACIÓN:
    - En URLs `.xml` o contenido `<?xml`/`<urlset`/`<sitemapindex`, extraer `<loc>` con `re.findall(r'<loc>\\s*(https?://[^<\\s]+)\\s*</loc>', resp.text, re.I)`, nunca con `html.parser`.
    - `normalizar_url(u)` eliminando `#` y params basura (`utm_*`, `fbclid`, `gclid`, `orderby`, `order`, `dir`, `sort`, `limit`, `view`, `mode`, `filter*`, `filtro*`, `color`, `talle`, `size`, `min_price`, `max_price`), conservando solo estructurales (`p`, `page`, `pagina`, `offset`, `start`, `id`, `Pr`, `sku`, `categoria`).
