@@ -66,6 +66,8 @@ def _metricas_vacias() -> Dict[str, Any]:
             "filas_sqlite_nuevas": 0,
             "urls_registradas": 0,
             "productos_ingesta_validos": 0,
+            "productos_actualizados": 0,
+            "productos_insertados": 0,
             "productos_catalogo_validos": 0,
             "productos_rechazados_ingesta": 0,
         },
