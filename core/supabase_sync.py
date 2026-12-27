@@ -534,6 +534,7 @@ def _reconciliar_intentos_sync(
                     LEFT JOIN auditoria_productos_sync AS a
                       ON a.rowid_producto = c.product_rowid
                     WHERE c.attempt_id = ?
+                      AND c.operation IN ('INSERTED', 'UPDATED')
                     """,
                     (attempt_id,),
                 ).fetchone()
