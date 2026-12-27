@@ -43,7 +43,10 @@ class ColaURLsDeduplicadaTests(unittest.TestCase):
         self.assertIn("QUEUE_POP_UNSUPPORTED", message)
 
     def test_ast_validator_requires_popleft_on_the_shared_queue(self):
-        source = VALID_SCRAPER_QUEUE_CONSUMER.replace("    url_actual = cola.popleft()\n", "")
+        source = VALID_SCRAPER_QUEUE_CONSUMER.replace(
+            "        url_actual = cola.popleft()\n",
+            "        pass\n",
+        )
         ok, message = verificar_codigo_soporte_paginacion(source)
         self.assertFalse(ok)
         self.assertIn("QUEUE_CONSUMER_REQUIRED", message)
