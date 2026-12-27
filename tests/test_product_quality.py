@@ -7,7 +7,11 @@ from core.validacion_producto import (
     validar_lote_normalizado,
     validar_producto_catalogo,
 )
-from generador.validador import auditar_calidad_semantica_gemini, _validar_dict_producto
+from generador.validador import (
+    auditar_calidad_semantica_gemini,
+    normalizar_gtin_gs1_equivalente,
+    _validar_dict_producto,
+)
 
 
 EAN = "4006381333931"
@@ -354,6 +358,40 @@ class GeminiPromptInjectionBoundaryTests(unittest.TestCase):
         self.assertIn("INICIO_DATOS_DE_PRODUCTO_NO_CONFIABLES", prompt)
         self.assertIn("FIN_DATOS_DE_PRODUCTO_NO_CONFIABLES", prompt)
 
+
+
+
+
+class GtinEquivalentRepresentationTests(unittest.TestCase):
+    def test_gtin13_and_zero_filled_gtin14_are_the_same_identifier(self):
+        ean13 = "7460123477814"
+        gtin14 = "07460123477814"
+        self.assertEqual(
+            normalizar_gtin_gs1_equivalente(ean13),
+            "07460123477814",
+        )
+        self.assertEqual(
+            normalizar_gtin_gs1_equivalente(gtin14),
+            "07460123477814",
+        )
+        self.assertEqual(
+            normalizar_gtin_gs1_equivalente(ean13),
+            normalizar_gtin_gs1_equivalente(gtin14),
+        )
+
+    def test_invalid_check_digit_is_never_normalized(self):
+        self.assertIsNone(normalizar_gtin_gs1_equivalente("07460123477815"))
+        self.assertIsNone(normalizar_gtin_gs1_equivalente("7460123477815"))
+
+    def test_distinct_valid_gtins_remain_distinct(self):
+        ean_a = "7460123477814"
+        ean_b = "4006381333931"
+        self.assertIsNotNone(normalizar_gtin_gs1_equivalente(ean_a))
+        self.assertIsNotNone(normalizar_gtin_gs1_equivalente(ean_b))
+        self.assertNotEqual(
+            normalizar_gtin_gs1_equivalente(ean_a),
+            normalizar_gtin_gs1_equivalente(ean_b),
+        )
 
 
 
