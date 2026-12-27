@@ -402,7 +402,10 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
             "productos_ingesta_validos": int(fin.get("productos_validos_observados") or 0),
             "productos_actualizados": int(fin.get("productos_actualizados_intento") or 0),
             "productos_insertados": int(fin.get("productos_insertados_intento") or 0),
-            "productos_catalogo_validos": int(fin.get("productos_catalogo_validos_nuevos") or 0),
+            "productos_catalogo_validos": (
+                int(fin.get("productos_catalogo_validos_nuevos") or 0)
+                + int(fin.get("productos_actualizados_intento") or 0)
+            ),
             "productos_rechazados_ingesta": int(fin.get("productos_rechazados_ingesta_nuevos") or 0),
         }
         incrementar_metricas_corrida("scraping", metricas_scraping)
