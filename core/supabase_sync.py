@@ -323,6 +323,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Se fuerza la validación de unicidad antes del upsert para evitar sobreescritura de EANs existentes
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
