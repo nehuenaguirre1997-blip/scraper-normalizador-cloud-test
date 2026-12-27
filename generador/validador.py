@@ -610,7 +610,12 @@ def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
             src = f.read()
     except OSError as exc:
         return False, f"No se pudo leer scraper: {exc}"
-    return verificar_codigo_soporte_paginacion(src, filename=ruta_py)
+    # El contrato ejecutable combina cola/paginación con persistencia estable.
+    # Este wrapper también es consumido por la auditoría de archivos históricos.
+    ok, motivo = verificar_codigo_soporte_paginacion(src, filename=ruta_py)
+    if not ok:
+        return False, motivo
+    return verificar_almacen_productos_sqlite(src, filename=ruta_py)
 
 def _validar_dict_producto(
     res: Dict[str, Any],
@@ -786,21 +791,7 @@ def validar_scraper_en_vivo(
     ean_esperado: Optional[str] = None,
     contexto_respuesta: Optional[Dict[str, Any]] = None,
 ) -> Tuple[bool, str, List[Dict[str, Any]], str, int]:
-    # Este es el punto común para generaciones nuevas y re-tests de scrapers
-    # reparados por el Guardián. El contrato SQLite debe aplicarse en ambos.
-    try:
-        with open(ruta_py, "r", encoding="utf-8") as archivo_scraper:
-            codigo_scraper = archivo_scraper.read()
-    except OSError as exc:
-        return False, f"No se pudo leer scraper: {exc}", [], "", 0
-
-    ok_store, msg_store = verificar_almacen_productos_sqlite(
-        codigo_scraper,
-        filename=ruta_py,
-    )
-    if not ok_store:
-        return False, msg_store, [], "", 0
-
+    # El wrapper común aplica el mismo contrato a generación, re-test y auditoría.
     ok_pag, msg_pag = verificar_soporte_paginacion(ruta_py)
     if not ok_pag:
         return False, msg_pag, [], "", 0
