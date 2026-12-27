@@ -160,6 +160,32 @@ class PipelineMetricsTests(unittest.TestCase):
                 [(101, 110), (111, 115), (116, 117)],
             )
 
+    def test_sync_db_rowid_ranges_keep_first_and_last_batches_with_a_cap(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "metrics.json")
+            with patch.object(metricas_corrida, "METRICS_FILE", path):
+                for rowid in range(1, 56):
+                    metricas_corrida.registrar_resultado_sync_db(
+                        "datos_tienda.db",
+                        "tienda",
+                        "global_sweep",
+                        {
+                            "rows_evaluated": 1,
+                            "rowid_start": rowid,
+                            "rowid_end": rowid,
+                        },
+                    )
+                metrics = metricas_corrida.obtener_metricas_corrida()
+
+            record = metrics["sync_por_db"]["datos_tienda.db"]
+            ranges = record["rowid_ranges"]
+            self.assertEqual(len(ranges), 50)
+            self.assertEqual([item["rowid_start"] for item in ranges[:10]], list(range(1, 11)))
+            self.assertEqual([item["rowid_start"] for item in ranges[-40:]], list(range(16, 56)))
+            self.assertEqual(record["rowid_ranges_truncated"], 5)
+            self.assertEqual(record["scopes"]["global_sweep"]["batches"], 55)
+            self.assertEqual(record["scopes"]["global_sweep"]["rows_evaluated"], 55)
+
     def test_sync_db_metrics_rejects_invalid_rowid_range(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = os.path.join(tmp, "metrics.json")
