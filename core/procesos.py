@@ -431,6 +431,7 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
             isinstance(previo, dict)
             and previo.get("code_sha256") == codigo_sha
             and previo.get("engine_fingerprint") == fingerprint_motor
+            and (previo.get("dominio") or "") == (dominio or "")
         )
         if cache_valida and previo.get("status") in {
             "CONFORME_CONTRATO",
