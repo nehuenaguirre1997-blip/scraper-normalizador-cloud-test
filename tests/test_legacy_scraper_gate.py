@@ -2,7 +2,7 @@ import hashlib
 import os
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import call, patch
 
 from core import procesos
 
@@ -16,6 +16,36 @@ class LegacyScraperContractGateTests(unittest.TestCase):
         with open(path, "w", encoding="utf-8") as file:
             file.write(content)
         return path
+
+    def test_compliant_script_keeps_its_queue_entry_and_learning_candidate(self):
+        domain = "new.example.com.ar"
+        candidate = {"candidate_id": "candidate-current"}
+        progress = {
+            "cola_ejecucion": [domain],
+            "candidatos_aprendizaje_pendientes": {domain: candidate},
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._script(directory, domain, "# current contract scraper\n")
+            with patch.object(
+                procesos,
+                "calcular_fingerprint_motor_scrapers",
+                return_value="sha256:engine-v-current",
+            ), patch(
+                "generador.validador.verificar_soporte_paginacion",
+                return_value=(True, "OK"),
+            ):
+                valid, reason, changed = procesos._validar_contrato_scraper_actual(
+                    progress, domain, path
+                )
+
+            self.assertTrue(valid, reason)
+            self.assertFalse(changed)
+            self.assertEqual(progress["cola_ejecucion"], [domain])
+            self.assertEqual(
+                progress["candidatos_aprendizaje_pendientes"][domain],
+                candidate,
+            )
+            self.assertFalse(progress.get("scrapers_migracion_contrato"))
 
     def test_legacy_script_is_blocked_and_recorded_without_deleting_file(self):
         domain = "store.example.com.ar"
@@ -113,7 +143,7 @@ class LegacyScraperContractGateTests(unittest.TestCase):
             self.assertTrue(second, reason)
             self.assertTrue(changed)
             self.assertNotIn(domain, progress["scrapers_migracion_contrato"])
-            validate.assert_has_calls([unittest.mock.call(path), unittest.mock.call(path)])
+            validate.assert_has_calls([call(path), call(path)])
 
     def test_enqueue_never_places_legacy_script_in_execution_queue(self):
         domain = "store.example.com.ar"
