@@ -85,6 +85,7 @@ def _metricas_vacias() -> Dict[str, Any]:
             "observaciones_rechazadas": 0,
             "observaciones_sincronizadas": 0,
         },
+        "sync_por_db": {},
         "guardian": {"reparaciones_por_tienda": {}, "firmas_reparacion": {}},
     }
 
@@ -111,6 +112,8 @@ def _leer_metricas() -> Dict[str, Any]:
             for seccion in ("gemini", "supabase", "scraping", "catalogo", "guardian"):
                 if isinstance(guardadas.get(seccion), dict):
                     data[seccion].update(guardadas[seccion])
+            if isinstance(guardadas.get("sync_por_db"), dict):
+                data["sync_por_db"].update(guardadas["sync_por_db"])
     except (OSError, ValueError, TypeError):
         pass
     return data
@@ -147,6 +150,104 @@ def incrementar_metricas_corrida(seccion: str, incrementos: Dict[str, int]) -> D
             data = _leer_metricas()
             for clave, valor in incrementos.items():
                 data[seccion][clave] = int(data[seccion].get(clave, 0)) + int(valor)
+            _guardar_metricas(data)
+            return data
+
+
+
+def registrar_resultado_sync_db(
+    db_key: str,
+    tienda: str,
+    scope: str,
+    resumen: Dict[str, Any],
+) -> Dict[str, Any]:
+    """Persist database-level sync attribution for direct and global sweeps.
+
+    Rowid ranges are stored per batch so they can be compared with
+    scraper_attempts. This includes historical SQLite rows that are synced by
+    the global sweep but do not belong to a scraper attempt in the current run.
+    """
+    clave_db = os.path.basename(str(db_key or "").strip())
+    if not clave_db:
+        raise ValueError("db_key es obligatorio para atribuir una sincronización.")
+
+    alcance = str(scope or "unknown").strip().lower()
+    if alcance not in {"direct", "global_sweep", "unknown"}:
+        alcance = "unknown"
+
+    campos = (
+        "rows_evaluated",
+        "new_unique_ean",
+        "updated",
+        "existing",
+        "quality_rejected",
+        "market_review",
+        "out_of_market",
+        "sync_errors",
+    )
+    incrementos = {
+        campo: max(0, int(resumen.get(campo, 0) or 0))
+        for campo in campos
+    }
+    rowid_start = resumen.get("rowid_start")
+    rowid_end = resumen.get("rowid_end")
+    rowid_start = int(rowid_start) if rowid_start is not None else None
+    rowid_end = int(rowid_end) if rowid_end is not None else None
+    if rowid_start is not None and rowid_end is not None and rowid_end < rowid_start:
+        raise ValueError("El rango rowid de sincronización es inválido.")
+
+    with _LOCK:
+        with _bloqueo_archivo():
+            data = _leer_metricas()
+            por_db = data.setdefault("sync_por_db", {})
+            if not isinstance(por_db, dict):
+                por_db = {}
+                data["sync_por_db"] = por_db
+
+            registro = por_db.setdefault(
+                clave_db,
+                {"tienda": str(tienda or "").strip(), "scopes": {}, "rowid_ranges": []},
+            )
+            if not isinstance(registro, dict):
+                registro = {"tienda": str(tienda or "").strip(), "scopes": {}, "rowid_ranges": []}
+                por_db[clave_db] = registro
+            if tienda:
+                registro["tienda"] = str(tienda).strip()
+
+            scopes = registro.setdefault("scopes", {})
+            if not isinstance(scopes, dict):
+                scopes = {}
+                registro["scopes"] = scopes
+            acumulado = scopes.setdefault(alcance, {campo: 0 for campo in campos})
+            if not isinstance(acumulado, dict):
+                acumulado = {campo: 0 for campo in campos}
+                scopes[alcance] = acumulado
+
+            for campo, valor in incrementos.items():
+                acumulado[campo] = int(acumulado.get(campo, 0) or 0) + valor
+            acumulado["batches"] = int(acumulado.get("batches", 0) or 0) + 1
+            if rowid_start is not None:
+                minimo = acumulado.get("rowid_start_min")
+                acumulado["rowid_start_min"] = (
+                    rowid_start if minimo is None else min(int(minimo), rowid_start)
+                )
+            if rowid_end is not None:
+                maximo = acumulado.get("rowid_end_max")
+                acumulado["rowid_end_max"] = (
+                    rowid_end if maximo is None else max(int(maximo), rowid_end)
+                )
+
+            rangos = registro.setdefault("rowid_ranges", [])
+            if not isinstance(rangos, list):
+                rangos = []
+                registro["rowid_ranges"] = rangos
+            rangos.append({
+                "scope": alcance,
+                "rowid_start": rowid_start,
+                "rowid_end": rowid_end,
+                **incrementos,
+            })
+            del rangos[:-50]
             _guardar_metricas(data)
             return data
 
