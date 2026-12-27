@@ -351,7 +351,8 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
             "requieren_migracion": 0,
             "sin_dominio": 0,
             "procesados_lote": 0,
-            "completo": 1,
+            "completo": 0,
+            "error": "ARCHIVE_DIRECTORY_MISSING",
         }
         progreso["scrapers_auditoria_contrato"] = resultado
         guardar_progreso(progreso, sync_nube=True)
@@ -526,7 +527,7 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
         "sin_dominio": sin_dominio,
         "procesados_lote": len(archivos_procesados),
         "lote_limite": limite,
-        "completo": int(pendientes == 0),
+        "completo": int(bool(nombres) and pendientes == 0),
         "engine_fingerprint": fingerprint_motor,
         "ultimo_lote": archivos_procesados,
         "auditado_at": ahora,
