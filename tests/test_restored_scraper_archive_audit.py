@@ -31,6 +31,7 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
             modern_path = self._write_scraper(directory, "modern.example.com")
             unknown_path = self._write_scraper(directory, "unknown_archive", as_slug=True)
             with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(procesos, "cargar_mapa_mercados", return_value={"dominios": {}}), \
                  patch.object(procesos, "cargar_progreso", return_value=progress), \
                  patch.object(procesos, "guardar_progreso") as save, \
                  patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="engine-v1"), \
@@ -74,6 +75,7 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
         progress = {"mercados_tiendas": {}}
         with tempfile.TemporaryDirectory() as directory:
             with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(procesos, "cargar_mapa_mercados", return_value={"dominios": {}}), \
                  patch.object(procesos, "cargar_progreso", return_value=progress), \
                  patch.object(procesos, "guardar_progreso"):
                 result = procesos.auditar_scrapers_archivados()
@@ -100,6 +102,7 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
                 }
             }
             with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(procesos, "cargar_mapa_mercados", return_value={"dominios": {}}), \
                  patch.object(procesos, "cargar_progreso", return_value=progress), \
                  patch.object(procesos, "guardar_progreso"), \
                  patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="engine-v1"), \
@@ -129,6 +132,7 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
                 }
             }
             with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(procesos, "cargar_mapa_mercados", return_value={"dominios": {}}), \
                  patch.object(procesos, "cargar_progreso", return_value=progress), \
                  patch.object(procesos, "guardar_progreso"), \
                  patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="engine-v2"), \
@@ -146,6 +150,56 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
                 progress["scrapers_auditoria_contrato_archivos"][os.path.basename(path)]["engine_fingerprint"],
                 "engine-v2",
             )
+
+
+    def test_canonical_classifier_map_resolves_domains_without_progress_market_map(self):
+        domain = "canonical.example.com"
+        progress = {}
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._write_scraper(directory, domain)
+            with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(procesos, "cargar_progreso", return_value=progress), \
+                 patch.object(procesos, "guardar_progreso"), \
+                 patch.object(procesos, "cargar_mapa_mercados", return_value={"dominios": {domain: {"mercado": "AR"}}}), \
+                 patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="engine-v1"), \
+                 patch("generador.validador.verificar_soporte_paginacion", return_value=(True, "OK")):
+                result = procesos.auditar_scrapers_archivados()
+
+            self.assertEqual(result["inventario"], 1)
+            self.assertEqual(result["sin_dominio"], 0)
+            self.assertEqual(result["dominios_mapa_clasificacion"], 1)
+            record = progress["scrapers_auditoria_contrato_archivos"][os.path.basename(path)]
+            self.assertEqual(record["dominio"], domain)
+            self.assertEqual(record["fuente_dominio"], "mapa_mercados_tiendas")
+
+    def test_updated_domain_map_reaudits_previously_unmatched_archive_file(self):
+        domain = "late-map.example.com"
+        progress = {}
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._write_scraper(directory, domain)
+            with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(procesos, "cargar_progreso", return_value=progress), \
+                 patch.object(procesos, "guardar_progreso"), \
+                 patch.object(
+                     procesos,
+                     "cargar_mapa_mercados",
+                     side_effect=[{"dominios": {}}, {"dominios": {domain: {"mercado": "AR"}}}],
+                 ), \
+                 patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="engine-v1"), \
+                 patch("generador.validador.verificar_soporte_paginacion", return_value=(True, "OK")) as validate:
+                first = procesos.auditar_scrapers_archivados()
+                second = procesos.auditar_scrapers_archivados()
+
+            self.assertEqual(first["sin_dominio"], 1)
+            self.assertEqual(second["sin_dominio"], 0)
+            self.assertEqual(second["auditados"], 1)
+            self.assertEqual(second["procesados_lote"], 1)
+            self.assertEqual(
+                progress["scrapers_auditoria_contrato_archivos"][os.path.basename(path)]["fuente_dominio"],
+                "mapa_mercados_tiendas",
+            )
+            self.assertEqual(validate.call_count, 2)
+
 
 
 if __name__ == "__main__":
