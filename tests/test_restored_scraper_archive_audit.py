@@ -70,6 +70,19 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
             self.assertTrue(os.path.isfile(unknown_path))
             self.assertEqual(save.call_count, 2)
 
+    def test_empty_archive_is_not_reported_as_a_completed_audit(self):
+        progress = {"mercados_tiendas": {}}
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(procesos, "cargar_progreso", return_value=progress), \
+                 patch.object(procesos, "guardar_progreso"):
+                result = procesos.auditar_scrapers_archivados()
+
+            self.assertEqual(result["inventario"], 0)
+            self.assertEqual(result["auditados"], 0)
+            self.assertEqual(result["pendientes"], 0)
+            self.assertEqual(result["completo"], 0)
+
     def test_audit_cache_reuses_same_code_and_engine_fingerprint(self):
         domain = "cached.example.com"
         progress = {"mercados_tiendas": {domain: {"mercado": "AR"}}}
