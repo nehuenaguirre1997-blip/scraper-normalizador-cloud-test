@@ -502,7 +502,11 @@ def _reconciliar_intentos_sync(
                                       AND COALESCE(p.sincronizado_supabase, 0) = 1
                                  THEN 1 ELSE 0 END
                         ), 0) AS updated_confirmed,
-                        0 AS existing_no_change,
+                        COALESCE(SUM(
+                            CASE WHEN a.estado_catalogo = 'EXISTENTE'
+                                      AND COALESCE(p.sincronizado_supabase, 0) = 1
+                                 THEN 1 ELSE 0 END
+                        ), 0) AS existing_no_change,
                         COALESCE(SUM(
                             CASE WHEN a.estado_catalogo = 'RECHAZADO_CALIDAD'
                                       AND COALESCE(p.sincronizado_supabase, 0) = 1
