@@ -317,7 +317,7 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             script = os.path.join(tmp, "scraper_sin_store.py")
             with open(script, "w", encoding="utf-8") as archivo:
-                archivo.write("def extraer_producto(url, html):\\n    return None\\n")
+                archivo.write("def extraer_producto(url, html):\n    return None\n")
 
             ok, mensaje, productos, logs, duracion = validar_scraper_en_vivo(
                 script,
