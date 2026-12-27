@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T10:06:21.260053+00:00",
-  "total_eans_buscados": 40225,
-  "total_urls_candidatas_visitadas": 169431,
-  "total_urls_con_ean_verificado": 15736,
+  "updated_at": "2026-12-27T10:23:03.562282+00:00",
+  "total_eans_buscados": 40264,
+  "total_urls_candidatas_visitadas": 169454,
+  "total_urls_con_ean_verificado": 15737,
   "total_tiendas_distintas": 1701,
   "total_urls_en_revision": 175,
   "total_urls_descartadas": 1753,
@@ -315663,6 +315663,74 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "drahmedelezaby.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://drahmedelezaby.com/product/braun-shaver-310-blk-blu-box-euro/",
+          "ean": "4210201163367",
+          "producto": "Afeitadora Braun serie 3 modelo 310 S",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://drahmedelezaby.com/product/chicco-fresh-relax-ice-cream-teethers-yellow-or-red/",
+          "ean": "8003670986836",
+          "eans_asociados": [
+            "8003670986836"
+          ],
+          "producto": "Mordillo Chicco Fresh Relax Helado 1 U",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003670986836": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "4210201163367",
+          "nombre": "BRAUN SHAVER 310 BLK/BLU Box EURO",
+          "marca": "Braun",
+          "precio": "2790.00",
+          "cat1": "Medical electronics",
+          "cat2": "Daily personal care",
+          "imagen": "https://drahmedelezaby.com/wp-content/uploads/2023/05/BRAUN-SHAVER-310-BLK_BLU-Box-EURO-1-1.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://drahmedelezaby.com/product-category/daily-personal-care/",
+          "https://drahmedelezaby.com/product-category/electronics-equipments/",
+          "https://drahmedelezaby.com/product-category/electronics-equipments/blood-pressure/",
+          "https://drahmedelezaby.com/product-category/electronics-equipments/thermometer/",
+          "https://drahmedelezaby.com/product-category/electronics-equipments/scales/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "felcanwebshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -319636,50 +319704,6 @@
           "/producto-categoria/limpieza/",
           "/producto-categoria/mascotas/",
           "/producto-categoria/perfumeria/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "drahmedelezaby.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://drahmedelezaby.com/product/braun-shaver-310-blk-blu-box-euro/",
-          "ean": "4210201163367",
-          "producto": "Afeitadora Braun serie 3 modelo 310 S",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "4210201163367",
-          "nombre": "BRAUN SHAVER 310 BLK/BLU Box EURO",
-          "marca": "Braun",
-          "precio": "2790.00",
-          "cat1": "Medical electronics",
-          "cat2": "Daily personal care",
-          "imagen": "https://drahmedelezaby.com/wp-content/uploads/2023/05/BRAUN-SHAVER-310-BLK_BLU-Box-EURO-1-1.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://drahmedelezaby.com/product-category/daily-personal-care/",
-          "https://drahmedelezaby.com/product-category/electronics-equipments/",
-          "https://drahmedelezaby.com/product-category/electronics-equipments/blood-pressure/",
-          "https://drahmedelezaby.com/product-category/electronics-equipments/thermometer/",
-          "https://drahmedelezaby.com/product-category/electronics-equipments/scales/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -915948,6 +915972,48 @@
       ],
       "evidencia_ean": {
         "7790070933652": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://drahmedelezaby.com/product/chicco-fresh-relax-ice-cream-teethers-yellow-or-red/",
+      "dominio": "drahmedelezaby.com",
+      "dominio_raiz": "drahmedelezaby.com",
+      "ean_buscado": "8003670986836",
+      "producto_referencia": "Mordillo Chicco Fresh Relax Helado 1 U",
+      "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8003670986836"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8003670986836",
+          "producto": "Mordillo Chicco Fresh Relax Helado 1 U",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8003670986836": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
