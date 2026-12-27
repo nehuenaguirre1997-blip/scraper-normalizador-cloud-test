@@ -12,6 +12,11 @@ from core.scraper_cli import (
     construir_entorno_python,
     detectar_opciones_contexto,
 )
+from generador.validador import (
+    ACTIVIDAD_RECIENTE_PRUEBA_SEG,
+    TIMEOUT_PRUEBA_EXTENSION_SEG,
+    debe_extender_timeout_prueba,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -110,6 +115,53 @@ class ScraperValidationRuntimeContractTests(unittest.TestCase):
                 ),
                 ["--muestra-url", "https://tienda.example/productos/1234567890123/"],
             )
+
+
+
+class ScraperValidationTimeoutPolicyTests(unittest.TestCase):
+    def test_extends_once_when_half_sample_is_valid_and_activity_is_recent(self):
+        self.assertTrue(
+            debe_extender_timeout_prueba(
+                cant_validos=6,
+                extension_aplicada=False,
+                segundos_desde_actividad=10,
+                minimo_productos=10,
+            )
+        )
+
+    def test_does_not_extend_when_valid_sample_is_below_half(self):
+        self.assertFalse(
+            debe_extender_timeout_prueba(
+                cant_validos=4,
+                extension_aplicada=False,
+                segundos_desde_actividad=5,
+                minimo_productos=10,
+            )
+        )
+
+    def test_does_not_extend_when_crawler_has_become_inactive(self):
+        self.assertFalse(
+            debe_extender_timeout_prueba(
+                cant_validos=8,
+                extension_aplicada=False,
+                segundos_desde_actividad=ACTIVIDAD_RECIENTE_PRUEBA_SEG + 1,
+                minimo_productos=10,
+            )
+        )
+
+    def test_does_not_extend_more_than_once(self):
+        self.assertFalse(
+            debe_extender_timeout_prueba(
+                cant_validos=9,
+                extension_aplicada=True,
+                segundos_desde_actividad=1,
+                minimo_productos=10,
+            )
+        )
+
+    def test_extension_remains_bounded(self):
+        self.assertEqual(TIMEOUT_PRUEBA_EXTENSION_SEG, 45)
+        self.assertLessEqual(TIMEOUT_PRUEBA_EXTENSION_SEG, 60)
 
 
 if __name__ == "__main__":
