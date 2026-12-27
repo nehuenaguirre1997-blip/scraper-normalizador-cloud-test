@@ -127,6 +127,7 @@ def obtener_cliente_supabase() -> Optional[Client]:
         except Exception as exc:
             _registrar_error_integracion_supabase("error_configuracion", exc)
             print(f"[SUPABASE ERROR cliente]: {str(exc)[:220]}", flush=True)
+            _invalidar_cliente_supabase()
             return None
         return _CLIENTE_SB
 
