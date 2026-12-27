@@ -468,8 +468,8 @@ class _CapturadorProgreso:
             linea, self.buffer = self.buffer.split("\n", 1)
             visitadas = re.search(r"Visitadas\s*:\s*(\d+)", linea, re.I)
             guardadas = re.search(r"Guardadas\s*:\s*(\d+)", linea, re.I)
-            actualizadas = re.search(r"Actualizadas\\s*:\\s*(\\d+)", linea, re.I)
-            sin_cambios = re.search(r"Sin cambios\\s*:\\s*(\\d+)", linea, re.I)
+            actualizadas = re.search(r"Actualizadas\s*:\s*(\d+)", linea, re.I)
+            sin_cambios = re.search(r"Sin cambios\s*:\s*(\d+)", linea, re.I)
             if visitadas or guardadas or actualizadas or sin_cambios:
                 anterior = ESTADO.get("progreso_scraper") or {}
                 ESTADO["progreso_scraper"] = {
