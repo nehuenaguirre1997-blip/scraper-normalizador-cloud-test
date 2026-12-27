@@ -376,14 +376,17 @@ def _finalizar(exit_code: int, status: str, error: str = "") -> None:
     try:
         from core.metricas_corrida import incrementar_metricas_corrida
 
-        incrementar_metricas_corrida("scraping", {
-            "scrapers_finalizados": 1,
+        metricas_scraping = {
+            "scrapers_finalizados": int(status == "completed"),
+            "scrapers_interrumpidos": int(status == "interrupted"),
+            "scrapers_fallidos": int(status not in {"completed", "interrupted"}),
             "filas_sqlite_nuevas": int(ESTADO.get("productos_delta") or 0),
             "urls_registradas": int(ESTADO.get("urls_delta") or 0),
             "productos_ingesta_validos": int(fin.get("productos_ingesta_validos_nuevos") or 0),
             "productos_catalogo_validos": int(fin.get("productos_catalogo_validos_nuevos") or 0),
             "productos_rechazados_ingesta": int(fin.get("productos_rechazados_ingesta_nuevos") or 0),
-        })
+        }
+        incrementar_metricas_corrida("scraping", metricas_scraping)
     except Exception as exc:
         print(
             f"[TELEMETRIA] No se pudieron agregar métricas globales: "
