@@ -358,12 +358,34 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
         guardar_progreso(progreso, sync_nube=True)
         return resultado
 
-    # Build a domain index from the durable market map and the known progress lists.
-    # The market map is important: scrapers_validados may legitimately be empty.
+    # Use the same canonical market map as the runtime classifier. The progress
+    # payload's older mercados_tiendas member is only a fallback/supplement.
     dominios_por_slug: Dict[str, str] = {}
-    mapa_mercados = progreso.get("mercados_tiendas", {})
-    if isinstance(mapa_mercados, dict):
-        dominios_conocidos = list(mapa_mercados.keys())
+    fuente_por_slug: Dict[str, str] = {}
+    try:
+        mapa_clasificacion = cargar_mapa_mercados()
+    except Exception as exc:
+        mapa_clasificacion = {}
+        print(
+            f"[AUDITORÍA CONTRATO] No se pudo leer mapa_mercados_tiendas: "
+            f"{type(exc).__name__}: {str(exc)[:160]}",
+            flush=True,
+        )
+    dominios_clasificacion = (
+        mapa_clasificacion.get("dominios", {})
+        if isinstance(mapa_clasificacion, dict)
+        else {}
+    )
+    if isinstance(dominios_clasificacion, dict):
+        for dominio in dominios_clasificacion.keys():
+            host = quitar_www(str(dominio or ""))
+            if host:
+                dominios_por_slug[slug_dominio(host)] = host
+                fuente_por_slug[slug_dominio(host)] = "mapa_mercados_tiendas"
+
+    mapa_progreso = progreso.get("mercados_tiendas", {})
+    if isinstance(mapa_progreso, dict):
+        dominios_conocidos = list(mapa_progreso.keys())
     else:
         dominios_conocidos = []
     for clave in ("scrapers_validados", "completados", "cola_ejecucion"):
@@ -381,6 +403,12 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
         host = quitar_www(str(dominio or ""))
         if host:
             dominios_por_slug[slug_dominio(host)] = host
+            fuente_por_slug[slug_dominio(host)] = "progreso_scrapers"
+
+    dominios_fuente_clasificacion = (
+        len(dominios_clasificacion) if isinstance(dominios_clasificacion, dict) else 0
+    )
+    dominios_fuente_progreso = len(mapa_progreso) if isinstance(mapa_progreso, dict) else 0
 
     try:
         nombres = sorted(
@@ -482,6 +510,9 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
 
         auditoria[nombre] = {
             "dominio": dominio or None,
+            "fuente_dominio": fuente_por_slug.get(
+                nombre[len("scraper_"):-3], "sin_mapeo"
+            ) if dominio else "sin_mapeo",
             "status": estado,
             "reason": str(motivo or "OK")[:500],
             "code_sha256": codigo_sha,
@@ -525,6 +556,8 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
         "conformes": conformes,
         "requieren_migracion": requieren_migracion,
         "sin_dominio": sin_dominio,
+        "dominios_mapa_clasificacion": dominios_fuente_clasificacion,
+        "dominios_mapa_progreso": dominios_fuente_progreso,
         "procesados_lote": len(archivos_procesados),
         "lote_limite": limite,
         "completo": int(bool(nombres) and pendientes == 0),
