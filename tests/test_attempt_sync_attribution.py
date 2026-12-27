@@ -110,6 +110,55 @@ class AttemptPersistenceTests(unittest.TestCase):
         self.assertEqual(row["sync_status"], "PENDING")
         self.assertIsNone(row["new_unique_ean_confirmed"])
 
+    def test_change_ledger_attempt_uses_event_count_and_keeps_insert_update_metrics(self):
+        fake = FakeAttemptSupabase()
+        estado = {
+            "attempt_id": "attempt-change-ledger-01",
+            "run_id": "run-102",
+            "domain": "tienda.example.com.ar",
+            "script": "scraper_tienda_example_com_ar.py",
+            "db_path": "/workspace/datos_tienda.db",
+            "started_at": "2026-12-26T08:00:00+00:00",
+            "finished_at": "2026-12-26T08:01:00+00:00",
+            "status": "completed",
+            "exit_code": 0,
+            "db_inicio": {"productos": 20, "urls_visitadas": 50, "rowid_max": 20},
+            "db_fin": {
+                "productos": 20,
+                "urls_visitadas": 60,
+                "rowid_max": 20,
+                "productos_ingesta_validos_nuevos": 0,
+                "productos_catalogo_validos_nuevos": 0,
+                "productos_rechazados_ingesta_nuevos": 0,
+                "filas_nuevas_evaluadas": 0,
+                "productos_validos_observados": 2,
+                "productos_actualizados_intento": 2,
+                "cambios_producto_intento": {
+                    "tracked": True,
+                    "rows": 3,
+                    "inserted": 1,
+                    "updated": 2,
+                },
+            },
+            "http": {"requests": 12},
+            "progreso_scraper": {"visitadas": 40, "guardadas": 1, "actualizadas": 2},
+        }
+
+        with patch("core.supabase_sync.obtener_cliente_supabase", return_value=fake):
+            ok, detail = persistir_resultado_intento_supabase(estado)
+
+        self.assertTrue(ok, detail)
+        row = fake.upserted[0]
+        self.assertEqual(row["rows_evaluated"], 3)
+        self.assertEqual(row["sync_status"], "PENDING")
+        self.assertIsNone(row["rowid_start"])
+        self.assertIsNone(row["rowid_end"])
+        self.assertEqual(row["products_ingest_valid"], 2)
+        self.assertEqual(row["quality_metrics"]["products_updated_local"], 2)
+        self.assertEqual(row["http_metrics"]["product_change_ledger"]["inserted"], 1)
+        self.assertEqual(row["http_metrics"]["product_change_ledger"]["updated"], 2)
+        self.assertEqual(row["http_metrics"]["scraper_progress"]["actualizadas"], 2)
+
     def test_zero_new_rows_are_complete_without_waiting_for_sync(self):
         fake = FakeAttemptSupabase()
         estado = {
@@ -165,6 +214,23 @@ class AttemptSyncReconciliationTests(unittest.TestCase):
                 estado_observacion TEXT NOT NULL,
                 motivos_json TEXT NOT NULL DEFAULT '[]',
                 actualizado_en TEXT NOT NULL
+            )
+        """)
+        conn.execute("""
+            CREATE TABLE scraper_product_changes (
+                change_id INTEGER PRIMARY KEY AUTOINCREMENT,
+                attempt_id TEXT NOT NULL,
+                product_rowid INTEGER NOT NULL,
+                ean TEXT NOT NULL,
+                operation TEXT NOT NULL,
+                changed_at TEXT NOT NULL,
+                UNIQUE (attempt_id, product_rowid)
+            )
+        """)
+        conn.execute("""
+            CREATE TABLE scraper_product_change_attempts (
+                attempt_id TEXT PRIMARY KEY,
+                started_at TEXT NOT NULL
             )
         """)
         for rowid, ean, state, synced in rows:
@@ -226,6 +292,57 @@ class AttemptSyncReconciliationTests(unittest.TestCase):
             finally:
                 conn2.close()
         self.assertEqual(second["intentos_encontrados"], 0)
+
+    def test_in_place_update_outside_new_rowid_range_reconciles_via_change_ledger(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path, conn = self._db(tmp, [
+                (2, "4006381333931", "ACTUALIZADO", 1),
+                (11, "5901234123457", "NUEVO", 1),
+            ])
+            conn.execute(
+                "INSERT INTO scraper_product_change_attempts VALUES (?,?)",
+                ("attempt-change-ledger-01", "2026-12-27T10:00:00+00:00"),
+            )
+            conn.executemany(
+                """
+                INSERT INTO scraper_product_changes
+                    (attempt_id,product_rowid,ean,operation,changed_at)
+                VALUES (?,?,?,?,?)
+                """,
+                [
+                    ("attempt-change-ledger-01", 2, "4006381333931", "UPDATED", "2026-12-27T10:00:01+00:00"),
+                    ("attempt-change-ledger-01", 11, "5901234123457", "INSERTED", "2026-12-27T10:00:02+00:00"),
+                ],
+            )
+            conn.commit()
+            intento = {
+                "attempt_id": "attempt-change-ledger-01",
+                "db_key": "datos_tienda.db",
+                "rowid_start": None,
+                "rowid_end": None,
+                "rows_evaluated": 2,
+                "sync_status": "PENDING",
+                "http_metrics": {
+                    "product_change_ledger": {
+                        "tracked": True,
+                        "rows": 2,
+                        "inserted": 1,
+                        "updated": 1,
+                    }
+                },
+            }
+            fake = FakeAttemptSupabase([intento])
+            try:
+                result = _reconciliar_intentos_sync(fake, conn, path)
+            finally:
+                conn.close()
+
+        self.assertEqual(result["intentos_completados"], 1)
+        update = fake.updates["attempt-change-ledger-01"]
+        self.assertEqual(update["sync_status"], "COMPLETE")
+        self.assertEqual(update["new_unique_ean_confirmed"], 1)
+        self.assertEqual(update["products_updated_confirmed"], 1)
+        self.assertEqual(update["products_sync_errors"], 0)
 
     def test_unresolved_sync_error_keeps_attempt_partial_and_retries(self):
         with tempfile.TemporaryDirectory() as tmp:
