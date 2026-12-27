@@ -235,9 +235,11 @@ def _gtins_de_nodo_producto(nodo: Dict[str, Any]) -> set[str]:
 
 
 def _es_bloque_recomendado(nodo: Any) -> bool:
-    # BeautifulSoup decompose() clears attrs on removed tags. The fallback
-    # keeps a snapshot of descendants, so tolerate already-decomposed nodes.
+    if nodo is None:
+        return False
     atributos = getattr(nodo, "attrs", None) or {}
+    if not isinstance(atributos, dict):
+        atributos = {}
     clases = atributos.get("class") or []
     if isinstance(clases, str):
         clases = [clases]
