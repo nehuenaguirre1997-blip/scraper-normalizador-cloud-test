@@ -12,6 +12,7 @@ import signal
 import sys
 import time
 import traceback
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict
@@ -502,7 +503,10 @@ def main() -> int:
     script = os.path.abspath(sys.argv[1])
     args_scraper = sys.argv[2:]
     dominio = os.environ.get("SCRAPER_DOMAIN", "")
-    attempt_id = os.environ.get("SCRAPER_ATTEMPT_ID", "sin-intento")
+    attempt_id = str(os.environ.get("SCRAPER_ATTEMPT_ID") or "").strip()
+    if not attempt_id:
+        attempt_id = f"local-{uuid.uuid4().hex}"
+        os.environ["SCRAPER_ATTEMPT_ID"] = attempt_id
     directorio = os.environ.get("SCRAPER_TELEMETRY_DIR", "")
     db_path = os.environ.get("SCRAPER_DB_PATH", "")
     candidato_aprendizaje = {}
