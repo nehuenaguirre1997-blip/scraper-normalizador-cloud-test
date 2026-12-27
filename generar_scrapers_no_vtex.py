@@ -30,6 +30,7 @@ from generador.validador import (
     evolucionar_tras_exito,
     promover_y_lanzar_scraper,
     validar_scraper_en_vivo,
+    verificar_almacen_productos_sqlite,
 )
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
@@ -194,6 +195,31 @@ def main() -> None:
                     logs_run = ""
                     print(f"     [ESPERA API {intento}/{MAX_INTENTOS_INTERNOS}] {str(e_api)[:140]}", flush=True)
                     time.sleep(8)
+                    continue
+
+                ok_store, msg_store = verificar_almacen_productos_sqlite(
+                    codigo,
+                    filename=f"<{slug}>",
+                )
+                if not ok_store:
+                    msg = msg_store
+                    logs_run = ""
+                    error_key = registrar_error_recurrente(
+                        plat,
+                        dom,
+                        msg,
+                        prevencion=(
+                            "Importar AlmacenProductosSQLite, inicializarlo una sola vez "
+                            "y guardar los EAN con almacen_productos.guardar(item). "
+                            "No escribir directamente en la tabla productos."
+                        ),
+                    )
+                    registrar_fallo_sensor(plat, error_key, msg)
+                    print(
+                        f"     [FALLÓ {intento}/{MAX_INTENTOS_INTERNOS}] "
+                        f"[{error_key}] {msg}",
+                        flush=True,
+                    )
                     continue
 
                 estrategia_actual = f"{est} [{modelo_usado}]"
