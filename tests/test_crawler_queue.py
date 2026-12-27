@@ -37,6 +37,7 @@ class ColaURLsDeduplicadaTests(unittest.TestCase):
         ok, message = verificar_codigo_soporte_paginacion(source)
         self.assertFalse(ok)
         self.assertIn("QUEUE_CONSUMER_REQUIRED", message)
+
     def test_deduplicates_urls_already_pending_across_both_priorities(self):
         cola = ColaURLsDeduplicada(max_pendientes=10)
         self.assertTrue(cola.append("https://tienda.com.ar/categoria/a"))
