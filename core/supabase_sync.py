@@ -1019,7 +1019,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
             if candidatos_ar:
                 respuesta_existentes = (
                     sb.table(SUPABASE_TABLA_PRODUCTOS)
-                    .select("ean,precio,tienda,url")
+                    .select("ean,nombre,marca,cat1,cat2,precio,tienda,url")
                     .in_("ean", list(candidatos_ar.keys()))
                     .execute()
                 )
@@ -1034,8 +1034,13 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                         mapa,
                     )
                     existentes[registro["ean"]] = {
+                        "nombre": str(registro.get("nombre") or "").strip(),
+                        "marca": str(registro.get("marca") or "").strip(),
+                        "cat1": str(registro.get("cat1") or "").strip(),
+                        "cat2": str(registro.get("cat2") or "").strip(),
                         "precio": registro.get("precio"),
                         "tienda": _quitar_www(registro.get("tienda") or ""),
+                        "url": str(registro.get("url") or "").strip(),
                         "mercado": clasif_existente["mercado"],
                     }
 
@@ -1060,12 +1065,18 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                     precio_nuevo = item["precio"]
                     precio_viejo = _parsear_precio_seguro(info_ex["precio"])
                     cambio_precio = precio_nuevo is not None and precio_nuevo != precio_viejo
-                    if cambio_precio:
+                    cambio_campos = any(
+                        str(info_ex.get(campo) or "").strip()
+                        != str(item.get(campo) or "").strip()
+                        for campo in ("nombre", "marca", "cat1", "cat2", "url")
+                    )
+                    cambio_producto = cambio_precio or cambio_campos
+                    if cambio_producto:
                         lote_actualizaciones.append(item)
                         estado_catalogo_por_ean[ean_k] = "ACTUALIZADO"
                     else:
                         estado_catalogo_por_ean[ean_k] = "EXISTENTE"
-                    if info_ex["tienda"] == tienda_norm and not cambio_precio:
+                    if info_ex["tienda"] == tienda_norm and not cambio_producto:
                         repetidos_propios_en_lote += 1
 
                 if lote_nuevos:
