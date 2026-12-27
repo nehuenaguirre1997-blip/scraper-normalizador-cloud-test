@@ -268,6 +268,12 @@ def _validar_namespace_argparse_ast(tree: ast.AST) -> Tuple[bool, str]:
     return True, "OK"
 
 
+def requiere_regeneracion_por_contrato_sqlite(mensaje: str) -> bool:
+    """Indica cuándo un re-test de Guardián debe regenerar, no volver a parchear."""
+    codigo = str(mensaje or "").strip().split(":", 1)[0]
+    return codigo.startswith("SQLITE_STORE_") or codigo == "SQLITE_DIRECT_PRODUCT_WRITE"
+
+
 def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") -> Tuple[bool, str]:
     """Exige que los scrapers nuevos usen el almacén común y no reemplacen filas."""
     try:
