@@ -493,14 +493,12 @@ def _reconciliar_intentos_sync(
                                  THEN 1 ELSE 0 END
                         ), 0) AS unresolved_rows,
                         COALESCE(SUM(
-                            CASE WHEN c.operation = 'INSERTED'
-                                      AND a.estado_catalogo = 'NUEVO'
+                            CASE WHEN a.estado_catalogo = 'NUEVO'
                                       AND COALESCE(p.sincronizado_supabase, 0) = 1
                                  THEN 1 ELSE 0 END
                         ), 0) AS new_confirmed,
                         COALESCE(SUM(
-                            CASE WHEN c.operation = 'UPDATED'
-                                      AND a.estado_catalogo = 'ACTUALIZADO'
+                            CASE WHEN a.estado_catalogo = 'ACTUALIZADO'
                                       AND COALESCE(p.sincronizado_supabase, 0) = 1
                                  THEN 1 ELSE 0 END
                         ), 0) AS updated_confirmed,
