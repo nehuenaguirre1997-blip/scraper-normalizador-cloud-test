@@ -37,7 +37,7 @@ REGLAS OBLIGATORIAS:
    - PROHIBIDO ejecutar `INSERT OR REPLACE INTO productos` o escribir directamente en esa tabla: SQLite REPLACE borra y recrea la fila, altera rowid y puede reiniciar indebidamente su estado de sincronización. No usar `INSERT OR IGNORE` para ocultar conflictos de productos. Las escrituras en `urls_visitadas` siguen siendo independientes.
 3. COBERTURA COMPLETA Y DISYUNTOR ANTI-BUCLE:
    - No te limites a la categoría de `url_muestra_1`: sembrar `todas_urls_muestra_conocidas` al frente (`appendleft`), y al final (`append`) agregar URLs de `sitemaps` (`<loc>`) más enlaces de categorías, subcategorías y marcas del menú/navegación del dominio.
-   - Inicializar `guardadas = 0` y `actualizadas = 0`. Si `visitadas >= 150`, `guardadas == 0` y `actualizadas == 0`, imprimir `[ANOMALIA_CERO_GUARDADAS]` y hacer `break`; no activar el disyuntor cuando sí hubo actualizaciones in-place.
+   - Inicializar `guardadas = 0`, `actualizadas = 0` y `sin_cambios = 0`. Si `visitadas >= 150`, `guardadas == 0` y `actualizadas == 0`, imprimir `[ANOMALIA_CERO_GUARDADAS]` y hacer `break`; no activar el disyuntor cuando sí hubo actualizaciones in-place. Los EAN sin cambios se cuentan para telemetría, pero no impiden el disyuntor si no aportan altas ni cambios comerciales.
 4. SITEMAPS Y PAGINACIÓN:
    - En URLs `.xml` o contenido `<?xml`/`<urlset`/`<sitemapindex`, extraer `<loc>` con `re.findall(r'<loc>\\s*(https?://[^<\\s]+)\\s*</loc>', resp.text, re.I)`, nunca con `html.parser`.
    - `normalizar_url(u)` eliminando `#` y params basura (`utm_*`, `fbclid`, `gclid`, `orderby`, `order`, `dir`, `sort`, `limit`, `view`, `mode`, `filter*`, `filtro*`, `color`, `talle`, `size`, `min_price`, `max_price`), conservando solo estructurales (`p`, `page`, `pagina`, `offset`, `start`, `id`, `Pr`, `sku`, `categoria`).
@@ -58,7 +58,7 @@ REGLAS OBLIGATORIAS:
 6. SQLITE Y CLI:
    - Soportar `--max-productos` (int, default `0`) y `--db` (str, default `"datos_{slug}.db"`).
    - Tablas: `productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)` y `urls_visitadas (url TEXT PRIMARY KEY)`. Luego inicializar `AlmacenProductosSQLite(conn)` para agregar/mantener `sincronizado_supabase INTEGER NOT NULL DEFAULT 0`.
-   - Imprimir `[PROGRESO] Visitadas: X | Guardadas: Y | Actualizadas: U | Cola: Z | Delay: {delay}s` con `flush=True`. `Guardadas` representa solo altas nuevas; las actualizaciones se informan separadamente.
+   - Imprimir `[PROGRESO] Visitadas: X | Guardadas: Y | Actualizadas: U | Sin cambios: S | Cola: Z | Delay: {delay}s` con `flush=True`. `Guardadas` representa solo altas nuevas; las actualizaciones y coincidencias sin cambio se informan separadamente.
 7. SINTAXIS PYTHON ESTRICTA:
    - PROHIBIDO usar el operador walrus (`:=`) o asignaciones encadenadas como `x += t = 1`. Usa siempre incrementos simples en una línea (`visitadas += 1`).
 
