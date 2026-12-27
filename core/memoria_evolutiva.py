@@ -499,6 +499,8 @@ def cargar_progreso() -> Dict[str, Any]:
         "scrapers_reparaciones": {},
         "scrapers_migracion_contrato": {},
         "scrapers_migracion_historial": [],
+        "scrapers_auditoria_contrato_archivos": {},
+        "scrapers_auditoria_contrato": {},
         "entradas_tienda_invalidas": [],
     }
     migrado = False
@@ -530,6 +532,10 @@ def cargar_progreso() -> Dict[str, Any]:
             progreso["scrapers_migracion_contrato"] = {}
         if not isinstance(progreso.setdefault("scrapers_migracion_historial", []), list):
             progreso["scrapers_migracion_historial"] = []
+        if not isinstance(progreso.setdefault("scrapers_auditoria_contrato_archivos", {}), dict):
+            progreso["scrapers_auditoria_contrato_archivos"] = {}
+        if not isinstance(progreso.setdefault("scrapers_auditoria_contrato", {}), dict):
+            progreso["scrapers_auditoria_contrato"] = {}
         historial = progreso.setdefault("entradas_tienda_invalidas", [])
         if not isinstance(historial, list):
             historial = []
