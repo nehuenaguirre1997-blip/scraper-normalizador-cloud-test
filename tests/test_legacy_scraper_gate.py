@@ -218,6 +218,28 @@ class LegacyScraperContractGateTests(unittest.TestCase):
             self.assertIn(domain, progress["scrapers_migracion_contrato"])
             save.assert_called_once()
 
+    def test_already_active_legacy_scraper_is_stopped(self):
+        domain = "active.example.com.ar"
+        progress = {"cola_ejecucion": [], "candidatos_aprendizaje_pendientes": {}}
+        with tempfile.TemporaryDirectory() as directory:
+            self._script(directory, domain)
+            with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(procesos, "cargar_progreso", return_value=progress), \
+                 patch.object(procesos, "guardar_progreso") as save, \
+                 patch.object(procesos, "cierre_en_curso", return_value=False), \
+                 patch.object(procesos, "cargar_mapa_mercados", return_value={}), \
+                 patch.object(procesos, "clasificar_dominio", return_value={"mercado": "AR", "estado": "AR_ACTIVO"}), \
+                 patch.object(procesos, "obtener_scrapers_activos", side_effect=[{domain: 12345}, {}]), \
+                 patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="sha256:engine-v-current"), \
+                 patch("generador.validador.verificar_soporte_paginacion", return_value=(False, "QUEUE_DEDUP_REQUIRED")), \
+                 patch.object(procesos, "detener_scraper_dominio") as stop:
+                procesos.gestionar_cola_slots()
+
+            stop.assert_called_once_with(domain)
+            self.assertIn(domain, progress["scrapers_migracion_contrato"])
+            self.assertEqual(progress["cola_ejecucion"], [])
+            save.assert_called_once()
+
     def test_slot_manager_drops_legacy_script_instead_of_requeueing_it(self):
         domain = "store.example.com.ar"
         progress = {"cola_ejecucion": [domain], "candidatos_aprendizaje_pendientes": {}}
