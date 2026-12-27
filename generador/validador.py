@@ -25,6 +25,29 @@ from core.supabase_sync import sincronizar_db_sqlite_a_supabase
 
 MIN_PRODUCTOS_VALIDACION = 10
 TIMEOUT_PRUEBA_SEG = 95
+TIMEOUT_PRUEBA_EXTENSION_SEG = 45
+ACTIVIDAD_RECIENTE_PRUEBA_SEG = 25
+
+def debe_extender_timeout_prueba(
+    cant_validos: int,
+    extension_aplicada: bool,
+    segundos_desde_actividad: float,
+    minimo_productos: int = MIN_PRODUCTOS_VALIDACION,
+) -> bool:
+    """Extiende una sola vez el smoke test si hay muestra parcial y actividad reciente."""
+    try:
+        validos = int(cant_validos)
+        minimo = max(1, int(minimo_productos))
+        inactividad = float(segundos_desde_actividad)
+    except (TypeError, ValueError, OverflowError):
+        return False
+
+    umbral_parcial = max(1, (minimo + 1) // 2)
+    return (
+        not extension_aplicada
+        and validos >= umbral_parcial
+        and 0 <= inactividad <= ACTIVIDAD_RECIENTE_PRUEBA_SEG
+    )
 
 def validar_ean_gs1(codigo: Any) -> Optional[str]:
     if codigo is None:
@@ -723,6 +746,11 @@ def validar_scraper_en_vivo(
     proc = None
     logs_txt = ""
     timed_out = False
+    limite_monotonic = time.monotonic() + TIMEOUT_PRUEBA_SEG
+    extension_aplicada = False
+    ultimo_cant_ok = 0
+    ultima_actividad_monotonic = time.monotonic()
+    ultimo_mtime_log_ns: Optional[int] = None
     with open(log_test_path, "w", encoding="utf-8", errors="replace") as f_log:
         proc = subprocess.Popen(
             comando_validacion,
@@ -735,6 +763,19 @@ def validar_scraper_en_vivo(
 
         while True:
             cant_ok, _muestras_ok, _ = auditar_db_prueba(test_db, inicio, tienda_origen=url_muestra, dominio_origen=url_muestra)
+            ahora_monotonic = time.monotonic()
+            if cant_ok > ultimo_cant_ok:
+                ultimo_cant_ok = cant_ok
+                ultima_actividad_monotonic = ahora_monotonic
+
+            try:
+                mtime_log_ns = os.stat(log_test_path).st_mtime_ns
+            except OSError:
+                mtime_log_ns = None
+            if mtime_log_ns is not None and mtime_log_ns != ultimo_mtime_log_ns:
+                ultimo_mtime_log_ns = mtime_log_ns
+                ultima_actividad_monotonic = ahora_monotonic
+
             if cant_ok >= MIN_PRODUCTOS_VALIDACION:
                 if proc.poll() is None:
                     proc.terminate()
@@ -748,7 +789,22 @@ def validar_scraper_en_vivo(
             if proc.poll() is not None:
                 break
 
-            if (time.time() - inicio) > TIMEOUT_PRUEBA_SEG:
+            if ahora_monotonic > limite_monotonic:
+                segundos_sin_actividad = ahora_monotonic - ultima_actividad_monotonic
+                if debe_extender_timeout_prueba(
+                    cant_validos=cant_ok,
+                    extension_aplicada=extension_aplicada,
+                    segundos_desde_actividad=segundos_sin_actividad,
+                ):
+                    extension_aplicada = True
+                    limite_monotonic += TIMEOUT_PRUEBA_EXTENSION_SEG
+                    print(
+                        f"[VALIDACIÓN] Extensión única de {TIMEOUT_PRUEBA_EXTENSION_SEG}s: "
+                        f"{cant_ok}/{MIN_PRODUCTOS_VALIDACION} productos válidos y "
+                        f"actividad hace {segundos_sin_actividad:.1f}s.",
+                        flush=True,
+                    )
+                    continue
                 timed_out = True
                 proc.kill()
                 proc.wait(timeout=5)
