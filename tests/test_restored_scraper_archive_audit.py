@@ -202,5 +202,92 @@ class RestoredScraperArchiveAuditTests(unittest.TestCase):
 
 
 
+    def test_audit_rotates_after_previous_batch_when_cached_hashes_are_stale(self):
+        domains = [
+            "alpha.example.com",
+            "bravo.example.com",
+            "charlie.example.com",
+            "delta.example.com",
+        ]
+        progress = {
+            "scrapers_auditoria_contrato": {
+                "ultimo_lote": [
+                    "scraper_alpha_example_com.py",
+                    "scraper_bravo_example_com.py",
+                ]
+            },
+            "scrapers_auditoria_contrato_archivos": {
+                "scraper_alpha_example_com.py": {
+                    "dominio": domains[0],
+                    "status": "CONFORME_CONTRATO",
+                    "code_sha256": "stale-alpha",
+                    "engine_fingerprint": "engine-v1",
+                },
+                "scraper_bravo_example_com.py": {
+                    "dominio": domains[1],
+                    "status": "CONFORME_CONTRATO",
+                    "code_sha256": "stale-bravo",
+                    "engine_fingerprint": "engine-v1",
+                },
+            },
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            paths = [self._write_scraper(directory, domain) for domain in domains]
+            with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(
+                     procesos,
+                     "cargar_mapa_mercados",
+                     return_value={"dominios": {domain: {"mercado": "AR"} for domain in domains}},
+                 ), \
+                 patch.object(procesos, "cargar_progreso", return_value=progress), \
+                 patch.object(procesos, "guardar_progreso"), \
+                 patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="engine-v1"), \
+                 patch("generador.validador.verificar_soporte_paginacion", return_value=(True, "OK")) as validate:
+                first = procesos.auditar_scrapers_archivados(limite_archivos=2)
+                second = procesos.auditar_scrapers_archivados(limite_archivos=2)
+                third = procesos.auditar_scrapers_archivados(limite_archivos=2)
+
+            self.assertEqual(first["ultimo_lote"], [
+                os.path.basename(paths[2]),
+                os.path.basename(paths[3]),
+            ])
+            self.assertEqual(first["cursor_inicio_lote"], os.path.basename(paths[2]))
+            self.assertEqual(first["cursor_ultimo_archivo"], os.path.basename(paths[3]))
+            self.assertEqual(second["ultimo_lote"], [
+                os.path.basename(paths[0]),
+                os.path.basename(paths[1]),
+            ])
+            self.assertEqual(second["auditados"], 4)
+            self.assertEqual(second["pendientes"], 0)
+            self.assertEqual(second["completo"], 1)
+            self.assertEqual(third["procesados_lote"], 0)
+            self.assertEqual(third["completo"], 1)
+            self.assertEqual(validate.call_count, 4)
+
+    def test_unmapped_pending_migration_result_is_cached_until_inputs_change(self):
+        progress = {}
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._write_scraper(directory, "unknown_archive", as_slug=True)
+            with patch.object(procesos, "OUT_DIR", directory), \
+                 patch.object(procesos, "cargar_mapa_mercados", return_value={"dominios": {}}), \
+                 patch.object(procesos, "cargar_progreso", return_value=progress), \
+                 patch.object(procesos, "guardar_progreso"), \
+                 patch.object(procesos, "calcular_fingerprint_motor_scrapers", return_value="engine-v1"), \
+                 patch(
+                     "generador.validador.verificar_soporte_paginacion",
+                     return_value=(False, "QUEUE_DEDUP_REQUIRED"),
+                 ) as validate:
+                first = procesos.auditar_scrapers_archivados(limite_archivos=150)
+                second = procesos.auditar_scrapers_archivados(limite_archivos=150)
+
+            self.assertEqual(first["requieren_migracion"], 1)
+            self.assertEqual(first["procesados_lote"], 1)
+            self.assertEqual(second["procesados_lote"], 0)
+            self.assertEqual(second["auditados"], 1)
+            self.assertEqual(second["pendientes"], 0)
+            self.assertEqual(second["completo"], 1)
+            validate.assert_called_once_with(path)
+
+
 if __name__ == "__main__":
     unittest.main()
