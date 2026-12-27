@@ -32,13 +32,13 @@ def recorrer():
 class ArgparseNamespaceContractTests(unittest.TestCase):
     def test_generated_scraper_uses_underscore_destination_for_hyphenated_option(self):
         ok, reason = verificar_codigo_soporte_paginacion(
-            scraper_source("if args.muestra_url:\\n        pass")
+            scraper_source("if args.muestra_url:\n        pass")
         )
         self.assertTrue(ok, reason)
 
     def test_rejects_invalid_attribute_expression_created_by_hyphen(self):
         ok, reason = verificar_codigo_soporte_paginacion(
-            scraper_source("if args.muestra-url:\\n        pass")
+            scraper_source("if args.muestra-url:\n        pass")
         )
         self.assertFalse(ok)
         self.assertIn("ARGPARSE_ATTRIBUTE_UNDECLARED", reason)
@@ -48,7 +48,7 @@ class ArgparseNamespaceContractTests(unittest.TestCase):
     def test_explicit_argparse_dest_is_respected(self):
         ok, reason = verificar_codigo_soporte_paginacion(
             scraper_source(
-                "if args.sample_url:\\n        pass",
+                "if args.sample_url:\n        pass",
                 'parser.add_argument("--muestra-url", dest="sample_url", default="")',
             )
         )
@@ -56,7 +56,7 @@ class ArgparseNamespaceContractTests(unittest.TestCase):
 
     def test_imported_argument_parser_alias_is_supported(self):
         source = scraper_source(
-            "if args.muestra_url:\\n        pass",
+            "if args.muestra_url:\n        pass",
             'parser.add_argument("--muestra-url", default="")',
         ).replace("import argparse", "from argparse import ArgumentParser as Parser")
         source = source.replace("argparse.ArgumentParser()", "Parser()")
