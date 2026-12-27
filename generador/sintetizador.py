@@ -49,7 +49,8 @@ REGLAS OBLIGATORIAS:
 4.1. FILTRADO DE URLS Y PROGRESO REAL:
    - Antes de encolar, normalizar la URL, validar host/esquema/extensión y llamar solo a `cola.append(...)` o `cola.appendleft(...)`; no mantener otra deque paralela ni agregar directamente a una lista. No se puede volver a encolar una URL que ya esté pendiente aunque todavía no haya sido visitada.
    - Cargar el historial SQLite exclusivamente con `visitadas_set = cargar_urls_visitadas(cursor.fetchall())`. Esta utilidad convierte filas `tuple` a URL `str`, quita vacíos y elimina duplicados; no insertar filas completas de SQLite en el set.
-   - Antes de cada extracción, ejecutar `url_actual = cola.popleft()`; luego añadir esa URL string a `visitadas_set` y persistirla en `urls_visitadas` al terminar la descarga.
+   - Antes de cada extracción, ejecutar exactamente `url_actual = cola.popleft()`; luego añadir esa URL string a `visitadas_set` y persistirla en `urls_visitadas` al terminar la descarga.
+   - PROHIBIDO usar `cola.pop()`: ese método no existe en ColaURLsDeduplicada y en una deque quitaría el extremo incorrecto, rompiendo la prioridad FIFO. El único consumidor válido es `cola.popleft()`.
    - `Guardadas` debe contar únicamente filas nuevas que realmente quedaron persistidas en SQLite después de validar los campos; no contar enlaces descubiertos, productos sólo parseados ni EAN repetidos.
 6. SQLITE Y CLI:
    - Soportar `--max-productos` (int, default `0`) y `--db` (str, default `"datos_{slug}.db"`).
