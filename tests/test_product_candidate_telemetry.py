@@ -1,4 +1,5 @@
 import tempfile
+from contextlib import ExitStack
 import threading
 import unittest
 from pathlib import Path
@@ -33,13 +34,19 @@ class ProductCandidateTelemetryTests(unittest.TestCase):
             "rate_limit_wait_seconds": 0.0,
         }
 
-        with tempfile.TemporaryDirectory() as tmp, \\
-             patch.dict(scraper_runner.CONTADORES, contadores_iniciales, clear=True), \\
-             patch.dict(scraper_runner.ESTADO, {"snapshots": []}, clear=True), \\
-             patch.object(scraper_runner, "_DIR", Path(tmp)), \\
-             patch.object(scraper_runner, "_LOCK", threading.Lock()), \\
-             patch.object(scraper_runner, "_RUTA_EVENTOS", None), \\
-             patch.object(scraper_runner, "es_candidata_producto", return_value=True):
+        with tempfile.TemporaryDirectory() as tmp, ExitStack() as stack:
+            stack.enter_context(
+                patch.dict(scraper_runner.CONTADORES, contadores_iniciales, clear=True)
+            )
+            stack.enter_context(
+                patch.dict(scraper_runner.ESTADO, {"snapshots": []}, clear=True)
+            )
+            stack.enter_context(patch.object(scraper_runner, "_DIR", Path(tmp)))
+            stack.enter_context(patch.object(scraper_runner, "_LOCK", threading.Lock()))
+            stack.enter_context(patch.object(scraper_runner, "_RUTA_EVENTOS", None))
+            stack.enter_context(
+                patch.object(scraper_runner, "es_candidata_producto", return_value=True)
+            )
             for index in range(10):
                 scraper_runner._capturar_respuesta(
                     "GET",
