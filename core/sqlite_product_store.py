@@ -117,6 +117,23 @@ class AlmacenProductosSQLite:
             ON scraper_product_changes (attempt_id, operation)
             """
         )
+        self.conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS scraper_product_change_attempts (
+                attempt_id TEXT PRIMARY KEY,
+                started_at TEXT NOT NULL
+            )
+            """
+        )
+        if self.attempt_id:
+            self.conn.execute(
+                """
+                INSERT OR IGNORE INTO scraper_product_change_attempts
+                    (attempt_id, started_at)
+                VALUES (?, ?)
+                """,
+                (self.attempt_id, datetime.now(timezone.utc).isoformat()),
+            )
         self.conn.commit()
 
     def _registrar_cambio(
