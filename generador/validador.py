@@ -318,6 +318,12 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
         )
 
     def carga_historial_sqlite(valor: ast.AST) -> bool:
+        """Acepta cursor.fetchall() y cursor.execute(SQL).fetchall().
+
+        SQLite permite encadenar execute().fetchall(); exigir que el receptor
+        de fetchall sea siempre un ast.Name rechazaba scrapers válidos aunque
+        cargaran el historial persistido antes de construir la cola.
+        """
         if not isinstance(valor, ast.Call):
             return False
         fn = valor.func
@@ -325,12 +331,29 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
             return False
         if len(valor.args) != 1 or not isinstance(valor.args[0], ast.Call):
             return False
-        origen = valor.args[0].func
-        return (
+
+        llamada_fetchall = valor.args[0]
+        origen = llamada_fetchall.func
+        if not (
             isinstance(origen, ast.Attribute)
             and origen.attr == "fetchall"
-            and isinstance(origen.value, ast.Name)
-        )
+        ):
+            return False
+
+        receptor = origen.value
+        if isinstance(receptor, ast.Name):
+            return True
+
+        # Forma habitual generada por Gemini:
+        # cargar_urls_visitadas(cursor.execute("SELECT ...").fetchall())
+        if (
+            isinstance(receptor, ast.Call)
+            and isinstance(receptor.func, ast.Attribute)
+            and receptor.func.attr == "execute"
+            and isinstance(receptor.func.value, ast.Name)
+        ):
+            return True
+        return False
 
     variables_visitadas_cargadas: set[str] = set()
     for nodo in ast.walk(tree):
