@@ -324,7 +324,7 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
 
     patron_escritura_productos = re.compile(
         r"\b(?:INSERT(?:\s+OR\s+(?:REPLACE|IGNORE))?\s+INTO|REPLACE\s+INTO|"
-        r"UPDATE|DELETE\s+FROM)\s+['\"]?PRODUCTOS\b",
+        r"UPDATE|DELETE\s+FROM)\s+PRODUCTOS\b",
         re.IGNORECASE,
     )
     for nodo in ast.walk(tree):
@@ -336,22 +336,24 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
         ):
             continue
         sql = nodo.args[0]
+        sql_text = ""
         if isinstance(sql, ast.Constant) and isinstance(sql.value, str):
-            if patron_escritura_productos.search(sql.value):
-                return False, (
-                    "SQLITE_DIRECT_PRODUCT_WRITE: escribir en productos solo mediante "
-                    "AlmacenProductosSQLite.guardar(); no usar INSERT/UPDATE/DELETE directo."
-                )
+            sql_text = sql.value
         elif isinstance(sql, ast.JoinedStr):
-            partes = [
+            sql_text = " ".join(
                 parte.value for parte in sql.values
                 if isinstance(parte, ast.Constant) and isinstance(parte.value, str)
-            ]
-            if patron_escritura_productos.search(" ".join(partes)):
-                return False, (
-                    "SQLITE_DIRECT_PRODUCT_WRITE: no construir SQL dinámico de escritura "
-                    "sobre productos; usar AlmacenProductosSQLite.guardar()."
-                )
+            )
+        sql_normalizado = (
+            sql_text.replace('"', "")
+            .replace("'", "")
+            .replace(chr(96), "")
+        )
+        if patron_escritura_productos.search(sql_normalizado):
+            return False, (
+                "SQLITE_DIRECT_PRODUCT_WRITE: escribir en productos solo mediante "
+                "AlmacenProductosSQLite.guardar(); no usar INSERT/UPDATE/DELETE directo."
+            )
 
     return True, "OK"
 
