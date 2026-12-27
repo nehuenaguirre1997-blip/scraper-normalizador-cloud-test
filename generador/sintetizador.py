@@ -23,7 +23,7 @@ REGLAS_SCRAPER_PROMPT = """
 Eres un ingeniero senior de Web Scraping en Python. Genera un scraper completo, rápido, profundo y anti-trampas para esta tienda NO-VTEX.
 
 REGLAS OBLIGATORIAS:
-1. Librerías permitidas: `requests`, `bs4` (BeautifulSoup), `sqlite3`, `re`, `json`, `time`, `datetime` (`datetime.now(timezone.utc).isoformat()`), `urllib.parse`, `argparse`, `collections` y `from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas` (cola compartida obligatoria del proyecto).
+1. Librerías permitidas: `requests`, `bs4` (BeautifulSoup), `sqlite3`, `re`, `json`, `time`, `datetime` (`datetime.now(timezone.utc).isoformat()`), `urllib.parse`, `argparse`, `collections`, `from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas` y `from core.sqlite_product_store import AlmacenProductosSQLite` (cola compartida obligatoria del proyecto).
 2. Implementar `def extraer_producto(url: str, html: str) -> list[dict] | dict | None:` devolviendo un dict o una LISTA de dicts (si la ficha tiene múltiples variantes/tonos/presentaciones con distintos EAN en JSON-LD `hasVariant`/`offers`, `__NEXT_DATA__` o estado JS). Cada variante debe tener:
    - `ean`: string numérico REAL extraído del HTML/JSON-LD/meta de la tienda y válido por GS1 Módulo 10 (8, 12, 13 o 14 dígitos). Excluir balanza/internos (EAN-13 que empiece con 20..29, o EAN-8/12 que empiece con 2). Conservar ISBN (`978`/`979`). PROHIBIDO calcular o fabricar EANs sintéticos a partir de IDs/SKUs; si el producto no trae EAN real en la página, devolver `None`.
    - `nombre`: nombre limpio del producto (incluyendo variante/tono/gramaje si hay varias).
@@ -31,7 +31,10 @@ REGLAS OBLIGATORIAS:
    - `cat1`: categoría principal real. PROHIBIDO usar `'Inicio'`, `'Home'`, `'Tienda'`, `'Productos'`, `'Catálogo'`, `'Otros'`, `'General'`; si no hay categoría real, devolver `None`.
    - `cat2`: subcategoría real; si la tienda solo tiene 1 nivel de categoría, repetir `cat1` en `cat2` (nunca dejar `cat2` vacío).
    - Opcionales: `precio` (float), `url` (str).
-   - Al guardar en SQLite, soportar tanto `dict` como `list[dict]`: si devuelve lista, iterar cada variante e insertar cada EAN válido.
+   - Al guardar en SQLite, soportar tanto `dict` como `list[dict]`: si devuelve lista, iterar cada variante y persistir cada EAN validado usando `almacen_productos.guardar(item)`.
+   - Después de crear `productos` y `urls_visitadas`, inicializar exactamente una vez `almacen_productos = AlmacenProductosSQLite(conn)`. El helper agrega la columna `sincronizado_supabase` si falta y exige el esquema estándar con `ean TEXT PRIMARY KEY`.
+   - Para cada producto válido, usar el resultado de `almacen_productos.guardar(item)`: `INSERTED` significa EAN nuevo; `UPDATED` significa actualización in-place de un EAN existente; `UNCHANGED` significa que los campos comerciales no cambiaron. Incrementar `guardadas` solo para `INSERTED`, `actualizadas` solo para `UPDATED`, y no contar `UNCHANGED` como producto nuevo.
+   - PROHIBIDO ejecutar `INSERT OR REPLACE INTO productos` o escribir directamente en esa tabla: SQLite REPLACE borra y recrea la fila, altera rowid y puede reiniciar indebidamente su estado de sincronización. No usar `INSERT OR IGNORE` para ocultar conflictos de productos. Las escrituras en `urls_visitadas` siguen siendo independientes.
 3. COBERTURA COMPLETA Y DISYUNTOR ANTI-BUCLE:
    - No te limites a la categoría de `url_muestra_1`: sembrar `todas_urls_muestra_conocidas` al frente (`appendleft`), y al final (`append`) agregar URLs de `sitemaps` (`<loc>`) más enlaces de categorías, subcategorías y marcas del menú/navegación del dominio.
    - Si `visitadas >= 150` y `guardadas == 0`, imprimir `[ANOMALIA_CERO_GUARDADAS]` y hacer `break`.
@@ -54,8 +57,8 @@ REGLAS OBLIGATORIAS:
    - `Guardadas` debe contar únicamente filas nuevas que realmente quedaron persistidas en SQLite después de validar los campos; no contar enlaces descubiertos, productos sólo parseados ni EAN repetidos.
 6. SQLITE Y CLI:
    - Soportar `--max-productos` (int, default `0`) y `--db` (str, default `"datos_{slug}.db"`).
-   - Tablas: `productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)` y `urls_visitadas (url TEXT PRIMARY KEY)`.
-   - Imprimir `[PROGRESO] Visitadas: X | Guardadas: Y | Cola: Z | Delay: {delay}s` con `flush=True`.
+   - Tablas: `productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)` y `urls_visitadas (url TEXT PRIMARY KEY)`. Luego inicializar `AlmacenProductosSQLite(conn)` para agregar/mantener `sincronizado_supabase INTEGER NOT NULL DEFAULT 0`.
+   - Imprimir `[PROGRESO] Visitadas: X | Guardadas: Y | Actualizadas: U | Cola: Z | Delay: {delay}s` con `flush=True`. `Guardadas` representa solo altas nuevas; las actualizaciones se informan separadamente.
 7. SINTAXIS PYTHON ESTRICTA:
    - PROHIBIDO usar el operador walrus (`:=`) o asignaciones encadenadas como `x += t = 1`. Usa siempre incrementos simples en una línea (`visitadas += 1`).
 
@@ -78,6 +81,12 @@ REGLAS REFORZADAS CONTRA ERRORES HISTÓRICOS:
     - PROHIBIDO declarar --base-url, --muestra-url u otras opciones adicionales como obligatorias (required=True).
     - Si el código acepta --base-url o --muestra-url, deben ser opcionales y tener defaults derivados de RADIOGRAFIA. El scraper debe poder ejecutarse en producción con solo --db y --max-productos.
    - Los nombres de atributos de argparse convierten guiones en guiones bajos: para `--muestra-url` usar siempre `args.muestra_url`, nunca `args.muestra-url` (Python lo interpreta como una resta). Lo mismo aplica a `--base-url` → `args.base_url`.
+
+20. ALMACENAMIENTO SQLITE SIN REEMPLAZO DE EAN:
+    - Inicializar `AlmacenProductosSQLite(conn)` después de crear las tablas y reutilizar esa instancia durante toda la corrida.
+    - Persistir cada producto con `almacen_productos.guardar(item)`; el helper devuelve `INSERTED`, `UPDATED` o `UNCHANGED`.
+    - El helper conserva el `rowid` de los EAN existentes; los cambios comerciales actualizan la fila en sitio y ponen `sincronizado_supabase=0`; los productos sin cambios conservan su flag de sync.
+    - Está prohibido `INSERT OR REPLACE` en `productos`: no usar delete+insert para actualizar un EAN existente. No cambiar los umbrales ni la validación semántica de producto.
 
 FORMATO DE RESPUESTA OBLIGATORIO:
 ===ESTRATEGIA===
