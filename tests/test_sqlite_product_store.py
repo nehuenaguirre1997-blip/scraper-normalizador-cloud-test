@@ -3,6 +3,7 @@ import unittest
 
 from core.sqlite_product_store import AlmacenProductosSQLite
 from generador.sintetizador import REGLAS_SCRAPER_PROMPT
+from generador.validador import verificar_almacen_productos_sqlite
 
 
 def producto(**overrides):
@@ -174,6 +175,35 @@ class AlmacenProductosSQLiteTests(unittest.TestCase):
             )
         finally:
             conn.close()
+
+    def test_ast_gate_accepts_shared_store_and_save_call(self):
+        source = """
+from core.sqlite_product_store import AlmacenProductosSQLite
+conn = None
+almacen_productos = AlmacenProductosSQLite(conn)
+almacen_productos.guardar(item)
+"""
+        self.assertEqual(verificar_almacen_productos_sqlite(source), (True, "OK"))
+
+    def test_ast_gate_rejects_missing_store_import(self):
+        source = """
+almacen_productos = object()
+almacen_productos.guardar(item)
+"""
+        ok, mensaje = verificar_almacen_productos_sqlite(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_STORE_IMPORT_REQUIRED", mensaje)
+
+    def test_ast_gate_rejects_direct_replace_even_if_store_is_imported(self):
+        source = '''
+from core.sqlite_product_store import AlmacenProductosSQLite
+almacen_productos = AlmacenProductosSQLite(conn)
+almacen_productos.guardar(item)
+cursor.execute("INSERT OR REPLACE INTO productos (ean) VALUES (?)", (item["ean"],))
+'''
+        ok, mensaje = verificar_almacen_productos_sqlite(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_DIRECT_PRODUCT_WRITE", mensaje)
 
     def test_prompt_requires_in_place_product_storage(self):
         self.assertIn("AlmacenProductosSQLite", REGLAS_SCRAPER_PROMPT)
