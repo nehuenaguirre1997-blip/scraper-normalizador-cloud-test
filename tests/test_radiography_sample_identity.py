@@ -1,3 +1,4 @@
+import json
 import unittest
 from unittest.mock import patch
 
@@ -170,6 +171,128 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         self.assertEqual(datos["ean_esperado_muestra_1"], self.EAN_PAGE)
         self.assertTrue(datos["ean_ref_contextual_producto"])
         self.assertEqual(datos["ean_ref_metodo_contexto"], "jsonld_url_producto")
+
+
+    def test_jsonld_context_includes_late_product_nodes_beyond_legacy_excerpt(self):
+        nodes = [
+            {
+                "@type": "Product",
+                "name": f"Producto relacionado {i} protector solar",
+                "url": f"https://www.farmacialeloir.com.ar/related-{i}",
+                "gtin13": f"77937420037{i}",
+                "brand": {"@type": "Brand", "name": f"Marca {i}"},
+            }
+            for i in range(8)
+        ]
+        nodes.append({
+            "@type": "Product",
+            "name": self.PRODUCT,
+            "url": self.URL,
+            "gtin13": self.EAN_PAGE,
+            "brand": {"@type": "Brand", "name": "Dermaglós"},
+            "sku": "DERMA-170",
+        })
+        html = (
+            '<html><head><script type="application/ld+json">'
+            + json.dumps({"@context": "https://schema.org", "@graph": nodes})
+            + '</script></head><body><h1>'
+            + self.PRODUCT
+            + '</h1></body></html>'
+        )
+        soup = BeautifulSoup(html, "html.parser")
+
+        contexto = radiografia._extraer_contexto_productos_jsonld(
+            soup, self.URL, self.PRODUCT
+        )
+
+        self.assertEqual(contexto["total_productos_detectados"], 9)
+        self.assertEqual(contexto["productos_incluidos"], 9)
+        objetivo = next(
+            producto for producto in contexto["productos"]
+            if producto["nombre"] == self.PRODUCT
+        )
+        self.assertIn(self.EAN_PAGE, objetivo["gtins"])
+        self.assertTrue(objetivo["url_coincide_pagina"])
+        self.assertTrue(objetivo["candidato_producto_principal"])
+        self.assertEqual(objetivo["marca"], "Dermaglós")
+
+    def test_jsonld_url_match_requires_same_host_and_path(self):
+        otra_tienda_misma_ruta = (
+            "https://otro-dominio.example"
+            + "/3509-dermaglos-protector-solar-fps50-ninos-spray-continuo"
+        )
+        self.assertFalse(
+            radiografia._url_jsonld_coincide_con_pagina(
+                otra_tienda_misma_ruta, self.URL
+            )
+        )
+        self.assertTrue(
+            radiografia._url_jsonld_coincide_con_pagina(
+                self.URL.replace("www.", ""), self.URL
+            )
+        )
+
+    def test_radiography_exposes_structured_jsonld_product_context(self):
+        nodes = [
+            {
+                "@type": "Product",
+                "name": f"Producto relacionado {i} protector solar",
+                "url": f"https://www.farmacialeloir.com.ar/related-{i}",
+                "gtin13": f"77937420037{i}",
+            }
+            for i in range(8)
+        ]
+        nodes.append({
+            "@type": "Product",
+            "name": self.PRODUCT,
+            "url": self.URL,
+            "gtin13": self.EAN_PAGE,
+            "brand": {"@type": "Brand", "name": "Dermaglós"},
+        })
+        html = (
+            '<html><head><script type="application/ld+json">'
+            + json.dumps({"@context": "https://schema.org", "@graph": nodes})
+            + '</script></head><body><h1>'
+            + self.PRODUCT
+            + '</h1><main class="product-detail"><span>EAN '
+            + self.EAN_PAGE
+            + '</span></main></body></html>'
+        )
+        muestra = {
+            "url": self.URL,
+            "ean": self.EAN_PAGE,
+            "producto": self.PRODUCT,
+        }
+        with (
+            patch.object(
+                radiografia,
+                "cargar_sensores_evolutivos",
+                return_value=radiografia.DEFAULT_SENSORES,
+            ),
+            patch.object(
+                radiografia.requests,
+                "get",
+                return_value=FakeResponse(self.URL, html),
+            ),
+            patch.object(
+                radiografia, "obtener_pistas_sitemap", return_value={}
+            ),
+        ):
+            _, _, datos = radiografia.extraer_radiografia_pagina({
+                "dominio": "farmacialeloir.com.ar",
+                "plataforma": "A medida / Otro",
+                "urls_muestra": [muestra],
+            })
+
+        contexto = datos["json_ld_productos_contexto"]
+        self.assertEqual(contexto["total_productos_detectados"], 9)
+        self.assertEqual(contexto["productos_incluidos"], 9)
+        objetivo = next(
+            producto for producto in contexto["productos"]
+            if producto["nombre"] == self.PRODUCT
+        )
+        self.assertIn(self.EAN_PAGE, objetivo["gtins"])
+        self.assertTrue(objetivo["url_coincide_pagina"])
 
 
 if __name__ == "__main__":
