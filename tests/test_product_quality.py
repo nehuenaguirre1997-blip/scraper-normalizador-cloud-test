@@ -7,6 +7,7 @@ from core.validacion_producto import (
     parsear_precio_localizado,
     validar_lote_normalizado,
     validar_producto_catalogo,
+    validar_ean_gs1,
 )
 from generador.sintetizador import REGLAS_SCRAPER_PROMPT
 from supervisor.reparador import REGLAS_REPARACION_SCRAPER_PROMPT
@@ -31,6 +32,22 @@ def producto(**overrides):
     }
     base.update(overrides)
     return base
+
+
+class SharedGs1CheckDigitTests(unittest.TestCase):
+    def test_validates_dipa_contextual_gtin_and_rejects_wrong_check_digit(self):
+        self.assertTrue(validar_ean_gs1("7798123970098"))
+        self.assertFalse(validar_ean_gs1("7798123970097"))
+
+    def test_validates_known_gtins_with_right_to_left_weights_3_1(self):
+        self.assertTrue(validar_ean_gs1("4006381333931"))
+        self.assertTrue(validar_ean_gs1("7460123477814"))
+        self.assertFalse(validar_ean_gs1("7460123477815"))
+
+    def test_rejects_invalid_lengths_and_variable_measure_codes(self):
+        for value in ("1234567", "123456789012345", "2012345678905", "22345678"):
+            with self.subTest(value=value):
+                self.assertFalse(validar_ean_gs1(value))
 
 
 class LocalizedPriceParsingTests(unittest.TestCase):
