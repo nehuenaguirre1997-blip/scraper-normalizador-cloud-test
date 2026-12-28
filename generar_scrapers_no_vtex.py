@@ -13,7 +13,12 @@ from config import EXIT_CODE_INCIDENTE_SCRAPER, INCIDENTE_FILE, OUT_DIR
 from core.generation_backoff import limpiar_bloqueo_generacion
 from core.memoria_evolutiva import (cargar_progreso, guardar_progreso, respaldar_todos_los_estados_cloud, registrar_error_recurrente)
 from core.pipeline_continuation import actualizar_estado_generacion
-from core.procesos import gestionar_cola_slots, quitar_www, slug_dominio
+from core.procesos import (
+    gestionar_cola_slots,
+    quitar_www,
+    slug_dominio,
+    validar_contrato_scraper_generado,
+)
 from core.supabase_sync import respaldar_scrapers_generados_cloud
 from core.tiempo_cloud import debe_iniciar_cierre_limpio, resumen_tiempo
 from generador.radiografia import extraer_radiografia_pagina, registrar_fallo_sensor
@@ -268,6 +273,29 @@ def main() -> None:
             dom, plat, estrategia_actual, ruta_scraper, duracion_ok, intentos_usados,
             retest_parche, productos_prueba=len(muestras_db), url_muestra=url_muestra,
         )
+
+        # validar_scraper_en_vivo ya exigió el contrato completo. Reconciliar
+        # también el estado persistido de migración ANTES de intentar el launch:
+        # si no hay slots libres, el launcher encola y no ejecuta su gate AST.
+        progreso = cargar_progreso()
+        contrato_ok, motivo_contrato, cambio_contrato = validar_contrato_scraper_generado(
+            progreso,
+            dom,
+            ruta_scraper,
+        )
+        if not contrato_ok:
+            registrar_incidente_y_salir(
+                dom,
+                ruta_scraper,
+                url_muestra,
+                f"CONTRACT_REVALIDATION_FAILED: {motivo_contrato}",
+                radiografia,
+                logs_run,
+            )
+        cambio_backoff = limpiar_bloqueo_generacion(progreso, dom)
+        if cambio_contrato or cambio_backoff:
+            guardar_progreso(progreso, sync_nube=True)
+
         info_ejec = promover_y_lanzar_scraper(
             dom, slug, learning_candidate=candidato_aprendizaje
         )
