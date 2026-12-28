@@ -278,7 +278,7 @@ def _extraer_contexto_productos_jsonld(
     max_incluir = max(1, int(max_productos))
 
     for indice_script, script in enumerate(
-        soup.find_all("script", attrs={"type": re.compile(r"ld\\+json", re.I)}),
+        soup.find_all("script", attrs={"type": re.compile(r"ld\+json", re.I)}),
         start=1,
     ):
         texto = script.string or script.get_text() or ""
