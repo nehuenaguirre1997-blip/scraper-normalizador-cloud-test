@@ -300,7 +300,11 @@ def requiere_regeneracion_por_contrato_sqlite(mensaje: str) -> bool:
     codigo = str(mensaje or "").strip().split(":", 1)[0]
     return (
         codigo.startswith("SQLITE_STORE_")
-        or codigo in {"SQLITE_DIRECT_PRODUCT_WRITE", "SQLITE_COMMIT_REQUIRED"}
+        or codigo in {
+            "SQLITE_DIRECT_PRODUCT_WRITE",
+            "SQLITE_COMMIT_REQUIRED",
+            "EAN_GS1_SHARED_VALIDATOR_REQUIRED",
+        }
     )
 
 
@@ -744,6 +748,48 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
     return True, "OK"
 
 
+def verificar_validador_ean_gs1_compartido(
+    src: str,
+    filename: str = "<scraper>",
+) -> Tuple[bool, str]:
+    """Exige que validar_ean delegue el Módulo 10 al helper GS1 compartido."""
+    try:
+        tree = ast.parse(src, filename=filename)
+    except SyntaxError as exc:
+        return False, f"EAN_GS1_AST_ERROR: {exc}"
+
+    aliases: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.ImportFrom) and nodo.module == "core.validacion_producto":
+            for alias in nodo.names:
+                if alias.name == "validar_ean_gs1":
+                    aliases.add(alias.asname or alias.name)
+
+    if not aliases:
+        return False, (
+            "EAN_GS1_SHARED_VALIDATOR_REQUIRED: importar validar_ean_gs1 "
+            "desde core.validacion_producto; no reimplementar Módulo 10 en cada scraper."
+        )
+
+    for wrapper in ast.walk(tree):
+        if not isinstance(wrapper, (ast.FunctionDef, ast.AsyncFunctionDef)) or wrapper.name != "validar_ean":
+            continue
+        for nodo in ast.walk(wrapper):
+            if (
+                isinstance(nodo, ast.Return)
+                and isinstance(nodo.value, ast.Call)
+                and isinstance(nodo.value.func, ast.Name)
+                and nodo.value.func.id in aliases
+            ):
+                return True, "OK"
+
+    return False, (
+        "EAN_GS1_SHARED_VALIDATOR_REQUIRED: definir validar_ean(ean) como wrapper "
+        "que retorne validar_ean_gs1(ean); la implementación local del checksum "
+        "puede invertir los pesos GS1 y aceptar/rechazar EANs incorrectamente."
+    )
+
+
 def verificar_contrato_completo_scraper(
     src: str,
     filename: str = "<scraper>",
@@ -757,7 +803,10 @@ def verificar_contrato_completo_scraper(
     ok, motivo = verificar_codigo_soporte_paginacion(src, filename=filename)
     if not ok:
         return False, motivo
-    return verificar_almacen_productos_sqlite(src, filename=filename)
+    ok, motivo = verificar_almacen_productos_sqlite(src, filename=filename)
+    if not ok:
+        return False, motivo
+    return verificar_validador_ean_gs1_compartido(src, filename=filename)
 
 
 def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
