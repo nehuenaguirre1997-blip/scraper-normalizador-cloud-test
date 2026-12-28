@@ -14,6 +14,9 @@ class SampleSeedContractTests(unittest.TestCase):
         seeds = ",\n    ".join(repr(url) for url in urls)
         method = "appendleft" if appendleft else "append"
         return (
+            "from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas\n"
+            "visitadas_set = cargar_urls_visitadas(cursor.fetchall())\n"
+            "cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)\n"
             "todas_muestras = [\n    " + seeds + "\n]\n"
             "for url_muestra in todas_muestras:\n"
             f"    cola.{method}(url_muestra)\n"
@@ -58,6 +61,29 @@ class SampleSeedContractTests(unittest.TestCase):
     def test_allows_empty_verified_sample_list_for_legacy_contexts(self):
         ok, message = verificar_semillas_muestra_en_codigo("pass\n", [])
         self.assertTrue(ok, message)
+
+
+    def test_rejects_seeds_added_to_a_different_queue(self):
+        source = self._source().replace(
+            "cola.appendleft(url_muestra)",
+            "cola_auxiliar.appendleft(url_muestra)",
+        )
+        ok, message = verificar_semillas_muestra_en_codigo(source, self.URLS)
+        self.assertFalse(ok)
+        self.assertIn("SAMPLE_SEEDS_PRIORITY_REQUIRED", message)
+
+    def test_rejects_non_deduplicated_queue_for_seed_urls(self):
+        source = self._source().replace(
+            "from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas",
+            "from collections import deque",
+        ).replace(
+            "visitadas_set = cargar_urls_visitadas(cursor.fetchall())\n"
+            "cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)",
+            "cola = deque()",
+        )
+        ok, message = verificar_semillas_muestra_en_codigo(source, self.URLS)
+        self.assertFalse(ok)
+        self.assertIn("SAMPLE_SEEDS_QUEUE_REQUIRED", message)
 
 
 if __name__ == "__main__":
