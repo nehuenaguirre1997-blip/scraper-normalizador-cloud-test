@@ -199,18 +199,22 @@ class EvolutionLearningTests(unittest.TestCase):
 
     def test_validator_uses_ast_and_requires_executable_queue_calls(self):
         good = """
+import sqlite3
 from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 from core.sqlite_product_store import AlmacenProductosSQLite
 def extraer_producto(url, html):
     return None
-def recorrer(cursor, conn, item):
+def recorrer(cursor, db_path, item):
+    conn = sqlite3.connect(db_path)
     visitadas_set = cargar_urls_visitadas(cursor.fetchall())
     cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
     cola.append('/categoria?page=2')
-    url_actual = cola.popleft()
-    almacen_productos = AlmacenProductosSQLite(conn)
-    almacen_productos.guardar(item)
+    while cola:
+        url_actual = cola.popleft()
+        almacen_productos = AlmacenProductosSQLite(conn)
+        almacen_productos.guardar(item)
+        conn.commit()
 """
         bad = """
 def extraer_producto(url, html):
