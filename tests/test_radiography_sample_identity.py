@@ -301,7 +301,7 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         muestras = [
             {
                 "url": f"https://www.farmacialeloir.com.ar/producto-verificado-{indice}",
-                "ean": self.EAN_PAGE,
+                "ean": self.EAN_PAGE if indice == 0 else f"77937420037{indice:02d}",
                 "producto": self.PRODUCT,
             }
             for indice in range(35)
@@ -322,6 +322,33 @@ class RadiographySampleIdentityTests(unittest.TestCase):
             datos["todas_urls_muestra_conocidas"],
             [muestra["url"] for muestra in muestras[:30]],
         )
+
+    def test_priority_samples_keep_only_one_url_per_verified_ean(self):
+        muestras = [
+            {"url": "https://tienda.example/producto/1", "ean": "7793742003738"},
+            {"url": "https://tienda.example/producto/1-alias", "ean": "7793742003738"},
+            {"url": "https://tienda.example/producto/2", "ean": "7793742003790"},
+            {"url": "https://tienda.example/producto/3", "ean": "7793742003738"},
+            {"url": "https://tienda.example/producto/4", "ean": "7793742003791"},
+        ]
+
+        seleccionadas = radiografia.seleccionar_urls_muestra_prioritarias(muestras)
+
+        self.assertEqual(
+            seleccionadas,
+            [
+                "https://tienda.example/producto/1",
+                "https://tienda.example/producto/2",
+                "https://tienda.example/producto/4",
+            ],
+        )
+
+    def test_priority_sample_limit_is_hard_capped_at_30(self):
+        muestras = [
+            {"url": f"https://tienda.example/producto/{indice}", "ean": f"779000000{indice:04d}"}
+            for indice in range(40)
+        ]
+        self.assertEqual(len(radiografia.seleccionar_urls_muestra_prioritarias(muestras, 100)), 30)
 
     def test_generator_prompt_requires_all_known_samples_before_navigation(self):
         self.assertIn("todas_urls_muestra_conocidas", REGLAS_SCRAPER_PROMPT)
