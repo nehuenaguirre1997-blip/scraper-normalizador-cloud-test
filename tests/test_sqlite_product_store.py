@@ -37,6 +37,7 @@ def producto(**overrides):
 
 def nueva_conexion(con_sync=True):
     conn = sqlite3.connect(":memory:")
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
     sync = ", sincronizado_supabase INTEGER NOT NULL DEFAULT 0" if con_sync else ""
     conn.execute(
         f"""
@@ -390,6 +391,7 @@ page = 1
 import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
 conn = sqlite3.connect(":memory:")
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
 almacen_productos = AlmacenProductosSQLite(conn)
 while True:
     almacen_productos.guardar(item)
@@ -397,11 +399,41 @@ while True:
 """
         self.assertEqual(verificar_almacen_productos_sqlite(source), (True, "OK"))
 
+    def test_ast_gate_rejects_missing_products_table_before_store_initialization(self):
+        source = """
+import sqlite3
+from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
+almacen_productos = AlmacenProductosSQLite(conn)
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
+"""
+        ok, mensaje = verificar_almacen_productos_sqlite(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_PRODUCTS_SCHEMA_REQUIRED", mensaje)
+
+    def test_ast_gate_rejects_products_table_created_after_store_initialization(self):
+        source = """
+import sqlite3
+from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
+almacen_productos = AlmacenProductosSQLite(conn)
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
+"""
+        ok, mensaje = verificar_almacen_productos_sqlite(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_PRODUCTS_SCHEMA_REQUIRED", mensaje)
+
     def test_ast_gate_rejects_commit_deferred_until_after_url_loop(self):
         source = """
 import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
 conn = sqlite3.connect(":memory:")
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
 almacen_productos = AlmacenProductosSQLite(conn)
 while True:
     almacen_productos.guardar(item)
@@ -425,6 +457,7 @@ almacen_productos.guardar(item)
 import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
 conn = sqlite3.connect(":memory:")
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
 almacen_productos = AlmacenProductosSQLite(conn)
 while True:
     almacen_productos.guardar(item)
@@ -440,6 +473,7 @@ cursor.execute("INSERT OR REPLACE INTO productos (ean) VALUES (?)", (item["ean"]
 import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
 conn = sqlite3.connect(":memory:")
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
 almacen_productos = AlmacenProductosSQLite(conn)
 while True:
     almacen_productos.guardar(item)
@@ -458,6 +492,7 @@ conn.executescript("""
             "SQLITE_STORE_INSTANCE_REQUIRED: falta instancia",
             "SQLITE_STORE_SAVE_REQUIRED: falta guardar",
             "SQLITE_COMMIT_REQUIRED: falta commit",
+            "SQLITE_PRODUCTS_SCHEMA_REQUIRED: falta CREATE TABLE productos",
             "EAN_GS1_SHARED_VALIDATOR_REQUIRED: checksum local incorrecto",
             "SQLITE_DIRECT_PRODUCT_WRITE: escritura directa",
             "SQLITE_STORE_AST_ERROR: syntax",
@@ -479,6 +514,7 @@ conn.executescript("""
 
     def test_prompt_requires_in_place_product_storage(self):
         self.assertIn("AlmacenProductosSQLite", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("CREATE TABLE productos", REGLAS_SCRAPER_PROMPT)
         self.assertIn("INSERTED", REGLAS_SCRAPER_PROMPT)
         self.assertIn("UPDATED", REGLAS_SCRAPER_PROMPT)
         self.assertIn("INSERT OR REPLACE INTO productos", REGLAS_SCRAPER_PROMPT)
