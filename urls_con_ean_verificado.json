@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T03:20:57.079660+00:00",
-  "total_eans_buscados": 42885,
-  "total_urls_candidatas_visitadas": 179297,
-  "total_urls_con_ean_verificado": 16550,
+  "updated_at": "2026-12-28T03:37:11.836165+00:00",
+  "total_eans_buscados": 42924,
+  "total_urls_candidatas_visitadas": 179449,
+  "total_urls_con_ean_verificado": 16560,
   "total_tiendas_distintas": 1749,
   "total_urls_en_revision": 173,
   "total_urls_descartadas": 1756,
@@ -11163,7 +11163,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 393,
+      "cantidad_urls_verificadas": 394,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -18736,6 +18736,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/yogurisimo-griego-bebible-natural-1l",
+          "ean": "7791337009776",
+          "eans_asociados": [
+            "7791337009776"
+          ],
+          "producto": "Yogur Bebible Natural Sin Endulzar Conicet 900 Grs Yogurisimo",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791337009776": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -18764,7 +18786,7 @@
     {
       "dominio": "nadirlibros.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 343,
+      "cantidad_urls_verificadas": 344,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -26097,6 +26119,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.nadirlibros.com.ar/productos/bluey-amor-con-bluey/",
+          "ean": "9789877365245",
+          "eans_asociados": [
+            "9789877365245"
+          ],
+          "producto": "Libro Amor Con Bluey Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877365245": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -31873,7 +31917,7 @@
     {
       "dominio": "cuspide.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 286,
+      "cantidad_urls_verificadas": 287,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -37740,6 +37784,27 @@
           ],
           "evidencia_ean": {
             "9789500772082": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cuspide.com/producto/amor-con-bluey/",
+          "ean": "9789877365245",
+          "eans_asociados": [
+            "9789877365245"
+          ],
+          "producto": "Libro Amor Con Bluey Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877365245": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -212798,384 +212863,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "clubdebeneficios.com",
-      "plataforma": "Magento",
-      "cantidad_urls_verificadas": 21,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://clubdebeneficios.com/skip-7791290795518.html",
-          "ean": "7791290795518",
-          "producto": "Jabón Líquido Concentrado para Diluir Skip Power Delux 500 ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/rexona-7506306214989.html",
-          "ean": "7506306214989",
-          "producto": "Desodorante Antitranspirante Aerosol Clinical Classic 150 Ml Rexona",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/zucaritas-240g.html",
-          "ean": "7896004004921",
-          "producto": "Cereal Zucaritas x 240gr",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/preferido-7790070433176.html",
-          "ean": "7790070433176",
-          "producto": "Pan Rallado Familiar 1 Kg Preferido Pan Rallado Fortificado Preferido 1 Kg",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/cif-7791290795747.html",
-          "ean": "7791290795747",
-          "producto": "Desinfectante para Superficies Original 400 Ml Cif Limpiador Líquido Desinfectante De Superficies Original 400 Ml Cif",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/anillos-clasicos-300g.html",
-          "ean": "7622201504007",
-          "producto": "Galletitas Dulces Terrabusi Anillitos 300 G",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/matarazzo-proteina-plus-mostachol-400g.html",
-          "ean": "7790070322081",
-          "producto": "Fideos mostachol Matarazzo proteina plus 400 grs",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/exquisita-brownies-fortif-425gr.html",
-          "ean": "7790070432858",
-          "producto": "Brownies de chocolate Exquisita 425 g",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/knorr-7794000006362.html",
-          "ean": "7794000006362",
-          "producto": "Puré de papas Knorr tradicional listo 125 g",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/baby-dove-7891150026025.html",
-          "ean": "7891150026025",
-          "producto": "Jabón en Barra Dove Humectación Enriquecida 75 grs",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/gallo-7790070431530.html",
-          "ean": "7790070431530",
-          "producto": "Risotto parmesano azafran Gallo en caja 240 g",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/mermelada-de-durazno-beepure-frasco-450gr.html",
-          "ean": "7798165593149",
-          "eans_asociados": [
-            "7798165593149"
-          ],
-          "producto": "Dulce Durazno Beepure X 450 Gr",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7798165593149": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/mini-pepitos-50gr.html",
-          "ean": "7622201740399",
-          "eans_asociados": [
-            "7622201740399"
-          ],
-          "producto": "Galletitas Mini Pepitos con chips de chocolate 50 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7622201740399": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/repuesto-bic-para-boligrafo-de-gel-borrable.html",
-          "ean": "7501843504210",
-          "eans_asociados": [
-            "7501843504210"
-          ],
-          "producto": "Repuesto roller gel Bic ilusión azul x 3 uni",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7501843504210": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/gallo-gallet-snacks-arroz-jamon-100g.html",
-          "ean": "7790070417183",
-          "eans_asociados": [
-            "7790070417183"
-          ],
-          "producto": "Galletitas de arroz Gallo snacks de jamón 100 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7790070417183": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/milka-cookies-100g.html",
-          "ean": "7622201424848",
-          "eans_asociados": [
-            "7622201424848"
-          ],
-          "producto": "Barra de Chocolate Sabor Cookies 100 Grs Milka",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7622201424848": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/mini-huevos-de-pascua-milka-mix-sabores-138-g.html",
-          "ean": "7622202047107",
-          "eans_asociados": [
-            "7622202047107"
-          ],
-          "producto": "Huevos Fine 138grs Milka",
-          "rubro": "Almacén > Huevos de pascua",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7622202047107": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/milka-7622201812775.html",
-          "ean": "7622201812775",
-          "eans_asociados": [
-            "7622201812775"
-          ],
-          "producto": "Chocolate Milka aireado combinado 110 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7622201812775": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/gallo-gallet-snacks-arroz-pizza-100g.html",
-          "ean": "7790070417152",
-          "eans_asociados": [
-            "7790070417152"
-          ],
-          "producto": "Galletitas de arroz Gallo snacks de pizza 100 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7790070417152": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/milka-luflee-caramel-250g.html",
-          "ean": "7622300757717",
-          "eans_asociados": [
-            "7622300757717"
-          ],
-          "producto": "Tableta de chocolate Milka luflee caramel 250 grs",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7622300757717": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://clubdebeneficios.com/rina-matarazzo-fusilli-500g.html",
-          "ean": "7790070336644",
-          "eans_asociados": [
-            "7790070336644"
-          ],
-          "producto": "Fideos Rina Matarazzo fusilli 500 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "7790070336644": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7791290795518",
-          "nombre": "Jabón Líquido Concentrado para Diluir Skip Power Deluxe 500ml",
-          "marca": "Skip",
-          "precio": "14253.34",
-          "cat1": "N/A",
-          "cat2": "N/A",
-          "imagen": "https://clubdebeneficios.com/media/catalog/product/1/3/133549010.jpeg"
-        },
-        "urls_categorias_muestra": [
-          "/productosvirales.html",
-          "/catalog/category/view/s/cafe-yerbas-e-infusiones/id/86/",
-          "https://clubdebeneficios.com/productos/comfort.html",
-          "https://clubdebeneficios.com/productos/sun.html",
-          "https://clubdebeneficios.com/catalog/category/view/s/skin-care-nuevo/id/3415/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "bazarmafersa.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 21,
+      "cantidad_urls_verificadas": 22,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Texto visible HTML",
@@ -213592,6 +213282,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bazarmafersa.com.ar/producto/bols-mediano-satinado-yesi/",
+          "ean": "7792579029232",
+          "eans_asociados": [
+            "7792579029232"
+          ],
+          "producto": "Bowls Medio Carioca. Cap 1200 Cc ø 180 Mm-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792579029232": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -213621,6 +213332,381 @@
           "https://bazarmafersa.com.ar/categoria-producto/parrilla/provoleteras/",
           "https://bazarmafersa.com.ar/categoria-producto/parrilla/braseros/",
           "https://bazarmafersa.com.ar/categoria-producto/organizacion-y-hogar/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "clubdebeneficios.com",
+      "plataforma": "Magento",
+      "cantidad_urls_verificadas": 21,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://clubdebeneficios.com/skip-7791290795518.html",
+          "ean": "7791290795518",
+          "producto": "Jabón Líquido Concentrado para Diluir Skip Power Delux 500 ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/rexona-7506306214989.html",
+          "ean": "7506306214989",
+          "producto": "Desodorante Antitranspirante Aerosol Clinical Classic 150 Ml Rexona",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/zucaritas-240g.html",
+          "ean": "7896004004921",
+          "producto": "Cereal Zucaritas x 240gr",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/preferido-7790070433176.html",
+          "ean": "7790070433176",
+          "producto": "Pan Rallado Familiar 1 Kg Preferido Pan Rallado Fortificado Preferido 1 Kg",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/cif-7791290795747.html",
+          "ean": "7791290795747",
+          "producto": "Desinfectante para Superficies Original 400 Ml Cif Limpiador Líquido Desinfectante De Superficies Original 400 Ml Cif",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/anillos-clasicos-300g.html",
+          "ean": "7622201504007",
+          "producto": "Galletitas Dulces Terrabusi Anillitos 300 G",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/matarazzo-proteina-plus-mostachol-400g.html",
+          "ean": "7790070322081",
+          "producto": "Fideos mostachol Matarazzo proteina plus 400 grs",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/exquisita-brownies-fortif-425gr.html",
+          "ean": "7790070432858",
+          "producto": "Brownies de chocolate Exquisita 425 g",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/knorr-7794000006362.html",
+          "ean": "7794000006362",
+          "producto": "Puré de papas Knorr tradicional listo 125 g",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/baby-dove-7891150026025.html",
+          "ean": "7891150026025",
+          "producto": "Jabón en Barra Dove Humectación Enriquecida 75 grs",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/gallo-7790070431530.html",
+          "ean": "7790070431530",
+          "producto": "Risotto parmesano azafran Gallo en caja 240 g",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/mermelada-de-durazno-beepure-frasco-450gr.html",
+          "ean": "7798165593149",
+          "eans_asociados": [
+            "7798165593149"
+          ],
+          "producto": "Dulce Durazno Beepure X 450 Gr",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7798165593149": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/mini-pepitos-50gr.html",
+          "ean": "7622201740399",
+          "eans_asociados": [
+            "7622201740399"
+          ],
+          "producto": "Galletitas Mini Pepitos con chips de chocolate 50 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7622201740399": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/repuesto-bic-para-boligrafo-de-gel-borrable.html",
+          "ean": "7501843504210",
+          "eans_asociados": [
+            "7501843504210"
+          ],
+          "producto": "Repuesto roller gel Bic ilusión azul x 3 uni",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7501843504210": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/gallo-gallet-snacks-arroz-jamon-100g.html",
+          "ean": "7790070417183",
+          "eans_asociados": [
+            "7790070417183"
+          ],
+          "producto": "Galletitas de arroz Gallo snacks de jamón 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790070417183": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/milka-cookies-100g.html",
+          "ean": "7622201424848",
+          "eans_asociados": [
+            "7622201424848"
+          ],
+          "producto": "Barra de Chocolate Sabor Cookies 100 Grs Milka",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7622201424848": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/mini-huevos-de-pascua-milka-mix-sabores-138-g.html",
+          "ean": "7622202047107",
+          "eans_asociados": [
+            "7622202047107"
+          ],
+          "producto": "Huevos Fine 138grs Milka",
+          "rubro": "Almacén > Huevos de pascua",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7622202047107": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/milka-7622201812775.html",
+          "ean": "7622201812775",
+          "eans_asociados": [
+            "7622201812775"
+          ],
+          "producto": "Chocolate Milka aireado combinado 110 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7622201812775": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/gallo-gallet-snacks-arroz-pizza-100g.html",
+          "ean": "7790070417152",
+          "eans_asociados": [
+            "7790070417152"
+          ],
+          "producto": "Galletitas de arroz Gallo snacks de pizza 100 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790070417152": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/milka-luflee-caramel-250g.html",
+          "ean": "7622300757717",
+          "eans_asociados": [
+            "7622300757717"
+          ],
+          "producto": "Tableta de chocolate Milka luflee caramel 250 grs",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7622300757717": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://clubdebeneficios.com/rina-matarazzo-fusilli-500g.html",
+          "ean": "7790070336644",
+          "eans_asociados": [
+            "7790070336644"
+          ],
+          "producto": "Fideos Rina Matarazzo fusilli 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7790070336644": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7791290795518",
+          "nombre": "Jabón Líquido Concentrado para Diluir Skip Power Deluxe 500ml",
+          "marca": "Skip",
+          "precio": "14253.34",
+          "cat1": "N/A",
+          "cat2": "N/A",
+          "imagen": "https://clubdebeneficios.com/media/catalog/product/1/3/133549010.jpeg"
+        },
+        "urls_categorias_muestra": [
+          "/productosvirales.html",
+          "/catalog/category/view/s/cafe-yerbas-e-infusiones/id/86/",
+          "https://clubdebeneficios.com/productos/comfort.html",
+          "https://clubdebeneficios.com/productos/sun.html",
+          "https://clubdebeneficios.com/catalog/category/view/s/skin-care-nuevo/id/3415/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -225474,225 +225560,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "farmaciaslider.com.ar",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 17,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Script / Variable JS"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/12942-dove-bond-intense-repair-shampoo-x-400-ml-7791293051017.html",
-          "ean": "7791293051017",
-          "producto": "Shampoo Dove Bond Repair + Péptido 400 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/hogar/14587-comfort-segredos-36-hs-x-500-ml--7891150091979.html",
-          "ean": "7891150091979",
-          "producto": "Suavizante Comfort Concentrado Secrets 36 Ingredientes 500ml",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/15677-elvive-colageno-lifter-acondicionador-x-400-ml-7790033342125.html",
-          "ean": "7790033342125",
-          "producto": "Acondicionador Collagen Lifter 400 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/1701-dermaglos-protector-solar-ninos-con-fps-50-x-180-ml-7793742003790.html",
-          "ean": "7793742003790",
-          "producto": "Protector Dermaglos Niños Factor 50 x 180cc",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/hogar/12491-cif-desinfectante-lavanda-260-gr-aerosol-limpiador-7791290795785.html",
-          "ean": "7791290795785",
-          "producto": "Aerosol Desinfectante de Ambientes y Superficies Cif Lavanda 360 ml",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/hogar/11482-cif-bioactive-detergente-limon-500-ml-7791290794061.html",
-          "ean": "7791290794061",
-          "producto": "Detergente Cif Bioactive Limón Botella 500 ml",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/13424-tena-discreet-natural-care-protectores-diarios-sin-alas-x-15-unidades-7790770602865.html",
-          "ean": "7790770602865",
-          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/14841-ob-original-tampones-medio-x-8-unidades--7891010254773.html",
-          "ean": "7891010254773",
-          "producto": "Tampones o B Original Medio x 8un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/8873-siempre-libre-especial-con-alas-toallitas-x-8-7790010002653.html",
-          "ean": "7790010002653",
-          "producto": "Toallas Siempre Libre Especial x 8un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-capilar/14827-dove-mascara-de-tratamiento-uv-repair-glow-x-250-gr-7891150103481.html",
-          "ean": "7891150103481",
-          "producto": "Crema Dove Tratamiento Uv Repair x 250cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-de-la-piel/9640-hipoglos-vl-x-pomada-30-g-7793742002502.html",
-          "ean": "7793742002502",
-          "producto": "Crema Bronceadora Dermaglos Factor 30 X 120 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/perfumes-y-fragancias/9037-bross-london-warrior-desodorante-150-ml-7791600572587.html",
-          "ean": "7791600572587",
-          "producto": "Desodorante Bross London Warrior x 150cc",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/13531-comodin-anatomicos-juvenil-panal-adulto-mediano-x-8-unidades-7791229152917.html",
-          "ean": "7791229152917",
-          "producto": "Pañal Comodin Juvenil Anatomico M 8un",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/6932-nosotras-toalla-maternidad-x-10-unidades--7702027042010.html",
-          "ean": "7702027042010",
-          "producto": "Toallas Nosotras de maternidad 10 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/categorias/15843-johnson-baby-acondicionador-manzanilla-x-400-ml--7790010540254.html",
-          "ean": "7790010540254",
-          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-oral/14980-sensodyne-proesmalte-ninos-crema-dental-berry-twist-x-100-gr-7794640173585.html",
-          "ean": "7794640173585",
-          "producto": "Crema dental Sensodyne Kids proesmalte 90 grs",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://farmaciaslider.com.ar/cuidado-oral/15344-johnson-reach-expands-plus-hilo-dental-x-50-mts--7891010038892.html",
-          "ean": "7891010038892",
-          "producto": "Hilo dental Johnson & Johnson expansion plus 50 m",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7791293051017",
-          "nombre": "DOVE BOND INTENSE REPAIR SHAMPOO X 400 Ml",
-          "marca": "Dove",
-          "precio": "null",
-          "cat1": "Cuidado e Higiene Personal",
-          "cat2": "null",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "https://farmaciaslider.com.ar/141-cicatrizantes"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "perfumeriamiracle.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 17,
+      "cantidad_urls_verificadas": 18,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -226055,6 +225925,27 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamiracle.com/product-page/lattafa-mayar-100ml-edp",
+          "ean": "6291108732496",
+          "eans_asociados": [
+            "6291108732496"
+          ],
+          "producto": "Perfume Lattafa Mayar EDP 100ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6291108732496": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -226072,6 +225963,590 @@
         },
         "urls_categorias_muestra": [
           "https://www.perfumeriamiracle.com/shop"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "aptecnologia.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 18,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/secarropas-drean-qv-5-5k/",
+          "ean": "7795473001229",
+          "producto": "Secarropas Qv 5.5kg Blanco 61x35x35cm Drean",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/ventilador-liliana-votr18-mesa/",
+          "ean": "7793862007746",
+          "producto": "Ventilador Turbo 18\" 75 W 3 Velocidades Negro VOTR18 Liliana",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/heladera-whirlpool-wrm42hk-386l-acero-inverter/",
+          "ean": "7891129552074",
+          "producto": "Heladera No Frost Inverter Eficiencia D 386 Lts Inoxidable WRM42HK Whirlpool",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/pava-atma-pe1821ap2-blanco-c-corte/",
+          "ean": "7799111033290",
+          "producto": "Pava Eléctrica Atma De 1.7 Lts Con Corte Automático",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/pava-electrica-atma-pe1821rap-c-corte-roja/",
+          "ean": "7799111039131",
+          "eans_asociados": [
+            "7799111039131"
+          ],
+          "producto": "Pava Eléctrica Atma PE1821RAP 2200W 1.7L Roja",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111039131": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/heladera-whirlpool-wrx12k2-117l-acero/",
+          "ean": "7891129530201",
+          "eans_asociados": [
+            "7891129530201"
+          ],
+          "producto": "Heladera Cíclica Eficiencia D 117 Lts Gris WRX12K1 Whirlpool",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891129530201": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/lavarropas-drean-ltdr87sb0-8kg-blanco/",
+          "ean": "7795473038324",
+          "eans_asociados": [
+            "7795473038324"
+          ],
+          "producto": "Lavarropas Drean Carga Superior 8 Kg Blanco Lt",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795473038324": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/estereo-pantalla-sansei-ssp350-control-remoto/",
+          "ean": "7799111679948",
+          "eans_asociados": [
+            "7799111679948"
+          ],
+          "producto": "Estereo Sansei Pantalla Mp5 Mirror Link Ssp350",
+          "rubro": "Automotor > Accesorios Automotor",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111679948": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/vaporera-digital-atma-va8121p-900w/",
+          "ean": "7798192369496",
+          "eans_asociados": [
+            "7798192369496"
+          ],
+          "producto": "Vaporera Digital Atma 3 Bandejas 900W VA8121-NS",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798192369496": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/procesadora-manual-liliana-ah110b-450w/",
+          "ean": "7793862009733",
+          "eans_asociados": [
+            "7793862009733"
+          ],
+          "producto": "Mixer C/vaso Y Batidor Liliana Ah110b",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862009733": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/horno-electrico-atma-hg-3021-30l/",
+          "ean": "7796962990871",
+          "eans_asociados": [
+            "7796962990871"
+          ],
+          "producto": "Horno Grill Atma 30lts. 1200w Hga3021n",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796962990871": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/ventilador-liliana-vsop16-de-mesa/",
+          "ean": "7793862011477",
+          "eans_asociados": [
+            "7793862011477"
+          ],
+          "producto": "Ventilador de Mesa 16\" 65 W 3 Velocidades Negro VSOP16 Liliana",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862011477": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/licuadora-liliana-al110-500w/",
+          "ean": "7793862009818",
+          "eans_asociados": [
+            "7793862009818"
+          ],
+          "producto": "Licuadora Liliana Al110 1,5l",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862009818": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/ventilador-peabody-pe-vp150-turbo/",
+          "ean": "7798111676513",
+          "eans_asociados": [
+            "7798111676513"
+          ],
+          "producto": "Ventilador Turbo 20\" 130 W 3 Velocidades Gris PE-VP150 Peabody",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798111676513": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/lavavajillas-whirlpool-wlv14sy-14c-acero/",
+          "ean": "8003437234460",
+          "eans_asociados": [
+            "8003437234460"
+          ],
+          "producto": "Lavavajillas Inverter 14 Cubiertos Inoxidable WLV14SY Whirlpool",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003437234460": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/caloventor-liliana-cfh420-2000w/",
+          "ean": "7793862012191",
+          "eans_asociados": [
+            "7793862012191"
+          ],
+          "producto": "Caloventor Compactsun 2000 W CFH420 Gris Liliana",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862012191": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/plancha-liliana-rps900-seca/",
+          "ean": "7793862010050",
+          "eans_asociados": [
+            "7793862010050"
+          ],
+          "producto": "Plancha Liliana Rps900 Seca Azul Y Blanca",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862010050": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.aptecnologia.com.ar/productos/freezer-whirlpool-wha22d2-220l-blanco/",
+          "ean": "7891129536463",
+          "eans_asociados": [
+            "7891129536463"
+          ],
+          "producto": "Freezer Wha22d2 Horizontal 220ltrs Blanco Whirlpool",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891129536463": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7795473001229",
+          "nombre": "Secarropas Drean QV 5.5K",
+          "marca": "Drean",
+          "precio": "259600",
+          "cat1": "Productos",
+          "cat2": null,
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/008/325/108/products/secarropas-drean-qv-5-5k-d0039c1fad84162c3617960646658172-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://tienda.aptecnologia.com.ar/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "farmaciaslider.com.ar",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Script / Variable JS"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/12942-dove-bond-intense-repair-shampoo-x-400-ml-7791293051017.html",
+          "ean": "7791293051017",
+          "producto": "Shampoo Dove Bond Repair + Péptido 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/hogar/14587-comfort-segredos-36-hs-x-500-ml--7891150091979.html",
+          "ean": "7891150091979",
+          "producto": "Suavizante Comfort Concentrado Secrets 36 Ingredientes 500ml",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/15677-elvive-colageno-lifter-acondicionador-x-400-ml-7790033342125.html",
+          "ean": "7790033342125",
+          "producto": "Acondicionador Collagen Lifter 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/1701-dermaglos-protector-solar-ninos-con-fps-50-x-180-ml-7793742003790.html",
+          "ean": "7793742003790",
+          "producto": "Protector Dermaglos Niños Factor 50 x 180cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/hogar/12491-cif-desinfectante-lavanda-260-gr-aerosol-limpiador-7791290795785.html",
+          "ean": "7791290795785",
+          "producto": "Aerosol Desinfectante de Ambientes y Superficies Cif Lavanda 360 ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/hogar/11482-cif-bioactive-detergente-limon-500-ml-7791290794061.html",
+          "ean": "7791290794061",
+          "producto": "Detergente Cif Bioactive Limón Botella 500 ml",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/13424-tena-discreet-natural-care-protectores-diarios-sin-alas-x-15-unidades-7790770602865.html",
+          "ean": "7790770602865",
+          "producto": "Protector diario Tena discreet natural care sin alas 15 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/14841-ob-original-tampones-medio-x-8-unidades--7891010254773.html",
+          "ean": "7891010254773",
+          "producto": "Tampones o B Original Medio x 8un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/8873-siempre-libre-especial-con-alas-toallitas-x-8-7790010002653.html",
+          "ean": "7790010002653",
+          "producto": "Toallas Siempre Libre Especial x 8un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-capilar/14827-dove-mascara-de-tratamiento-uv-repair-glow-x-250-gr-7891150103481.html",
+          "ean": "7891150103481",
+          "producto": "Crema Dove Tratamiento Uv Repair x 250cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-de-la-piel/9640-hipoglos-vl-x-pomada-30-g-7793742002502.html",
+          "ean": "7793742002502",
+          "producto": "Crema Bronceadora Dermaglos Factor 30 X 120 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/perfumes-y-fragancias/9037-bross-london-warrior-desodorante-150-ml-7791600572587.html",
+          "ean": "7791600572587",
+          "producto": "Desodorante Bross London Warrior x 150cc",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/13531-comodin-anatomicos-juvenil-panal-adulto-mediano-x-8-unidades-7791229152917.html",
+          "ean": "7791229152917",
+          "producto": "Pañal Comodin Juvenil Anatomico M 8un",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-e-higiene-personal/6932-nosotras-toalla-maternidad-x-10-unidades--7702027042010.html",
+          "ean": "7702027042010",
+          "producto": "Toallas Nosotras de maternidad 10 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/categorias/15843-johnson-baby-acondicionador-manzanilla-x-400-ml--7790010540254.html",
+          "ean": "7790010540254",
+          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-oral/14980-sensodyne-proesmalte-ninos-crema-dental-berry-twist-x-100-gr-7794640173585.html",
+          "ean": "7794640173585",
+          "producto": "Crema dental Sensodyne Kids proesmalte 90 grs",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciaslider.com.ar/cuidado-oral/15344-johnson-reach-expands-plus-hilo-dental-x-50-mts--7891010038892.html",
+          "ean": "7891010038892",
+          "producto": "Hilo dental Johnson & Johnson expansion plus 50 m",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7791293051017",
+          "nombre": "DOVE BOND INTENSE REPAIR SHAMPOO X 400 Ml",
+          "marca": "Dove",
+          "precio": "null",
+          "cat1": "Cuidado e Higiene Personal",
+          "cat2": "null",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "https://farmaciaslider.com.ar/141-cicatrizantes"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -230973,353 +231448,6 @@
           "imagen": "https://d2j6dbq0eux0bg.cloudfront.net/images/100360007/products/843454641/5835326321.jpg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "aptecnologia.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 17,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/secarropas-drean-qv-5-5k/",
-          "ean": "7795473001229",
-          "producto": "Secarropas Qv 5.5kg Blanco 61x35x35cm Drean",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/ventilador-liliana-votr18-mesa/",
-          "ean": "7793862007746",
-          "producto": "Ventilador Turbo 18\" 75 W 3 Velocidades Negro VOTR18 Liliana",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/heladera-whirlpool-wrm42hk-386l-acero-inverter/",
-          "ean": "7891129552074",
-          "producto": "Heladera No Frost Inverter Eficiencia D 386 Lts Inoxidable WRM42HK Whirlpool",
-          "rubro": "Electro y Tecnología > Heladeras y Freezers",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/pava-atma-pe1821ap2-blanco-c-corte/",
-          "ean": "7799111033290",
-          "producto": "Pava Eléctrica Atma De 1.7 Lts Con Corte Automático",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/pava-electrica-atma-pe1821rap-c-corte-roja/",
-          "ean": "7799111039131",
-          "eans_asociados": [
-            "7799111039131"
-          ],
-          "producto": "Pava Eléctrica Atma PE1821RAP 2200W 1.7L Roja",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111039131": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/heladera-whirlpool-wrx12k2-117l-acero/",
-          "ean": "7891129530201",
-          "eans_asociados": [
-            "7891129530201"
-          ],
-          "producto": "Heladera Cíclica Eficiencia D 117 Lts Gris WRX12K1 Whirlpool",
-          "rubro": "Electro y Tecnología > Heladeras y Freezers",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891129530201": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/lavarropas-drean-ltdr87sb0-8kg-blanco/",
-          "ean": "7795473038324",
-          "eans_asociados": [
-            "7795473038324"
-          ],
-          "producto": "Lavarropas Drean Carga Superior 8 Kg Blanco Lt",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795473038324": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/estereo-pantalla-sansei-ssp350-control-remoto/",
-          "ean": "7799111679948",
-          "eans_asociados": [
-            "7799111679948"
-          ],
-          "producto": "Estereo Sansei Pantalla Mp5 Mirror Link Ssp350",
-          "rubro": "Automotor > Accesorios Automotor",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111679948": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/vaporera-digital-atma-va8121p-900w/",
-          "ean": "7798192369496",
-          "eans_asociados": [
-            "7798192369496"
-          ],
-          "producto": "Vaporera Digital Atma 3 Bandejas 900W VA8121-NS",
-          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798192369496": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/procesadora-manual-liliana-ah110b-450w/",
-          "ean": "7793862009733",
-          "eans_asociados": [
-            "7793862009733"
-          ],
-          "producto": "Mixer C/vaso Y Batidor Liliana Ah110b",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862009733": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/horno-electrico-atma-hg-3021-30l/",
-          "ean": "7796962990871",
-          "eans_asociados": [
-            "7796962990871"
-          ],
-          "producto": "Horno Grill Atma 30lts. 1200w Hga3021n",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796962990871": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/ventilador-liliana-vsop16-de-mesa/",
-          "ean": "7793862011477",
-          "eans_asociados": [
-            "7793862011477"
-          ],
-          "producto": "Ventilador de Mesa 16\" 65 W 3 Velocidades Negro VSOP16 Liliana",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862011477": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/licuadora-liliana-al110-500w/",
-          "ean": "7793862009818",
-          "eans_asociados": [
-            "7793862009818"
-          ],
-          "producto": "Licuadora Liliana Al110 1,5l",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862009818": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/ventilador-peabody-pe-vp150-turbo/",
-          "ean": "7798111676513",
-          "eans_asociados": [
-            "7798111676513"
-          ],
-          "producto": "Ventilador Turbo 20\" 130 W 3 Velocidades Gris PE-VP150 Peabody",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798111676513": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/lavavajillas-whirlpool-wlv14sy-14c-acero/",
-          "ean": "8003437234460",
-          "eans_asociados": [
-            "8003437234460"
-          ],
-          "producto": "Lavavajillas Inverter 14 Cubiertos Inoxidable WLV14SY Whirlpool",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8003437234460": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/caloventor-liliana-cfh420-2000w/",
-          "ean": "7793862012191",
-          "eans_asociados": [
-            "7793862012191"
-          ],
-          "producto": "Caloventor Compactsun 2000 W CFH420 Gris Liliana",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862012191": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tienda.aptecnologia.com.ar/productos/plancha-liliana-rps900-seca/",
-          "ean": "7793862010050",
-          "eans_asociados": [
-            "7793862010050"
-          ],
-          "producto": "Plancha Liliana Rps900 Seca Azul Y Blanca",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862010050": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7795473001229",
-          "nombre": "Secarropas Drean QV 5.5K",
-          "marca": "Drean",
-          "precio": "259600",
-          "cat1": "Productos",
-          "cat2": null,
-          "imagen": "https://dcdn-us.mitiendanube.com/stores/008/325/108/products/secarropas-drean-qv-5-5k-d0039c1fad84162c3617960646658172-480-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://tienda.aptecnologia.com.ar/productos/"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -245533,6 +245661,346 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "mundolectura.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 14,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.mundolectura.com.ar/productos/apostando-el-corazon-menon-lily/",
+          "ean": "9789878454993",
+          "eans_asociados": [
+            "9789878454993"
+          ],
+          "producto": "Libro Appostando El Corazón - Urano",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878454993": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/dulce-perdicion-rivas-jesica/",
+          "ean": "9789504975939",
+          "eans_asociados": [
+            "9789504975939"
+          ],
+          "producto": "Libro Dulce Perdicion Planeta",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504975939": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/comfy-travel-postales-del-mundo-para-colorear-m-mallet-elizabeth/",
+          "ean": "9789873203916",
+          "eans_asociados": [
+            "9789873203916"
+          ],
+          "producto": "Comfy Travel, Moshi Guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "9789873203916": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/susurros-en-la-oscuridad-andrew-kelly/",
+          "ean": "9789878945583",
+          "eans_asociados": [
+            "9789878945583"
+          ],
+          "producto": "Libro Susurros en la Oscuridad Kelly Andrew",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878945583": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/todo-lo-que-nunca-fuimos-kellen-alice1/",
+          "ean": "9789504997252",
+          "eans_asociados": [
+            "9789504997252"
+          ],
+          "producto": "Libro Todo Lo Que Nunca Fuimos",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504997252": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/argentina-federal-redrado-martin/",
+          "ean": "9789500771849",
+          "eans_asociados": [
+            "9789500771849"
+          ],
+          "producto": "Libro Argentina Federal Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500771849": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/cocinando-con-la-abuela-rita-vallejos-melina/",
+          "ean": "9789877364866",
+          "eans_asociados": [
+            "9789877364866"
+          ],
+          "producto": "Libro Cocinando Con La Abuela Rita Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877364866": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/bluey-abuelitas-bluey/",
+          "ean": "9789877365726",
+          "eans_asociados": [
+            "9789877365726"
+          ],
+          "producto": "Libro Bluey - Abuelitas",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877365726": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/bluey-mini-bluey-bluey/",
+          "ean": "9789877365825",
+          "eans_asociados": [
+            "9789877365825"
+          ],
+          "producto": "Libro Bluey. Mini Bluey Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877365825": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/filosofia-en-11-frases-sztajnszrajber-dario/",
+          "ean": "9789501296877",
+          "eans_asociados": [
+            "9789501296877"
+          ],
+          "producto": "Filosofia En 11 Frases",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789501296877": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/encuentros-ne-rolon-gabriel/",
+          "ean": "9789504988281",
+          "eans_asociados": [
+            "9789504988281"
+          ],
+          "producto": "Libro El Lado B del Amor Gabriel Rolón",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789504988281": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/mi-planner-de-hobbies-anillado-anonimo/",
+          "ean": "9789878988559",
+          "eans_asociados": [
+            "9789878988559"
+          ],
+          "producto": "Libro Planner-hobbies Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789878988559": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/gaturro-35-tira-nik/",
+          "ean": "9789500772808",
+          "eans_asociados": [
+            "9789500772808"
+          ],
+          "producto": "Libro Gaturro 35 Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789500772808": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mundolectura.com.ar/productos/bluey-amor-con-bluey-sudamericana/",
+          "ean": "9789877365245",
+          "eans_asociados": [
+            "9789877365245"
+          ],
+          "producto": "Libro Amor Con Bluey Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877365245": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "9789878454993",
+          "nombre": "APOSTANDO EL CORAZON - MENON LILY",
+          "marca": "",
+          "precio": "46.500,00",
+          "cat1": "Productos",
+          "cat2": "",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/004/836/651/products/9789878454993_1-192d305ae5286db04217190671757138-640-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.mundolectura.com.ar/productos/",
+          "https://www.mundolectura.com.ar/cuentos-y-literatura-infantil/libros-educativos/",
+          "https://www.mundolectura.com.ar/cuentos-y-literatura-infantil/libros-educativos/metodos-pedagogicos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "caferlitoral.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 13,
@@ -246504,324 +246972,6 @@
           "/shop/perfumes-y-fragancias-PC8765",
           "/shop/maquillaje-PC8783",
           "/shop/cuidado-de-la-piel-PC74159"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "mundolectura.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 13,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.mundolectura.com.ar/productos/apostando-el-corazon-menon-lily/",
-          "ean": "9789878454993",
-          "eans_asociados": [
-            "9789878454993"
-          ],
-          "producto": "Libro Appostando El Corazón - Urano",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878454993": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/dulce-perdicion-rivas-jesica/",
-          "ean": "9789504975939",
-          "eans_asociados": [
-            "9789504975939"
-          ],
-          "producto": "Libro Dulce Perdicion Planeta",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789504975939": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/comfy-travel-postales-del-mundo-para-colorear-m-mallet-elizabeth/",
-          "ean": "9789873203916",
-          "eans_asociados": [
-            "9789873203916"
-          ],
-          "producto": "Comfy Travel, Moshi Guadal",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "9789873203916": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/susurros-en-la-oscuridad-andrew-kelly/",
-          "ean": "9789878945583",
-          "eans_asociados": [
-            "9789878945583"
-          ],
-          "producto": "Libro Susurros en la Oscuridad Kelly Andrew",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878945583": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/todo-lo-que-nunca-fuimos-kellen-alice1/",
-          "ean": "9789504997252",
-          "eans_asociados": [
-            "9789504997252"
-          ],
-          "producto": "Libro Todo Lo Que Nunca Fuimos",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789504997252": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/argentina-federal-redrado-martin/",
-          "ean": "9789500771849",
-          "eans_asociados": [
-            "9789500771849"
-          ],
-          "producto": "Libro Argentina Federal Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789500771849": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/cocinando-con-la-abuela-rita-vallejos-melina/",
-          "ean": "9789877364866",
-          "eans_asociados": [
-            "9789877364866"
-          ],
-          "producto": "Libro Cocinando Con La Abuela Rita Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789877364866": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/bluey-abuelitas-bluey/",
-          "ean": "9789877365726",
-          "eans_asociados": [
-            "9789877365726"
-          ],
-          "producto": "Libro Bluey - Abuelitas",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789877365726": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/bluey-mini-bluey-bluey/",
-          "ean": "9789877365825",
-          "eans_asociados": [
-            "9789877365825"
-          ],
-          "producto": "Libro Bluey. Mini Bluey Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789877365825": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/filosofia-en-11-frases-sztajnszrajber-dario/",
-          "ean": "9789501296877",
-          "eans_asociados": [
-            "9789501296877"
-          ],
-          "producto": "Filosofia En 11 Frases",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789501296877": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/encuentros-ne-rolon-gabriel/",
-          "ean": "9789504988281",
-          "eans_asociados": [
-            "9789504988281"
-          ],
-          "producto": "Libro El Lado B del Amor Gabriel Rolón",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789504988281": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/mi-planner-de-hobbies-anillado-anonimo/",
-          "ean": "9789878988559",
-          "eans_asociados": [
-            "9789878988559"
-          ],
-          "producto": "Libro Planner-hobbies Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789878988559": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mundolectura.com.ar/productos/gaturro-35-tira-nik/",
-          "ean": "9789500772808",
-          "eans_asociados": [
-            "9789500772808"
-          ],
-          "producto": "Libro Gaturro 35 Prh",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9789500772808": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "9789878454993",
-          "nombre": "APOSTANDO EL CORAZON - MENON LILY",
-          "marca": "",
-          "precio": "46.500,00",
-          "cat1": "Productos",
-          "cat2": "",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/004/836/651/products/9789878454993_1-192d305ae5286db04217190671757138-640-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.mundolectura.com.ar/productos/",
-          "https://www.mundolectura.com.ar/cuentos-y-literatura-infantil/libros-educativos/",
-          "https://www.mundolectura.com.ar/cuentos-y-literatura-infantil/libros-educativos/metodos-pedagogicos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -279239,6 +279389,171 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "cosasdepapeleria.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://cosasdepapeleria.com/boligrafos/2578-boligrafo-uni-ball-eye-micro-negro-c-12-4902778512548.html",
+          "ean": "4902778512548",
+          "producto": "Marcador Unibal 0.5 Mm Tamaño 0.5 Mm",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cosasdepapeleria.com/acuarela/10-pintura-acuarela-8412027000529.html",
+          "ean": "8412027000529",
+          "producto": "Acuarela Florida Jovi X 12 S/e 1 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cosasdepapeleria.com/recambios-escritura/4821-cartuchos-pelikan-largo-azul-4012700310743.html",
+          "ean": "4012700310743",
+          "eans_asociados": [
+            "4012700310743"
+          ],
+          "producto": "Cartuchos Pelikan X 6 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4012700310743": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cosasdepapeleria.com/inicio/18590-set-para-colorear-33-piezas-3154149070374.html",
+          "ean": "3154149070374",
+          "eans_asociados": [
+            "3154149070374"
+          ],
+          "producto": "Kit Coloreo 50 Piezas Maped",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "3154149070374": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cosasdepapeleria.com/grapadoras/380-grapadora-ergologic-mini-3154143521117.html",
+          "ean": "3154143521117",
+          "eans_asociados": [
+            "3154143521117"
+          ],
+          "producto": "Abrochadora Maped Ergologic Mini 24/6-26/6-s/e",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "3154143521117": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cosasdepapeleria.com/ceras/14-lapiceros-colores-surtidos-plasticolor--8412027006279.html",
+          "ean": "8412027006279",
+          "eans_asociados": [
+            "8412027006279"
+          ],
+          "producto": "Plastipinturita Jovi Plasticolor X 12 Xl-s/e",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "8412027006279": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cosasdepapeleria.com/rotuladores/20316-rotulador-stabilo-68-16-esmeralda-claro-4006381326223.html",
+          "ean": "4006381326223",
+          "eans_asociados": [
+            "4006381326223"
+          ],
+          "producto": "Boligrafo Galaxy Stabilo Az/neg",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4006381326223": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4902778512548",
+          "nombre": "Boligrafo Uni Ball Eye Micro Negro",
+          "marca": "Uni-Ball",
+          "precio": "",
+          "cat1": "boligrafos",
+          "cat2": "",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://cosasdepapeleria.com/boligrafos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "icbc.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 6,
@@ -283926,149 +284241,6 @@
           "https://tiburoncin.com.ar/categoria-producto/rebozados/",
           "https://tiburoncin.com.ar/categoria-producto/sin-tacc/",
           "https://tiburoncin.com.ar/categoria-producto/vegetarianos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cosasdepapeleria.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://cosasdepapeleria.com/boligrafos/2578-boligrafo-uni-ball-eye-micro-negro-c-12-4902778512548.html",
-          "ean": "4902778512548",
-          "producto": "Marcador Unibal 0.5 Mm Tamaño 0.5 Mm",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cosasdepapeleria.com/acuarela/10-pintura-acuarela-8412027000529.html",
-          "ean": "8412027000529",
-          "producto": "Acuarela Florida Jovi X 12 S/e 1 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cosasdepapeleria.com/recambios-escritura/4821-cartuchos-pelikan-largo-azul-4012700310743.html",
-          "ean": "4012700310743",
-          "eans_asociados": [
-            "4012700310743"
-          ],
-          "producto": "Cartuchos Pelikan X 6 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4012700310743": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cosasdepapeleria.com/inicio/18590-set-para-colorear-33-piezas-3154149070374.html",
-          "ean": "3154149070374",
-          "eans_asociados": [
-            "3154149070374"
-          ],
-          "producto": "Kit Coloreo 50 Piezas Maped",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "3154149070374": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cosasdepapeleria.com/grapadoras/380-grapadora-ergologic-mini-3154143521117.html",
-          "ean": "3154143521117",
-          "eans_asociados": [
-            "3154143521117"
-          ],
-          "producto": "Abrochadora Maped Ergologic Mini 24/6-26/6-s/e",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "3154143521117": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cosasdepapeleria.com/ceras/14-lapiceros-colores-surtidos-plasticolor--8412027006279.html",
-          "ean": "8412027006279",
-          "eans_asociados": [
-            "8412027006279"
-          ],
-          "producto": "Plastipinturita Jovi Plasticolor X 12 Xl-s/e",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "8412027006279": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "4902778512548",
-          "nombre": "Boligrafo Uni Ball Eye Micro Negro",
-          "marca": "Uni-Ball",
-          "precio": "",
-          "cat1": "boligrafos",
-          "cat2": "",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://cosasdepapeleria.com/boligrafos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -304650,6 +304822,122 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "megaofficesupplies.com.au",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://megaofficesupplies.com.au/products/playmobil-pirates-pirate-raft-carry-case",
+          "ean": "4008789056559",
+          "eans_asociados": [
+            "4008789056559"
+          ],
+          "producto": "Figura Maletin Piratas Playmobil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4008789056559": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://megaofficesupplies.com.au/products/sistema-nest-it-container-1-5l-blue-pack-of-3",
+          "ean": "9414202591333",
+          "eans_asociados": [
+            "9414202591333"
+          ],
+          "producto": "Hermético 1.5l Nest It 3 Pack Sistema",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9414202591333": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://megaofficesupplies.com.au/products/uni-ball-eye-ub-157-liquid-ink-rollerball-pen-fine-0-7mm-pink-box-of-12",
+          "ean": "4902778552223",
+          "eans_asociados": [
+            "4902778552223"
+          ],
+          "producto": "Roller Uni - Bal Eye Ub 157 0.7mm D Tipo Ii Eye Ub 157 0.7mm Color Rosa",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4902778552223": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://megaofficesupplies.com.au/products/stabilo-49698-pen-68-premium-colouring-fibre-tip-pen-1-0mm-light-emerald-box-of-10",
+          "ean": "4006381326223",
+          "eans_asociados": [
+            "4006381326223"
+          ],
+          "producto": "Boligrafo Galaxy Stabilo Az/neg",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4006381326223": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "4008789056559",
+          "nombre": "Playmobil Pirates Pirate Raft Carry Case",
+          "marca": "Playmobil",
+          "precio": "No disponible en fragmento",
+          "cat1": "Educational supplies",
+          "cat2": "Educational supplies",
+          "imagen": "https://megaofficesupplies.com.au/cdn/shop/files/playmobil-pirates-pirate-raft-carry-case-1.jpg?v=1796218428&width=1920"
+        },
+        "urls_categorias_muestra": [
+          "/collections/office-supplies",
+          "/collections/educational-supplies",
+          "/collections/art-craft-supplies"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "clubsoftys.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 3,
@@ -305750,101 +306038,6 @@
           "https://www.mandrakelibros.com.ar/catalogo/usados1/",
           "https://www.mandrakelibros.com.ar/catalogo/ficcion1/",
           "https://www.mandrakelibros.com.ar/catalogo/arte-y-cultura/comics/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "megaofficesupplies.com.au",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://megaofficesupplies.com.au/products/playmobil-pirates-pirate-raft-carry-case",
-          "ean": "4008789056559",
-          "eans_asociados": [
-            "4008789056559"
-          ],
-          "producto": "Figura Maletin Piratas Playmobil",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4008789056559": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://megaofficesupplies.com.au/products/sistema-nest-it-container-1-5l-blue-pack-of-3",
-          "ean": "9414202591333",
-          "eans_asociados": [
-            "9414202591333"
-          ],
-          "producto": "Hermético 1.5l Nest It 3 Pack Sistema",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9414202591333": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://megaofficesupplies.com.au/products/uni-ball-eye-ub-157-liquid-ink-rollerball-pen-fine-0-7mm-pink-box-of-12",
-          "ean": "4902778552223",
-          "eans_asociados": [
-            "4902778552223"
-          ],
-          "producto": "Roller Uni - Bal Eye Ub 157 0.7mm D Tipo Ii Eye Ub 157 0.7mm Color Rosa",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4902778552223": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "4008789056559",
-          "nombre": "Playmobil Pirates Pirate Raft Carry Case",
-          "marca": "Playmobil",
-          "precio": "No disponible en fragmento",
-          "cat1": "Educational supplies",
-          "cat2": "Educational supplies",
-          "imagen": "https://megaofficesupplies.com.au/cdn/shop/files/playmobil-pirates-pirate-raft-carry-case-1.jpg?v=1796218428&width=1920"
-        },
-        "urls_categorias_muestra": [
-          "/collections/office-supplies",
-          "/collections/educational-supplies",
-          "/collections/art-craft-supplies"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -333290,6 +333483,75 @@
           "/collections/baking-products",
           "/collections/dairy",
           "/collections/dinners"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "lineablancasrl.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.lineablancasrl.com.ar/productos/termotanque-electrico-120-lts-alta-recuperacion-senorial/",
+          "ean": "7796825008071",
+          "eans_asociados": [
+            "7796825008071"
+          ],
+          "producto": "Termotanque Señorial Family Electrico 120 Lts",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796825008071": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lineablancasrl.com.ar/productos/termotanque-negro-electrico-80-lts-conexion-inferior/",
+          "ean": "7796825008330",
+          "eans_asociados": [
+            "7796825008330"
+          ],
+          "producto": "Termotanque Eléctrico Señorial Black 2.0 80 L",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796825008330": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7796825008071",
+          "nombre": "TERMOTANQUE ELÉCTRICO SEÑORIAL FAMILY 120 LITROS",
+          "marca": "Señorial",
+          "precio": "425.630,00",
+          "cat1": "Agua Caliente",
+          "cat2": "Calefones y Termotanques",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/979/995/products/d_q_np_773939-mla99933061987_112025-f-f083c871b01a9aefc417786944902659-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.lineablancasrl.com.ar/productos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -367492,55 +367754,6 @@
           "https://ladrogueria.com/865-cosmetica",
           "https://ladrogueria.com/872-facial",
           "https://ladrogueria.com/876-cremas-faciales"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "lineablancasrl.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.lineablancasrl.com.ar/productos/termotanque-electrico-120-lts-alta-recuperacion-senorial/",
-          "ean": "7796825008071",
-          "eans_asociados": [
-            "7796825008071"
-          ],
-          "producto": "Termotanque Señorial Family Electrico 120 Lts",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796825008071": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7796825008071",
-          "nombre": "TERMOTANQUE ELÉCTRICO SEÑORIAL FAMILY 120 LITROS",
-          "marca": "Señorial",
-          "precio": "425.630,00",
-          "cat1": "Agua Caliente",
-          "cat2": "Calefones y Termotanques",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/979/995/products/d_q_np_773939-mla99933061987_112025-f-f083c871b01a9aefc417786944902659-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.lineablancasrl.com.ar/productos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -968450,6 +968663,419 @@
       ],
       "evidencia_ean": {
         "7798081280956": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/yogurisimo-griego-bebible-natural-1l",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7791337009776",
+      "producto_referencia": "Yogur Bebible Natural Sin Endulzar Conicet 900 Grs Yogurisimo",
+      "rubro": "Frescos y Lácteos > Yogures",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791337009776"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791337009776",
+          "producto": "Yogur Bebible Natural Sin Endulzar Conicet 900 Grs Yogurisimo",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791337009776": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://tienda.aptecnologia.com.ar/productos/freezer-whirlpool-wha22d2-220l-blanco/",
+      "dominio": "tienda.aptecnologia.com.ar",
+      "dominio_raiz": "aptecnologia.com.ar",
+      "ean_buscado": "7891129536463",
+      "producto_referencia": "Freezer Wha22d2 Horizontal 220ltrs Blanco Whirlpool",
+      "rubro": "Electro y Tecnología > Heladeras y Freezers",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7891129536463"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7891129536463",
+          "producto": "Freezer Wha22d2 Horizontal 220ltrs Blanco Whirlpool",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7891129536463": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.lineablancasrl.com.ar/productos/termotanque-negro-electrico-80-lts-conexion-inferior/",
+      "dominio": "www.lineablancasrl.com.ar",
+      "dominio_raiz": "lineablancasrl.com.ar",
+      "ean_buscado": "7796825008330",
+      "producto_referencia": "Termotanque Eléctrico Señorial Black 2.0 80 L",
+      "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7796825008330"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7796825008330",
+          "producto": "Termotanque Eléctrico Señorial Black 2.0 80 L",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7796825008330": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.perfumeriamiracle.com/product-page/lattafa-mayar-100ml-edp",
+      "dominio": "www.perfumeriamiracle.com",
+      "dominio_raiz": "perfumeriamiracle.com",
+      "ean_buscado": "6291108732496",
+      "producto_referencia": "Perfume Lattafa Mayar EDP 100ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6291108732496"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6291108732496",
+          "producto": "Perfume Lattafa Mayar EDP 100ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6291108732496": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://megaofficesupplies.com.au/products/stabilo-49698-pen-68-premium-colouring-fibre-tip-pen-1-0mm-light-emerald-box-of-10",
+      "dominio": "megaofficesupplies.com.au",
+      "dominio_raiz": "megaofficesupplies.com.au",
+      "ean_buscado": "4006381326223",
+      "producto_referencia": "Boligrafo Galaxy Stabilo Az/neg",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4006381326223"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4006381326223",
+          "producto": "Boligrafo Galaxy Stabilo Az/neg",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4006381326223": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cosasdepapeleria.com/rotuladores/20316-rotulador-stabilo-68-16-esmeralda-claro-4006381326223.html",
+      "dominio": "cosasdepapeleria.com",
+      "dominio_raiz": "cosasdepapeleria.com",
+      "ean_buscado": "4006381326223",
+      "producto_referencia": "Boligrafo Galaxy Stabilo Az/neg",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4006381326223"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4006381326223",
+          "producto": "Boligrafo Galaxy Stabilo Az/neg",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4006381326223": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://bazarmafersa.com.ar/producto/bols-mediano-satinado-yesi/",
+      "dominio": "bazarmafersa.com.ar",
+      "dominio_raiz": "bazarmafersa.com.ar",
+      "ean_buscado": "7792579029232",
+      "producto_referencia": "Bowls Medio Carioca. Cap 1200 Cc ø 180 Mm-s/e",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792579029232"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792579029232",
+          "producto": "Bowls Medio Carioca. Cap 1200 Cc ø 180 Mm-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792579029232": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://cuspide.com/producto/amor-con-bluey/",
+      "dominio": "cuspide.com",
+      "dominio_raiz": "cuspide.com",
+      "ean_buscado": "9789877365245",
+      "producto_referencia": "Libro Amor Con Bluey Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789877365245"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789877365245",
+          "producto": "Libro Amor Con Bluey Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789877365245": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.nadirlibros.com.ar/productos/bluey-amor-con-bluey/",
+      "dominio": "www.nadirlibros.com.ar",
+      "dominio_raiz": "nadirlibros.com.ar",
+      "ean_buscado": "9789877365245",
+      "producto_referencia": "Libro Amor Con Bluey Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789877365245"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789877365245",
+          "producto": "Libro Amor Con Bluey Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789877365245": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.mundolectura.com.ar/productos/bluey-amor-con-bluey-sudamericana/",
+      "dominio": "www.mundolectura.com.ar",
+      "dominio_raiz": "mundolectura.com.ar",
+      "ean_buscado": "9789877365245",
+      "producto_referencia": "Libro Amor Con Bluey Prh",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789877365245"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789877365245",
+          "producto": "Libro Amor Con Bluey Prh",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789877365245": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
