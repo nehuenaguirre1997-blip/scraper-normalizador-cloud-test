@@ -317,6 +317,7 @@ def _validar_contrato_scraper_actual(
         ]
         if cola_filtrada != cola:
             progreso["cola_ejecucion"] = cola_filtrada
+            progreso["ciclos_sin_crecimiento"] = progreso.get("ciclos_sin_crecimiento", 0) + 1
             cambio = True
 
         candidatos = progreso.setdefault("candidatos_aprendizaje_pendientes", {})
