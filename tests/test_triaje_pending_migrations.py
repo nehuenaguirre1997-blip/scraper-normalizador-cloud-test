@@ -96,6 +96,38 @@ class PendingContractMigrationTriageTests(unittest.TestCase):
 
         self.assertEqual(pendientes, [])
 
+    def test_pending_migration_overrides_legacy_saltados_marker(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [],
+            "scrapers_migracion_contrato": {
+                domain: {"status": "PENDING_MIGRATION", "reason": "legacy"}
+            },
+            "completados": [],
+            "saltados": [domain],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+        }
+
+        pendientes = self._run(progress, domain)
+
+        self.assertEqual(len(pendientes), 1)
+
+    def test_saltados_without_pending_migration_remains_excluded(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [],
+            "scrapers_migracion_contrato": {},
+            "completados": [],
+            "saltados": [domain],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+        }
+
+        pendientes = self._run(progress, domain)
+
+        self.assertEqual(pendientes, [])
+
     def test_explicit_terminal_states_override_pending_migration(self):
         domain = "farmacia.example.com.ar"
         base = {
@@ -111,7 +143,6 @@ class PendingContractMigrationTriageTests(unittest.TestCase):
 
         for terminal_key in (
             "completados",
-            "saltados",
             "descartados_triaje",
             "scrapers_cuarentena",
         ):
