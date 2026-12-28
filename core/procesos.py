@@ -36,8 +36,10 @@ _PROCESOS_HIJOS: Dict[str, subprocess.Popen] = {}
 # Revalidar una cantidad acotada por workflow evita reactivar de golpe todas
 # las tiendas bloqueadas; el supervisor mantiene el límite real de concurrencia.
 MAX_REVALIDACIONES_CUARENTENA_POR_WORKFLOW = 8
-# The runner writes its final telemetry and Supabase attempt row after SIGTERM.
-GRACIA_CIERRE_SCRAPER_SEG = 7.0
+# The runner must finish its SQLite delta scan, atomic telemetry write and
+# Supabase attempt upsert after SIGTERM. The 7s window cut off active finalizers.
+# This is deliberately longer than the bounded HTTP read timeout.
+GRACIA_CIERRE_SCRAPER_SEG = 75.0
 
 _CIERRE_EN_CURSO = threading.Event()
 
