@@ -374,6 +374,20 @@ while True:
 """
         self.assertEqual(verificar_almacen_productos_sqlite(source), (True, "OK"))
 
+    def test_ast_gate_rejects_commit_deferred_until_after_url_loop(self):
+        source = """
+import sqlite3
+from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
+almacen_productos = AlmacenProductosSQLite(conn)
+while True:
+    almacen_productos.guardar(item)
+conn.commit()
+"""
+        ok, mensaje = verificar_almacen_productos_sqlite(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_COMMIT_REQUIRED", mensaje)
+
     def test_ast_gate_rejects_missing_store_import(self):
         source = """
 almacen_productos = object()
