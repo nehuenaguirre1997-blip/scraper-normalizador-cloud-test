@@ -150,6 +150,30 @@ def _nombres_destino_ast(nodo: ast.AST) -> set[str]:
     return set()
 
 
+def verificar_literales_json_python(tree: ast.AST) -> Tuple[bool, str]:
+    """Rechaza true/false/null usados como nombres sin convertirlos a sintaxis Python."""
+    literales_json = {
+        "true": "True",
+        "false": "False",
+        "null": "None",
+    }
+    for nodo in ast.walk(tree):
+        if (
+            isinstance(nodo, ast.Name)
+            and isinstance(nodo.ctx, ast.Load)
+            and nodo.id in literales_json
+        ):
+            reemplazo = literales_json[nodo.id]
+            return False, (
+                "PYTHON_JSON_LITERAL_UNDEFINED: "
+                f"'{nodo.id}' aparece como identificador Python en la línea "
+                f"{getattr(nodo, 'lineno', '?')}; usar '{reemplazo}'. "
+                "Los literales JSON true/false/null deben convertirse a "
+                "True/False/None o decodificarse con json.loads()."
+            )
+    return True, "OK"
+
+
 def _validar_namespace_argparse_ast(tree: ast.AST) -> Tuple[bool, str]:
     """Checks that args.<attr> matches a declared argparse destination."""
     module_aliases: set[str] = set()
@@ -370,6 +394,10 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
         tree = ast.parse(src, filename=filename)
     except SyntaxError as exc:
         return False, f"No se pudo analizar AST del scraper: {exc}"
+
+    literales_ok, motivo_literales = verificar_literales_json_python(tree)
+    if not literales_ok:
+        return False, motivo_literales
 
     argumentos_ok, motivo_argumentos = _validar_namespace_argparse_ast(tree)
     if not argumentos_ok:
