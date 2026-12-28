@@ -432,7 +432,8 @@ class RadiographySampleIdentityTests(unittest.TestCase):
     def test_farmaciasnatal_product_gtin_is_not_taken_from_related_jsonld_nodes(self):
         url = "https://farmaciasnatal.com.ar/productos/7509546686042/"
         ean_producto = "7509546686042"
-        ean_relacionado = "7793100111891"
+        ean_relacionado_1393 = "7793100111891"
+        ean_relacionado_1396 = "7891150049888"
         nombre = "Pasta Dental Colgate Carbon activado 90 gr"
 
         productos = [
@@ -444,7 +445,8 @@ class RadiographySampleIdentityTests(unittest.TestCase):
             }
             for i in range(8)
         ]
-        productos[0]["gtin13"] = ean_relacionado
+        productos[0]["gtin13"] = ean_relacionado_1393
+        productos[1]["gtin13"] = ean_relacionado_1396
         productos.append({
             "@type": "Product",
             "name": nombre,
@@ -462,12 +464,16 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         metodo_correcto = radiografia._ean_en_contexto_producto(
             soup, url, ean_producto, nombre
         )
-        metodo_relacionado = radiografia._ean_en_contexto_producto(
-            soup, url, ean_relacionado, nombre
+        metodo_relacionado_1393 = radiografia._ean_en_contexto_producto(
+            soup, url, ean_relacionado_1393, nombre
+        )
+        metodo_relacionado_1396 = radiografia._ean_en_contexto_producto(
+            soup, url, ean_relacionado_1396, nombre
         )
 
         self.assertEqual(metodo_correcto, "jsonld_nombre_producto")
-        self.assertEqual(metodo_relacionado, "")
+        self.assertEqual(metodo_relacionado_1393, "")
+        self.assertEqual(metodo_relacionado_1396, "")
         contexto = radiografia._extraer_contexto_productos_jsonld(
             soup, url, nombre
         )
