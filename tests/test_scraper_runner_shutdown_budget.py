@@ -81,6 +81,12 @@ class ScraperRunnerShutdownBudgetTests(unittest.TestCase):
             scraper_runner.HTTP_DEFAULT_TIMEOUT,
         )
 
+    def test_explicit_none_http_timeout_is_bounded(self):
+        self.assertEqual(
+            self._send_through_interceptor(None),
+            scraper_runner.HTTP_DEFAULT_TIMEOUT,
+        )
+
     def test_explicit_http_timeout_is_preserved(self):
         explicit = (2.0, 4.0)
         self.assertEqual(self._send_through_interceptor(explicit), explicit)
