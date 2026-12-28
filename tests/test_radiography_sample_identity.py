@@ -25,6 +25,16 @@ class RadiographySampleIdentityTests(unittest.TestCase):
     EAN_PAGE = "7793742003738"
     EAN_RELATED = "7793742003790"
 
+    @staticmethod
+    def _gtin13(indice: int) -> str:
+        cuerpo = f"779{int(indice):09d}"
+        suma = sum(
+            int(digito) * (3 if posicion % 2 == 0 else 1)
+            for posicion, digito in enumerate(reversed(cuerpo))
+        )
+        verificador = (10 - (suma % 10)) % 10
+        return cuerpo + str(verificador)
+
     def _html(self, include_jsonld: bool = False) -> str:
         jsonld = ""
         if include_jsonld:
@@ -301,7 +311,7 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         muestras = [
             {
                 "url": f"https://www.farmacialeloir.com.ar/producto-verificado-{indice}",
-                "ean": self.EAN_PAGE if indice == 0 else f"77937420037{indice:02d}",
+                "ean": self.EAN_PAGE if indice == 0 else self._gtin13(indice),
                 "producto": self.PRODUCT,
             }
             for indice in range(35)
@@ -327,9 +337,9 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         muestras = [
             {"url": "https://tienda.example/producto/1", "ean": "7793742003738"},
             {"url": "https://tienda.example/producto/1-alias", "ean": "779-374-200-3738"},
-            {"url": "https://tienda.example/producto/2", "ean": "7793742003790"},
+            {"url": "https://tienda.example/producto/2", "ean": "4006381333931"},
             {"url": "https://tienda.example/producto/3", "ean": "7793742003738"},
-            {"url": "https://tienda.example/producto/4", "ean": "7793742003791"},
+            {"url": "https://tienda.example/producto/4", "ean": "7460123477814"},
             {"url": "https://tienda.example/producto/sin-ean"},
         ]
 
@@ -346,7 +356,10 @@ class RadiographySampleIdentityTests(unittest.TestCase):
 
     def test_priority_sample_limit_is_hard_capped_at_30(self):
         muestras = [
-            {"url": f"https://tienda.example/producto/{indice}", "ean": f"779000000{indice:04d}"}
+            {
+                "url": f"https://tienda.example/producto/{indice}",
+                "ean": self._gtin13(indice),
+            }
             for indice in range(40)
         ]
         self.assertEqual(len(radiografia.seleccionar_urls_muestra_prioritarias(muestras, 100)), 30)
@@ -354,7 +367,8 @@ class RadiographySampleIdentityTests(unittest.TestCase):
     def test_priority_sample_selector_skips_urls_without_verified_ean(self):
         muestras = [
             {"url": "https://tienda.example/producto/sin-ean"},
-            {"url": "https://tienda.example/producto/1", "ean": "7793742003738"},
+            {"url": "https://tienda.example/producto/1", "ean": "7798123970098"},
+            {"url": "https://tienda.example/producto/2", "ean": "7798123970097"},
         ]
         self.assertEqual(
             radiografia.seleccionar_urls_muestra_prioritarias(muestras),
@@ -362,7 +376,7 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         )
 
     def test_priority_sample_selector_returns_empty_when_limit_is_zero(self):
-        muestras = [{"url": "https://tienda.example/producto/1", "ean": "7793742003738"}]
+        muestras = [{"url": "https://tienda.example/producto/1", "ean": "7798123970098"}]
         self.assertEqual(radiografia.seleccionar_urls_muestra_prioritarias(muestras, 0), [])
 
     def test_generator_prompt_requires_all_known_samples_before_navigation(self):
