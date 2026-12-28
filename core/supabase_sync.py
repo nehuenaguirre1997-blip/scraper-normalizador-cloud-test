@@ -306,16 +306,19 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if _OBSERVACIONES_SYNC_DESHABILITADA:
         return 0
 
-    filas = conn.execute(
-        """
-        SELECT ean, mercado, dominio_origen, payload_json
-        FROM observaciones_mercado_pendientes
-        WHERE estado = 'PENDIENTE'
-        ORDER BY actualizado_en
-        LIMIT ?
-        """,
-        (SUPABASE_BATCH_SIZE,),
-    ).fetchall()
+    try:
+        filas = conn.execute(
+            """
+            SELECT ean, mercado, dominio_origen, payload_json
+            FROM observaciones_mercado_pendientes
+            WHERE estado = 'PENDIENTE'
+            ORDER BY actualizado_en
+            LIMIT ?
+            """,
+            (SUPABASE_BATCH_SIZE,),
+        ).fetchall()
+    except sqlite3.Error:
+        return 0
     payloads = []
     claves = []
     for ean, mercado, dominio, payload_json in filas:
