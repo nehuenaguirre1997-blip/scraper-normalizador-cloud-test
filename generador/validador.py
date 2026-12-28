@@ -829,6 +829,68 @@ def verificar_semillas_muestra_en_codigo(
     except SyntaxError as exc:
         return False, f"SAMPLE_SEEDS_SYNTAX: {exc}"
 
+    aliases_cola: set[str] = set()
+    aliases_cargar_visitadas: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.ImportFrom) and nodo.module == "core.crawler_queue":
+            for alias in nodo.names:
+                if alias.name == "ColaURLsDeduplicada":
+                    aliases_cola.add(alias.asname or alias.name)
+                elif alias.name == "cargar_urls_visitadas":
+                    aliases_cargar_visitadas.add(alias.asname or alias.name)
+
+    visitadas_cargadas: set[str] = set()
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)):
+            continue
+        valor = nodo.value
+        if not isinstance(valor, ast.Call) or not isinstance(valor.func, ast.Name):
+            continue
+        if valor.func.id not in aliases_cargar_visitadas or len(valor.args) != 1:
+            continue
+        fetchall = valor.args[0]
+        if not (
+            isinstance(fetchall, ast.Call)
+            and isinstance(fetchall.func, ast.Attribute)
+            and fetchall.func.attr == "fetchall"
+        ):
+            continue
+        destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+        for destino in destinos:
+            if isinstance(destino, ast.Name):
+                visitadas_cargadas.add(destino.id)
+
+    colas_validas: set[str] = set()
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)):
+            continue
+        valor = nodo.value
+        if not isinstance(valor, ast.Call) or not isinstance(valor.func, ast.Name):
+            continue
+        if valor.func.id not in aliases_cola:
+            continue
+        argumentos = {kw.arg: kw.value for kw in valor.keywords if kw.arg}
+        visitadas = argumentos.get("visitadas")
+        maximo = argumentos.get("max_pendientes")
+        if not (
+            isinstance(visitadas, ast.Name)
+            and visitadas.id in visitadas_cargadas
+            and isinstance(maximo, ast.Constant)
+            and type(maximo.value) is int
+            and 1 <= maximo.value <= 10_000
+        ):
+            continue
+        destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+        for destino in destinos:
+            if isinstance(destino, ast.Name):
+                colas_validas.add(destino.id)
+
+    if not colas_validas:
+        return False, (
+            "SAMPLE_SEEDS_QUEUE_REQUIRED: crear una ColaURLsDeduplicada válida "
+            "con visitadas cargadas desde SQLite antes de sembrar todas_muestras."
+        )
+
     nombres_listas: set[str] = set()
     for nodo in ast.walk(tree):
         if not isinstance(nodo, (ast.Assign, ast.AnnAssign)):
@@ -876,6 +938,8 @@ def verificar_semillas_muestra_en_codigo(
                 isinstance(llamada, ast.Call)
                 and isinstance(llamada.func, ast.Attribute)
                 and llamada.func.attr == "appendleft"
+                and isinstance(llamada.func.value, ast.Name)
+                and llamada.func.value.id in colas_validas
             ):
                 sembradas_prioritarias = True
                 break
