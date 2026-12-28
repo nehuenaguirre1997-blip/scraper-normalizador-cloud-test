@@ -1349,13 +1349,98 @@ def sincronizar_db_sqlite_a_supabase(
         )
 
 
-def exportar_observaciones_mercado_pendientes(directorio: str = OUT_DIR) -> str:
+def _listar_bases_sqlite_scrapers_reconocidos(
+    directorio: str,
+    mapa_slugs: Optional[Dict[str, str]] = None,
+) -> tuple[List[tuple[str, str, str]], int, List[str]]:
+    """Devuelve solo DBs con scraper Python asociado y dominio verificable.
+
+    Las cachés de Actions pueden restaurar SQLite de tests/diagnósticos junto
+    con las DBs comerciales. Un nombre datos_*.db por sí solo nunca acredita
+    que sea una tienda. Se exige scraper_<mismo_slug>.py y un dominio derivado
+    del estado persistido o, como fallback, de URLs estáticas del propio scraper.
+    """
+    if mapa_slugs is None:
+        try:
+            from core.procesos import construir_mapa_slug_a_dominio
+
+            mapa_slugs = construir_mapa_slug_a_dominio()
+        except Exception as exc:
+            print(
+                "[SUPABASE SYNC] No se pudo construir el mapa de scrapers; "
+                f"el barrido global queda en modo fail-closed: {type(exc).__name__}: {str(exc)[:140]}",
+                flush=True,
+            )
+            mapa_slugs = {}
+
+    try:
+        from core.procesos import _inferir_dominio_desde_codigo
+    except Exception:
+        _inferir_dominio_desde_codigo = None
+
+    reconocidas: List[tuple[str, str, str]] = []
+    omitidas = 0
+    ejemplos: List[str] = []
+
+    for db_path in sorted(glob.glob(os.path.join(directorio, "datos_*.db"))):
+        nombre_db = os.path.basename(db_path)
+        slug = nombre_db[len("datos_"):-len(".db")]
+        if not slug:
+            omitidas += 1
+            if len(ejemplos) < 5:
+                ejemplos.append(nombre_db)
+            continue
+
+        scraper_path = os.path.join(directorio, f"scraper_{slug}.py")
+        if not os.path.isfile(scraper_path):
+            omitidas += 1
+            if len(ejemplos) < 5:
+                ejemplos.append(nombre_db)
+            continue
+
+        dominio_estado = str((mapa_slugs or {}).get(slug) or "").strip()
+        dominio_codigo = ""
+        if _inferir_dominio_desde_codigo is not None:
+            try:
+                dominio_codigo = str(
+                    _inferir_dominio_desde_codigo(scraper_path, slug) or ""
+                ).strip()
+            except Exception:
+                dominio_codigo = ""
+
+        if dominio_estado and dominio_codigo:
+            if _quitar_www(dominio_estado) != _quitar_www(dominio_codigo):
+                omitidas += 1
+                if len(ejemplos) < 5:
+                    ejemplos.append(nombre_db)
+                continue
+
+        dominio = dominio_estado or dominio_codigo
+        if not dominio:
+            omitidas += 1
+            if len(ejemplos) < 5:
+                ejemplos.append(nombre_db)
+            continue
+
+        reconocidas.append((db_path, slug, dominio))
+
+    return reconocidas, omitidas, ejemplos
+
+
+def exportar_observaciones_mercado_pendientes(
+    directorio: str = OUT_DIR,
+    mapa_slugs: Optional[Dict[str, str]] = None,
+) -> str:
     os.makedirs(directorio, exist_ok=True)
     destino = os.path.join(directorio, "observaciones_mercado_pendientes.jsonl")
     temporal = destino + ".tmp"
     total = 0
+    bases, omitidas, ejemplos = _listar_bases_sqlite_scrapers_reconocidos(
+        directorio,
+        mapa_slugs=mapa_slugs,
+    )
     with open(temporal, "w", encoding="utf-8") as salida:
-        for db_path in sorted(glob.glob(os.path.join(directorio, "datos_*.db"))):
+        for db_path, _tienda_slug, _dominio in bases:
             try:
                 conn = sqlite3.connect(db_path, timeout=3.0)
                 _asegurar_columna_sync(conn)
@@ -1383,6 +1468,12 @@ def exportar_observaciones_mercado_pendientes(directorio: str = OUT_DIR) -> str:
                 print(f"[MERCADOS] No se pudo exportar {db_path}: {exc}", flush=True)
     os.replace(temporal, destino)
     print(f"[MERCADOS] Exportadas {total} observaciones pendientes/revisión a {destino}.", flush=True)
+    if omitidas:
+        print(
+            f"[MERCADOS] Omitidas {omitidas} DBs sin scraper/dominio comercial reconocido "
+            f"(ejemplos={', '.join(ejemplos) or 'no disponibles'}).",
+            flush=True,
+        )
     return destino
 
 
@@ -1412,12 +1503,13 @@ def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
 
     total = 0
     omitidas_activas = 0
-    for db_path in sorted(glob.glob(os.path.join(OUT_DIR, "datos_*.db"))):
-        tienda_slug = os.path.basename(db_path).replace("datos_", "").replace(".db", "")
+    bases_reconocidas, omitidas_no_reconocidas, ejemplos_no_reconocidas = (
+        _listar_bases_sqlite_scrapers_reconocidos(OUT_DIR, mapa_slugs=mapa_slugs)
+    )
+    for db_path, tienda_slug, dominio in bases_reconocidas:
         if tienda_slug in activos_slugs:
             omitidas_activas += 1
             continue
-        dominio = mapa_slugs.get(tienda_slug, "")
         total += sincronizar_db_sqlite_a_supabase(
             db_path,
             tienda_origen=tienda_slug,
@@ -1432,7 +1524,13 @@ def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
             "se sincronizarán cuando terminen o durante el cierre limpio.",
             flush=True,
         )
-    exportar_observaciones_mercado_pendientes(OUT_DIR)
+    if omitidas_no_reconocidas:
+        print(
+            f"[SUPABASE SYNC] Se omitieron {omitidas_no_reconocidas} DBs huérfanas/de test "
+            f"sin scraper comercial asociado (ejemplos={', '.join(ejemplos_no_reconocidas)}).",
+            flush=True,
+        )
+    exportar_observaciones_mercado_pendientes(OUT_DIR, mapa_slugs=mapa_slugs)
     return total
 
 

@@ -842,7 +842,19 @@ class QuarantineExportTests(unittest.TestCase):
             conn.commit()
             conn.close()
 
-            destino = supabase_sync.exportar_observaciones_mercado_pendientes(tmp)
+            # La exportación ahora requiere una base de tienda asociada a un
+            # scraper reconocido; este fixture declara esa asociación de forma
+            # explícita para seguir probando los estados de cuarentena.
+            with open(os.path.join(tmp, "scraper_test.py"), "w", encoding="utf-8") as scraper:
+                scraper.write('BASE_URL = "https://tienda.example.com.ar/"')
+            with patch(
+                "core.procesos.construir_mapa_slug_a_dominio",
+                return_value={"test": "tienda.example.com.ar"},
+            ):
+                destino = supabase_sync.exportar_observaciones_mercado_pendientes(
+                    tmp,
+                    mapa_slugs={"test": "tienda.example.com.ar"},
+                )
             with open(destino, "r", encoding="utf-8") as f_jsonl:
                 filas = [json.loads(line) for line in f_jsonl if line.strip()]
 
