@@ -20,6 +20,7 @@ from generador.validador import (
     debe_extender_timeout_prueba,
     validar_scraper_en_vivo,
     verificar_imports_core_disponibles,
+    verificar_contrato_completo_scraper,
 )
 
 
@@ -44,6 +45,11 @@ class ScraperValidationRuntimeContractTests(unittest.TestCase):
         )
         self.assertTrue(valid, reason)
         self.assertEqual(reason, "OK")
+
+    def test_complete_contract_rejects_missing_core_import_before_other_gates(self):
+        valid, reason = verificar_contrato_completo_scraper("import core.validation\\n")
+        self.assertFalse(valid)
+        self.assertIn("INTERNAL_MODULE_NOT_FOUND: core.validation", reason)
 
     def test_validation_environment_prepends_repo_root_and_preserves_existing_pythonpath(self):
         env = construir_entorno_python(

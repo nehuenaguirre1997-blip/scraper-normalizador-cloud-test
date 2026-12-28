@@ -181,7 +181,7 @@ class PendingContractMigrationTriageTests(unittest.TestCase):
         )
 
     def test_same_historical_revalidation_does_not_reopen_after_new_skip(self):
-        domain = "dipa.ar"
+        domain = "farmaciasnatal.com.ar"
         timestamp = "2026-12-28T02:51:42Z"
         fingerprint = "sha256:engine-v2"
         progress = {
