@@ -78,7 +78,7 @@ class RestoredScraperDomainInferenceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             scraper_path = os.path.join(tmp, "scraper_mi_tienda_com_ar.py")
             with open(scraper_path, "w", encoding="utf-8") as file:
-                file.write('BASE_URL = "https://mi-tienda.com.ar/"\\n')
+                file.write('BASE_URL = "https://mi-tienda.com.ar/"')
 
             with (
                 patch.object(procesos, "OUT_DIR", tmp),
