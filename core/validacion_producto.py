@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import math
+from decimal import Decimal, InvalidOperation
 import re
 from collections import Counter
 import unicodedata
@@ -125,29 +126,91 @@ def _parece_identidad_tienda(marca: str, tienda_origen: Any, dominio_origen: Any
     return len(coincidencias) >= 2 and len(marca_tokens) <= 8
 
 
+def parsear_precio_localizado(valor: Any) -> float | None:
+    """Convierte precios numéricos y monedas localizadas a float sin adivinar texto.
+
+    Admite, entre otros, formatos ARS (65.618,10), US (65,618.10),
+    separadores de miles repetidos (1.234.567) y valores JSON numéricos.
+    Devuelve None si el contenido no es inequívocamente numérico.
+    """
+    if valor is None or isinstance(valor, bool):
+        return None
+
+    if isinstance(valor, (int, float)):
+        try:
+            return float(valor)
+        except (TypeError, ValueError, OverflowError):
+            return None
+
+    texto = str(valor).strip()
+    if not texto:
+        return None
+
+    texto = texto.replace("\u2212", "-")
+    texto = re.sub(r"(?i)\b(?:ARS|USD|EUR|UYU|BRL|CLP)\b", "", texto)
+    texto = re.sub(r"(?i)(?:AR\$|US\$|R\$)", "", texto)
+    texto = re.sub(r"[$€£¥₲₽]", "", texto)
+    texto = re.sub(r"[\s\u00a0\u202f]", "", texto)
+
+    if not re.fullmatch(r"[+-]?\d+(?:[.,]\d+)*", texto):
+        return None
+
+    signo = ""
+    if texto[0] in "+-":
+        signo, texto = texto[0], texto[1:]
+
+    tiene_punto = "." in texto
+    tiene_coma = "," in texto
+
+    if tiene_punto and tiene_coma:
+        separador_decimal = "." if texto.rfind(".") > texto.rfind(",") else ","
+        parte_entera, parte_decimal = texto.rsplit(separador_decimal, 1)
+        entero = re.sub(r"[.,]", "", parte_entera)
+        normalizado = signo + entero
+        if parte_decimal:
+            normalizado += "." + parte_decimal
+    elif tiene_punto or tiene_coma:
+        separador = "." if tiene_punto else ","
+        partes = texto.split(separador)
+        if len(partes) > 2 and all(len(parte) == 3 for parte in partes[1:]) and 1 <= len(partes[0]) <= 3:
+            normalizado = signo + "".join(partes)
+        elif len(partes) == 2 and len(partes[1]) == 3 and 1 <= len(partes[0]) <= 3:
+            # Un único grupo de tres dígitos a la derecha se interpreta como miles:
+            # 1.200 / 1,200, no como 1.2 con precisión innecesaria.
+            normalizado = signo + "".join(partes)
+        else:
+            parte_entera = "".join(partes[:-1])
+            parte_decimal = partes[-1]
+            normalizado = signo + parte_entera
+            if parte_decimal:
+                normalizado += "." + parte_decimal
+    else:
+        normalizado = signo + texto
+
+    try:
+        numero = Decimal(normalizado)
+    except (InvalidOperation, ValueError, OverflowError):
+        return None
+    if not numero.is_finite():
+        return None
+    try:
+        return float(numero)
+    except (ValueError, OverflowError):
+        return None
+
+
 def _validar_precio_campo(precio: Any, motivos: List[str]) -> None:
     if precio is not None and not (isinstance(precio, str) and not precio.strip()):
         if isinstance(precio, bool):
             motivos.append("PRECIO_NO_NUMERICO")
-        else:
-            precio_raw = str(precio).strip()
-            if isinstance(precio, str):
-                if "," in precio_raw and "." in precio_raw:
-                    if precio_raw.rfind(",") > precio_raw.rfind("."):
-                        precio_raw = precio_raw.replace(".", "").replace(",", ".")
-                    else:
-                        precio_raw = precio_raw.replace(",", "")
-                elif "," in precio_raw:
-                    precio_raw = precio_raw.replace(",", ".")
-            try:
-                precio_num = float(precio_raw)
-            except (TypeError, ValueError, OverflowError):
-                motivos.append("PRECIO_NO_NUMERICO")
-            else:
-                if not math.isfinite(precio_num):
-                    motivos.append("PRECIO_NO_FINITO")
-                elif precio_num < 0:
-                    motivos.append("PRECIO_NEGATIVO")
+            return
+        precio_num = parsear_precio_localizado(precio)
+        if precio_num is None:
+            motivos.append("PRECIO_NO_NUMERICO")
+        elif not math.isfinite(precio_num):
+            motivos.append("PRECIO_NO_FINITO")
+        elif precio_num < 0:
+            motivos.append("PRECIO_NEGATIVO")
 
 
 def limpiar_campos_secundarios(
