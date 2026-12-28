@@ -24,6 +24,9 @@ from core.scraper_cli import construir_argumentos_contexto, construir_entorno_py
 from core.supabase_sync import sincronizar_db_sqlite_a_supabase
 
 MIN_PRODUCTOS_VALIDACION = 10
+# El límite bruto permite descartar filas con EAN pero categorías/marcas inválidas
+# y seguir buscando hasta reunir la muestra mínima de productos de calidad.
+MAX_PRODUCTOS_BRUTOS_VALIDACION = MIN_PRODUCTOS_VALIDACION * 3
 TIMEOUT_PRUEBA_SEG = 95
 TIMEOUT_PRUEBA_EXTENSION_SEG = 45
 ACTIVIDAD_RECIENTE_PRUEBA_SEG = 25
@@ -1015,7 +1018,7 @@ def validar_scraper_en_vivo(
     argumentos_contexto = construir_argumentos_contexto(ruta_py, url_muestra)
     comando_validacion = [
         sys.executable, "-u", os.path.abspath(ruta_py),
-        "--max-productos", str(MIN_PRODUCTOS_VALIDACION),
+        "--max-productos", str(MAX_PRODUCTOS_BRUTOS_VALIDACION),
         "--db", test_db,
         *argumentos_contexto,
     ]
