@@ -393,9 +393,8 @@ def obtener_pendientes_ordenadas(
         progreso.get("scrapers_validados", [])
     ) - dominios_pendientes_migracion - dominios_revalidados
     # "saltados" es una marca heredada sin escritores en el flujo actual.
-    # Una migración pendiente explícita debe poder superar esa marca para
-    # regenerar el artefacto; descartados/completados/cuarentena siguen siendo
-    # estados terminales y no se reabren.
+    # Una migración pendiente o cuarentena revalidada puede superar esa marca;
+    # completados y descartados siguen siendo estados terminales.
     dominios_saltados_legacy = normalizar_dominios(
         progreso.get("saltados", [])
     ) - dominios_pendientes_migracion - dominios_revalidados
