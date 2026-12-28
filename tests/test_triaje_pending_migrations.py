@@ -41,6 +41,99 @@ class PendingContractMigrationTriageTests(unittest.TestCase):
             pendientes = triaje.obtener_pendientes_ordenadas([tienda], {})
         return pendientes
 
+    def test_quarantine_reopens_after_shared_engine_fingerprint_changes(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [domain],
+            "saltados": [domain],
+            "scrapers_migracion_contrato": {},
+            "completados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {
+                domain: {
+                    "motivo": "fallos consecutivos",
+                    "engine_fingerprint": "sha256:engine-v1",
+                }
+            },
+            "scrapers_cuarentena_historial": [],
+            "scrapers_reparaciones": {
+                domain: {
+                    "fallos_consecutivos": 2,
+                    "cuarentena_recomendada": True,
+                    "pendiente_verificacion": False,
+                }
+            },
+        }
+
+        with patch.object(
+            triaje,
+            "calcular_fingerprint_motor_scrapers",
+            return_value="sha256:engine-v2",
+        ):
+            pendientes = self._run(progress, domain)
+
+        self.assertEqual(len(pendientes), 1)
+        self.assertEqual(pendientes[0][2]["dominio"], domain)
+        self.assertNotIn(domain, progress["scrapers_cuarentena"])
+        self.assertEqual(
+            progress["scrapers_cuarentena_historial"][-1]["motivo_revalidacion"],
+            "MOTOR_COMPARTIDO_ACTUALIZADO",
+        )
+        self.assertEqual(progress["scrapers_reparaciones"][domain]["fallos_consecutivos"], 0)
+        self.assertNotIn(domain, progress["scrapers_validados"])
+        self.assertNotIn(domain, progress["saltados"])
+
+    def test_quarantine_with_same_fingerprint_stays_blocked(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [],
+            "saltados": [],
+            "scrapers_migracion_contrato": {},
+            "completados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {
+                domain: {"engine_fingerprint": "sha256:engine-v2"}
+            },
+        }
+
+        with patch.object(
+            triaje,
+            "calcular_fingerprint_motor_scrapers",
+            return_value="sha256:engine-v2",
+        ):
+            pendientes = self._run(progress, domain)
+
+        self.assertEqual(pendientes, [])
+        self.assertIn(domain, progress["scrapers_cuarentena"])
+
+    def test_terminal_completed_state_still_blocks_revalidated_quarantine(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [domain],
+            "saltados": [],
+            "scrapers_migracion_contrato": {},
+            "completados": [domain],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {
+                domain: {"engine_fingerprint": "sha256:engine-v1"}
+            },
+            "scrapers_cuarentena_historial": [],
+        }
+
+        with patch.object(
+            triaje,
+            "calcular_fingerprint_motor_scrapers",
+            return_value="sha256:engine-v2",
+        ):
+            pendientes = self._run(progress, domain)
+
+        self.assertEqual(pendientes, [])
+        self.assertNotIn(domain, progress["scrapers_cuarentena"])
+        self.assertEqual(
+            progress["scrapers_cuarentena_historial"][-1]["motivo_revalidacion"],
+            "MOTOR_COMPARTIDO_ACTUALIZADO",
+        )
+
     def test_pending_migration_reopens_previously_validated_scraper(self):
         domain = "farmacia.example.com.ar"
         progress = {
