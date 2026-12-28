@@ -365,6 +365,89 @@ def obtener_pendientes_ordenadas(
                 flush=True,
             )
 
+    # Recuperar dominios cuya cuarentena ya se movió al historial por una
+    # ruta anterior que no limpió las marcas legacy. Solo se reconcilian
+    # eventos cuyo último resultado de reparación sigue siendo REVALIDACION_MOTOR
+    # y cuya marca de skip continúa presente; un fallo posterior, una cuarentena
+    # activa o un estado terminal mantienen el bloqueo.
+    historial = progreso.get("scrapers_cuarentena_historial") or []
+    reparaciones = progreso.get("scrapers_reparaciones") or {}
+    saltados_actuales = progreso.get("saltados") or []
+    completados_actuales = progreso.get("completados") or []
+    descartados_actuales = progreso.get("descartados_triaje") or []
+    cuarentenas_actuales = progreso.get("scrapers_cuarentena") or {}
+
+    def normalizar_host(valor: Any) -> str:
+        return quitar_www(str(valor or "")).strip().lower()
+
+    saltados_normalizados = {
+        normalizar_host(valor) for valor in saltados_actuales if normalizar_host(valor)
+    }
+    terminales = {
+        normalizar_host(valor)
+        for lista in (completados_actuales, descartados_actuales)
+        for valor in lista
+        if normalizar_host(valor)
+    }
+    cuarentenas_activas = {
+        normalizar_host(valor)
+        for valor in cuarentenas_actuales
+        if normalizar_host(valor)
+    }
+
+    ultimo_evento_revalidacion: Dict[str, Dict[str, Any]] = {}
+    if isinstance(historial, list):
+        for evento in reversed(historial):
+            if not isinstance(evento, dict):
+                continue
+            host = normalizar_host(evento.get("dominio"))
+            if not host or host in ultimo_evento_revalidacion:
+                continue
+            ultimo_evento_revalidacion[host] = evento
+
+    if isinstance(reparaciones, dict):
+        for host in sorted(saltados_normalizados):
+            if host in terminales or host in cuarentenas_activas:
+                continue
+            evento = ultimo_evento_revalidacion.get(host)
+            reparacion = reparaciones.get(host)
+            if not isinstance(evento, dict) or not isinstance(reparacion, dict):
+                continue
+            if evento.get("motivo_revalidacion") not in {
+                "MOTOR_COMPARTIDO_ACTUALIZADO",
+                "CUARENTENA_LEGACY_REVALIDADA_POR_ANTIGUEDAD",
+            }:
+                continue
+            if reparacion.get("ultimo_resultado") != "REVALIDACION_MOTOR":
+                continue
+            fecha_evento = str(evento.get("revalidado_en") or "")
+            fecha_reparacion = str(reparacion.get("revalidacion_motor_en") or "")
+            fingerprint_evento = str(evento.get("fingerprint_actual") or "")
+            fingerprint_reparacion = str(
+                reparacion.get("revalidacion_motor_fingerprint") or ""
+            )
+            if not fecha_evento or fecha_evento != fecha_reparacion:
+                continue
+            if not fingerprint_evento or fingerprint_evento != fingerprint_reparacion:
+                continue
+
+            for clave_lista in ("scrapers_validados", "saltados"):
+                valores = progreso.get(clave_lista)
+                if isinstance(valores, list):
+                    filtrados = [
+                        valor for valor in valores
+                        if normalizar_host(valor) != host
+                    ]
+                    if filtrados != valores:
+                        progreso[clave_lista] = filtrados
+            dominios_revalidados.add(host)
+            cambio_prog = True
+            print(
+                f"[CUARENTENA HISTÓRICA RECONCILIADA] {host}: "
+                "se eliminó una marca legacy residual tras REVALIDACION_MOTOR.",
+                flush=True,
+            )
+
     # Un scraper validado cuyo contrato actual exige migración no puede
     # ejecutarse todavía. Debe volver al generador para reemplazar el artefacto
     # legacy; si permanece en scrapers_validados, triaje lo excluye para siempre
