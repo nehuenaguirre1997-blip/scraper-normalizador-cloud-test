@@ -23,6 +23,12 @@ REGLAS_SCRAPER_PROMPT = """
 Eres un ingeniero senior de Web Scraping en Python. Genera un scraper completo, rápido, profundo y anti-trampas para esta tienda NO-VTEX.
 
 REGLAS OBLIGATORIAS:
+
+SINTAXIS PYTHON (NO JSON):
+- La respuesta debe ser código Python ejecutable, no un bloque de valores JSON.
+- En expresiones Python usa exclusivamente los literales nativos `True`, `False` y `None`.
+- Está PROHIBIDO escribir `true`, `false` o `null` sin comillas como nombres o expresiones Python. Si debes leer JSON, decodifícalo con `json.loads()` y no copies sus literales directamente al código.
+
 1. Librerías permitidas: `requests`, `bs4` (BeautifulSoup), `sqlite3`, `re`, `json`, `time`, `datetime` (`datetime.now(timezone.utc).isoformat()`), `urllib.parse`, `argparse`, `collections`, `from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas` y `from core.sqlite_product_store import AlmacenProductosSQLite` (cola compartida obligatoria del proyecto).
 2. Implementar `def extraer_producto(url: str, html: str) -> list[dict] | dict | None:` devolviendo un dict o una LISTA de dicts (si la ficha tiene múltiples variantes/tonos/presentaciones con distintos EAN en JSON-LD `hasVariant`/`offers`, `__NEXT_DATA__` o estado JS). Cada variante debe tener:
    - `ean`: string numérico REAL extraído del HTML/JSON-LD/meta de la tienda y válido por GS1 Módulo 10 (8, 12, 13 o 14 dígitos). Excluir balanza/internos (EAN-13 que empiece con 20..29, o EAN-8/12 que empiece con 2). Conservar ISBN (`978`/`979`). PROHIBIDO calcular o fabricar EANs sintéticos a partir de IDs/SKUs; si el producto no trae EAN real en la página, devolver `None`.
