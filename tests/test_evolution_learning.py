@@ -202,6 +202,9 @@ class EvolutionLearningTests(unittest.TestCase):
 import sqlite3
 from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas
 from core.sqlite_product_store import AlmacenProductosSQLite
+from core.validacion_producto import validar_ean_gs1
+def validar_ean(ean):
+    return validar_ean_gs1(str(ean or '').strip())
 def extraer_producto(url, html):
     return None
 def recorrer(cursor, db_path, item):
