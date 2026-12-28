@@ -189,6 +189,26 @@ def construir_mapa_slug_a_dominio() -> Dict[str, str]:
                         mapa[slug_dominio(d_clean)] = d_clean
         except Exception:
             continue
+
+    # Completa el mapa con scrapers persistidos/restaurados cuyo dominio ya no
+    # aparece en las listas volátiles de progreso. La inferencia usa AST y solo
+    # acepta URLs estáticas cuyo host coincide con el slug del archivo.
+    try:
+        for nombre in sorted(os.listdir(OUT_DIR)):
+            if not (nombre.startswith("scraper_") and nombre.endswith(".py")):
+                continue
+            slug = nombre[len("scraper_"):-3]
+            if not slug or slug in mapa:
+                continue
+            ruta = os.path.join(OUT_DIR, nombre)
+            dominio = _inferir_dominio_desde_codigo(ruta, slug)
+            if dominio:
+                mapa[slug] = dominio
+    except OSError:
+        # Un directorio inaccesible no debe invalidar los dominios ya leídos
+        # desde progreso/reporte; el sincronizador aplicará su propio fail-closed.
+        pass
+
     return mapa
 
 
