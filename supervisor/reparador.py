@@ -32,15 +32,21 @@ REGLAS_REPARACION_SCRAPER_PROMPT = (
     "1. Mantén extraer_producto(url, html) y permite dict, list[dict] o None; conserva --db y --max-productos.\n"
     "2. La cola compartida es obligatoria: importa ColaURLsDeduplicada y cargar_urls_visitadas desde core.crawler_queue; "
     "carga visitadas desde SQLite, crea una sola cola con visitadas y max_pendientes literal <= 10000, "
-    "siembra fichas con appendleft(), descubrimientos con append() y consume con popleft(). No uses deque ni pop().\n"
+    "copia todas las URLs de todas_urls_muestra en una lista literal llamada todas_muestras y recórrela sembrando cada URL con appendleft(); el validador AST rechaza muestras omitidas o no priorizadas. "
+    "Si hay menos de 30 muestras, utiliza todas las disponibles. Agrega descubrimientos con append() y consume con popleft(). No uses deque ni pop().\n"
     "3. El almacén compartido es obligatorio: importa AlmacenProductosSQLite desde core.sqlite_product_store, "
     "inicializa exactamente una instancia después de crear productos y reutilízala para persistir cada producto "
     "con almacen_productos.guardar(item). Cuenta INSERTED, UPDATED y UNCHANGED por separado.\n"
-    "3.1. Normaliza precios con el helper compartido: importa parsear_precio_localizado desde core.validacion_producto y pásale el valor original de JSON-LD, meta o texto visible. Nunca uses float() directo ni replace(',', '.') sobre moneda localizada; por ejemplo $65.618,10 debe convertirse en 65618.10. Si devuelve None, deja precio=None.\n"
+    "3.1. Normaliza precios con el helper compartido: importa parsear_precio_localizado y validar_ean_gs1 desde core.validacion_producto y pásale el valor original de JSON-LD, meta o texto visible.  Nunca uses float() directo ni replace(',', '.') sobre moneda localizada; por ejemplo $65.618,10 debe convertirse en 65618.10. Si devuelve None, deja precio=None.\n"
+    "3.4. VALIDACIÓN GS1 OBLIGATORIA Y COMPARTIDA: define validar_ean(ean) para retornar validar_ean_gs1(str(ean or '').strip()) usando el helper importado desde core.validacion_producto. Usa ese wrapper para cada GTIN leído de URL/JSON-LD/meta/HTML. No reimplementes Módulo 10: GS1 pondera 3,1 alternando de derecha a izquierda desde el dígito anterior al check digit.\n"
+    "3.2. AlmacenProductosSQLite.guardar() NO ejecuta commit: después de persistir productos y registrar la URL visitada, ejecuta conn.commit() dentro del mismo ciclo que procesa esa URL, antes de continuar o dormir. No difieras las transacciones hasta el final porque la validación puede terminar el proceso al alcanzar 10 productos.\n"
+    "3.3. EAN_URL_REFERENCIA_CONTEXTUAL: si ean_ref_contextual_producto=true y ean_esperado_muestra_1 está informado, la radiografía ya vinculó ese GTIN con la ficha principal. Si el path de url_muestra_1 contiene un GTIN GS1 válido equivalente al esperado, extraerlo del parámetro url al inicio de extraer_producto, antes de consultar JSON-LD/meta/otros nodos. Nunca sustituirlo por GTIN de recomendaciones, carruseles, variantes ajenas ni el primer número del HTML. Solo aplica a la URL cuya referencia fue confirmada; otras fichas deben extraer su propio Product asociado. Si URL y referencia discrepan, no inventar ni forzar: devolver None.\\n"
     "4. Nunca escribas directamente en productos con INSERT, UPDATE, DELETE, INSERT OR IGNORE o INSERT OR REPLACE; "
     "no borres ni recrees filas de EAN existentes.\n"
     "5. No fabriques EAN ni inventes marca/categorías. Extrae solo evidencia de la ficha principal; "
-    "la marca no puede ser el nombre de la tienda y cat1/cat2 deben formar una jerarquía real.\n"
+    "la marca debe venir de Product.brand/fabricante/meta o especificaciones del bloque principal, nunca del menú, tienda, distribuidor, categoría, SKU numérico ni primer JSON-LD genérico.\n"
+    "5.1. CATEGORÍAS: usa Product.category o BreadcrumbList/HTML breadcrumb únicamente si está ligado a la ficha actual, el último crumb identifica el producto y los anteriores demuestran una ruta padre-hijo. PROHIBIDO usar .cbp-category-tree, menú global, sidebar, filtros, navegación, footer o enlaces de categorías hermanas. cat2 debe ser distinta y una subcategoría real de cat1; nunca duplicar cat1 para rellenar cat2. Si no puedes probar ambos niveles, devuelve None y no guardes la fila.\n"
+    "5.2. NOMBRE: no uses H1 genéricos o etiquetas de rubro como nombre de producto. Exige Product.name, og:title específico o un título visible inequívoco de la ficha; si solo aparece una categoría sin un artículo concreto, devuelve None.\n"
     "6. Conserva GS1, paginación, sitemaps XML mediante regex sobre loc, filtros de host y normalización de URLs.\n"
     "7. Ante HTTP 403/429/5xx, challenge o HTML vacío, diagnostica el bloqueo; no lo disfraces como fallo de parser.\n"
     "8. Entrega el archivo Python completo en codigo_completo_nuevo, sin bloques Markdown.\n"
@@ -90,7 +96,7 @@ def compactar_radiografia_para_tokens(rad: Dict[str, Any]) -> Dict[str, Any]:
         "base_url": rad.get("base_url"),
         "plataforma": rad.get("plataforma_detectada"),
         "url_muestra": rad.get("url_muestra_1"),
-        "todas_urls_muestra": (rad.get("todas_urls_muestra_conocidas") or [])[:8],
+        "todas_urls_muestra": (rad.get("todas_urls_muestra_conocidas") or [])[:30],
         "ean_esperado": rad.get("ean_esperado_muestra_1"),
         "meta_tags": dict(list((rad.get("meta_tags") or {}).items())[:12]),
         "json_ld_blocks": [str(b)[:2400] for b in (rad.get("json_ld_blocks") or [])[:3]],

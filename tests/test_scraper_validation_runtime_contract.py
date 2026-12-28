@@ -14,8 +14,13 @@ from core.scraper_cli import (
 )
 from generador.validador import (
     ACTIVIDAD_RECIENTE_PRUEBA_SEG,
+    MAX_PRODUCTOS_BRUTOS_VALIDACION,
+    MIN_PRODUCTOS_VALIDACION,
     TIMEOUT_PRUEBA_EXTENSION_SEG,
     debe_extender_timeout_prueba,
+    validar_scraper_en_vivo,
+    verificar_imports_core_disponibles,
+    verificar_contrato_completo_scraper,
 )
 
 
@@ -23,6 +28,29 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ScraperValidationRuntimeContractTests(unittest.TestCase):
+    def test_missing_internal_core_module_is_rejected_before_smoke_test(self):
+        sources = (
+            "import core.validation\n",
+            "from core.validation import validar_producto\n",
+        )
+        for source in sources:
+            with self.subTest(source=source):
+                valid, reason = verificar_imports_core_disponibles(source)
+                self.assertFalse(valid)
+                self.assertIn("INTERNAL_MODULE_NOT_FOUND: core.validation", reason)
+
+    def test_existing_internal_core_helper_is_accepted(self):
+        valid, reason = verificar_imports_core_disponibles(
+            "from core.validacion_producto import validar_ean_gs1\n"
+        )
+        self.assertTrue(valid, reason)
+        self.assertEqual(reason, "OK")
+
+    def test_complete_contract_rejects_missing_core_import_before_other_gates(self):
+        valid, reason = verificar_contrato_completo_scraper("import core.validation\n")
+        self.assertFalse(valid)
+        self.assertIn("INTERNAL_MODULE_NOT_FOUND: core.validation", reason)
+
     def test_validation_environment_prepends_repo_root_and_preserves_existing_pythonpath(self):
         env = construir_entorno_python(
             {"PYTHONPATH": os.pathsep.join(["/tmp/legacy-python", "/opt/shared"]), "EXTRA": "ok"},
@@ -119,6 +147,15 @@ class ScraperValidationRuntimeContractTests(unittest.TestCase):
 
 
 class ScraperValidationTimeoutPolicyTests(unittest.TestCase):
+    def test_validation_uses_bounded_raw_oversampling(self):
+        import inspect
+
+        self.assertEqual(MIN_PRODUCTOS_VALIDACION, 10)
+        self.assertEqual(MAX_PRODUCTOS_BRUTOS_VALIDACION, 30)
+        source = inspect.getsource(validar_scraper_en_vivo)
+        self.assertIn('str(MAX_PRODUCTOS_BRUTOS_VALIDACION)', source)
+
+
     def test_extends_once_when_half_sample_is_valid_and_activity_is_recent(self):
         self.assertTrue(
             debe_extender_timeout_prueba(
