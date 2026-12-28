@@ -1527,7 +1527,7 @@ def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
     if omitidas_no_reconocidas:
         print(
             f"[SUPABASE SYNC] Se omitieron {omitidas_no_reconocidas} DBs huérfanas/de test "
-            "sin scraper comercial asociado (ejemplos={', '.join(ejemplos_no_reconocidas)}).",
+            f"sin scraper comercial asociado (ejemplos={', '.join(ejemplos_no_reconocidas)}).",
             flush=True,
         )
     exportar_observaciones_mercado_pendientes(OUT_DIR, mapa_slugs=mapa_slugs)
