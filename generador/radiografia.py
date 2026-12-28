@@ -530,9 +530,8 @@ def seleccionar_urls_muestra_prioritarias(
         url = str(muestra.get("url") or "").strip()
         if not url or url in urls_vistas:
             continue
-        ean_crudo = re.sub(r"\D", "", str(muestra.get("ean") or muestra.get("ean_buscado") or ""))
-        ean = validar_ean_gs1(ean_crudo)
-        if not ean or ean in eans_vistos:
+        ean = re.sub(r"\D", "", str(muestra.get("ean") or muestra.get("ean_buscado") or ""))
+        if not ean or not validar_ean_gs1(ean) or ean in eans_vistos:
             continue
         urls.append(url)
         urls_vistas.add(url)
