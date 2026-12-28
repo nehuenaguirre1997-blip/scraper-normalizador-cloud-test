@@ -97,6 +97,41 @@ class PipelineMetricsTests(unittest.TestCase):
             nested = os.path.join(scraper_cwd, "scrapers_generados")
             self.assertFalse(os.path.exists(nested))
 
+    def test_pipeline_metrics_file_override_isolated_from_shared_github_run(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            configured_path = os.path.join(tmp, "preflight-metrics.json")
+            env = os.environ.copy()
+            env["GITHUB_RUN_ID"] = "shared-production-run"
+            env["GITHUB_RUN_ATTEMPT"] = "1"
+            env["PIPELINE_METRICS_FILE"] = configured_path
+            script = (
+                "from core.metricas_corrida import METRICS_FILE, incrementar_metricas_corrida; "
+                "incrementar_metricas_corrida('catalogo', {'productos_nuevos_confirmados': 99}); "
+                "print(METRICS_FILE)"
+            )
+            completed = subprocess.run(
+                [sys.executable, "-c", script],
+                cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                env=env,
+                check=True,
+                capture_output=True,
+                text=True,
+                timeout=15,
+            )
+
+            self.assertEqual(
+                os.path.normpath(completed.stdout.strip()),
+                os.path.normpath(configured_path),
+            )
+            self.assertTrue(os.path.isfile(configured_path))
+            with open(configured_path, "r", encoding="utf-8") as file:
+                metrics = json.load(file)
+            self.assertEqual(
+                metrics["catalogo"]["productos_nuevos_confirmados"],
+                99,
+            )
+            self.assertEqual(metrics["run_id"], "github-shared-production-run-attempt-1")
+
     def test_sync_db_metrics_are_aggregated_by_db_and_scope_with_recent_rowid_ranges(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = os.path.join(tmp, "metrics.json")
