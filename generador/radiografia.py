@@ -700,7 +700,7 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
         "base_url": base_url,
         "plataforma_detectada": tienda.get("plataforma", "Desconocida"),
         "url_muestra_1": url_muestra,
-        "todas_urls_muestra_conocidas": [m["url"] for m in muestras[:6]],
+        "todas_urls_muestra_conocidas": [m["url"] for m in muestras[:30] if m.get("url")],
         "ean_esperado_muestra_1": ean_ref,
         "ean_entrada_original_muestra_1": ean_ref_original,
         "ean_ref_presente_html": ean_entrada_presente_html,
