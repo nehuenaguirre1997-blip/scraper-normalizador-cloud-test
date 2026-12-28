@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from collections import deque
 from typing import Deque, Iterable, Optional
 
@@ -26,6 +27,12 @@ class ColaURLsDeduplicada:
         self.max_pendientes = max(1, min(limite, 10_000))
         self._cola: Deque[str] = deque()
         self._pendientes: set[str] = set()
+        try:
+            max_visitas_validacion = int(os.getenv("SCRAPER_VALIDATION_MAX_VISITS", "0"))
+        except (TypeError, ValueError):
+            max_visitas_validacion = 0
+        self.max_visitas_validacion = max(0, min(max_visitas_validacion, 10_000))
+        self.urls_extraidas = 0
         self.duplicadas = 0
         self.descartadas_por_limite = 0
         for url in iniciales or ():
@@ -41,6 +48,12 @@ class ColaURLsDeduplicada:
             return False
         if clave in self.visitadas or clave in self._pendientes:
             self.duplicadas += 1
+            return False
+        if (
+            self.max_visitas_validacion
+            and self.urls_extraidas >= self.max_visitas_validacion
+        ):
+            self.descartadas_por_limite += 1
             return False
         if len(self._cola) >= self.max_pendientes:
             self.descartadas_por_limite += 1
@@ -64,6 +77,15 @@ class ColaURLsDeduplicada:
     def popleft(self) -> str:
         url = self._cola.popleft()
         self._pendientes.discard(url)
+        self.urls_extraidas += 1
+        if (
+            self.max_visitas_validacion
+            and self.urls_extraidas >= self.max_visitas_validacion
+            and self._cola
+        ):
+            self.descartadas_por_limite += len(self._cola)
+            self._cola.clear()
+            self._pendientes.clear()
         return url
 
     def __len__(self) -> int:
@@ -85,6 +107,8 @@ class ColaURLsDeduplicada:
             "duplicadas": self.duplicadas,
             "descartadas_por_limite": self.descartadas_por_limite,
             "max_pendientes": self.max_pendientes,
+            "urls_extraidas": self.urls_extraidas,
+            "max_visitas_validacion": self.max_visitas_validacion,
         }
 
 def cargar_urls_visitadas(filas: Iterable[object]) -> set[str]:
