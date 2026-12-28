@@ -18,7 +18,7 @@ class GlobalSyncScopeTests(unittest.TestCase):
                     file.write(b"sqlite-placeholder")
 
             with open(os.path.join(directory, "scraper_tienda.py"), "w", encoding="utf-8") as file:
-                file.write('BASE_URL = "https://tienda.example.com.ar/"\\n')
+                file.write('BASE_URL = "https://tienda.example.com.ar/"')
 
             with (
                 patch.object(supabase_sync, "OUT_DIR", directory),
@@ -62,7 +62,7 @@ class GlobalSyncScopeTests(unittest.TestCase):
                 conn.close()
 
             with open(os.path.join(directory, "scraper_tienda.py"), "w", encoding="utf-8") as file:
-                file.write('BASE_URL = "https://tienda.example.com.ar/"\\n')
+                file.write('BASE_URL = "https://tienda.example.com.ar/"')
 
             with patch(
                 "core.procesos.construir_mapa_slug_a_dominio",
