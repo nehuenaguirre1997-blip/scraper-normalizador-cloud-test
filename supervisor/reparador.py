@@ -32,7 +32,8 @@ REGLAS_REPARACION_SCRAPER_PROMPT = (
     "1. Mantén extraer_producto(url, html) y permite dict, list[dict] o None; conserva --db y --max-productos.\n"
     "2. La cola compartida es obligatoria: importa ColaURLsDeduplicada y cargar_urls_visitadas desde core.crawler_queue; "
     "carga visitadas desde SQLite, crea una sola cola con visitadas y max_pendientes literal <= 10000, "
-    "siembra fichas con appendleft(), descubrimientos con append() y consume con popleft(). No uses deque ni pop().\n"
+    "siembra TODAS las URLs de todas_urls_muestra al frente con appendleft() y conserva su prioridad antes de sitemap/navegación; "
+    "si hay menos de 30 muestras, utiliza todas las disponibles. Agrega descubrimientos con append() y consume con popleft(). No uses deque ni pop().\n"
     "3. El almacén compartido es obligatorio: importa AlmacenProductosSQLite desde core.sqlite_product_store, "
     "inicializa exactamente una instancia después de crear productos y reutilízala para persistir cada producto "
     "con almacen_productos.guardar(item). Cuenta INSERTED, UPDATED y UNCHANGED por separado.\n"
@@ -93,7 +94,7 @@ def compactar_radiografia_para_tokens(rad: Dict[str, Any]) -> Dict[str, Any]:
         "base_url": rad.get("base_url"),
         "plataforma": rad.get("plataforma_detectada"),
         "url_muestra": rad.get("url_muestra_1"),
-        "todas_urls_muestra": (rad.get("todas_urls_muestra_conocidas") or [])[:8],
+        "todas_urls_muestra": (rad.get("todas_urls_muestra_conocidas") or [])[:30],
         "ean_esperado": rad.get("ean_esperado_muestra_1"),
         "meta_tags": dict(list((rad.get("meta_tags") or {}).items())[:12]),
         "json_ld_blocks": [str(b)[:2400] for b in (rad.get("json_ld_blocks") or [])[:3]],
