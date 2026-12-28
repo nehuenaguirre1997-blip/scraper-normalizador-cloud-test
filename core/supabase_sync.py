@@ -333,7 +333,9 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             returning="minimal",
         ).execute()
     except Exception as exc:
-        _OBSERVACIONES_SYNC_DESHABILITADA = True
+        _registrar_error_integracion_supabase("error_observaciones", exc)
+        _invalidar_cliente_supabase()
+        _OBSERVACIONES_SYNC_DESHABILITADA = TrueTrue
         _registrar_error_integracion_supabase("error_observaciones", exc)
         print(
             f"[MERCADOS] {len(payloads)} observaciones conservadas localmente; "
