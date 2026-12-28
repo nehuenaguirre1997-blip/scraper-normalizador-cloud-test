@@ -508,7 +508,7 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
 
     def tiene_esquema_productos(sql: str) -> bool:
         coincidencia = re.search(
-            r"CREATE\\s+TABLE\\s+(?:IF\\s+NOT\\s+EXISTS\\s+)?(?:main\\.)?productos\\s*\\((.*?)\\)",
+            r"CREATE\s+TABLE\s+(?:IF\s+NOT\s+EXISTS\s+)?(?:main\.)?productos\s*\((.*?)\)",
             sql,
             flags=re.IGNORECASE | re.DOTALL,
         )
@@ -516,14 +516,14 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
             return False
         columnas = coincidencia.group(1).split(",")
         requeridas = {
-            "ean": (r"^\\s*ean\\s+TEXT\\b", True),
-            "nombre": (r"^\\s*nombre\\s+TEXT\\b", False),
-            "marca": (r"^\\s*marca\\s+TEXT\\b", False),
-            "cat1": (r"^\\s*cat1\\s+TEXT\\b", False),
-            "cat2": (r"^\\s*cat2\\s+TEXT\\b", False),
-            "precio": (r"^\\s*precio\\s+REAL\\b", False),
-            "url": (r"^\\s*url\\s+TEXT\\b", False),
-            "scraped_at": (r"^\\s*scraped_at\\s+TEXT\\b", False),
+            "ean": (r"^\s*ean\s+TEXT\b", True),
+            "nombre": (r"^\s*nombre\s+TEXT\b", False),
+            "marca": (r"^\s*marca\s+TEXT\b", False),
+            "cat1": (r"^\s*cat1\s+TEXT\b", False),
+            "cat2": (r"^\s*cat2\s+TEXT\b", False),
+            "precio": (r"^\s*precio\s+REAL\b", False),
+            "url": (r"^\s*url\s+TEXT\b", False),
+            "scraped_at": (r"^\s*scraped_at\s+TEXT\b", False),
         }
         for patron, requiere_pk in requeridas.values():
             segmento = next(
@@ -532,7 +532,7 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
             )
             if not segmento or (
                 requiere_pk
-                and not re.search(r"PRIMARY\\s+KEY", segmento, re.IGNORECASE)
+                and not re.search(r"PRIMARY\s+KEY", segmento, re.IGNORECASE)
             ):
                 return False
         return True
