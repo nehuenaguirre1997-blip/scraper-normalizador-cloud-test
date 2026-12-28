@@ -191,8 +191,12 @@ def guardar_en_supabase(productos: list[dict]) -> int:
     lote = [{**producto, "updated_at": ahora} for producto in productos]
     supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY)
     # La tabla de prueba solo recibe el lote completo si todos sus registros pasan la validación.
-    resp = supabase.table("productos_test").upsert(lote, on_conflict="ean").execute()
-    return len(resp.data) if resp.data else 0
+    try:
+        resp = supabase.table("productos_test").upsert(lote, on_conflict="ean").execute()
+        return len(resp.data) if resp.data else 0
+    except Exception as e:
+        print(f"[SUPABASE ERROR] Fallo en upsert: {e}", flush=True)
+        return 0
 
 
 def main():
