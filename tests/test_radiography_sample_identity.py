@@ -5,6 +5,7 @@ from unittest.mock import patch
 from bs4 import BeautifulSoup
 
 from generador import radiografia
+from generador.sintetizador import REGLAS_SCRAPER_PROMPT
 
 
 class FakeResponse:
@@ -293,6 +294,39 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         )
         self.assertIn(self.EAN_PAGE, objetivo["gtins"])
         self.assertTrue(objetivo["url_coincide_pagina"])
+
+
+    def test_radiography_preserves_up_to_30_verified_product_urls_for_priority_seeding(self):
+        html = self._html(include_jsonld=True)
+        muestras = [
+            {
+                "url": f"https://www.farmacialeloir.com.ar/producto-verificado-{indice}",
+                "ean": self.EAN_PAGE,
+                "producto": self.PRODUCT,
+            }
+            for indice in range(35)
+        ]
+        with (
+            patch.object(radiografia, "cargar_sensores_evolutivos", return_value=radiografia.DEFAULT_SENSORES),
+            patch.object(radiografia.requests, "get", return_value=FakeResponse(self.URL, html)),
+            patch.object(radiografia, "obtener_pistas_sitemap", return_value={}),
+        ):
+            _, _, datos = radiografia.extraer_radiografia_pagina({
+                "dominio": "farmacialeloir.com.ar",
+                "plataforma": "A medida / Otro",
+                "urls_muestra": muestras,
+            })
+
+        self.assertEqual(len(datos["todas_urls_muestra_conocidas"]), 30)
+        self.assertEqual(
+            datos["todas_urls_muestra_conocidas"],
+            [muestra["url"] for muestra in muestras[:30]],
+        )
+
+    def test_generator_prompt_requires_all_known_samples_before_navigation(self):
+        self.assertIn("todas_urls_muestra_conocidas", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("No reduzcas la lista a seis URLs", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("antes de visitar sitemap o navegación", REGLAS_SCRAPER_PROMPT)
 
 
 if __name__ == "__main__":
