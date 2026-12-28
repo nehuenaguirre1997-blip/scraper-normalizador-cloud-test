@@ -295,7 +295,10 @@ def _validar_namespace_argparse_ast(tree: ast.AST) -> Tuple[bool, str]:
 def requiere_regeneracion_por_contrato_sqlite(mensaje: str) -> bool:
     """Indica cuándo un re-test de Guardián debe regenerar, no volver a parchear."""
     codigo = str(mensaje or "").strip().split(":", 1)[0]
-    return codigo.startswith("SQLITE_STORE_") or codigo == "SQLITE_DIRECT_PRODUCT_WRITE"
+    return (
+        codigo.startswith("SQLITE_STORE_")
+        or codigo in {"SQLITE_DIRECT_PRODUCT_WRITE", "SQLITE_COMMIT_REQUIRED"}
+    )
 
 
 def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") -> Tuple[bool, str]:
@@ -346,11 +349,112 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
         and nodo.func.value.id in variables_almacen
         for nodo in ast.walk(tree)
     )
-    if not usa_guardar:
-        return False, (
-            "SQLITE_STORE_SAVE_REQUIRED: persistir los productos mediante "
-            "almacen_productos.guardar(item)."
+    llamadas_guardar = [
+        nodo for nodo in ast.walk(tree)
+        if (
+            isinstance(nodo, ast.Call)
+            and isinstance(nodo.func, ast.Attribute)
+            and nodo.func.attr == "guardar"
+            and isinstance(nodo.func.value, ast.Name)
+            and nodo.func.value.id in variables_almacen
         )
+    ]
+
+    # El almacén compartido no confirma transacciones. La prueba en vivo puede
+    # terminar el proceso al alcanzar la muestra mínima: cada URL debe confirmar
+    # sus escrituras antes de pasar a la siguiente.
+    sqlite_modules: set[str] = set()
+    sqlite_connect_functions: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.Import):
+            for alias in nodo.names:
+                if alias.name == "sqlite3":
+                    sqlite_modules.add(alias.asname or "sqlite3")
+        elif isinstance(nodo, ast.ImportFrom) and nodo.module == "sqlite3":
+            for alias in nodo.names:
+                if alias.name == "connect":
+                    sqlite_connect_functions.add(alias.asname or "connect")
+
+    conexiones_sqlite: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, (ast.Assign, ast.AnnAssign)) and isinstance(nodo.value, ast.Call):
+            llamada = nodo.value
+            fn = llamada.func
+            es_connect = (
+                isinstance(fn, ast.Attribute)
+                and fn.attr == "connect"
+                and isinstance(fn.value, ast.Name)
+                and fn.value.id in sqlite_modules
+            ) or (
+                isinstance(fn, ast.Name)
+                and fn.id in sqlite_connect_functions
+            )
+            if es_connect:
+                targets = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+                for target in targets:
+                    conexiones_sqlite.update(_nombres_destino_ast(target))
+        elif isinstance(nodo, (ast.With, ast.AsyncWith)):
+            for item in nodo.items:
+                llamada = item.context_expr
+                if not isinstance(llamada, ast.Call) or item.optional_vars is None:
+                    continue
+                fn = llamada.func
+                es_connect = (
+                    isinstance(fn, ast.Attribute)
+                    and fn.attr == "connect"
+                    and isinstance(fn.value, ast.Name)
+                    and fn.value.id in sqlite_modules
+                ) or (
+                    isinstance(fn, ast.Name)
+                    and fn.id in sqlite_connect_functions
+                )
+                if es_connect:
+                    conexiones_sqlite.update(_nombres_destino_ast(item.optional_vars))
+
+    def es_commit_de_conexion(nodo: ast.AST) -> bool:
+        return (
+            isinstance(nodo, ast.Call)
+            and isinstance(nodo.func, ast.Attribute)
+            and nodo.func.attr == "commit"
+            and isinstance(nodo.func.value, ast.Name)
+            and nodo.func.value.id in conexiones_sqlite
+        )
+
+    padres: dict[ast.AST, ast.AST] = {}
+    for padre in ast.walk(tree):
+        for hijo in ast.iter_child_nodes(padre):
+            padres[hijo] = padre
+
+    def ancestros(nodo: ast.AST):
+        actual = padres.get(nodo)
+        while actual is not None:
+            yield actual
+            actual = padres.get(actual)
+
+    for guardar_call in llamadas_guardar:
+        loops = [
+            ancestro for ancestro in ancestros(guardar_call)
+            if isinstance(ancestro, (ast.For, ast.AsyncFor, ast.While))
+        ]
+        commit_en_mismo_ciclo = False
+        for loop in loops:
+            for candidato in ast.walk(loop):
+                if (
+                    es_commit_de_conexion(candidato)
+                    and loop in set(ancestros(candidato))
+                    and (candidato.lineno, candidato.col_offset)
+                    > (guardar_call.lineno, guardar_call.col_offset)
+                ):
+                    commit_en_mismo_ciclo = True
+                    break
+            if commit_en_mismo_ciclo:
+                break
+        if not commit_en_mismo_ciclo:
+            return False, (
+                "SQLITE_COMMIT_REQUIRED: ejecutar conn.commit() después de "
+                "almacen_productos.guardar(item) dentro del mismo ciclo que procesa "
+                "cada URL; el almacén compartido no confirma la transacción."
+            )
 
     patron_escritura_productos = re.compile(
         r"\b(?:INSERT(?:\s+OR\s+(?:REPLACE|IGNORE))?\s+INTO|REPLACE\s+INTO|"
