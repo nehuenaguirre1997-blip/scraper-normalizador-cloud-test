@@ -34,8 +34,10 @@ class FakeQuery:
     def execute(self):
         if self.table_name == "productos" and self.payload is not None:
             for fila in self.payload:
-                self.client.products[str(fila.get("ean") or "")] = dict(fila)
-            return SimpleNamespace(data=[])
+                ean = str(fila.get("ean") or "")
+                if ean:
+                    self.client.products[ean] = dict(fila)
+            return SimpleNamespace(data=self.payload)
         if self.table_name == "productos" and "ean" in self.filters:
             return SimpleNamespace(data=[
                 self.client.products[ean]
