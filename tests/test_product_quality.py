@@ -74,7 +74,7 @@ class LocalizedPriceParsingTests(unittest.TestCase):
         self.assertIn("parsear_precio_localizado", REGLAS_SCRAPER_PROMPT)
         self.assertIn("parsear_precio_localizado", REGLAS_REPARACION_SCRAPER_PROMPT)
         self.assertIn("$65.618,10", REGLAS_SCRAPER_PROMPT)
-        self.assertIn("nunca uses float() directo", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("Nunca uses float() directo", REGLAS_REPARACION_SCRAPER_PROMPT)
 
 
 class DeterministicProductQualityTests(unittest.TestCase):
