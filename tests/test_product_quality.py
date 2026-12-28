@@ -473,5 +473,21 @@ class GeneratedScraperPromptEanReferenceTests(unittest.TestCase):
         self.assertIn("validar_ean_gs1", REGLAS_REPARACION_SCRAPER_PROMPT)
 
 
+    def test_generation_and_repair_prompts_forbid_global_category_menus_and_cat1_duplication(self):
+        for prompt in (REGLAS_SCRAPER_PROMPT, REGLAS_REPARACION_SCRAPER_PROMPT):
+            with self.subTest(prompt=prompt[:40]):
+                self.assertIn(".cbp-category-tree", prompt)
+                self.assertIn("nunca duplicar", prompt.lower())
+                self.assertIn("padre-hijo", prompt.lower())
+                self.assertIn("categorías hermanas", prompt.lower())
+
+    def test_generation_and_repair_prompts_require_product_specific_names(self):
+        for prompt in (REGLAS_SCRAPER_PROMPT, REGLAS_REPARACION_SCRAPER_PROMPT):
+            with self.subTest(prompt=prompt[:40]):
+                self.assertIn("Product.name", prompt)
+                self.assertIn("H1", prompt)
+                self.assertIn("nombre de producto", prompt.lower())
+
+
 if __name__ == "__main__":
     unittest.main()
