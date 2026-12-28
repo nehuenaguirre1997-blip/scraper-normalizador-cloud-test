@@ -10,7 +10,12 @@ from generador.validador import (
     requiere_regeneracion_por_contrato_sqlite,
     validar_scraper_en_vivo,
     verificar_almacen_productos_sqlite,
+    verificar_contrato_completo_scraper,
     verificar_soporte_paginacion,
+)
+from supervisor.reparador import (
+    REGLAS_REPARACION_SCRAPER_PROMPT,
+    _validar_seguridad,
 )
 
 
@@ -428,6 +433,73 @@ conn.executescript("""
         self.assertIn("UPDATED", REGLAS_SCRAPER_PROMPT)
         self.assertIn("INSERT OR REPLACE INTO productos", REGLAS_SCRAPER_PROMPT)
         self.assertIn("sincronizado_supabase", REGLAS_SCRAPER_PROMPT)
+
+
+
+class RepairContractAlignmentTests(unittest.TestCase):
+    def _scraper_source(self, include_store: bool) -> str:
+        store_block = ""
+        if include_store:
+            store_block = (
+                "from core.sqlite_product_store import AlmacenProductosSQLite\n"
+                "almacen_productos = AlmacenProductosSQLite(conn)\n"
+                "almacen_productos.guardar(item)\n"
+            )
+        source = (
+            "import argparse\n"
+            "import sqlite3\n"
+            "from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas\n"
+            "conn = sqlite3.connect(':memory:')\n"
+            "conn.execute('CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)')\n"
+            "conn.execute('CREATE TABLE urls_visitadas (url TEXT PRIMARY KEY)')\n"
+            "cursor = conn.cursor()\n"
+            "visitadas_set = cargar_urls_visitadas(cursor.execute('SELECT url FROM urls_visitadas').fetchall())\n"
+            "cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=100)\n"
+            "cola.appendleft('https://tienda.example/producto/muestra')\n"
+            "cola.append('https://tienda.example/page/2')\n"
+            "parser = argparse.ArgumentParser()\n"
+            "parser.add_argument('--db', default='datos.db')\n"
+            "parser.add_argument('--max-productos', type=int, default=0)\n"
+            "def extraer_producto(url, html):\n"
+            "    return None\n"
+            "{STORE_BLOCK}"
+            "def recorrer():\n"
+            "    page = 2\n"
+            "    while cola:\n"
+            "        url_actual = cola.popleft()\n"
+        )
+        return source.replace("{STORE_BLOCK}", store_block)
+
+    def test_repair_gate_rejects_priority_queue_without_shared_sqlite_store(self):
+        source = self._scraper_source(include_store=False)
+        ok, message = _validar_seguridad(
+            "scrapers_generados/scraper_test.py",
+            source,
+        )
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_STORE_IMPORT_REQUIRED", message)
+
+    def test_repair_gate_accepts_scraper_with_both_shared_contracts(self):
+        source = self._scraper_source(include_store=True)
+        ok, message = _validar_seguridad(
+            "scrapers_generados/scraper_test.py",
+            source,
+        )
+        self.assertTrue(ok, message)
+
+    def test_repair_prompt_requires_same_queue_and_sqlite_store_contract(self):
+        self.assertIn("ColaURLsDeduplicada", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("cargar_urls_visitadas", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("popleft()", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("AlmacenProductosSQLite", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("almacen_productos.guardar(item)", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("INSERT OR REPLACE", REGLAS_REPARACION_SCRAPER_PROMPT)
+
+    def test_contract_helper_rejects_queue_compliant_code_without_store(self):
+        source = self._scraper_source(include_store=False)
+        ok, message = verificar_contrato_completo_scraper(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_STORE_IMPORT_REQUIRED", message)
 
 
 if __name__ == "__main__":
