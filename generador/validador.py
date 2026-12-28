@@ -1163,6 +1163,15 @@ def validar_scraper_en_vivo(
     eliminar_archivo_seguro(test_db)
 
     env_sub = construir_entorno_python(os.environ.copy())
+    env_sub.pop("SCRAPER_VALIDATION_MAX_VISITS", None)
+    urls_muestra_conocidas = (
+        contexto_respuesta.get("todas_urls_muestra_conocidas") or []
+        if isinstance(contexto_respuesta, dict) else []
+    )
+    if urls_muestra_conocidas:
+        env_sub["SCRAPER_VALIDATION_MAX_VISITS"] = str(
+            min(10_000, max(1, len(urls_muestra_conocidas)))
+        )
     argumentos_contexto = construir_argumentos_contexto(ruta_py, url_muestra)
     comando_validacion = [
         sys.executable, "-u", os.path.abspath(ruta_py),
