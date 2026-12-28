@@ -385,5 +385,50 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         self.assertIn("Solo después de sembrar todas las muestras", REGLAS_SCRAPER_PROMPT)
 
 
+
+    def test_dipa_product_jsonld_fragment_id_binds_gtin_without_explicit_url(self):
+        url = (
+            "https://cordoba.dipa.ar/tintos/"
+            "49103-las-perdices-malbec-750-cc-7798123970098.html"
+        )
+        ean = "7798123970098"
+        nombre = "LAS PERDICES MALBEC 750CC"
+        html = """
+        <html><head>
+          <script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"Organization","name":"DIPA"}
+          </script>
+          <script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"BreadcrumbList",
+             "itemListElement":[{"@type":"ListItem","name":"Bebidas"}]}
+          </script>
+          <script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"Product",
+             "@id":"#product-snippet-id","name":"LAS PERDICES MALBEC 750CC",
+             "gtin13":"7798123970098",
+             "brand":{"@type":"Brand","name":"LAS PERDICES"},
+             "offers":{"@type":"Offer","price":"6650",
+                       "url":"https://cordoba.dipa.ar/tintos/"
+                             "49103-las-perdices-malbec-750-cc-7798123970098.html"}}
+          </script>
+        </head><body><h1>LAS PERDICES MALBEC 750CC</h1></body></html>
+        """
+        soup = BeautifulSoup(html, "html.parser")
+
+        metodo = radiografia._ean_en_contexto_producto(
+            soup, url, ean, nombre
+        )
+        self.assertEqual(metodo, "jsonld_url_producto")
+
+        contexto = radiografia._extraer_contexto_productos_jsonld(
+            soup, url, nombre
+        )
+        self.assertEqual(contexto["total_productos_detectados"], 1)
+        producto = contexto["productos"][0]
+        self.assertIn(ean, producto["gtins"])
+        self.assertEqual(producto["marca"], "LAS PERDICES")
+        self.assertTrue(producto["url_coincide_pagina"])
+        self.assertTrue(producto["nombre_coincide_h1"])
+
 if __name__ == "__main__":
     unittest.main()
