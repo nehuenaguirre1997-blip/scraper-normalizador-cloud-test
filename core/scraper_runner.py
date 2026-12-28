@@ -53,6 +53,12 @@ CONTADORES = {
     "filtered_share_links": 0,
     "rate_limit_wait_seconds": 0.0,
 }
+# Requests from generated scrapers must be bounded so SIGTERM can reach the
+# runner's finalizer instead of waiting forever on a socket without a timeout.
+HTTP_CONNECT_TIMEOUT_SEG = 10.0
+HTTP_READ_TIMEOUT_SEG = 25.0
+HTTP_DEFAULT_TIMEOUT = (HTTP_CONNECT_TIMEOUT_SEG, HTTP_READ_TIMEOUT_SEG)
+
 _MAX_EVENTOS = 5000
 _MAX_SNAPSHOTS = 8
 _MAX_HTML_CHARS = 180000
@@ -301,6 +307,12 @@ def _instalar_interceptor_requests() -> bool:
             return response
 
         _esperar_intervalo_minimo_http(url_request)
+        # requests defaults to timeout=None. That allows a single stalled
+        # socket to outlive the supervisor's shutdown window and leave the
+        # attempt telemetry stuck in "running". Preserve explicit scraper
+        # timeouts, but always bound calls that omit one (or pass None).
+        if kwargs.get("timeout") is None:
+            kwargs["timeout"] = HTTP_DEFAULT_TIMEOUT
         response = _ORIGINAL_SEND(self, request, **kwargs)
         try:
             content_type = str((getattr(response, "headers", {}) or {}).get("Content-Type") or "")
