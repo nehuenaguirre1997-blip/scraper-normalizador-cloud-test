@@ -326,10 +326,11 @@ class RadiographySampleIdentityTests(unittest.TestCase):
     def test_priority_samples_keep_only_one_url_per_verified_ean(self):
         muestras = [
             {"url": "https://tienda.example/producto/1", "ean": "7793742003738"},
-            {"url": "https://tienda.example/producto/1-alias", "ean": "7793742003738"},
+            {"url": "https://tienda.example/producto/1-alias", "ean": "779-374-200-3738"},
             {"url": "https://tienda.example/producto/2", "ean": "7793742003790"},
             {"url": "https://tienda.example/producto/3", "ean": "7793742003738"},
             {"url": "https://tienda.example/producto/4", "ean": "7793742003791"},
+            {"url": "https://tienda.example/producto/sin-ean"},
         ]
 
         seleccionadas = radiografia.seleccionar_urls_muestra_prioritarias(muestras)
@@ -349,6 +350,20 @@ class RadiographySampleIdentityTests(unittest.TestCase):
             for indice in range(40)
         ]
         self.assertEqual(len(radiografia.seleccionar_urls_muestra_prioritarias(muestras, 100)), 30)
+
+    def test_priority_sample_selector_skips_urls_without_verified_ean(self):
+        muestras = [
+            {"url": "https://tienda.example/producto/sin-ean"},
+            {"url": "https://tienda.example/producto/1", "ean": "7793742003738"},
+        ]
+        self.assertEqual(
+            radiografia.seleccionar_urls_muestra_prioritarias(muestras),
+            ["https://tienda.example/producto/1"],
+        )
+
+    def test_priority_sample_selector_returns_empty_when_limit_is_zero(self):
+        muestras = [{"url": "https://tienda.example/producto/1", "ean": "7793742003738"}]
+        self.assertEqual(radiografia.seleccionar_urls_muestra_prioritarias(muestras, 0), [])
 
     def test_generator_prompt_requires_all_known_samples_before_navigation(self):
         self.assertIn("todas_urls_muestra_conocidas", REGLAS_SCRAPER_PROMPT)
