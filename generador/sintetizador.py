@@ -69,7 +69,8 @@ SINTAXIS PYTHON (NO JSON):
    - `Guardadas` debe contar únicamente filas nuevas que realmente quedaron persistidas en SQLite después de validar los campos; no contar enlaces descubiertos, productos sólo parseados ni EAN repetidos.
 6. SQLITE Y CLI:
    - Soportar `--max-productos` (int, default `0`) y `--db` (str, default `"datos_{slug}.db"`).
-   - Tablas: `productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)` y `urls_visitadas (url TEXT PRIMARY KEY)`. Luego inicializar `AlmacenProductosSQLite(conn)` para agregar/mantener `sincronizado_supabase INTEGER NOT NULL DEFAULT 0`.
+   - Antes de inicializar `AlmacenProductosSQLite(conn)`, ejecutar sobre ESA MISMA conexión SQLite un DDL explícito: `conn.execute("CREATE TABLE IF NOT EXISTS productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")` y crear también `urls_visitadas (url TEXT PRIMARY KEY)`. No confiar en que la base existe, no abrir otra conexión y no inicializar el helper antes del DDL. El validador AST exige que la creación completa de `productos` aparezca antes de `AlmacenProductosSQLite(conn)`; un scraper sin ese orden se rechaza sin smoke test.
+   - El helper `AlmacenProductosSQLite(conn)` agrega/mantiene `sincronizado_supabase INTEGER NOT NULL DEFAULT 0`.
    - Imprimir `[PROGRESO] Visitadas: X | Guardadas: Y | Actualizadas: U | Sin cambios: S | Cola: Z | Delay: {delay}s` con `flush=True`. `Guardadas` representa solo altas nuevas; las actualizaciones y coincidencias sin cambio se informan separadamente.
 7. SINTAXIS PYTHON ESTRICTA:
    - PROHIBIDO usar el operador walrus (`:=`) o asignaciones encadenadas como `x += t = 1`. Usa siempre incrementos simples en una línea (`visitadas += 1`).
