@@ -10,7 +10,6 @@ from typing import Any, Dict
 from bs4 import XMLParsedAsHTMLWarning
 
 from config import EXIT_CODE_INCIDENTE_SCRAPER, INCIDENTE_FILE, OUT_DIR
-from core.generation_backoff import limpiar_bloqueo_generacion
 from core.memoria_evolutiva import (cargar_progreso, guardar_progreso, respaldar_todos_los_estados_cloud, registrar_error_recurrente)
 from core.pipeline_continuation import actualizar_estado_generacion
 from core.procesos import (
@@ -292,33 +291,19 @@ def main() -> None:
                 radiografia,
                 logs_run,
             )
-        cambio_backoff = limpiar_bloqueo_generacion(progreso, dom)
-        if cambio_contrato or cambio_backoff:
+        if cambio_contrato:
             guardar_progreso(progreso, sync_nube=True)
 
         info_ejec = promover_y_lanzar_scraper(
             dom, slug, learning_candidate=candidato_aprendizaje
         )
-        # Si no hay slots, el candidato queda asociado al dominio en la cola.
-        # Recargar evita pisarlo con el snapshot de progreso anterior al lanzamiento.
+        # Si no hay slots, el candidato queda asociado a la cola. El estado
+        # de migración y su backoff ya fueron reconciliados antes de entrar acá.
         progreso = cargar_progreso()
         respaldar_scrapers_generados_cloud()
         print(f"  -> [EJECUCIÓN] {info_ejec}", flush=True)
 
         dom_limpio = quitar_www(dom)
-        migraciones_actuales = progreso.get("scrapers_migracion_contrato") or {}
-        migracion_actual = next(
-            (
-                registro for clave, registro in migraciones_actuales.items()
-                if quitar_www(str(clave or "")).strip().lower() == dom_limpio
-                and isinstance(registro, dict)
-            ),
-            None,
-        ) if isinstance(migraciones_actuales, dict) else None
-        if not isinstance(migracion_actual, dict) or str(
-            migracion_actual.get("status") or ""
-        ).upper() not in {"PENDING_MIGRATION", "MISSING_FILE"}:
-            limpiar_bloqueo_generacion(progreso, dom_limpio)
         validados = progreso.setdefault("scrapers_validados", [])
         if dom_limpio not in {quitar_www(d) for d in validados}:
             validados.append(dom_limpio)
