@@ -47,7 +47,7 @@ class ScraperValidationRuntimeContractTests(unittest.TestCase):
         self.assertEqual(reason, "OK")
 
     def test_complete_contract_rejects_missing_core_import_before_other_gates(self):
-        valid, reason = verificar_contrato_completo_scraper("import core.validation\\n")
+        valid, reason = verificar_contrato_completo_scraper("import core.validation\n")
         self.assertFalse(valid)
         self.assertIn("INTERNAL_MODULE_NOT_FOUND: core.validation", reason)
 
