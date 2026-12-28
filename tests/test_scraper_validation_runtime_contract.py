@@ -29,8 +29,8 @@ ROOT = Path(__file__).resolve().parents[1]
 class ScraperValidationRuntimeContractTests(unittest.TestCase):
     def test_missing_internal_core_module_is_rejected_before_smoke_test(self):
         sources = (
-            "import core.validation\\n",
-            "from core.validation import validar_producto\\n",
+            "import core.validation\n",
+            "from core.validation import validar_producto\n",
         )
         for source in sources:
             with self.subTest(source=source):
@@ -40,7 +40,7 @@ class ScraperValidationRuntimeContractTests(unittest.TestCase):
 
     def test_existing_internal_core_helper_is_accepted(self):
         valid, reason = verificar_imports_core_disponibles(
-            "from core.validacion_producto import validar_ean_gs1\\n"
+            "from core.validacion_producto import validar_ean_gs1\n"
         )
         self.assertTrue(valid, reason)
         self.assertEqual(reason, "OK")
