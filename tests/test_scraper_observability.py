@@ -88,6 +88,53 @@ class ScraperObservabilityTests(unittest.TestCase):
         self.assertEqual(resultado["estado_medicion_calidad"], "UNKNOWN")
         self.assertEqual(resultado["anomalia"], "")
 
+    def test_auditor_prefers_attempt_quality_over_zero_new_sqlite_rows(self):
+        domain = "store.example.com.ar"
+        estado = {
+            "domain": domain,
+            "attempt_id": "attempt-updates-only",
+            "status": "running",
+            "db_inicio": {"productos": 12, "urls_visitadas": 100, "rowid_max": 50},
+            "db_fin": {
+                "productos": 12,
+                "urls_visitadas": 190,
+                "productos_ingesta_validos_nuevos": 0,
+                "cambios_producto_intento": {
+                    "tracked": True,
+                    "rows": 136,
+                    "inserted": 0,
+                    "updated": 13,
+                    "unchanged": 123,
+                },
+            },
+            "http": {"requests": 184, "http_2xx": 165, "http_4xx": 19},
+        }
+        # This counter is correct for new rowids, but it is not a measure of
+        # all valid products observed by the attempt.
+        stats = {
+            "existe": True,
+            "total": 12,
+            "visitadas": 190,
+            "segundos_sin_escribir": 1,
+            "marcas_genericas": 0,
+            "productos_ingesta_validos_nuevos": 0,
+            "productos_catalogo_validos_nuevos": 0,
+            "productos_rechazados_ingesta_nuevos": 0,
+        }
+        with patch(
+            "supervisor.auditor_vivo.ultimo_estado_por_dominio",
+            return_value={domain: estado},
+        ), patch(
+            "supervisor.auditor_vivo.inspeccionar_db_solo_lectura",
+            return_value=stats,
+        ):
+            reporte = diagnosticar_terminales({domain: 123}, {})
+
+        self.assertEqual(len(reporte), 1)
+        self.assertEqual(reporte[0]["productos_delta"], 0)
+        self.assertEqual(reporte[0]["productos_validos_delta"], 136)
+        self.assertEqual(reporte[0]["anomalia"], "")
+
     def test_active_scraper_with_missing_quality_measurement_is_not_misclassified(self):
         estado = {
             "domain": "store.example.com.ar",
