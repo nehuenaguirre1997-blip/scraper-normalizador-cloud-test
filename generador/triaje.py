@@ -334,14 +334,18 @@ def obtener_pendientes_ordenadas(
     dominios_validados = normalizar_dominios(
         progreso.get("scrapers_validados", [])
     ) - dominios_pendientes_migracion
+    # "saltados" es una marca heredada sin escritores en el flujo actual.
+    # Una migración pendiente explícita debe poder superar esa marca para
+    # regenerar el artefacto; descartados/completados/cuarentena siguen siendo
+    # estados terminales y no se reabren.
+    dominios_saltados_legacy = normalizar_dominios(
+        progreso.get("saltados", [])
+    ) - dominios_pendientes_migracion
 
-    # La migración solo anula el bloqueo heredado de scrapers_validados.
-    # completed/skipped/discarded/quarantine siguen siendo terminales y nunca
-    # se reabren automáticamente, aunque exista un registro de migración.
     ya_procesadas = (
         dominios_validados
+        | dominios_saltados_legacy
         | normalizar_dominios(progreso.get("completados", []))
-        | normalizar_dominios(progreso.get("saltados", []))
         | normalizar_dominios(progreso.get("descartados_triaje", []))
         | normalizar_dominios((progreso.get("scrapers_cuarentena") or {}).keys())
     )
