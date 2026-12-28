@@ -102,6 +102,11 @@ def _validar_ean_gs1(valor: Any) -> bool:
     return ((10 - (suma % 10)) % 10) == int(digitos[-1])
 
 
+def validar_ean_gs1(valor: Any) -> bool:
+    """Valida GTIN-8/12/13/14 con GS1 Módulo 10 usando los pesos 3,1 de derecha a izquierda."""
+    return _validar_ean_gs1(valor)
+
+
 def _parece_identidad_tienda(marca: str, tienda_origen: Any, dominio_origen: Any) -> bool:
     marca_key = _clave(marca)
     if not marca_key:
