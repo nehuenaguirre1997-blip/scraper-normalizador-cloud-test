@@ -134,6 +134,111 @@ class PendingContractMigrationTriageTests(unittest.TestCase):
             "MOTOR_COMPARTIDO_ACTUALIZADO",
         )
 
+    def test_reconciles_legacy_skip_mark_after_quarantine_was_already_revalidated(self):
+        domain = "dipa.ar"
+        timestamp = "2026-12-28T02:51:42Z"
+        fingerprint = "sha256:engine-v2"
+        progress = {
+            "scrapers_validados": ["dipa.ar"],
+            "saltados": ["DIPA.AR"],
+            "scrapers_migracion_contrato": {},
+            "completados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+            "scrapers_cuarentena_historial": [{
+                "dominio": domain,
+                "motivo_revalidacion": "MOTOR_COMPARTIDO_ACTUALIZADO",
+                "revalidado_en": timestamp,
+                "fingerprint_actual": fingerprint,
+            }],
+            "scrapers_reparaciones": {
+                domain: {
+                    "ultimo_resultado": "REVALIDACION_MOTOR",
+                    "revalidacion_motor_en": timestamp,
+                    "revalidacion_motor_fingerprint": fingerprint,
+                }
+            },
+        }
+
+        with patch.object(
+            triaje,
+            "calcular_fingerprint_motor_scrapers",
+            return_value=fingerprint,
+        ):
+            pendientes = self._run(progress, domain)
+
+        self.assertEqual(len(pendientes), 1)
+        self.assertEqual(pendientes[0][2]["dominio"], domain)
+        self.assertEqual(progress["scrapers_validados"], [])
+        self.assertEqual(progress["saltados"], [])
+
+    def test_historical_revalidation_does_not_override_later_repair_failure(self):
+        domain = "dipa.ar"
+        timestamp = "2026-12-28T02:51:42Z"
+        fingerprint = "sha256:engine-v2"
+        progress = {
+            "scrapers_validados": [],
+            "saltados": [domain],
+            "scrapers_migracion_contrato": {},
+            "completados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+            "scrapers_cuarentena_historial": [{
+                "dominio": domain,
+                "motivo_revalidacion": "MOTOR_COMPARTIDO_ACTUALIZADO",
+                "revalidado_en": timestamp,
+                "fingerprint_actual": fingerprint,
+            }],
+            "scrapers_reparaciones": {
+                domain: {
+                    "ultimo_resultado": "SIN_MEJORA",
+                    "revalidacion_motor_en": timestamp,
+                    "revalidacion_motor_fingerprint": fingerprint,
+                }
+            },
+        }
+
+        pendientes = self._run(progress, domain)
+
+        self.assertEqual(pendientes, [])
+        self.assertEqual(progress["saltados"], [domain])
+
+    def test_historical_revalidation_does_not_override_terminal_discard(self):
+        domain = "dipa.ar"
+        timestamp = "2026-12-28T02:51:42Z"
+        fingerprint = "sha256:engine-v2"
+        progress = {
+            "scrapers_validados": [],
+            "saltados": [domain],
+            "scrapers_migracion_contrato": {},
+            "completados": [],
+            "descartados_triaje": [domain],
+            "scrapers_cuarentena": {},
+            "scrapers_cuarentena_historial": [{
+                "dominio": domain,
+                "motivo_revalidacion": "MOTOR_COMPARTIDO_ACTUALIZADO",
+                "revalidado_en": timestamp,
+                "fingerprint_actual": fingerprint,
+            }],
+            "scrapers_reparaciones": {
+                domain: {
+                    "ultimo_resultado": "REVALIDACION_MOTOR",
+                    "revalidacion_motor_en": timestamp,
+                    "revalidacion_motor_fingerprint": fingerprint,
+                }
+            },
+        }
+
+        with patch.object(
+            triaje,
+            "calcular_fingerprint_motor_scrapers",
+            return_value=fingerprint,
+        ):
+            pendientes = self._run(progress, domain)
+
+        self.assertEqual(pendientes, [])
+        self.assertEqual(progress["saltados"], [domain])
+
     def test_pending_migration_reopens_previously_validated_scraper(self):
         domain = "farmacia.example.com.ar"
         progress = {
