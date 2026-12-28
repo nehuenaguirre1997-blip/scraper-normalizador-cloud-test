@@ -48,7 +48,7 @@ class PythonJsonLiteralGuardTests(unittest.TestCase):
 
     def test_prompt_requires_product_scoped_jsonld_gtin_matching(self):
         self.assertIn("VINCULACIÓN OBLIGATORIA EAN", REGLAS_SCRAPER_PROMPT)
-        self.assertIn("no recolectar GTINs de toda la página", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("NO recolectar GTINs de toda la página", REGLAS_SCRAPER_PROMPT)
         self.assertIn("Si no se demuestra la relación EAN↔producto, devolver", REGLAS_SCRAPER_PROMPT)
         self.assertIn("no sustituirlo por otro GTIN", REGLAS_SCRAPER_PROMPT)
 
