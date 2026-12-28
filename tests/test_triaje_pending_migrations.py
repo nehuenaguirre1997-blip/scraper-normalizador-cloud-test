@@ -185,8 +185,8 @@ class PendingContractMigrationTriageTests(unittest.TestCase):
         timestamp = "2026-12-28T02:51:42Z"
         fingerprint = "sha256:engine-v2"
         progress = {
-            "scrapers_validados": ["dipa.ar"],
-            "saltados": ["dipa.ar"],
+            "scrapers_validados": [domain],
+            "saltados": [domain],
             "scrapers_migracion_contrato": {},
             "completados": [],
             "descartados_triaje": [],
