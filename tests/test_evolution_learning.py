@@ -211,6 +211,7 @@ def recorrer(cursor, conn, item):
     url_actual = cola.popleft()
     almacen_productos = AlmacenProductosSQLite(conn)
     almacen_productos.guardar(item)
+    conn.commit()
 """
         bad = """
 def extraer_producto(url, html):
