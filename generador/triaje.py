@@ -307,12 +307,47 @@ def obtener_pendientes_ordenadas(
     memoria: Dict[str, Any],
 ) -> List[Tuple[int, str, Dict[str, Any]]]:
     progreso = cargar_progreso()
+    # Un scraper validado cuyo contrato actual exige migración no puede
+    # ejecutarse todavía. Debe volver al generador para reemplazar el artefacto
+    # legacy; si permanece en scrapers_validados, triaje lo excluye para siempre
+    # mientras el encolador lo bloquea (deadlock de regeneración).
+    migraciones = progreso.get("scrapers_migracion_contrato") or {}
+    if not isinstance(migraciones, dict):
+        migraciones = {}
+
+    dominios_pendientes_migracion = {
+        quitar_www(str(dominio or "")).strip().lower()
+        for dominio, registro in migraciones.items()
+        if isinstance(registro, dict)
+        and str(registro.get("status") or "").upper()
+        in {"PENDING_MIGRATION", "MISSING_FILE"}
+        and quitar_www(str(dominio or "")).strip()
+    }
+
+    def normalizar_dominios(valores: Any) -> set[str]:
+        return {
+            quitar_www(str(valor or "")).strip().lower()
+            for valor in valores
+            if quitar_www(str(valor or "")).strip()
+        }
+
+    dominios_validados = normalizar_dominios(
+        progreso.get("scrapers_validados", [])
+    ) - dominios_pendientes_migracion
+    # "saltados" es una marca heredada sin escritores en el flujo actual.
+    # Una migración pendiente explícita debe poder superar esa marca para
+    # regenerar el artefacto; descartados/completados/cuarentena siguen siendo
+    # estados terminales y no se reabren.
+    dominios_saltados_legacy = normalizar_dominios(
+        progreso.get("saltados", [])
+    ) - dominios_pendientes_migracion
+
     ya_procesadas = (
-        set(progreso.get("scrapers_validados", []))
-        | set(progreso.get("completados", []))
-        | set(progreso.get("saltados", []))
-        | set(progreso.get("descartados_triaje", []))
-        | set((progreso.get("scrapers_cuarentena") or {}).keys())
+        dominios_validados
+        | dominios_saltados_legacy
+        | normalizar_dominios(progreso.get("completados", []))
+        | normalizar_dominios(progreso.get("descartados_triaje", []))
+        | normalizar_dominios((progreso.get("scrapers_cuarentena") or {}).keys())
     )
     cola_internacional = progreso.setdefault("cola_internacional", [])
     cola_revision = progreso.setdefault("cola_revision_mercado", [])

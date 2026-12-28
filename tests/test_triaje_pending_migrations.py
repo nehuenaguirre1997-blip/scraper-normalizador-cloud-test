@@ -1,0 +1,184 @@
+import unittest
+from unittest.mock import patch
+
+from generador import triaje
+
+
+class PendingContractMigrationTriageTests(unittest.TestCase):
+    def _run(self, progress, domain="www.farmacia.example.com.ar"):
+        tienda = {
+            "dominio": domain,
+            "plataforma": "WooCommerce",
+            "urls_muestra": [
+                {"url": f"https://{domain}/producto/muestra"}
+            ],
+        }
+        with (
+            patch.object(triaje, "cargar_progreso", return_value=progress),
+            patch.object(
+                triaje,
+                "cargar_mapa_mercados",
+                return_value={"schema_version": 1, "dominios": {}},
+            ),
+            patch.object(
+                triaje,
+                "clasificar_dominio",
+                return_value={
+                    "mercado": "AR",
+                    "estado": "AR_ACTIVO",
+                    "confianza": 1.0,
+                    "fuente": "tld",
+                    "evidencias": [".com.ar"],
+                },
+            ),
+            patch.object(
+                triaje,
+                "calcular_score_conveniencia",
+                return_value=(70, "test score"),
+            ),
+            patch.object(triaje, "guardar_progreso"),
+        ):
+            pendientes = triaje.obtener_pendientes_ordenadas([tienda], {})
+        return pendientes
+
+    def test_pending_migration_reopens_previously_validated_scraper(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [domain],
+            "scrapers_migracion_contrato": {
+                domain: {
+                    "status": "PENDING_MIGRATION",
+                    "reason": "SQLITE_STORE_IMPORT_REQUIRED",
+                }
+            },
+            "completados": [],
+            "saltados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+        }
+
+        pendientes = self._run(progress)
+
+        self.assertEqual(len(pendientes), 1)
+        self.assertEqual(pendientes[0][2]["dominio"], "www.farmacia.example.com.ar")
+
+    def test_missing_file_migration_reopens_previously_validated_scraper(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [domain],
+            "scrapers_migracion_contrato": {
+                domain: {"status": "MISSING_FILE", "reason": "SCRAPER_FILE_MISSING"}
+            },
+            "completados": [],
+            "saltados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+        }
+
+        pendientes = self._run(progress, domain)
+
+        self.assertEqual(len(pendientes), 1)
+
+    def test_revalidated_contract_does_not_reopen_validated_scraper(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [domain],
+            "scrapers_migracion_contrato": {
+                domain: {"status": "REVALIDATED", "reason": "OK"}
+            },
+            "completados": [],
+            "saltados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+        }
+
+        pendientes = self._run(progress, domain)
+
+        self.assertEqual(pendientes, [])
+
+    def test_pending_migration_overrides_legacy_saltados_marker(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [],
+            "scrapers_migracion_contrato": {
+                domain: {"status": "PENDING_MIGRATION", "reason": "legacy"}
+            },
+            "completados": [],
+            "saltados": [domain],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+        }
+
+        pendientes = self._run(progress, domain)
+
+        self.assertEqual(len(pendientes), 1)
+
+    def test_saltados_without_pending_migration_remains_excluded(self):
+        domain = "farmacia.example.com.ar"
+        progress = {
+            "scrapers_validados": [],
+            "scrapers_migracion_contrato": {},
+            "completados": [],
+            "saltados": [domain],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+        }
+
+        pendientes = self._run(progress, domain)
+
+        self.assertEqual(pendientes, [])
+
+    def test_explicit_terminal_states_override_pending_migration(self):
+        domain = "farmacia.example.com.ar"
+        base = {
+            "scrapers_validados": [domain],
+            "scrapers_migracion_contrato": {
+                domain: {"status": "PENDING_MIGRATION", "reason": "legacy"}
+            },
+            "completados": [],
+            "saltados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+        }
+
+        for terminal_key in (
+            "completados",
+            "descartados_triaje",
+            "scrapers_cuarentena",
+        ):
+            with self.subTest(terminal_key=terminal_key):
+                progress = {
+                    **base,
+                    "scrapers_cuarentena": dict(base["scrapers_cuarentena"]),
+                }
+                if terminal_key == "scrapers_cuarentena":
+                    progress[terminal_key] = {domain: {"motivo": "manual quarantine"}}
+                else:
+                    progress[terminal_key] = [domain]
+
+                pendientes = self._run(progress, domain)
+
+                self.assertEqual(pendientes, [])
+
+    def test_www_and_case_variants_match_migration_registry(self):
+        progress = {
+            "scrapers_validados": ["WWW.FARMACIA.EXAMPLE.COM.AR"],
+            "scrapers_migracion_contrato": {
+                "farmacia.example.com.ar": {
+                    "status": "PENDING_MIGRATION",
+                    "reason": "legacy",
+                }
+            },
+            "completados": [],
+            "saltados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+        }
+
+        pendientes = self._run(progress, "farmacia.example.com.ar")
+
+        self.assertEqual(len(pendientes), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
