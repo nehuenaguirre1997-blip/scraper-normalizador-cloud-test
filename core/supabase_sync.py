@@ -21,7 +21,11 @@ from core.validacion_producto import (
     validar_producto_ingesta,
 )
 
-from core.metricas_corrida import incrementar_metricas_corrida, obtener_metricas_corrida
+from core.metricas_corrida import (
+    incrementar_metricas_corrida,
+    obtener_metricas_corrida,
+    registrar_resultado_sync_db,
+)
 
 from config import (
     OUT_DIR,
@@ -868,6 +872,7 @@ def _sincronizar_db_sqlite_a_supabase_impl(
     permitir_rotacion: bool = True,
     dominio_origen: str = "",
     mapa_slugs: Optional[Dict[str, str]] = None,
+    sync_scope: str = "direct",
 ) -> int:
     sb = obtener_cliente_supabase()
     if sb is None or not os.path.exists(db_path):
@@ -1199,6 +1204,32 @@ def _sincronizar_db_sqlite_a_supabase_impl(
                 )
             conn.commit()
 
+            rowids_lote = [int(fila[0]) for fila in filas]
+            try:
+                registrar_resultado_sync_db(
+                    db_key=os.path.basename(os.path.abspath(db_path)),
+                    tienda=tienda_norm or dominio_tienda,
+                    scope=sync_scope,
+                    resumen={
+                        "rows_evaluated": len(filas),
+                        "new_unique_ean": conteos_estado["NUEVO"],
+                        "updated": conteos_estado["ACTUALIZADO"],
+                        "existing": conteos_estado["EXISTENTE"],
+                        "quality_rejected": conteos_estado["RECHAZADO_CALIDAD"],
+                        "market_review": conteos_estado["REVISION_MERCADO"],
+                        "out_of_market": conteos_estado["FUERA_MERCADO"],
+                        "sync_errors": conteos_estado["ERROR_SYNC"],
+                        "rowid_start": min(rowids_lote) if rowids_lote else None,
+                        "rowid_end": max(rowids_lote) if rowids_lote else None,
+                    },
+                )
+            except Exception as metric_exc:
+                print(
+                    f"[METRICAS SYNC DB] No se pudo atribuir {os.path.basename(db_path)}: "
+                    f"{type(metric_exc).__name__}: {str(metric_exc)[:160]}",
+                    flush=True,
+                )
+
             if errores_sync:
                 mensaje_verificacion = (
                     f"SUPABASE_VERIFY_MISSING: {errores_sync} EANs no aparecen en "
@@ -1305,6 +1336,7 @@ def sincronizar_db_sqlite_a_supabase(
     permitir_rotacion: bool = True,
     dominio_origen: str = "",
     mapa_slugs: Optional[Dict[str, str]] = None,
+    sync_scope: str = "direct",
 ) -> int:
     with _bloquear_sync_db(db_path):
         return _sincronizar_db_sqlite_a_supabase_impl(
@@ -1313,6 +1345,7 @@ def sincronizar_db_sqlite_a_supabase(
             permitir_rotacion=permitir_rotacion,
             dominio_origen=dominio_origen,
             mapa_slugs=mapa_slugs,
+            sync_scope=sync_scope,
         )
 
 
@@ -1391,6 +1424,7 @@ def sincronizar_todas_las_dbs(permitir_rotacion: bool = True) -> int:
             permitir_rotacion=permitir_rotacion,
             dominio_origen=dominio,
             mapa_slugs=mapa_slugs,
+            sync_scope="global_sweep",
         )
     if omitidas_activas:
         print(
