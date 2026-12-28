@@ -4,9 +4,12 @@ from unittest.mock import patch
 
 from core.validacion_producto import (
     auditar_lote_semantico_gemini,
+    parsear_precio_localizado,
     validar_lote_normalizado,
     validar_producto_catalogo,
 )
+from generador.sintetizador import REGLAS_SCRAPER_PROMPT
+from supervisor.reparador import REGLAS_REPARACION_SCRAPER_PROMPT
 from generador.validador import (
     auditar_calidad_semantica_gemini,
     normalizar_gtin_gs1_equivalente,
@@ -28,6 +31,50 @@ def producto(**overrides):
     }
     base.update(overrides)
     return base
+
+
+class LocalizedPriceParsingTests(unittest.TestCase):
+    def test_parses_argentinian_and_international_currency_formats(self):
+        cases = (
+            ("$65.618,10", 65618.10),
+            ("ARS 65.618,10", 65618.10),
+            ("AR$ 65.618,10", 65618.10),
+            ("$58,546.60", 58546.60),
+            ("US$ 58,546.60", 58546.60),
+            ("1.200", 1200.0),
+            ("1,200", 1200.0),
+            ("1.234.567", 1234567.0),
+            ("1200,50", 1200.50),
+            ("1200.50", 1200.50),
+            (0, 0.0),
+        )
+        for raw, expected in cases:
+            with self.subTest(raw=raw):
+                actual = parsear_precio_localizado(raw)
+                self.assertIsNotNone(actual)
+                self.assertAlmostEqual(actual, expected, places=2)
+
+    def test_parser_rejects_non_price_text_and_boolean(self):
+        for raw in (None, "", "precio a consultar", "desde $ 12.000", True):
+            with self.subTest(raw=raw):
+                self.assertIsNone(parsear_precio_localizado(raw))
+
+    def test_negative_localized_price_remains_visible_to_quality_gate(self):
+        raw = parsear_precio_localizado("-$1.200,50")
+        self.assertEqual(raw, -1200.50)
+        ok, motivos = validar_producto_catalogo(producto(precio="-$1.200,50"))
+        self.assertFalse(ok)
+        self.assertIn("PRECIO_NEGATIVO", motivos)
+
+    def test_quality_gate_accepts_argentinian_currency_text(self):
+        ok, motivos = validar_producto_catalogo(producto(precio="$65.618,10"))
+        self.assertTrue(ok, motivos)
+
+    def test_generator_and_repair_prompts_require_shared_locale_parser(self):
+        self.assertIn("parsear_precio_localizado", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("parsear_precio_localizado", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("$65.618,10", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("nunca uses float() directo", REGLAS_REPARACION_SCRAPER_PROMPT)
 
 
 class DeterministicProductQualityTests(unittest.TestCase):
