@@ -10,6 +10,7 @@ from generador.validador import (
     requiere_regeneracion_por_contrato_sqlite,
     validar_scraper_en_vivo,
     verificar_almacen_productos_sqlite,
+    verificar_validador_ean_gs1_compartido,
     verificar_contrato_completo_scraper,
     verificar_soporte_paginacion,
 )
@@ -54,6 +55,28 @@ def nueva_conexion(con_sync=True):
     )
     return conn
 
+
+class SharedGs1ValidatorAstContractTests(unittest.TestCase):
+    def test_accepts_wrapper_that_delegates_to_shared_gs1_helper(self):
+        source = """
+from core.validacion_producto import validar_ean_gs1
+def validar_ean(ean):
+    return validar_ean_gs1(str(ean or '').strip())
+"""
+        self.assertEqual(verificar_validador_ean_gs1_compartido(source), (True, "OK"))
+
+    def test_rejects_handwritten_checksum_implementation(self):
+        source = """
+def validar_ean(ean):
+    digits = list(map(int, ean))
+    check = digits.pop()
+    digits.reverse()
+    total = sum(d if i % 2 == 0 else d * 3 for i, d in enumerate(digits))
+    return (10 - total % 10) % 10 == check
+"""
+        ok, message = verificar_validador_ean_gs1_compartido(source)
+        self.assertFalse(ok)
+        self.assertIn("EAN_GS1_SHARED_VALIDATOR_REQUIRED", message)
 
 class AlmacenProductosSQLiteTests(unittest.TestCase):
     def test_new_ean_is_inserted_once_and_marked_for_sync(self):
@@ -435,6 +458,7 @@ conn.executescript("""
             "SQLITE_STORE_INSTANCE_REQUIRED: falta instancia",
             "SQLITE_STORE_SAVE_REQUIRED: falta guardar",
             "SQLITE_COMMIT_REQUIRED: falta commit",
+            "EAN_GS1_SHARED_VALIDATOR_REQUIRED: checksum local incorrecto",
             "SQLITE_DIRECT_PRODUCT_WRITE: escritura directa",
             "SQLITE_STORE_AST_ERROR: syntax",
         ):
@@ -461,6 +485,8 @@ conn.executescript("""
         self.assertIn("sincronizado_supabase", REGLAS_SCRAPER_PROMPT)
         self.assertIn("conn.commit()", REGLAS_SCRAPER_PROMPT)
         self.assertIn("conn.commit()", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_REPARACION_SCRAPER_PROMPT)
 
 
 
@@ -480,6 +506,9 @@ class RepairContractAlignmentTests(unittest.TestCase):
             "import argparse\n"
             "import sqlite3\n"
             "from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas\n"
+            "from core.validacion_producto import validar_ean_gs1\n"
+            "def validar_ean(ean):\n"
+            "    return validar_ean_gs1(str(ean or '').strip())\n"
             "conn = sqlite3.connect(':memory:')\n"
             "conn.execute('CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)')\n"
             "conn.execute('CREATE TABLE urls_visitadas (url TEXT PRIMARY KEY)')\n"
@@ -526,6 +555,7 @@ class RepairContractAlignmentTests(unittest.TestCase):
         self.assertIn("AlmacenProductosSQLite", REGLAS_REPARACION_SCRAPER_PROMPT)
         self.assertIn("almacen_productos.guardar(item)", REGLAS_REPARACION_SCRAPER_PROMPT)
         self.assertIn("INSERT OR REPLACE", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_REPARACION_SCRAPER_PROMPT)
 
     def test_contract_helper_rejects_queue_compliant_code_without_store(self):
         source = self._scraper_source(include_store=False)
