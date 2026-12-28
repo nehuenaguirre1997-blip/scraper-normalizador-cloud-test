@@ -37,6 +37,7 @@ REGLAS_REPARACION_SCRAPER_PROMPT = (
     "inicializa exactamente una instancia después de crear productos y reutilízala para persistir cada producto "
     "con almacen_productos.guardar(item). Cuenta INSERTED, UPDATED y UNCHANGED por separado.\n"
     "3.1. Normaliza precios con el helper compartido: importa parsear_precio_localizado desde core.validacion_producto y pásale el valor original de JSON-LD, meta o texto visible. Nunca uses float() directo ni replace(',', '.') sobre moneda localizada; por ejemplo $65.618,10 debe convertirse en 65618.10. Si devuelve None, deja precio=None.\n"
+    "3.2. AlmacenProductosSQLite.guardar() NO ejecuta commit: después de persistir productos y registrar la URL visitada, ejecuta conn.commit() dentro del mismo ciclo que procesa esa URL, antes de continuar o dormir. No difieras las transacciones hasta el final porque la validación puede terminar el proceso al alcanzar 10 productos.\\n"
     "4. Nunca escribas directamente en productos con INSERT, UPDATE, DELETE, INSERT OR IGNORE o INSERT OR REPLACE; "
     "no borres ni recrees filas de EAN existentes.\n"
     "5. No fabriques EAN ni inventes marca/categorías. Extrae solo evidencia de la ficha principal; "
