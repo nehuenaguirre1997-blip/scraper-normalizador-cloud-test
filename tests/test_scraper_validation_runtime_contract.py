@@ -19,6 +19,7 @@ from generador.validador import (
     TIMEOUT_PRUEBA_EXTENSION_SEG,
     debe_extender_timeout_prueba,
     validar_scraper_en_vivo,
+    verificar_imports_core_disponibles,
 )
 
 
@@ -26,6 +27,24 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class ScraperValidationRuntimeContractTests(unittest.TestCase):
+    def test_missing_internal_core_module_is_rejected_before_smoke_test(self):
+        sources = (
+            "import core.validation\\n",
+            "from core.validation import validar_producto\\n",
+        )
+        for source in sources:
+            with self.subTest(source=source):
+                valid, reason = verificar_imports_core_disponibles(source)
+                self.assertFalse(valid)
+                self.assertIn("INTERNAL_MODULE_NOT_FOUND: core.validation", reason)
+
+    def test_existing_internal_core_helper_is_accepted(self):
+        valid, reason = verificar_imports_core_disponibles(
+            "from core.validacion_producto import validar_ean_gs1\\n"
+        )
+        self.assertTrue(valid, reason)
+        self.assertEqual(reason, "OK")
+
     def test_validation_environment_prepends_repo_root_and_preserves_existing_pythonpath(self):
         env = construir_entorno_python(
             {"PYTHONPATH": os.pathsep.join(["/tmp/legacy-python", "/opt/shared"]), "EXTRA": "ok"},

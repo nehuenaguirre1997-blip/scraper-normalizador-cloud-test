@@ -936,6 +936,59 @@ def verificar_validador_ean_gs1_compartido(
     )
 
 
+
+def verificar_imports_core_disponibles(
+    src: str,
+    filename: str = "<scraper>",
+    root_dir: Optional[str] = None,
+) -> Tuple[bool, str]:
+    """Rechaza imports core.* que apuntan a módulos inexistentes del repositorio.
+
+    Evita que un scraper generado llegue al smoke test con imports inventados
+    (por ejemplo, core.validation en lugar de core.validacion_producto).
+    """
+    try:
+        tree = ast.parse(src, filename=filename)
+    except SyntaxError as exc:
+        return False, f"INTERNAL_IMPORT_AST_ERROR: {exc}"
+
+    raiz = os.path.abspath(
+        root_dir or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    )
+
+    def existe_modulo(nombre: str) -> bool:
+        ruta = os.path.join(raiz, *nombre.split("."))
+        return os.path.isfile(ruta + ".py") or os.path.isfile(
+            os.path.join(ruta, "__init__.py")
+        )
+
+    modulos: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.Import):
+            for alias in nodo.names:
+                if alias.name == "core" or alias.name.startswith("core."):
+                    modulos.add(alias.name)
+        elif isinstance(nodo, ast.ImportFrom):
+            modulo = nodo.module or ""
+            if modulo == "core" or modulo.startswith("core."):
+                modulos.add(modulo)
+                # "from core import submodulo" también puede disparar un
+                # import del submódulo aunque el paquete core sí exista.
+                if modulo == "core":
+                    for alias in nodo.names:
+                        if alias.name != "*" and existe_modulo(f"core.{alias.name}"):
+                            modulos.add(f"core.{alias.name}")
+
+    for modulo in sorted(modulos):
+        if not existe_modulo(modulo):
+            return False, (
+                f"INTERNAL_MODULE_NOT_FOUND: {modulo}; el módulo interno no existe "
+                "en este repositorio. Usar únicamente módulos core.* disponibles."
+            )
+    return True, "OK"
+
+
+
 def verificar_contrato_completo_scraper(
     src: str,
     filename: str = "<scraper>",
@@ -946,6 +999,9 @@ def verificar_contrato_completo_scraper(
     persiste mediante el almacén SQLite con commits por URL y delega el dígito
     verificador GS1 al helper común del proyecto.
     """
+    ok, motivo = verificar_imports_core_disponibles(src, filename=filename)
+    if not ok:
+        return False, motivo
     ok, motivo = verificar_codigo_soporte_paginacion(src, filename=filename)
     if not ok:
         return False, motivo
