@@ -27,6 +27,24 @@ MIN_PRODUCTOS_VALIDACION = 10
 # El límite bruto permite descartar filas con EAN pero categorías/marcas inválidas
 # y seguir buscando hasta reunir la muestra mínima de productos de calidad.
 MAX_PRODUCTOS_BRUTOS_VALIDACION = MIN_PRODUCTOS_VALIDACION * 3
+MIN_VISITAS_SMOKE_VALIDACION = 50
+MAX_VISITAS_SMOKE_VALIDACION = 100
+MARGEN_VISITAS_SMOKE_POR_MUESTRA = 20
+
+
+def calcular_limite_visitas_validacion(cantidad_muestras: Any) -> int:
+    """Limita el smoke test: semillas primero y un margen corto para descubrimiento."""
+    try:
+        cantidad = max(0, int(cantidad_muestras or 0))
+    except (TypeError, ValueError, OverflowError):
+        cantidad = 0
+    return min(
+        MAX_VISITAS_SMOKE_VALIDACION,
+        max(
+            MIN_VISITAS_SMOKE_VALIDACION,
+            cantidad + MARGEN_VISITAS_SMOKE_POR_MUESTRA,
+        ),
+    )
 TIMEOUT_PRUEBA_SEG = 95
 TIMEOUT_PRUEBA_EXTENSION_SEG = 45
 ACTIVIDAD_RECIENTE_PRUEBA_SEG = 25
@@ -1232,10 +1250,9 @@ def validar_scraper_en_vivo(
         contexto_respuesta.get("todas_urls_muestra_conocidas") or []
         if isinstance(contexto_respuesta, dict) else []
     )
-    if urls_muestra_conocidas:
-        env_sub["SCRAPER_VALIDATION_MAX_VISITS"] = str(
-            min(10_000, max(1, len(urls_muestra_conocidas)))
-        )
+    env_sub["SCRAPER_VALIDATION_MAX_VISITS"] = str(
+        calcular_limite_visitas_validacion(len(urls_muestra_conocidas))
+    )
     argumentos_contexto = construir_argumentos_contexto(ruta_py, url_muestra)
     comando_validacion = [
         sys.executable, "-u", os.path.abspath(ruta_py),
