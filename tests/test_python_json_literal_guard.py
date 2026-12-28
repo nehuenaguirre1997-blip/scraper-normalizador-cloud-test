@@ -1,6 +1,7 @@
 import ast
 import unittest
 
+from generador.sintetizador import REGLAS_SCRAPER_PROMPT
 from generador.validador import (
     verificar_codigo_soporte_paginacion,
     verificar_literales_json_python,
@@ -44,6 +45,12 @@ class PythonJsonLiteralGuardTests(unittest.TestCase):
         )
         valid, reason = verificar_literales_json_python(tree)
         self.assertTrue(valid, reason)
+
+    def test_prompt_requires_product_scoped_jsonld_gtin_matching(self):
+        self.assertIn("VINCULACIÓN OBLIGATORIA EAN", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("no recolectar GTINs de toda la página", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("Si no se demuestra la relación EAN↔producto, devolver", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("no sustituirlo por otro GTIN", REGLAS_SCRAPER_PROMPT)
 
 
 if __name__ == "__main__":
