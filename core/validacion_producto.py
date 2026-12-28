@@ -324,8 +324,6 @@ def validar_producto_catalogo(
         motivos.append("MARCA_VACIA_O_GENERICA")
     if marca and re.fullmatch(r"\d+", marca):
         motivos.append("MARCA_SOLO_NUMERICA_NO_COMERCIAL")
-    if nombre_key in NOMBRES_RUBRO_NO_PRODUCTO:
-        motivos.append("NOMBRE_ES_CATEGORIA_GENERICA")
     if len(marca) > 80 or _PATRON_URL.search(marca) or _PATRON_HTML.search(marca) or _PATRON_EAN.search(marca):
         motivos.append("MARCA_CONTIENE_DATO_AJENO")
     marca_norm = unicodedata.normalize("NFKD", marca).encode("ascii", "ignore").decode("ascii").lower()
@@ -343,6 +341,9 @@ def validar_producto_catalogo(
     _validar_precio_campo(producto.get("precio"), motivos)
 
     nombre_key = _clave(nombre)
+    if nombre_key in NOMBRES_RUBRO_NO_PRODUCTO:
+        motivos.append("NOMBRE_ES_CATEGORIA_GENERICA")
+
     for campo, valor in (("CAT1", cat1), ("CAT2", cat2)):
         clave = _clave(valor)
         if clave in {_clave(x) for x in CATEGORIAS_INVALIDAS}:
