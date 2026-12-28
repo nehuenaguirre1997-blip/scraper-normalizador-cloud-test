@@ -28,6 +28,12 @@ CATEGORIAS_INVALIDAS = {
     "productos destacados", "colecciones", "departamentos",
 }
 
+# Etiquetas de rubro que no identifican por sí solas un artículo comercial.
+# Se normalizan con _clave() al comparar para cubrir tildes y puntuación.
+NOMBRES_RUBRO_NO_PRODUCTO = {
+    "arroz", "almacen", "bebidas", "limpieza", "azucaryedulcorante",
+}
+
 MARCADORES_PLATAFORMA = (
     "prestashop", "shopify", "woocommerce", "vtex", "tiendanube", "tienda nube",
     "magento", "wordpress", "opencart", "bigcommerce", "nextjs", "next.js",
@@ -100,6 +106,11 @@ def _validar_ean_gs1(valor: Any) -> bool:
         for idx, ch in enumerate(reversed(digitos[:-1]))
     )
     return ((10 - (suma % 10)) % 10) == int(digitos[-1])
+
+
+def validar_ean_gs1(valor: Any) -> bool:
+    """Valida GTIN-8/12/13/14 con GS1 Módulo 10 usando los pesos 3,1 de derecha a izquierda."""
+    return _validar_ean_gs1(valor)
 
 
 def _parece_identidad_tienda(marca: str, tienda_origen: Any, dominio_origen: Any) -> bool:
@@ -311,6 +322,8 @@ def validar_producto_catalogo(
     marca_key = _clave(marca)
     if marca_key in {_clave(x) for x in MARCAS_INVALIDAS}:
         motivos.append("MARCA_VACIA_O_GENERICA")
+    if marca and re.fullmatch(r"\d+", marca):
+        motivos.append("MARCA_SOLO_NUMERICA_NO_COMERCIAL")
     if len(marca) > 80 or _PATRON_URL.search(marca) or _PATRON_HTML.search(marca) or _PATRON_EAN.search(marca):
         motivos.append("MARCA_CONTIENE_DATO_AJENO")
     marca_norm = unicodedata.normalize("NFKD", marca).encode("ascii", "ignore").decode("ascii").lower()
@@ -328,6 +341,9 @@ def validar_producto_catalogo(
     _validar_precio_campo(producto.get("precio"), motivos)
 
     nombre_key = _clave(nombre)
+    if nombre_key in NOMBRES_RUBRO_NO_PRODUCTO:
+        motivos.append("NOMBRE_ES_CATEGORIA_GENERICA")
+
     for campo, valor in (("CAT1", cat1), ("CAT2", cat2)):
         clave = _clave(valor)
         if clave in {_clave(x) for x in CATEGORIAS_INVALIDAS}:
@@ -345,6 +361,8 @@ def validar_producto_catalogo(
         motivos.append("CAT1_VACIA")
     if not cat2:
         motivos.append("CAT2_VACIA")
+    if cat1 and cat2 and _clave(cat1) == _clave(cat2):
+        motivos.append("CAT1_CAT2_DUPLICADAS")
 
     motivos = list(dict.fromkeys(motivos))
     return not motivos, motivos

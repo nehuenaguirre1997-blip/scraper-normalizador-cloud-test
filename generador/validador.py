@@ -24,6 +24,27 @@ from core.scraper_cli import construir_argumentos_contexto, construir_entorno_py
 from core.supabase_sync import sincronizar_db_sqlite_a_supabase
 
 MIN_PRODUCTOS_VALIDACION = 10
+# El límite bruto permite descartar filas con EAN pero categorías/marcas inválidas
+# y seguir buscando hasta reunir la muestra mínima de productos de calidad.
+MAX_PRODUCTOS_BRUTOS_VALIDACION = MIN_PRODUCTOS_VALIDACION * 3
+MIN_VISITAS_SMOKE_VALIDACION = 50
+MAX_VISITAS_SMOKE_VALIDACION = 100
+MARGEN_VISITAS_SMOKE_POR_MUESTRA = 20
+
+
+def calcular_limite_visitas_validacion(cantidad_muestras: Any) -> int:
+    """Limita el smoke test: semillas primero y un margen corto para descubrimiento."""
+    try:
+        cantidad = max(0, int(cantidad_muestras or 0))
+    except (TypeError, ValueError, OverflowError):
+        cantidad = 0
+    return min(
+        MAX_VISITAS_SMOKE_VALIDACION,
+        max(
+            MIN_VISITAS_SMOKE_VALIDACION,
+            cantidad + MARGEN_VISITAS_SMOKE_POR_MUESTRA,
+        ),
+    )
 TIMEOUT_PRUEBA_SEG = 95
 TIMEOUT_PRUEBA_EXTENSION_SEG = 45
 ACTIVIDAD_RECIENTE_PRUEBA_SEG = 25
@@ -295,7 +316,15 @@ def _validar_namespace_argparse_ast(tree: ast.AST) -> Tuple[bool, str]:
 def requiere_regeneracion_por_contrato_sqlite(mensaje: str) -> bool:
     """Indica cuándo un re-test de Guardián debe regenerar, no volver a parchear."""
     codigo = str(mensaje or "").strip().split(":", 1)[0]
-    return codigo.startswith("SQLITE_STORE_") or codigo == "SQLITE_DIRECT_PRODUCT_WRITE"
+    return (
+        codigo.startswith("SQLITE_STORE_")
+        or codigo in {
+            "SQLITE_DIRECT_PRODUCT_WRITE",
+            "SQLITE_COMMIT_REQUIRED",
+            "SQLITE_PRODUCTS_SCHEMA_REQUIRED",
+            "EAN_GS1_SHARED_VALIDATOR_REQUIRED",
+        }
+    )
 
 
 def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") -> Tuple[bool, str]:
@@ -346,11 +375,239 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
         and nodo.func.value.id in variables_almacen
         for nodo in ast.walk(tree)
     )
-    if not usa_guardar:
-        return False, (
-            "SQLITE_STORE_SAVE_REQUIRED: persistir los productos mediante "
-            "almacen_productos.guardar(item)."
+    llamadas_guardar = [
+        nodo for nodo in ast.walk(tree)
+        if (
+            isinstance(nodo, ast.Call)
+            and isinstance(nodo.func, ast.Attribute)
+            and nodo.func.attr == "guardar"
+            and isinstance(nodo.func.value, ast.Name)
+            and nodo.func.value.id in variables_almacen
         )
+    ]
+
+    # El almacén compartido no crea la tabla principal; el scraper debe
+    # declarar el esquema antes de inicializarlo. Detectar el DDL en AST evita
+    # gastar smoke-tests en bases SQLite vacías.
+    llamada_almacen = next(
+        nodo for nodo in ast.walk(tree)
+        if (
+            isinstance(nodo, ast.Call)
+            and isinstance(nodo.func, ast.Name)
+            and nodo.func.id in aliases
+        )
+    )
+    conexion_almacen = (
+        llamada_almacen.args[0].id
+        if llamada_almacen.args and isinstance(llamada_almacen.args[0], ast.Name)
+        else ""
+    )
+    if not conexion_almacen:
+        return False, (
+            "SQLITE_PRODUCTS_SCHEMA_REQUIRED: inicializar AlmacenProductosSQLite "
+            "con la conexión SQLite que crea la tabla productos."
+        )
+
+    # El almacén compartido no confirma transacciones. La prueba en vivo puede
+    # terminar el proceso al alcanzar la muestra mínima: cada URL debe confirmar
+    # sus escrituras antes de pasar a la siguiente.
+    sqlite_modules: set[str] = set()
+    sqlite_connect_functions: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.Import):
+            for alias in nodo.names:
+                if alias.name == "sqlite3":
+                    sqlite_modules.add(alias.asname or "sqlite3")
+        elif isinstance(nodo, ast.ImportFrom) and nodo.module == "sqlite3":
+            for alias in nodo.names:
+                if alias.name == "connect":
+                    sqlite_connect_functions.add(alias.asname or "connect")
+
+    conexiones_sqlite: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, (ast.Assign, ast.AnnAssign)) and isinstance(nodo.value, ast.Call):
+            llamada = nodo.value
+            fn = llamada.func
+            es_connect = (
+                isinstance(fn, ast.Attribute)
+                and fn.attr == "connect"
+                and isinstance(fn.value, ast.Name)
+                and fn.value.id in sqlite_modules
+            ) or (
+                isinstance(fn, ast.Name)
+                and fn.id in sqlite_connect_functions
+            )
+            if es_connect:
+                targets = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+                for target in targets:
+                    conexiones_sqlite.update(_nombres_destino_ast(target))
+        elif isinstance(nodo, (ast.With, ast.AsyncWith)):
+            for item in nodo.items:
+                llamada = item.context_expr
+                if not isinstance(llamada, ast.Call) or item.optional_vars is None:
+                    continue
+                fn = llamada.func
+                es_connect = (
+                    isinstance(fn, ast.Attribute)
+                    and fn.attr == "connect"
+                    and isinstance(fn.value, ast.Name)
+                    and fn.value.id in sqlite_modules
+                ) or (
+                    isinstance(fn, ast.Name)
+                    and fn.id in sqlite_connect_functions
+                )
+                if es_connect:
+                    conexiones_sqlite.update(_nombres_destino_ast(item.optional_vars))
+
+    # Aceptar DDL ejecutado por la conexión o por un cursor creado desde ella.
+    cursores_conexion: set[str] = set()
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)) or not isinstance(nodo.value, ast.Call):
+            continue
+        llamada = nodo.value
+        if (
+            isinstance(llamada.func, ast.Attribute)
+            and llamada.func.attr == "cursor"
+            and isinstance(llamada.func.value, ast.Name)
+            and llamada.func.value.id == conexion_almacen
+        ):
+            destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+            for destino in destinos:
+                cursores_conexion.update(_nombres_destino_ast(destino))
+
+    sql_constantes: dict[str, str] = {}
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)):
+            continue
+        valor = nodo.value
+        texto = ""
+        if isinstance(valor, ast.Constant) and isinstance(valor.value, str):
+            texto = valor.value
+        elif isinstance(valor, ast.JoinedStr) and all(
+            isinstance(parte, ast.Constant) and isinstance(parte.value, str)
+            for parte in valor.values
+        ):
+            texto = "".join(parte.value for parte in valor.values)
+        if texto:
+            destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+            for destino in destinos:
+                if isinstance(destino, ast.Name):
+                    sql_constantes[destino.id] = texto
+
+    def obtener_sql_estatico(argumento: ast.AST) -> str:
+        if isinstance(argumento, ast.Constant) and isinstance(argumento.value, str):
+            return argumento.value
+        if isinstance(argumento, ast.JoinedStr) and all(
+            isinstance(parte, ast.Constant) and isinstance(parte.value, str)
+            for parte in argumento.values
+        ):
+            return "".join(parte.value for parte in argumento.values)
+        if isinstance(argumento, ast.Name):
+            return sql_constantes.get(argumento.id, "")
+        return ""
+
+    def tiene_esquema_productos(sql: str) -> bool:
+        coincidencia = re.search(
+            r"CREATE\s+TABLE\s+(?:IF\s+NOT\s+EXISTS\s+)?(?:main\.)?productos\s*\((.*?)\)",
+            sql,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+        if not coincidencia:
+            return False
+        columnas = coincidencia.group(1).split(",")
+        requeridas = {
+            "ean": (r"^\s*ean\s+TEXT\b", True),
+            "nombre": (r"^\s*nombre\s+TEXT\b", False),
+            "marca": (r"^\s*marca\s+TEXT\b", False),
+            "cat1": (r"^\s*cat1\s+TEXT\b", False),
+            "cat2": (r"^\s*cat2\s+TEXT\b", False),
+            "precio": (r"^\s*precio\s+REAL\b", False),
+            "url": (r"^\s*url\s+TEXT\b", False),
+            "scraped_at": (r"^\s*scraped_at\s+TEXT\b", False),
+        }
+        for patron, requiere_pk in requeridas.values():
+            segmento = next(
+                (col for col in columnas if re.search(patron, col, re.IGNORECASE)),
+                "",
+            )
+            if not segmento or (
+                requiere_pk
+                and not re.search(r"PRIMARY\s+KEY", segmento, re.IGNORECASE)
+            ):
+                return False
+        return True
+
+    ddl_productos_valido = False
+    receptores_sql = {conexion_almacen} | cursores_conexion
+    for nodo in ast.walk(tree):
+        if not (
+            isinstance(nodo, ast.Call)
+            and isinstance(nodo.func, ast.Attribute)
+            and nodo.func.attr in {"execute", "executescript"}
+            and isinstance(nodo.func.value, ast.Name)
+            and nodo.func.value.id in receptores_sql
+            and nodo.args
+        ):
+            continue
+        if nodo.lineno >= llamada_almacen.lineno:
+            continue
+        sql = obtener_sql_estatico(nodo.args[0])
+        if sql and tiene_esquema_productos(sql):
+            ddl_productos_valido = True
+            break
+
+    if not ddl_productos_valido:
+        return False, (
+            "SQLITE_PRODUCTS_SCHEMA_REQUIRED: ejecutar CREATE TABLE productos "
+            "(ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, "
+            "precio REAL, url TEXT, scraped_at TEXT) antes de "
+            "AlmacenProductosSQLite(conn), usando la misma conexión."
+        )
+
+    def es_commit_de_conexion(nodo: ast.AST) -> bool:
+        return (
+            isinstance(nodo, ast.Call)
+            and isinstance(nodo.func, ast.Attribute)
+            and nodo.func.attr == "commit"
+            and isinstance(nodo.func.value, ast.Name)
+            and nodo.func.value.id in conexiones_sqlite
+        )
+
+    padres: dict[ast.AST, ast.AST] = {}
+    for padre in ast.walk(tree):
+        for hijo in ast.iter_child_nodes(padre):
+            padres[hijo] = padre
+
+    def ancestros(nodo: ast.AST):
+        actual = padres.get(nodo)
+        while actual is not None:
+            yield actual
+            actual = padres.get(actual)
+
+    for guardar_call in llamadas_guardar:
+        loops = [
+            ancestro for ancestro in ancestros(guardar_call)
+            if isinstance(ancestro, (ast.For, ast.AsyncFor, ast.While))
+        ]
+        commit_en_mismo_ciclo = False
+        for loop in loops:
+            for candidato in ast.walk(loop):
+                if (
+                    es_commit_de_conexion(candidato)
+                    and loop in set(ancestros(candidato))
+                    and (candidato.lineno, candidato.col_offset)
+                    > (guardar_call.lineno, guardar_call.col_offset)
+                ):
+                    commit_en_mismo_ciclo = True
+                    break
+            if commit_en_mismo_ciclo:
+                break
+        if not commit_en_mismo_ciclo:
+            return False, (
+                "SQLITE_COMMIT_REQUIRED: ejecutar conn.commit() después de "
+                "almacen_productos.guardar(item) dentro del mismo ciclo que procesa "
+                "cada URL; el almacén compartido no confirma la transacción."
+            )
 
     patron_escritura_productos = re.compile(
         r"\b(?:INSERT(?:\s+OR\s+(?:REPLACE|IGNORE))?\s+INTO|REPLACE\s+INTO|"
@@ -637,20 +894,266 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
     return True, "OK"
 
 
+def verificar_validador_ean_gs1_compartido(
+    src: str,
+    filename: str = "<scraper>",
+) -> Tuple[bool, str]:
+    """Exige que validar_ean delegue el Módulo 10 al helper GS1 compartido."""
+    try:
+        tree = ast.parse(src, filename=filename)
+    except SyntaxError as exc:
+        return False, f"EAN_GS1_AST_ERROR: {exc}"
+
+    aliases: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.ImportFrom) and nodo.module == "core.validacion_producto":
+            for alias in nodo.names:
+                if alias.name == "validar_ean_gs1":
+                    aliases.add(alias.asname or alias.name)
+
+    if not aliases:
+        return False, (
+            "EAN_GS1_SHARED_VALIDATOR_REQUIRED: importar validar_ean_gs1 "
+            "desde core.validacion_producto; no reimplementar Módulo 10 en cada scraper."
+        )
+
+    for wrapper in ast.walk(tree):
+        if not isinstance(wrapper, (ast.FunctionDef, ast.AsyncFunctionDef)) or wrapper.name != "validar_ean":
+            continue
+        for nodo in ast.walk(wrapper):
+            if (
+                isinstance(nodo, ast.Return)
+                and isinstance(nodo.value, ast.Call)
+                and isinstance(nodo.value.func, ast.Name)
+                and nodo.value.func.id in aliases
+            ):
+                return True, "OK"
+
+    return False, (
+        "EAN_GS1_SHARED_VALIDATOR_REQUIRED: definir validar_ean(ean) como wrapper "
+        "que retorne validar_ean_gs1(ean); la implementación local del checksum "
+        "puede invertir los pesos GS1 y aceptar/rechazar EANs incorrectamente."
+    )
+
+
+
+def verificar_imports_core_disponibles(
+    src: str,
+    filename: str = "<scraper>",
+    root_dir: Optional[str] = None,
+) -> Tuple[bool, str]:
+    """Rechaza imports core.* que apuntan a módulos inexistentes del repositorio.
+
+    Evita que un scraper generado llegue al smoke test con imports inventados
+    (por ejemplo, core.validation en lugar de core.validacion_producto).
+    """
+    try:
+        tree = ast.parse(src, filename=filename)
+    except SyntaxError as exc:
+        return False, f"INTERNAL_IMPORT_AST_ERROR: {exc}"
+
+    raiz = os.path.abspath(
+        root_dir or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    )
+
+    def existe_modulo(nombre: str) -> bool:
+        ruta = os.path.join(raiz, *nombre.split("."))
+        return os.path.isfile(ruta + ".py") or os.path.isfile(
+            os.path.join(ruta, "__init__.py")
+        )
+
+    modulos: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.Import):
+            for alias in nodo.names:
+                if alias.name == "core" or alias.name.startswith("core."):
+                    modulos.add(alias.name)
+        elif isinstance(nodo, ast.ImportFrom):
+            modulo = nodo.module or ""
+            if modulo == "core" or modulo.startswith("core."):
+                modulos.add(modulo)
+                # "from core import submodulo" también puede disparar un
+                # import del submódulo aunque el paquete core sí exista.
+                if modulo == "core":
+                    for alias in nodo.names:
+                        if alias.name != "*" and existe_modulo(f"core.{alias.name}"):
+                            modulos.add(f"core.{alias.name}")
+
+    for modulo in sorted(modulos):
+        if not existe_modulo(modulo):
+            return False, (
+                f"INTERNAL_MODULE_NOT_FOUND: {modulo}; el módulo interno no existe "
+                "en este repositorio. Usar únicamente módulos core.* disponibles."
+            )
+    return True, "OK"
+
+
+
 def verificar_contrato_completo_scraper(
     src: str,
     filename: str = "<scraper>",
 ) -> Tuple[bool, str]:
-    """Aplica un único contrato a generación, reparación y ejecución.
+    """Aplica el contrato común de cola, SQLite y validación GS1 a los scrapers.
 
-    El orden mantiene primero los errores de cola/paginación y después valida
-    el almacenamiento SQLite compartido. Ningún consumidor puede omitir una
-    de las dos barreras.
+    Un scraper solo queda homologado si prioriza/consume la cola compartida,
+    persiste mediante el almacén SQLite con commits por URL y delega el dígito
+    verificador GS1 al helper común del proyecto.
     """
+    ok, motivo = verificar_imports_core_disponibles(src, filename=filename)
+    if not ok:
+        return False, motivo
     ok, motivo = verificar_codigo_soporte_paginacion(src, filename=filename)
     if not ok:
         return False, motivo
-    return verificar_almacen_productos_sqlite(src, filename=filename)
+    ok, motivo = verificar_almacen_productos_sqlite(src, filename=filename)
+    if not ok:
+        return False, motivo
+    return verificar_validador_ean_gs1_compartido(src, filename=filename)
+
+
+
+def verificar_semillas_muestra_en_codigo(
+    src: str,
+    urls_muestra: List[str],
+    filename: str = "<scraper>",
+) -> Tuple[bool, str]:
+    """Exige que las URLs verificadas estén en una lista recorrida con appendleft."""
+    esperadas = list(dict.fromkeys(
+        str(url or "").strip()
+        for url in (urls_muestra or [])
+        if str(url or "").strip().startswith(("http://", "https://"))
+    ))
+    if not esperadas:
+        return True, "Sin URLs de muestra adicionales para exigir."
+
+    try:
+        tree = ast.parse(src, filename=filename)
+    except SyntaxError as exc:
+        return False, f"SAMPLE_SEEDS_SYNTAX: {exc}"
+
+    aliases_cola: set[str] = set()
+    aliases_cargar_visitadas: set[str] = set()
+    for nodo in ast.walk(tree):
+        if isinstance(nodo, ast.ImportFrom) and nodo.module == "core.crawler_queue":
+            for alias in nodo.names:
+                if alias.name == "ColaURLsDeduplicada":
+                    aliases_cola.add(alias.asname or alias.name)
+                elif alias.name == "cargar_urls_visitadas":
+                    aliases_cargar_visitadas.add(alias.asname or alias.name)
+
+    visitadas_cargadas: set[str] = set()
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)):
+            continue
+        valor = nodo.value
+        if not isinstance(valor, ast.Call) or not isinstance(valor.func, ast.Name):
+            continue
+        if valor.func.id not in aliases_cargar_visitadas or len(valor.args) != 1:
+            continue
+        fetchall = valor.args[0]
+        if not (
+            isinstance(fetchall, ast.Call)
+            and isinstance(fetchall.func, ast.Attribute)
+            and fetchall.func.attr == "fetchall"
+        ):
+            continue
+        destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+        for destino in destinos:
+            if isinstance(destino, ast.Name):
+                visitadas_cargadas.add(destino.id)
+
+    colas_validas: set[str] = set()
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)):
+            continue
+        valor = nodo.value
+        if not isinstance(valor, ast.Call) or not isinstance(valor.func, ast.Name):
+            continue
+        if valor.func.id not in aliases_cola:
+            continue
+        argumentos = {kw.arg: kw.value for kw in valor.keywords if kw.arg}
+        visitadas = argumentos.get("visitadas")
+        maximo = argumentos.get("max_pendientes")
+        if not (
+            isinstance(visitadas, ast.Name)
+            and visitadas.id in visitadas_cargadas
+            and isinstance(maximo, ast.Constant)
+            and type(maximo.value) is int
+            and 1 <= maximo.value <= 10_000
+        ):
+            continue
+        destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+        for destino in destinos:
+            if isinstance(destino, ast.Name):
+                colas_validas.add(destino.id)
+
+    if not colas_validas:
+        return False, (
+            "SAMPLE_SEEDS_QUEUE_REQUIRED: crear una ColaURLsDeduplicada válida "
+            "con visitadas cargadas desde SQLite antes de sembrar todas_muestras."
+        )
+
+    nombres_listas: set[str] = set()
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)):
+            continue
+        valor = nodo.value
+        if not isinstance(valor, (ast.List, ast.Tuple)):
+            continue
+        destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+        literales = {
+            elemento.value
+            for elemento in valor.elts
+            if isinstance(elemento, ast.Constant) and isinstance(elemento.value, str)
+        }
+        if not set(esperadas).issubset(literales):
+            continue
+        for destino in destinos:
+            if isinstance(destino, ast.Name):
+                nombres_listas.add(destino.id)
+
+    if not nombres_listas:
+        faltantes = [url for url in esperadas if url not in src]
+        return False, (
+            "SAMPLE_SEEDS_REQUIRED: el scraper debe copiar todas las URLs conocidas "
+            "en una lista literal (por ejemplo, todas_muestras); "
+            f"faltan {len(faltantes)} de {len(esperadas)} URLs verificadas."
+        )
+
+    def nombres_iterados(nodo: ast.AST) -> set[str]:
+        if isinstance(nodo, ast.Name):
+            return {nodo.id}
+        if isinstance(nodo, ast.Call) and nodo.args:
+            fn = nodo.func
+            if isinstance(fn, ast.Name) and fn.id in {"reversed", "iter", "enumerate", "list"}:
+                return nombres_iterados(nodo.args[0])
+        return set()
+
+    sembradas_prioritarias = False
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.For, ast.AsyncFor)):
+            continue
+        if not (nombres_iterados(nodo.iter) & nombres_listas):
+            continue
+        for llamada in ast.walk(nodo):
+            if (
+                isinstance(llamada, ast.Call)
+                and isinstance(llamada.func, ast.Attribute)
+                and llamada.func.attr == "appendleft"
+                and isinstance(llamada.func.value, ast.Name)
+                and llamada.func.value.id in colas_validas
+            ):
+                sembradas_prioritarias = True
+                break
+        if sembradas_prioritarias:
+            break
+
+    if not sembradas_prioritarias:
+        return False, (
+            "SAMPLE_SEEDS_PRIORITY_REQUIRED: todas_muestras debe recorrerse "
+            "y sembrarse con appendleft() antes de sitemaps y navegación."
+        )
+    return True, f"OK: {len(esperadas)} URLs verificadas sembradas prioritariamente."
 
 
 def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
@@ -841,6 +1344,24 @@ def validar_scraper_en_vivo(
     if not ok_pag:
         return False, msg_pag, [], "", 0
 
+    urls_muestra_conocidas = (
+        contexto_respuesta.get("todas_urls_muestra_conocidas") or []
+        if isinstance(contexto_respuesta, dict) else []
+    )
+    if urls_muestra_conocidas:
+        try:
+            with open(ruta_py, "r", encoding="utf-8") as archivo_scraper:
+                codigo_scraper = archivo_scraper.read()
+        except OSError as exc:
+            return False, f"SAMPLE_SEEDS_READ_ERROR: {exc}", [], "", 0
+        ok_semillas, msg_semillas = verificar_semillas_muestra_en_codigo(
+            codigo_scraper,
+            urls_muestra_conocidas,
+            filename=ruta_py,
+        )
+        if not ok_semillas:
+            return False, msg_semillas, [], "", 0
+
     try:
         spec = importlib.util.spec_from_file_location("scraper_test_mod", ruta_py)
         if spec is None or spec.loader is None:
@@ -908,10 +1429,18 @@ def validar_scraper_en_vivo(
     eliminar_archivo_seguro(test_db)
 
     env_sub = construir_entorno_python(os.environ.copy())
+    env_sub.pop("SCRAPER_VALIDATION_MAX_VISITS", None)
+    urls_muestra_conocidas = (
+        contexto_respuesta.get("todas_urls_muestra_conocidas") or []
+        if isinstance(contexto_respuesta, dict) else []
+    )
+    env_sub["SCRAPER_VALIDATION_MAX_VISITS"] = str(
+        calcular_limite_visitas_validacion(len(urls_muestra_conocidas))
+    )
     argumentos_contexto = construir_argumentos_contexto(ruta_py, url_muestra)
     comando_validacion = [
         sys.executable, "-u", os.path.abspath(ruta_py),
-        "--max-productos", str(MIN_PRODUCTOS_VALIDACION),
+        "--max-productos", str(MAX_PRODUCTOS_BRUTOS_VALIDACION),
         "--db", test_db,
         *argumentos_contexto,
     ]

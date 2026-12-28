@@ -32,6 +32,7 @@ ARCHIVOS_FINGERPRINT_MOTOR = (
     "core/validacion_producto.py",
     "core/mercados.py",
     "core/procesos.py",
+    "core/generation_backoff.py",
     "core/memoria_evolutiva.py",
     "core/supabase_sync.py",
     "supervisor/auditor_vivo.py",

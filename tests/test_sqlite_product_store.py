@@ -10,6 +10,7 @@ from generador.validador import (
     requiere_regeneracion_por_contrato_sqlite,
     validar_scraper_en_vivo,
     verificar_almacen_productos_sqlite,
+    verificar_validador_ean_gs1_compartido,
     verificar_contrato_completo_scraper,
     verificar_soporte_paginacion,
 )
@@ -54,6 +55,28 @@ def nueva_conexion(con_sync=True):
     )
     return conn
 
+
+class SharedGs1ValidatorAstContractTests(unittest.TestCase):
+    def test_accepts_wrapper_that_delegates_to_shared_gs1_helper(self):
+        source = """
+from core.validacion_producto import validar_ean_gs1
+def validar_ean(ean):
+    return validar_ean_gs1(str(ean or '').strip())
+"""
+        self.assertEqual(verificar_validador_ean_gs1_compartido(source), (True, "OK"))
+
+    def test_rejects_handwritten_checksum_implementation(self):
+        source = """
+def validar_ean(ean):
+    digits = list(map(int, ean))
+    check = digits.pop()
+    digits.reverse()
+    total = sum(d if i % 2 == 0 else d * 3 for i, d in enumerate(digits))
+    return (10 - total % 10) % 10 == check
+"""
+        ok, message = verificar_validador_ean_gs1_compartido(source)
+        self.assertFalse(ok)
+        self.assertIn("EAN_GS1_SHARED_VALIDATOR_REQUIRED", message)
 
 class AlmacenProductosSQLiteTests(unittest.TestCase):
     def test_new_ean_is_inserted_once_and_marked_for_sync(self):
@@ -364,12 +387,60 @@ page = 1
 
     def test_ast_gate_accepts_shared_store_and_save_call(self):
         source = """
+import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
-conn = None
+conn = sqlite3.connect(":memory:")
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
 almacen_productos = AlmacenProductosSQLite(conn)
-almacen_productos.guardar(item)
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
 """
         self.assertEqual(verificar_almacen_productos_sqlite(source), (True, "OK"))
+
+    def test_ast_gate_rejects_missing_products_table_before_store_initialization(self):
+        source = """
+import sqlite3
+from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
+almacen_productos = AlmacenProductosSQLite(conn)
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
+"""
+        ok, mensaje = verificar_almacen_productos_sqlite(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_PRODUCTS_SCHEMA_REQUIRED", mensaje)
+
+    def test_ast_gate_rejects_products_table_created_after_store_initialization(self):
+        source = """
+import sqlite3
+from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
+almacen_productos = AlmacenProductosSQLite(conn)
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
+"""
+        ok, mensaje = verificar_almacen_productos_sqlite(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_PRODUCTS_SCHEMA_REQUIRED", mensaje)
+
+    def test_ast_gate_rejects_commit_deferred_until_after_url_loop(self):
+        source = """
+import sqlite3
+from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
+almacen_productos = AlmacenProductosSQLite(conn)
+while True:
+    almacen_productos.guardar(item)
+conn.commit()
+"""
+        ok, mensaje = verificar_almacen_productos_sqlite(source)
+        self.assertFalse(ok)
+        self.assertIn("SQLITE_COMMIT_REQUIRED", mensaje)
 
     def test_ast_gate_rejects_missing_store_import(self):
         source = """
@@ -382,9 +453,14 @@ almacen_productos.guardar(item)
 
     def test_ast_gate_rejects_direct_replace_even_if_store_is_imported(self):
         source = '''
+import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
 almacen_productos = AlmacenProductosSQLite(conn)
-almacen_productos.guardar(item)
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
 cursor.execute("INSERT OR REPLACE INTO productos (ean) VALUES (?)", (item["ean"],))
 '''
         ok, mensaje = verificar_almacen_productos_sqlite(source)
@@ -393,9 +469,14 @@ cursor.execute("INSERT OR REPLACE INTO productos (ean) VALUES (?)", (item["ean"]
 
     def test_ast_gate_rejects_direct_executescript_write(self):
         source = '''
+import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
+conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
 almacen_productos = AlmacenProductosSQLite(conn)
-almacen_productos.guardar(item)
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
 conn.executescript("""
     DELETE FROM productos WHERE ean = '7791234567890';
 """)
@@ -409,6 +490,9 @@ conn.executescript("""
             "SQLITE_STORE_IMPORT_REQUIRED: falta helper",
             "SQLITE_STORE_INSTANCE_REQUIRED: falta instancia",
             "SQLITE_STORE_SAVE_REQUIRED: falta guardar",
+            "SQLITE_COMMIT_REQUIRED: falta commit",
+            "SQLITE_PRODUCTS_SCHEMA_REQUIRED: falta CREATE TABLE productos",
+            "EAN_GS1_SHARED_VALIDATOR_REQUIRED: checksum local incorrecto",
             "SQLITE_DIRECT_PRODUCT_WRITE: escritura directa",
             "SQLITE_STORE_AST_ERROR: syntax",
         ):
@@ -429,10 +513,15 @@ conn.executescript("""
 
     def test_prompt_requires_in_place_product_storage(self):
         self.assertIn("AlmacenProductosSQLite", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("CREATE TABLE IF NOT EXISTS productos", REGLAS_SCRAPER_PROMPT)
         self.assertIn("INSERTED", REGLAS_SCRAPER_PROMPT)
         self.assertIn("UPDATED", REGLAS_SCRAPER_PROMPT)
         self.assertIn("INSERT OR REPLACE INTO productos", REGLAS_SCRAPER_PROMPT)
         self.assertIn("sincronizado_supabase", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("conn.commit()", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("conn.commit()", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_REPARACION_SCRAPER_PROMPT)
 
 
 
@@ -443,12 +532,18 @@ class RepairContractAlignmentTests(unittest.TestCase):
             store_block = (
                 "from core.sqlite_product_store import AlmacenProductosSQLite\n"
                 "almacen_productos = AlmacenProductosSQLite(conn)\n"
-                "almacen_productos.guardar(item)\n"
             )
+        save_block = (
+            "        almacen_productos.guardar(item)\n"
+            "        conn.commit()\n"
+        ) if include_store else ""
         source = (
             "import argparse\n"
             "import sqlite3\n"
             "from core.crawler_queue import ColaURLsDeduplicada, cargar_urls_visitadas\n"
+            "from core.validacion_producto import validar_ean_gs1\n"
+            "def validar_ean(ean):\n"
+            "    return validar_ean_gs1(str(ean or '').strip())\n"
             "conn = sqlite3.connect(':memory:')\n"
             "conn.execute('CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)')\n"
             "conn.execute('CREATE TABLE urls_visitadas (url TEXT PRIMARY KEY)')\n"
@@ -467,8 +562,9 @@ class RepairContractAlignmentTests(unittest.TestCase):
             "    page = 2\n"
             "    while cola:\n"
             "        url_actual = cola.popleft()\n"
+            "{SAVE_BLOCK}"
         )
-        return source.replace("{STORE_BLOCK}", store_block)
+        return source.replace("{STORE_BLOCK}", store_block).replace("{SAVE_BLOCK}", save_block)
 
     def test_repair_gate_rejects_priority_queue_without_shared_sqlite_store(self):
         source = self._scraper_source(include_store=False)
@@ -494,6 +590,7 @@ class RepairContractAlignmentTests(unittest.TestCase):
         self.assertIn("AlmacenProductosSQLite", REGLAS_REPARACION_SCRAPER_PROMPT)
         self.assertIn("almacen_productos.guardar(item)", REGLAS_REPARACION_SCRAPER_PROMPT)
         self.assertIn("INSERT OR REPLACE", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_REPARACION_SCRAPER_PROMPT)
 
     def test_contract_helper_rejects_queue_compliant_code_without_store(self):
         source = self._scraper_source(include_store=False)
