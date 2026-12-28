@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T12:06:53.639274+00:00",
-  "total_eans_buscados": 44245,
-  "total_urls_candidatas_visitadas": 184619,
-  "total_urls_con_ean_verificado": 16997,
-  "total_tiendas_distintas": 1778,
+  "updated_at": "2026-12-28T12:21:13.434697+00:00",
+  "total_eans_buscados": 44284,
+  "total_urls_candidatas_visitadas": 184783,
+  "total_urls_con_ean_verificado": 17006,
+  "total_tiendas_distintas": 1779,
   "total_urls_en_revision": 173,
   "total_urls_descartadas": 1756,
   "tiendas_agrupadas": [
@@ -97656,7 +97656,7 @@
     {
       "dominio": "masivos.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 123,
+      "cantidad_urls_verificadas": 124,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -99856,6 +99856,26 @@
           ],
           "evidencia_ean": {
             "7794000006195": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/emynent-fijador-espuma-mousse-maxima-fi-210c-80157",
+          "ean": "7790047001001",
+          "eans_asociados": [
+            "7790047001001"
+          ],
+          "producto": "Mousse fijador para cabello Emynent 210 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790047001001": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -119960,7 +119980,7 @@
     {
       "dominio": "jugueteriaploppy.com.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 94,
+      "cantidad_urls_verificadas": 95,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -121725,6 +121745,26 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/artesanias/563721-7201-super-taller.html",
+          "ean": "7798332033027",
+          "eans_asociados": [
+            "7798332033027"
+          ],
+          "producto": "Super Taller - Habano",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798332033027": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -121751,7 +121791,7 @@
     {
       "dominio": "saica.com.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 94,
+      "cantidad_urls_verificadas": 95,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -123406,6 +123446,27 @@
           ],
           "evidencia_ean": {
             "7794000006195": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://saica.com.ar/caramelos-gomitas/7388-postre-de-mani-lheritier-75-grs-s-tacc-7792860008748.html",
+          "ean": "7792860008748",
+          "eans_asociados": [
+            "7792860008748"
+          ],
+          "producto": "Postre Marrakesh Lheritier 75 gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792860008748": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -145623,6 +145684,1433 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "napoliweb.com.ar",
+      "plataforma": "Next.js / React",
+      "cantidad_urls_verificadas": 69,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779081315013",
+          "ean": "7790813150131",
+          "producto": "Levadura Instantánea Mi Pan Seca 10g",
+          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-789100033727",
+          "ean": "7891000337271",
+          "producto": "Cereal 210 Grs Nesquik®",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779389025899",
+          "ean": "7793890258998",
+          "producto": "Pan de Hamburguesa Bimbo Artesano 4 Ud",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779806085300",
+          "ean": "7798060853003",
+          "producto": "Queso Untable Tonadita Clásico 180 G",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779806085299",
+          "ean": "7798060852990",
+          "producto": "Queso Untable Tonadita Jamón 180 G",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779154004573",
+          "ean": "7791540045738",
+          "producto": "Vino Blanco Alma Mora Blend 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779389025927",
+          "ean": "7793890259278",
+          "producto": "Pan Blanco Rodajas Finas Fargo X 550g",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779121812466",
+          "ean": "7791218124666",
+          "producto": "Empanada Oralí De Carne Ahumada Cortada A Cuch",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779097519859",
+          "ean": "7790975198590",
+          "producto": "Espumante Chandon rose 750 ml",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779245901710",
+          "ean": "7792459017106",
+          "producto": "Cabo Metálico Azul La Gauchita",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779058012967",
+          "ean": "7790580129675",
+          "producto": "Jugo en polvo Arcor naranja durazno 18 g",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-789100036055",
+          "ean": "7891000360552",
+          "producto": "Nesquik cereal 400 grs",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-850054943286",
+          "ean": "8500549432864",
+          "eans_asociados": [
+            "8500549432864"
+          ],
+          "producto": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8500549432864": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-590027300156",
+          "ean": "5900273001566",
+          "eans_asociados": [
+            "5900273001566"
+          ],
+          "producto": "Cepillo De Dientes Colgate Extra Clean Medio 1 U",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5900273001566": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779025005702",
+          "ean": "7790250057024",
+          "eans_asociados": [
+            "7790250057024"
+          ],
+          "producto": "Rollo De Cocina Sussex Familiar - 200 Paños",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250057024": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779806603075",
+          "ean": "7798066030750",
+          "eans_asociados": [
+            "7798066030750"
+          ],
+          "producto": "Polenta Inst. La Española x 500 gr",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798066030750": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779089506788",
+          "ean": "7790895067884",
+          "eans_asociados": [
+            "7790895067884"
+          ],
+          "producto": "Gaseosa Fanta Naranja-mandarina X 1,5 Lt Gaseosa Fanta Naranja-mandarina",
+          "rubro": "Bebidas > Gaseosas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790895067884": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779325300581",
+          "ean": "7793253005818",
+          "eans_asociados": [
+            "7793253005818"
+          ],
+          "producto": "Lavandina Gel Ayudin Citrica 750ml",
+          "rubro": "Limpieza > Lavandinas y Desinfectantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793253005818": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779814288030",
+          "ean": "7798142880309",
+          "eans_asociados": [
+            "7798142880309"
+          ],
+          "producto": "Snack De Arroz Mini Grisines Cariló Queso 100gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798142880309": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779391301363",
+          "ean": "7793913013634",
+          "eans_asociados": [
+            "7793913013634"
+          ],
+          "producto": "Queso Untable Chatel Salame X 180grs",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013634": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-400590097386",
+          "ean": "4005900973863",
+          "eans_asociados": [
+            "4005900973863"
+          ],
+          "producto": "Desodorante Femenino Dry Fresh 150 Ml Nivea",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4005900973863": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779806119002",
+          "ean": "7798061190022",
+          "eans_asociados": [
+            "7798061190022"
+          ],
+          "producto": "Aceite de oliva Oliovita arbequina extra virgen 500 cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798061190022": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779807486525",
+          "ean": "7798074865252",
+          "eans_asociados": [
+            "7798074865252"
+          ],
+          "producto": "Vino blanco Chardonnay Salentein reserva 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798074865252": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779835314015",
+          "ean": "7798353140155",
+          "eans_asociados": [
+            "7798353140155"
+          ],
+          "producto": "Empanada Sabor Roast Beef al Horno x 6 Un 600 Grs Zen",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798353140155": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779235006711",
+          "ean": "7792350067118",
+          "eans_asociados": [
+            "7792350067118"
+          ],
+          "producto": "Arvejas y choclo secos remojados Inalpa 300 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792350067118": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779838301014",
+          "ean": "7798383010145",
+          "eans_asociados": [
+            "7798383010145"
+          ],
+          "producto": "Hummus Guacamole Kamar 230 Gr",
+          "rubro": "Frescos y Lácteos > Comidas Listas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798383010145": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779814151041",
+          "ean": "7798141510412",
+          "eans_asociados": [
+            "7798141510412"
+          ],
+          "producto": "Almejas Epuyen",
+          "rubro": "Carnicería y Pescadería > Pescadería y Mariscos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798141510412": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779838301015",
+          "ean": "7798383010152",
+          "eans_asociados": [
+            "7798383010152"
+          ],
+          "producto": "Hummus De Garbanzo Olivas Negras Kamar 230 G",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798383010152": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779551309117",
+          "ean": "7795513091173",
+          "eans_asociados": [
+            "7795513091173"
+          ],
+          "producto": "Zarzamora X 1 Kg Alif Agro",
+          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795513091173": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779822174097",
+          "ean": "7798221740975",
+          "eans_asociados": [
+            "7798221740975"
+          ],
+          "producto": "Bastones De Pollo Y Cheddar X 500 Grs Pampa Food",
+          "rubro": "Congelados > Carnes y Pollos Congelados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798221740975": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779814151325",
+          "ean": "7798141513253",
+          "eans_asociados": [
+            "7798141513253"
+          ],
+          "producto": "Cachetes De Abadejo Epuyen",
+          "rubro": "Congelados > Pescados y Mariscos Congelados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798141513253": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779071715205",
+          "ean": "7790717152057",
+          "eans_asociados": [
+            "7790717152057"
+          ],
+          "producto": "Champaña Novecento Rose Dulce 750 Cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790717152057": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779133700744",
+          "ean": "7791337007444",
+          "eans_asociados": [
+            "7791337007444"
+          ],
+          "producto": "Yogur Firme Vainilla Clásico 190 Grs La Serenísima",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791337007444": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-9209",
+          "ean": "7798221741866",
+          "eans_asociados": [
+            "7798221741866"
+          ],
+          "producto": "Bastones De Mozzarella X 500 Grs Pampa Food",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798221741866": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779004582697",
+          "ean": "7790045826972",
+          "eans_asociados": [
+            "7790045826972"
+          ],
+          "producto": "Aritos de cereal frutado Granix bolsa 350 g",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790045826972": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779058013351",
+          "ean": "7790580133511",
+          "eans_asociados": [
+            "7790580133511"
+          ],
+          "producto": "Huevo De Pascua 300 Gr Bon O Bon",
+          "rubro": "Almacén > Huevos de pascua",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580133511": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779036096454",
+          "ean": "7790360964540",
+          "eans_asociados": [
+            "7790360964540"
+          ],
+          "producto": "Paté de foie Swift de pollo 85 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790360964540": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779007043315",
+          "ean": "7790070431400",
+          "eans_asociados": [
+            "7790070431400"
+          ],
+          "producto": "Arroz Gallo Integral Bolsa x 500 Gr",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070431400": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779804059016",
+          "ean": "7798040590164",
+          "eans_asociados": [
+            "7798040590164"
+          ],
+          "producto": "Chicle relleno Fierita sabor tuttifrutti Open Candy 50 uni",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798040590164": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779089564663",
+          "ean": "7790895646621",
+          "eans_asociados": [
+            "7790895646621"
+          ],
+          "producto": "Agua saborizada de pomelo Aquarius retornable 2 lts",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790895646621": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779186600247",
+          "ean": "7791866002477",
+          "eans_asociados": [
+            "7791866002477"
+          ],
+          "producto": "Moyonesa con aceite de oliva Mayoliva dp 950 ml",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791866002477": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779058047050",
+          "ean": "7790580470500",
+          "eans_asociados": [
+            "7790580470500"
+          ],
+          "producto": "Caramelos Arcor Rellenos Frutales 150 Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790580470500": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-750954667484",
+          "ean": "7509546674841",
+          "eans_asociados": [
+            "7509546674841"
+          ],
+          "producto": "Cepillo De Dientes Recyclean 100% Reciclado 2 U Colgate",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546674841": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-900249028834",
+          "ean": "9002490288341",
+          "eans_asociados": [
+            "9002490288341"
+          ],
+          "producto": "Bebida energizante Red Bull Summer Pomerlo en lata 250 ml",
+          "rubro": "Bebidas > Energizantes e Isotónicas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9002490288341": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779031405708",
+          "ean": "7790314057083",
+          "eans_asociados": [
+            "7790314057083"
+          ],
+          "producto": "Vino blanco Arizu brick 1 lt",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790314057083": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779012700016",
+          "ean": "7790127000160",
+          "eans_asociados": [
+            "7790127000160"
+          ],
+          "producto": "Ajíes Vanoli En Vinagre X 330 Gr Fco 330 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790127000160": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779813125053",
+          "ean": "7798131250533",
+          "eans_asociados": [
+            "7798131250533"
+          ],
+          "producto": "Detergente para Lavavajillas Sabor Limón 750 Ml Héroe",
+          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798131250533": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-762220174603",
+          "ean": "7622201746032",
+          "eans_asociados": [
+            "7622201746032"
+          ],
+          "producto": "Galletitas de salvado Cerealitas 624 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201746032": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779038500121",
+          "ean": "7790385001213",
+          "eans_asociados": [
+            "7790385001213"
+          ],
+          "producto": "Vino Fino Martin Fierro Chardonnay X 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790385001213": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779133700820",
+          "ean": "7791337008205",
+          "eans_asociados": [
+            "7791337008205"
+          ],
+          "producto": "Flan deli con caramelo Ser en pote 95 g",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791337008205": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779156052039",
+          "ean": "7791560520390",
+          "eans_asociados": [
+            "7791560520390"
+          ],
+          "producto": "Espumante Mumm spritz leger 750 cc",
+          "rubro": "Bebidas > Espumantes y Sidras",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791560520390": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779834453020",
+          "ean": "7798344530200",
+          "eans_asociados": [
+            "7798344530200"
+          ],
+          "producto": "Arrollado primavera Fu Bao carne 500 g",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798344530200": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779050319914",
+          "ean": "7790503199143",
+          "eans_asociados": [
+            "7790503199143"
+          ],
+          "producto": "Arroz doble carolina Dos Hermanos 500 g",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790503199143": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779012774618",
+          "ean": "7790127746181",
+          "eans_asociados": [
+            "7790127746181"
+          ],
+          "producto": "Cebollitas Vanoli en Vinagre x 150gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790127746181": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779074244830",
+          "ean": "7790742448309",
+          "eans_asociados": [
+            "7790742448309"
+          ],
+          "producto": "Leche Entera 1 Lts La Serenisima Leche La Serenisima Entera 3sch 1l",
+          "rubro": "Frescos y Lácteos > Leches",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790742448309": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779279801495",
+          "ean": "7792798014958",
+          "eans_asociados": [
+            "7792798014958"
+          ],
+          "producto": "Cerveza Andes Origen Rubia Oro 473cc 6un",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792798014958": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779279800781",
+          "ean": "7792798007813",
+          "eans_asociados": [
+            "7792798007813"
+          ],
+          "producto": "Cerveza blanca Andes retornable 1 lt",
+          "rubro": "Bebidas > Cervezas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792798007813": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779007902262",
+          "ean": "7790079022623",
+          "eans_asociados": [
+            "7790079022623"
+          ],
+          "producto": "Bondiola Paladini Fetas Finas X 120 G",
+          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790079022623": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779007901918",
+          "ean": "7790079019180",
+          "eans_asociados": [
+            "7790079019180"
+          ],
+          "producto": "Lomo Horneado Feteado L Abratto 120 Gr",
+          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790079019180": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779007003638",
+          "ean": "7790070036384",
+          "eans_asociados": [
+            "7790070036384"
+          ],
+          "producto": "Arvejas Verdes 300 Grs Granja del Sol",
+          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070036384": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779050346019",
+          "ean": "7790503460199",
+          "eans_asociados": [
+            "7790503460199"
+          ],
+          "producto": "Tostadas De Arroz Dos Hermanos Clásicas 140 G",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790503460199": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779133700995",
+          "ean": "7791337009950",
+          "eans_asociados": [
+            "7791337009950"
+          ],
+          "producto": "Yogur Sabor Vainilla Griego 140 Grs Yogurisimo Yogur Griego Vainilla X 140 Grs Yogurísimo",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791337009950": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-762220145739",
+          "ean": "7622201457396",
+          "eans_asociados": [
+            "7622201457396"
+          ],
+          "producto": "Chicles Beldent Infinit mentol 26,6 g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7622201457396": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779806085213",
+          "ean": "7798060852136",
+          "eans_asociados": [
+            "7798060852136"
+          ],
+          "producto": "Crema De Leche Tonadita 200cc",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798060852136": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-9592",
+          "ean": "7790895647635",
+          "eans_asociados": [
+            "7790895647635"
+          ],
+          "producto": "Soda Benedictino 2,25 lts",
+          "rubro": "Bebidas > Aguas y Sodas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790895647635": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-12466",
+          "ean": "7798060853096",
+          "eans_asociados": [
+            "7798060853096"
+          ],
+          "producto": "Cremette Tonadita Light 480 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798060853096": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779235006705",
+          "ean": "7792350067057",
+          "eans_asociados": [
+            "7792350067057"
+          ],
+          "producto": "Choclo Inalpa Blanco Cremoso x 300gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792350067057": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779007050691",
+          "ean": "7790070506917",
+          "eans_asociados": [
+            "7790070506917"
+          ],
+          "producto": "Harina de trigo 000 fortificada Blancaflor 1 kg",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790070506917": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://napoliweb.com.ar/producto/p-779286000874",
+          "ean": "7792860008748",
+          "eans_asociados": [
+            "7792860008748"
+          ],
+          "producto": "Postre Marrakesh Lheritier 75 gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792860008748": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "null",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "7790813150131",
+          "nombre": "null",
+          "marca": "null",
+          "precio": "null",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "webuniverso.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 68,
@@ -147061,1411 +148549,6 @@
           "https://webuniverso.com.ar/categoria-producto/jugueteria/blower/",
           "https://webuniverso.com.ar/categoria-producto/jugueteria/calesita-rivaplast/"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "napoliweb.com.ar",
-      "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 68,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779081315013",
-          "ean": "7790813150131",
-          "producto": "Levadura Instantánea Mi Pan Seca 10g",
-          "rubro": "Frescos y Lácteos > Levaduras y Grasas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-789100033727",
-          "ean": "7891000337271",
-          "producto": "Cereal 210 Grs Nesquik®",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779389025899",
-          "ean": "7793890258998",
-          "producto": "Pan de Hamburguesa Bimbo Artesano 4 Ud",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779806085300",
-          "ean": "7798060853003",
-          "producto": "Queso Untable Tonadita Clásico 180 G",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779806085299",
-          "ean": "7798060852990",
-          "producto": "Queso Untable Tonadita Jamón 180 G",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779154004573",
-          "ean": "7791540045738",
-          "producto": "Vino Blanco Alma Mora Blend 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779389025927",
-          "ean": "7793890259278",
-          "producto": "Pan Blanco Rodajas Finas Fargo X 550g",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779121812466",
-          "ean": "7791218124666",
-          "producto": "Empanada Oralí De Carne Ahumada Cortada A Cuch",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779097519859",
-          "ean": "7790975198590",
-          "producto": "Espumante Chandon rose 750 ml",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779245901710",
-          "ean": "7792459017106",
-          "producto": "Cabo Metálico Azul La Gauchita",
-          "rubro": "Limpieza > Accesorios de Limpieza",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779058012967",
-          "ean": "7790580129675",
-          "producto": "Jugo en polvo Arcor naranja durazno 18 g",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-789100036055",
-          "ean": "7891000360552",
-          "producto": "Nesquik cereal 400 grs",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-850054943286",
-          "ean": "8500549432864",
-          "eans_asociados": [
-            "8500549432864"
-          ],
-          "producto": "Sopa Instantanea Carne X 85 Gr Pasta Veloce",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8500549432864": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-590027300156",
-          "ean": "5900273001566",
-          "eans_asociados": [
-            "5900273001566"
-          ],
-          "producto": "Cepillo De Dientes Colgate Extra Clean Medio 1 U",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5900273001566": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779025005702",
-          "ean": "7790250057024",
-          "eans_asociados": [
-            "7790250057024"
-          ],
-          "producto": "Rollo De Cocina Sussex Familiar - 200 Paños",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250057024": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779806603075",
-          "ean": "7798066030750",
-          "eans_asociados": [
-            "7798066030750"
-          ],
-          "producto": "Polenta Inst. La Española x 500 gr",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798066030750": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779089506788",
-          "ean": "7790895067884",
-          "eans_asociados": [
-            "7790895067884"
-          ],
-          "producto": "Gaseosa Fanta Naranja-mandarina X 1,5 Lt Gaseosa Fanta Naranja-mandarina",
-          "rubro": "Bebidas > Gaseosas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790895067884": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779325300581",
-          "ean": "7793253005818",
-          "eans_asociados": [
-            "7793253005818"
-          ],
-          "producto": "Lavandina Gel Ayudin Citrica 750ml",
-          "rubro": "Limpieza > Lavandinas y Desinfectantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793253005818": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779814288030",
-          "ean": "7798142880309",
-          "eans_asociados": [
-            "7798142880309"
-          ],
-          "producto": "Snack De Arroz Mini Grisines Cariló Queso 100gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798142880309": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779391301363",
-          "ean": "7793913013634",
-          "eans_asociados": [
-            "7793913013634"
-          ],
-          "producto": "Queso Untable Chatel Salame X 180grs",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013634": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-400590097386",
-          "ean": "4005900973863",
-          "eans_asociados": [
-            "4005900973863"
-          ],
-          "producto": "Desodorante Femenino Dry Fresh 150 Ml Nivea",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4005900973863": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779806119002",
-          "ean": "7798061190022",
-          "eans_asociados": [
-            "7798061190022"
-          ],
-          "producto": "Aceite de oliva Oliovita arbequina extra virgen 500 cc",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798061190022": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779807486525",
-          "ean": "7798074865252",
-          "eans_asociados": [
-            "7798074865252"
-          ],
-          "producto": "Vino blanco Chardonnay Salentein reserva 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798074865252": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779835314015",
-          "ean": "7798353140155",
-          "eans_asociados": [
-            "7798353140155"
-          ],
-          "producto": "Empanada Sabor Roast Beef al Horno x 6 Un 600 Grs Zen",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798353140155": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779235006711",
-          "ean": "7792350067118",
-          "eans_asociados": [
-            "7792350067118"
-          ],
-          "producto": "Arvejas y choclo secos remojados Inalpa 300 g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792350067118": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779838301014",
-          "ean": "7798383010145",
-          "eans_asociados": [
-            "7798383010145"
-          ],
-          "producto": "Hummus Guacamole Kamar 230 Gr",
-          "rubro": "Frescos y Lácteos > Comidas Listas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798383010145": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779814151041",
-          "ean": "7798141510412",
-          "eans_asociados": [
-            "7798141510412"
-          ],
-          "producto": "Almejas Epuyen",
-          "rubro": "Carnicería y Pescadería > Pescadería y Mariscos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798141510412": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779838301015",
-          "ean": "7798383010152",
-          "eans_asociados": [
-            "7798383010152"
-          ],
-          "producto": "Hummus De Garbanzo Olivas Negras Kamar 230 G",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798383010152": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779551309117",
-          "ean": "7795513091173",
-          "eans_asociados": [
-            "7795513091173"
-          ],
-          "producto": "Zarzamora X 1 Kg Alif Agro",
-          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795513091173": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779822174097",
-          "ean": "7798221740975",
-          "eans_asociados": [
-            "7798221740975"
-          ],
-          "producto": "Bastones De Pollo Y Cheddar X 500 Grs Pampa Food",
-          "rubro": "Congelados > Carnes y Pollos Congelados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798221740975": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779814151325",
-          "ean": "7798141513253",
-          "eans_asociados": [
-            "7798141513253"
-          ],
-          "producto": "Cachetes De Abadejo Epuyen",
-          "rubro": "Congelados > Pescados y Mariscos Congelados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798141513253": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779071715205",
-          "ean": "7790717152057",
-          "eans_asociados": [
-            "7790717152057"
-          ],
-          "producto": "Champaña Novecento Rose Dulce 750 Cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790717152057": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779133700744",
-          "ean": "7791337007444",
-          "eans_asociados": [
-            "7791337007444"
-          ],
-          "producto": "Yogur Firme Vainilla Clásico 190 Grs La Serenísima",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791337007444": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-9209",
-          "ean": "7798221741866",
-          "eans_asociados": [
-            "7798221741866"
-          ],
-          "producto": "Bastones De Mozzarella X 500 Grs Pampa Food",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798221741866": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779004582697",
-          "ean": "7790045826972",
-          "eans_asociados": [
-            "7790045826972"
-          ],
-          "producto": "Aritos de cereal frutado Granix bolsa 350 g",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790045826972": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779058013351",
-          "ean": "7790580133511",
-          "eans_asociados": [
-            "7790580133511"
-          ],
-          "producto": "Huevo De Pascua 300 Gr Bon O Bon",
-          "rubro": "Almacén > Huevos de pascua",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580133511": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779036096454",
-          "ean": "7790360964540",
-          "eans_asociados": [
-            "7790360964540"
-          ],
-          "producto": "Paté de foie Swift de pollo 85 g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790360964540": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779007043315",
-          "ean": "7790070431400",
-          "eans_asociados": [
-            "7790070431400"
-          ],
-          "producto": "Arroz Gallo Integral Bolsa x 500 Gr",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070431400": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779804059016",
-          "ean": "7798040590164",
-          "eans_asociados": [
-            "7798040590164"
-          ],
-          "producto": "Chicle relleno Fierita sabor tuttifrutti Open Candy 50 uni",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798040590164": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779089564663",
-          "ean": "7790895646621",
-          "eans_asociados": [
-            "7790895646621"
-          ],
-          "producto": "Agua saborizada de pomelo Aquarius retornable 2 lts",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790895646621": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779186600247",
-          "ean": "7791866002477",
-          "eans_asociados": [
-            "7791866002477"
-          ],
-          "producto": "Moyonesa con aceite de oliva Mayoliva dp 950 ml",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791866002477": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779058047050",
-          "ean": "7790580470500",
-          "eans_asociados": [
-            "7790580470500"
-          ],
-          "producto": "Caramelos Arcor Rellenos Frutales 150 Gr",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790580470500": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-750954667484",
-          "ean": "7509546674841",
-          "eans_asociados": [
-            "7509546674841"
-          ],
-          "producto": "Cepillo De Dientes Recyclean 100% Reciclado 2 U Colgate",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509546674841": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-900249028834",
-          "ean": "9002490288341",
-          "eans_asociados": [
-            "9002490288341"
-          ],
-          "producto": "Bebida energizante Red Bull Summer Pomerlo en lata 250 ml",
-          "rubro": "Bebidas > Energizantes e Isotónicas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "9002490288341": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779031405708",
-          "ean": "7790314057083",
-          "eans_asociados": [
-            "7790314057083"
-          ],
-          "producto": "Vino blanco Arizu brick 1 lt",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790314057083": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779012700016",
-          "ean": "7790127000160",
-          "eans_asociados": [
-            "7790127000160"
-          ],
-          "producto": "Ajíes Vanoli En Vinagre X 330 Gr Fco 330 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790127000160": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779813125053",
-          "ean": "7798131250533",
-          "eans_asociados": [
-            "7798131250533"
-          ],
-          "producto": "Detergente para Lavavajillas Sabor Limón 750 Ml Héroe",
-          "rubro": "Limpieza > Limpieza de Cocina y Vajilla",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798131250533": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-762220174603",
-          "ean": "7622201746032",
-          "eans_asociados": [
-            "7622201746032"
-          ],
-          "producto": "Galletitas de salvado Cerealitas 624 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7622201746032": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779038500121",
-          "ean": "7790385001213",
-          "eans_asociados": [
-            "7790385001213"
-          ],
-          "producto": "Vino Fino Martin Fierro Chardonnay X 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790385001213": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779133700820",
-          "ean": "7791337008205",
-          "eans_asociados": [
-            "7791337008205"
-          ],
-          "producto": "Flan deli con caramelo Ser en pote 95 g",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791337008205": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779156052039",
-          "ean": "7791560520390",
-          "eans_asociados": [
-            "7791560520390"
-          ],
-          "producto": "Espumante Mumm spritz leger 750 cc",
-          "rubro": "Bebidas > Espumantes y Sidras",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791560520390": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779834453020",
-          "ean": "7798344530200",
-          "eans_asociados": [
-            "7798344530200"
-          ],
-          "producto": "Arrollado primavera Fu Bao carne 500 g",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798344530200": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779050319914",
-          "ean": "7790503199143",
-          "eans_asociados": [
-            "7790503199143"
-          ],
-          "producto": "Arroz doble carolina Dos Hermanos 500 g",
-          "rubro": "Almacén > Arroz, Legumbres y Secos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790503199143": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779012774618",
-          "ean": "7790127746181",
-          "eans_asociados": [
-            "7790127746181"
-          ],
-          "producto": "Cebollitas Vanoli en Vinagre x 150gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790127746181": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779074244830",
-          "ean": "7790742448309",
-          "eans_asociados": [
-            "7790742448309"
-          ],
-          "producto": "Leche Entera 1 Lts La Serenisima Leche La Serenisima Entera 3sch 1l",
-          "rubro": "Frescos y Lácteos > Leches",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790742448309": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779279801495",
-          "ean": "7792798014958",
-          "eans_asociados": [
-            "7792798014958"
-          ],
-          "producto": "Cerveza Andes Origen Rubia Oro 473cc 6un",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792798014958": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779279800781",
-          "ean": "7792798007813",
-          "eans_asociados": [
-            "7792798007813"
-          ],
-          "producto": "Cerveza blanca Andes retornable 1 lt",
-          "rubro": "Bebidas > Cervezas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792798007813": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779007902262",
-          "ean": "7790079022623",
-          "eans_asociados": [
-            "7790079022623"
-          ],
-          "producto": "Bondiola Paladini Fetas Finas X 120 G",
-          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790079022623": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779007901918",
-          "ean": "7790079019180",
-          "eans_asociados": [
-            "7790079019180"
-          ],
-          "producto": "Lomo Horneado Feteado L Abratto 120 Gr",
-          "rubro": "Frescos y Lácteos > Fiambres y Embutidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790079019180": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779007003638",
-          "ean": "7790070036384",
-          "eans_asociados": [
-            "7790070036384"
-          ],
-          "producto": "Arvejas Verdes 300 Grs Granja del Sol",
-          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070036384": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779050346019",
-          "ean": "7790503460199",
-          "eans_asociados": [
-            "7790503460199"
-          ],
-          "producto": "Tostadas De Arroz Dos Hermanos Clásicas 140 G",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790503460199": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779133700995",
-          "ean": "7791337009950",
-          "eans_asociados": [
-            "7791337009950"
-          ],
-          "producto": "Yogur Sabor Vainilla Griego 140 Grs Yogurisimo Yogur Griego Vainilla X 140 Grs Yogurísimo",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791337009950": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-762220145739",
-          "ean": "7622201457396",
-          "eans_asociados": [
-            "7622201457396"
-          ],
-          "producto": "Chicles Beldent Infinit mentol 26,6 g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7622201457396": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779806085213",
-          "ean": "7798060852136",
-          "eans_asociados": [
-            "7798060852136"
-          ],
-          "producto": "Crema De Leche Tonadita 200cc",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798060852136": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-9592",
-          "ean": "7790895647635",
-          "eans_asociados": [
-            "7790895647635"
-          ],
-          "producto": "Soda Benedictino 2,25 lts",
-          "rubro": "Bebidas > Aguas y Sodas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790895647635": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-12466",
-          "ean": "7798060853096",
-          "eans_asociados": [
-            "7798060853096"
-          ],
-          "producto": "Cremette Tonadita Light 480 Gr",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798060853096": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779235006705",
-          "ean": "7792350067057",
-          "eans_asociados": [
-            "7792350067057"
-          ],
-          "producto": "Choclo Inalpa Blanco Cremoso x 300gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792350067057": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://napoliweb.com.ar/producto/p-779007050691",
-          "ean": "7790070506917",
-          "eans_asociados": [
-            "7790070506917"
-          ],
-          "producto": "Harina de trigo 000 fortificada Blancaflor 1 kg",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790070506917": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "null",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "7790813150131",
-          "nombre": "null",
-          "marca": "null",
-          "precio": "null",
-          "cat1": "null",
-          "cat2": "null",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -239651,6 +239734,401 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "toyworld.com.au",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-teddy-rattle",
+          "ean": "4892401157751",
+          "eans_asociados": [
+            "4892401157751"
+          ],
+          "producto": "Sonajero osito",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401157751": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-sunflower-suction-spinner",
+          "ean": "4892401014818",
+          "eans_asociados": [
+            "4892401014818"
+          ],
+          "producto": "Juego sensorial girasol",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401014818": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/bestway-speedy-squid-dive-toys-3-pack",
+          "ean": "6941607331392",
+          "eans_asociados": [
+            "6941607331392"
+          ],
+          "producto": "Juguetes De Buceo Speedy Squid Bestway",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6941607331392": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-push-go-duck",
+          "ean": "4892401017819",
+          "eans_asociados": [
+            "4892401017819"
+          ],
+          "producto": "Pato andante",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401017819": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/intex-pineapple-splash-pool",
+          "ean": "6941057402390",
+          "eans_asociados": [
+            "6941057402390"
+          ],
+          "producto": "Pileta Inflable Infantil Intex Fishbowl 248 Lt 132 X 28 Cm 22726/3",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6941057402390": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-toys-pottery-clay-refill",
+          "ean": "4892401085092",
+          "eans_asociados": [
+            "4892401085092"
+          ],
+          "producto": "Set ceramina arcilla 600 grs",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401085092": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-toys-ent-ltd-jam-perfect-electronic-guitar",
+          "ean": "4892401013705",
+          "eans_asociados": [
+            "4892401013705"
+          ],
+          "producto": "Mi primer guitarra",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401013705": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-toys-ent-ltd-baby-flexi-ring",
+          "ean": "4892401014900",
+          "eans_asociados": [
+            "4892401014900"
+          ],
+          "producto": "Juego anillo flexible primera infancia",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401014900": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-emergency-vehicle-assorted-styles",
+          "ean": "4892401945150",
+          "eans_asociados": [
+            "4892401945150"
+          ],
+          "producto": "Vehiculos emergencia Modelos Surtidos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401945150": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-toys-pots-pans-cookware",
+          "ean": "4892401681836",
+          "eans_asociados": [
+            "4892401681836"
+          ],
+          "producto": "Juguete set de ollas sartenes tabla mantel y utensillos PlayGo",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401681836": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/winfun-swing-and-shake-pal-raccoon",
+          "ean": "4895038549173",
+          "eans_asociados": [
+            "4895038549173"
+          ],
+          "producto": "Sonajero y mordillo con sonido mapache",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4895038549173": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/bestway-aqua-burst-essential-goggles-assorted-styles-2",
+          "ean": "6941607330814",
+          "eans_asociados": [
+            "6941607330814"
+          ],
+          "producto": "Antiparras Hydro - Swim Bestway",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6941607330814": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-toys-go-wild-exploring-set",
+          "ean": "4892401057228",
+          "eans_asociados": [
+            "4892401057228"
+          ],
+          "producto": "Set de exploración go wild 4 piezas",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401057228": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/bestway-mud-master-91cm-swim-tube",
+          "ean": "6942138930573",
+          "eans_asociados": [
+            "6942138930573"
+          ],
+          "producto": "Flotador Bestway Anillo Rueda 91 Cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942138930573": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/mighty-megasaur-bend-bite-t-rex-assorted-styles",
+          "ean": "4894166800866",
+          "eans_asociados": [
+            "4894166800866"
+          ],
+          "producto": "Dinosaurio Mighty Megasaur Tamaño Medio T-rex",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4894166800866": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-toys-hello-world-studio-tracer",
+          "ean": "4892401073952",
+          "eans_asociados": [
+            "4892401073952"
+          ],
+          "producto": "Maquina para dibujar x 17 piezas",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401073952": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.toyworld.com.au/products/playgo-scoop-a-ball-launcher-vacuum-toy",
+          "ean": "4892401029959",
+          "eans_asociados": [
+            "4892401029959"
+          ],
+          "producto": "Andador De Arrastre",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401029959": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_shopify",
+        "campos_detectados": {
+          "ean": "4892401157751",
+          "nombre": "Playgo Toys Teddy Rattle",
+          "marca": "Playgo",
+          "precio": "9.99",
+          "cat1": "Nursery",
+          "cat2": "Rattle and Teethers",
+          "imagen": "https://www.toyworld.com.au/cdn/shop/files/Playgo_20Teddy_20Rattle_20_281_29.jpg?v=1758096036"
+        },
+        "urls_categorias_muestra": [
+          "/collections/craft-hobby-kits",
+          "/collections/bikes",
+          "/collections/lego-australia",
+          "/collections/dolls"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "doan.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 16,
@@ -244346,380 +244824,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "toyworld.com.au",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-teddy-rattle",
-          "ean": "4892401157751",
-          "eans_asociados": [
-            "4892401157751"
-          ],
-          "producto": "Sonajero osito",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401157751": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-sunflower-suction-spinner",
-          "ean": "4892401014818",
-          "eans_asociados": [
-            "4892401014818"
-          ],
-          "producto": "Juego sensorial girasol",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401014818": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/bestway-speedy-squid-dive-toys-3-pack",
-          "ean": "6941607331392",
-          "eans_asociados": [
-            "6941607331392"
-          ],
-          "producto": "Juguetes De Buceo Speedy Squid Bestway",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6941607331392": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-push-go-duck",
-          "ean": "4892401017819",
-          "eans_asociados": [
-            "4892401017819"
-          ],
-          "producto": "Pato andante",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401017819": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/intex-pineapple-splash-pool",
-          "ean": "6941057402390",
-          "eans_asociados": [
-            "6941057402390"
-          ],
-          "producto": "Pileta Inflable Infantil Intex Fishbowl 248 Lt 132 X 28 Cm 22726/3",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6941057402390": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-toys-pottery-clay-refill",
-          "ean": "4892401085092",
-          "eans_asociados": [
-            "4892401085092"
-          ],
-          "producto": "Set ceramina arcilla 600 grs",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401085092": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-toys-ent-ltd-jam-perfect-electronic-guitar",
-          "ean": "4892401013705",
-          "eans_asociados": [
-            "4892401013705"
-          ],
-          "producto": "Mi primer guitarra",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401013705": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-toys-ent-ltd-baby-flexi-ring",
-          "ean": "4892401014900",
-          "eans_asociados": [
-            "4892401014900"
-          ],
-          "producto": "Juego anillo flexible primera infancia",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401014900": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-emergency-vehicle-assorted-styles",
-          "ean": "4892401945150",
-          "eans_asociados": [
-            "4892401945150"
-          ],
-          "producto": "Vehiculos emergencia Modelos Surtidos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401945150": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-toys-pots-pans-cookware",
-          "ean": "4892401681836",
-          "eans_asociados": [
-            "4892401681836"
-          ],
-          "producto": "Juguete set de ollas sartenes tabla mantel y utensillos PlayGo",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401681836": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/winfun-swing-and-shake-pal-raccoon",
-          "ean": "4895038549173",
-          "eans_asociados": [
-            "4895038549173"
-          ],
-          "producto": "Sonajero y mordillo con sonido mapache",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4895038549173": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/bestway-aqua-burst-essential-goggles-assorted-styles-2",
-          "ean": "6941607330814",
-          "eans_asociados": [
-            "6941607330814"
-          ],
-          "producto": "Antiparras Hydro - Swim Bestway",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6941607330814": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-toys-go-wild-exploring-set",
-          "ean": "4892401057228",
-          "eans_asociados": [
-            "4892401057228"
-          ],
-          "producto": "Set de exploración go wild 4 piezas",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401057228": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/bestway-mud-master-91cm-swim-tube",
-          "ean": "6942138930573",
-          "eans_asociados": [
-            "6942138930573"
-          ],
-          "producto": "Flotador Bestway Anillo Rueda 91 Cm",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6942138930573": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/mighty-megasaur-bend-bite-t-rex-assorted-styles",
-          "ean": "4894166800866",
-          "eans_asociados": [
-            "4894166800866"
-          ],
-          "producto": "Dinosaurio Mighty Megasaur Tamaño Medio T-rex",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4894166800866": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.toyworld.com.au/products/playgo-toys-hello-world-studio-tracer",
-          "ean": "4892401073952",
-          "eans_asociados": [
-            "4892401073952"
-          ],
-          "producto": "Maquina para dibujar x 17 piezas",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4892401073952": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "api_shopify",
-        "campos_detectados": {
-          "ean": "4892401157751",
-          "nombre": "Playgo Toys Teddy Rattle",
-          "marca": "Playgo",
-          "precio": "9.99",
-          "cat1": "Nursery",
-          "cat2": "Rattle and Teethers",
-          "imagen": "https://www.toyworld.com.au/cdn/shop/files/Playgo_20Teddy_20Rattle_20_281_29.jpg?v=1758096036"
-        },
-        "urls_categorias_muestra": [
-          "/collections/craft-hobby-kits",
-          "/collections/bikes",
-          "/collections/lego-australia",
-          "/collections/dolls"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "farmaciadelpuente.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 16,
@@ -245408,6 +245512,355 @@
           "/shop/corporales-PC40039",
           "/shop/cuidado-del-cabello-PC39998",
           "/shop/panales-PC40029"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "imprentalaroca.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://imprentalaroca.com.ar/producto/agenda-onix-eco-rococo-diaria-c-esp-16-x-22-cm-a/",
+          "ean": "7798337968317",
+          "eans_asociados": [
+            "7798337968317"
+          ],
+          "producto": "Agenda 16x22 N8 Esp Hoja Por Dia Eco-rococo On",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798337968317": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/block-america-a5-x-80-hjs-rayado/",
+          "ean": "7799133037597",
+          "eans_asociados": [
+            "7799133037597"
+          ],
+          "producto": "Agenda 2027 Mooving 15cmx21cm Story 1u Surtido",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133037597": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/gibre-creativa-p-tarjeteria-espanola-negro/",
+          "ean": "7791762001123",
+          "eans_asociados": [
+            "7791762001123"
+          ],
+          "producto": "Cuaderno Exito N3 Caligrafia x 24Hj",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762001123": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/marcador-permanente-recargable-411-plus-6/",
+          "ean": "7891360698456",
+          "eans_asociados": [
+            "7891360698456"
+          ],
+          "producto": "Lapices de colores Faber Castell supersoft 12 uni",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891360698456": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/tiza-lea-blanca-x-12-unidades/",
+          "ean": "7792422000050",
+          "eans_asociados": [
+            "7792422000050"
+          ],
+          "producto": "Tiza Blanca X12",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792422000050": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/marcador-uni-posca-8k-verde-metalico/",
+          "ean": "7501843501233",
+          "eans_asociados": [
+            "7501843501233"
+          ],
+          "producto": "Marcadores Permanentes Bic Intensity Punta Mediana 1.1 Mm x 6 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501843501233": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/lapices-de-colores-deli-color-emotion1525354acuarel/",
+          "ean": "7792216050391",
+          "eans_asociados": [
+            "7792216050391"
+          ],
+          "producto": "Cuaderno Rivadavia Abc Con Espiral Cuadric 60 Hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792216050391": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/tempera-pelikan-color-boom-pote-x-24-u-2/",
+          "ean": "7703064400627",
+          "eans_asociados": [
+            "7703064400627"
+          ],
+          "producto": "Set De 24 Témperas, 1 Pincel Y Paleta - Pelika",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7703064400627": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/tempera-pelikan-pastel-pote-x-20-ml-x-6-u/",
+          "ean": "7703064417885",
+          "eans_asociados": [
+            "7703064417885"
+          ],
+          "producto": "Témperas Pastel x 6 Un Pelikan",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7703064417885": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/folio-trama-oficio-polipropileno-x-10-unid-50-mic/",
+          "ean": "7791762833090",
+          "eans_asociados": [
+            "7791762833090"
+          ],
+          "producto": "Cuaderno Espiral Avon Rayado 16x21 84 Hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791762833090": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/tempera-maped-pote-x-200-cc-pastel-celeste-2/",
+          "ean": "7794757265944",
+          "eans_asociados": [
+            "7794757265944"
+          ],
+          "producto": "Témpera Maped Color'Peps Pastel 200 Ml",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794757265944": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/carpeta-lama-c-clip-deslizable-a4-verde/",
+          "ean": "7798130630886",
+          "eans_asociados": [
+            "7798130630886"
+          ],
+          "producto": "Brillantina Pastel x 5 Un Magicolor Brillantina Pastel 5 U",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798130630886": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/pinza-redondeadora-de-puntas-dasa-carcaza/",
+          "ean": "7501843500182",
+          "eans_asociados": [
+            "7501843500182"
+          ],
+          "producto": "Microfibra 0.4 Mm Pastel x 5 Un Bic Intensity",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501843500182": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/carpeta-lama-con-10-folios-a4-negro/",
+          "ean": "7798130630022",
+          "eans_asociados": [
+            "7798130630022"
+          ],
+          "producto": "Brillantina The Folders X 5 Un Comunes 120 Paq 5 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798130630022": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/block-afiche-1028-color-no-5-x-40-hjs/",
+          "ean": "7798302938222",
+          "eans_asociados": [
+            "7798302938222"
+          ],
+          "producto": "Agenda Quitapesares 15x21 Cm Girl Dreamer 2021 x 1 Un Mooving Agenda 15x21 2dxp Quitapesares Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798302938222": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://imprentalaroca.com.ar/producto/tijera-escolar-maped-kidikut-de-13-cm-2/",
+          "ean": "3154140378004",
+          "eans_asociados": [
+            "3154140378004"
+          ],
+          "producto": "Tijera Maped Inofensiva Para Niños Blister",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154140378004": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "7798337968317",
+          "nombre": "DIARIA C/ESP. 16 X 22",
+          "marca": "no detectada",
+          "precio": "no detectado en fragmento",
+          "cat1": "no detectada",
+          "cat2": "no detectada",
+          "imagen": "no detectada"
+        },
+        "urls_categorias_muestra": [
+          "https://imprentalaroca.com.ar/categoria-producto/sin-categorizar/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -246740,335 +247193,6 @@
           "https://www.selplast.com.ar/escolar/",
           "https://www.selplast.com.ar/escolar/etiquetas1/",
           "https://www.selplast.com.ar/escolar/etiquetas1/etiquetas-escolares/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "imprentalaroca.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 15,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://imprentalaroca.com.ar/producto/agenda-onix-eco-rococo-diaria-c-esp-16-x-22-cm-a/",
-          "ean": "7798337968317",
-          "eans_asociados": [
-            "7798337968317"
-          ],
-          "producto": "Agenda 16x22 N8 Esp Hoja Por Dia Eco-rococo On",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798337968317": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/block-america-a5-x-80-hjs-rayado/",
-          "ean": "7799133037597",
-          "eans_asociados": [
-            "7799133037597"
-          ],
-          "producto": "Agenda 2027 Mooving 15cmx21cm Story 1u Surtido",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133037597": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/gibre-creativa-p-tarjeteria-espanola-negro/",
-          "ean": "7791762001123",
-          "eans_asociados": [
-            "7791762001123"
-          ],
-          "producto": "Cuaderno Exito N3 Caligrafia x 24Hj",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762001123": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/marcador-permanente-recargable-411-plus-6/",
-          "ean": "7891360698456",
-          "eans_asociados": [
-            "7891360698456"
-          ],
-          "producto": "Lapices de colores Faber Castell supersoft 12 uni",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891360698456": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/tiza-lea-blanca-x-12-unidades/",
-          "ean": "7792422000050",
-          "eans_asociados": [
-            "7792422000050"
-          ],
-          "producto": "Tiza Blanca X12",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792422000050": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/marcador-uni-posca-8k-verde-metalico/",
-          "ean": "7501843501233",
-          "eans_asociados": [
-            "7501843501233"
-          ],
-          "producto": "Marcadores Permanentes Bic Intensity Punta Mediana 1.1 Mm x 6 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7501843501233": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/lapices-de-colores-deli-color-emotion1525354acuarel/",
-          "ean": "7792216050391",
-          "eans_asociados": [
-            "7792216050391"
-          ],
-          "producto": "Cuaderno Rivadavia Abc Con Espiral Cuadric 60 Hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792216050391": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/tempera-pelikan-color-boom-pote-x-24-u-2/",
-          "ean": "7703064400627",
-          "eans_asociados": [
-            "7703064400627"
-          ],
-          "producto": "Set De 24 Témperas, 1 Pincel Y Paleta - Pelika",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7703064400627": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/tempera-pelikan-pastel-pote-x-20-ml-x-6-u/",
-          "ean": "7703064417885",
-          "eans_asociados": [
-            "7703064417885"
-          ],
-          "producto": "Témperas Pastel x 6 Un Pelikan",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7703064417885": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/folio-trama-oficio-polipropileno-x-10-unid-50-mic/",
-          "ean": "7791762833090",
-          "eans_asociados": [
-            "7791762833090"
-          ],
-          "producto": "Cuaderno Espiral Avon Rayado 16x21 84 Hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791762833090": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/tempera-maped-pote-x-200-cc-pastel-celeste-2/",
-          "ean": "7794757265944",
-          "eans_asociados": [
-            "7794757265944"
-          ],
-          "producto": "Témpera Maped Color'Peps Pastel 200 Ml",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794757265944": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/carpeta-lama-c-clip-deslizable-a4-verde/",
-          "ean": "7798130630886",
-          "eans_asociados": [
-            "7798130630886"
-          ],
-          "producto": "Brillantina Pastel x 5 Un Magicolor Brillantina Pastel 5 U",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798130630886": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/pinza-redondeadora-de-puntas-dasa-carcaza/",
-          "ean": "7501843500182",
-          "eans_asociados": [
-            "7501843500182"
-          ],
-          "producto": "Microfibra 0.4 Mm Pastel x 5 Un Bic Intensity",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7501843500182": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/carpeta-lama-con-10-folios-a4-negro/",
-          "ean": "7798130630022",
-          "eans_asociados": [
-            "7798130630022"
-          ],
-          "producto": "Brillantina The Folders X 5 Un Comunes 120 Paq 5 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798130630022": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://imprentalaroca.com.ar/producto/block-afiche-1028-color-no-5-x-40-hjs/",
-          "ean": "7798302938222",
-          "eans_asociados": [
-            "7798302938222"
-          ],
-          "producto": "Agenda Quitapesares 15x21 Cm Girl Dreamer 2021 x 1 Un Mooving Agenda 15x21 2dxp Quitapesares Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798302938222": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "7798337968317",
-          "nombre": "DIARIA C/ESP. 16 X 22",
-          "marca": "no detectada",
-          "precio": "no detectado en fragmento",
-          "cat1": "no detectada",
-          "cat2": "no detectada",
-          "imagen": "no detectada"
-        },
-        "urls_categorias_muestra": [
-          "https://imprentalaroca.com.ar/categoria-producto/sin-categorizar/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -326234,6 +326358,99 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "thimbletoys.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.thimbletoys.com/en/speelgoed/buitenspeelgoed/waterspeelgoed/opblaas-speelgoed/zwemringen/detail/1980774-bestway-aqua-bones-zwemslang-foam-122cm",
+          "ean": "6942138921120",
+          "eans_asociados": [
+            "6942138921120"
+          ],
+          "producto": "Flota Flora Pileta",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942138921120": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.thimbletoys.com/en/themas/detail/2870406-mondo-basketbal-super-santos-23cm",
+          "ean": "8001011021123",
+          "eans_asociados": [
+            "8001011021123"
+          ],
+          "producto": "Pelota Ocean Toys Futbol Sup Uso P/futbol Tipo Ii Super Santos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8001011021123": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.thimbletoys.com/en/speelgoed/babyspeelgoed-en-peuterspeelgoed/detail/8150083-play-ballenlanceerder",
+          "ean": "4892401029959",
+          "eans_asociados": [
+            "4892401029959"
+          ],
+          "producto": "Andador De Arrastre",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4892401029959": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6942138921120",
+          "nombre": "Bestway Aqua Bones Zwemslang Foam, 122cm",
+          "marca": "Bestway",
+          "precio": "0",
+          "cat1": "speelgoed",
+          "cat2": "buitenspeelgoed",
+          "imagen": "https://images.thimbletoys.com/images/items/1980774b.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.thimbletoys.com/en/speelgoed/buitenspeelgoed/waterspeelgoed/opblaas-speelgoed/zwemringen/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -337656,78 +337873,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "thimbletoys.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.thimbletoys.com/en/speelgoed/buitenspeelgoed/waterspeelgoed/opblaas-speelgoed/zwemringen/detail/1980774-bestway-aqua-bones-zwemslang-foam-122cm",
-          "ean": "6942138921120",
-          "eans_asociados": [
-            "6942138921120"
-          ],
-          "producto": "Flota Flora Pileta",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6942138921120": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.thimbletoys.com/en/themas/detail/2870406-mondo-basketbal-super-santos-23cm",
-          "ean": "8001011021123",
-          "eans_asociados": [
-            "8001011021123"
-          ],
-          "producto": "Pelota Ocean Toys Futbol Sup Uso P/futbol Tipo Ii Super Santos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8001011021123": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6942138921120",
-          "nombre": "Bestway Aqua Bones Zwemslang Foam, 122cm",
-          "marca": "Bestway",
-          "precio": "0",
-          "cat1": "speelgoed",
-          "cat2": "buitenspeelgoed",
-          "imagen": "https://images.thimbletoys.com/images/items/1980774b.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.thimbletoys.com/en/speelgoed/buitenspeelgoed/waterspeelgoed/opblaas-speelgoed/zwemringen/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "almacencafetero.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -343141,6 +343286,85 @@
           "https://www.decorationbrands.com/products/garden-and-outdoor.html",
           "https://www.decorationbrands.com/products/garden-and-outdoor/spas-pools-and-camping.html",
           "https://www.decorationbrands.com/products/garden-and-outdoor/spas-pools-and-camping/pool-care-and-accessories.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "libreriafabula.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.libreriafabula.com/producto/carpeta-40-fundas-a4-mt40-9-negro_374832",
+          "ean": "4716982020078",
+          "eans_asociados": [
+            "4716982020078"
+          ],
+          "producto": "Carpeta Parami Carta Negra Articulo Mt-40n",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4716982020078": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.libreriafabula.com/producto/tijeras-kidicut-12cm-blister-try-me_372583",
+          "ean": "3154140378004",
+          "eans_asociados": [
+            "3154140378004"
+          ],
+          "producto": "Tijera Maped Inofensiva Para Niños Blister",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154140378004": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "4716982020078",
+          "nombre": "CARPETA 40 FUNDAS A4 MT40-9 NEGRO",
+          "marca": "PAPELERIA",
+          "precio": "7.67",
+          "cat1": "OFICINA Y ESCOLAR",
+          "cat2": "Carpetas",
+          "imagen": "https://www.libreriafabula.com/imagenes/4716982/471698202007.JPG"
+        },
+        "urls_categorias_muestra": [
+          "https://www.libreriafabula.com/productos-de/agendas-71/",
+          "https://www.libreriafabula.com/productos-de/cuadernos-y-libretas-73/",
+          "https://www.libreriafabula.com/productos-de/bellas-artes-74/",
+          "https://www.libreriafabula.com/productos-de/oficina-y-escolar-78/",
+          "https://www.libreriafabula.com/productos-de/carpetas-7801/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -356411,63 +356635,6 @@
           "https://superunico.com/product-category/bebe/",
           "https://superunico.com/product-category/mascotas/",
           "https://superunico.com/product-category/licor-cerveza-y-vino/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "libreriafabula.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.libreriafabula.com/producto/carpeta-40-fundas-a4-mt40-9-negro_374832",
-          "ean": "4716982020078",
-          "eans_asociados": [
-            "4716982020078"
-          ],
-          "producto": "Carpeta Parami Carta Negra Articulo Mt-40n",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4716982020078": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "4716982020078",
-          "nombre": "CARPETA 40 FUNDAS A4 MT40-9 NEGRO",
-          "marca": "PAPELERIA",
-          "precio": "7.67",
-          "cat1": "OFICINA Y ESCOLAR",
-          "cat2": "Carpetas",
-          "imagen": "https://www.libreriafabula.com/imagenes/4716982/471698202007.JPG"
-        },
-        "urls_categorias_muestra": [
-          "https://www.libreriafabula.com/productos-de/agendas-71/",
-          "https://www.libreriafabula.com/productos-de/cuadernos-y-libretas-73/",
-          "https://www.libreriafabula.com/productos-de/bellas-artes-74/",
-          "https://www.libreriafabula.com/productos-de/oficina-y-escolar-78/",
-          "https://www.libreriafabula.com/productos-de/carpetas-7801/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -383840,6 +384007,60 @@
         },
         "urls_categorias_muestra": [
           "https://www.jugueteriada2.com/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "distribuidorablumen.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mayorista.distribuidorablumen.com/erp-front/public/producto/super-taller-de-pequenos-artesanos-05jntn3my",
+          "ean": "7798332033027",
+          "eans_asociados": [
+            "7798332033027"
+          ],
+          "producto": "Super Taller - Habano",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798332033027": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798332033027",
+          "nombre": "Super Taller De Pequeños Artesanos",
+          "marca": "",
+          "precio": "",
+          "cat1": "Arte y Manualidades",
+          "cat2": "",
+          "imagen": "https://mayorista.distribuidorablumen.com/media/catalog/product/4/2/42806252_base_tcclwmvk3l7k2pby.jpg"
+        },
+        "urls_categorias_muestra": [
+          "category.php?cat=627&tipo%5B0%5D=Cuentos",
+          "category.php?cat=627&tipo%5B0%5D=Actividades+y+colorear",
+          "category.php?cat=627&tipo%5B0%5D=Novelas+y+juvenil",
+          "category.php?cat=627&tipo%5B0%5D=Did%C3%A1cticos+y+escolares"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -997383,6 +997604,374 @@
         "7891000423332": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://imprentalaroca.com.ar/producto/tijera-escolar-maped-kidikut-de-13-cm-2/",
+      "dominio": "imprentalaroca.com.ar",
+      "dominio_raiz": "imprentalaroca.com.ar",
+      "ean_buscado": "3154140378004",
+      "producto_referencia": "Tijera Maped Inofensiva Para Niños Blister",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3154140378004"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3154140378004",
+          "producto": "Tijera Maped Inofensiva Para Niños Blister",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3154140378004": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.libreriafabula.com/producto/tijeras-kidicut-12cm-blister-try-me_372583",
+      "dominio": "www.libreriafabula.com",
+      "dominio_raiz": "libreriafabula.com",
+      "ean_buscado": "3154140378004",
+      "producto_referencia": "Tijera Maped Inofensiva Para Niños Blister",
+      "rubro": "Librería y Papelería > Escritura y Útiles",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "3154140378004"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "3154140378004",
+          "producto": "Tijera Maped Inofensiva Para Niños Blister",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "3154140378004": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://saica.com.ar/caramelos-gomitas/7388-postre-de-mani-lheritier-75-grs-s-tacc-7792860008748.html",
+      "dominio": "saica.com.ar",
+      "dominio_raiz": "saica.com.ar",
+      "ean_buscado": "7792860008748",
+      "producto_referencia": "Postre Marrakesh Lheritier 75 gr",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792860008748"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792860008748",
+          "producto": "Postre Marrakesh Lheritier 75 gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792860008748": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://napoliweb.com.ar/producto/p-779286000874",
+      "dominio": "napoliweb.com.ar",
+      "dominio_raiz": "napoliweb.com.ar",
+      "ean_buscado": "7792860008748",
+      "producto_referencia": "Postre Marrakesh Lheritier 75 gr",
+      "rubro": "Almacén > Golosinas y Chocolates",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792860008748"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792860008748",
+          "producto": "Postre Marrakesh Lheritier 75 gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792860008748": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.toyworld.com.au/products/playgo-scoop-a-ball-launcher-vacuum-toy",
+      "dominio": "www.toyworld.com.au",
+      "dominio_raiz": "toyworld.com.au",
+      "ean_buscado": "4892401029959",
+      "producto_referencia": "Andador De Arrastre",
+      "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Shopify",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4892401029959"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4892401029959",
+          "producto": "Andador De Arrastre",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4892401029959": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.thimbletoys.com/en/speelgoed/babyspeelgoed-en-peuterspeelgoed/detail/8150083-play-ballenlanceerder",
+      "dominio": "www.thimbletoys.com",
+      "dominio_raiz": "thimbletoys.com",
+      "ean_buscado": "4892401029959",
+      "producto_referencia": "Andador De Arrastre",
+      "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "4892401029959"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "4892401029959",
+          "producto": "Andador De Arrastre",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "4892401029959": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.masivos.com/producto/emynent-fijador-espuma-mousse-maxima-fi-210c-80157",
+      "dominio": "www.masivos.com",
+      "dominio_raiz": "masivos.com",
+      "ean_buscado": "7790047001001",
+      "producto_referencia": "Mousse fijador para cabello Emynent 210 cc",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790047001001"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790047001001",
+          "producto": "Mousse fijador para cabello Emynent 210 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790047001001": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://mayorista.distribuidorablumen.com/erp-front/public/producto/super-taller-de-pequenos-artesanos-05jntn3my",
+      "dominio": "mayorista.distribuidorablumen.com",
+      "dominio_raiz": "distribuidorablumen.com",
+      "ean_buscado": "7798332033027",
+      "producto_referencia": "Super Taller - Habano",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798332033027"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798332033027",
+          "producto": "Super Taller - Habano",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798332033027": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://tienda.jugueteriaploppy.com.ar/artesanias/563721-7201-super-taller.html",
+      "dominio": "tienda.jugueteriaploppy.com.ar",
+      "dominio_raiz": "jugueteriaploppy.com.ar",
+      "ean_buscado": "7798332033027",
+      "producto_referencia": "Super Taller - Habano",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798332033027"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798332033027",
+          "producto": "Super Taller - Habano",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798332033027": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
