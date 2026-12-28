@@ -144,9 +144,9 @@ class SqliteSyncContentionTests(unittest.TestCase):
             open(os.path.join(tmp, f"datos_{active_slug}.db"), "wb").close()
             open(os.path.join(tmp, f"datos_{completed_slug}.db"), "wb").close()
             with open(os.path.join(tmp, f"scraper_{active_slug}.py"), "w", encoding="utf-8") as file:
-                file.write('BASE_URL = "https://store-active.com.ar/"\\n')
+                file.write('BASE_URL = "https://store-active.com.ar/"')
             with open(os.path.join(tmp, f"scraper_{completed_slug}.py"), "w", encoding="utf-8") as file:
-                file.write('BASE_URL = "https://store-done.com.ar/"\\n')
+                file.write('BASE_URL = "https://store-done.com.ar/"')
 
             with (
                 patch.object(supabase_sync, "OUT_DIR", tmp),
