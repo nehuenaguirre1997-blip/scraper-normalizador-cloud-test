@@ -508,6 +508,33 @@ def _ean_en_contexto_producto(
     return ""
 
 
+def seleccionar_urls_muestra_prioritarias(
+    muestras: List[Dict[str, Any]],
+    limite: int = 30,
+) -> List[str]:
+    """Selecciona URLs verificadas, sin repetir el mismo EAN, preservando el orden."""
+    maximo = max(0, min(30, int(limite)))
+    urls: List[str] = []
+    urls_vistas: set[str] = set()
+    eans_vistos: set[str] = set()
+    for muestra in muestras or []:
+        if not isinstance(muestra, dict):
+            continue
+        url = str(muestra.get("url") or "").strip()
+        if not url or url in urls_vistas:
+            continue
+        ean = re.sub(r"\\D", "", str(muestra.get("ean") or muestra.get("ean_buscado") or ""))
+        if ean and ean in eans_vistos:
+            continue
+        urls.append(url)
+        urls_vistas.add(url)
+        if ean:
+            eans_vistos.add(ean)
+        if len(urls) >= maximo:
+            break
+    return urls
+
+
 def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[str, Any]]:
     sensores = cargar_sensores_evolutivos()
     pres = sensores["presupuesto_caracteres"]
@@ -700,7 +727,7 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
         "base_url": base_url,
         "plataforma_detectada": tienda.get("plataforma", "Desconocida"),
         "url_muestra_1": url_muestra,
-        "todas_urls_muestra_conocidas": [m["url"] for m in muestras[:30] if m.get("url")],
+        "todas_urls_muestra_conocidas": seleccionar_urls_muestra_prioritarias(muestras, limite=30),
         "ean_esperado_muestra_1": ean_ref,
         "ean_entrada_original_muestra_1": ean_ref_original,
         "ean_ref_presente_html": ean_entrada_presente_html,
