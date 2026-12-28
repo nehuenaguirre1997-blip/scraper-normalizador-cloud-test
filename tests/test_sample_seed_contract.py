@@ -51,9 +51,8 @@ class SampleSeedContractTests(unittest.TestCase):
 
     def test_rejects_sample_list_that_is_not_iterated(self):
         source = self._source().replace(
-            "for url_muestra in todas_muestras:\\n"
-            "    cola.appendleft(url_muestra)\\n",
-            "cola.appendleft(todas_muestras[0])\\n",
+            "for url_muestra in todas_muestras:\n    cola.appendleft(url_muestra)\n",
+            "cola.appendleft(todas_muestras[0])\n",
         )
         ok, message = verificar_semillas_muestra_en_codigo(source, self.URLS)
         self.assertFalse(ok)
