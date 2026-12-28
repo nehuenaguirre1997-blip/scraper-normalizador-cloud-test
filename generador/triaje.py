@@ -8,6 +8,7 @@ from typing import Any, Dict, List, Tuple
 from urllib.parse import urlparse
 
 from config import REPORTE_FILE, VTEX_ARCHIVE_FILE
+from core.generation_backoff import dominios_bloqueados_generacion as obtener_dominios_bloqueados_generacion
 from core.memoria_evolutiva import (
     calcular_fingerprint_motor_scrapers,
     cargar_progreso,
@@ -315,13 +316,14 @@ def obtener_pendientes_ordenadas(
     progreso = cargar_progreso()
     cambio_prog = False
     dominios_revalidados: set[str] = set()
+    fingerprint_motor_actual = calcular_fingerprint_motor_scrapers()
 
     # Reabrir cuarentenas solo cuando cambió el motor compartido o expiró la
     # cuarentena legacy. La decisión deja historial y no salta estados
     # terminales como completados o descartados del triaje.
     cuarentenas = progreso.get("scrapers_cuarentena") or {}
     if isinstance(cuarentenas, dict) and cuarentenas:
-        fingerprint_actual = calcular_fingerprint_motor_scrapers()
+        fingerprint_actual = fingerprint_motor_actual
         for dominio_cuarentena, registro in list(cuarentenas.items()):
             motivo_revalidacion = motivo_revalidacion_cuarentena(
                 registro,
@@ -380,6 +382,13 @@ def obtener_pendientes_ordenadas(
     def normalizar_host(valor: Any) -> str:
         return quitar_www(str(valor or "")).strip().lower()
 
+    dominios_bloqueados_reintento, cambio_bloqueos = obtener_dominios_bloqueados_generacion(
+        progreso,
+        fingerprint_motor_actual,
+    )
+    if cambio_bloqueos:
+        cambio_prog = True
+
     saltados_normalizados = {
         normalizar_host(valor) for valor in saltados_actuales if normalizar_host(valor)
     }
@@ -430,6 +439,24 @@ def obtener_pendientes_ordenadas(
                 continue
             if not fingerprint_evento or fingerprint_evento != fingerprint_reparacion:
                 continue
+
+            # La marca legacy se limpia una sola vez por evento de revalidación.
+            # Si el scraper vuelve a fallar y se agrega otra vez a "saltados", no
+            # debe desbloquearse en cada vuelta del triaje con el mismo evento.
+            consumida_en = str(
+                reparacion.get("revalidacion_historica_consumida_en") or ""
+            )
+            fingerprint_consumido = str(
+                reparacion.get("revalidacion_historica_consumida_fingerprint") or ""
+            )
+            if (
+                consumida_en == fecha_evento
+                and fingerprint_consumido == fingerprint_evento
+            ):
+                continue
+
+            reparacion["revalidacion_historica_consumida_en"] = fecha_evento
+            reparacion["revalidacion_historica_consumida_fingerprint"] = fingerprint_evento
 
             for clave_lista in ("scrapers_validados", "saltados"):
                 valores = progreso.get(clave_lista)
@@ -488,6 +515,7 @@ def obtener_pendientes_ordenadas(
         | normalizar_dominios(progreso.get("completados", []))
         | normalizar_dominios(progreso.get("descartados_triaje", []))
         | normalizar_dominios((progreso.get("scrapers_cuarentena") or {}).keys())
+        | dominios_bloqueados_reintento
     )
     cola_internacional = progreso.setdefault("cola_internacional", [])
     cola_revision = progreso.setdefault("cola_revision_mercado", [])
@@ -495,6 +523,13 @@ def obtener_pendientes_ordenadas(
     evaluadas: List[Tuple[int, str, Dict[str, Any]]] = []
     conteo_mercados = {"AR": 0, "INTERNACIONAL": 0, "UNKNOWN": 0}
     mapa = cargar_mapa_mercados(remoto=True)
+    if dominios_bloqueados_reintento:
+        print(
+            f"[TRIAJE] {len(dominios_bloqueados_reintento)} tiendas pausadas por "
+            "backoff de migración tras fallos; se liberan al vencer el plazo "
+            "o cambiar la huella del motor.",
+            flush=True,
+        )
 
     def agregar_unico(lista: List[str], dominio: str) -> None:
         if dominio not in lista:

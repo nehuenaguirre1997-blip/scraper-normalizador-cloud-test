@@ -31,10 +31,12 @@ from core.gemini_pool import (
     obtener_estado_integracion_gemini,
     obtener_estadisticas_tokens,
 )
+from core.generation_backoff import registrar_bloqueo_generacion
 from core.metricas_corrida import reservar_reparacion_guardian
 from core.pipeline_continuation import escribir_estado_continuacion
 from core.diagnostico_scrapers import generar_diagnostico_scrapers
 from core.memoria_evolutiva import (
+    calcular_fingerprint_motor_scrapers,
     cargar_progreso,
     clasificar_error_scraping,
     guardar_progreso,
@@ -468,12 +470,56 @@ def _lector_stream(stream: Any, cola: queue.Queue[Optional[str]]) -> None:
         cola.put(None)
 
 
-def _marcar_tienda_saltada(dominio: str) -> None:
-    if not dominio:
+def _marcar_tienda_saltada(dominio: str, motivo: str = "") -> None:
+    host = quitar_www(str(dominio or "")).strip().lower()
+    if not host:
         return
+
     prog = cargar_progreso()
-    if dominio not in prog.get("saltados", []):
-        prog.setdefault("saltados", []).append(dominio)
+    cambios = False
+    saltados = prog.setdefault("saltados", [])
+    if not isinstance(saltados, list):
+        saltados = []
+        prog["saltados"] = saltados
+    saltados_normalizados = {
+        quitar_www(str(valor or "")).strip().lower()
+        for valor in saltados
+        if quitar_www(str(valor or "")).strip()
+    }
+    if host not in saltados_normalizados:
+        saltados.append(host)
+        cambios = True
+
+    migraciones = prog.get("scrapers_migracion_contrato") or {}
+    if isinstance(migraciones, dict):
+        registro_migracion = next(
+            (
+                registro for clave, registro in migraciones.items()
+                if quitar_www(str(clave or "")).strip().lower() == host
+                and isinstance(registro, dict)
+            ),
+            None,
+        )
+        if isinstance(registro_migracion, dict) and str(
+            registro_migracion.get("status") or ""
+        ).upper() in {"PENDING_MIGRATION", "MISSING_FILE"}:
+            fingerprint = calcular_fingerprint_motor_scrapers()
+            bloqueo = registrar_bloqueo_generacion(
+                prog,
+                host,
+                fingerprint,
+                motivo=motivo or registro_migracion.get("reason") or "REINTENTOS_AGOTADOS",
+                run_id=os.getenv("GITHUB_RUN_ID", ""),
+            )
+            cambios = True
+            registrar_log(
+                f"[GUARDIÁN] Backoff de migración: {host} pausada "
+                f"{bloqueo['cooldown_segundos']}s "
+                f"(fallos={bloqueo['fallos_consecutivos']}, "
+                f"reintento={bloqueo['reintentar_despues']})."
+            )
+
+    if cambios:
         guardar_progreso(prog, sync_nube=True)
 
 
@@ -674,7 +720,10 @@ def bucle_supervisor_worker() -> None:
                 st["sin_mejora"] += 1
 
             if st["sin_mejora"] > MAX_INTENTOS_SIN_MEJORA or st["totales"] > MAX_INTENTOS_TOTALES_CON_PROGRESO:
-                _marcar_tienda_saltada(dominio)
+                _marcar_tienda_saltada(
+                    dominio,
+                    motivo=str(inc.get("error_detalle") or "SIN_MEJORA_EN_GUARDIAN"),
+                )
                 if os.path.exists(INCIDENTE_FILE):
                     os.remove(INCIDENTE_FILE)
                 registrar_log(f"[GUARDIÁN] Tienda saltada tras reintentos: {dominio}")
@@ -720,7 +769,7 @@ def bucle_supervisor_worker() -> None:
             dominio or "__GENERAL__", huella_reparacion, max_por_tienda=2
         ):
             if dominio:
-                _marcar_tienda_saltada(dominio)
+                _marcar_tienda_saltada(dominio, motivo=resumen_err)
             if os.path.exists(INCIDENTE_FILE):
                 os.remove(INCIDENTE_FILE)
             registrar_log(

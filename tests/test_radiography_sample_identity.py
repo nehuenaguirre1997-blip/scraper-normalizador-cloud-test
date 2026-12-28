@@ -5,6 +5,7 @@ from unittest.mock import patch
 from bs4 import BeautifulSoup
 
 from generador import radiografia
+from generador.sintetizador import REGLAS_SCRAPER_PROMPT
 
 
 class FakeResponse:
@@ -23,6 +24,16 @@ class RadiographySampleIdentityTests(unittest.TestCase):
     PRODUCT = "Dermaglós Protector Solar Fps50 Niños Spray Continuo X 170ml"
     EAN_PAGE = "7793742003738"
     EAN_RELATED = "7793742003790"
+
+    @staticmethod
+    def _gtin13(indice: int) -> str:
+        cuerpo = f"779{int(indice):09d}"
+        suma = sum(
+            int(digito) * (3 if posicion % 2 == 0 else 1)
+            for posicion, digito in enumerate(reversed(cuerpo))
+        )
+        verificador = (10 - (suma % 10)) % 10
+        return cuerpo + str(verificador)
 
     def _html(self, include_jsonld: bool = False) -> str:
         jsonld = ""
@@ -294,6 +305,180 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         self.assertIn(self.EAN_PAGE, objetivo["gtins"])
         self.assertTrue(objetivo["url_coincide_pagina"])
 
+
+    def test_radiography_preserves_up_to_30_verified_product_urls_for_priority_seeding(self):
+        html = self._html(include_jsonld=True)
+        muestras = [
+            {
+                "url": f"https://www.farmacialeloir.com.ar/producto-verificado-{indice}",
+                "ean": self.EAN_PAGE if indice == 0 else self._gtin13(indice),
+                "producto": self.PRODUCT,
+            }
+            for indice in range(35)
+        ]
+        with (
+            patch.object(radiografia, "cargar_sensores_evolutivos", return_value=radiografia.DEFAULT_SENSORES),
+            patch.object(radiografia.requests, "get", return_value=FakeResponse(self.URL, html)),
+            patch.object(radiografia, "obtener_pistas_sitemap", return_value={}),
+        ):
+            _, _, datos = radiografia.extraer_radiografia_pagina({
+                "dominio": "farmacialeloir.com.ar",
+                "plataforma": "A medida / Otro",
+                "urls_muestra": muestras,
+            })
+
+        self.assertEqual(len(datos["todas_urls_muestra_conocidas"]), 30)
+        self.assertEqual(
+            datos["todas_urls_muestra_conocidas"],
+            [muestra["url"] for muestra in muestras[:30]],
+        )
+
+    def test_priority_samples_keep_only_one_url_per_verified_ean(self):
+        muestras = [
+            {"url": "https://tienda.example/producto/1", "ean": "7793742003738"},
+            {"url": "https://tienda.example/producto/1-alias", "ean": "779-374-200-3738"},
+            {"url": "https://tienda.example/producto/2", "ean": "4006381333931"},
+            {"url": "https://tienda.example/producto/3", "ean": "7793742003738"},
+            {"url": "https://tienda.example/producto/4", "ean": "7460123477814"},
+            {"url": "https://tienda.example/producto/sin-ean"},
+        ]
+
+        seleccionadas = radiografia.seleccionar_urls_muestra_prioritarias(muestras)
+
+        self.assertEqual(
+            seleccionadas,
+            [
+                "https://tienda.example/producto/1",
+                "https://tienda.example/producto/2",
+                "https://tienda.example/producto/4",
+            ],
+        )
+
+    def test_priority_sample_limit_is_hard_capped_at_30(self):
+        muestras = [
+            {
+                "url": f"https://tienda.example/producto/{indice}",
+                "ean": self._gtin13(indice),
+            }
+            for indice in range(40)
+        ]
+        self.assertEqual(len(radiografia.seleccionar_urls_muestra_prioritarias(muestras, 100)), 30)
+
+    def test_priority_sample_selector_skips_urls_without_verified_ean(self):
+        muestras = [
+            {"url": "https://tienda.example/producto/sin-ean"},
+            {"url": "https://tienda.example/producto/1", "ean": "7798123970098"},
+            {"url": "https://tienda.example/producto/2", "ean": "7798123970097"},
+        ]
+        self.assertEqual(
+            radiografia.seleccionar_urls_muestra_prioritarias(muestras),
+            ["https://tienda.example/producto/1"],
+        )
+
+    def test_priority_sample_selector_returns_empty_when_limit_is_zero(self):
+        muestras = [{"url": "https://tienda.example/producto/1", "ean": "7798123970098"}]
+        self.assertEqual(radiografia.seleccionar_urls_muestra_prioritarias(muestras, 0), [])
+
+    def test_generator_prompt_requires_all_known_samples_before_navigation(self):
+        self.assertIn("todas_urls_muestra_conocidas", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("No reduzcas la lista a seis URLs", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("Solo después de sembrar todas las muestras", REGLAS_SCRAPER_PROMPT)
+
+
+
+    def test_dipa_product_jsonld_fragment_id_binds_gtin_without_explicit_url(self):
+        url = (
+            "https://cordoba.dipa.ar/tintos/"
+            "49103-las-perdices-malbec-750-cc-7798123970098.html"
+        )
+        ean = "7798123970098"
+        nombre = "LAS PERDICES MALBEC 750CC"
+        html = """
+        <html><head>
+          <script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"Organization","name":"DIPA"}
+          </script>
+          <script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"BreadcrumbList",
+             "itemListElement":[{"@type":"ListItem","name":"Bebidas"}]}
+          </script>
+          <script type="application/ld+json">
+            {"@context":"https://schema.org","@type":"Product",
+             "@id":"#product-snippet-id","name":"LAS PERDICES MALBEC 750CC",
+             "gtin13":"7798123970098",
+             "brand":{"@type":"Brand","name":"LAS PERDICES"},
+             "offers":{"@type":"Offer","price":"6650","url":"https://cordoba.dipa.ar/tintos/49103-las-perdices-malbec-750-cc-7798123970098.html"}}
+          </script>
+        </head><body><h1>LAS PERDICES MALBEC 750CC</h1></body></html>
+        """
+        soup = BeautifulSoup(html, "html.parser")
+
+        metodo = radiografia._ean_en_contexto_producto(
+            soup, url, ean, nombre
+        )
+        self.assertEqual(metodo, "jsonld_url_producto")
+
+        contexto = radiografia._extraer_contexto_productos_jsonld(
+            soup, url, nombre
+        )
+        self.assertEqual(contexto["total_productos_detectados"], 1)
+        producto = contexto["productos"][0]
+        self.assertIn(ean, producto["gtins"])
+        self.assertEqual(producto["marca"], "LAS PERDICES")
+        self.assertTrue(producto["url_coincide_pagina"])
+        self.assertTrue(producto["nombre_coincide_h1"])
+
+
+    def test_farmaciasnatal_product_gtin_is_not_taken_from_related_jsonld_nodes(self):
+        url = "https://farmaciasnatal.com.ar/productos/7509546686042/"
+        ean_producto = "7509546686042"
+        ean_relacionado = "7793100111891"
+        nombre = "Pasta Dental Colgate Carbon activado 90 gr"
+
+        productos = [
+            {
+                "@type": "Product",
+                "name": f"Producto relacionado {i}",
+                "gtin13": f"77931001302{i:02d}",
+                "url": f"https://farmaciasnatal.com.ar/productos/relacionado-{i}/",
+            }
+            for i in range(8)
+        ]
+        productos[0]["gtin13"] = ean_relacionado
+        productos.append({
+            "@type": "Product",
+            "name": nombre,
+            "gtin13": ean_producto,
+            "brand": {"@type": "Brand", "name": "Colgate"},
+        })
+        html = (
+            '<html><head><title>' + nombre + '</title>'
+            '<script type="application/ld+json">'
+            + json.dumps({"@context": "https://schema.org", "@graph": productos})
+            + '</script></head><body><h1>' + nombre + '</h1></body></html>'
+        )
+        soup = BeautifulSoup(html, "html.parser")
+
+        metodo_correcto = radiografia._ean_en_contexto_producto(
+            soup, url, ean_producto, nombre
+        )
+        metodo_relacionado = radiografia._ean_en_contexto_producto(
+            soup, url, ean_relacionado, nombre
+        )
+
+        self.assertEqual(metodo_correcto, "jsonld_nombre_producto")
+        self.assertEqual(metodo_relacionado, "")
+        contexto = radiografia._extraer_contexto_productos_jsonld(
+            soup, url, nombre
+        )
+        self.assertEqual(contexto["total_productos_detectados"], 9)
+        objetivo = next(
+            producto for producto in contexto["productos"]
+            if producto["nombre"] == nombre
+        )
+        self.assertIn(ean_producto, objetivo["gtins"])
+        self.assertEqual(objetivo["marca"], "Colgate")
+        self.assertTrue(objetivo["nombre_coincide_h1"])
 
 if __name__ == "__main__":
     unittest.main()

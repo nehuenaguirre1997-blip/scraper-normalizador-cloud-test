@@ -129,5 +129,36 @@ class ColaURLsDeduplicadaTests(unittest.TestCase):
         self.assertEqual(cola.max_pendientes, 10_000)
 
 
+    def test_validation_mode_stops_after_seed_urls_without_crawling_navigation(self):
+        import os
+        from unittest.mock import patch
+
+        with patch.dict(os.environ, {"SCRAPER_VALIDATION_MAX_VISITS": "2"}):
+            cola = ColaURLsDeduplicada(max_pendientes=100)
+            cola.append("https://tienda.example/sitemap.xml")
+            cola.appendleft("https://tienda.example/producto/1")
+            cola.appendleft("https://tienda.example/producto/2")
+
+            self.assertEqual(cola.popleft(), "https://tienda.example/producto/2")
+            self.assertEqual(cola.popleft(), "https://tienda.example/producto/1")
+            self.assertEqual(len(cola), 0)
+            self.assertFalse(cola)
+            self.assertFalse(cola.append("https://tienda.example/categoria/a"))
+            self.assertEqual(cola.metricas()["urls_extraidas"], 2)
+            self.assertEqual(cola.metricas()["max_visitas_validacion"], 2)
+
+    def test_validation_visit_cap_is_disabled_by_default_and_clamped(self):
+        import os
+        from unittest.mock import patch
+
+        with patch.dict(os.environ, {"SCRAPER_VALIDATION_MAX_VISITS": "100000"}):
+            cola = ColaURLsDeduplicada(max_pendientes=100)
+        self.assertEqual(cola.max_visitas_validacion, 10_000)
+
+        with patch.dict(os.environ, {}, clear=True):
+            normal = ColaURLsDeduplicada(max_pendientes=100)
+        self.assertEqual(normal.max_visitas_validacion, 0)
+
+
 if __name__ == "__main__":
     unittest.main()

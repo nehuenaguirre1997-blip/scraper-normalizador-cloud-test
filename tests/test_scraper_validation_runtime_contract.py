@@ -14,8 +14,11 @@ from core.scraper_cli import (
 )
 from generador.validador import (
     ACTIVIDAD_RECIENTE_PRUEBA_SEG,
+    MAX_PRODUCTOS_BRUTOS_VALIDACION,
+    MIN_PRODUCTOS_VALIDACION,
     TIMEOUT_PRUEBA_EXTENSION_SEG,
     debe_extender_timeout_prueba,
+    validar_scraper_en_vivo,
 )
 
 
@@ -119,6 +122,15 @@ class ScraperValidationRuntimeContractTests(unittest.TestCase):
 
 
 class ScraperValidationTimeoutPolicyTests(unittest.TestCase):
+    def test_validation_uses_bounded_raw_oversampling(self):
+        import inspect
+
+        self.assertEqual(MIN_PRODUCTOS_VALIDACION, 10)
+        self.assertEqual(MAX_PRODUCTOS_BRUTOS_VALIDACION, 30)
+        source = inspect.getsource(validar_scraper_en_vivo)
+        self.assertIn('str(MAX_PRODUCTOS_BRUTOS_VALIDACION)', source)
+
+
     def test_extends_once_when_half_sample_is_valid_and_activity_is_recent(self):
         self.assertTrue(
             debe_extender_timeout_prueba(
