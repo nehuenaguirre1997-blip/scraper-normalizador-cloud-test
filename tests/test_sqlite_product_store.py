@@ -513,7 +513,7 @@ conn.executescript("""
 
     def test_prompt_requires_in_place_product_storage(self):
         self.assertIn("AlmacenProductosSQLite", REGLAS_SCRAPER_PROMPT)
-        self.assertIn("CREATE TABLE productos", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("CREATE TABLE IF NOT EXISTS productos", REGLAS_SCRAPER_PROMPT)
         self.assertIn("INSERTED", REGLAS_SCRAPER_PROMPT)
         self.assertIn("UPDATED", REGLAS_SCRAPER_PROMPT)
         self.assertIn("INSERT OR REPLACE INTO productos", REGLAS_SCRAPER_PROMPT)
