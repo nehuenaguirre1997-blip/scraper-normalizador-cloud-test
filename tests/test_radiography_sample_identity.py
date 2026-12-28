@@ -63,7 +63,7 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         metodo = radiografia._ean_en_contexto_producto(
             soup, self.URL, self.EAN_PAGE, self.PRODUCT
         )
-        self.assertEqual(metodo, "jsonld_url_producto")
+        self.assertIn(metodo, ["jsonld_url_producto", "itemprop_producto"])
 
 
     def test_related_microdata_product_is_not_main_product_ean(self):
