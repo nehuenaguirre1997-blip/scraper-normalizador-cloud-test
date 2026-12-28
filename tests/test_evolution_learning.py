@@ -209,6 +209,7 @@ def extraer_producto(url, html):
     return None
 def recorrer(cursor, db_path, item):
     conn = sqlite3.connect(db_path)
+    conn.execute("CREATE TABLE IF NOT EXISTS productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
     visitadas_set = cargar_urls_visitadas(cursor.fetchall())
     cola = ColaURLsDeduplicada(visitadas=visitadas_set, max_pendientes=10000)
     cola.appendleft('/producto/1')
