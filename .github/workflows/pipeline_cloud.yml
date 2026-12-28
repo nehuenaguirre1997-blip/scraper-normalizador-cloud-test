@@ -54,6 +54,11 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Verificar protecciones de cierre
+        # La suite ejecuta sincronizaciones contra Supabase fake. Sus contadores
+        # SQLite deben permanecer fuera de las métricas de la corrida productiva,
+        # aunque ambos procesos compartan GITHUB_RUN_ID.
+        env:
+          PIPELINE_METRICS_FILE: ${{ runner.temp }}/pipeline-test-metrics-${{ github.run_id }}-${{ github.run_attempt }}.json
         run: |
           if [ -e progreso_scrapers.json ]; then
             echo "::error::El runner ya contiene progreso_scrapers.json antes de los tests; se aborta para proteger el estado operativo."
