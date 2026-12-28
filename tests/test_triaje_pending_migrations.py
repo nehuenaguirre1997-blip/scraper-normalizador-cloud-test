@@ -171,6 +171,61 @@ class PendingContractMigrationTriageTests(unittest.TestCase):
         self.assertEqual(pendientes[0][2]["dominio"], domain)
         self.assertEqual(progress["scrapers_validados"], [])
         self.assertEqual(progress["saltados"], [])
+        self.assertEqual(
+            progress["scrapers_reparaciones"][domain]["revalidacion_historica_consumida_en"],
+            timestamp,
+        )
+        self.assertEqual(
+            progress["scrapers_reparaciones"][domain]["revalidacion_historica_consumida_fingerprint"],
+            fingerprint,
+        )
+
+    def test_same_historical_revalidation_does_not_reopen_after_new_skip(self):
+        domain = "dipa.ar"
+        timestamp = "2026-12-28T02:51:42Z"
+        fingerprint = "sha256:engine-v2"
+        progress = {
+            "scrapers_validados": ["dipa.ar"],
+            "saltados": ["dipa.ar"],
+            "scrapers_migracion_contrato": {},
+            "completados": [],
+            "descartados_triaje": [],
+            "scrapers_cuarentena": {},
+            "scrapers_cuarentena_historial": [{
+                "dominio": domain,
+                "motivo_revalidacion": "MOTOR_COMPARTIDO_ACTUALIZADO",
+                "revalidado_en": timestamp,
+                "fingerprint_actual": fingerprint,
+            }],
+            "scrapers_reparaciones": {
+                domain: {
+                    "ultimo_resultado": "REVALIDACION_MOTOR",
+                    "revalidacion_motor_en": timestamp,
+                    "revalidacion_motor_fingerprint": fingerprint,
+                }
+            },
+        }
+
+        with patch.object(
+            triaje,
+            "calcular_fingerprint_motor_scrapers",
+            return_value=fingerprint,
+        ):
+            first = self._run(progress, domain)
+
+        self.assertEqual(len(first), 1)
+        progress["saltados"].append(domain)
+        progress["scrapers_validados"] = []
+
+        with patch.object(
+            triaje,
+            "calcular_fingerprint_motor_scrapers",
+            return_value=fingerprint,
+        ):
+            second = self._run(progress, domain)
+
+        self.assertEqual(second, [])
+        self.assertEqual(progress["saltados"], [domain])
 
     def test_historical_revalidation_does_not_override_later_repair_failure(self):
         domain = "dipa.ar"
