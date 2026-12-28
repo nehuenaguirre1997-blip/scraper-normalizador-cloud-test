@@ -12,6 +12,7 @@ from core.memoria_evolutiva import (
     clasificar_error_scraping,
     motivo_revalidacion_cuarentena,
     registrar_error_recurrente,
+    registrar_revalidacion_scraper_cuarentena,
 )
 from core import memoria_evolutiva
 from generador import radiografia
@@ -62,6 +63,49 @@ class EvolutionLearningTests(unittest.TestCase):
             motivo_revalidacion_cuarentena(registro, "sha256:engine-v2"),
             "MOTOR_COMPARTIDO_ACTUALIZADO",
         )
+
+    def test_quarantine_revalidation_clears_legacy_skip_marks_and_preserves_terminal_states(self):
+        domain = "dipa.ar"
+        progress = {
+            "scrapers_cuarentena": {
+                domain: {
+                    "motivo": "SIN_MEJORA",
+                    "engine_fingerprint": "sha256:engine-v1",
+                }
+            },
+            "scrapers_cuarentena_historial": [],
+            "scrapers_reparaciones": {
+                domain: {
+                    "fallos_consecutivos": 2,
+                    "cuarentena_recomendada": True,
+                    "pendiente_verificacion": True,
+                }
+            },
+            "scrapers_validados": ["www.dipa.ar", "supercoco.com.ar"],
+            "saltados": ["DIPA.AR", "farmamix.com.ar"],
+            "completados": ["dipa.ar"],
+            "descartados_triaje": ["dipa.ar", "otro.example"],
+        }
+
+        historico = registrar_revalidacion_scraper_cuarentena(
+            progress,
+            domain,
+            "sha256:engine-v2",
+            "MOTOR_COMPARTIDO_ACTUALIZADO",
+        )
+
+        self.assertIsNotNone(historico)
+        self.assertNotIn(domain, progress["scrapers_cuarentena"])
+        self.assertEqual(progress["scrapers_cuarentena_historial"][-1]["motivo_revalidacion"],
+                         "MOTOR_COMPARTIDO_ACTUALIZADO")
+        self.assertEqual(progress["scrapers_validados"], ["supercoco.com.ar"])
+        self.assertEqual(progress["saltados"], ["farmamix.com.ar"])
+        self.assertEqual(progress["completados"], ["dipa.ar"])
+        self.assertEqual(progress["descartados_triaje"], ["dipa.ar", "otro.example"])
+        repair = progress["scrapers_reparaciones"][domain]
+        self.assertEqual(repair["fallos_consecutivos"], 0)
+        self.assertFalse(repair["cuarentena_recomendada"])
+        self.assertFalse(repair["pendiente_verificacion"])
 
     def test_merge_keeps_existing_platform_patterns(self):
         local = {
