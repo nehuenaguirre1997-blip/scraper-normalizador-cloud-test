@@ -809,6 +809,87 @@ def verificar_contrato_completo_scraper(
     return verificar_validador_ean_gs1_compartido(src, filename=filename)
 
 
+
+def verificar_semillas_muestra_en_codigo(
+    src: str,
+    urls_muestra: List[str],
+    filename: str = "<scraper>",
+) -> Tuple[bool, str]:
+    """Exige que las URLs verificadas estén en una lista recorrida con appendleft."""
+    esperadas = list(dict.fromkeys(
+        str(url or "").strip()
+        for url in (urls_muestra or [])
+        if str(url or "").strip().startswith(("http://", "https://"))
+    ))
+    if not esperadas:
+        return True, "Sin URLs de muestra adicionales para exigir."
+
+    try:
+        tree = ast.parse(src, filename=filename)
+    except SyntaxError as exc:
+        return False, f"SAMPLE_SEEDS_SYNTAX: {exc}"
+
+    nombres_listas: set[str] = set()
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)):
+            continue
+        valor = nodo.value
+        if not isinstance(valor, (ast.List, ast.Tuple)):
+            continue
+        destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+        literales = {
+            elemento.value
+            for elemento in valor.elts
+            if isinstance(elemento, ast.Constant) and isinstance(elemento.value, str)
+        }
+        if not set(esperadas).issubset(literales):
+            continue
+        for destino in destinos:
+            if isinstance(destino, ast.Name):
+                nombres_listas.add(destino.id)
+
+    if not nombres_listas:
+        faltantes = [url for url in esperadas if url not in src]
+        return False, (
+            "SAMPLE_SEEDS_REQUIRED: el scraper debe copiar todas las URLs conocidas "
+            "en una lista literal (por ejemplo, todas_muestras); "
+            f"faltan {len(faltantes)} de {len(esperadas)} URLs verificadas."
+        )
+
+    def nombres_iterados(nodo: ast.AST) -> set[str]:
+        if isinstance(nodo, ast.Name):
+            return {nodo.id}
+        if isinstance(nodo, ast.Call) and nodo.args:
+            fn = nodo.func
+            if isinstance(fn, ast.Name) and fn.id in {"reversed", "iter", "enumerate", "list"}:
+                return nombres_iterados(nodo.args[0])
+        return set()
+
+    sembradas_prioritarias = False
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.For, ast.AsyncFor)):
+            continue
+        if not (nombres_iterados(nodo.iter) & nombres_listas):
+            continue
+        for llamada in ast.walk(nodo):
+            if (
+                isinstance(llamada, ast.Call)
+                and isinstance(llamada.func, ast.Attribute)
+                and llamada.func.attr == "appendleft"
+            ):
+                sembradas_prioritarias = True
+                break
+        if sembradas_prioritarias:
+            break
+
+    if not sembradas_prioritarias:
+        return False, (
+            "SAMPLE_SEEDS_PRIORITY_REQUIRED: todas_muestras debe recorrerse "
+            "y sembrarse con appendleft() antes de sitemaps y navegación."
+        )
+    return True, f"OK: {len(esperadas)} URLs verificadas sembradas prioritariamente."
+
+
 def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
     """Lee el scraper y delega el contrato completo a su validador AST."""
     try:
@@ -996,6 +1077,24 @@ def validar_scraper_en_vivo(
     ok_pag, msg_pag = verificar_soporte_paginacion(ruta_py)
     if not ok_pag:
         return False, msg_pag, [], "", 0
+
+    urls_muestra_conocidas = (
+        contexto_respuesta.get("todas_urls_muestra_conocidas") or []
+        if isinstance(contexto_respuesta, dict) else []
+    )
+    if urls_muestra_conocidas:
+        try:
+            with open(ruta_py, "r", encoding="utf-8") as archivo_scraper:
+                codigo_scraper = archivo_scraper.read()
+        except OSError as exc:
+            return False, f"SAMPLE_SEEDS_READ_ERROR: {exc}", [], "", 0
+        ok_semillas, msg_semillas = verificar_semillas_muestra_en_codigo(
+            codigo_scraper,
+            urls_muestra_conocidas,
+            filename=ruta_py,
+        )
+        if not ok_semillas:
+            return False, msg_semillas, [], "", 0
 
     try:
         spec = importlib.util.spec_from_file_location("scraper_test_mod", ruta_py)
