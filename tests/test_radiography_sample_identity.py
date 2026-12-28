@@ -407,9 +407,7 @@ class RadiographySampleIdentityTests(unittest.TestCase):
              "@id":"#product-snippet-id","name":"LAS PERDICES MALBEC 750CC",
              "gtin13":"7798123970098",
              "brand":{"@type":"Brand","name":"LAS PERDICES"},
-             "offers":{"@type":"Offer","price":"6650",
-                       "url":"https://cordoba.dipa.ar/tintos/"
-                             "49103-las-perdices-malbec-750-cc-7798123970098.html"}}
+             "offers":{"@type":"Offer","price":"6650","url":"https://cordoba.dipa.ar/tintos/49103-las-perdices-malbec-750-cc-7798123970098.html"}}
           </script>
         </head><body><h1>LAS PERDICES MALBEC 750CC</h1></body></html>
         """
