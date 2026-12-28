@@ -42,6 +42,7 @@ from core.memoria_evolutiva import (
     respaldar_todos_los_estados_cloud,
 )
 from core.procesos import (
+    GRACIA_CIERRE_SCRAPER_SEG,
     activar_modo_cierre,
     auditar_scrapers_archivados,
     detener_todos_los_scrapers,
@@ -214,8 +215,10 @@ def _reencolar_activos_antes_de_cerrar() -> int:
     return len(activos)
 
 
-def _detener_scrapers_con_timeout(timeout_seg: float = 10.0) -> int:
-    """Ejecuta detener_todos_los_scrapers() sin permitir que un subproceso colgado bloquee el cierre."""
+def _detener_scrapers_con_timeout(timeout_seg: float | None = None) -> int:
+    """Espera el plazo de SIGTERM del runner más margen para cerrar el grupo."""
+    if timeout_seg is None:
+        timeout_seg = GRACIA_CIERRE_SCRAPER_SEG + 10.0
     resultado = [0]
 
     def _tarea_detener() -> None:
@@ -261,7 +264,7 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
 
         activos_antes_cierre = len(obtener_scrapers_activos())
         registrar_log("[CIERRE LIMPIO][2/5] Deteniendo scrapers; no se permiten nuevos lanzamientos...")
-        detenidos = _detener_scrapers_con_timeout(timeout_seg=10.0)
+        detenidos = _detener_scrapers_con_timeout()
 
         registrar_log("[CIERRE LIMPIO][3/5] Sincronizando SQLite a Supabase sin rotaciones...")
         subidas = sincronizar_todas_las_dbs(permitir_rotacion=False)
