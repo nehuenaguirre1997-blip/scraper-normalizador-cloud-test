@@ -368,7 +368,7 @@ class RadiographySampleIdentityTests(unittest.TestCase):
     def test_generator_prompt_requires_all_known_samples_before_navigation(self):
         self.assertIn("todas_urls_muestra_conocidas", REGLAS_SCRAPER_PROMPT)
         self.assertIn("No reduzcas la lista a seis URLs", REGLAS_SCRAPER_PROMPT)
-        self.assertIn("antes de sembrar todas las muestras", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("Solo después de sembrar todas las muestras", REGLAS_SCRAPER_PROMPT)
 
 
 if __name__ == "__main__":
