@@ -209,7 +209,7 @@ def _recorrer_productos_jsonld(valor: Any):
     if es_producto:
         yield valor
 
-    for clave in ("@graph", "mainEntity", "hasVariant", "itemListElement"):
+    for clave in ("@graph", "mainEntity", "hasVariant", "itemListElement", "offers", "itemOffered"):
         hijo = valor.get(clave)
         if isinstance(hijo, (dict, list)):
             yield from _recorrer_productos_jsonld(hijo)
@@ -232,6 +232,112 @@ def _gtins_de_nodo_producto(nodo: Dict[str, Any]) -> set[str]:
                     codigos.add(limpio)
     return codigos
 
+
+
+def _host_producto_normalizado(url: str) -> str:
+    host = (urlparse(str(url or "")).hostname or "").lower().rstrip(".")
+    return host[4:] if host.startswith("www.") else host
+
+
+def _url_jsonld_coincide_con_pagina(url_producto: Any, url_pagina: str) -> bool:
+    if not url_producto:
+        return False
+    try:
+        url_resuelta = urljoin(url_pagina, str(url_producto))
+        host_pagina = _host_producto_normalizado(url_pagina)
+        host_producto = _host_producto_normalizado(url_resuelta)
+        return bool(
+            host_pagina
+            and host_producto
+            and host_pagina == host_producto
+            and _normalizar_ruta_producto(url_resuelta)
+            == _normalizar_ruta_producto(url_pagina)
+        )
+    except Exception:
+        return False
+
+
+def _valor_texto_jsonld(valor: Any, max_len: int = 180) -> str:
+    if isinstance(valor, dict):
+        valor = valor.get("name") or valor.get("@id") or valor.get("url") or ""
+    elif isinstance(valor, list):
+        valor = next((x for x in valor if isinstance(x, (str, int))), "")
+    return _compactar_espacios(str(valor or ""))[:max_len]
+
+
+def _extraer_contexto_productos_jsonld(
+    soup: BeautifulSoup,
+    url_pagina: str,
+    titulo_pagina: str = "",
+    max_productos: int = 24,
+) -> Dict[str, Any]:
+    """Extrae todos los nodos Product como evidencia compacta, sin truncar el JSON-LD antes de identificar el producto."""
+    productos: List[Dict[str, Any]] = []
+    vistos = set()
+    total = 0
+    max_incluir = max(1, int(max_productos))
+
+    for indice_script, script in enumerate(
+        soup.find_all("script", attrs={"type": re.compile(r"ld\\+json", re.I)}),
+        start=1,
+    ):
+        texto = script.string or script.get_text() or ""
+        if not texto.strip():
+            continue
+        try:
+            datos = json.loads(texto)
+        except Exception:
+            continue
+
+        for producto in _recorrer_productos_jsonld(datos):
+            nombre = _valor_texto_jsonld(producto.get("name"))
+            urls = [
+                _valor_texto_jsonld(producto.get("url")),
+                _valor_texto_jsonld(producto.get("@id")),
+            ]
+            urls = [u for u in urls if u]
+            gtins = sorted(_gtins_de_nodo_producto(producto))
+            clave = (
+                _normalizar_texto_producto(nombre),
+                tuple(urls),
+                tuple(gtins),
+            )
+            if clave in vistos:
+                continue
+            vistos.add(clave)
+            total += 1
+
+            url_coincide = any(
+                _url_jsonld_coincide_con_pagina(valor, url_pagina)
+                for valor in urls
+            )
+            nombre_coincide = bool(
+                nombre and titulo_pagina
+                and _coincide_producto_con_titulo(nombre, titulo_pagina)
+            )
+            marca = _valor_texto_jsonld(producto.get("brand"), max_len=100)
+            resumen = {
+                "indice_script": indice_script,
+                "indice_producto": total,
+                "nombre": nombre,
+                "url": urls[0] if urls else "",
+                "id": urls[1] if len(urls) > 1 else "",
+                "gtins": gtins[:12],
+                "marca": marca,
+                "sku": _valor_texto_jsonld(producto.get("sku"), max_len=80),
+                "url_coincide_pagina": url_coincide,
+                "nombre_coincide_h1": nombre_coincide,
+                "candidato_producto_principal": bool(url_coincide or nombre_coincide),
+            }
+            if len(productos) < max_incluir:
+                productos.append(resumen)
+
+    return {
+        "total_productos_detectados": total,
+        "productos_incluidos": len(productos),
+        "productos_omitidos_por_limite": max(0, total - len(productos)),
+        "productos": productos,
+    }
 
 
 def _es_bloque_recomendado(nodo: Any) -> bool:
@@ -539,6 +645,12 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
 
     h1_list = [_compactar_espacios(h.get_text(" ", strip=True)) for h in soup.find_all("h1")[:2]]
 
+    contexto_productos_jsonld = _extraer_contexto_productos_jsonld(
+        soup,
+        url_muestra,
+        h1_list[0] if h1_list else str(primera.get("producto") or ""),
+    )
+
     candidatos_nodos: List[Tuple[int, str]] = []
     for el in soup.find_all(lambda t: t.name in ("span", "div", "p", "li", "td", "dd", "a", "img")):
         firma = (
@@ -603,6 +715,7 @@ def extraer_radiografia_pagina(tienda: Dict[str, Any]) -> Tuple[str, str, Dict[s
         "h1": h1_list,
         "meta_tags": metas,
         "json_ld_blocks": json_ld_list,
+        "json_ld_productos_contexto": contexto_productos_jsonld,
         "breadcrumbs_html": breadcrumbs_html,
         "nodos_marca_ean_html": nodos_clave,
         "contexto_codigo_alrededor_ean": ventanas_ean,
