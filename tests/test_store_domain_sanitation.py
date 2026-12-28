@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 from core import mercados
 from core import memoria_evolutiva
+from core import procesos
 from generador import triaje
 
 
@@ -70,6 +71,23 @@ class StrictStoreHostTests(unittest.TestCase):
             {"schema_version": 1, "dominios": {}},
         )
         self.assertEqual(set(mapa["dominios"]), {"tienda.com.ar"})
+
+
+class RestoredScraperDomainInferenceTests(unittest.TestCase):
+    def test_domain_map_infers_restored_scraper_from_static_url(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            scraper_path = os.path.join(tmp, "scraper_mi_tienda_com_ar.py")
+            with open(scraper_path, "w", encoding="utf-8") as file:
+                file.write('BASE_URL = "https://mi-tienda.com.ar/"\\n')
+
+            with (
+                patch.object(procesos, "OUT_DIR", tmp),
+                patch.object(procesos, "PROGRESO_FILE", os.path.join(tmp, "progreso.json")),
+                patch.object(procesos, "REPORTE_FILE", os.path.join(tmp, "reporte.json")),
+            ):
+                mapa = procesos.construir_mapa_slug_a_dominio()
+
+        self.assertEqual(mapa["mi_tienda_com_ar"], "mi-tienda.com.ar")
 
 
 class StoreInputSanitationTests(unittest.TestCase):
