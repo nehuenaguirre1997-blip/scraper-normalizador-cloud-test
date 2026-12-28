@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T14:23:45.132654+00:00",
-  "total_eans_buscados": 44598,
-  "total_urls_candidatas_visitadas": 185765,
-  "total_urls_con_ean_verificado": 17075,
+  "updated_at": "2026-12-28T14:37:16.675111+00:00",
+  "total_eans_buscados": 44636,
+  "total_urls_candidatas_visitadas": 185897,
+  "total_urls_con_ean_verificado": 17076,
   "total_tiendas_distintas": 1782,
   "total_urls_en_revision": 173,
   "total_urls_descartadas": 1756,
@@ -107621,7 +107621,7 @@
     {
       "dominio": "silbermarket.com.ar",
       "plataforma": "VTEX",
-      "cantidad_urls_verificadas": 110,
+      "cantidad_urls_verificadas": 111,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -109822,6 +109822,27 @@
           ],
           "evidencia_ean": {
             "7891150045484": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://silbermarket.com.ar/producto/7891000244074",
+          "ean": "7891000244074",
+          "eans_asociados": [
+            "7891000244074"
+          ],
+          "producto": "Alimento Para Gato Humedo Cat Chow Adulto Pollo 85gr",
+          "rubro": "Mascotas > Alimento para Gatos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7891000244074": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -1002390,6 +1002411,47 @@
         "7798001562872": {
           "method": "product_page_visible_ean",
           "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://silbermarket.com.ar/producto/7891000244074",
+      "dominio": "silbermarket.com.ar",
+      "dominio_raiz": "silbermarket.com.ar",
+      "ean_buscado": "7891000244074",
+      "producto_referencia": "Alimento Para Gato Humedo Cat Chow Adulto Pollo 85gr",
+      "rubro": "Mascotas > Alimento para Gatos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "VTEX",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7891000244074"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7891000244074",
+          "producto": "Alimento Para Gato Humedo Cat Chow Adulto Pollo 85gr",
+          "rubro": "Mascotas > Alimento para Gatos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7891000244074": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
         }
       }
     }
