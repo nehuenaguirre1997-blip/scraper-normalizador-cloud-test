@@ -37,7 +37,6 @@ def producto(**overrides):
 
 def nueva_conexion(con_sync=True):
     conn = sqlite3.connect(":memory:")
-conn.execute("CREATE TABLE productos (ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, precio REAL, url TEXT, scraped_at TEXT)")
     sync = ", sincronizado_supabase INTEGER NOT NULL DEFAULT 0" if con_sync else ""
     conn.execute(
         f"""
