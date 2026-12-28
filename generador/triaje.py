@@ -431,6 +431,24 @@ def obtener_pendientes_ordenadas(
             if not fingerprint_evento or fingerprint_evento != fingerprint_reparacion:
                 continue
 
+            # La marca legacy se limpia una sola vez por evento de revalidación.
+            # Si el scraper vuelve a fallar y se agrega otra vez a "saltados", no
+            # debe desbloquearse en cada vuelta del triaje con el mismo evento.
+            consumida_en = str(
+                reparacion.get("revalidacion_historica_consumida_en") or ""
+            )
+            fingerprint_consumido = str(
+                reparacion.get("revalidacion_historica_consumida_fingerprint") or ""
+            )
+            if (
+                consumida_en == fecha_evento
+                and fingerprint_consumido == fingerprint_evento
+            ):
+                continue
+
+            reparacion["revalidacion_historica_consumida_en"] = fecha_evento
+            reparacion["revalidacion_historica_consumida_fingerprint"] = fingerprint_evento
+
             for clave_lista in ("scrapers_validados", "saltados"):
                 valores = progreso.get(clave_lista)
                 if isinstance(valores, list):
