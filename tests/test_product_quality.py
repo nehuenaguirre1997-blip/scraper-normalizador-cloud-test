@@ -464,11 +464,13 @@ class GeneratedScraperPromptEanReferenceTests(unittest.TestCase):
         self.assertIn("EAN_URL_REFERENCIA_CONTEXTUAL", REGLAS_SCRAPER_PROMPT)
         self.assertIn("ean_ref_contextual_producto=true", REGLAS_SCRAPER_PROMPT)
         self.assertIn("url_muestra_1", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_SCRAPER_PROMPT)
 
     def test_repair_prompt_preserves_contextual_gtin_from_sample_url(self):
         self.assertIn("EAN_URL_REFERENCIA_CONTEXTUAL", REGLAS_REPARACION_SCRAPER_PROMPT)
         self.assertIn("ean_ref_contextual_producto=true", REGLAS_REPARACION_SCRAPER_PROMPT)
         self.assertIn("url_muestra_1", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_REPARACION_SCRAPER_PROMPT)
 
 
 if __name__ == "__main__":
