@@ -428,5 +428,57 @@ class RadiographySampleIdentityTests(unittest.TestCase):
         self.assertTrue(producto["url_coincide_pagina"])
         self.assertTrue(producto["nombre_coincide_h1"])
 
+
+    def test_farmaciasnatal_product_gtin_is_not_taken_from_related_jsonld_nodes(self):
+        url = "https://farmaciasnatal.com.ar/productos/7509546686042/"
+        ean_producto = "7509546686042"
+        ean_relacionado = "7793100111891"
+        nombre = "Pasta Dental Colgate Carbon activado 90 gr"
+
+        productos = [
+            {
+                "@type": "Product",
+                "name": f"Producto relacionado {i}",
+                "gtin13": f"77931001302{i:02d}",
+                "url": f"https://farmaciasnatal.com.ar/productos/relacionado-{i}/",
+            }
+            for i in range(8)
+        ]
+        productos[0]["gtin13"] = ean_relacionado
+        productos.append({
+            "@type": "Product",
+            "name": nombre,
+            "gtin13": ean_producto,
+            "brand": {"@type": "Brand", "name": "Colgate"},
+        })
+        html = (
+            '<html><head><title>' + nombre + '</title>'
+            '<script type="application/ld+json">'
+            + json.dumps({"@context": "https://schema.org", "@graph": productos})
+            + '</script></head><body><h1>' + nombre + '</h1></body></html>'
+        )
+        soup = BeautifulSoup(html, "html.parser")
+
+        metodo_correcto = radiografia._ean_en_contexto_producto(
+            soup, url, ean_producto, nombre
+        )
+        metodo_relacionado = radiografia._ean_en_contexto_producto(
+            soup, url, ean_relacionado, nombre
+        )
+
+        self.assertEqual(metodo_correcto, "jsonld_nombre_producto")
+        self.assertEqual(metodo_relacionado, "")
+        contexto = radiografia._extraer_contexto_productos_jsonld(
+            soup, url, nombre
+        )
+        self.assertEqual(contexto["total_productos_detectados"], 9)
+        objetivo = next(
+            producto for producto in contexto["productos"]
+            if producto["nombre"] == nombre
+        )
+        self.assertIn(ean_producto, objetivo["gtins"])
+        self.assertEqual(objetivo["marca"], "Colgate")
+        self.assertTrue(objetivo["nombre_coincide_h1"])
+
 if __name__ == "__main__":
     unittest.main()
