@@ -12,6 +12,7 @@ from bs4 import BeautifulSoup
 from config import SENSORES_RADIOGRAFIA_FILE
 from core.memoria_evolutiva import LOCK_ESTADO, _leer_o_hidratar_json
 from core.supabase_sync import guardar_estado_cloud
+from core.validacion_producto import validar_ean_gs1
 
 HEADERS_HTTP = {
     "User-Agent": (
@@ -529,7 +530,8 @@ def seleccionar_urls_muestra_prioritarias(
         url = str(muestra.get("url") or "").strip()
         if not url or url in urls_vistas:
             continue
-        ean = re.sub(r"\D", "", str(muestra.get("ean") or muestra.get("ean_buscado") or ""))
+        ean_crudo = re.sub(r"\D", "", str(muestra.get("ean") or muestra.get("ean_buscado") or ""))
+        ean = validar_ean_gs1(ean_crudo)
         if not ean or ean in eans_vistos:
             continue
         urls.append(url)
