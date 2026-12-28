@@ -16,6 +16,7 @@ from typing import Dict
 from urllib.parse import urlsplit
 
 from config import MAX_PROCESOS_SIMULTANEOS, OUT_DIR, PROGRESO_FILE, REPORTE_FILE
+from core.generation_backoff import limpiar_bloqueo_generacion
 from core.memoria_evolutiva import (
     calcular_fingerprint_motor_scrapers,
     cargar_progreso,
@@ -382,6 +383,12 @@ def _validar_contrato_scraper_actual(
                 flush=True,
             )
             cambio = True
+
+        # La verificación contractual puede tener lugar antes de disponer de
+        # un slot de ejecución. Una migración válida debe liberar el backoff
+        # en ese mismo punto, aunque el lanzamiento quede encolado.
+        if limpiar_bloqueo_generacion(progreso, host):
+            cambio = True
         return True, str(motivo or "OK"), cambio
 
     registro = {
@@ -411,6 +418,21 @@ def _validar_contrato_scraper_actual(
         cambio = True
     bloquear_ejecucion_pendiente()
     return False, registro["reason"], cambio
+
+
+def validar_contrato_scraper_generado(
+    progreso: Dict,
+    dominio: str,
+    ruta_py: str,
+    fingerprint_motor: str | None = None,
+) -> tuple[bool, str, bool]:
+    """Revalida el contrato AST del scraper nuevo antes de promoverlo/encolarlo."""
+    return _validar_contrato_scraper_actual(
+        progreso,
+        dominio,
+        ruta_py,
+        fingerprint_motor=fingerprint_motor,
+    )
 
 
 def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:

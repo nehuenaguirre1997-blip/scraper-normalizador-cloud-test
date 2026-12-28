@@ -7,6 +7,7 @@ from core.validacion_producto import (
     parsear_precio_localizado,
     validar_lote_normalizado,
     validar_producto_catalogo,
+    validar_ean_gs1,
 )
 from generador.sintetizador import REGLAS_SCRAPER_PROMPT
 from supervisor.reparador import REGLAS_REPARACION_SCRAPER_PROMPT
@@ -31,6 +32,22 @@ def producto(**overrides):
     }
     base.update(overrides)
     return base
+
+
+class SharedGs1CheckDigitTests(unittest.TestCase):
+    def test_validates_dipa_contextual_gtin_and_rejects_wrong_check_digit(self):
+        self.assertTrue(validar_ean_gs1("7798123970098"))
+        self.assertFalse(validar_ean_gs1("7798123970097"))
+
+    def test_validates_known_gtins_with_right_to_left_weights_3_1(self):
+        self.assertTrue(validar_ean_gs1("4006381333931"))
+        self.assertTrue(validar_ean_gs1("7460123477814"))
+        self.assertFalse(validar_ean_gs1("7460123477815"))
+
+    def test_rejects_invalid_lengths_and_variable_measure_codes(self):
+        for value in ("1234567", "123456789012345", "2012345678905", "22345678"):
+            with self.subTest(value=value):
+                self.assertFalse(validar_ean_gs1(value))
 
 
 class LocalizedPriceParsingTests(unittest.TestCase):
@@ -131,6 +148,37 @@ class DeterministicProductQualityTests(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("CAT1_CONTIENE_EAN", motivos)
         self.assertIn("CAT2_CONTIENE_EAN", motivos)
+
+
+    def test_rejects_numeric_only_brand_as_non_commercial(self):
+        ok, motivos = validar_producto_catalogo(producto(marca="53"))
+        self.assertFalse(ok)
+        self.assertIn("MARCA_SOLO_NUMERICA_NO_COMERCIAL", motivos)
+
+    def test_rejects_identical_parent_and_child_categories(self):
+        ok, motivos = validar_producto_catalogo(
+            producto(cat1="FIESTA!", cat2="FIESTA!")
+        )
+        self.assertFalse(ok)
+        self.assertIn("CAT1_CAT2_DUPLICADAS", motivos)
+
+    def test_rejects_generic_rubro_as_product_name(self):
+        for nombre in ("ARROZ", "ALMACEN", "BEBIDAS", "LIMPIEZA", "AZÚCAR Y EDULCORANTE"):
+            with self.subTest(nombre=nombre):
+                ok, motivos = validar_producto_catalogo(producto(nombre=nombre))
+                self.assertFalse(ok)
+                self.assertIn("NOMBRE_ES_CATEGORIA_GENERICA", motivos)
+
+    def test_accepts_specific_arroz_product_title(self):
+        ok, motivos = validar_producto_catalogo(
+            producto(
+                nombre="Arroz Gallo preparado con vegetales 240 g",
+                marca="Gallo",
+                cat1="Almacén",
+                cat2="Arroces preparados",
+            )
+        )
+        self.assertTrue(ok, motivos)
 
     def test_rejects_navigation_breadcrumb_as_category(self):
         ok, motivos = validar_producto_catalogo(producto(cat1="Marcas", cat2="Kurecolor"))
@@ -440,6 +488,36 @@ class GtinEquivalentRepresentationTests(unittest.TestCase):
             normalizar_gtin_gs1_equivalente(ean_b),
         )
 
+
+
+class GeneratedScraperPromptEanReferenceTests(unittest.TestCase):
+    def test_generation_prompt_prioritizes_contextual_gtin_from_sample_url(self):
+        self.assertIn("EAN_URL_REFERENCIA_CONTEXTUAL", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("ean_ref_contextual_producto=true", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("url_muestra_1", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_SCRAPER_PROMPT)
+
+    def test_repair_prompt_preserves_contextual_gtin_from_sample_url(self):
+        self.assertIn("EAN_URL_REFERENCIA_CONTEXTUAL", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("ean_ref_contextual_producto=true", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("url_muestra_1", REGLAS_REPARACION_SCRAPER_PROMPT)
+        self.assertIn("validar_ean_gs1", REGLAS_REPARACION_SCRAPER_PROMPT)
+
+
+    def test_generation_and_repair_prompts_forbid_global_category_menus_and_cat1_duplication(self):
+        for prompt in (REGLAS_SCRAPER_PROMPT, REGLAS_REPARACION_SCRAPER_PROMPT):
+            with self.subTest(prompt=prompt[:40]):
+                self.assertIn(".cbp-category-tree", prompt)
+                self.assertIn("nunca duplicar", prompt.lower())
+                self.assertIn("padre-hijo", prompt.lower())
+                self.assertIn("categorías hermanas", prompt.lower())
+
+    def test_generation_and_repair_prompts_require_product_specific_names(self):
+        for prompt in (REGLAS_SCRAPER_PROMPT, REGLAS_REPARACION_SCRAPER_PROMPT):
+            with self.subTest(prompt=prompt[:40]):
+                self.assertIn("Product.name", prompt)
+                self.assertIn("H1", prompt)
+                self.assertIn("nombre de producto", prompt.lower())
 
 
 if __name__ == "__main__":

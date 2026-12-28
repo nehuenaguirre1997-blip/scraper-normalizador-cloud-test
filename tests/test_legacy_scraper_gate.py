@@ -263,5 +263,92 @@ class LegacyScraperContractGateTests(unittest.TestCase):
             save.assert_called_once()
 
 
+    def test_successful_generated_scraper_clears_migration_and_generation_backoff_before_slot_check(self):
+        domain = "store.example.com.ar"
+        progress = {
+            "scrapers_migracion_contrato": {
+                domain: {
+                    "status": "PENDING_MIGRATION",
+                    "reason": "QUEUE_DEDUP_REQUIRED",
+                    "code_sha256": "old-code-sha",
+                    "engine_fingerprint": "sha256:engine-v-current",
+                }
+            },
+            "scrapers_migracion_historial": [],
+            "scrapers_generacion_bloqueadas": {
+                domain: {
+                    "engine_fingerprint": "sha256:engine-v-current",
+                    "fallos_consecutivos": 2,
+                    "reintentar_despues": "2099-01-01T00:00:00Z",
+                }
+            },
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._script(directory, domain, "# newly generated and smoke-tested scraper\n")
+            with patch.object(
+                procesos,
+                "calcular_fingerprint_motor_scrapers",
+                return_value="sha256:engine-v-current",
+            ), patch(
+                "generador.validador.verificar_soporte_paginacion",
+                return_value=(True, "OK"),
+            ) as validate:
+                valid, reason, changed = procesos.validar_contrato_scraper_generado(
+                    progress, domain, path
+                )
+
+        self.assertTrue(valid, reason)
+        self.assertTrue(changed)
+        validate.assert_called_once_with(path)
+        self.assertNotIn(domain, progress["scrapers_migracion_contrato"])
+        self.assertNotIn(domain, progress["scrapers_generacion_bloqueadas"])
+        self.assertEqual(
+            progress["scrapers_migracion_historial"][-1]["evento"],
+            "REVALIDATED",
+        )
+
+    def test_generated_scraper_revalidation_is_fail_closed(self):
+        domain = "store.example.com.ar"
+        progress = {
+            "scrapers_migracion_contrato": {
+                domain: {
+                    "status": "PENDING_MIGRATION",
+                    "reason": "QUEUE_DEDUP_REQUIRED",
+                    "code_sha256": "old-code-sha",
+                    "engine_fingerprint": "sha256:engine-v-current",
+                }
+            },
+            "scrapers_generacion_bloqueadas": {
+                domain: {
+                    "engine_fingerprint": "sha256:engine-v-current",
+                    "fallos_consecutivos": 1,
+                    "reintentar_despues": "2099-01-01T00:00:00Z",
+                }
+            },
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            path = self._script(directory, domain, "# still broken legacy-compatible source\n")
+            with patch.object(
+                procesos,
+                "calcular_fingerprint_motor_scrapers",
+                return_value="sha256:engine-v-current",
+            ), patch(
+                "generador.validador.verificar_soporte_paginacion",
+                return_value=(False, "QUEUE_DEDUP_REQUIRED"),
+            ):
+                valid, reason, changed = procesos.validar_contrato_scraper_generado(
+                    progress, domain, path
+                )
+
+        self.assertFalse(valid)
+        self.assertIn("QUEUE_DEDUP_REQUIRED", reason)
+        self.assertTrue(changed)
+        self.assertEqual(
+            progress["scrapers_migracion_contrato"][domain]["status"],
+            "PENDING_MIGRATION",
+        )
+        self.assertIn(domain, progress["scrapers_generacion_bloqueadas"])
+
+
 if __name__ == "__main__":
     unittest.main()
