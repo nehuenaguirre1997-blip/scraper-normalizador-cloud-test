@@ -192,10 +192,20 @@ def diagnosticar_terminales(
             if isinstance(visitadas_inicio, int) and visitadas >= 0 else rendimiento.get("urls_delta")
         )
         guardadas_log = progreso_scraper.get("guardadas")
-        productos_validos_delta = stats.get("productos_ingesta_validos_nuevos")
-        if not isinstance(productos_validos_delta, int):
-            productos_validos_delta = rendimiento.get("productos_validos_delta")
-        if not isinstance(productos_validos_delta, int):
+        # The rowid inspection counts only rows newly inserted into SQLite.
+        # It cannot see valid products that were UPDATED or UNCHANGED by this
+        # attempt. Prefer the attempt-level quality metric (which includes the
+        # product-change ledger) and use the rowid count only when it is unknown.
+        productos_validos_delta = rendimiento.get("productos_validos_delta")
+        if (
+            not isinstance(productos_validos_delta, int)
+            or isinstance(productos_validos_delta, bool)
+        ):
+            productos_validos_delta = stats.get("productos_ingesta_validos_nuevos")
+        if (
+            not isinstance(productos_validos_delta, int)
+            or isinstance(productos_validos_delta, bool)
+        ):
             productos_validos_delta = None
         http = telemetria.get("http") or {}
         requests_http = int(http.get("requests") or 0)
