@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import ast
 import hashlib
 import json
 import os
@@ -12,6 +13,7 @@ import time
 import uuid
 from datetime import datetime, timezone
 from typing import Dict
+from urllib.parse import urlsplit
 
 from config import MAX_PROCESOS_SIMULTANEOS, OUT_DIR, PROGRESO_FILE, REPORTE_FILE
 from core.memoria_evolutiva import (
@@ -57,6 +59,67 @@ def quitar_www(dominio: str) -> str:
 
 def slug_dominio(dominio: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", quitar_www(dominio)).strip("_")
+
+
+
+
+def _dominio_desde_slug_host(host: str, slug_archivo: str) -> str:
+    """Devuelve el sufijo del host que coincide con el slug del archivo."""
+    host_limpio = quitar_www(str(host or "").strip().lower()).strip(".")
+    slug_objetivo = str(slug_archivo or "").strip("_").lower()
+    if not host_limpio or not slug_objetivo:
+        return ""
+
+    etiquetas = [parte for parte in host_limpio.split(".") if parte]
+    slug_compacto = re.sub(r"[^a-z0-9]", "", slug_objetivo)
+    # Evaluar sufijos de dos o más etiquetas: evita asignar dominios locales,
+    # TLDs aislados o hosts genéricos que no identifican un sitio.
+    for inicio in range(max(0, len(etiquetas) - 1)):
+        candidato = ".".join(etiquetas[inicio:])
+        slug_candidato = slug_dominio(candidato)
+        compacto_candidato = re.sub(r"[^a-z0-9]", "", slug_candidato)
+        if slug_candidato == slug_objetivo or compacto_candidato == slug_compacto:
+            return candidato
+    return ""
+
+
+def _inferir_dominio_desde_codigo(ruta_py: str, slug_archivo: str) -> str:
+    """Infer a scraper host only from a unique static URL matching its filename.
+
+    The AST reader never executes scraper code. URL literals must contain a
+    hostname whose normalized registrable suffix matches the filename slug.
+    Ambiguous or dynamically assembled hosts fail closed and remain unmapped.
+    """
+    try:
+        with open(ruta_py, "r", encoding="utf-8", errors="replace") as archivo:
+            arbol = ast.parse(archivo.read(), filename=str(ruta_py))
+    except (OSError, SyntaxError, ValueError):
+        return ""
+
+    dominios = set()
+    patron_url = re.compile(r"""https?://[^\s'"<>]+""", re.IGNORECASE)
+    for nodo in ast.walk(arbol):
+        valores = []
+        if isinstance(nodo, ast.Constant) and isinstance(nodo.value, str):
+            valores.append(nodo.value)
+        elif isinstance(nodo, ast.JoinedStr):
+            valores.extend(
+                valor.value for valor in nodo.values
+                if isinstance(valor, ast.Constant) and isinstance(valor.value, str)
+            )
+        for valor in valores:
+            for coincidencia in patron_url.findall(valor):
+                url = coincidencia.rstrip(".,;:)]}")
+                try:
+                    hostname = urlsplit(url).hostname or ""
+                except ValueError:
+                    continue
+                dominio = _dominio_desde_slug_host(hostname, slug_archivo)
+                if dominio:
+                    dominios.add(dominio)
+                    if len(dominios) > 1:
+                        return ""
+    return next(iter(dominios)) if len(dominios) == 1 else ""
 
 
 def _pid_vivo(pid: int) -> bool:
@@ -451,7 +514,16 @@ def auditar_scrapers_archivados(limite_archivos: int = 150) -> Dict[str, int]:
             codigo_sha = digest.hexdigest()
         except OSError:
             codigo_sha = ""
-        dominio = dominios_por_slug.get(nombre[len("scraper_"):-3], "")
+        slug_archivo = nombre[len("scraper_"):-3]
+        dominio = dominios_por_slug.get(slug_archivo, "")
+        if not dominio:
+            # A legacy archive can be missing from both domain maps while its
+            # own source still declares one unambiguous static URL base. Resolve
+            # that identity without executing it or assigning a market.
+            dominio = _inferir_dominio_desde_codigo(ruta, slug_archivo)
+            if dominio:
+                dominios_por_slug[slug_archivo] = dominio
+                fuente_por_slug[slug_archivo] = "url_base_codigo"
         hashes_actuales[nombre] = codigo_sha
         dominios_archivo[nombre] = dominio
 
