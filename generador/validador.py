@@ -794,11 +794,11 @@ def verificar_contrato_completo_scraper(
     src: str,
     filename: str = "<scraper>",
 ) -> Tuple[bool, str]:
-    """Aplica un único contrato a generación, reparación y ejecución.
+    """Aplica el contrato común de cola, SQLite y validación GS1 a los scrapers.
 
-    El orden mantiene primero los errores de cola/paginación y después valida
-    el almacenamiento SQLite compartido. Ningún consumidor puede omitir una
-    de las dos barreras.
+    Un scraper solo queda homologado si prioriza/consume la cola compartida,
+    persiste mediante el almacén SQLite con commits por URL y delega el dígito
+    verificador GS1 al helper común del proyecto.
     """
     ok, motivo = verificar_codigo_soporte_paginacion(src, filename=filename)
     if not ok:
