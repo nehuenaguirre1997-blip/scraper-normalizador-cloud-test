@@ -149,6 +149,37 @@ class DeterministicProductQualityTests(unittest.TestCase):
         self.assertIn("CAT1_CONTIENE_EAN", motivos)
         self.assertIn("CAT2_CONTIENE_EAN", motivos)
 
+
+    def test_rejects_numeric_only_brand_as_non_commercial(self):
+        ok, motivos = validar_producto_catalogo(producto(marca="53"))
+        self.assertFalse(ok)
+        self.assertIn("MARCA_SOLO_NUMERICA_NO_COMERCIAL", motivos)
+
+    def test_rejects_identical_parent_and_child_categories(self):
+        ok, motivos = validar_producto_catalogo(
+            producto(cat1="FIESTA!", cat2="FIESTA!")
+        )
+        self.assertFalse(ok)
+        self.assertIn("CAT1_CAT2_DUPLICADAS", motivos)
+
+    def test_rejects_generic_rubro_as_product_name(self):
+        for nombre in ("ARROZ", "ALMACEN", "BEBIDAS", "LIMPIEZA", "AZÚCAR Y EDULCORANTE"):
+            with self.subTest(nombre=nombre):
+                ok, motivos = validar_producto_catalogo(producto(nombre=nombre))
+                self.assertFalse(ok)
+                self.assertIn("NOMBRE_ES_CATEGORIA_GENERICA", motivos)
+
+    def test_accepts_specific_arroz_product_title(self):
+        ok, motivos = validar_producto_catalogo(
+            producto(
+                nombre="Arroz Gallo preparado con vegetales 240 g",
+                marca="Gallo",
+                cat1="Almacén",
+                cat2="Arroces preparados",
+            )
+        )
+        self.assertTrue(ok, motivos)
+
     def test_rejects_navigation_breadcrumb_as_category(self):
         ok, motivos = validar_producto_catalogo(producto(cat1="Marcas", cat2="Kurecolor"))
         self.assertFalse(ok)
