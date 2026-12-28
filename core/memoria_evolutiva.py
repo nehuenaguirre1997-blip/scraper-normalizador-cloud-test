@@ -161,6 +161,21 @@ def registrar_revalidacion_scraper_cuarentena(
     reparacion["revalidacion_motor_fingerprint"] = fingerprint_actual
     reparacion["revalidacion_motor_en"] = ahora
     reparacion["ultimo_resultado"] = "REVALIDACION_MOTOR"
+
+    # La revalidación puede ejecutarse desde el encolador del supervisor o
+    # desde el triaje. Ambos caminos deben liberar las marcas heredadas para
+    # que el dominio no quede omitido después de quitar la cuarentena.
+    # Los estados terminales (completados/descartados) se conservan.
+    for clave_lista in ("scrapers_validados", "saltados"):
+        valores = progreso.get(clave_lista)
+        if isinstance(valores, list):
+            filtrados = [
+                valor for valor in valores
+                if str(valor or "").strip().lower().removeprefix("www.") != host
+            ]
+            if filtrados != valores:
+                progreso[clave_lista] = filtrados
+
     return historico
 
 
