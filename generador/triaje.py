@@ -8,7 +8,13 @@ from typing import Any, Dict, List, Tuple
 from urllib.parse import urlparse
 
 from config import REPORTE_FILE, VTEX_ARCHIVE_FILE
-from core.memoria_evolutiva import cargar_progreso, guardar_progreso
+from core.memoria_evolutiva import (
+    calcular_fingerprint_motor_scrapers,
+    cargar_progreso,
+    guardar_progreso,
+    motivo_revalidacion_cuarentena,
+    registrar_revalidacion_scraper_cuarentena,
+)
 from core.procesos import quitar_www
 from core.supabase_sync import cargar_estado_cloud, guardar_estado_cloud
 from core.mercados import (
@@ -307,6 +313,58 @@ def obtener_pendientes_ordenadas(
     memoria: Dict[str, Any],
 ) -> List[Tuple[int, str, Dict[str, Any]]]:
     progreso = cargar_progreso()
+    cambio_prog = False
+    dominios_revalidados: set[str] = set()
+
+    # Reabrir cuarentenas solo cuando cambió el motor compartido o expiró la
+    # cuarentena legacy. La decisión deja historial y no salta estados
+    # terminales como completados o descartados del triaje.
+    cuarentenas = progreso.get("scrapers_cuarentena") or {}
+    if isinstance(cuarentenas, dict) and cuarentenas:
+        fingerprint_actual = calcular_fingerprint_motor_scrapers()
+        for dominio_cuarentena, registro in list(cuarentenas.items()):
+            motivo_revalidacion = motivo_revalidacion_cuarentena(
+                registro,
+                fingerprint_actual,
+            )
+            if not motivo_revalidacion:
+                continue
+            historico = registrar_revalidacion_scraper_cuarentena(
+                progreso,
+                dominio_cuarentena,
+                fingerprint_actual,
+                motivo_revalidacion,
+            )
+            if historico is None:
+                continue
+
+            dominio_normalizado = quitar_www(
+                str(dominio_cuarentena or "")
+            ).strip().lower()
+            if not dominio_normalizado:
+                continue
+            dominios_revalidados.add(dominio_normalizado)
+
+            # Quitar marcas históricas que bloquearían la regeneración. La
+            # cuarentena original permanece íntegra en scrapers_cuarentena_historial.
+            for clave_lista in ("scrapers_validados", "saltados"):
+                valores = progreso.get(clave_lista)
+                if isinstance(valores, list):
+                    filtrados = [
+                        valor
+                        for valor in valores
+                        if quitar_www(str(valor or "")).strip().lower()
+                        != dominio_normalizado
+                    ]
+                    if filtrados != valores:
+                        progreso[clave_lista] = filtrados
+            cambio_prog = True
+            print(
+                f"[CUARENTENA REVALIDADA] {dominio_normalizado}: "
+                f"{motivo_revalidacion}; vuelve a ser elegible para triaje.",
+                flush=True,
+            )
+
     # Un scraper validado cuyo contrato actual exige migración no puede
     # ejecutarse todavía. Debe volver al generador para reemplazar el artefacto
     # legacy; si permanece en scrapers_validados, triaje lo excluye para siempre
@@ -333,14 +391,14 @@ def obtener_pendientes_ordenadas(
 
     dominios_validados = normalizar_dominios(
         progreso.get("scrapers_validados", [])
-    ) - dominios_pendientes_migracion
+    ) - dominios_pendientes_migracion - dominios_revalidados
     # "saltados" es una marca heredada sin escritores en el flujo actual.
     # Una migración pendiente explícita debe poder superar esa marca para
     # regenerar el artefacto; descartados/completados/cuarentena siguen siendo
     # estados terminales y no se reabren.
     dominios_saltados_legacy = normalizar_dominios(
         progreso.get("saltados", [])
-    ) - dominios_pendientes_migracion
+    ) - dominios_pendientes_migracion - dominios_revalidados
 
     ya_procesadas = (
         dominios_validados
@@ -353,7 +411,6 @@ def obtener_pendientes_ordenadas(
     cola_revision = progreso.setdefault("cola_revision_mercado", [])
     clasificaciones = progreso.setdefault("mercados_tiendas", {})
     evaluadas: List[Tuple[int, str, Dict[str, Any]]] = []
-    cambio_prog = False
     conteo_mercados = {"AR": 0, "INTERNACIONAL": 0, "UNKNOWN": 0}
     mapa = cargar_mapa_mercados(remoto=True)
 
