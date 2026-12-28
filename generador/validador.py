@@ -321,6 +321,7 @@ def requiere_regeneracion_por_contrato_sqlite(mensaje: str) -> bool:
         or codigo in {
             "SQLITE_DIRECT_PRODUCT_WRITE",
             "SQLITE_COMMIT_REQUIRED",
+            "SQLITE_PRODUCTS_SCHEMA_REQUIRED",
             "EAN_GS1_SHARED_VALIDATOR_REQUIRED",
         }
     )
@@ -385,6 +386,28 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
         )
     ]
 
+    # El almacén compartido no crea la tabla principal; el scraper debe
+    # declarar el esquema antes de inicializarlo. Detectar el DDL en AST evita
+    # gastar smoke-tests en bases SQLite vacías.
+    llamada_almacen = next(
+        nodo for nodo in ast.walk(tree)
+        if (
+            isinstance(nodo, ast.Call)
+            and isinstance(nodo.func, ast.Name)
+            and nodo.func.id in aliases
+        )
+    )
+    conexion_almacen = (
+        llamada_almacen.args[0].id
+        if llamada_almacen.args and isinstance(llamada_almacen.args[0], ast.Name)
+        else ""
+    )
+    if not conexion_almacen:
+        return False, (
+            "SQLITE_PRODUCTS_SCHEMA_REQUIRED: inicializar AlmacenProductosSQLite "
+            "con la conexión SQLite que crea la tabla productos."
+        )
+
     # El almacén compartido no confirma transacciones. La prueba en vivo puede
     # terminar el proceso al alcanzar la muestra mínima: cada URL debe confirmar
     # sus escrituras antes de pasar a la siguiente.
@@ -435,6 +458,111 @@ def verificar_almacen_productos_sqlite(src: str, filename: str = "<scraper>") ->
                 )
                 if es_connect:
                     conexiones_sqlite.update(_nombres_destino_ast(item.optional_vars))
+
+    # Aceptar DDL ejecutado por la conexión o por un cursor creado desde ella.
+    cursores_conexion: set[str] = set()
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)) or not isinstance(nodo.value, ast.Call):
+            continue
+        llamada = nodo.value
+        if (
+            isinstance(llamada.func, ast.Attribute)
+            and llamada.func.attr == "cursor"
+            and isinstance(llamada.func.value, ast.Name)
+            and llamada.func.value.id == conexion_almacen
+        ):
+            destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+            for destino in destinos:
+                cursores_conexion.update(_nombres_destino_ast(destino))
+
+    sql_constantes: dict[str, str] = {}
+    for nodo in ast.walk(tree):
+        if not isinstance(nodo, (ast.Assign, ast.AnnAssign)):
+            continue
+        valor = nodo.value
+        texto = ""
+        if isinstance(valor, ast.Constant) and isinstance(valor.value, str):
+            texto = valor.value
+        elif isinstance(valor, ast.JoinedStr) and all(
+            isinstance(parte, ast.Constant) and isinstance(parte.value, str)
+            for parte in valor.values
+        ):
+            texto = "".join(parte.value for parte in valor.values)
+        if texto:
+            destinos = nodo.targets if isinstance(nodo, ast.Assign) else [nodo.target]
+            for destino in destinos:
+                if isinstance(destino, ast.Name):
+                    sql_constantes[destino.id] = texto
+
+    def obtener_sql_estatico(argumento: ast.AST) -> str:
+        if isinstance(argumento, ast.Constant) and isinstance(argumento.value, str):
+            return argumento.value
+        if isinstance(argumento, ast.JoinedStr) and all(
+            isinstance(parte, ast.Constant) and isinstance(parte.value, str)
+            for parte in argumento.values
+        ):
+            return "".join(parte.value for parte in argumento.values)
+        if isinstance(argumento, ast.Name):
+            return sql_constantes.get(argumento.id, "")
+        return ""
+
+    def tiene_esquema_productos(sql: str) -> bool:
+        coincidencia = re.search(
+            r"CREATE\\s+TABLE\\s+(?:IF\\s+NOT\\s+EXISTS\\s+)?(?:main\\.)?productos\\s*\\((.*?)\\)",
+            sql,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+        if not coincidencia:
+            return False
+        columnas = coincidencia.group(1).split(",")
+        requeridas = {
+            "ean": (r"^\\s*ean\\s+TEXT\\b", True),
+            "nombre": (r"^\\s*nombre\\s+TEXT\\b", False),
+            "marca": (r"^\\s*marca\\s+TEXT\\b", False),
+            "cat1": (r"^\\s*cat1\\s+TEXT\\b", False),
+            "cat2": (r"^\\s*cat2\\s+TEXT\\b", False),
+            "precio": (r"^\\s*precio\\s+REAL\\b", False),
+            "url": (r"^\\s*url\\s+TEXT\\b", False),
+            "scraped_at": (r"^\\s*scraped_at\\s+TEXT\\b", False),
+        }
+        for patron, requiere_pk in requeridas.values():
+            segmento = next(
+                (col for col in columnas if re.search(patron, col, re.IGNORECASE)),
+                "",
+            )
+            if not segmento or (
+                requiere_pk
+                and not re.search(r"PRIMARY\\s+KEY", segmento, re.IGNORECASE)
+            ):
+                return False
+        return True
+
+    ddl_productos_valido = False
+    receptores_sql = {conexion_almacen} | cursores_conexion
+    for nodo in ast.walk(tree):
+        if not (
+            isinstance(nodo, ast.Call)
+            and isinstance(nodo.func, ast.Attribute)
+            and nodo.func.attr in {"execute", "executescript"}
+            and isinstance(nodo.func.value, ast.Name)
+            and nodo.func.value.id in receptores_sql
+            and nodo.args
+        ):
+            continue
+        if nodo.lineno >= llamada_almacen.lineno:
+            continue
+        sql = obtener_sql_estatico(nodo.args[0])
+        if sql and tiene_esquema_productos(sql):
+            ddl_productos_valido = True
+            break
+
+    if not ddl_productos_valido:
+        return False, (
+            "SQLITE_PRODUCTS_SCHEMA_REQUIRED: ejecutar CREATE TABLE productos "
+            "(ean TEXT PRIMARY KEY, nombre TEXT, marca TEXT, cat1 TEXT, cat2 TEXT, "
+            "precio REAL, url TEXT, scraped_at TEXT) antes de "
+            "AlmacenProductosSQLite(conn), usando la misma conexión."
+        )
 
     def es_commit_de_conexion(nodo: ast.AST) -> bool:
         return (
