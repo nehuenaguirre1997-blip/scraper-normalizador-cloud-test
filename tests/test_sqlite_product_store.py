@@ -364,10 +364,13 @@ page = 1
 
     def test_ast_gate_accepts_shared_store_and_save_call(self):
         source = """
+import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
-conn = None
+conn = sqlite3.connect(":memory:")
 almacen_productos = AlmacenProductosSQLite(conn)
-almacen_productos.guardar(item)
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
 """
         self.assertEqual(verificar_almacen_productos_sqlite(source), (True, "OK"))
 
@@ -382,9 +385,13 @@ almacen_productos.guardar(item)
 
     def test_ast_gate_rejects_direct_replace_even_if_store_is_imported(self):
         source = '''
+import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
 almacen_productos = AlmacenProductosSQLite(conn)
-almacen_productos.guardar(item)
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
 cursor.execute("INSERT OR REPLACE INTO productos (ean) VALUES (?)", (item["ean"],))
 '''
         ok, mensaje = verificar_almacen_productos_sqlite(source)
@@ -393,9 +400,13 @@ cursor.execute("INSERT OR REPLACE INTO productos (ean) VALUES (?)", (item["ean"]
 
     def test_ast_gate_rejects_direct_executescript_write(self):
         source = '''
+import sqlite3
 from core.sqlite_product_store import AlmacenProductosSQLite
+conn = sqlite3.connect(":memory:")
 almacen_productos = AlmacenProductosSQLite(conn)
-almacen_productos.guardar(item)
+while True:
+    almacen_productos.guardar(item)
+    conn.commit()
 conn.executescript("""
     DELETE FROM productos WHERE ean = '7791234567890';
 """)
@@ -409,6 +420,7 @@ conn.executescript("""
             "SQLITE_STORE_IMPORT_REQUIRED: falta helper",
             "SQLITE_STORE_INSTANCE_REQUIRED: falta instancia",
             "SQLITE_STORE_SAVE_REQUIRED: falta guardar",
+            "SQLITE_COMMIT_REQUIRED: falta commit",
             "SQLITE_DIRECT_PRODUCT_WRITE: escritura directa",
             "SQLITE_STORE_AST_ERROR: syntax",
         ):
@@ -433,6 +445,8 @@ conn.executescript("""
         self.assertIn("UPDATED", REGLAS_SCRAPER_PROMPT)
         self.assertIn("INSERT OR REPLACE INTO productos", REGLAS_SCRAPER_PROMPT)
         self.assertIn("sincronizado_supabase", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("conn.commit()", REGLAS_SCRAPER_PROMPT)
+        self.assertIn("conn.commit()", REGLAS_REPARACION_SCRAPER_PROMPT)
 
 
 
@@ -443,8 +457,11 @@ class RepairContractAlignmentTests(unittest.TestCase):
             store_block = (
                 "from core.sqlite_product_store import AlmacenProductosSQLite\n"
                 "almacen_productos = AlmacenProductosSQLite(conn)\n"
-                "almacen_productos.guardar(item)\n"
             )
+        save_block = (
+            "        almacen_productos.guardar(item)\n"
+            "        conn.commit()\n"
+        ) if include_store else ""
         source = (
             "import argparse\n"
             "import sqlite3\n"
@@ -467,8 +484,9 @@ class RepairContractAlignmentTests(unittest.TestCase):
             "    page = 2\n"
             "    while cola:\n"
             "        url_actual = cola.popleft()\n"
+            "{SAVE_BLOCK}"
         )
-        return source.replace("{STORE_BLOCK}", store_block)
+        return source.replace("{STORE_BLOCK}", store_block).replace("{SAVE_BLOCK}", save_block)
 
     def test_repair_gate_rejects_priority_queue_without_shared_sqlite_store(self):
         source = self._scraper_source(include_store=False)
