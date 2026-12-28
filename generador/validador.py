@@ -637,19 +637,30 @@ def verificar_codigo_soporte_paginacion(src: str, filename: str = "<scraper>") -
     return True, "OK"
 
 
+def verificar_contrato_completo_scraper(
+    src: str,
+    filename: str = "<scraper>",
+) -> Tuple[bool, str]:
+    """Aplica un único contrato a generación, reparación y ejecución.
+
+    El orden mantiene primero los errores de cola/paginación y después valida
+    el almacenamiento SQLite compartido. Ningún consumidor puede omitir una
+    de las dos barreras.
+    """
+    ok, motivo = verificar_codigo_soporte_paginacion(src, filename=filename)
+    if not ok:
+        return False, motivo
+    return verificar_almacen_productos_sqlite(src, filename=filename)
+
+
 def verificar_soporte_paginacion(ruta_py: str) -> Tuple[bool, str]:
-    """Lee el scraper y delega la validación estructural a su AST."""
+    """Lee el scraper y delega el contrato completo a su validador AST."""
     try:
         with open(ruta_py, "r", encoding="utf-8") as f:
             src = f.read()
     except OSError as exc:
         return False, f"No se pudo leer scraper: {exc}"
-    # El contrato ejecutable combina cola/paginación con persistencia estable.
-    # Este wrapper también es consumido por la auditoría de archivos históricos.
-    ok, motivo = verificar_codigo_soporte_paginacion(src, filename=ruta_py)
-    if not ok:
-        return False, motivo
-    return verificar_almacen_productos_sqlite(src, filename=ruta_py)
+    return verificar_contrato_completo_scraper(src, filename=ruta_py)
 
 def _validar_dict_producto(
     res: Dict[str, Any],
