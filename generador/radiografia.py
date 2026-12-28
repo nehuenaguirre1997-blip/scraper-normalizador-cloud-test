@@ -513,7 +513,13 @@ def seleccionar_urls_muestra_prioritarias(
     limite: int = 30,
 ) -> List[str]:
     """Selecciona URLs verificadas, sin repetir el mismo EAN, preservando el orden."""
-    maximo = max(0, min(30, int(limite)))
+    try:
+        maximo = max(0, min(30, int(limite)))
+    except (TypeError, ValueError):
+        maximo = 30
+    if maximo == 0:
+        return []
+
     urls: List[str] = []
     urls_vistas: set[str] = set()
     eans_vistos: set[str] = set()
@@ -523,13 +529,12 @@ def seleccionar_urls_muestra_prioritarias(
         url = str(muestra.get("url") or "").strip()
         if not url or url in urls_vistas:
             continue
-        ean = re.sub(r"\\D", "", str(muestra.get("ean") or muestra.get("ean_buscado") or ""))
-        if ean and ean in eans_vistos:
+        ean = re.sub(r"\D", "", str(muestra.get("ean") or muestra.get("ean_buscado") or ""))
+        if not ean or ean in eans_vistos:
             continue
         urls.append(url)
         urls_vistas.add(url)
-        if ean:
-            eans_vistos.add(ean)
+        eans_vistos.add(ean)
         if len(urls) >= maximo:
             break
     return urls
