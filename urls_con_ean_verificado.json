@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T14:21:55.180557+00:00",
-  "total_eans_buscados": 48102,
-  "total_urls_candidatas_visitadas": 199729,
-  "total_urls_con_ean_verificado": 18151,
+  "updated_at": "2026-12-29T14:36:58.202395+00:00",
+  "total_eans_buscados": 48140,
+  "total_urls_candidatas_visitadas": 199891,
+  "total_urls_con_ean_verificado": 18161,
   "total_tiendas_distintas": 1845,
   "total_urls_en_revision": 177,
   "total_urls_descartadas": 1757,
@@ -28718,7 +28718,7 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 336,
+      "cantidad_urls_verificadas": 337,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -35138,6 +35138,26 @@
           ],
           "evidencia_ean": {
             "7790813130140": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/toallitas-humedas-p-bebe-aloe-vera-y-vit-e-x-50-un.html",
+          "ean": "7790940215147",
+          "eans_asociados": [
+            "7790940215147"
+          ],
+          "producto": "Toallitas húmedas Baby look aloe vera 50 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790940215147": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -178385,7 +178405,7 @@
     {
       "dominio": "farmaciasalfa.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 53,
+      "cantidad_urls_verificadas": 54,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -179460,6 +179480,27 @@
           ],
           "evidencia_ean": {
             "7500435229807": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciasalfa.com.ar/shop/product/gama-afeitadora-860-gsh-sistema-double-track-WS1990065",
+          "ean": "8023277124356",
+          "eans_asociados": [
+            "8023277124356"
+          ],
+          "producto": "Afeitadora Gama Gsh 860",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8023277124356": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -196323,6 +196364,863 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "solymarhogar.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 44,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://solymarhogar.com.ar/product/cafetera-dolce-gusto-mini-me-negra-capsulas-negro/",
+          "ean": "8445291183582",
+          "producto": "Cafetera Automatica Nescafe Dolce Gusto Mini Me Negra",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/pava-electrica-electrolux-efficient-corte-para-mate-eka10-color-negro/",
+          "ean": "7896347193849",
+          "producto": "Jarra Eléctrica 1,7 Lts 1850 W Negra EKA10 Electrolux Jarra Eléctrica Mate Eka10 Electrolux",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/cafetera-volturno-clasica-12-pocillos-aluminio-italiana/",
+          "ean": "7793414000034",
+          "producto": "Cafetera Con 9 Posillos X Un",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/nebulizador-philco-ultrasonico-portatil-mesh-h100r-color-blanco/",
+          "ean": "7796962998174",
+          "producto": "Nebulizador Ultrasonico Portatil Mesh Philco",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/juego-sabanas-pinata-1-1-2-gabbys-dollhouse-ultra-soft-azul-gabbys-dollhouse/",
+          "ean": "7796384058371",
+          "producto": "Juego de Sábanas 1 1/2 plaza Gabby DollHouse",
+          "rubro": "Textil y Blanco > Blanco de Dormitorio",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/juego-de-sabanas-pinata-twin-1-1-2-colchon-mickey-gray-gris-mickey-gris/",
+          "ean": "7796384058517",
+          "eans_asociados": [
+            "7796384058517"
+          ],
+          "producto": "Sabana 1½ Plazas T180 Mickey Piñata",
+          "rubro": "Textil y Blanco > Blanco de Dormitorio",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796384058517": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/toallon-de-microfibra-60x120-pinata-original-paw-patrol-paw-patrol/",
+          "ean": "7796384054830",
+          "eans_asociados": [
+            "7796384054830"
+          ],
+          "producto": "Toallon Microfib 60x120 Patrol - Piñata",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796384054830": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/toallon-microfibra-secado-rapido-pinata-los-personajes-paw-patrol/",
+          "ean": "7796384054830",
+          "eans_asociados": [
+            "7796384054830"
+          ],
+          "producto": "Toallon Microfib 60x120 Patrol - Piñata",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796384054830": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/linga-de-seguridad-philco-combinacion-numerica-4-digitos-negro/",
+          "ean": "7799111689244",
+          "eans_asociados": [
+            "7799111689244"
+          ],
+          "producto": "Linga de Seguridad Philco Candado Moto Bicicleta Compacta Resistente PLS45VE1-NS",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111689244": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/botella-termica-acero-lumilagro-disney-minnie-530ml-blanco/",
+          "ean": "7793015526957",
+          "eans_asociados": [
+            "7793015526957"
+          ],
+          "producto": "Botella Termica Disney Minnie 530 Ml Lumilagro",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793015526957": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/taladro-percutor-650-w-en-kit-10mm-gamma-g1905kar-color-celeste-frecuencia-50-hz/",
+          "ean": "7797506015999",
+          "eans_asociados": [
+            "7797506015999"
+          ],
+          "producto": "Taladro Gamma 10mm 650W en kit",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797506015999": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/soup-maker-atma-sm025ap-6-funciones-predeterminadas/",
+          "ean": "7799111693340",
+          "eans_asociados": [
+            "7799111693340"
+          ],
+          "producto": "Licuadora Y Sopera 800w 1,2 L Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111693340": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/parlante-auto-philco-spo2765-redondo-6-5-2-vias-250w-negro-negro/",
+          "ean": "7799111679801",
+          "eans_asociados": [
+            "7799111679801"
+          ],
+          "producto": "Parlante Para Auto Car Speakers Philco Spo2765",
+          "rubro": "Automotor > Accesorios Automotor",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111679801": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/atma-reat-reat50-corriente-domestica-negro/",
+          "ean": "7796962038740",
+          "eans_asociados": [
+            "7796962038740"
+          ],
+          "producto": "Rallador Eléctrico 200w Atma 94reate50n",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796962038740": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/toallon-de-microfibra-60x120-pinata-original-spiderman-spiderman/",
+          "ean": "7796384054854",
+          "eans_asociados": [
+            "7796384054854"
+          ],
+          "producto": "Toallon Microfib 60x120 Spidey - Piñata",
+          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796384054854": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/termo-electrico-peabody-pe-eta1001n-negro-dos-en-uno-1lt/",
+          "ean": "7798373230386",
+          "eans_asociados": [
+            "7798373230386"
+          ],
+          "producto": "Pava Eléctrica 1 Lts 700 W Negra PE-ETA1001N Peabody E-termo Negro Pe-eta1001n Peabody",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798373230386": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/tensiometro-digital-de-muneca-dbp-819-gadnic-negro/",
+          "ean": "7798427513441",
+          "eans_asociados": [
+            "7798427513441"
+          ],
+          "producto": "Tensiómetro Digital Automático de Muñeca Gadnic",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798427513441": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/freidora-de-aire-digital-3-7lts-liliana-smartfry-af931-1400w/",
+          "ean": "7793862012481",
+          "eans_asociados": [
+            "7793862012481"
+          ],
+          "producto": "Freidora De Aire Digital Liliana",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862012481": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/licuadora-personal-atma-essential-fit-lp8445-celeste-600ml/",
+          "ean": "7799111038103",
+          "eans_asociados": [
+            "7799111038103"
+          ],
+          "producto": "Licuadora Personal 0.6 Lts 300 W Celeste 94LP8445BAP Atma Licuadora Personal 300w Celeste 600ml Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111038103": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/caloventor-electrico-liliana-ptc560-oscilante-750-1500w-blanco/",
+          "ean": "7793862012948",
+          "eans_asociados": [
+            "7793862012948"
+          ],
+          "producto": "Caloventor Liliana Turboheat Ptc560",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862012948": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/barrefondo-limpiafondo-pileta-triangular-para-esquinas-proline/",
+          "ean": "7799111696907",
+          "eans_asociados": [
+            "7799111696907"
+          ],
+          "producto": "Barrefondo Triangular Proline Para Esquinas De Pileta PLINE-ZN049-NS",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111696907": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/toallon-70x130-pinata-princesas-be-true-color-rosa/",
+          "ean": "7796384058036",
+          "eans_asociados": [
+            "7796384058036"
+          ],
+          "producto": "Toallón 70x130 Princesas - Be True",
+          "rubro": "Textil y Blanco > Blanco de Baño",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796384058036": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/estacion-de-planchado-atma-epa2400pi-2200-w-1-8l-de-tanque-violeta/",
+          "ean": "7799111672109",
+          "eans_asociados": [
+            "7799111672109"
+          ],
+          "producto": "Estacion De Planchado 2200w Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111672109": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/estacion-de-planchado-atma-2200-w-1-8l-de-tanque/",
+          "ean": "7799111672109",
+          "eans_asociados": [
+            "7799111672109"
+          ],
+          "producto": "Estacion De Planchado 2200w Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111672109": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/secarropas-codini-innova-negro-in61-6-5kg/",
+          "ean": "7798016681063",
+          "eans_asociados": [
+            "7798016681063"
+          ],
+          "producto": "Secarropas Codiniinnova 6,5 K In65 Negro",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798016681063": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/calefactor-volcan-2500-kcal-h-sin-salida-gas-natual-42512v-gris-oscuro/",
+          "ean": "7797037812180",
+          "eans_asociados": [
+            "7797037812180"
+          ],
+          "producto": "Calefactor Sin Salida Volcan 2500 Kcal/h 42512V",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797037812180": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/parlante-recargable-stromberg-advance-50w-rms/",
+          "ean": "7797026964852",
+          "eans_asociados": [
+            "7797026964852"
+          ],
+          "producto": "Parlante portátil Stromberg 50W Advance negro",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797026964852": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/parlante-recargable-stromberg-advance-50w-rms-negro/",
+          "ean": "7797026964852",
+          "eans_asociados": [
+            "7797026964852"
+          ],
+          "producto": "Parlante portátil Stromberg 50W Advance negro",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797026964852": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/taladro-percutor-y-destornillador-gamma-g12301-inalambrico-celeste/",
+          "ean": "7797506015524",
+          "eans_asociados": [
+            "7797506015524"
+          ],
+          "producto": "Taladro Atornillador Impacto Inalámbrico Gamma 21v 13mm 2 Bat G12301AR",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797506015524": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/pava-electrica-electrolux-efficient-18l-eek11-inoxidable/",
+          "ean": "7909569485309",
+          "eans_asociados": [
+            "7909569485309"
+          ],
+          "producto": "Pava Eléctrica Electrolux Efficient 1,8l Eek11",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7909569485309": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/calefactor-torre-digital-liliana-tf150-control-hot-forzador-negro/",
+          "ean": "7793862008293",
+          "eans_asociados": [
+            "7793862008293"
+          ],
+          "producto": "Calefactor Cerámico Torre 1500 W TF150 Negro Liliana",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862008293": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/batidora-de-mano-liliana-vuelty-ab101-negra-220-v-240-v-color-negro/",
+          "ean": "7793862009788",
+          "eans_asociados": [
+            "7793862009788"
+          ],
+          "producto": "Batidora de Mano 300 W Negro AB101 Liliana",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862009788": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/aspiradora-gamma-g2202ar-12l-para-seco-y-liquido-1000w-color-gris-y-azul/",
+          "ean": "7797506018488",
+          "eans_asociados": [
+            "7797506018488"
+          ],
+          "producto": "Aspiradora de Tacho Gamma 12 lts 1000W Seco Humedo G2202",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797506018488": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/jarra-electrica-philips-hd9350-90-daily-collection/",
+          "ean": "8720389072666",
+          "eans_asociados": [
+            "8720389072666"
+          ],
+          "producto": "Pava Hervidora Philips Hd9350 Metálica 1.75 L Acero Inoxidable",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8720389072666": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/atma-home-pav7271pi-blanco/",
+          "ean": "7799111690363",
+          "eans_asociados": [
+            "7799111690363"
+          ],
+          "producto": "Plancha A Vapor De Ceramica Atma 2200w",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111690363": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/extractor-purificador-de-cocina-liliana-purify-plus-kp992-ac-inox-de-pared-49-5cm-x-13-5cm-plateado/",
+          "ean": "7793862009887",
+          "eans_asociados": [
+            "7793862009887"
+          ],
+          "producto": "Purificador de Aire Liliana Purify Plus KP992 200 Watts Acero Inoxidable",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793862009887": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/calefactor-philco-cpmtp1823p-1800w-2-temperaturas-infrarrojo-negro/",
+          "ean": "7799111673960",
+          "eans_asociados": [
+            "7799111673960"
+          ],
+          "producto": "Calefactor Infrarrojo de Pie 2 Niveles de Potencia 1800W Philco",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111673960": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/exprimidor-de-jugo-electrico-atma-100w-negro-50hz-50-hz/",
+          "ean": "7799111679863",
+          "eans_asociados": [
+            "7799111679863"
+          ],
+          "producto": "Exprimidor De Jugo Inox 300w 500 Ml Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111679863": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/freidora-de-aire-philips-na120-00-negra-4-2l-negro/",
+          "ean": "8720389033735",
+          "eans_asociados": [
+            "8720389033735"
+          ],
+          "producto": "Freidora De Aire Philips 4.2l 1500w 12 Programas Rapid Air",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8720389033735": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/juego-sabanas-2-plazas-pinata-stitch-colchon-140x190x30cm-celeste-stitch/",
+          "ean": "7796384061845",
+          "eans_asociados": [
+            "7796384061845"
+          ],
+          "producto": "Juego de Sábanas Stitch Juego de Sábanas 2 plazas Stitch",
+          "rubro": "Textil y Blanco > Blanco de Dormitorio",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796384061845": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/freidora-de-aire-atma-9l-1850w-fr3269an/",
+          "ean": "7796962014683",
+          "eans_asociados": [
+            "7796962014683"
+          ],
+          "producto": "Freidora De Aire Digital Atma 9l Fr3269an Negro",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796962014683": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/licuadora-li8444rp-jarra-de-vidrio-500w-1-75l-atma/",
+          "ean": "7799111033399",
+          "eans_asociados": [
+            "7799111033399"
+          ],
+          "producto": "Licuadora Jarra Vidrio 500w 1,75lts Li844 Atma",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111033399": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/surrey-553nfq09gn81f-blanco/",
+          "ean": "7797087534322",
+          "eans_asociados": [
+            "7797087534322"
+          ],
+          "producto": "Aire Acondicionado 2503w 2152f Frio Calor Surrey",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797087534322": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://solymarhogar.com.ar/product/afeitadora-ga-ma-italy-afeitadoras-gsh-860-negra-negro/",
+          "ean": "8023277124356",
+          "eans_asociados": [
+            "8023277124356"
+          ],
+          "producto": "Afeitadora Gama Gsh 860",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8023277124356": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "8445291183582",
+          "nombre": "No disponible en fragmento",
+          "marca": "No disponible en fragmento",
+          "precio": "No disponible en fragmento",
+          "cat1": "No disponible en fragmento",
+          "cat2": "No disponible en fragmento",
+          "imagen": "No disponible en fragmento"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmaciaschester.com.ar",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 43,
@@ -197203,843 +198101,6 @@
           "/collections/electro-belleza",
           "/collections/electro"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "solymarhogar.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 43,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://solymarhogar.com.ar/product/cafetera-dolce-gusto-mini-me-negra-capsulas-negro/",
-          "ean": "8445291183582",
-          "producto": "Cafetera Automatica Nescafe Dolce Gusto Mini Me Negra",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/pava-electrica-electrolux-efficient-corte-para-mate-eka10-color-negro/",
-          "ean": "7896347193849",
-          "producto": "Jarra Eléctrica 1,7 Lts 1850 W Negra EKA10 Electrolux Jarra Eléctrica Mate Eka10 Electrolux",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/cafetera-volturno-clasica-12-pocillos-aluminio-italiana/",
-          "ean": "7793414000034",
-          "producto": "Cafetera Con 9 Posillos X Un",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/nebulizador-philco-ultrasonico-portatil-mesh-h100r-color-blanco/",
-          "ean": "7796962998174",
-          "producto": "Nebulizador Ultrasonico Portatil Mesh Philco",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/juego-sabanas-pinata-1-1-2-gabbys-dollhouse-ultra-soft-azul-gabbys-dollhouse/",
-          "ean": "7796384058371",
-          "producto": "Juego de Sábanas 1 1/2 plaza Gabby DollHouse",
-          "rubro": "Textil y Blanco > Blanco de Dormitorio",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/juego-de-sabanas-pinata-twin-1-1-2-colchon-mickey-gray-gris-mickey-gris/",
-          "ean": "7796384058517",
-          "eans_asociados": [
-            "7796384058517"
-          ],
-          "producto": "Sabana 1½ Plazas T180 Mickey Piñata",
-          "rubro": "Textil y Blanco > Blanco de Dormitorio",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796384058517": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/toallon-de-microfibra-60x120-pinata-original-paw-patrol-paw-patrol/",
-          "ean": "7796384054830",
-          "eans_asociados": [
-            "7796384054830"
-          ],
-          "producto": "Toallon Microfib 60x120 Patrol - Piñata",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796384054830": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/toallon-microfibra-secado-rapido-pinata-los-personajes-paw-patrol/",
-          "ean": "7796384054830",
-          "eans_asociados": [
-            "7796384054830"
-          ],
-          "producto": "Toallon Microfib 60x120 Patrol - Piñata",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796384054830": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/linga-de-seguridad-philco-combinacion-numerica-4-digitos-negro/",
-          "ean": "7799111689244",
-          "eans_asociados": [
-            "7799111689244"
-          ],
-          "producto": "Linga de Seguridad Philco Candado Moto Bicicleta Compacta Resistente PLS45VE1-NS",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111689244": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/botella-termica-acero-lumilagro-disney-minnie-530ml-blanco/",
-          "ean": "7793015526957",
-          "eans_asociados": [
-            "7793015526957"
-          ],
-          "producto": "Botella Termica Disney Minnie 530 Ml Lumilagro",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793015526957": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/taladro-percutor-650-w-en-kit-10mm-gamma-g1905kar-color-celeste-frecuencia-50-hz/",
-          "ean": "7797506015999",
-          "eans_asociados": [
-            "7797506015999"
-          ],
-          "producto": "Taladro Gamma 10mm 650W en kit",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797506015999": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/soup-maker-atma-sm025ap-6-funciones-predeterminadas/",
-          "ean": "7799111693340",
-          "eans_asociados": [
-            "7799111693340"
-          ],
-          "producto": "Licuadora Y Sopera 800w 1,2 L Atma",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111693340": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/parlante-auto-philco-spo2765-redondo-6-5-2-vias-250w-negro-negro/",
-          "ean": "7799111679801",
-          "eans_asociados": [
-            "7799111679801"
-          ],
-          "producto": "Parlante Para Auto Car Speakers Philco Spo2765",
-          "rubro": "Automotor > Accesorios Automotor",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111679801": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/atma-reat-reat50-corriente-domestica-negro/",
-          "ean": "7796962038740",
-          "eans_asociados": [
-            "7796962038740"
-          ],
-          "producto": "Rallador Eléctrico 200w Atma 94reate50n",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796962038740": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/toallon-de-microfibra-60x120-pinata-original-spiderman-spiderman/",
-          "ean": "7796384054854",
-          "eans_asociados": [
-            "7796384054854"
-          ],
-          "producto": "Toallon Microfib 60x120 Spidey - Piñata",
-          "rubro": "Bebés y Maternidad > Dormitorio y Paseos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796384054854": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/termo-electrico-peabody-pe-eta1001n-negro-dos-en-uno-1lt/",
-          "ean": "7798373230386",
-          "eans_asociados": [
-            "7798373230386"
-          ],
-          "producto": "Pava Eléctrica 1 Lts 700 W Negra PE-ETA1001N Peabody E-termo Negro Pe-eta1001n Peabody",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798373230386": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/tensiometro-digital-de-muneca-dbp-819-gadnic-negro/",
-          "ean": "7798427513441",
-          "eans_asociados": [
-            "7798427513441"
-          ],
-          "producto": "Tensiómetro Digital Automático de Muñeca Gadnic",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798427513441": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/freidora-de-aire-digital-3-7lts-liliana-smartfry-af931-1400w/",
-          "ean": "7793862012481",
-          "eans_asociados": [
-            "7793862012481"
-          ],
-          "producto": "Freidora De Aire Digital Liliana",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862012481": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/licuadora-personal-atma-essential-fit-lp8445-celeste-600ml/",
-          "ean": "7799111038103",
-          "eans_asociados": [
-            "7799111038103"
-          ],
-          "producto": "Licuadora Personal 0.6 Lts 300 W Celeste 94LP8445BAP Atma Licuadora Personal 300w Celeste 600ml Atma",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111038103": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/caloventor-electrico-liliana-ptc560-oscilante-750-1500w-blanco/",
-          "ean": "7793862012948",
-          "eans_asociados": [
-            "7793862012948"
-          ],
-          "producto": "Caloventor Liliana Turboheat Ptc560",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862012948": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/barrefondo-limpiafondo-pileta-triangular-para-esquinas-proline/",
-          "ean": "7799111696907",
-          "eans_asociados": [
-            "7799111696907"
-          ],
-          "producto": "Barrefondo Triangular Proline Para Esquinas De Pileta PLINE-ZN049-NS",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111696907": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/toallon-70x130-pinata-princesas-be-true-color-rosa/",
-          "ean": "7796384058036",
-          "eans_asociados": [
-            "7796384058036"
-          ],
-          "producto": "Toallón 70x130 Princesas - Be True",
-          "rubro": "Textil y Blanco > Blanco de Baño",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796384058036": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/estacion-de-planchado-atma-epa2400pi-2200-w-1-8l-de-tanque-violeta/",
-          "ean": "7799111672109",
-          "eans_asociados": [
-            "7799111672109"
-          ],
-          "producto": "Estacion De Planchado 2200w Atma",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111672109": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/estacion-de-planchado-atma-2200-w-1-8l-de-tanque/",
-          "ean": "7799111672109",
-          "eans_asociados": [
-            "7799111672109"
-          ],
-          "producto": "Estacion De Planchado 2200w Atma",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111672109": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/secarropas-codini-innova-negro-in61-6-5kg/",
-          "ean": "7798016681063",
-          "eans_asociados": [
-            "7798016681063"
-          ],
-          "producto": "Secarropas Codiniinnova 6,5 K In65 Negro",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798016681063": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/calefactor-volcan-2500-kcal-h-sin-salida-gas-natual-42512v-gris-oscuro/",
-          "ean": "7797037812180",
-          "eans_asociados": [
-            "7797037812180"
-          ],
-          "producto": "Calefactor Sin Salida Volcan 2500 Kcal/h 42512V",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797037812180": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/parlante-recargable-stromberg-advance-50w-rms/",
-          "ean": "7797026964852",
-          "eans_asociados": [
-            "7797026964852"
-          ],
-          "producto": "Parlante portátil Stromberg 50W Advance negro",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797026964852": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/parlante-recargable-stromberg-advance-50w-rms-negro/",
-          "ean": "7797026964852",
-          "eans_asociados": [
-            "7797026964852"
-          ],
-          "producto": "Parlante portátil Stromberg 50W Advance negro",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797026964852": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/taladro-percutor-y-destornillador-gamma-g12301-inalambrico-celeste/",
-          "ean": "7797506015524",
-          "eans_asociados": [
-            "7797506015524"
-          ],
-          "producto": "Taladro Atornillador Impacto Inalámbrico Gamma 21v 13mm 2 Bat G12301AR",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797506015524": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/pava-electrica-electrolux-efficient-18l-eek11-inoxidable/",
-          "ean": "7909569485309",
-          "eans_asociados": [
-            "7909569485309"
-          ],
-          "producto": "Pava Eléctrica Electrolux Efficient 1,8l Eek11",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7909569485309": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/calefactor-torre-digital-liliana-tf150-control-hot-forzador-negro/",
-          "ean": "7793862008293",
-          "eans_asociados": [
-            "7793862008293"
-          ],
-          "producto": "Calefactor Cerámico Torre 1500 W TF150 Negro Liliana",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862008293": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/batidora-de-mano-liliana-vuelty-ab101-negra-220-v-240-v-color-negro/",
-          "ean": "7793862009788",
-          "eans_asociados": [
-            "7793862009788"
-          ],
-          "producto": "Batidora de Mano 300 W Negro AB101 Liliana",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862009788": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/aspiradora-gamma-g2202ar-12l-para-seco-y-liquido-1000w-color-gris-y-azul/",
-          "ean": "7797506018488",
-          "eans_asociados": [
-            "7797506018488"
-          ],
-          "producto": "Aspiradora de Tacho Gamma 12 lts 1000W Seco Humedo G2202",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797506018488": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/jarra-electrica-philips-hd9350-90-daily-collection/",
-          "ean": "8720389072666",
-          "eans_asociados": [
-            "8720389072666"
-          ],
-          "producto": "Pava Hervidora Philips Hd9350 Metálica 1.75 L Acero Inoxidable",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8720389072666": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/atma-home-pav7271pi-blanco/",
-          "ean": "7799111690363",
-          "eans_asociados": [
-            "7799111690363"
-          ],
-          "producto": "Plancha A Vapor De Ceramica Atma 2200w",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111690363": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/extractor-purificador-de-cocina-liliana-purify-plus-kp992-ac-inox-de-pared-49-5cm-x-13-5cm-plateado/",
-          "ean": "7793862009887",
-          "eans_asociados": [
-            "7793862009887"
-          ],
-          "producto": "Purificador de Aire Liliana Purify Plus KP992 200 Watts Acero Inoxidable",
-          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793862009887": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/calefactor-philco-cpmtp1823p-1800w-2-temperaturas-infrarrojo-negro/",
-          "ean": "7799111673960",
-          "eans_asociados": [
-            "7799111673960"
-          ],
-          "producto": "Calefactor Infrarrojo de Pie 2 Niveles de Potencia 1800W Philco",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111673960": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/exprimidor-de-jugo-electrico-atma-100w-negro-50hz-50-hz/",
-          "ean": "7799111679863",
-          "eans_asociados": [
-            "7799111679863"
-          ],
-          "producto": "Exprimidor De Jugo Inox 300w 500 Ml Atma",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111679863": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/freidora-de-aire-philips-na120-00-negra-4-2l-negro/",
-          "ean": "8720389033735",
-          "eans_asociados": [
-            "8720389033735"
-          ],
-          "producto": "Freidora De Aire Philips 4.2l 1500w 12 Programas Rapid Air",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8720389033735": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/juego-sabanas-2-plazas-pinata-stitch-colchon-140x190x30cm-celeste-stitch/",
-          "ean": "7796384061845",
-          "eans_asociados": [
-            "7796384061845"
-          ],
-          "producto": "Juego de Sábanas Stitch Juego de Sábanas 2 plazas Stitch",
-          "rubro": "Textil y Blanco > Blanco de Dormitorio",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796384061845": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/freidora-de-aire-atma-9l-1850w-fr3269an/",
-          "ean": "7796962014683",
-          "eans_asociados": [
-            "7796962014683"
-          ],
-          "producto": "Freidora De Aire Digital Atma 9l Fr3269an Negro",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796962014683": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/licuadora-li8444rp-jarra-de-vidrio-500w-1-75l-atma/",
-          "ean": "7799111033399",
-          "eans_asociados": [
-            "7799111033399"
-          ],
-          "producto": "Licuadora Jarra Vidrio 500w 1,75lts Li844 Atma",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111033399": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://solymarhogar.com.ar/product/surrey-553nfq09gn81f-blanco/",
-          "ean": "7797087534322",
-          "eans_asociados": [
-            "7797087534322"
-          ],
-          "producto": "Aire Acondicionado 2503w 2152f Frio Calor Surrey",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797087534322": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "8445291183582",
-          "nombre": "No disponible en fragmento",
-          "marca": "No disponible en fragmento",
-          "precio": "No disponible en fragmento",
-          "cat1": "No disponible en fragmento",
-          "cat2": "No disponible en fragmento",
-          "imagen": "No disponible en fragmento"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -204934,7 +204995,7 @@
     {
       "dominio": "casadelaudio.com",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 39,
+      "cantidad_urls_verificadas": 40,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -205674,6 +205735,26 @@
           ],
           "evidencia_ean": {
             "7797037912620": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://casadelaudio.com/smart-tv-samsung-85-qn85qn800bgczb-neo-qled-8k.html",
+          "ean": "8806094108989",
+          "eans_asociados": [
+            "8806094108989"
+          ],
+          "producto": "Smart Tv 85\" Neoqled 8K 85QN800B Samsung",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094108989": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -214849,404 +214930,9 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "pampadirect.com",
-      "plataforma": "Shopify",
-      "cantidad_urls_verificadas": 33,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://pampadirect.com/valente-madalenas-clasicas-sweet-cupcakes-vanilla-flavor-200-g-7-05-oz/",
-          "ean": "7793890259094",
-          "producto": "Magdalenas Sabor Vainilla 200 Grs Valente",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/arcor-budin-pound-cake-with-chocolate-chips-215-g-7-6-oz/",
-          "ean": "7790040153011",
-          "producto": "Budin Con Chips 215g Arcor",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/riera-libres-tostadas-sin-sal-agregada-no-salt-added-toasts-200-g-7-05-oz/",
-          "ean": "7790071090422",
-          "producto": "Tostadas Sin Sal Riera 200gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/danica-mustard-dressing-aderezo-de-mostaza-gluten-free-220-g-7-8-oz/",
-          "ean": "7791620187686",
-          "producto": "Mostaza X 220 Gr Danica",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/arcor-turron-de-mani-classic-peanut-christmas-nougat-80-g-2-8-oz-pack-of-3-bars/",
-          "ean": "7790580240400",
-          "producto": "Turrón de Maní Arcor 80 Gr",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/arcor-salsa-lista-classic-tuco-sauce-ready-to-use-tomato-sauce-no-preservatives-added-340-g-11-99-oz-pouch/",
-          "ean": "7790580134518",
-          "producto": "Salsa tuco Arcor doy pack 340 g",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/lucchetti-ready-to-make-torta-frita-flour-just-add-water-500-g-17-6-oz-for-20-fried-pies/",
-          "ean": "7790070562067",
-          "producto": "Premezcla Torta Frita Luchetti 500 Gr",
-          "rubro": "Panadería y Repostería > Insumos de Repostería",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/don-satur-pan-dulce-con-frutas-classic-panettone-with-fruits-italian-style-cake-400-g-14-11-oz/",
-          "ean": "7795735601013",
-          "producto": "Pan Dulce Don Satur con Frutas x 400gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/cbse-yerba-mate-naranja-orange-500-g-1-1-lb/",
-          "ean": "7790710334580",
-          "producto": "Yerba Mate Cbse De Naranja 500gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/la-morenita-intense-coffee-ground-roasted-coffee-with-sugar-250-g-8-8-oz/",
-          "ean": "7790170901971",
-          "producto": "Café Molido La Morenita 250 Gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/exquisita-chocolate-mousse-powder-makes-4-servings-95-g-3-oz-pack-of-3/",
-          "ean": "7790070432346",
-          "producto": "Mousse de chocolate Exquisita en sobre 95 g",
-          "rubro": "Panadería y Repostería > Postres y Gelatinas",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/knorr-caldo-sabor-verduras-dehydrated-vegetable-soup-broth-caldo-deshidratado-114-g-4-02-oz-12-caldos-per-box/",
-          "ean": "7794000008557",
-          "producto": "Caldo Knorr De Verdura Deshidratado 12 Ud",
-          "rubro": "Almacén > Comidas Listas y Caldos",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://es.pampadirect.com/la-salte-a-tapa-pascualina-criolla-classic-pastry-discs-for-savory-pies-3-packs-x-2-discs-6-total/",
-          "ean": "7790070622037",
-          "producto": "Tapas De Tarta La Salteña Criollas 2u 400g",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/la-serenisima-manteca-clasica-gluten-free-classic-butter-foil-200-g-7-05-oz-pack-of-3/",
-          "ean": "7793940054006",
-          "producto": "Manteca La Serenisima Clásica 200 G",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/nescafe-dolce-gusto-cafe-au-lait-capsules-100-g-3-53-oz-box-of-10/",
-          "ean": "7891000434239",
-          "producto": "Cápsulas De Café Nescafé® Dolce Gusto® Con Leche 10 U",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/la-serenisima-dulce-de-leche-zero-lactose-250-g-8-82-oz/",
-          "ean": "7790742624109",
-          "producto": "Dulce De Leche Zero Lactosa X 250 Grs La Serenisima",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/bagley-sweet-bread-with-fruits-made-with-sourdough-400-g-14-1-oz/",
-          "ean": "7790040127319",
-          "producto": "Pan Dulce Con Frutas Bagley 400 Gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/maggi-pure-de-papas-original-powder-ready-to-make-creamy-mashed-potatoes-gluten-free-200-g-7-05-oz-for-5-servings/",
-          "ean": "8445290993045",
-          "producto": "Puré de Papas Original 200 grs",
-          "rubro": "Almacén > Purés y Sopas",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/saladix-baked-snack-horns-xtra-picante-intense-spicy-flavor-100-g-3-5-oz-pack-of-3/",
-          "ean": "7790040147775",
-          "producto": "Snacks Horneados Sabor Extra Picante 100 Grs Saladix",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/la-campagnola-raspberry-strawberry-jam-mermelada-de-frambuesa-y-frutilla-220-g-7-76-oz/",
-          "ean": "7790580148850",
-          "producto": "Mermelada La Campagnola de frambuesa frutilla 220 grs",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/do-a-magdalena-dulce-de-leche-de-avellanas-hazelnuts-flavored-dulce-de-leche-gluten-free-400-g-14-1-oz/",
-          "ean": "7798054490672",
-          "producto": "Dulce De Leche Doña Magdalena Avellana 400 Gr",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/valente-pan-dulce-argentine-holiday-panettone-with-fruits-raisins-600-g-21-2-oz/",
-          "ean": "7793890259919",
-          "producto": "Pan dulce con frutas Valente 600 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/union-liviana-yerba-mate-low-dust-content-bajo-contenido-de-polvo-1-kg-2-2-lb/",
-          "ean": "7790387014136",
-          "producto": "Yerba mate 4flex liviana Unión 1 kg",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/la-tranquera-mate-cocido-tradicional-instant-brew-mate-in-tea-bags-gluten-free-50-tea-bags/",
-          "ean": "7790480090013",
-          "producto": "Mate cocido La Tranquera en saquitos 50 uni",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/mate-co-lata-ginger-mate-organic-yerba-mate-blend-premium-with-ginger-despalada-no-stems-250-g-8-8-oz/",
-          "ean": "7798312360198",
-          "producto": "Blend Ginger Mate Lata 250 Gr Mate & Co",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/lucchetti-pan-rallado-for-milanesas-rebozados-1-kg-35-27-oz-bag/",
-          "ean": "7790070413635",
-          "producto": "Pan rallado Lucchetti con harina 1 kg",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/cosmico-black-tea-te-negro-en-saquitos-50-g-1-76-oz-box-of-25/",
-          "ean": "7798423800293",
-          "producto": "Te Negro Cosmico En Saquitos 50gr",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/roapipo-organic-yerba-mate-with-natural-herbs-500-g-1-1-lb/",
-          "ean": "7798185200140",
-          "producto": "Yerba Mate Sabor Hierbas 500 Grs Roapipo",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/georgalos-chocolate-delights-with-dulce-de-leche-mousse-filling-100-g-3-53-oz/",
-          "ean": "7790380033240",
-          "producto": "Delicias Georgalos Choco Mouse Ddl X100g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/mate-co-lemon-organic-yerba-mate-blend-premium-with-lemongrass-hibiscus-despalada-no-stems-250-g-8-8-oz/",
-          "ean": "7798312360778",
-          "producto": "Blend Lemon 250 Gr Mate & Co",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/knorr-salsa-lista-pizza-tomato-sauce-ready-to-use-ideal-for-pizza-no-preservatives-added-340-g-11-99-oz-pouch/",
-          "ean": "7794000003699",
-          "producto": "Salsa Lista Knorr Pizza 340 G",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://espana.pampadirect.com/knorr-salsa-lista-salsa-de-tomate-para-pizza-lista-para-usar-ideal-para-pizza-sin-conservantes-a-adidos-340-g/",
-          "ean": "7794000003699",
-          "producto": "Salsa Lista Knorr Pizza 340 G",
-          "rubro": "Almacén > Salsas y Tomates",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://pampadirect.com/bonafide-pudding-orange-pound-cake-with-orange-peel-300-g/",
-          "ean": "7792360098034",
-          "producto": "Budin Bonafide Naranja x 300gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7790580148850",
-          "nombre": "N/A",
-          "marca": "N/A",
-          "precio": "10.92",
-          "cat1": "Productos Argentinos",
-          "cat2": "N/A",
-          "imagen": "N/A"
-        },
-        "urls_categorias_muestra": [
-          "https://pampadirect.com/giftcertificates.php",
-          "https://pampadirect.com/productos-argentinos/",
-          "https://pampadirect.com/categories?sort=bestselling&limit=100&mode=4",
-          "https://pampadirect.com/shop-on-mercado-libre/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "integralpatagonica.com",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 33,
+      "cantidad_urls_verificadas": 34,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -215927,6 +215613,28 @@
             }
           },
           "tiene_precio_visible": true
+        },
+        {
+          "url": "https://integralpatagonica.com/producto/toallitas-humedas-p-bebe-con-a-vera-21514-x50un-doncella/",
+          "ean": "7790940215147",
+          "eans_asociados": [
+            "7790940215147"
+          ],
+          "producto": "Toallitas húmedas Baby look aloe vera 50 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790940215147": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
         }
       ],
       "analisis_gemini": {
@@ -215947,6 +215655,401 @@
           "https://integralpatagonica.com/categoria-producto/ofertas-inicio/",
           "https://integralpatagonica.com/categoria-producto/vais-ropa/",
           "https://integralpatagonica.com/categoria-producto/vais/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "pampadirect.com",
+      "plataforma": "Shopify",
+      "cantidad_urls_verificadas": 33,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://pampadirect.com/valente-madalenas-clasicas-sweet-cupcakes-vanilla-flavor-200-g-7-05-oz/",
+          "ean": "7793890259094",
+          "producto": "Magdalenas Sabor Vainilla 200 Grs Valente",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/arcor-budin-pound-cake-with-chocolate-chips-215-g-7-6-oz/",
+          "ean": "7790040153011",
+          "producto": "Budin Con Chips 215g Arcor",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/riera-libres-tostadas-sin-sal-agregada-no-salt-added-toasts-200-g-7-05-oz/",
+          "ean": "7790071090422",
+          "producto": "Tostadas Sin Sal Riera 200gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/danica-mustard-dressing-aderezo-de-mostaza-gluten-free-220-g-7-8-oz/",
+          "ean": "7791620187686",
+          "producto": "Mostaza X 220 Gr Danica",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/arcor-turron-de-mani-classic-peanut-christmas-nougat-80-g-2-8-oz-pack-of-3-bars/",
+          "ean": "7790580240400",
+          "producto": "Turrón de Maní Arcor 80 Gr",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/arcor-salsa-lista-classic-tuco-sauce-ready-to-use-tomato-sauce-no-preservatives-added-340-g-11-99-oz-pouch/",
+          "ean": "7790580134518",
+          "producto": "Salsa tuco Arcor doy pack 340 g",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/lucchetti-ready-to-make-torta-frita-flour-just-add-water-500-g-17-6-oz-for-20-fried-pies/",
+          "ean": "7790070562067",
+          "producto": "Premezcla Torta Frita Luchetti 500 Gr",
+          "rubro": "Panadería y Repostería > Insumos de Repostería",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/don-satur-pan-dulce-con-frutas-classic-panettone-with-fruits-italian-style-cake-400-g-14-11-oz/",
+          "ean": "7795735601013",
+          "producto": "Pan Dulce Don Satur con Frutas x 400gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/cbse-yerba-mate-naranja-orange-500-g-1-1-lb/",
+          "ean": "7790710334580",
+          "producto": "Yerba Mate Cbse De Naranja 500gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/la-morenita-intense-coffee-ground-roasted-coffee-with-sugar-250-g-8-8-oz/",
+          "ean": "7790170901971",
+          "producto": "Café Molido La Morenita 250 Gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/exquisita-chocolate-mousse-powder-makes-4-servings-95-g-3-oz-pack-of-3/",
+          "ean": "7790070432346",
+          "producto": "Mousse de chocolate Exquisita en sobre 95 g",
+          "rubro": "Panadería y Repostería > Postres y Gelatinas",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/knorr-caldo-sabor-verduras-dehydrated-vegetable-soup-broth-caldo-deshidratado-114-g-4-02-oz-12-caldos-per-box/",
+          "ean": "7794000008557",
+          "producto": "Caldo Knorr De Verdura Deshidratado 12 Ud",
+          "rubro": "Almacén > Comidas Listas y Caldos",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://es.pampadirect.com/la-salte-a-tapa-pascualina-criolla-classic-pastry-discs-for-savory-pies-3-packs-x-2-discs-6-total/",
+          "ean": "7790070622037",
+          "producto": "Tapas De Tarta La Salteña Criollas 2u 400g",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/la-serenisima-manteca-clasica-gluten-free-classic-butter-foil-200-g-7-05-oz-pack-of-3/",
+          "ean": "7793940054006",
+          "producto": "Manteca La Serenisima Clásica 200 G",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/nescafe-dolce-gusto-cafe-au-lait-capsules-100-g-3-53-oz-box-of-10/",
+          "ean": "7891000434239",
+          "producto": "Cápsulas De Café Nescafé® Dolce Gusto® Con Leche 10 U",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/la-serenisima-dulce-de-leche-zero-lactose-250-g-8-82-oz/",
+          "ean": "7790742624109",
+          "producto": "Dulce De Leche Zero Lactosa X 250 Grs La Serenisima",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/bagley-sweet-bread-with-fruits-made-with-sourdough-400-g-14-1-oz/",
+          "ean": "7790040127319",
+          "producto": "Pan Dulce Con Frutas Bagley 400 Gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/maggi-pure-de-papas-original-powder-ready-to-make-creamy-mashed-potatoes-gluten-free-200-g-7-05-oz-for-5-servings/",
+          "ean": "8445290993045",
+          "producto": "Puré de Papas Original 200 grs",
+          "rubro": "Almacén > Purés y Sopas",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/saladix-baked-snack-horns-xtra-picante-intense-spicy-flavor-100-g-3-5-oz-pack-of-3/",
+          "ean": "7790040147775",
+          "producto": "Snacks Horneados Sabor Extra Picante 100 Grs Saladix",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/la-campagnola-raspberry-strawberry-jam-mermelada-de-frambuesa-y-frutilla-220-g-7-76-oz/",
+          "ean": "7790580148850",
+          "producto": "Mermelada La Campagnola de frambuesa frutilla 220 grs",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/do-a-magdalena-dulce-de-leche-de-avellanas-hazelnuts-flavored-dulce-de-leche-gluten-free-400-g-14-1-oz/",
+          "ean": "7798054490672",
+          "producto": "Dulce De Leche Doña Magdalena Avellana 400 Gr",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/valente-pan-dulce-argentine-holiday-panettone-with-fruits-raisins-600-g-21-2-oz/",
+          "ean": "7793890259919",
+          "producto": "Pan dulce con frutas Valente 600 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/union-liviana-yerba-mate-low-dust-content-bajo-contenido-de-polvo-1-kg-2-2-lb/",
+          "ean": "7790387014136",
+          "producto": "Yerba mate 4flex liviana Unión 1 kg",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/la-tranquera-mate-cocido-tradicional-instant-brew-mate-in-tea-bags-gluten-free-50-tea-bags/",
+          "ean": "7790480090013",
+          "producto": "Mate cocido La Tranquera en saquitos 50 uni",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/mate-co-lata-ginger-mate-organic-yerba-mate-blend-premium-with-ginger-despalada-no-stems-250-g-8-8-oz/",
+          "ean": "7798312360198",
+          "producto": "Blend Ginger Mate Lata 250 Gr Mate & Co",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/lucchetti-pan-rallado-for-milanesas-rebozados-1-kg-35-27-oz-bag/",
+          "ean": "7790070413635",
+          "producto": "Pan rallado Lucchetti con harina 1 kg",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/cosmico-black-tea-te-negro-en-saquitos-50-g-1-76-oz-box-of-25/",
+          "ean": "7798423800293",
+          "producto": "Te Negro Cosmico En Saquitos 50gr",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/roapipo-organic-yerba-mate-with-natural-herbs-500-g-1-1-lb/",
+          "ean": "7798185200140",
+          "producto": "Yerba Mate Sabor Hierbas 500 Grs Roapipo",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/georgalos-chocolate-delights-with-dulce-de-leche-mousse-filling-100-g-3-53-oz/",
+          "ean": "7790380033240",
+          "producto": "Delicias Georgalos Choco Mouse Ddl X100g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/mate-co-lemon-organic-yerba-mate-blend-premium-with-lemongrass-hibiscus-despalada-no-stems-250-g-8-8-oz/",
+          "ean": "7798312360778",
+          "producto": "Blend Lemon 250 Gr Mate & Co",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/knorr-salsa-lista-pizza-tomato-sauce-ready-to-use-ideal-for-pizza-no-preservatives-added-340-g-11-99-oz-pouch/",
+          "ean": "7794000003699",
+          "producto": "Salsa Lista Knorr Pizza 340 G",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://espana.pampadirect.com/knorr-salsa-lista-salsa-de-tomate-para-pizza-lista-para-usar-ideal-para-pizza-sin-conservantes-a-adidos-340-g/",
+          "ean": "7794000003699",
+          "producto": "Salsa Lista Knorr Pizza 340 G",
+          "rubro": "Almacén > Salsas y Tomates",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://pampadirect.com/bonafide-pudding-orange-pound-cake-with-orange-peel-300-g/",
+          "ean": "7792360098034",
+          "producto": "Budin Bonafide Naranja x 300gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7790580148850",
+          "nombre": "N/A",
+          "marca": "N/A",
+          "precio": "10.92",
+          "cat1": "Productos Argentinos",
+          "cat2": "N/A",
+          "imagen": "N/A"
+        },
+        "urls_categorias_muestra": [
+          "https://pampadirect.com/giftcertificates.php",
+          "https://pampadirect.com/productos-argentinos/",
+          "https://pampadirect.com/categories?sort=bestselling&limit=100&mode=4",
+          "https://pampadirect.com/shop-on-mercado-libre/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -236694,6 +236797,477 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "rodo.com.ar",
+      "plataforma": "Magento",
+      "cantidad_urls_verificadas": 23,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.rodo.com.ar/sistema-de-audio-lg-xboom-xl9t-bluetooth-negro.html",
+          "ean": "8806096103197",
+          "producto": "Torre De Sonido Lg Xl9s",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/lavarropas-automatico-drean-lfdr1012tg0-10kg-1200rpm-inverter-gris.html",
+          "ean": "7795473036825",
+          "producto": "Lavarropas Drean 10 Kg 1200 Rpm Gris Lfdr1012tg0",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/smart-tv-55-samsung-qled-4k-qn55q65cagczb-quantum-dot.html",
+          "ean": "8806094950502",
+          "eans_asociados": [
+            "8806094950502"
+          ],
+          "producto": "Smart Tv 55 Samsung 4k Qled Qn55q65c",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094950502": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/lavasecarropas-lg-wd90vvc4s6-9-5kg-wifi-inverter-silver.html",
+          "ean": "8806096034606",
+          "eans_asociados": [
+            "8806096034606"
+          ],
+          "producto": "Lavasecarropas Inverter 9,5 Kg 1200 RPM Carga Frontal Plata LG 94WD90VVC4S6 Lavasecarropas Lg Wd90 9,5kg Silver",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806096034606": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/aire-acondicionado-samsung-4257f-4950w-ar18bshqawk2bg-frio-calor-inverter.html",
+          "ean": "8806094615876",
+          "eans_asociados": [
+            "8806094615876"
+          ],
+          "producto": "Aire Acondicionado Split Inverter Frío/calor Samsung 5200W Ar18bsh Aire Acondicionado Split Inverter Frío/calor Samsung Ar18bsh",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094615876": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/lg-sistema-de-audio-bluetooth-xboom-rm1-negro.html",
+          "ean": "8806098718306",
+          "eans_asociados": [
+            "8806098718306"
+          ],
+          "producto": "Parlante Bluetooth con Puerto Usb Apto Guitarra RM1 Lg",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806098718306": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/heladera-c-freezer-299lts-samsung-rt29k507js8-b3-no-frost-inverter-inox.html",
+          "ean": "8806090549731",
+          "eans_asociados": [
+            "8806090549731"
+          ],
+          "producto": "Heladera Con Freezer 299 Lts Samsung",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806090549731": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/parlante-portatil-bluetooth-lg-xboom-360-rp4-bordo.html",
+          "ean": "8806091243430",
+          "eans_asociados": [
+            "8806091243430"
+          ],
+          "producto": "Parlante Lg Rp4 Xboom 360 120w C/batería",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806091243430": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/heladera-c-freezer-side-by-side-570lts-lg-instaview-gs66sxsc-no-frost-inverter-silver.html",
+          "ean": "8806084534453",
+          "eans_asociados": [
+            "8806084534453"
+          ],
+          "producto": "Heladera Sbs Inverter 570l Instaview Dispenser Lg",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806084534453": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/smart-tv-86-lg-4k-qned-86qned85sqa-a7-gen5-ai-thinq.html",
+          "ean": "7790653061772",
+          "eans_asociados": [
+            "7790653061772"
+          ],
+          "producto": "Smart Tv 86\" Qned Miniled 4K 86QNED85SQA LG",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790653061772": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/heladera-one-door-315lts-samsung-bespoke-rz32a744539-no-frost-inverter-satin-beige.html",
+          "ean": "8806094131260",
+          "eans_asociados": [
+            "8806094131260"
+          ],
+          "producto": "Heladera/freezer Samsung Sarz32 Bespoke Beige 315l",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094131260": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/productos/lg-sistema-de-audio-xboom-rn5-bluetooth-negro.html",
+          "ean": "8808992368809",
+          "eans_asociados": [
+            "8808992368809"
+          ],
+          "producto": "Torre Lg Rn5 Superbass Boost",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8808992368809": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/smart-tv-gaming-50-samsung-neo-qled-4k-qn50qn90cagczb-gris.html",
+          "ean": "8806094860085",
+          "eans_asociados": [
+            "8806094860085"
+          ],
+          "producto": "Smart Tv 50\" Neoqled 4K QN50QN90CAGCZB Samsung",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094860085": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/celular-samsung-galaxy-a54-5g-256gb-blanco.html",
+          "ean": "8806094949728",
+          "eans_asociados": [
+            "8806094949728"
+          ],
+          "producto": "Celular Samsung Galaxy A54 Lime 5g 256gb",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094949728": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/smart-tv-65-samsung-crystal-4k-uhd-un65u8000fgczb-negro.html",
+          "ean": "8806097301165",
+          "eans_asociados": [
+            "8806097301165"
+          ],
+          "producto": "Smart Tv 65\" Crystal Uhd U8000f Un65u8000fgczb Samsung",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806097301165": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/smart-tv-55-samsung-neo-qled-4k-qn55qn85dbgczbb-soundbar-q605c-negro.html",
+          "ean": "8806095459660",
+          "eans_asociados": [
+            "8806095459660"
+          ],
+          "producto": "Smart Tv 55' Neo Qled Qn85d Qn55qn85dbgczb Samsung",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806095459660": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/soundbar-subwoofer-bluetooth-lg-s40q-300w-negro.html",
+          "ean": "8806084640406",
+          "eans_asociados": [
+            "8806084640406"
+          ],
+          "producto": "Barra De Sonido Inteligente Lg S40q",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806084640406": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/smart-tv-65-samsung-neo-qled-8k-qn65qn700cgczb-negro.html",
+          "ean": "8806094868357",
+          "eans_asociados": [
+            "8806094868357"
+          ],
+          "producto": "Televisor Samsung 65\" Neo Qled 8k Qn700c",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094868357": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/productos/celulares/celular-samsung-galaxy-a54-5g-128gb-grafito.html",
+          "ean": "8806095048659",
+          "eans_asociados": [
+            "8806095048659"
+          ],
+          "producto": "Celular Galaxy A54 Graphite 128gb Samsung",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806095048659": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/celular-samsung-galaxy-a34-5g-128gb-light-green.html",
+          "ean": "8806094869521",
+          "eans_asociados": [
+            "8806094869521"
+          ],
+          "producto": "Celular Samsung Galaxy A34 Lime 5g 6!28gb",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094869521": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/heladera-c-freezer-side-by-side-591lts-lg-gs66spp-no-frost-inverter-silver.html",
+          "ean": "8806091477545",
+          "eans_asociados": [
+            "8806091477545"
+          ],
+          "producto": "Heladera LG GS66SPP Doble Puerta Side by Side Smart Inverter 591 Lts",
+          "rubro": "Electro y Tecnología > Heladeras y Freezers",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806091477545": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/aire-acondicionado-samsung-2580frig-3000w-ar40f12c0am2bg-frio-calor-inverter.html",
+          "ean": "8806097363873",
+          "eans_asociados": [
+            "8806097363873"
+          ],
+          "producto": "Aire Acondicionado Split Frío/Calor Samsung Inverter 2580F AR40F12",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806097363873": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.rodo.com.ar/smart-tv-85-samsung-neo-qled-8k-qn85qn800bgczb-negro.html",
+          "ean": "8806094108989",
+          "eans_asociados": [
+            "8806094108989"
+          ],
+          "producto": "Smart Tv 85\" Neoqled 8K 85QN800B Samsung",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8806094108989": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "8806096103197",
+          "nombre": null,
+          "marca": null,
+          "precio": null,
+          "cat1": null,
+          "cat2": null,
+          "imagen": null
+        },
+        "urls_categorias_muestra": [
+          "https://www.rodo.com.ar/productos/ofertas/televisores.html",
+          "https://www.rodo.com.ar/productos/celulares.html",
+          "https://www.rodo.com.ar/catalog/category/view/s/televisores/id/207/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "distribuidoramif.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 22,
@@ -237481,457 +238055,6 @@
           "https://clubdebeneficios.com/productos/comfort.html",
           "https://clubdebeneficios.com/productos/sun.html",
           "https://clubdebeneficios.com/catalog/category/view/s/skin-care-nuevo/id/3415/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "rodo.com.ar",
-      "plataforma": "Magento",
-      "cantidad_urls_verificadas": 22,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.rodo.com.ar/sistema-de-audio-lg-xboom-xl9t-bluetooth-negro.html",
-          "ean": "8806096103197",
-          "producto": "Torre De Sonido Lg Xl9s",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/lavarropas-automatico-drean-lfdr1012tg0-10kg-1200rpm-inverter-gris.html",
-          "ean": "7795473036825",
-          "producto": "Lavarropas Drean 10 Kg 1200 Rpm Gris Lfdr1012tg0",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/smart-tv-55-samsung-qled-4k-qn55q65cagczb-quantum-dot.html",
-          "ean": "8806094950502",
-          "eans_asociados": [
-            "8806094950502"
-          ],
-          "producto": "Smart Tv 55 Samsung 4k Qled Qn55q65c",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806094950502": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/lavasecarropas-lg-wd90vvc4s6-9-5kg-wifi-inverter-silver.html",
-          "ean": "8806096034606",
-          "eans_asociados": [
-            "8806096034606"
-          ],
-          "producto": "Lavasecarropas Inverter 9,5 Kg 1200 RPM Carga Frontal Plata LG 94WD90VVC4S6 Lavasecarropas Lg Wd90 9,5kg Silver",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806096034606": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/aire-acondicionado-samsung-4257f-4950w-ar18bshqawk2bg-frio-calor-inverter.html",
-          "ean": "8806094615876",
-          "eans_asociados": [
-            "8806094615876"
-          ],
-          "producto": "Aire Acondicionado Split Inverter Frío/calor Samsung 5200W Ar18bsh Aire Acondicionado Split Inverter Frío/calor Samsung Ar18bsh",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806094615876": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/lg-sistema-de-audio-bluetooth-xboom-rm1-negro.html",
-          "ean": "8806098718306",
-          "eans_asociados": [
-            "8806098718306"
-          ],
-          "producto": "Parlante Bluetooth con Puerto Usb Apto Guitarra RM1 Lg",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806098718306": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/heladera-c-freezer-299lts-samsung-rt29k507js8-b3-no-frost-inverter-inox.html",
-          "ean": "8806090549731",
-          "eans_asociados": [
-            "8806090549731"
-          ],
-          "producto": "Heladera Con Freezer 299 Lts Samsung",
-          "rubro": "Electro y Tecnología > Heladeras y Freezers",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806090549731": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/parlante-portatil-bluetooth-lg-xboom-360-rp4-bordo.html",
-          "ean": "8806091243430",
-          "eans_asociados": [
-            "8806091243430"
-          ],
-          "producto": "Parlante Lg Rp4 Xboom 360 120w C/batería",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806091243430": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/heladera-c-freezer-side-by-side-570lts-lg-instaview-gs66sxsc-no-frost-inverter-silver.html",
-          "ean": "8806084534453",
-          "eans_asociados": [
-            "8806084534453"
-          ],
-          "producto": "Heladera Sbs Inverter 570l Instaview Dispenser Lg",
-          "rubro": "Electro y Tecnología > Heladeras y Freezers",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806084534453": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/smart-tv-86-lg-4k-qned-86qned85sqa-a7-gen5-ai-thinq.html",
-          "ean": "7790653061772",
-          "eans_asociados": [
-            "7790653061772"
-          ],
-          "producto": "Smart Tv 86\" Qned Miniled 4K 86QNED85SQA LG",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790653061772": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/heladera-one-door-315lts-samsung-bespoke-rz32a744539-no-frost-inverter-satin-beige.html",
-          "ean": "8806094131260",
-          "eans_asociados": [
-            "8806094131260"
-          ],
-          "producto": "Heladera/freezer Samsung Sarz32 Bespoke Beige 315l",
-          "rubro": "Electro y Tecnología > Heladeras y Freezers",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806094131260": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/productos/lg-sistema-de-audio-xboom-rn5-bluetooth-negro.html",
-          "ean": "8808992368809",
-          "eans_asociados": [
-            "8808992368809"
-          ],
-          "producto": "Torre Lg Rn5 Superbass Boost",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8808992368809": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/smart-tv-gaming-50-samsung-neo-qled-4k-qn50qn90cagczb-gris.html",
-          "ean": "8806094860085",
-          "eans_asociados": [
-            "8806094860085"
-          ],
-          "producto": "Smart Tv 50\" Neoqled 4K QN50QN90CAGCZB Samsung",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806094860085": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/celular-samsung-galaxy-a54-5g-256gb-blanco.html",
-          "ean": "8806094949728",
-          "eans_asociados": [
-            "8806094949728"
-          ],
-          "producto": "Celular Samsung Galaxy A54 Lime 5g 256gb",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806094949728": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/smart-tv-65-samsung-crystal-4k-uhd-un65u8000fgczb-negro.html",
-          "ean": "8806097301165",
-          "eans_asociados": [
-            "8806097301165"
-          ],
-          "producto": "Smart Tv 65\" Crystal Uhd U8000f Un65u8000fgczb Samsung",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806097301165": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/smart-tv-55-samsung-neo-qled-4k-qn55qn85dbgczbb-soundbar-q605c-negro.html",
-          "ean": "8806095459660",
-          "eans_asociados": [
-            "8806095459660"
-          ],
-          "producto": "Smart Tv 55' Neo Qled Qn85d Qn55qn85dbgczb Samsung",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806095459660": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/soundbar-subwoofer-bluetooth-lg-s40q-300w-negro.html",
-          "ean": "8806084640406",
-          "eans_asociados": [
-            "8806084640406"
-          ],
-          "producto": "Barra De Sonido Inteligente Lg S40q",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806084640406": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/smart-tv-65-samsung-neo-qled-8k-qn65qn700cgczb-negro.html",
-          "ean": "8806094868357",
-          "eans_asociados": [
-            "8806094868357"
-          ],
-          "producto": "Televisor Samsung 65\" Neo Qled 8k Qn700c",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806094868357": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/productos/celulares/celular-samsung-galaxy-a54-5g-128gb-grafito.html",
-          "ean": "8806095048659",
-          "eans_asociados": [
-            "8806095048659"
-          ],
-          "producto": "Celular Galaxy A54 Graphite 128gb Samsung",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806095048659": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/celular-samsung-galaxy-a34-5g-128gb-light-green.html",
-          "ean": "8806094869521",
-          "eans_asociados": [
-            "8806094869521"
-          ],
-          "producto": "Celular Samsung Galaxy A34 Lime 5g 6!28gb",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806094869521": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/heladera-c-freezer-side-by-side-591lts-lg-gs66spp-no-frost-inverter-silver.html",
-          "ean": "8806091477545",
-          "eans_asociados": [
-            "8806091477545"
-          ],
-          "producto": "Heladera LG GS66SPP Doble Puerta Side by Side Smart Inverter 591 Lts",
-          "rubro": "Electro y Tecnología > Heladeras y Freezers",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806091477545": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.rodo.com.ar/aire-acondicionado-samsung-2580frig-3000w-ar40f12c0am2bg-frio-calor-inverter.html",
-          "ean": "8806097363873",
-          "eans_asociados": [
-            "8806097363873"
-          ],
-          "producto": "Aire Acondicionado Split Frío/Calor Samsung Inverter 2580F AR40F12",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8806097363873": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "8806096103197",
-          "nombre": null,
-          "marca": null,
-          "precio": null,
-          "cat1": null,
-          "cat2": null,
-          "imagen": null
-        },
-        "urls_categorias_muestra": [
-          "https://www.rodo.com.ar/productos/ofertas/televisores.html",
-          "https://www.rodo.com.ar/productos/celulares.html",
-          "https://www.rodo.com.ar/catalog/category/view/s/televisores/id/207/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -305641,6 +305764,200 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "todoregaladomayorista.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 8,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/todo-plastico-cocina/contenedor-linea-mikonos-redondo-de-1000-ml/",
+          "ean": "7792610017402",
+          "producto": "Contenedor Nuva Plástico X 1 Un 1740 S/e 1 Un",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/todo-plastico-cocina/vaso-500-cc/",
+          "ean": "7792579002198",
+          "eans_asociados": [
+            "7792579002198"
+          ],
+          "producto": "Vaso Carioca. Cap 500 Cc-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792579002198": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.todoregaladomayorista.com.ar/productos/valas-aromas/sahumerios/palo-santo-buena-onda-combinado-x-8-v/",
+          "ean": "7798375128872",
+          "eans_asociados": [
+            "7798375128872"
+          ],
+          "producto": "Sahumerio Aromanza palo santo gardenia y flores",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798375128872": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/vajilla/jarra-espiral-1500ml-rigolleau/",
+          "ean": "7791822388270",
+          "eans_asociados": [
+            "7791822388270"
+          ],
+          "producto": "Jarra Espiral 1,5 Lt Pallet",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791822388270": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/todo-plastico-cocina/ensaladera-facetada-de-34-lts/",
+          "ean": "7792610006376",
+          "eans_asociados": [
+            "7792610006376"
+          ],
+          "producto": "Ensaladera Plastica Nuva Facetada 637 S Articulo 637 Tamaño X3.4lts",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792610006376": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/accesorios-de-cocina/tabla-de-picar-grande-blanca-economica/",
+          "ean": "7792579017765",
+          "eans_asociados": [
+            "7792579017765"
+          ],
+          "producto": "Tabla de Picar de Plástico 24,5x17 Cm Yesi Tabla De Picar Yesi 24,5x17 Cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792579017765": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/todo-plastico-cocina/contenedor-de-850-ml/",
+          "ean": "7792610008042",
+          "eans_asociados": [
+            "7792610008042"
+          ],
+          "producto": "Hermético Redondo Nuva 850 Cc. X Un",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792610008042": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/accesorios-de-cocina/recip-hermetico-rect-8-lts/",
+          "ean": "7792579001566",
+          "eans_asociados": [
+            "7792579001566"
+          ],
+          "producto": "Recipiente Hermético Rectangular 8000 Cc. Medidas 348 X 256 X 121 Recipiente Hermético Rectangular Yesi 8000 Cc",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792579001566": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7792610017402",
+          "nombre": "Contenedor línea mikonos redondo de 1000 ml",
+          "marca": "Mayorista Todo Regalado",
+          "precio": "1350.00",
+          "cat1": "Cocina",
+          "cat2": "TODO PLASTICO",
+          "imagen": "https://www.todoregaladomayorista.com.ar/wp-content/uploads/2025/10/imagen-8827ecf30e0e4009a817175552030745-1024-1024.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://www.todoregaladomayorista.com.ar/categoria/valas-aromas/",
+          "https://www.todoregaladomayorista.com.ar/categoria/bano/",
+          "https://www.todoregaladomayorista.com.ar/categoria/cocina/",
+          "https://www.todoregaladomayorista.com.ar/categoria/carteras-mochilas/",
+          "https://www.todoregaladomayorista.com.ar/categoria/infantes/",
+          "https://www.todoregaladomayorista.com.ar/categoria/todo-plastico/",
+          "https://www.todoregaladomayorista.com.ar/categoria/accesorios/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "unipel.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 7,
@@ -309951,179 +310268,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "todoregaladomayorista.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 7,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/todo-plastico-cocina/contenedor-linea-mikonos-redondo-de-1000-ml/",
-          "ean": "7792610017402",
-          "producto": "Contenedor Nuva Plástico X 1 Un 1740 S/e 1 Un",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/todo-plastico-cocina/vaso-500-cc/",
-          "ean": "7792579002198",
-          "eans_asociados": [
-            "7792579002198"
-          ],
-          "producto": "Vaso Carioca. Cap 500 Cc-s/e",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792579002198": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.todoregaladomayorista.com.ar/productos/valas-aromas/sahumerios/palo-santo-buena-onda-combinado-x-8-v/",
-          "ean": "7798375128872",
-          "eans_asociados": [
-            "7798375128872"
-          ],
-          "producto": "Sahumerio Aromanza palo santo gardenia y flores",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798375128872": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/vajilla/jarra-espiral-1500ml-rigolleau/",
-          "ean": "7791822388270",
-          "eans_asociados": [
-            "7791822388270"
-          ],
-          "producto": "Jarra Espiral 1,5 Lt Pallet",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791822388270": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/todo-plastico-cocina/ensaladera-facetada-de-34-lts/",
-          "ean": "7792610006376",
-          "eans_asociados": [
-            "7792610006376"
-          ],
-          "producto": "Ensaladera Plastica Nuva Facetada 637 S Articulo 637 Tamaño X3.4lts",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792610006376": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/accesorios-de-cocina/tabla-de-picar-grande-blanca-economica/",
-          "ean": "7792579017765",
-          "eans_asociados": [
-            "7792579017765"
-          ],
-          "producto": "Tabla de Picar de Plástico 24,5x17 Cm Yesi Tabla De Picar Yesi 24,5x17 Cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792579017765": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/todo-plastico-cocina/contenedor-de-850-ml/",
-          "ean": "7792610008042",
-          "eans_asociados": [
-            "7792610008042"
-          ],
-          "producto": "Hermético Redondo Nuva 850 Cc. X Un",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792610008042": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7792610017402",
-          "nombre": "Contenedor línea mikonos redondo de 1000 ml",
-          "marca": "Mayorista Todo Regalado",
-          "precio": "1350.00",
-          "cat1": "Cocina",
-          "cat2": "TODO PLASTICO",
-          "imagen": "https://www.todoregaladomayorista.com.ar/wp-content/uploads/2025/10/imagen-8827ecf30e0e4009a817175552030745-1024-1024.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://www.todoregaladomayorista.com.ar/categoria/valas-aromas/",
-          "https://www.todoregaladomayorista.com.ar/categoria/bano/",
-          "https://www.todoregaladomayorista.com.ar/categoria/cocina/",
-          "https://www.todoregaladomayorista.com.ar/categoria/carteras-mochilas/",
-          "https://www.todoregaladomayorista.com.ar/categoria/infantes/",
-          "https://www.todoregaladomayorista.com.ar/categoria/todo-plastico/",
-          "https://www.todoregaladomayorista.com.ar/categoria/accesorios/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "popeyeoffice.com.ar",
       "plataforma": "PrestaShop",
       "cantidad_urls_verificadas": 7,
@@ -310803,6 +310947,175 @@
           "/product-category/vinos/",
           "/product-category/espumantes/",
           "/product-category/destilados/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "argenfer.net.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 7,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://argenfer.net.ar/producto/278180",
+          "ean": "7796729000294",
+          "eans_asociados": [
+            "7796729000294"
+          ],
+          "producto": "Inflador Pie Broksol Fuelle 3 Picos Infla Colchon Bote 3 Lt",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796729000294": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://argenfer.net.ar/producto/221963",
+          "ean": "7896020690603",
+          "eans_asociados": [
+            "7896020690603"
+          ],
+          "producto": "Termo Amare Mor Blanco 650ml",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896020690603": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://argenfer.net.ar/producto/997971",
+          "ean": "7798160620994",
+          "eans_asociados": [
+            "7798160620994"
+          ],
+          "producto": "Cortina Del. Metalizada Plegable 130x60 Cm Iael",
+          "rubro": "Automotor > Accesorios Automotor",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798160620994": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://argenfer.net.ar/producto/423671",
+          "ean": "7908377405554",
+          "eans_asociados": [
+            "7908377405554"
+          ],
+          "producto": "Maceta Spello Ondulato 15x15 Negro Floridis",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7908377405554": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://argenfer.net.ar/producto/296787",
+          "ean": "7899884223611",
+          "eans_asociados": [
+            "7899884223611"
+          ],
+          "producto": "Acondicionador Alta Moda hydra nutri 300 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899884223611": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://argenfer.net.ar/producto/905076",
+          "ean": "7798068983115",
+          "eans_asociados": [
+            "7798068983115"
+          ],
+          "producto": "Grasa Penetrit Litio X 180 Cc",
+          "rubro": "Automotor > Lubricantes y Aditivos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798068983115": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://argenfer.net.ar/producto/178465",
+          "ean": "7896398323172",
+          "eans_asociados": [
+            "7896398323172"
+          ],
+          "producto": "Sarten 18cm Franc. Multif Petit Gourm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896398323172": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7796729000294",
+          "nombre": "No especificado en fragmento",
+          "marca": "BROGAS",
+          "precio": "17.122",
+          "cat1": "HERRAMIENTAS",
+          "cat2": null,
+          "imagen": null
+        },
+        "urls_categorias_muestra": [
+          "https://argenfer.net.ar/catalogo/rubro/40"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -315190,155 +315503,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "argenfer.net.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 6,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://argenfer.net.ar/producto/278180",
-          "ean": "7796729000294",
-          "eans_asociados": [
-            "7796729000294"
-          ],
-          "producto": "Inflador Pie Broksol Fuelle 3 Picos Infla Colchon Bote 3 Lt",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796729000294": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://argenfer.net.ar/producto/221963",
-          "ean": "7896020690603",
-          "eans_asociados": [
-            "7896020690603"
-          ],
-          "producto": "Termo Amare Mor Blanco 650ml",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896020690603": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://argenfer.net.ar/producto/997971",
-          "ean": "7798160620994",
-          "eans_asociados": [
-            "7798160620994"
-          ],
-          "producto": "Cortina Del. Metalizada Plegable 130x60 Cm Iael",
-          "rubro": "Automotor > Accesorios Automotor",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798160620994": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://argenfer.net.ar/producto/423671",
-          "ean": "7908377405554",
-          "eans_asociados": [
-            "7908377405554"
-          ],
-          "producto": "Maceta Spello Ondulato 15x15 Negro Floridis",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7908377405554": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://argenfer.net.ar/producto/296787",
-          "ean": "7899884223611",
-          "eans_asociados": [
-            "7899884223611"
-          ],
-          "producto": "Acondicionador Alta Moda hydra nutri 300 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7899884223611": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://argenfer.net.ar/producto/905076",
-          "ean": "7798068983115",
-          "eans_asociados": [
-            "7798068983115"
-          ],
-          "producto": "Grasa Penetrit Litio X 180 Cc",
-          "rubro": "Automotor > Lubricantes y Aditivos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798068983115": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7796729000294",
-          "nombre": "No especificado en fragmento",
-          "marca": "BROGAS",
-          "precio": "17.122",
-          "cat1": "HERRAMIENTAS",
-          "cat2": null,
-          "imagen": null
-        },
-        "urls_categorias_muestra": [
-          "https://argenfer.net.ar/catalogo/rubro/40"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "todofiambres.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 6,
@@ -319245,6 +319409,139 @@
           "categoria-faros",
           "categoria-lamparas",
           "categoria-led"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "philips-hue.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-gu10-smart-spotlight/8720169229754",
+          "ean": "8720169229754",
+          "producto": "Lámpara Individual Gu10 Philips Hue Bluetooth Color Gen 5",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.philips-hue.com/es-es/p/hue-white-and-color-ambiance-gu10-focos-inteligentes/8720169229754",
+          "ean": "8720169229754",
+          "producto": "Lámpara Individual Gu10 Philips Hue Bluetooth Color Gen 5",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-play-light-bar-extension-pack/7820330P7",
+          "ean": "8718696170731",
+          "producto": "Luminaria Adicional",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.philips-hue.com/es-cl/p/tiras-de-luz-tira-play-gradient-para-pc/8719514434530",
+          "ean": "8719514434530",
+          "eans_asociados": [
+            "8719514434530"
+          ],
+          "producto": "Tira Led Philips Hue Play Gradient para PC 32\" y 34\"",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8719514434530": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.philips-hue.com/es-es/p/hue-hue-bridge/8719514342620",
+          "ean": "8719514342620",
+          "eans_asociados": [
+            "8719514342620"
+          ],
+          "producto": "Bridge Philips Hue Puente Control Iluminación",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8719514342620": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.philips-hue.com/nl-nl/p/hue-bridge/8719514342620",
+          "ean": "8719514342620",
+          "eans_asociados": [
+            "8719514342620"
+          ],
+          "producto": "Bridge Philips Hue Puente Control Iluminación",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8719514342620": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8720169229754",
+          "nombre": "GU10 – smart spotlight",
+          "marca": "Philips Hue",
+          "precio": "No disponible en fragmentos",
+          "cat1": "Products",
+          "cat2": "Smart lighting",
+          "imagen": "https://www.assets.signify.com/is/image/Signify/8720169229754-929003666501-Philips-Hue-WCA-GU10-1P-EU-LCM-RTP?wid=500&qlt=82"
+        },
+        "urls_categorias_muestra": [
+          "https://www.philips-hue.com/en-gb/products/smart-light-bulbs",
+          "https://www.philips-hue.com/en-gb/products/smart-spotlights"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -332253,95 +332550,6 @@
         },
         "urls_categorias_muestra": [
           "https://scottielectronics.com.ar/productos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "philips-hue.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 4,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-gu10-smart-spotlight/8720169229754",
-          "ean": "8720169229754",
-          "producto": "Lámpara Individual Gu10 Philips Hue Bluetooth Color Gen 5",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.philips-hue.com/es-es/p/hue-white-and-color-ambiance-gu10-focos-inteligentes/8720169229754",
-          "ean": "8720169229754",
-          "producto": "Lámpara Individual Gu10 Philips Hue Bluetooth Color Gen 5",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-play-light-bar-extension-pack/7820330P7",
-          "ean": "8718696170731",
-          "producto": "Luminaria Adicional",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.philips-hue.com/es-cl/p/tiras-de-luz-tira-play-gradient-para-pc/8719514434530",
-          "ean": "8719514434530",
-          "eans_asociados": [
-            "8719514434530"
-          ],
-          "producto": "Tira Led Philips Hue Play Gradient para PC 32\" y 34\"",
-          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8719514434530": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8720169229754",
-          "nombre": "GU10 – smart spotlight",
-          "marca": "Philips Hue",
-          "precio": "No disponible en fragmentos",
-          "cat1": "Products",
-          "cat2": "Smart lighting",
-          "imagen": "https://www.assets.signify.com/is/image/Signify/8720169229754-929003666501-Philips-Hue-WCA-GU10-1P-EU-LCM-RTP?wid=500&qlt=82"
-        },
-        "urls_categorias_muestra": [
-          "https://www.philips-hue.com/en-gb/products/smart-light-bulbs",
-          "https://www.philips-hue.com/en-gb/products/smart-spotlights"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -1071784,6 +1071992,414 @@
         "7793970551131": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://argenfer.net.ar/producto/178465",
+      "dominio": "argenfer.net.ar",
+      "dominio_raiz": "argenfer.net.ar",
+      "ean_buscado": "7896398323172",
+      "producto_referencia": "Sarten 18cm Franc. Multif Petit Gourm",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7896398323172"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7896398323172",
+          "producto": "Sarten 18cm Franc. Multif Petit Gourm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7896398323172": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciasalfa.com.ar/shop/product/gama-afeitadora-860-gsh-sistema-double-track-WS1990065",
+      "dominio": "www.farmaciasalfa.com.ar",
+      "dominio_raiz": "farmaciasalfa.com.ar",
+      "ean_buscado": "8023277124356",
+      "producto_referencia": "Afeitadora Gama Gsh 860",
+      "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8023277124356"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8023277124356",
+          "producto": "Afeitadora Gama Gsh 860",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8023277124356": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://solymarhogar.com.ar/product/afeitadora-ga-ma-italy-afeitadoras-gsh-860-negra-negro/",
+      "dominio": "solymarhogar.com.ar",
+      "dominio_raiz": "solymarhogar.com.ar",
+      "ean_buscado": "8023277124356",
+      "producto_referencia": "Afeitadora Gama Gsh 860",
+      "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8023277124356"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8023277124356",
+          "producto": "Afeitadora Gama Gsh 860",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8023277124356": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/toallitas-humedas-p-bebe-aloe-vera-y-vit-e-x-50-un.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7790940215147",
+      "producto_referencia": "Toallitas húmedas Baby look aloe vera 50 uni",
+      "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790940215147"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790940215147",
+          "producto": "Toallitas húmedas Baby look aloe vera 50 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790940215147": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://integralpatagonica.com/producto/toallitas-humedas-p-bebe-con-a-vera-21514-x50un-doncella/",
+      "dominio": "integralpatagonica.com",
+      "dominio_raiz": "integralpatagonica.com",
+      "ean_buscado": "7790940215147",
+      "producto_referencia": "Toallitas húmedas Baby look aloe vera 50 uni",
+      "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790940215147"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790940215147",
+          "producto": "Toallitas húmedas Baby look aloe vera 50 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790940215147": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.rodo.com.ar/smart-tv-85-samsung-neo-qled-8k-qn85qn800bgczb-negro.html",
+      "dominio": "www.rodo.com.ar",
+      "dominio_raiz": "rodo.com.ar",
+      "ean_buscado": "8806094108989",
+      "producto_referencia": "Smart Tv 85\" Neoqled 8K 85QN800B Samsung",
+      "rubro": "Electro y Tecnología > Audio y Video",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8806094108989"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8806094108989",
+          "producto": "Smart Tv 85\" Neoqled 8K 85QN800B Samsung",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8806094108989": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.philips-hue.com/es-es/p/hue-hue-bridge/8719514342620",
+      "dominio": "www.philips-hue.com",
+      "dominio_raiz": "philips-hue.com",
+      "ean_buscado": "8719514342620",
+      "producto_referencia": "Bridge Philips Hue Puente Control Iluminación",
+      "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8719514342620"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8719514342620",
+          "producto": "Bridge Philips Hue Puente Control Iluminación",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8719514342620": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://casadelaudio.com/smart-tv-samsung-85-qn85qn800bgczb-neo-qled-8k.html",
+      "dominio": "casadelaudio.com",
+      "dominio_raiz": "casadelaudio.com",
+      "ean_buscado": "8806094108989",
+      "producto_referencia": "Smart Tv 85\" Neoqled 8K 85QN800B Samsung",
+      "rubro": "Electro y Tecnología > Audio y Video",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8806094108989"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8806094108989",
+          "producto": "Smart Tv 85\" Neoqled 8K 85QN800B Samsung",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8806094108989": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.philips-hue.com/nl-nl/p/hue-bridge/8719514342620",
+      "dominio": "www.philips-hue.com",
+      "dominio_raiz": "philips-hue.com",
+      "ean_buscado": "8719514342620",
+      "producto_referencia": "Bridge Philips Hue Puente Control Iluminación",
+      "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8719514342620"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8719514342620",
+          "producto": "Bridge Philips Hue Puente Control Iluminación",
+          "rubro": "Ferretería y Construcción > Instalaciones y Electricidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8719514342620": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.todoregaladomayorista.com.ar/productos/cocina/accesorios-de-cocina/recip-hermetico-rect-8-lts/",
+      "dominio": "www.todoregaladomayorista.com.ar",
+      "dominio_raiz": "todoregaladomayorista.com.ar",
+      "ean_buscado": "7792579001566",
+      "producto_referencia": "Recipiente Hermético Rectangular 8000 Cc. Medidas 348 X 256 X 121 Recipiente Hermético Rectangular Yesi 8000 Cc",
+      "rubro": "Hogar y Bazar > Organización del Hogar",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792579001566"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792579001566",
+          "producto": "Recipiente Hermético Rectangular 8000 Cc. Medidas 348 X 256 X 121 Recipiente Hermético Rectangular Yesi 8000 Cc",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792579001566": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
