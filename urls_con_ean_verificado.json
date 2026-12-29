@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T00:36:59.044089+00:00",
-  "total_eans_buscados": 46069,
-  "total_urls_candidatas_visitadas": 191818,
-  "total_urls_con_ean_verificado": 17517,
+  "updated_at": "2026-12-29T00:52:21.666386+00:00",
+  "total_eans_buscados": 46108,
+  "total_urls_candidatas_visitadas": 191971,
+  "total_urls_con_ean_verificado": 17519,
   "total_tiendas_distintas": 1814,
   "total_urls_en_revision": 179,
   "total_urls_descartadas": 1756,
@@ -11779,7 +11779,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 415,
+      "cantidad_urls_verificadas": 416,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -19831,6 +19831,28 @@
           ],
           "evidencia_ean": {
             "7790236018148": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/atun-la-campagnola-al-natural-170g",
+          "ean": "7793360005084",
+          "eans_asociados": [
+            "7793360005084"
+          ],
+          "producto": "Atun La Campagnola Al Natural x 170 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793360005084": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -97867,7 +97889,7 @@
     {
       "dominio": "masivos.com",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 129,
+      "cantidad_urls_verificadas": 130,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -100187,6 +100209,26 @@
           ],
           "evidencia_ean": {
             "7806810235037": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.masivos.com/producto/campagnola-atun-lomo-natural-170g-30554",
+          "ean": "7793360005084",
+          "eans_asociados": [
+            "7793360005084"
+          ],
+          "producto": "Atun La Campagnola Al Natural x 170 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793360005084": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -1031082,6 +1031124,88 @@
         "7798311610553": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/atun-la-campagnola-al-natural-170g",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7793360005084",
+      "producto_referencia": "Atun La Campagnola Al Natural x 170 Gr",
+      "rubro": "Almacén > Conservas y Encurtidos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793360005084"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793360005084",
+          "producto": "Atun La Campagnola Al Natural x 170 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793360005084": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.masivos.com/producto/campagnola-atun-lomo-natural-170g-30554",
+      "dominio": "www.masivos.com",
+      "dominio_raiz": "masivos.com",
+      "ean_buscado": "7793360005084",
+      "producto_referencia": "Atun La Campagnola Al Natural x 170 Gr",
+      "rubro": "Almacén > Conservas y Encurtidos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793360005084"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793360005084",
+          "producto": "Atun La Campagnola Al Natural x 170 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793360005084": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
