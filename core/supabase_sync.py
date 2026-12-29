@@ -327,6 +327,8 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Forzar limpieza de estado auditado en caso de re-ingesta de EANs existentes
+        sb.table(SUPABASE_TABLA_PRODUCTOS).update({"auditado": False}).in_("ean", [p["ean"] for p in payloads]).execute()
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
