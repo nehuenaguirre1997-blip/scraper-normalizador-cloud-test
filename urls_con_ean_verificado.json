@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T22:07:09.794384+00:00",
-  "total_eans_buscados": 49309,
-  "total_urls_candidatas_visitadas": 204308,
-  "total_urls_con_ean_verificado": 18509,
+  "updated_at": "2026-12-29T22:22:07.704072+00:00",
+  "total_eans_buscados": 49347,
+  "total_urls_candidatas_visitadas": 204450,
+  "total_urls_con_ean_verificado": 18511,
   "total_tiendas_distintas": 1869,
   "total_urls_en_revision": 177,
   "total_urls_descartadas": 1757,
@@ -344196,6 +344196,122 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "qudobeauty.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://qudobeauty.com/product/alhambra-your-touch-for-woman-100ml/",
+          "ean": "6291108736029",
+          "eans_asociados": [
+            "6291108736029"
+          ],
+          "producto": "Perfume Maison Alhambra Your Touch For Men EDP 30ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6291108736029": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://qudobeauty.com/product/nina-ricci-ricci-ricci-eau-de-parfum-50ml/",
+          "ean": "3137370208303",
+          "eans_asociados": [
+            "3137370208303"
+          ],
+          "producto": "Perfume Nina Ricci-atm",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3137370208303": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://qudobeauty.com/product/alhambra-forbidden-love-80ml/",
+          "ean": "6290362343219",
+          "eans_asociados": [
+            "6290362343219"
+          ],
+          "producto": "Perfume Lattafa Box 5 EDP 20ml x5",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6290362343219": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://qudobeauty.com/product/carolina-herrera-212-vip-black-eau-de-parfum-100ml/",
+          "ean": "8411061043844",
+          "eans_asociados": [
+            "8411061043844"
+          ],
+          "producto": "Perfume De Hombre Carolina Herrera 212 Vip Men Black Eau De Parfum 100 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8411061043844": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6291108736029",
+          "nombre": "Alhambra – Your Touch For Woman 100ml",
+          "marca": "Alhambra",
+          "precio": "Log in to view price",
+          "cat1": "Fragrances",
+          "cat2": "Arabic Perfumes Wholesale",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://qudobeauty.com/cat/wholesale-face-care/cleanser/",
+          "https://qudobeauty.com/cat/fragrances/arab-perfumes-wholesale/",
+          "https://qudobeauty.com/cat/wholesale-makeup-products/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "clubsoftys.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 3,
@@ -354890,101 +355006,6 @@
           "/shop/cuidado-personal-PC58687",
           "/shop/maquillaje-PC58746",
           "/shop/perfumes-fragancias-PC58695"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "qudobeauty.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://qudobeauty.com/product/alhambra-your-touch-for-woman-100ml/",
-          "ean": "6291108736029",
-          "eans_asociados": [
-            "6291108736029"
-          ],
-          "producto": "Perfume Maison Alhambra Your Touch For Men EDP 30ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6291108736029": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://qudobeauty.com/product/nina-ricci-ricci-ricci-eau-de-parfum-50ml/",
-          "ean": "3137370208303",
-          "eans_asociados": [
-            "3137370208303"
-          ],
-          "producto": "Perfume Nina Ricci-atm",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3137370208303": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://qudobeauty.com/product/alhambra-forbidden-love-80ml/",
-          "ean": "6290362343219",
-          "eans_asociados": [
-            "6290362343219"
-          ],
-          "producto": "Perfume Lattafa Box 5 EDP 20ml x5",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6290362343219": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6291108736029",
-          "nombre": "Alhambra – Your Touch For Woman 100ml",
-          "marca": "Alhambra",
-          "precio": "Log in to view price",
-          "cat1": "Fragrances",
-          "cat2": "Arabic Perfumes Wholesale",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://qudobeauty.com/cat/wholesale-face-care/cleanser/",
-          "https://qudobeauty.com/cat/fragrances/arab-perfumes-wholesale/",
-          "https://qudobeauty.com/cat/wholesale-makeup-products/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -376477,6 +376498,76 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "perfumeriamistral.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.perfumeriamistral.com.ar/producto/emp-you-he-x50/",
+          "ean": "3605522040281",
+          "eans_asociados": [
+            "3605522040281"
+          ],
+          "producto": "Perfume De Hombre Armani Stronger With You Men Edt 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3605522040281": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.perfumeriamistral.com.ar/producto/212-vip-men-black-x100ml/",
+          "ean": "8411061043844",
+          "eans_asociados": [
+            "8411061043844"
+          ],
+          "producto": "Perfume De Hombre Carolina Herrera 212 Vip Men Black Eau De Parfum 100 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8411061043844": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "api_woocommerce",
+        "campos_detectados": {
+          "ean": "3605522040281",
+          "nombre": ".product_title",
+          "marca": ".brand",
+          "precio": ".price .amount",
+          "cat1": "Fragancias",
+          "cat2": "Hombre",
+          "imagen": ".wp-post-image"
+        },
+        "urls_categorias_muestra": [
+          "https://www.perfumeriamistral.com.ar/categoria-producto/fragancias/mujer/",
+          "https://www.perfumeriamistral.com.ar/categoria-producto/fragancias/hombre/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "felcanwebshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -392608,56 +392699,6 @@
           "https://www.tradeling.com/catalog/baby-care-1",
           "https://www.tradeling.com/catalog/baby-diapers",
           "https://www.tradeling.com/catalog/baby-formula"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "perfumeriamistral.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.perfumeriamistral.com.ar/producto/emp-you-he-x50/",
-          "ean": "3605522040281",
-          "eans_asociados": [
-            "3605522040281"
-          ],
-          "producto": "Perfume De Hombre Armani Stronger With You Men Edt 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3605522040281": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "api_woocommerce",
-        "campos_detectados": {
-          "ean": "3605522040281",
-          "nombre": ".product_title",
-          "marca": ".brand",
-          "precio": ".price .amount",
-          "cat1": "Fragancias",
-          "cat2": "Hombre",
-          "imagen": ".wp-post-image"
-        },
-        "urls_categorias_muestra": [
-          "https://www.perfumeriamistral.com.ar/categoria-producto/fragancias/mujer/",
-          "https://www.perfumeriamistral.com.ar/categoria-producto/fragancias/hombre/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -1094939,6 +1094980,87 @@
       ],
       "evidencia_ean": {
         "7795323773801": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.perfumeriamistral.com.ar/producto/212-vip-men-black-x100ml/",
+      "dominio": "www.perfumeriamistral.com.ar",
+      "dominio_raiz": "perfumeriamistral.com.ar",
+      "ean_buscado": "8411061043844",
+      "producto_referencia": "Perfume De Hombre Carolina Herrera 212 Vip Men Black Eau De Parfum 100 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8411061043844"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8411061043844",
+          "producto": "Perfume De Hombre Carolina Herrera 212 Vip Men Black Eau De Parfum 100 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8411061043844": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://qudobeauty.com/product/carolina-herrera-212-vip-black-eau-de-parfum-100ml/",
+      "dominio": "qudobeauty.com",
+      "dominio_raiz": "qudobeauty.com",
+      "ean_buscado": "8411061043844",
+      "producto_referencia": "Perfume De Hombre Carolina Herrera 212 Vip Men Black Eau De Parfum 100 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Fragancias",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8411061043844"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8411061043844",
+          "producto": "Perfume De Hombre Carolina Herrera 212 Vip Men Black Eau De Parfum 100 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8411061043844": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
