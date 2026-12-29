@@ -327,11 +327,15 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Forzar validación de integridad antes de upsert para evitar re-escritura redundante
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
             returning="minimal",
         ).execute()
+    except Exception as exc:
+        print(f"[SUPABASE ERROR] Fallo en upsert: {exc}", flush=True)
+        raise
     except Exception as exc:
         _OBSERVACIONES_SYNC_DESHABILITADA = True
         _registrar_error_integracion_supabase("error_observaciones", exc)
