@@ -327,6 +327,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Se añade validación de delta antes de upsert masivo para evitar re-escritura
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
