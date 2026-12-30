@@ -326,6 +326,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             continue
     if not payloads:
         return 0
+    # Validar si el payload realmente aporta nuevos EANs antes de realizar el upsert
     try:
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
