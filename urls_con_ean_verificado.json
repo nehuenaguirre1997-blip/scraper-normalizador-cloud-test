@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T19:06:36.232228+00:00",
-  "total_eans_buscados": 52415,
-  "total_urls_candidatas_visitadas": 215545,
-  "total_urls_con_ean_verificado": 19461,
+  "updated_at": "2026-12-30T19:38:03.153311+00:00",
+  "total_eans_buscados": 52454,
+  "total_urls_candidatas_visitadas": 215688,
+  "total_urls_con_ean_verificado": 19467,
   "total_tiendas_distintas": 1914,
   "total_urls_en_revision": 177,
   "total_urls_descartadas": 1760,
@@ -30632,7 +30632,7 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 366,
+      "cantidad_urls_verificadas": 367,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -37652,6 +37652,26 @@
           ],
           "evidencia_ean": {
             "7500435205450": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/suave-kids-shampoo-2en1-sandia-super-x-350-ml.html",
+          "ean": "7791293027883",
+          "eans_asociados": [
+            "7791293027883"
+          ],
+          "producto": "Shampoo Suave Kids 2 en 1 Sandía Surfer 350 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293027883": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -102431,7 +102451,7 @@
     {
       "dominio": "superonline.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 156,
+      "cantidad_urls_verificadas": 157,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -105595,6 +105615,28 @@
           ],
           "evidencia_ean": {
             "8001250120106": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/aceitunas-verdes-nucete-660-g",
+          "ean": "7792070000068",
+          "eans_asociados": [
+            "7792070000068"
+          ],
+          "producto": "Aceitunas verdes Nucete 660 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792070000068": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -108788,7 +108830,7 @@
     {
       "dominio": "soylola.com",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 146,
+      "cantidad_urls_verificadas": 147,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -111853,6 +111895,28 @@
           ],
           "evidencia_ean": {
             "7790299004256": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://soylola.com/shampoo/39864-shsuave-kids-2en1-sand-sufer-350cc-7791293027883.html",
+          "ean": "7791293027883",
+          "eans_asociados": [
+            "7791293027883"
+          ],
+          "producto": "Shampoo Suave Kids 2 en 1 Sandía Surfer 350 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293027883": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -268227,6 +268291,438 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "marybe.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 21,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://marybe.com.ar/pato-canasta-repuesto-lavanda-x-50",
+          "ean": "7790520026132",
+          "producto": "Limpiador inodoro canasta liquida Pato lavanda 50 ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/blem-pisos-plastificados-x400",
+          "ean": "7790520028648",
+          "producto": "Limpiador de Pisos Plastificados y Flotantes Blem Original Repuesto Económico 400 ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/biferdil-ampolla-p-t-x-20",
+          "ean": "7791001011357",
+          "producto": "Tratamiento Biferdil Ampolla Proteínas + Tricopéptidos. 20ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/algabo-baby-toallitas-humedas-x48-u",
+          "ean": "7791274202391",
+          "producto": "Toallitas húmedas pack individual Algabo x6 8 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/algabo-jabon-liquido-citrus-x900",
+          "ean": "7791274199516",
+          "eans_asociados": [
+            "7791274199516"
+          ],
+          "producto": "Jabón líquido Algabo ecopack citrus splash 900 cc",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274199516": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/chester-ice-desodorante-x-250",
+          "ean": "7791600060589",
+          "eans_asociados": [
+            "7791600060589"
+          ],
+          "producto": "Desodorante Chester Ice Aero x 250 Cc",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791600060589": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/biferdil-balsam-vegano-x-200",
+          "ean": "7791001009743",
+          "eans_asociados": [
+            "7791001009743"
+          ],
+          "producto": "Bálsamo Biferdil vegano 200 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791001009743": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/vieja-lavanda-locion-x60",
+          "ean": "7790626040278",
+          "eans_asociados": [
+            "7790626040278"
+          ],
+          "producto": "Locion Masculina Fulton Vieja Lavanda Fragancia Vieja Lavanda",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790626040278": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/colbert-desodorante-x-150",
+          "ean": "7791600192372",
+          "eans_asociados": [
+            "7791600192372"
+          ],
+          "producto": "Desodorante Masculino Colbert",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791600192372": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/glade-toque-rep-limon-x-2",
+          "ean": "7790520996237",
+          "eans_asociados": [
+            "7790520996237"
+          ],
+          "producto": "Aromatizante Limón Refrescante Toque Pack X 2 Un 9 Gr Glade",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520996237": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/inecto-savia-vegetal-natural-x-200",
+          "ean": "7794740081179",
+          "eans_asociados": [
+            "7794740081179"
+          ],
+          "producto": "Inecto Savia Natural Aloe Vera Con O Sin Enjuague 200 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794740081179": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/diabetex-crema-x-400",
+          "ean": "7798140251910",
+          "eans_asociados": [
+            "7798140251910"
+          ],
+          "producto": "Crema corporal DiabetTX hidratante 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798140251910": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/estrella-baby-shampoo-claros-x-250",
+          "ean": "7790064105027",
+          "eans_asociados": [
+            "7790064105027"
+          ],
+          "producto": "Shampoo cabellos claros Estrella Baby 250 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790064105027": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/estrella-baby-acondicionador-suave-x-250",
+          "ean": "7790064105041",
+          "eans_asociados": [
+            "7790064105041"
+          ],
+          "producto": "Acondicionador cabellos suaves Estrella Baby 250 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790064105041": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/biferdil-balsam-lino-x-400",
+          "ean": "7791001003727",
+          "eans_asociados": [
+            "7791001003727"
+          ],
+          "producto": "Bálsamo Biferdil semilla de lino 400 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791001003727": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/biferdil-shampoo-moringa-x-400",
+          "ean": "7791001009224",
+          "eans_asociados": [
+            "7791001009224"
+          ],
+          "producto": "Shampoo Biferdil Phytoplus Moringa Y Keratina 400ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791001009224": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/plaisance-hot-black-edp-x-80",
+          "ean": "7804907815629",
+          "eans_asociados": [
+            "7804907815629"
+          ],
+          "producto": "Perfume Eau de Parfum Hot in Black Floral 80 Ml Plaisance",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7804907815629": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/avengers-body-splash-iron-man",
+          "ean": "7791274002632",
+          "eans_asociados": [
+            "7791274002632"
+          ],
+          "producto": "Colonia Avengers Iron Man 125 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274002632": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/campanita-higienico-doble-hoja-x-20mts",
+          "ean": "7791070002676",
+          "eans_asociados": [
+            "7791070002676"
+          ],
+          "producto": "Papel Higiénico Campanita Doble Hoja",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791070002676": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/algabo-colonia-toy-story-x125",
+          "ean": "7791274202667",
+          "eans_asociados": [
+            "7791274202667"
+          ],
+          "producto": "Body splash Toy Story 125 ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274202667": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://marybe.com.ar/suave-kids-shampoo-2-1-sandia-x-350",
+          "ean": "7791293027883",
+          "eans_asociados": [
+            "7791293027883"
+          ],
+          "producto": "Shampoo Suave Kids 2 en 1 Sandía Surfer 350 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293027883": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790520026132",
+          "nombre": "PATO CANASTA REPUESTO LAVANDA X 50",
+          "marca": "",
+          "precio": "5860",
+          "cat1": "Limpieza del Hogar",
+          "cat2": "Baño y Cocina",
+          "imagen": "https://ss-cnt-001c.esmsv.com/r/content/host1/157d0dab7e5c1a28dd5e480f32f1181e//img/products/product-image-23682.png"
+        },
+        "urls_categorias_muestra": [
+          "https://marybe.com.ar/es-ar/11-limpieza-del-hogar-limpieza-del-hogar",
+          "https://marybe.com.ar/es-ar/bano-y-cocina"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "cotishop.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 20,
@@ -270348,417 +270844,6 @@
           "imagen": "https://www.fullfarma.com.ar/img/producto/kevin_spirit_bolsito_deo1621692002435.jpg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "marybe.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 20,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://marybe.com.ar/pato-canasta-repuesto-lavanda-x-50",
-          "ean": "7790520026132",
-          "producto": "Limpiador inodoro canasta liquida Pato lavanda 50 ml",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/blem-pisos-plastificados-x400",
-          "ean": "7790520028648",
-          "producto": "Limpiador de Pisos Plastificados y Flotantes Blem Original Repuesto Económico 400 ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/biferdil-ampolla-p-t-x-20",
-          "ean": "7791001011357",
-          "producto": "Tratamiento Biferdil Ampolla Proteínas + Tricopéptidos. 20ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/algabo-baby-toallitas-humedas-x48-u",
-          "ean": "7791274202391",
-          "producto": "Toallitas húmedas pack individual Algabo x6 8 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/algabo-jabon-liquido-citrus-x900",
-          "ean": "7791274199516",
-          "eans_asociados": [
-            "7791274199516"
-          ],
-          "producto": "Jabón líquido Algabo ecopack citrus splash 900 cc",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274199516": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/chester-ice-desodorante-x-250",
-          "ean": "7791600060589",
-          "eans_asociados": [
-            "7791600060589"
-          ],
-          "producto": "Desodorante Chester Ice Aero x 250 Cc",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791600060589": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/biferdil-balsam-vegano-x-200",
-          "ean": "7791001009743",
-          "eans_asociados": [
-            "7791001009743"
-          ],
-          "producto": "Bálsamo Biferdil vegano 200 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791001009743": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/vieja-lavanda-locion-x60",
-          "ean": "7790626040278",
-          "eans_asociados": [
-            "7790626040278"
-          ],
-          "producto": "Locion Masculina Fulton Vieja Lavanda Fragancia Vieja Lavanda",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790626040278": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/colbert-desodorante-x-150",
-          "ean": "7791600192372",
-          "eans_asociados": [
-            "7791600192372"
-          ],
-          "producto": "Desodorante Masculino Colbert",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791600192372": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/glade-toque-rep-limon-x-2",
-          "ean": "7790520996237",
-          "eans_asociados": [
-            "7790520996237"
-          ],
-          "producto": "Aromatizante Limón Refrescante Toque Pack X 2 Un 9 Gr Glade",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520996237": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/inecto-savia-vegetal-natural-x-200",
-          "ean": "7794740081179",
-          "eans_asociados": [
-            "7794740081179"
-          ],
-          "producto": "Inecto Savia Natural Aloe Vera Con O Sin Enjuague 200 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794740081179": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/diabetex-crema-x-400",
-          "ean": "7798140251910",
-          "eans_asociados": [
-            "7798140251910"
-          ],
-          "producto": "Crema corporal DiabetTX hidratante 400 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798140251910": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/estrella-baby-shampoo-claros-x-250",
-          "ean": "7790064105027",
-          "eans_asociados": [
-            "7790064105027"
-          ],
-          "producto": "Shampoo cabellos claros Estrella Baby 250 ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790064105027": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/estrella-baby-acondicionador-suave-x-250",
-          "ean": "7790064105041",
-          "eans_asociados": [
-            "7790064105041"
-          ],
-          "producto": "Acondicionador cabellos suaves Estrella Baby 250 ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790064105041": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/biferdil-balsam-lino-x-400",
-          "ean": "7791001003727",
-          "eans_asociados": [
-            "7791001003727"
-          ],
-          "producto": "Bálsamo Biferdil semilla de lino 400 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791001003727": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/biferdil-shampoo-moringa-x-400",
-          "ean": "7791001009224",
-          "eans_asociados": [
-            "7791001009224"
-          ],
-          "producto": "Shampoo Biferdil Phytoplus Moringa Y Keratina 400ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791001009224": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/plaisance-hot-black-edp-x-80",
-          "ean": "7804907815629",
-          "eans_asociados": [
-            "7804907815629"
-          ],
-          "producto": "Perfume Eau de Parfum Hot in Black Floral 80 Ml Plaisance",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7804907815629": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/avengers-body-splash-iron-man",
-          "ean": "7791274002632",
-          "eans_asociados": [
-            "7791274002632"
-          ],
-          "producto": "Colonia Avengers Iron Man 125 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274002632": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/campanita-higienico-doble-hoja-x-20mts",
-          "ean": "7791070002676",
-          "eans_asociados": [
-            "7791070002676"
-          ],
-          "producto": "Papel Higiénico Campanita Doble Hoja",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791070002676": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://marybe.com.ar/algabo-colonia-toy-story-x125",
-          "ean": "7791274202667",
-          "eans_asociados": [
-            "7791274202667"
-          ],
-          "producto": "Body splash Toy Story 125 ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274202667": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790520026132",
-          "nombre": "PATO CANASTA REPUESTO LAVANDA X 50",
-          "marca": "",
-          "precio": "5860",
-          "cat1": "Limpieza del Hogar",
-          "cat2": "Baño y Cocina",
-          "imagen": "https://ss-cnt-001c.esmsv.com/r/content/host1/157d0dab7e5c1a28dd5e480f32f1181e//img/products/product-image-23682.png"
-        },
-        "urls_categorias_muestra": [
-          "https://marybe.com.ar/es-ar/11-limpieza-del-hogar-limpieza-del-hogar",
-          "https://marybe.com.ar/es-ar/bano-y-cocina"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -311455,6 +311540,280 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "tiendadiran.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 12,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://tiendadiran.com.ar/shop/4113092-espatula-de-wengue-32x7-5-cm-117003",
+          "ean": "7799059085009",
+          "eans_asociados": [
+            "7799059085009"
+          ],
+          "producto": "Espatula De Wengue 32x7,5 Cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799059085009": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/411189-set-x-6-copas-de-vidrio-kingdom-transparente-160-m-100380",
+          "ean": "7799059068385",
+          "eans_asociados": [
+            "7799059068385"
+          ],
+          "producto": "Copa De Vidrio Transparente 160 Ml Kingdom",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799059068385": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/141967-portarretratos-plastico-colores-13x18-15x21-cm-bdf1318-142725",
+          "ean": "5012250006911",
+          "eans_asociados": [
+            "5012250006911"
+          ],
+          "producto": "Portarretrato Vértigo 13cmx18cm Neutro 1u Surtido",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "5012250006911": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/4111315-espatula-de-madera-de-teca-40-cm-145323",
+          "ean": "7799059089571",
+          "eans_asociados": [
+            "7799059089571"
+          ],
+          "producto": "Espátula de Madera 40 Cm 1 Un Espátula De Madera De Teca 40 Cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799059089571": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/4112704-fuente-de-vidrio-templado-oval-39x27-5-cm-104793",
+          "ean": "6952473603162",
+          "eans_asociados": [
+            "6952473603162"
+          ],
+          "producto": "Fuente De Vidrio Templado Oval 39x27,5 Cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "6952473603162": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/411914-aceitera-de-vidrio-rayada-bombe-400-ml-152366",
+          "ean": "7799059065551",
+          "eans_asociados": [
+            "7799059065551"
+          ],
+          "producto": "Aceitera Vidrio Ra",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799059065551": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/193804-sahumerio-tibetano-aromanza-x-8-diamante-negro-85126",
+          "ean": "7798375127677",
+          "eans_asociados": [
+            "7798375127677"
+          ],
+          "producto": "Sahumerios Tibet X 8 V. Diamante Aromanza",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7798375127677": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/4114507-jarra-de-vidrio-fira-1600-ml-140347",
+          "ean": "7799059064073",
+          "eans_asociados": [
+            "7799059064073"
+          ],
+          "producto": "Jarra De Vidrio Fira 1600 Ml",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799059064073": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/4111429-set-x-6-pocillos-de-cafe-conicos-200-ml-145435",
+          "ean": "6972613082749",
+          "eans_asociados": [
+            "6972613082749"
+          ],
+          "producto": "Yerba Mate Liviana 1 Kg La Tranquera Pocillo S/m",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "6972613082749": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/4112717-espatula-serrucho-de-acero-black-28x5cm-104806",
+          "ean": "7799059014719",
+          "eans_asociados": [
+            "7799059014719"
+          ],
+          "producto": "Espatula Serrucho De Acero Black 28x5cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799059014719": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/deco-hogar-centro-de-mesa-203/411030-centro-de-mesa-ovalado-vinh-natural-40x30-cm-100286",
+          "ean": "7799059055576",
+          "eans_asociados": [
+            "7799059055576"
+          ],
+          "producto": "Centro De Mesa Ovalado Vinh Natural",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799059055576": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tiendadiran.com.ar/shop/4111386-tabla-para-picar-granite-black-30x20-cm-145393",
+          "ean": "7799059074812",
+          "eans_asociados": [
+            "7799059074812"
+          ],
+          "producto": "Tabla Para Picar Granite Black 30x20 Cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)"
+          ],
+          "evidencia_ean": {
+            "7799059074812": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7799059085009",
+          "nombre": "Espatula De Wengue 32X7,5 Cm",
+          "marca": "Diran Bazar & Deco",
+          "precio": "10394.77",
+          "cat1": "Bazar",
+          "cat2": "Utensilios",
+          "imagen": "https://tiendadiran.com.ar/web/image/product.product/112990/image_1920?unique=2a15c17"
+        },
+        "urls_categorias_muestra": [
+          "https://tiendadiran.com.ar/shop/category/navidad-503",
+          "https://tiendadiran.com.ar/shop/category/aromas-150",
+          "https://tiendadiran.com.ar/shop/category/bazar-162",
+          "https://tiendadiran.com.ar/shop/category/deco-hogar-200",
+          "https://tiendadiran.com.ar/shop/category/deco-bath-215",
+          "https://tiendadiran.com.ar/shop/category/plantas-226"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmava.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 11,
@@ -312217,260 +312576,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.ferreteriaelangulo.com.ar/productos/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "tiendadiran.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 11,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://tiendadiran.com.ar/shop/4113092-espatula-de-wengue-32x7-5-cm-117003",
-          "ean": "7799059085009",
-          "eans_asociados": [
-            "7799059085009"
-          ],
-          "producto": "Espatula De Wengue 32x7,5 Cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7799059085009": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/411189-set-x-6-copas-de-vidrio-kingdom-transparente-160-m-100380",
-          "ean": "7799059068385",
-          "eans_asociados": [
-            "7799059068385"
-          ],
-          "producto": "Copa De Vidrio Transparente 160 Ml Kingdom",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7799059068385": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/141967-portarretratos-plastico-colores-13x18-15x21-cm-bdf1318-142725",
-          "ean": "5012250006911",
-          "eans_asociados": [
-            "5012250006911"
-          ],
-          "producto": "Portarretrato Vértigo 13cmx18cm Neutro 1u Surtido",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "5012250006911": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/4111315-espatula-de-madera-de-teca-40-cm-145323",
-          "ean": "7799059089571",
-          "eans_asociados": [
-            "7799059089571"
-          ],
-          "producto": "Espátula de Madera 40 Cm 1 Un Espátula De Madera De Teca 40 Cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7799059089571": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/4112704-fuente-de-vidrio-templado-oval-39x27-5-cm-104793",
-          "ean": "6952473603162",
-          "eans_asociados": [
-            "6952473603162"
-          ],
-          "producto": "Fuente De Vidrio Templado Oval 39x27,5 Cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "6952473603162": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/411914-aceitera-de-vidrio-rayada-bombe-400-ml-152366",
-          "ean": "7799059065551",
-          "eans_asociados": [
-            "7799059065551"
-          ],
-          "producto": "Aceitera Vidrio Ra",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7799059065551": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/193804-sahumerio-tibetano-aromanza-x-8-diamante-negro-85126",
-          "ean": "7798375127677",
-          "eans_asociados": [
-            "7798375127677"
-          ],
-          "producto": "Sahumerios Tibet X 8 V. Diamante Aromanza",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7798375127677": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/4114507-jarra-de-vidrio-fira-1600-ml-140347",
-          "ean": "7799059064073",
-          "eans_asociados": [
-            "7799059064073"
-          ],
-          "producto": "Jarra De Vidrio Fira 1600 Ml",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7799059064073": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/4111429-set-x-6-pocillos-de-cafe-conicos-200-ml-145435",
-          "ean": "6972613082749",
-          "eans_asociados": [
-            "6972613082749"
-          ],
-          "producto": "Yerba Mate Liviana 1 Kg La Tranquera Pocillo S/m",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "6972613082749": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/4112717-espatula-serrucho-de-acero-black-28x5cm-104806",
-          "ean": "7799059014719",
-          "eans_asociados": [
-            "7799059014719"
-          ],
-          "producto": "Espatula Serrucho De Acero Black 28x5cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7799059014719": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://tiendadiran.com.ar/shop/deco-hogar-centro-de-mesa-203/411030-centro-de-mesa-ovalado-vinh-natural-40x30-cm-100286",
-          "ean": "7799059055576",
-          "eans_asociados": [
-            "7799059055576"
-          ],
-          "producto": "Centro De Mesa Ovalado Vinh Natural",
-          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)"
-          ],
-          "evidencia_ean": {
-            "7799059055576": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7799059085009",
-          "nombre": "Espatula De Wengue 32X7,5 Cm",
-          "marca": "Diran Bazar & Deco",
-          "precio": "10394.77",
-          "cat1": "Bazar",
-          "cat2": "Utensilios",
-          "imagen": "https://tiendadiran.com.ar/web/image/product.product/112990/image_1920?unique=2a15c17"
-        },
-        "urls_categorias_muestra": [
-          "https://tiendadiran.com.ar/shop/category/navidad-503",
-          "https://tiendadiran.com.ar/shop/category/aromas-150",
-          "https://tiendadiran.com.ar/shop/category/bazar-162",
-          "https://tiendadiran.com.ar/shop/category/deco-hogar-200",
-          "https://tiendadiran.com.ar/shop/category/deco-bath-215",
-          "https://tiendadiran.com.ar/shop/category/plantas-226"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -320162,6 +320267,246 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "deephouse.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 10,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://deephouse.com.ar/p/7790290002176",
+          "ean": "7790290002176",
+          "eans_asociados": [
+            "7790290002176"
+          ],
+          "producto": "Fernet Branca Menta 450 Ml",
+          "rubro": "Bebidas > Aperitivos y Licores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790290002176": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://deephouse.com.ar/p/8033102690062",
+          "ean": "8033102690062",
+          "eans_asociados": [
+            "8033102690062"
+          ],
+          "producto": "Galletitas rellenas Grisbi crema de chocolate 150 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8033102690062": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://deephouse.com.ar/p/7891155047155",
+          "ean": "7891155047155",
+          "eans_asociados": [
+            "7891155047155"
+          ],
+          "producto": "Copa Champagne Brunello Transparente Vidrio 225 Ml 23,5 Cm Nadir",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7891155047155": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://deephouse.com.ar/p/7891155047131",
+          "ean": "7891155047131",
+          "eans_asociados": [
+            "7891155047131"
+          ],
+          "producto": "Copa Brunello Transparente Vidrio 490 Ml 22,8 Cm Nadir",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7891155047131": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://deephouse.com.ar/p/7790975017471",
+          "ean": "7790975017471",
+          "eans_asociados": [
+            "7790975017471"
+          ],
+          "producto": "Vino Blanco Latitud 33 Chardonnay 750 Cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790975017471": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://deephouse.com.ar/p/7792798012497",
+          "ean": "7792798012497",
+          "eans_asociados": [
+            "7792798012497"
+          ],
+          "producto": "Gin Bosque 500 cc",
+          "rubro": "Bebidas > Bebidas Blancas y Destilados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792798012497": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://deephouse.com.ar/p/7792340000774",
+          "ean": "7792340000774",
+          "eans_asociados": [
+            "7792340000774"
+          ],
+          "producto": "Chucrut Meridiano en frasco 330 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792340000774": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://deephouse.com.ar/p/7798139011723",
+          "ean": "7798139011723",
+          "eans_asociados": [
+            "7798139011723"
+          ],
+          "producto": "Aceitunas verdes rellenas con palmitos Famiglia Gullo 200 grs",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798139011723": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://deephouse.com.ar/p/7798382930017",
+          "ean": "7798382930017",
+          "eans_asociados": [
+            "7798382930017"
+          ],
+          "producto": "Hummus clásico Mestizo 175 g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798382930017": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://deephouse.com.ar/p/7798083084316",
+          "ean": "7798083084316",
+          "eans_asociados": [
+            "7798083084316"
+          ],
+          "producto": "Vino Altus Cabernet Sauvignon",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798083084316": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790290002176",
+          "nombre": "FERNET BRANCA MENTA 450CC",
+          "marca": "FRATELLI BRANCA",
+          "precio": "5100.00",
+          "cat1": "APERITIVOS",
+          "cat2": "",
+          "imagen": "https://deephouse.com.ar/uploads/products/1796338103258-tleazwac.png"
+        },
+        "urls_categorias_muestra": [
+          "https://deephouse.com.ar/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "gauchostore.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 9,
@@ -323500,225 +323845,6 @@
         },
         "urls_categorias_muestra": [
           "https://esmasproductos.com/en/red-wine-wine/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "deephouse.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 9,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://deephouse.com.ar/p/7790290002176",
-          "ean": "7790290002176",
-          "eans_asociados": [
-            "7790290002176"
-          ],
-          "producto": "Fernet Branca Menta 450 Ml",
-          "rubro": "Bebidas > Aperitivos y Licores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790290002176": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://deephouse.com.ar/p/8033102690062",
-          "ean": "8033102690062",
-          "eans_asociados": [
-            "8033102690062"
-          ],
-          "producto": "Galletitas rellenas Grisbi crema de chocolate 150 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "8033102690062": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://deephouse.com.ar/p/7891155047155",
-          "ean": "7891155047155",
-          "eans_asociados": [
-            "7891155047155"
-          ],
-          "producto": "Copa Champagne Brunello Transparente Vidrio 225 Ml 23,5 Cm Nadir",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7891155047155": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://deephouse.com.ar/p/7891155047131",
-          "ean": "7891155047131",
-          "eans_asociados": [
-            "7891155047131"
-          ],
-          "producto": "Copa Brunello Transparente Vidrio 490 Ml 22,8 Cm Nadir",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7891155047131": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://deephouse.com.ar/p/7790975017471",
-          "ean": "7790975017471",
-          "eans_asociados": [
-            "7790975017471"
-          ],
-          "producto": "Vino Blanco Latitud 33 Chardonnay 750 Cc",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790975017471": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://deephouse.com.ar/p/7792798012497",
-          "ean": "7792798012497",
-          "eans_asociados": [
-            "7792798012497"
-          ],
-          "producto": "Gin Bosque 500 cc",
-          "rubro": "Bebidas > Bebidas Blancas y Destilados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7792798012497": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://deephouse.com.ar/p/7792340000774",
-          "ean": "7792340000774",
-          "eans_asociados": [
-            "7792340000774"
-          ],
-          "producto": "Chucrut Meridiano en frasco 330 g",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7792340000774": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://deephouse.com.ar/p/7798139011723",
-          "ean": "7798139011723",
-          "eans_asociados": [
-            "7798139011723"
-          ],
-          "producto": "Aceitunas verdes rellenas con palmitos Famiglia Gullo 200 grs",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798139011723": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://deephouse.com.ar/p/7798382930017",
-          "ean": "7798382930017",
-          "eans_asociados": [
-            "7798382930017"
-          ],
-          "producto": "Hummus clásico Mestizo 175 g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798382930017": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790290002176",
-          "nombre": "FERNET BRANCA MENTA 450CC",
-          "marca": "FRATELLI BRANCA",
-          "precio": "5100.00",
-          "cat1": "APERITIVOS",
-          "cat2": "",
-          "imagen": "https://deephouse.com.ar/uploads/products/1796338103258-tleazwac.png"
-        },
-        "urls_categorias_muestra": [
-          "https://deephouse.com.ar/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -1156092,6 +1156218,252 @@
       ],
       "evidencia_ean": {
         "7791479000068": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://superonline.ar/p/aceitunas-verdes-nucete-660-g",
+      "dominio": "superonline.ar",
+      "dominio_raiz": "superonline.ar",
+      "ean_buscado": "7792070000068",
+      "producto_referencia": "Aceitunas verdes Nucete 660 g",
+      "rubro": "Almacén > Conservas y Encurtidos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792070000068"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792070000068",
+          "producto": "Aceitunas verdes Nucete 660 g",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792070000068": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/suave-kids-shampoo-2en1-sandia-super-x-350-ml.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7791293027883",
+      "producto_referencia": "Shampoo Suave Kids 2 en 1 Sandía Surfer 350 ml",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293027883"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293027883",
+          "producto": "Shampoo Suave Kids 2 en 1 Sandía Surfer 350 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293027883": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://soylola.com/shampoo/39864-shsuave-kids-2en1-sand-sufer-350cc-7791293027883.html",
+      "dominio": "soylola.com",
+      "dominio_raiz": "soylola.com",
+      "ean_buscado": "7791293027883",
+      "producto_referencia": "Shampoo Suave Kids 2 en 1 Sandía Surfer 350 ml",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293027883"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293027883",
+          "producto": "Shampoo Suave Kids 2 en 1 Sandía Surfer 350 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293027883": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://marybe.com.ar/suave-kids-shampoo-2-1-sandia-x-350",
+      "dominio": "marybe.com.ar",
+      "dominio_raiz": "marybe.com.ar",
+      "ean_buscado": "7791293027883",
+      "producto_referencia": "Shampoo Suave Kids 2 en 1 Sandía Surfer 350 ml",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293027883"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293027883",
+          "producto": "Shampoo Suave Kids 2 en 1 Sandía Surfer 350 ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293027883": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://tiendadiran.com.ar/shop/4111386-tabla-para-picar-granite-black-30x20-cm-145393",
+      "dominio": "tiendadiran.com.ar",
+      "dominio_raiz": "tiendadiran.com.ar",
+      "ean_buscado": "7799059074812",
+      "producto_referencia": "Tabla Para Picar Granite Black 30x20 Cm",
+      "rubro": "Hogar y Bazar > Bazar y Cocina",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799059074812"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799059074812",
+          "producto": "Tabla Para Picar Granite Black 30x20 Cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799059074812": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://deephouse.com.ar/p/7798083084316",
+      "dominio": "deephouse.com.ar",
+      "dominio_raiz": "deephouse.com.ar",
+      "ean_buscado": "7798083084316",
+      "producto_referencia": "Vino Altus Cabernet Sauvignon",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798083084316"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798083084316",
+          "producto": "Vino Altus Cabernet Sauvignon",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798083084316": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
