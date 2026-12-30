@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T12:07:14.623650+00:00",
-  "total_eans_buscados": 51406,
-  "total_urls_candidatas_visitadas": 211914,
-  "total_urls_con_ean_verificado": 19113,
+  "updated_at": "2026-12-30T12:22:05.649526+00:00",
+  "total_eans_buscados": 51444,
+  "total_urls_candidatas_visitadas": 212066,
+  "total_urls_con_ean_verificado": 19123,
   "total_tiendas_distintas": 1903,
   "total_urls_en_revision": 174,
   "total_urls_descartadas": 1760,
@@ -12747,7 +12747,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 445,
+      "cantidad_urls_verificadas": 446,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -21459,6 +21459,28 @@
           ],
           "evidencia_ean": {
             "7790060009329": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/limpiador-harpic-power-plus-10x-citrus-500ml",
+          "ean": "7791130681421",
+          "eans_asociados": [
+            "7791130681421"
+          ],
+          "producto": "Gel limpiador desinfectante para inodoros Harpic power plus citrus 500 ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791130681421": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -174901,7 +174923,7 @@
     {
       "dominio": "necxus.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 66,
+      "cantidad_urls_verificadas": 67,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -176170,6 +176192,27 @@
           ],
           "evidencia_ean": {
             "5692003431933": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.necxus.com.ar/productos/45858/kit-teclado-y-mouse-trust-primo-negro-25433",
+          "ean": "8713439254334",
+          "eans_asociados": [
+            "8713439254334"
+          ],
+          "producto": "Kit teclado y mouse Trust Primo negro 25433",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8713439254334": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -228505,7 +228548,7 @@
     {
       "dominio": "newgarden.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 34,
+      "cantidad_urls_verificadas": 35,
       "ubicaciones_ean_detectadas": [
         "Meta tag",
         "Product identifier meta tag",
@@ -229235,6 +229278,28 @@
           ],
           "evidencia_ean": {
             "7798221642088": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://newgarden.com.ar/granola-con-manzana-y-canela-green-mills-250g.html",
+          "ean": "7791351007901",
+          "eans_asociados": [
+            "7791351007901"
+          ],
+          "producto": "Granola Manzana Y Canela X 250 Grs bsa",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "7791351007901": {
               "method": "product_meta_identifier",
               "confidence": "high"
             }
@@ -235112,6 +235177,647 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "maxcleanlaplata.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 31,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7501058753458",
+          "ean": "7501058753458",
+          "producto": "Quitamanchas Vanish polvo blanco 120 g",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxcleanlaplata.com.ar/producto/7793253007591",
+          "ean": "7793253007591",
+          "producto": "Limpiador desinfectante Poett Huellitas de Frescura 900 ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790047001148",
+          "ean": "7790047001148",
+          "producto": "Antitranspirante en aerosol men Mac Gregor neutral 160 cc",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790047000035/escudo-mmm-azul-360cc",
+          "ean": "7790047000035",
+          "producto": "Insecticida Mata Moscas Y Mosquitos Escudo 360 Ml",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7796988004484",
+          "ean": "7796988004484",
+          "producto": "Mate Beruplast Decorados Con Caja",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7798322403342",
+          "ean": "7798322403342",
+          "eans_asociados": [
+            "7798322403342"
+          ],
+          "producto": "Encendedor Cocina Candela 1 Ud",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798322403342": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7798081193706",
+          "ean": "7798081193706",
+          "eans_asociados": [
+            "7798081193706"
+          ],
+          "producto": "Contenedor Hermético Con Divisiones 1600 Ml",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798081193706": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790250913313/higienol-max-4-x-80-mts-tec-panal",
+          "ean": "7790250913313",
+          "eans_asociados": [
+            "7790250913313"
+          ],
+          "producto": "Papel Higiénico Higienol Max, Hoja Simple, Paq 4 Unid X 80 Mts C/u",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790250913313": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxcleanlaplata.com.ar/producto/7798238110884",
+          "ean": "7798238110884",
+          "eans_asociados": [
+            "7798238110884"
+          ],
+          "producto": "Lavandina en Gel Citrus 1 Lts Limpialin",
+          "rubro": "Limpieza > Lavandinas y Desinfectantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798238110884": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxcleanlaplata.com.ar/producto/7798238110327",
+          "ean": "7798238110327",
+          "eans_asociados": [
+            "7798238110327"
+          ],
+          "producto": "Lavandina En Gel Limpialin 1lt",
+          "rubro": "Limpieza > Lavandinas y Desinfectantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798238110327": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790520014214",
+          "ean": "7790520014214",
+          "eans_asociados": [
+            "7790520014214"
+          ],
+          "producto": "Desinfectante De Ambientes Y Elimina Olores Lysoform Cítrica En Aerosol 360ml",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790520014214": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790250000358",
+          "ean": "7790250000358",
+          "eans_asociados": [
+            "7790250000358"
+          ],
+          "producto": "Pañuelos Descartables Triple Hoja x 10 Un Elite",
+          "rubro": "Limpieza > Papeles y Descartables",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790250000358": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7798319211479",
+          "ean": "7798319211479",
+          "eans_asociados": [
+            "7798319211479"
+          ],
+          "producto": "Pincel De Silicona Gourmet Gris Hudson X1 U",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798319211479": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7791231110226",
+          "ean": "7791231110226",
+          "eans_asociados": [
+            "7791231110226"
+          ],
+          "producto": "Cajon Yute 12 Lt Surtido Star Company",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791231110226": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxcleanlaplata.com.ar/producto/7791290794436/cif-bioactive-bao-900-ml",
+          "ean": "7791290794436",
+          "eans_asociados": [
+            "7791290794436"
+          ],
+          "producto": "Limpiador Cif Baño Bioactive Dp 900ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791290794436": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790250099123",
+          "ean": "7790250099123",
+          "eans_asociados": [
+            "7790250099123"
+          ],
+          "producto": "Toalla femenina normal suave con aloe Ladysoft x 8 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790250099123": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7793350125082",
+          "ean": "7793350125082",
+          "eans_asociados": [
+            "7793350125082"
+          ],
+          "producto": "Limpia Metales Rex 500",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7793350125082": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7792150214880",
+          "ean": "7792150214880",
+          "eans_asociados": [
+            "7792150214880"
+          ],
+          "producto": "Raticida Brumoline Full Sobre X 90 Gr",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7792150214880": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790520017369",
+          "ean": "7790520017369",
+          "eans_asociados": [
+            "7790520017369"
+          ],
+          "producto": "Raid Mats Mosquitos Y Zancudos-72 Un cja",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790520017369": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7791274005275/quita-esmale-fortalecedor-x-50-ml-algabo",
+          "ean": "7791274005275",
+          "eans_asociados": [
+            "7791274005275"
+          ],
+          "producto": "Quitaesmalte Algabo fortalecedor 50 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791274005275": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://maxcleanlaplata.com.ar/producto/7791762110078/cuaderno-rayado-48-hojas-gloria",
+          "ean": "7791762110078",
+          "eans_asociados": [
+            "7791762110078"
+          ],
+          "producto": "Cuaderno Gloria Tapa Fina Rayado 16x21 48 Hojas",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791762110078": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7795587005205",
+          "ean": "7795587005205",
+          "eans_asociados": [
+            "7795587005205"
+          ],
+          "producto": "Sacacorchos 520 Gris x 1 Un Loekemeyer",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7795587005205": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7798467330015",
+          "ean": "7798467330015",
+          "eans_asociados": [
+            "7798467330015"
+          ],
+          "producto": "Capsulas Para La Ropa Powerful 3 En 1 X20",
+          "rubro": "Limpieza > Cuidado de la Ropa",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798467330015": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7793253001018",
+          "ean": "7793253001018",
+          "eans_asociados": [
+            "7793253001018"
+          ],
+          "producto": "Lavandina En Gel Ayudín Pureza Cítrica 700 Ml",
+          "rubro": "Limpieza > Lavandinas y Desinfectantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7793253001018": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7790520995483/blem-lustra-muebles-360-ml-60-ml-gratis",
+          "ean": "7790520995483",
+          "eans_asociados": [
+            "7790520995483"
+          ],
+          "producto": "Lustramuebles Aero Blem Madera Original 420ml",
+          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790520995483": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7793015000433",
+          "ean": "7793015000433",
+          "eans_asociados": [
+            "7793015000433"
+          ],
+          "producto": "Termo Lumilagro Creta 0,65lt",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7793015000433": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7796988000523",
+          "ean": "7796988000523",
+          "eans_asociados": [
+            "7796988000523"
+          ],
+          "producto": "Portamaceta Beruplast Facetado Articulo 52",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7796988000523": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7791290789913",
+          "ean": "7791290789913",
+          "eans_asociados": [
+            "7791290789913"
+          ],
+          "producto": "Limpiador Líquido Cif Baño Biodegradable 450 Ml Doypack",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791290789913": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7791274200533/toallitas-humedas-bb-hipoalergenicas-x-48-uni-algabo",
+          "ean": "7791274200533",
+          "eans_asociados": [
+            "7791274200533"
+          ],
+          "producto": "Toallitas humedas Algabo baby biodegradable 48 uni",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791274200533": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7798319215705",
+          "ean": "7798319215705",
+          "eans_asociados": [
+            "7798319215705"
+          ],
+          "producto": "Cuchara Nylon Gris X 1 Un Hudson",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7798319215705": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.maxcleanlaplata.com.ar/producto/7791130681421",
+          "ean": "7791130681421",
+          "eans_asociados": [
+            "7791130681421"
+          ],
+          "producto": "Gel limpiador desinfectante para inodoros Harpic power plus citrus 500 ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7791130681421": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7501058753458",
+          "nombre": "VANISH BLANCO TOTAL EN POLVO 120 GR.",
+          "marca": "VANISH BLANCO TOTAL EN POLVO 120 GR.",
+          "precio": "5776",
+          "cat1": "PRODUCTOS",
+          "cat2": "",
+          "imagen": "https://cdn.v2.tiendanegocio.com/gallery/18984/img_18984_18ed3b9edd7.jpeg"
+        },
+        "urls_categorias_muestra": [
+          "productos/accesoriosdelimpieza",
+          "productos/cabos-y-palos",
+          "productos/cepillos",
+          "productos/esponjas",
+          "productos/guantes",
+          "productos/lampazos-y-baldes-escurridores",
+          "productos/limpia-vidrio-y-pasa-cera",
+          "productos/palas",
+          "productos/plumeros",
+          "productos/secadores-y-sopapas",
+          "productos/trapos"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "lemalibros.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 30,
@@ -235771,626 +236477,6 @@
           "https://www.lemalibros.com.ar/catalogo/novelas1/",
           "https://www.lemalibros.com.ar/catalogo/ficcion/",
           "https://www.lemalibros.com.ar/catalogo/no-ficcion/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "maxcleanlaplata.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 30,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7501058753458",
-          "ean": "7501058753458",
-          "producto": "Quitamanchas Vanish polvo blanco 120 g",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxcleanlaplata.com.ar/producto/7793253007591",
-          "ean": "7793253007591",
-          "producto": "Limpiador desinfectante Poett Huellitas de Frescura 900 ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790047001148",
-          "ean": "7790047001148",
-          "producto": "Antitranspirante en aerosol men Mac Gregor neutral 160 cc",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790047000035/escudo-mmm-azul-360cc",
-          "ean": "7790047000035",
-          "producto": "Insecticida Mata Moscas Y Mosquitos Escudo 360 Ml",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7796988004484",
-          "ean": "7796988004484",
-          "producto": "Mate Beruplast Decorados Con Caja",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7798322403342",
-          "ean": "7798322403342",
-          "eans_asociados": [
-            "7798322403342"
-          ],
-          "producto": "Encendedor Cocina Candela 1 Ud",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798322403342": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7798081193706",
-          "ean": "7798081193706",
-          "eans_asociados": [
-            "7798081193706"
-          ],
-          "producto": "Contenedor Hermético Con Divisiones 1600 Ml",
-          "rubro": "Hogar y Bazar > Organización del Hogar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798081193706": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790250913313/higienol-max-4-x-80-mts-tec-panal",
-          "ean": "7790250913313",
-          "eans_asociados": [
-            "7790250913313"
-          ],
-          "producto": "Papel Higiénico Higienol Max, Hoja Simple, Paq 4 Unid X 80 Mts C/u",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790250913313": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxcleanlaplata.com.ar/producto/7798238110884",
-          "ean": "7798238110884",
-          "eans_asociados": [
-            "7798238110884"
-          ],
-          "producto": "Lavandina en Gel Citrus 1 Lts Limpialin",
-          "rubro": "Limpieza > Lavandinas y Desinfectantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798238110884": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxcleanlaplata.com.ar/producto/7798238110327",
-          "ean": "7798238110327",
-          "eans_asociados": [
-            "7798238110327"
-          ],
-          "producto": "Lavandina En Gel Limpialin 1lt",
-          "rubro": "Limpieza > Lavandinas y Desinfectantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798238110327": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790520014214",
-          "ean": "7790520014214",
-          "eans_asociados": [
-            "7790520014214"
-          ],
-          "producto": "Desinfectante De Ambientes Y Elimina Olores Lysoform Cítrica En Aerosol 360ml",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790520014214": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790250000358",
-          "ean": "7790250000358",
-          "eans_asociados": [
-            "7790250000358"
-          ],
-          "producto": "Pañuelos Descartables Triple Hoja x 10 Un Elite",
-          "rubro": "Limpieza > Papeles y Descartables",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790250000358": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7798319211479",
-          "ean": "7798319211479",
-          "eans_asociados": [
-            "7798319211479"
-          ],
-          "producto": "Pincel De Silicona Gourmet Gris Hudson X1 U",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798319211479": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7791231110226",
-          "ean": "7791231110226",
-          "eans_asociados": [
-            "7791231110226"
-          ],
-          "producto": "Cajon Yute 12 Lt Surtido Star Company",
-          "rubro": "Hogar y Bazar > Organización del Hogar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791231110226": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxcleanlaplata.com.ar/producto/7791290794436/cif-bioactive-bao-900-ml",
-          "ean": "7791290794436",
-          "eans_asociados": [
-            "7791290794436"
-          ],
-          "producto": "Limpiador Cif Baño Bioactive Dp 900ml",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791290794436": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790250099123",
-          "ean": "7790250099123",
-          "eans_asociados": [
-            "7790250099123"
-          ],
-          "producto": "Toalla femenina normal suave con aloe Ladysoft x 8 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790250099123": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7793350125082",
-          "ean": "7793350125082",
-          "eans_asociados": [
-            "7793350125082"
-          ],
-          "producto": "Limpia Metales Rex 500",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7793350125082": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7792150214880",
-          "ean": "7792150214880",
-          "eans_asociados": [
-            "7792150214880"
-          ],
-          "producto": "Raticida Brumoline Full Sobre X 90 Gr",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7792150214880": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790520017369",
-          "ean": "7790520017369",
-          "eans_asociados": [
-            "7790520017369"
-          ],
-          "producto": "Raid Mats Mosquitos Y Zancudos-72 Un cja",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790520017369": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7791274005275/quita-esmale-fortalecedor-x-50-ml-algabo",
-          "ean": "7791274005275",
-          "eans_asociados": [
-            "7791274005275"
-          ],
-          "producto": "Quitaesmalte Algabo fortalecedor 50 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791274005275": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://maxcleanlaplata.com.ar/producto/7791762110078/cuaderno-rayado-48-hojas-gloria",
-          "ean": "7791762110078",
-          "eans_asociados": [
-            "7791762110078"
-          ],
-          "producto": "Cuaderno Gloria Tapa Fina Rayado 16x21 48 Hojas",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791762110078": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7795587005205",
-          "ean": "7795587005205",
-          "eans_asociados": [
-            "7795587005205"
-          ],
-          "producto": "Sacacorchos 520 Gris x 1 Un Loekemeyer",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7795587005205": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7798467330015",
-          "ean": "7798467330015",
-          "eans_asociados": [
-            "7798467330015"
-          ],
-          "producto": "Capsulas Para La Ropa Powerful 3 En 1 X20",
-          "rubro": "Limpieza > Cuidado de la Ropa",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798467330015": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7793253001018",
-          "ean": "7793253001018",
-          "eans_asociados": [
-            "7793253001018"
-          ],
-          "producto": "Lavandina En Gel Ayudín Pureza Cítrica 700 Ml",
-          "rubro": "Limpieza > Lavandinas y Desinfectantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7793253001018": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7790520995483/blem-lustra-muebles-360-ml-60-ml-gratis",
-          "ean": "7790520995483",
-          "eans_asociados": [
-            "7790520995483"
-          ],
-          "producto": "Lustramuebles Aero Blem Madera Original 420ml",
-          "rubro": "Limpieza > Limpiadores de Superficies y Pisos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790520995483": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7793015000433",
-          "ean": "7793015000433",
-          "eans_asociados": [
-            "7793015000433"
-          ],
-          "producto": "Termo Lumilagro Creta 0,65lt",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7793015000433": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7796988000523",
-          "ean": "7796988000523",
-          "eans_asociados": [
-            "7796988000523"
-          ],
-          "producto": "Portamaceta Beruplast Facetado Articulo 52",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7796988000523": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7791290789913",
-          "ean": "7791290789913",
-          "eans_asociados": [
-            "7791290789913"
-          ],
-          "producto": "Limpiador Líquido Cif Baño Biodegradable 450 Ml Doypack",
-          "rubro": "Limpieza > Limpieza de Baño",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791290789913": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7791274200533/toallitas-humedas-bb-hipoalergenicas-x-48-uni-algabo",
-          "ean": "7791274200533",
-          "eans_asociados": [
-            "7791274200533"
-          ],
-          "producto": "Toallitas humedas Algabo baby biodegradable 48 uni",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7791274200533": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.maxcleanlaplata.com.ar/producto/7798319215705",
-          "ean": "7798319215705",
-          "eans_asociados": [
-            "7798319215705"
-          ],
-          "producto": "Cuchara Nylon Gris X 1 Un Hudson",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7798319215705": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7501058753458",
-          "nombre": "VANISH BLANCO TOTAL EN POLVO 120 GR.",
-          "marca": "VANISH BLANCO TOTAL EN POLVO 120 GR.",
-          "precio": "5776",
-          "cat1": "PRODUCTOS",
-          "cat2": "",
-          "imagen": "https://cdn.v2.tiendanegocio.com/gallery/18984/img_18984_18ed3b9edd7.jpeg"
-        },
-        "urls_categorias_muestra": [
-          "productos/accesoriosdelimpieza",
-          "productos/cabos-y-palos",
-          "productos/cepillos",
-          "productos/esponjas",
-          "productos/guantes",
-          "productos/lampazos-y-baldes-escurridores",
-          "productos/limpia-vidrio-y-pasa-cera",
-          "productos/palas",
-          "productos/plumeros",
-          "productos/secadores-y-sopapas",
-          "productos/trapos"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -256850,6 +256936,475 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "abacojugueteria.com",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 22,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://abacojugueteria.com/producto/pelela-con-tapa-licencias/",
+          "ean": "7798004835737",
+          "producto": "Pelela Mickey 3 Funciones",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/blocky-x-plorer-mision-a-marte-transbordador/",
+          "ean": "7797336006884",
+          "producto": "Bloques De Ensamble Blocky Xplorer Transbord 148p",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/duravit-puzzle-x4-transporte/",
+          "ean": "7792435000054",
+          "producto": "Puzzle Duravit X 1 Un Transportes 5 Cja 1 Un",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/bontus-laberinto-extremo/",
+          "ean": "7798155600918",
+          "eans_asociados": [
+            "7798155600918"
+          ],
+          "producto": "Juego Bontus Laberinto Extremo",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798155600918": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/arbrex-mesa-y-sillas-metal/",
+          "ean": "7798118442678",
+          "eans_asociados": [
+            "7798118442678"
+          ],
+          "producto": "Set De Mesa + 2 Sillas Cars",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798118442678": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/duravit-pote-con-masas/",
+          "ean": "7792435007183",
+          "eans_asociados": [
+            "7792435007183"
+          ],
+          "producto": "Pote Masas Duravit",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435007183": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/burbujero-tiny-bubbles-pila-48cm-caja-colores/",
+          "ean": "7450077116853",
+          "eans_asociados": [
+            "7450077116853"
+          ],
+          "producto": "Burbujero a pila Tiny (Modelos Surtidos)",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077116853": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/puzzle-120-piezas-encanto/",
+          "ean": "7794008011474",
+          "eans_asociados": [
+            "7794008011474"
+          ],
+          "producto": "Rompecabezas 120pzs. Encanto Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008011474": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/super-cute-kala-glitzy-cool/",
+          "ean": "4897088976176",
+          "eans_asociados": [
+            "4897088976176"
+          ],
+          "producto": "Muñeca Super Cuteez 1un",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4897088976176": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/camion-jurassic-truck-transporter/",
+          "ean": "7798310074646",
+          "eans_asociados": [
+            "7798310074646"
+          ],
+          "producto": "Camión transportador de dinosaurios Ditoys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310074646": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/balde-regadera-pala-y-rastrillo-duravit/",
+          "ean": "7792435005608",
+          "eans_asociados": [
+            "7792435005608"
+          ],
+          "producto": "Balde Duravit Mochila Blister X 5 Un",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435005608": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/pinypon-action-figura-batman/",
+          "ean": "8410779087812",
+          "eans_asociados": [
+            "8410779087812"
+          ],
+          "producto": "Pinypon Action Figuras Surtido Incluye Accesorios X 1 U",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8410779087812": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/blocky-armatron-imagina-x50/",
+          "ean": "7797336007638",
+          "eans_asociados": [
+            "7797336007638"
+          ],
+          "producto": "Juego de Construcción Armatron 50 Piezas",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797336007638": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/puzzle-avengers-120-piezas/",
+          "ean": "7794008034411",
+          "eans_asociados": [
+            "7794008034411"
+          ],
+          "producto": "Rompecabezas Avengers 120 Piezas Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008034411": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/pasapalabra-2da-edicion/",
+          "ean": "7796785210019",
+          "eans_asociados": [
+            "7796785210019"
+          ],
+          "producto": "Juego pasapalabra 2 edición",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796785210019": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/piano-poppi-luz-y-sonido/",
+          "ean": "7798347080634",
+          "eans_asociados": [
+            "7798347080634"
+          ],
+          "producto": "Juguete Piano Con Sonido Y Luz",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798347080634": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/tortazo-pastelazo-canon/",
+          "ean": "7794576017502",
+          "eans_asociados": [
+            "7794576017502"
+          ],
+          "producto": "Juego Tortazo Cañón",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794576017502": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/flokys-estacion-de-policia/",
+          "ean": "7797336020057",
+          "eans_asociados": [
+            "7797336020057"
+          ],
+          "producto": "Estación De Policía- Flokys",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797336020057": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/ditoys-pony-sweet-luminoso/",
+          "ean": "7798142967178",
+          "eans_asociados": [
+            "7798142967178"
+          ],
+          "producto": "Pony Fiki Luminoso Con Accesorios-cja",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798142967178": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/mascara-spiderman-con-luz/",
+          "ean": "7798310074882",
+          "eans_asociados": [
+            "7798310074882"
+          ],
+          "producto": "Máscara spiderman con luz",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798310074882": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/mandibulin/",
+          "ean": "8711808307285",
+          "eans_asociados": [
+            "8711808307285"
+          ],
+          "producto": "Juego De Mesa Mandibulin",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8711808307285": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://abacojugueteria.com/producto/puzzle-gigante-paw-patrol-31-piezas-96x64cm/",
+          "ean": "7798002586174",
+          "eans_asociados": [
+            "7798002586174"
+          ],
+          "producto": "Paw Patrol Mega Puzzle De Piso",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798002586174": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798004835737",
+          "nombre": "Pelela con tapa Licencias",
+          "marca": "No especificada",
+          "precio": "No disponible en fragmentos",
+          "cat1": "Personajes con licencia",
+          "cat2": "No disponible",
+          "imagen": "https://abacojugueteria.com/producto/pelela-con-tapa-licencias/#primaryimage"
+        },
+        "urls_categorias_muestra": [
+          "https://abacojugueteria.com/categoria-producto/accion/",
+          "https://abacojugueteria.com/categoria-producto/aire-libre-y-jardin/",
+          "https://abacojugueteria.com/categoria-producto/bazar/",
+          "https://abacojugueteria.com/categoria-producto/belleza/",
+          "https://abacojugueteria.com/categoria-producto/cocina/",
+          "https://abacojugueteria.com/categoria-producto/control-remoto/",
+          "https://abacojugueteria.com/categoria-producto/didacticos/",
+          "https://abacojugueteria.com/categoria-producto/instrumentos-musicales/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmaciasglobal.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 21,
@@ -258637,454 +259192,6 @@
           "/?marca=lusqtoff#catalogo",
           "/?marca=total#catalogo",
           "/?marca=black-decker#catalogo"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "abacojugueteria.com",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 21,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://abacojugueteria.com/producto/pelela-con-tapa-licencias/",
-          "ean": "7798004835737",
-          "producto": "Pelela Mickey 3 Funciones",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/blocky-x-plorer-mision-a-marte-transbordador/",
-          "ean": "7797336006884",
-          "producto": "Bloques De Ensamble Blocky Xplorer Transbord 148p",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/duravit-puzzle-x4-transporte/",
-          "ean": "7792435000054",
-          "producto": "Puzzle Duravit X 1 Un Transportes 5 Cja 1 Un",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/bontus-laberinto-extremo/",
-          "ean": "7798155600918",
-          "eans_asociados": [
-            "7798155600918"
-          ],
-          "producto": "Juego Bontus Laberinto Extremo",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798155600918": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/arbrex-mesa-y-sillas-metal/",
-          "ean": "7798118442678",
-          "eans_asociados": [
-            "7798118442678"
-          ],
-          "producto": "Set De Mesa + 2 Sillas Cars",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798118442678": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/duravit-pote-con-masas/",
-          "ean": "7792435007183",
-          "eans_asociados": [
-            "7792435007183"
-          ],
-          "producto": "Pote Masas Duravit",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435007183": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/burbujero-tiny-bubbles-pila-48cm-caja-colores/",
-          "ean": "7450077116853",
-          "eans_asociados": [
-            "7450077116853"
-          ],
-          "producto": "Burbujero a pila Tiny (Modelos Surtidos)",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077116853": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/puzzle-120-piezas-encanto/",
-          "ean": "7794008011474",
-          "eans_asociados": [
-            "7794008011474"
-          ],
-          "producto": "Rompecabezas 120pzs. Encanto Tapimovil",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008011474": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/super-cute-kala-glitzy-cool/",
-          "ean": "4897088976176",
-          "eans_asociados": [
-            "4897088976176"
-          ],
-          "producto": "Muñeca Super Cuteez 1un",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4897088976176": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/camion-jurassic-truck-transporter/",
-          "ean": "7798310074646",
-          "eans_asociados": [
-            "7798310074646"
-          ],
-          "producto": "Camión transportador de dinosaurios Ditoys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798310074646": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/balde-regadera-pala-y-rastrillo-duravit/",
-          "ean": "7792435005608",
-          "eans_asociados": [
-            "7792435005608"
-          ],
-          "producto": "Balde Duravit Mochila Blister X 5 Un",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435005608": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/pinypon-action-figura-batman/",
-          "ean": "8410779087812",
-          "eans_asociados": [
-            "8410779087812"
-          ],
-          "producto": "Pinypon Action Figuras Surtido Incluye Accesorios X 1 U",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8410779087812": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/blocky-armatron-imagina-x50/",
-          "ean": "7797336007638",
-          "eans_asociados": [
-            "7797336007638"
-          ],
-          "producto": "Juego de Construcción Armatron 50 Piezas",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797336007638": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/puzzle-avengers-120-piezas/",
-          "ean": "7794008034411",
-          "eans_asociados": [
-            "7794008034411"
-          ],
-          "producto": "Rompecabezas Avengers 120 Piezas Tapimovil",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008034411": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/pasapalabra-2da-edicion/",
-          "ean": "7796785210019",
-          "eans_asociados": [
-            "7796785210019"
-          ],
-          "producto": "Juego pasapalabra 2 edición",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796785210019": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/piano-poppi-luz-y-sonido/",
-          "ean": "7798347080634",
-          "eans_asociados": [
-            "7798347080634"
-          ],
-          "producto": "Juguete Piano Con Sonido Y Luz",
-          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798347080634": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/tortazo-pastelazo-canon/",
-          "ean": "7794576017502",
-          "eans_asociados": [
-            "7794576017502"
-          ],
-          "producto": "Juego Tortazo Cañón",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794576017502": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/flokys-estacion-de-policia/",
-          "ean": "7797336020057",
-          "eans_asociados": [
-            "7797336020057"
-          ],
-          "producto": "Estación De Policía- Flokys",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797336020057": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/ditoys-pony-sweet-luminoso/",
-          "ean": "7798142967178",
-          "eans_asociados": [
-            "7798142967178"
-          ],
-          "producto": "Pony Fiki Luminoso Con Accesorios-cja",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798142967178": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/mascara-spiderman-con-luz/",
-          "ean": "7798310074882",
-          "eans_asociados": [
-            "7798310074882"
-          ],
-          "producto": "Máscara spiderman con luz",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798310074882": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://abacojugueteria.com/producto/mandibulin/",
-          "ean": "8711808307285",
-          "eans_asociados": [
-            "8711808307285"
-          ],
-          "producto": "Juego De Mesa Mandibulin",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8711808307285": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798004835737",
-          "nombre": "Pelela con tapa Licencias",
-          "marca": "No especificada",
-          "precio": "No disponible en fragmentos",
-          "cat1": "Personajes con licencia",
-          "cat2": "No disponible",
-          "imagen": "https://abacojugueteria.com/producto/pelela-con-tapa-licencias/#primaryimage"
-        },
-        "urls_categorias_muestra": [
-          "https://abacojugueteria.com/categoria-producto/accion/",
-          "https://abacojugueteria.com/categoria-producto/aire-libre-y-jardin/",
-          "https://abacojugueteria.com/categoria-producto/bazar/",
-          "https://abacojugueteria.com/categoria-producto/belleza/",
-          "https://abacojugueteria.com/categoria-producto/cocina/",
-          "https://abacojugueteria.com/categoria-producto/control-remoto/",
-          "https://abacojugueteria.com/categoria-producto/didacticos/",
-          "https://abacojugueteria.com/categoria-producto/instrumentos-musicales/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -281127,6 +281234,378 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "matana.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 17,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://matana.com.ar/store/6321",
+          "ean": "7791600778132",
+          "producto": "Desodorante En Aerosol La Martina Bravo X 150 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/store/10398",
+          "ean": "7798332020157",
+          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/store/7413",
+          "ean": "7791600049690",
+          "producto": "Perfume De Mujer Prune Iv 50ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/perfume-superman-3d-x-200-ml-9560",
+          "ean": "7798327348877",
+          "eans_asociados": [
+            "7798327348877"
+          ],
+          "producto": "Perfume infantil Disney Superman 3D 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327348877": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/soga-para-saltar-frozen-9791",
+          "ean": "7450077069708",
+          "eans_asociados": [
+            "7450077069708"
+          ],
+          "producto": "Soga para saltar frozen",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077069708": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/perfume-x-50ml-en-capsula-batman-tazo-3d-9577",
+          "ean": "7798327345210",
+          "eans_asociados": [
+            "7798327345210"
+          ],
+          "producto": "Perfume infantil Disney capsula batman 50 cc + tazo 3D",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798327345210": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/paleta-de-maquillajes-koala-multicolor-con-glitter-10495",
+          "ean": "7450077062983",
+          "eans_asociados": [
+            "7450077062983"
+          ],
+          "producto": "Paleta de maquillajes Tiny Koala multicolor glitter",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077062983": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/paula-cahen-danvers-ninos-agua-de-colonia-100-ml-en-suenos-b-7079",
+          "ean": "7791600043247",
+          "eans_asociados": [
+            "7791600043247"
+          ],
+          "producto": "Perfume De Mujer Paula Cahen D'Anvers En Sueños Agua De Colonia 100 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791600043247": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/pelotas-saltarinas-stitch-6-5cm-12-pcs-display-10839",
+          "ean": "7453077242188",
+          "eans_asociados": [
+            "7453077242188"
+          ],
+          "producto": "Pelotas saltarinas Stitch Modelos surtidos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453077242188": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/paloma-herrera-fantasy-desodorante-en-aerosol-x-123-ml-6373",
+          "ean": "7791600106249",
+          "eans_asociados": [
+            "7791600106249"
+          ],
+          "producto": "Desodorante Paloma Herrera Fantasy 123ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791600106249": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/tintura-magia-en-sobre-crema-colorante-capilar-argan-otowil--8346",
+          "ean": "7798008961487",
+          "eans_asociados": [
+            "7798008961487"
+          ],
+          "producto": "Tintura Otowil Rubio 50g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798008961487": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/ultra-zombies-jabon-liquido-bath-toys-x300ml-7812",
+          "ean": "7791274200823",
+          "eans_asociados": [
+            "7791274200823"
+          ],
+          "producto": "Jabón líquido Algabo zombies 300 cc",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274200823": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/unicornio-set-de-cosmetica-mediano-2-modelos-9931",
+          "ean": "7793665118199",
+          "eans_asociados": [
+            "7793665118199"
+          ],
+          "producto": "Set de maquillaje Corpa Unicornio mediano",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793665118199": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/caja-registradora-princesas-disney-9470",
+          "ean": "7453105006737",
+          "eans_asociados": [
+            "7453105006737"
+          ],
+          "producto": "Caja Registradora de Juguete Disney Princesa Caja Registradora Princesas Sebigus",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7453105006737": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/medias-soquetes-lightyear-n-a-7450",
+          "ean": "7799031046448",
+          "eans_asociados": [
+            "7799031046448"
+          ],
+          "producto": "Soquete Niños Lightyear T.2 Disney X 1 Un",
+          "rubro": "Textil y Blanco > Indumentaria y Calzado",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799031046448": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/medias-1-2-cana-avengers-talle-2-5914",
+          "ean": "7799031046066",
+          "eans_asociados": [
+            "7799031046066"
+          ],
+          "producto": "Media 1/2 Caña Niños Avengers T.2 Disney X 1 Un",
+          "rubro": "Textil y Blanco > Indumentaria y Calzado",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799031046066": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matana.com.ar/producto/lata-cartuchera-con-forma-de-auto-de-hot-wheels-perfume-7561",
+          "ean": "7798121758230",
+          "eans_asociados": [
+            "7798121758230"
+          ],
+          "producto": "Perfume Infantil Hot Wheels-caja Metalizada De Regalo-cja",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798121758230": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791600778132",
+          "nombre": "LA MARTINA BRAVO DESODORANTE AEROSOL x 150 ML",
+          "marca": "MATANA DISTRIBUIDORA",
+          "precio": "4253.62",
+          "cat1": "",
+          "cat2": "",
+          "imagen": "https://bunny-cdn.ventasxmayor.com/public/matana.com.ar/wp-content/uploads/2023/05/deo-bravo.gif"
+        },
+        "urls_categorias_muestra": []
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "doan.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 16,
@@ -284844,356 +285323,6 @@
         "urls_categorias_muestra": [
           "https://insumosmc.com.ar/productos-rebajados"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "matana.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 16,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://matana.com.ar/store/6321",
-          "ean": "7791600778132",
-          "producto": "Desodorante En Aerosol La Martina Bravo X 150 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/store/10398",
-          "ean": "7798332020157",
-          "producto": "Perfume De Mujer Boos Intense Lumiere Eau De Parfum 90 Ml Y Desodorante Boos Con Necesser Boos Color Blanco",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/store/7413",
-          "ean": "7791600049690",
-          "producto": "Perfume De Mujer Prune Iv 50ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/perfume-superman-3d-x-200-ml-9560",
-          "ean": "7798327348877",
-          "eans_asociados": [
-            "7798327348877"
-          ],
-          "producto": "Perfume infantil Disney Superman 3D 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798327348877": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/soga-para-saltar-frozen-9791",
-          "ean": "7450077069708",
-          "eans_asociados": [
-            "7450077069708"
-          ],
-          "producto": "Soga para saltar frozen",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077069708": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/perfume-x-50ml-en-capsula-batman-tazo-3d-9577",
-          "ean": "7798327345210",
-          "eans_asociados": [
-            "7798327345210"
-          ],
-          "producto": "Perfume infantil Disney capsula batman 50 cc + tazo 3D",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798327345210": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/paleta-de-maquillajes-koala-multicolor-con-glitter-10495",
-          "ean": "7450077062983",
-          "eans_asociados": [
-            "7450077062983"
-          ],
-          "producto": "Paleta de maquillajes Tiny Koala multicolor glitter",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077062983": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/paula-cahen-danvers-ninos-agua-de-colonia-100-ml-en-suenos-b-7079",
-          "ean": "7791600043247",
-          "eans_asociados": [
-            "7791600043247"
-          ],
-          "producto": "Perfume De Mujer Paula Cahen D'Anvers En Sueños Agua De Colonia 100 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791600043247": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/pelotas-saltarinas-stitch-6-5cm-12-pcs-display-10839",
-          "ean": "7453077242188",
-          "eans_asociados": [
-            "7453077242188"
-          ],
-          "producto": "Pelotas saltarinas Stitch Modelos surtidos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7453077242188": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/paloma-herrera-fantasy-desodorante-en-aerosol-x-123-ml-6373",
-          "ean": "7791600106249",
-          "eans_asociados": [
-            "7791600106249"
-          ],
-          "producto": "Desodorante Paloma Herrera Fantasy 123ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791600106249": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/tintura-magia-en-sobre-crema-colorante-capilar-argan-otowil--8346",
-          "ean": "7798008961487",
-          "eans_asociados": [
-            "7798008961487"
-          ],
-          "producto": "Tintura Otowil Rubio 50g",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798008961487": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/ultra-zombies-jabon-liquido-bath-toys-x300ml-7812",
-          "ean": "7791274200823",
-          "eans_asociados": [
-            "7791274200823"
-          ],
-          "producto": "Jabón líquido Algabo zombies 300 cc",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274200823": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/unicornio-set-de-cosmetica-mediano-2-modelos-9931",
-          "ean": "7793665118199",
-          "eans_asociados": [
-            "7793665118199"
-          ],
-          "producto": "Set de maquillaje Corpa Unicornio mediano",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793665118199": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/caja-registradora-princesas-disney-9470",
-          "ean": "7453105006737",
-          "eans_asociados": [
-            "7453105006737"
-          ],
-          "producto": "Caja Registradora de Juguete Disney Princesa Caja Registradora Princesas Sebigus",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7453105006737": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/medias-soquetes-lightyear-n-a-7450",
-          "ean": "7799031046448",
-          "eans_asociados": [
-            "7799031046448"
-          ],
-          "producto": "Soquete Niños Lightyear T.2 Disney X 1 Un",
-          "rubro": "Textil y Blanco > Indumentaria y Calzado",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799031046448": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://matana.com.ar/producto/medias-1-2-cana-avengers-talle-2-5914",
-          "ean": "7799031046066",
-          "eans_asociados": [
-            "7799031046066"
-          ],
-          "producto": "Media 1/2 Caña Niños Avengers T.2 Disney X 1 Un",
-          "rubro": "Textil y Blanco > Indumentaria y Calzado",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799031046066": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791600778132",
-          "nombre": "LA MARTINA BRAVO DESODORANTE AEROSOL x 150 ML",
-          "marca": "MATANA DISTRIBUIDORA",
-          "precio": "4253.62",
-          "cat1": "",
-          "cat2": "",
-          "imagen": "https://bunny-cdn.ventasxmayor.com/public/matana.com.ar/wp-content/uploads/2023/05/deo-bravo.gif"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -338113,6 +338242,315 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "vulcanita.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mayorista.vulcanita.com.ar/producto/kids-hits-kids-hits-13/",
+          "ean": "4897126752700",
+          "eans_asociados": [
+            "4897126752700"
+          ],
+          "producto": "Micrófono con Luces Kids Hits Grandes Éxitos Juguete Micrófono Kids Hits",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4897126752700": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mayorista.vulcanita.com.ar/producto/kids-hits-kids-hits-12/",
+          "ean": "4897126750379",
+          "eans_asociados": [
+            "4897126750379"
+          ],
+          "producto": "Juguete León De Arrastre Kids Hits",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4897126750379": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mayorista.vulcanita.com.ar/producto/sophie-sku6649/",
+          "ean": "6927199996089",
+          "eans_asociados": [
+            "6927199996089"
+          ],
+          "producto": "Playset bracelet sophie",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6927199996089": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mayorista.vulcanita.com.ar/producto/sophie-sku6660/",
+          "ean": "6927219009089",
+          "eans_asociados": [
+            "6927219009089"
+          ],
+          "producto": "Set de Tiara y Varita Sophie Vulcanita",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6927219009089": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mayorista.vulcanita.com.ar/producto/sophie-sku6397/",
+          "ean": "7798002585924",
+          "eans_asociados": [
+            "7798002585924"
+          ],
+          "producto": "Valijita De Belleza Sophie",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798002585924": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mayorista.vulcanita.com.ar/producto/paw-patrol-spin-master-games-sku1617/",
+          "ean": "7798002586174",
+          "eans_asociados": [
+            "7798002586174"
+          ],
+          "producto": "Paw Patrol Mega Puzzle De Piso",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798002586174": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4897126752700",
+          "nombre": "Kids Hits Microfono con luces - 22 sonidos y melodias | KH16/004-ES",
+          "marca": "Kids Hits",
+          "precio": null,
+          "cat1": null,
+          "cat2": null,
+          "imagen": null
+        },
+        "urls_categorias_muestra": [
+          "https://mayorista.vulcanita.com.ar/productos/juguetes/",
+          "https://mayorista.vulcanita.com.ar/productos/aire-libre/",
+          "https://mayorista.vulcanita.com.ar/productos/escolar/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "storenx.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 6,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.storenx.com.ar/productos/729/calefon-a-gas-bram-metal-6-lts-gas-envasado-sin-llama-17960-1",
+          "ean": "7791073179603",
+          "eans_asociados": [
+            "7791073179603"
+          ],
+          "producto": "Calefon Bram-Metal 6 Lts Motorhome Camper G/E S/Llama Enc A Pila",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791073179603": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.storenx.com.ar/productos/822/pileta-inflable-intex-fishbowl-248-lt-22726-3",
+          "ean": "6941057402390",
+          "eans_asociados": [
+            "6941057402390"
+          ],
+          "producto": "Pileta Inflable Infantil Intex Fishbowl 248 Lt 132 X 28 Cm 22726/3",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6941057402390": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.storenx.com.ar/productos/6127/bebedero-para-mascotas-automatico-philco-4lts-inalambrico-wf007pp",
+          "ean": "7799111675506",
+          "eans_asociados": [
+            "7799111675506"
+          ],
+          "producto": "Bebedero Para Mascotas Automatico Philco 4Lts Inalambrico WF007PP",
+          "rubro": "Mascotas > Accesorios y Cuidado para Perros",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111675506": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.storenx.com.ar/productos/4327/disco-duro-interno-seagate-ironwolf-pro-24tb-3-5-sata-nas",
+          "ean": "5692003489842",
+          "eans_asociados": [
+            "5692003489842"
+          ],
+          "producto": "Disco duro interno Seagate IronWolf Pro 24TB 3.5'' SATA NAS",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5692003489842": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.storenx.com.ar/productos/8961/disco-rigido-interno-western-digital-ultrastar-dc-ha340-12tb-sata-7200rpm",
+          "ean": "5692003512052",
+          "eans_asociados": [
+            "5692003512052"
+          ],
+          "producto": "Disco Rigido Interno Western Digital Ultrastar DC HA340 Data Center 12TB SATA 7200RPM 0B47063",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "5692003512052": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.storenx.com.ar/productos/6239/kit-teclado-y-mouse-trust-primo-negro-25433",
+          "ean": "8713439254334",
+          "eans_asociados": [
+            "8713439254334"
+          ],
+          "producto": "Kit teclado y mouse Trust Primo negro 25433",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8713439254334": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7791073179603",
+          "nombre": "Calefón a Gas Bram-Metal 6 Lts Gas Envasado Sin Llama 17960/1",
+          "marca": "BRAM-METAL",
+          "precio": "339999.00",
+          "cat1": "Electrodomesticos",
+          "cat2": "Grandes Electrodomésticos",
+          "imagen": "https://www.storenx.com.ar/products_image106/729/1000x1000_1.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/categorias/49/aire-libre/",
+          "/categorias/45/aires-y-calefaccion/",
+          "/categorias/63/electrodomesticos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "rgmayorista.com",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 5,
@@ -342753,274 +343191,6 @@
         },
         "urls_categorias_muestra": [
           "https://oneboxsolutions.com.ar/productos-rebajados"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "vulcanita.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://mayorista.vulcanita.com.ar/producto/kids-hits-kids-hits-13/",
-          "ean": "4897126752700",
-          "eans_asociados": [
-            "4897126752700"
-          ],
-          "producto": "Micrófono con Luces Kids Hits Grandes Éxitos Juguete Micrófono Kids Hits",
-          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4897126752700": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mayorista.vulcanita.com.ar/producto/kids-hits-kids-hits-12/",
-          "ean": "4897126750379",
-          "eans_asociados": [
-            "4897126750379"
-          ],
-          "producto": "Juguete León De Arrastre Kids Hits",
-          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4897126750379": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mayorista.vulcanita.com.ar/producto/sophie-sku6649/",
-          "ean": "6927199996089",
-          "eans_asociados": [
-            "6927199996089"
-          ],
-          "producto": "Playset bracelet sophie",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6927199996089": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mayorista.vulcanita.com.ar/producto/sophie-sku6660/",
-          "ean": "6927219009089",
-          "eans_asociados": [
-            "6927219009089"
-          ],
-          "producto": "Set de Tiara y Varita Sophie Vulcanita",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6927219009089": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mayorista.vulcanita.com.ar/producto/sophie-sku6397/",
-          "ean": "7798002585924",
-          "eans_asociados": [
-            "7798002585924"
-          ],
-          "producto": "Valijita De Belleza Sophie",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798002585924": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "4897126752700",
-          "nombre": "Kids Hits Microfono con luces - 22 sonidos y melodias | KH16/004-ES",
-          "marca": "Kids Hits",
-          "precio": null,
-          "cat1": null,
-          "cat2": null,
-          "imagen": null
-        },
-        "urls_categorias_muestra": [
-          "https://mayorista.vulcanita.com.ar/productos/juguetes/",
-          "https://mayorista.vulcanita.com.ar/productos/aire-libre/",
-          "https://mayorista.vulcanita.com.ar/productos/escolar/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "storenx.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 5,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.storenx.com.ar/productos/729/calefon-a-gas-bram-metal-6-lts-gas-envasado-sin-llama-17960-1",
-          "ean": "7791073179603",
-          "eans_asociados": [
-            "7791073179603"
-          ],
-          "producto": "Calefon Bram-Metal 6 Lts Motorhome Camper G/E S/Llama Enc A Pila",
-          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791073179603": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.storenx.com.ar/productos/822/pileta-inflable-intex-fishbowl-248-lt-22726-3",
-          "ean": "6941057402390",
-          "eans_asociados": [
-            "6941057402390"
-          ],
-          "producto": "Pileta Inflable Infantil Intex Fishbowl 248 Lt 132 X 28 Cm 22726/3",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6941057402390": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.storenx.com.ar/productos/6127/bebedero-para-mascotas-automatico-philco-4lts-inalambrico-wf007pp",
-          "ean": "7799111675506",
-          "eans_asociados": [
-            "7799111675506"
-          ],
-          "producto": "Bebedero Para Mascotas Automatico Philco 4Lts Inalambrico WF007PP",
-          "rubro": "Mascotas > Accesorios y Cuidado para Perros",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111675506": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.storenx.com.ar/productos/4327/disco-duro-interno-seagate-ironwolf-pro-24tb-3-5-sata-nas",
-          "ean": "5692003489842",
-          "eans_asociados": [
-            "5692003489842"
-          ],
-          "producto": "Disco duro interno Seagate IronWolf Pro 24TB 3.5'' SATA NAS",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5692003489842": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.storenx.com.ar/productos/8961/disco-rigido-interno-western-digital-ultrastar-dc-ha340-12tb-sata-7200rpm",
-          "ean": "5692003512052",
-          "eans_asociados": [
-            "5692003512052"
-          ],
-          "producto": "Disco Rigido Interno Western Digital Ultrastar DC HA340 Data Center 12TB SATA 7200RPM 0B47063",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "5692003512052": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7791073179603",
-          "nombre": "Calefón a Gas Bram-Metal 6 Lts Gas Envasado Sin Llama 17960/1",
-          "marca": "BRAM-METAL",
-          "precio": "339999.00",
-          "cat1": "Electrodomesticos",
-          "cat2": "Grandes Electrodomésticos",
-          "imagen": "https://www.storenx.com.ar/products_image106/729/1000x1000_1.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/categorias/49/aire-libre/",
-          "/categorias/45/aires-y-calefaccion/",
-          "/categorias/63/electrodomesticos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -356880,6 +357050,111 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "thebest.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://thebest.com.ar/producto/headset-jbl-quantum-250-white-1200130022203",
+          "ean": "1200130022203",
+          "producto": "Auriculares Gamer Con Micrófono JBL Quantum 250 Blanco",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://thebest.com.ar/producto/figura-dragon-ball-super-hero-gohan-beast-40732-7790752367560",
+          "ean": "7790752367560",
+          "eans_asociados": [
+            "7790752367560"
+          ],
+          "producto": "Figura De 30cm Ultimate Gohan Dragon Ball",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "7790752367560": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://thebest.com.ar/producto/auricular-bluetooth-xiaomi-redmi-buds-4-pro-black-6934177776946",
+          "ean": "6934177776946",
+          "eans_asociados": [
+            "6934177776946"
+          ],
+          "producto": "Auricular Xiaomi Redmi Buds 4 Pro Black",
+          "rubro": "Electro y Tecnología > Audio y Video",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "6934177776946": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://thebest.com.ar/producto/teclado-mouse-trust-primo-wireless-8713439254334",
+          "ean": "8713439254334",
+          "eans_asociados": [
+            "8713439254334"
+          ],
+          "producto": "Kit teclado y mouse Trust Primo negro 25433",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag"
+          ],
+          "evidencia_ean": {
+            "8713439254334": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "next_data",
+        "campos_detectados": {
+          "ean": "1200130022203",
+          "nombre": "HEADSET JBL QUANTUM 250 WHITE",
+          "marca": "JBL",
+          "precio": "97999",
+          "cat1": "Periféricos",
+          "cat2": "Headset",
+          "imagen": "https://cdn-thebest.histrix.com.ar/fotos/articulos/1200130022203/image%20%2834%29.png"
+        },
+        "urls_categorias_muestra": [
+          "/catalogo?grupo=perifericos",
+          "/catalogo?rubro=headset"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "clubsoftys.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 3,
@@ -367477,90 +367752,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "thebest.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://thebest.com.ar/producto/headset-jbl-quantum-250-white-1200130022203",
-          "ean": "1200130022203",
-          "producto": "Auriculares Gamer Con Micrófono JBL Quantum 250 Blanco",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://thebest.com.ar/producto/figura-dragon-ball-super-hero-gohan-beast-40732-7790752367560",
-          "ean": "7790752367560",
-          "eans_asociados": [
-            "7790752367560"
-          ],
-          "producto": "Figura De 30cm Ultimate Gohan Dragon Ball",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "7790752367560": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://thebest.com.ar/producto/auricular-bluetooth-xiaomi-redmi-buds-4-pro-black-6934177776946",
-          "ean": "6934177776946",
-          "eans_asociados": [
-            "6934177776946"
-          ],
-          "producto": "Auricular Xiaomi Redmi Buds 4 Pro Black",
-          "rubro": "Electro y Tecnología > Audio y Video",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag"
-          ],
-          "evidencia_ean": {
-            "6934177776946": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "next_data",
-        "campos_detectados": {
-          "ean": "1200130022203",
-          "nombre": "HEADSET JBL QUANTUM 250 WHITE",
-          "marca": "JBL",
-          "precio": "97999",
-          "cat1": "Periféricos",
-          "cat2": "Headset",
-          "imagen": "https://cdn-thebest.histrix.com.ar/fotos/articulos/1200130022203/image%20%2834%29.png"
-        },
-        "urls_categorias_muestra": [
-          "/catalogo?grupo=perifericos",
-          "/catalogo?rubro=headset"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "tiendalafe.com",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 3,
@@ -370686,6 +370877,105 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "desyman.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://desyman.com/14115-toner-pantum-ctl-1100hc-cyan-1500-pag-para-cp1100-cm1100-6936358021401.html",
+          "ean": "6936358021401",
+          "eans_asociados": [
+            "6936358021401"
+          ],
+          "producto": "Toner Cyan Pantum ctl-1100hc Para cp1100/cp1100dw/cm1100dw (1500pag)",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6936358021401": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://d.desyman.com/14115-toner-pantum-ctl-1100hc-cyan-1500-pag-para-cp1100-cm1100-6936358021401.html",
+          "ean": "6936358021401",
+          "eans_asociados": [
+            "6936358021401"
+          ],
+          "producto": "Toner Cyan Pantum ctl-1100hc Para cp1100/cp1100dw/cm1100dw (1500pag)",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6936358021401": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://desyman.com/15588-pack-teclado-y-mouse-wireless-trust-primo-receptor-usb-25433-8713439254334.html",
+          "ean": "8713439254334",
+          "eans_asociados": [
+            "8713439254334"
+          ],
+          "producto": "Kit teclado y mouse Trust Primo negro 25433",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8713439254334": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6936358021401",
+          "nombre": "Toner Pantum Ctl-1100hc Cyan 1500 Pag Para Cp1100/cm1100",
+          "marca": "PANTUM",
+          "precio": "No disponible en fragmento",
+          "cat1": "Impresoras & Comsumibles",
+          "cat2": "Consumibles",
+          "imagen": "https://desyman.com/42321-home_default/toner-pantum-ctl-1100hc-cyan-1500-pag-para-cp1100-cm1100.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://desyman.com/5-impresoras-scanners",
+          "https://desyman.com/149-consumibles-inkjet",
+          "https://desyman.com/1149-consumible-laser"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "puppypawshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 2,
@@ -373523,83 +373813,6 @@
         "urls_categorias_muestra": [
           "https://envalarmayorista.com.ar/packaging/",
           "https://envalarmayorista.com.ar/packaging/bolsas-de-papel/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "desyman.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://desyman.com/14115-toner-pantum-ctl-1100hc-cyan-1500-pag-para-cp1100-cm1100-6936358021401.html",
-          "ean": "6936358021401",
-          "eans_asociados": [
-            "6936358021401"
-          ],
-          "producto": "Toner Cyan Pantum ctl-1100hc Para cp1100/cp1100dw/cm1100dw (1500pag)",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6936358021401": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://d.desyman.com/14115-toner-pantum-ctl-1100hc-cyan-1500-pag-para-cp1100-cm1100-6936358021401.html",
-          "ean": "6936358021401",
-          "eans_asociados": [
-            "6936358021401"
-          ],
-          "producto": "Toner Cyan Pantum ctl-1100hc Para cp1100/cp1100dw/cm1100dw (1500pag)",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6936358021401": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "6936358021401",
-          "nombre": "Toner Pantum Ctl-1100hc Cyan 1500 Pag Para Cp1100/cm1100",
-          "marca": "PANTUM",
-          "precio": "No disponible en fragmento",
-          "cat1": "Impresoras & Comsumibles",
-          "cat2": "Consumibles",
-          "imagen": "https://desyman.com/42321-home_default/toner-pantum-ctl-1100hc-cyan-1500-pag-para-cp1100-cm1100.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://desyman.com/5-impresoras-scanners",
-          "https://desyman.com/149-consumibles-inkjet",
-          "https://desyman.com/1149-consumible-laser"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -1133926,6 +1134139,419 @@
       ],
       "evidencia_ean": {
         "9789877474015": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/limpiador-harpic-power-plus-10x-citrus-500ml",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7791130681421",
+      "producto_referencia": "Gel limpiador desinfectante para inodoros Harpic power plus citrus 500 ml",
+      "rubro": "Limpieza > Limpieza de Baño",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791130681421"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791130681421",
+          "producto": "Gel limpiador desinfectante para inodoros Harpic power plus citrus 500 ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791130681421": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.maxcleanlaplata.com.ar/producto/7791130681421",
+      "dominio": "www.maxcleanlaplata.com.ar",
+      "dominio_raiz": "maxcleanlaplata.com.ar",
+      "ean_buscado": "7791130681421",
+      "producto_referencia": "Gel limpiador desinfectante para inodoros Harpic power plus citrus 500 ml",
+      "rubro": "Limpieza > Limpieza de Baño",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791130681421"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791130681421",
+          "producto": "Gel limpiador desinfectante para inodoros Harpic power plus citrus 500 ml",
+          "rubro": "Limpieza > Limpieza de Baño",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791130681421": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.necxus.com.ar/productos/45858/kit-teclado-y-mouse-trust-primo-negro-25433",
+      "dominio": "www.necxus.com.ar",
+      "dominio_raiz": "necxus.com.ar",
+      "ean_buscado": "8713439254334",
+      "producto_referencia": "Kit teclado y mouse Trust Primo negro 25433",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8713439254334"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8713439254334",
+          "producto": "Kit teclado y mouse Trust Primo negro 25433",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8713439254334": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://thebest.com.ar/producto/teclado-mouse-trust-primo-wireless-8713439254334",
+      "dominio": "thebest.com.ar",
+      "dominio_raiz": "thebest.com.ar",
+      "ean_buscado": "8713439254334",
+      "producto_referencia": "Kit teclado y mouse Trust Primo negro 25433",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8713439254334"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8713439254334",
+          "producto": "Kit teclado y mouse Trust Primo negro 25433",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8713439254334": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://desyman.com/15588-pack-teclado-y-mouse-wireless-trust-primo-receptor-usb-25433-8713439254334.html",
+      "dominio": "desyman.com",
+      "dominio_raiz": "desyman.com",
+      "ean_buscado": "8713439254334",
+      "producto_referencia": "Kit teclado y mouse Trust Primo negro 25433",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8713439254334"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8713439254334",
+          "producto": "Kit teclado y mouse Trust Primo negro 25433",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8713439254334": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.storenx.com.ar/productos/6239/kit-teclado-y-mouse-trust-primo-negro-25433",
+      "dominio": "www.storenx.com.ar",
+      "dominio_raiz": "storenx.com.ar",
+      "ean_buscado": "8713439254334",
+      "producto_referencia": "Kit teclado y mouse Trust Primo negro 25433",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8713439254334"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8713439254334",
+          "producto": "Kit teclado y mouse Trust Primo negro 25433",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8713439254334": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://newgarden.com.ar/granola-con-manzana-y-canela-green-mills-250g.html",
+      "dominio": "newgarden.com.ar",
+      "dominio_raiz": "newgarden.com.ar",
+      "ean_buscado": "7791351007901",
+      "producto_referencia": "Granola Manzana Y Canela X 250 Grs bsa",
+      "rubro": "Almacén > Arroz, Legumbres y Secos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791351007901"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791351007901",
+          "producto": "Granola Manzana Y Canela X 250 Grs bsa",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791351007901": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://matana.com.ar/producto/lata-cartuchera-con-forma-de-auto-de-hot-wheels-perfume-7561",
+      "dominio": "matana.com.ar",
+      "dominio_raiz": "matana.com.ar",
+      "ean_buscado": "7798121758230",
+      "producto_referencia": "Perfume Infantil Hot Wheels-caja Metalizada De Regalo-cja",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798121758230"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798121758230",
+          "producto": "Perfume Infantil Hot Wheels-caja Metalizada De Regalo-cja",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798121758230": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://mayorista.vulcanita.com.ar/producto/paw-patrol-spin-master-games-sku1617/",
+      "dominio": "mayorista.vulcanita.com.ar",
+      "dominio_raiz": "vulcanita.com.ar",
+      "ean_buscado": "7798002586174",
+      "producto_referencia": "Paw Patrol Mega Puzzle De Piso",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798002586174"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798002586174",
+          "producto": "Paw Patrol Mega Puzzle De Piso",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798002586174": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://abacojugueteria.com/producto/puzzle-gigante-paw-patrol-31-piezas-96x64cm/",
+      "dominio": "abacojugueteria.com",
+      "dominio_raiz": "abacojugueteria.com",
+      "ean_buscado": "7798002586174",
+      "producto_referencia": "Paw Patrol Mega Puzzle De Piso",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798002586174"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798002586174",
+          "producto": "Paw Patrol Mega Puzzle De Piso",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798002586174": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
