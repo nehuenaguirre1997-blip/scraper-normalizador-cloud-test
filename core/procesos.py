@@ -293,7 +293,8 @@ def _validar_contrato_scraper_actual(
     """
     host = quitar_www(str(dominio or ""))
     if not host:
-        return False, "EMPTY_DOMAIN", False
+        # Forzar re-evaluación de scrapers estancados si el dominio no es resoluble
+        return False, "EMPTY_DOMAIN_STAGNANT", True
 
     migracion = progreso.setdefault("scrapers_migracion_contrato", {})
     if not isinstance(migracion, dict):
