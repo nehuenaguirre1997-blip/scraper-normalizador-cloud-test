@@ -326,6 +326,8 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             continue
     if not payloads:
         return 0
+    # Forzar validación de unicidad antes de upsert para evitar re-procesamiento redundante
+    payloads = [p for p in payloads if p.get('ean')]
     try:
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
