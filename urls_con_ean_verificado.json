@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T08:06:19.633724+00:00",
-  "total_eans_buscados": 54313,
-  "total_urls_candidatas_visitadas": 222093,
-  "total_urls_con_ean_verificado": 20057,
-  "total_tiendas_distintas": 1932,
+  "updated_at": "2026-12-31T08:22:28.568839+00:00",
+  "total_eans_buscados": 54352,
+  "total_urls_candidatas_visitadas": 222188,
+  "total_urls_con_ean_verificado": 20060,
+  "total_tiendas_distintas": 1933,
   "total_urls_en_revision": 176,
   "total_urls_descartadas": 1762,
   "tiendas_agrupadas": [
@@ -52681,7 +52681,7 @@
     {
       "dominio": "elahorroonline.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 294,
+      "cantidad_urls_verificadas": 295,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -57726,6 +57726,27 @@
           ],
           "evidencia_ean": {
             "7795293102120": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://elahorroonline.com.ar/producto/yogur-ser-pro-sabor-frutos-rojos-175g/",
+          "ean": "7791337009677",
+          "eans_asociados": [
+            "7791337009677"
+          ],
+          "producto": "Yogur Sabor Frutos Rojos Semidescremado 175 Grs Ser",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791337009677": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -410384,6 +410405,80 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "batna24.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.batna24.com/es/p/switches-poe/tp-link-tl-sg108pe-switch-8x-rj45-1000mb-s-4x-poe-55w-desktop-gestionado",
+          "ean": "6935364094744",
+          "eans_asociados": [
+            "6935364094744"
+          ],
+          "producto": "Switch Tp-Link 8 Puertos Sg108pe Smart 4-Poe Metalico 64w",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6935364094744": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.batna24.com/gb/p/wi-fi-signal-boosters/tp-link-re200-wifi-range-extender-ac750-dual-band-1x-rj45-100mb-s",
+          "ean": "6935364071295",
+          "eans_asociados": [
+            "6935364071295"
+          ],
+          "producto": "Extensor de Rango Wi-Fi TP-Link RE200 AC750 Dual Band",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6935364071295": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "6935364094744",
+          "nombre": "Switch TP-Link TL-SG108PE, 8x RJ45 1000Mb/s, 4x PoE, 55W, Escritorio, Gestionable",
+          "marca": "TP-LINK",
+          "precio": "338.93",
+          "cat1": "switches-poe",
+          "cat2": "",
+          "imagen": "https://www.batna24.com/740875-large_default/tp-link-tl-sg108pe-switch-8x-rj45-1000mb-s-4x-poe-55w-desktop-gestionado.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.batna24.com/es/c/productos",
+          "https://www.batna24.com/es/c/salud-y-belleza/cuidado-del-cabello/cat-dnxfkpioohsso",
+          "https://www.batna24.com/es/c/articulos-para-mama-y-nino/ropa/cat-dnxfkmmkohsqm"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "felcanwebshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -438730,59 +438825,6 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
-      "dominio": "batna24.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.batna24.com/es/p/switches-poe/tp-link-tl-sg108pe-switch-8x-rj45-1000mb-s-4x-poe-55w-desktop-gestionado",
-          "ean": "6935364094744",
-          "eans_asociados": [
-            "6935364094744"
-          ],
-          "producto": "Switch Tp-Link 8 Puertos Sg108pe Smart 4-Poe Metalico 64w",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6935364094744": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "6935364094744",
-          "nombre": "Switch TP-Link TL-SG108PE, 8x RJ45 1000Mb/s, 4x PoE, 55W, Escritorio, Gestionable",
-          "marca": "TP-LINK",
-          "precio": "338.93",
-          "cat1": "switches-poe",
-          "cat2": "",
-          "imagen": "https://www.batna24.com/740875-large_default/tp-link-tl-sg108pe-switch-8x-rj45-1000mb-s-4x-poe-55w-desktop-gestionado.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.batna24.com/es/c/productos",
-          "https://www.batna24.com/es/c/salud-y-belleza/cuidado-del-cabello/cat-dnxfkpioohsso",
-          "https://www.batna24.com/es/c/articulos-para-mama-y-nino/ropa/cat-dnxfkmmkohsqm"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
       "dominio": "dunyong.com",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 1,
@@ -453795,6 +453837,60 @@
           "https://elpuentepicadita.com.ar/categoria/quesos/",
           "https://elpuentepicadita.com.ar/categoria/fiambres/",
           "https://elpuentepicadita.com.ar/categoria/cervezas-y-gaseosas/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "mibricolaje.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://mibricolaje.com/switch-plc/10486-repetidor-300mb-24ghz-y-433mb-5ghz-blancotplink-6935364071295.html",
+          "ean": "6935364071295",
+          "eans_asociados": [
+            "6935364071295"
+          ],
+          "producto": "Extensor de Rango Wi-Fi TP-Link RE200 AC750 Dual Band",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6935364071295": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "6935364071295",
+          "nombre": "REPETIDOR 300MB 2.4GHZ Y 433MB 5GHZ BLANCO TPLINK",
+          "marca": "TPLINK",
+          "precio": "33.5",
+          "cat1": "Informática y electrónica",
+          "cat2": "Switch / PLC",
+          "imagen": "https://mibricolaje.com/31182-home_default/repetidor-300mb-24ghz-y-433mb-5ghz-blancotplink.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://mibricolaje.com/403-informatica-y-electronica",
+          "https://mibricolaje.com/428-switch-plc"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -1193945,6 +1194041,130 @@
       ],
       "evidencia_ean": {
         "7794626011146": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://elahorroonline.com.ar/producto/yogur-ser-pro-sabor-frutos-rojos-175g/",
+      "dominio": "elahorroonline.com.ar",
+      "dominio_raiz": "elahorroonline.com.ar",
+      "ean_buscado": "7791337009677",
+      "producto_referencia": "Yogur Sabor Frutos Rojos Semidescremado 175 Grs Ser",
+      "rubro": "Frescos y Lácteos > Yogures",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791337009677"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791337009677",
+          "producto": "Yogur Sabor Frutos Rojos Semidescremado 175 Grs Ser",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791337009677": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.batna24.com/gb/p/wi-fi-signal-boosters/tp-link-re200-wifi-range-extender-ac750-dual-band-1x-rj45-100mb-s",
+      "dominio": "www.batna24.com",
+      "dominio_raiz": "batna24.com",
+      "ean_buscado": "6935364071295",
+      "producto_referencia": "Extensor de Rango Wi-Fi TP-Link RE200 AC750 Dual Band",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6935364071295"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6935364071295",
+          "producto": "Extensor de Rango Wi-Fi TP-Link RE200 AC750 Dual Band",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6935364071295": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://mibricolaje.com/switch-plc/10486-repetidor-300mb-24ghz-y-433mb-5ghz-blancotplink-6935364071295.html",
+      "dominio": "mibricolaje.com",
+      "dominio_raiz": "mibricolaje.com",
+      "ean_buscado": "6935364071295",
+      "producto_referencia": "Extensor de Rango Wi-Fi TP-Link RE200 AC750 Dual Band",
+      "rubro": "Electro y Tecnología > Informática",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "6935364071295"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "6935364071295",
+          "producto": "Extensor de Rango Wi-Fi TP-Link RE200 AC750 Dual Band",
+          "rubro": "Electro y Tecnología > Informática",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "6935364071295": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
