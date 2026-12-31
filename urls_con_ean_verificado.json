@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T09:36:34.801988+00:00",
-  "total_eans_buscados": 54547,
-  "total_urls_candidatas_visitadas": 222850,
-  "total_urls_con_ean_verificado": 20116,
+  "updated_at": "2026-12-31T09:51:26.596858+00:00",
+  "total_eans_buscados": 54586,
+  "total_urls_candidatas_visitadas": 222984,
+  "total_urls_con_ean_verificado": 20121,
   "total_tiendas_distintas": 1935,
   "total_urls_en_revision": 176,
   "total_urls_descartadas": 1762,
@@ -13605,7 +13605,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 471,
+      "cantidad_urls_verificadas": 472,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -22889,6 +22889,28 @@
           ],
           "evidencia_ean": {
             "7793890260915": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/vino-alamos-dulce-natural-750ml",
+          "ean": "7794450943217",
+          "eans_asociados": [
+            "7794450943217"
+          ],
+          "producto": "Vino Alamos Dulce Natural 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794450943217": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -215014,7 +215036,7 @@
     {
       "dominio": "borrachines.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 49,
+      "cantidad_urls_verificadas": 50,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -215914,6 +215936,27 @@
           ],
           "evidencia_ean": {
             "7792319972330": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://borrachines.com.ar/producto/alamos-dulce-natural-750ml/",
+          "ean": "7794450943217",
+          "eans_asociados": [
+            "7794450943217"
+          ],
+          "producto": "Vino Alamos Dulce Natural 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794450943217": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -219054,6 +219097,993 @@
         "urls_categorias_muestra": [
           "https://langtecnologia.com.ar/perifericos/mouse/mouse-inalambrico-ngm-900-negro-noga-2803.html"
         ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "mercadolaplata.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 49,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.mercadolaplata.com.ar/TOSTADAS_CLASICAS_S_SAL_RIERA_PAQ_200G-657.shtml",
+          "ean": "7790071090422",
+          "producto": "Tostadas Sin Sal Riera 200gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/PAN_P_HAMB_ARTESANO_BIMBO_PAQ_4U-682.shtml",
+          "ean": "7793890258998",
+          "producto": "Pan de Hamburguesa Bimbo Artesano 4 Ud",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/PAPAS_MCCAIN_NOISETTE_PAQ_600G-1050.shtml",
+          "ean": "7797906054925",
+          "producto": "Papas Noisette Mccain 600g",
+          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/VINO_CABERNET_SAUV_ROBLE_SAN_FELIPE_BOT_750CC-605.shtml",
+          "ean": "7790577002400",
+          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/QUESO_PULPETA_BUFALA_GARRIVATA_PZA_200G-27.shtml",
+          "ean": "7798041520214",
+          "producto": "Mozzarella De Búfala Polpetta 200 Gr Arrivata",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/QUESO_CAMEMBERT_C_PIM_PRE_VERT_PZA_200G-54.shtml",
+          "ean": "7798025110028",
+          "producto": "Queso Camembert Pre-vert Con Pimienta 200 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/DURAZNOS_EN_MITADES_GENTLEMAN_LATA_820G-1280.shtml",
+          "ean": "7790645001120",
+          "producto": "Duraznos Gentleman Al Natural X 820 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/PAN_ARABE_BLANCO_SHARK_PAQ_190G-646.shtml",
+          "ean": "7791522000014",
+          "producto": "Pan Arabe Shark 5 Bsa 190 Gr",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/HELADO_FRUTILLA_A_LA_REINA_VACALIN_POTE_500G-885.shtml",
+          "ean": "7790616004167",
+          "producto": "Helado Pote Vacalin De Frutillas Con Crema X5",
+          "rubro": "Congelados > Helados y Postres Congelados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/SUPREMA_ESP_Y_Q_G_DEL_SOL_PAQ_400G-921.shtml",
+          "ean": "7790070036070",
+          "producto": "Supremas de Pollo sabor Espinaca y Queso 400 Grs x 4 Un Granja Del Sol",
+          "rubro": "Congelados > Carnes y Pollos Congelados",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/xMEDALLON_DE_MERLUZA_ESP_Y_Q_GRUPOLAR_PAQ_800G-1049.shtml",
+          "ean": "7798160225625",
+          "producto": "Medallones De Merluza Con Espinaca Y Queso 800 Gr",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/PEPINOS_AGRID_HERR_KUKUMBER_FCO_1700ML-306.shtml",
+          "ean": "7792244001273",
+          "producto": "Pepinos Herr Kukumber 850 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/VINO_ALAMOS_CABERNET_SAUV_BOT_750CC-938.shtml",
+          "ean": "7794450000798",
+          "eans_asociados": [
+            "7794450000798"
+          ],
+          "producto": "Vino tinto Cabernet Sauvignon Álamos Selección de Viñedos 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794450000798": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/YOGUR_C_CEREALES_DESC_TREGAR_POTE_164G-918.shtml",
+          "ean": "7793913013702",
+          "eans_asociados": [
+            "7793913013702"
+          ],
+          "producto": "Tregar Yogur Descremado Con Copos X 164 Grs",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013702": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/ATUN_LOMITOS_AL_NAT_CARACAS_LATA_170G-450.shtml",
+          "ean": "7790645003155",
+          "eans_asociados": [
+            "7790645003155"
+          ],
+          "producto": "Atun Caracas Ent. Al Natural x 170 Gr",
+          "rubro": "Almacén > Conservas y Encurtidos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790645003155": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/EMPANADAS_ROAST_BEEF_ZEN_6U-810.shtml",
+          "ean": "7798353140155",
+          "eans_asociados": [
+            "7798353140155"
+          ],
+          "producto": "Empanada Sabor Roast Beef al Horno x 6 Un 600 Grs Zen",
+          "rubro": "Congelados > Comidas Congeladas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798353140155": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/GALLE_MARINERA_S_SAL_G_M_PAQ_200G-743.shtml",
+          "ean": "7798035770243",
+          "eans_asociados": [
+            "7798035770243"
+          ],
+          "producto": "Galletas Gym Marineras Sin Sal 200gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798035770243": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/PAN_DE_PAPA_P_HAMB_QUESO_PAQ_4U-1038.shtml",
+          "ean": "7798334803246",
+          "eans_asociados": [
+            "7798334803246"
+          ],
+          "producto": "Pan De Hamburguesa Papa Queso Reggiano X 4u Ka",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798334803246": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/MADALENAS_CHOCOLATE_C_DDL_BIMBO_PAQ_200G-713.shtml",
+          "ean": "7793890020861",
+          "eans_asociados": [
+            "7793890020861"
+          ],
+          "producto": "Madalenas chocolate rellenas con dulce de leche Bimbo 190 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793890020861": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/CREMA_TREGAR_POTE_200CC-114.shtml",
+          "ean": "7793913013436",
+          "eans_asociados": [
+            "7793913013436"
+          ],
+          "producto": "Crema Doble 200 Grs Tregar Crema Doble Tregar 200g",
+          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013436": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/CREMA_36_LARGA_VIDA_TREGAR_TETRA_200CC-1289.shtml",
+          "ean": "7793913013689",
+          "eans_asociados": [
+            "7793913013689"
+          ],
+          "producto": "Yogur Entero Tregar Natural Sin Azucar 140g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013689": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadolaplata.com.ar/PAN_MIX_CEREAL_FARGO_PAQ_400G-702.shtml",
+          "ean": "7793890261493",
+          "eans_asociados": [
+            "7793890261493"
+          ],
+          "producto": "Pan con Cereales y Semillas Fargo 400 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793890261493": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/MADALENAS_C_DDL_BIMBO_PAQ_200G-697.shtml",
+          "ean": "7793890020069",
+          "eans_asociados": [
+            "7793890020069"
+          ],
+          "producto": "Madalenas Rellenas con dulce de leche Bimbo 190 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793890020069": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/PAN_INTEGRAL_DOBLE_G_ENT_FARGO_PAQ_350G-676.shtml",
+          "ean": "7793890261486",
+          "eans_asociados": [
+            "7793890261486"
+          ],
+          "producto": "Pan Integral Fargo 400 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793890261486": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/TAPA_PASCUALINA_CRIOLLA_SIGNO_DE_ORO_PAQ_380G-655.shtml",
+          "ean": "7791890004874",
+          "eans_asociados": [
+            "7791890004874"
+          ],
+          "producto": "Tapas Para Pascualina Signo De Oro Criolla 2 U",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791890004874": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/QUESO_CHATEL_JAMON_TREGAR_POTE_190G-119.shtml",
+          "ean": "7793913013627",
+          "eans_asociados": [
+            "7793913013627"
+          ],
+          "producto": "Queso neufchatel Tregar con jamón en pote 180 g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013627": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/PAPAS_CHIPS_ALWA_PAQ_100G-544.shtml",
+          "ean": "7798228500107",
+          "eans_asociados": [
+            "7798228500107"
+          ],
+          "producto": "Chips De Papas Rurales 80 Gr Alwa",
+          "rubro": "Almacén > Snacks y Picadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798228500107": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/TAPA_EMPANADA_CRIOLLA_SIGNO_DE_ORO_PAQ_12U_300G-666.shtml",
+          "ean": "7791869000449",
+          "eans_asociados": [
+            "7791869000449"
+          ],
+          "producto": "Tapas Para Empanadas Signo De Oro Criollas 300 Gr",
+          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791869000449": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/ACEITE_OLIVA_LAUR_E_VIRGEN_BOT_250CC-396.shtml",
+          "ean": "7798090730299",
+          "eans_asociados": [
+            "7798090730299"
+          ],
+          "producto": "Aceite de Oliva Extra Virgen 250 Ml Laur",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798090730299": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/HELADO_CHOCOLATE_VACALIN_POTE_500G-804.shtml",
+          "ean": "7790616004051",
+          "eans_asociados": [
+            "7790616004051"
+          ],
+          "producto": "Helado Pote Vacalin De Chocolate X500g",
+          "rubro": "Congelados > Helados y Postres Congelados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790616004051": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/NEUFCHATEL_SALAME_TREGAR_POTE_190G-117.shtml",
+          "ean": "7793913013733",
+          "eans_asociados": [
+            "7793913013733"
+          ],
+          "producto": "Yogur Descremado Con Anana X 160 Gr Tregar",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013733": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/ACEITE_OLIVA_YANCANELO_SINOLEA_LATA_500CC-1156.shtml",
+          "ean": "7791017000611",
+          "eans_asociados": [
+            "7791017000611"
+          ],
+          "producto": "Aceite De Oliva Yancanello Extra Virgen 500 Ml",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791017000611": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/PAN_INTEGRAL_BIMBO_PAQ_420G-808.shtml",
+          "ean": "7793890261196",
+          "eans_asociados": [
+            "7793890261196"
+          ],
+          "producto": "Pan Integral Bimbo 420 grs",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793890261196": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/ACEITE_OLIVA_LAUR_E_VIRGEN_BOT_500CC-416.shtml",
+          "ean": "7798090730725",
+          "eans_asociados": [
+            "7798090730725"
+          ],
+          "producto": "Aceite De Oliva Virgen Extra X 500 Gr Laur",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798090730725": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/HELADO_CHOCOLATE_C_DDL_VACALIN_POTE_500G-486.shtml",
+          "ean": "7790616004075",
+          "eans_asociados": [
+            "7790616004075"
+          ],
+          "producto": "Pote De Helado Vacalin Chocolate Con Dulce De Leche 500 G",
+          "rubro": "Congelados > Helados y Postres Congelados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790616004075": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/GALLE_CRACKERS_SESAMO_LENNYS_PAQ_100G-688.shtml",
+          "ean": "7798181511523",
+          "eans_asociados": [
+            "7798181511523"
+          ],
+          "producto": "Galletitas de Arroz Sabor Sésamo Negro 100 Grs Lenny's",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798181511523": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/PAN_P_PANCHO_LACTAL_PAQ_210G-729.shtml",
+          "ean": "7793890258790",
+          "eans_asociados": [
+            "7793890258790"
+          ],
+          "producto": "Pan de Pancho Lactal 210 Grs x 6 Un",
+          "rubro": "Panadería y Repostería > Panificados y Budines",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793890258790": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/SALSA_BARBACOA_KANSAS_PET_455G-460.shtml",
+          "ean": "7798334803079",
+          "eans_asociados": [
+            "7798334803079"
+          ],
+          "producto": "Salsa barbacoa Kansas 455 g",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798334803079": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://mercadolaplata.com.ar/GALLE_MARINERA_LIGHT_G_M_PAQ_200G-747.shtml",
+          "ean": "7798035770250",
+          "eans_asociados": [
+            "7798035770250"
+          ],
+          "producto": "Galletas Gym Marineras Light 200gr",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798035770250": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/QUESO_BURRATA_FESTA_POTE_200G-828.shtml",
+          "ean": "7798158630158",
+          "eans_asociados": [
+            "7798158630158"
+          ],
+          "producto": "Burrata Festa Pote X 200 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798158630158": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/MEDALLON_DE_POLLO_JYQ_GRUPOLAR_PAQ_250G-811.shtml",
+          "ean": "7798160225922",
+          "eans_asociados": [
+            "7798160225922"
+          ],
+          "producto": "Medallones De Pollo Grupolar Con Jamón Y Queso 250 Gr",
+          "rubro": "Congelados > Carnes y Pollos Congelados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798160225922": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/QUESO_RALLADO_TREGAR_PAQ_120G-93.shtml",
+          "ean": "7793913000146",
+          "eans_asociados": [
+            "7793913000146"
+          ],
+          "producto": "Queso Rallado Tregar 120 Gr",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913000146": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/HUMMUS_ACEITE_DE_OLIVA_KYROS_POTE_230G-189.shtml",
+          "ean": "7798334803109",
+          "eans_asociados": [
+            "7798334803109"
+          ],
+          "producto": "Hummus Kyros con aceite de oliva 230 g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798334803109": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/ARROZ_C_LECHE_CANELA_TREGAR_POTE_180G-136.shtml",
+          "ean": "7793913000511",
+          "eans_asociados": [
+            "7793913000511"
+          ],
+          "producto": "Arroz Con Leche Tregar X 180 Gr Arroz Con Leche Con Canela Tregar 180 Gr",
+          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913000511": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/VINO_ALAMOS_PINOT_NOIR_RESERVE_BOT_750CC-940.shtml",
+          "ean": "7794450943231",
+          "eans_asociados": [
+            "7794450943231"
+          ],
+          "producto": "Vino tinto Pinot Noir Alamos Reserve en botella 750 ml",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794450943231": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/FIDEOS_FUSILLONE_DAMICI_NAT_PAQ_500G-1168.shtml",
+          "ean": "8008343200486",
+          "eans_asociados": [
+            "8008343200486"
+          ],
+          "producto": "Fideos Fusilli N° 48 500 Grs Rummo",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8008343200486": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/POSTRE_HELADO_TABLETA_DDL_FREDDO_300G-524.shtml",
+          "ean": "7798070861197",
+          "eans_asociados": [
+            "7798070861197"
+          ],
+          "producto": "Helado Sabor Dulce De Leche Tabletas x 6 Un 300 Grs Freddo Helado Tabletas Freddo Dulce De Leche 300 Gr X 6 U",
+          "rubro": "Congelados > Helados y Postres Congelados",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798070861197": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/YOGUR_BATIDO_LIGHT_VAINILLA_TREGAR_POTE_125G-126.shtml",
+          "ean": "7793913013566",
+          "eans_asociados": [
+            "7793913013566"
+          ],
+          "producto": "Yogur Descremado Tregar Vainilla 125g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793913013566": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.mercadolaplata.com.ar/VINO_ALAMOS_DULCE_NAT_BOT_750CC-928.shtml",
+          "ean": "7794450943217",
+          "eans_asociados": [
+            "7794450943217"
+          ],
+          "producto": "Vino Alamos Dulce Natural 750cc",
+          "rubro": "Bebidas > Vinos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794450943217": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7790577002400",
+          "nombre": "Vino Cabernet Sauv",
+          "marca": "SAN FELIPE",
+          "precio": "5900",
+          "cat1": "Bebidas",
+          "cat2": "Con Alcohol",
+          "imagen": "https://www.mercadolaplata.com.ar/Articulo_Foto/foto1_605_0.jpeg"
+        },
+        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -222996,971 +224026,6 @@
           "https://www.growlerstore.com.ar/alimentos-y-bebidas/bebidas/cervezas/",
           "https://www.growlerstore.com.ar/alimentos-y-bebidas/bebidas/vinos-y-espumantes/vinos/"
         ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "mercadolaplata.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 48,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.mercadolaplata.com.ar/TOSTADAS_CLASICAS_S_SAL_RIERA_PAQ_200G-657.shtml",
-          "ean": "7790071090422",
-          "producto": "Tostadas Sin Sal Riera 200gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/PAN_P_HAMB_ARTESANO_BIMBO_PAQ_4U-682.shtml",
-          "ean": "7793890258998",
-          "producto": "Pan de Hamburguesa Bimbo Artesano 4 Ud",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/PAPAS_MCCAIN_NOISETTE_PAQ_600G-1050.shtml",
-          "ean": "7797906054925",
-          "producto": "Papas Noisette Mccain 600g",
-          "rubro": "Congelados > Frutas, Verduras y Papas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/VINO_CABERNET_SAUV_ROBLE_SAN_FELIPE_BOT_750CC-605.shtml",
-          "ean": "7790577002400",
-          "producto": "Vino tinto Cabernet Sauvignon San Felipe Roble 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/QUESO_PULPETA_BUFALA_GARRIVATA_PZA_200G-27.shtml",
-          "ean": "7798041520214",
-          "producto": "Mozzarella De Búfala Polpetta 200 Gr Arrivata",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/QUESO_CAMEMBERT_C_PIM_PRE_VERT_PZA_200G-54.shtml",
-          "ean": "7798025110028",
-          "producto": "Queso Camembert Pre-vert Con Pimienta 200 Gr",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/DURAZNOS_EN_MITADES_GENTLEMAN_LATA_820G-1280.shtml",
-          "ean": "7790645001120",
-          "producto": "Duraznos Gentleman Al Natural X 820 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/PAN_ARABE_BLANCO_SHARK_PAQ_190G-646.shtml",
-          "ean": "7791522000014",
-          "producto": "Pan Arabe Shark 5 Bsa 190 Gr",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/HELADO_FRUTILLA_A_LA_REINA_VACALIN_POTE_500G-885.shtml",
-          "ean": "7790616004167",
-          "producto": "Helado Pote Vacalin De Frutillas Con Crema X5",
-          "rubro": "Congelados > Helados y Postres Congelados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/SUPREMA_ESP_Y_Q_G_DEL_SOL_PAQ_400G-921.shtml",
-          "ean": "7790070036070",
-          "producto": "Supremas de Pollo sabor Espinaca y Queso 400 Grs x 4 Un Granja Del Sol",
-          "rubro": "Congelados > Carnes y Pollos Congelados",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/xMEDALLON_DE_MERLUZA_ESP_Y_Q_GRUPOLAR_PAQ_800G-1049.shtml",
-          "ean": "7798160225625",
-          "producto": "Medallones De Merluza Con Espinaca Y Queso 800 Gr",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/PEPINOS_AGRID_HERR_KUKUMBER_FCO_1700ML-306.shtml",
-          "ean": "7792244001273",
-          "producto": "Pepinos Herr Kukumber 850 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/VINO_ALAMOS_CABERNET_SAUV_BOT_750CC-938.shtml",
-          "ean": "7794450000798",
-          "eans_asociados": [
-            "7794450000798"
-          ],
-          "producto": "Vino tinto Cabernet Sauvignon Álamos Selección de Viñedos 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794450000798": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/YOGUR_C_CEREALES_DESC_TREGAR_POTE_164G-918.shtml",
-          "ean": "7793913013702",
-          "eans_asociados": [
-            "7793913013702"
-          ],
-          "producto": "Tregar Yogur Descremado Con Copos X 164 Grs",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013702": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/ATUN_LOMITOS_AL_NAT_CARACAS_LATA_170G-450.shtml",
-          "ean": "7790645003155",
-          "eans_asociados": [
-            "7790645003155"
-          ],
-          "producto": "Atun Caracas Ent. Al Natural x 170 Gr",
-          "rubro": "Almacén > Conservas y Encurtidos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790645003155": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/EMPANADAS_ROAST_BEEF_ZEN_6U-810.shtml",
-          "ean": "7798353140155",
-          "eans_asociados": [
-            "7798353140155"
-          ],
-          "producto": "Empanada Sabor Roast Beef al Horno x 6 Un 600 Grs Zen",
-          "rubro": "Congelados > Comidas Congeladas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798353140155": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/GALLE_MARINERA_S_SAL_G_M_PAQ_200G-743.shtml",
-          "ean": "7798035770243",
-          "eans_asociados": [
-            "7798035770243"
-          ],
-          "producto": "Galletas Gym Marineras Sin Sal 200gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798035770243": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/PAN_DE_PAPA_P_HAMB_QUESO_PAQ_4U-1038.shtml",
-          "ean": "7798334803246",
-          "eans_asociados": [
-            "7798334803246"
-          ],
-          "producto": "Pan De Hamburguesa Papa Queso Reggiano X 4u Ka",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798334803246": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/MADALENAS_CHOCOLATE_C_DDL_BIMBO_PAQ_200G-713.shtml",
-          "ean": "7793890020861",
-          "eans_asociados": [
-            "7793890020861"
-          ],
-          "producto": "Madalenas chocolate rellenas con dulce de leche Bimbo 190 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793890020861": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/CREMA_TREGAR_POTE_200CC-114.shtml",
-          "ean": "7793913013436",
-          "eans_asociados": [
-            "7793913013436"
-          ],
-          "producto": "Crema Doble 200 Grs Tregar Crema Doble Tregar 200g",
-          "rubro": "Frescos y Lácteos > Cremas y Mantecas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013436": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/CREMA_36_LARGA_VIDA_TREGAR_TETRA_200CC-1289.shtml",
-          "ean": "7793913013689",
-          "eans_asociados": [
-            "7793913013689"
-          ],
-          "producto": "Yogur Entero Tregar Natural Sin Azucar 140g",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013689": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadolaplata.com.ar/PAN_MIX_CEREAL_FARGO_PAQ_400G-702.shtml",
-          "ean": "7793890261493",
-          "eans_asociados": [
-            "7793890261493"
-          ],
-          "producto": "Pan con Cereales y Semillas Fargo 400 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793890261493": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/MADALENAS_C_DDL_BIMBO_PAQ_200G-697.shtml",
-          "ean": "7793890020069",
-          "eans_asociados": [
-            "7793890020069"
-          ],
-          "producto": "Madalenas Rellenas con dulce de leche Bimbo 190 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793890020069": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/PAN_INTEGRAL_DOBLE_G_ENT_FARGO_PAQ_350G-676.shtml",
-          "ean": "7793890261486",
-          "eans_asociados": [
-            "7793890261486"
-          ],
-          "producto": "Pan Integral Fargo 400 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793890261486": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/TAPA_PASCUALINA_CRIOLLA_SIGNO_DE_ORO_PAQ_380G-655.shtml",
-          "ean": "7791890004874",
-          "eans_asociados": [
-            "7791890004874"
-          ],
-          "producto": "Tapas Para Pascualina Signo De Oro Criolla 2 U",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791890004874": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/QUESO_CHATEL_JAMON_TREGAR_POTE_190G-119.shtml",
-          "ean": "7793913013627",
-          "eans_asociados": [
-            "7793913013627"
-          ],
-          "producto": "Queso neufchatel Tregar con jamón en pote 180 g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013627": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/PAPAS_CHIPS_ALWA_PAQ_100G-544.shtml",
-          "ean": "7798228500107",
-          "eans_asociados": [
-            "7798228500107"
-          ],
-          "producto": "Chips De Papas Rurales 80 Gr Alwa",
-          "rubro": "Almacén > Snacks y Picadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798228500107": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/TAPA_EMPANADA_CRIOLLA_SIGNO_DE_ORO_PAQ_12U_300G-666.shtml",
-          "ean": "7791869000449",
-          "eans_asociados": [
-            "7791869000449"
-          ],
-          "producto": "Tapas Para Empanadas Signo De Oro Criollas 300 Gr",
-          "rubro": "Frescos y Lácteos > Pastas y Tapas Frescas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791869000449": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/ACEITE_OLIVA_LAUR_E_VIRGEN_BOT_250CC-396.shtml",
-          "ean": "7798090730299",
-          "eans_asociados": [
-            "7798090730299"
-          ],
-          "producto": "Aceite de Oliva Extra Virgen 250 Ml Laur",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798090730299": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/HELADO_CHOCOLATE_VACALIN_POTE_500G-804.shtml",
-          "ean": "7790616004051",
-          "eans_asociados": [
-            "7790616004051"
-          ],
-          "producto": "Helado Pote Vacalin De Chocolate X500g",
-          "rubro": "Congelados > Helados y Postres Congelados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790616004051": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/NEUFCHATEL_SALAME_TREGAR_POTE_190G-117.shtml",
-          "ean": "7793913013733",
-          "eans_asociados": [
-            "7793913013733"
-          ],
-          "producto": "Yogur Descremado Con Anana X 160 Gr Tregar",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013733": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/ACEITE_OLIVA_YANCANELO_SINOLEA_LATA_500CC-1156.shtml",
-          "ean": "7791017000611",
-          "eans_asociados": [
-            "7791017000611"
-          ],
-          "producto": "Aceite De Oliva Yancanello Extra Virgen 500 Ml",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791017000611": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/PAN_INTEGRAL_BIMBO_PAQ_420G-808.shtml",
-          "ean": "7793890261196",
-          "eans_asociados": [
-            "7793890261196"
-          ],
-          "producto": "Pan Integral Bimbo 420 grs",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793890261196": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/ACEITE_OLIVA_LAUR_E_VIRGEN_BOT_500CC-416.shtml",
-          "ean": "7798090730725",
-          "eans_asociados": [
-            "7798090730725"
-          ],
-          "producto": "Aceite De Oliva Virgen Extra X 500 Gr Laur",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798090730725": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/HELADO_CHOCOLATE_C_DDL_VACALIN_POTE_500G-486.shtml",
-          "ean": "7790616004075",
-          "eans_asociados": [
-            "7790616004075"
-          ],
-          "producto": "Pote De Helado Vacalin Chocolate Con Dulce De Leche 500 G",
-          "rubro": "Congelados > Helados y Postres Congelados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790616004075": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/GALLE_CRACKERS_SESAMO_LENNYS_PAQ_100G-688.shtml",
-          "ean": "7798181511523",
-          "eans_asociados": [
-            "7798181511523"
-          ],
-          "producto": "Galletitas de Arroz Sabor Sésamo Negro 100 Grs Lenny's",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798181511523": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/PAN_P_PANCHO_LACTAL_PAQ_210G-729.shtml",
-          "ean": "7793890258790",
-          "eans_asociados": [
-            "7793890258790"
-          ],
-          "producto": "Pan de Pancho Lactal 210 Grs x 6 Un",
-          "rubro": "Panadería y Repostería > Panificados y Budines",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793890258790": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/SALSA_BARBACOA_KANSAS_PET_455G-460.shtml",
-          "ean": "7798334803079",
-          "eans_asociados": [
-            "7798334803079"
-          ],
-          "producto": "Salsa barbacoa Kansas 455 g",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798334803079": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://mercadolaplata.com.ar/GALLE_MARINERA_LIGHT_G_M_PAQ_200G-747.shtml",
-          "ean": "7798035770250",
-          "eans_asociados": [
-            "7798035770250"
-          ],
-          "producto": "Galletas Gym Marineras Light 200gr",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798035770250": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/QUESO_BURRATA_FESTA_POTE_200G-828.shtml",
-          "ean": "7798158630158",
-          "eans_asociados": [
-            "7798158630158"
-          ],
-          "producto": "Burrata Festa Pote X 200 Gr",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798158630158": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/MEDALLON_DE_POLLO_JYQ_GRUPOLAR_PAQ_250G-811.shtml",
-          "ean": "7798160225922",
-          "eans_asociados": [
-            "7798160225922"
-          ],
-          "producto": "Medallones De Pollo Grupolar Con Jamón Y Queso 250 Gr",
-          "rubro": "Congelados > Carnes y Pollos Congelados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798160225922": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/QUESO_RALLADO_TREGAR_PAQ_120G-93.shtml",
-          "ean": "7793913000146",
-          "eans_asociados": [
-            "7793913000146"
-          ],
-          "producto": "Queso Rallado Tregar 120 Gr",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913000146": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/HUMMUS_ACEITE_DE_OLIVA_KYROS_POTE_230G-189.shtml",
-          "ean": "7798334803109",
-          "eans_asociados": [
-            "7798334803109"
-          ],
-          "producto": "Hummus Kyros con aceite de oliva 230 g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798334803109": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/ARROZ_C_LECHE_CANELA_TREGAR_POTE_180G-136.shtml",
-          "ean": "7793913000511",
-          "eans_asociados": [
-            "7793913000511"
-          ],
-          "producto": "Arroz Con Leche Tregar X 180 Gr Arroz Con Leche Con Canela Tregar 180 Gr",
-          "rubro": "Frescos y Lácteos > Postres y Dulce de Leche Frescos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913000511": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/VINO_ALAMOS_PINOT_NOIR_RESERVE_BOT_750CC-940.shtml",
-          "ean": "7794450943231",
-          "eans_asociados": [
-            "7794450943231"
-          ],
-          "producto": "Vino tinto Pinot Noir Alamos Reserve en botella 750 ml",
-          "rubro": "Bebidas > Vinos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794450943231": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/FIDEOS_FUSILLONE_DAMICI_NAT_PAQ_500G-1168.shtml",
-          "ean": "8008343200486",
-          "eans_asociados": [
-            "8008343200486"
-          ],
-          "producto": "Fideos Fusilli N° 48 500 Grs Rummo",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8008343200486": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/POSTRE_HELADO_TABLETA_DDL_FREDDO_300G-524.shtml",
-          "ean": "7798070861197",
-          "eans_asociados": [
-            "7798070861197"
-          ],
-          "producto": "Helado Sabor Dulce De Leche Tabletas x 6 Un 300 Grs Freddo Helado Tabletas Freddo Dulce De Leche 300 Gr X 6 U",
-          "rubro": "Congelados > Helados y Postres Congelados",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798070861197": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.mercadolaplata.com.ar/YOGUR_BATIDO_LIGHT_VAINILLA_TREGAR_POTE_125G-126.shtml",
-          "ean": "7793913013566",
-          "eans_asociados": [
-            "7793913013566"
-          ],
-          "producto": "Yogur Descremado Tregar Vainilla 125g",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793913013566": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7790577002400",
-          "nombre": "Vino Cabernet Sauv",
-          "marca": "SAN FELIPE",
-          "precio": "5900",
-          "cat1": "Bebidas",
-          "cat2": "Con Alcohol",
-          "imagen": "https://www.mercadolaplata.com.ar/Articulo_Foto/foto1_605_0.jpeg"
-        },
-        "urls_categorias_muestra": []
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -230921,6 +230986,913 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmacia9dejulio.com.ar",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 43,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-shampoo-liso-extremo-400-ml-WS937345",
+          "ean": "7500435168540",
+          "producto": "Shampoo Pantene Prov Essentials Liso Extra 400ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS936288",
+          "ean": "7790010540254",
+          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/gillette-kit-maquina-para-afeitar-3-mach-recargable-2-cartuchos-WS936981",
+          "ean": "7500435198127",
+          "producto": "Máquina De Afeitar Gillette Mach3 Aquagrip C/2 Re",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/nosotras-toallas-femeninas-extra-proteccion-16-unidades-WS1939833",
+          "ean": "7702026196394",
+          "eans_asociados": [
+            "7702026196394"
+          ],
+          "producto": "Toallita Nosotras Día Y Noche 16u",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7702026196394": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/always-toallas-femeninas-ultrafina-seca-con-alas-8-unidades-WS1236688",
+          "ean": "7500435188692",
+          "eans_asociados": [
+            "7500435188692"
+          ],
+          "producto": "Toallitas Femeninas Always Ultrafina Seca 8 Un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435188692": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/bel-gioco-taza-avengers-WS1937745",
+          "ean": "7798391141626",
+          "eans_asociados": [
+            "7798391141626"
+          ],
+          "producto": "Taza Avengers Surtido Plástico 330 Ml Bel Gioco",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798391141626": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/colgate-pasta-dental-original-180-gr-WS2356321",
+          "ean": "7509546692166",
+          "eans_asociados": [
+            "7509546692166"
+          ],
+          "producto": "Crema dental max prot Colgate anticaries 180 g",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509546692166": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/alfaparf-alta-moda-acondicionador-argan-therapy-300-ml-WS936544",
+          "ean": "7798180960278",
+          "eans_asociados": [
+            "7798180960278"
+          ],
+          "producto": "Acondicionador Alta Moda Alfaparf argan therapy 300 cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798180960278": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/carefree-protectores-diarios-compact-sin-perfume-20-unidades-WS937203",
+          "ean": "7790010005661",
+          "eans_asociados": [
+            "7790010005661"
+          ],
+          "producto": "Protectores Diarios Sin Perfume Carefree Compact X 20 Un",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010005661": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/elvive-kera-liso-mk-acondicionador-x-200-ml-WS937128",
+          "ean": "7509552791426",
+          "eans_asociados": [
+            "7509552791426"
+          ],
+          "producto": "Acondicionador Elvive Kera-liso 230° 200ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552791426": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/cereal-infantil-nestum-multicereal-sin-azucar-agregada-x-500-gr-WS1171809",
+          "ean": "8445290118141",
+          "eans_asociados": [
+            "8445290118141"
+          ],
+          "producto": "Alimento multicereal Nestum sin azúcar 500 g",
+          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8445290118141": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/tulipan-preservativos-frutilla-x-3-WS3180293",
+          "ean": "7791014001178",
+          "eans_asociados": [
+            "7791014001178"
+          ],
+          "producto": "Preservativo Frutilla Tulipan 3 U",
+          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791014001178": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/purocol-alcohol-en-gel-neutro-alcohol-70-250ml-WS1209435",
+          "ean": "7792378113590",
+          "eans_asociados": [
+            "7792378113590"
+          ],
+          "producto": "Alcohol gel Purocol 250 cc",
+          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792378113590": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/head-shoulders-acondicionador-suave-y-manejable-150-ml-WS936653",
+          "ean": "7500435147545",
+          "eans_asociados": [
+            "7500435147545"
+          ],
+          "producto": "Dermo Acondicionador Head & Shoulders Suave Y Manejable 150 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435147545": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/colgate-crema-dental-ultra-blanco-90-gr-WS947563",
+          "ean": "7891024137802",
+          "eans_asociados": [
+            "7891024137802"
+          ],
+          "producto": "Crema Dental Colgate Ultra Blanco X 90 Gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891024137802": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/babelito-shampoo-manzanilla-x-200-ml-WS1517014",
+          "ean": "7793970551261",
+          "eans_asociados": [
+            "7793970551261"
+          ],
+          "producto": "Shampoo Babelito Manzana 200 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793970551261": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/spiderman-set-infantil-body-splash-125-ml-shampoo-200-ml-WS1057987",
+          "ean": "7791274198366",
+          "eans_asociados": [
+            "7791274198366"
+          ],
+          "producto": "Set De Baño Infantil Algabo Avengers Spiderman Body Splash 125 Ml Y Shampoo 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791274198366": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/karina-rabolini-press-platinum-for-men-edt-x-75-ml-WS1058003",
+          "ean": "7798165915286",
+          "eans_asociados": [
+            "7798165915286"
+          ],
+          "producto": "Perfume Press for men platinum 75 cc",
+          "rubro": "Perfumería y Cuidado Personal > Fragancias",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798165915286": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/always-protectores-diarios-sin-perfume-15-unidades-WS1939472",
+          "ean": "7500435167543",
+          "eans_asociados": [
+            "7500435167543"
+          ],
+          "producto": "Protectores diarios Always sin perfume 15 u",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435167543": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/garnier-nutrisse-kit-de-coloracion-30-expresso-WS978146",
+          "ean": "7896014191482",
+          "eans_asociados": [
+            "7896014191482"
+          ],
+          "producto": "Coloraci«n Nutrisse Permanente-t30 Espresso-cja-un.-1 Coloración Nutrisse Permanente-t30 Espresso-cja",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896014191482": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/avent-tetinas-anticolic-fluir-medio-3-2-unidades-WS936955",
+          "ean": "8710103881247",
+          "eans_asociados": [
+            "8710103881247"
+          ],
+          "producto": "Tetinas Avent anticolic + 3 meses 2 u",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8710103881247": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/excellence-kit-coloracion-6-rubio-oscuro-WS936262",
+          "ean": "7896014195176",
+          "eans_asociados": [
+            "7896014195176"
+          ],
+          "producto": "Coloracion Excellence Keratina-rubio-cja",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7896014195176": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/chupetes-ultra-air-avent-deco-18-2-unidades-verde-WS2698059",
+          "ean": "8710103896494",
+          "eans_asociados": [
+            "8710103896494"
+          ],
+          "producto": "Chupetes Avent Verde Ultra Air Deco + 18 Meses",
+          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8710103896494": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/acf-set-serum-humectante-vincha-toallita-desmaquillante-WS937823",
+          "ean": "7798111210939",
+          "eans_asociados": [
+            "7798111210939"
+          ],
+          "producto": "Set De Mujer Acf Sérum Vol. 1 + Toallita Desmaq. Ecológica Reutilizable + Vincha",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798111210939": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/tena-toallas-medium-para-mujer-10-unidades-WS1068347",
+          "ean": "7702026192334",
+          "eans_asociados": [
+            "7702026192334"
+          ],
+          "producto": "Toalla Tena discreet medium x 10 uni",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7702026192334": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/dove-acondicionador-oleo-nutricion-200-ml-WS1030796",
+          "ean": "7791293027647",
+          "eans_asociados": [
+            "7791293027647"
+          ],
+          "producto": "Dove Acondicionador Botella Oleo Nutrición 200ml Acondicionador Dove Oleo Nutrición 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293027647": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-pro-v-acondicionador-restauracion-200-ml-WS1057735",
+          "ean": "7506339347258",
+          "eans_asociados": [
+            "7506339347258"
+          ],
+          "producto": "Acondicionador Pantene Restaura 200ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7506339347258": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/esmalte-para-unas-cutex-color-classic-negro-noche-WS1937877",
+          "ean": "7790416640183",
+          "eans_asociados": [
+            "7790416640183"
+          ],
+          "producto": "Esmalte Cutex Negro Noche X 6,4 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790416640183": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/masajeador-delfin-c3-cabezales-WS1212615",
+          "ean": "7798151870902",
+          "eans_asociados": [
+            "7798151870902"
+          ],
+          "producto": "Masajeador multicorporal gravity",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798151870902": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/huggies-flexi-comfort-xxg-x-50-panales-WS973156",
+          "ean": "7794626012075",
+          "eans_asociados": [
+            "7794626012075"
+          ],
+          "producto": "Pañales Huggies Flexi Comfort Xxg 50u",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626012075": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/babelito-colonia-para-bebe-WS1937789",
+          "ean": "7793970551223",
+          "eans_asociados": [
+            "7793970551223"
+          ],
+          "producto": "Colonia De Toilette Babelito 105 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793970551223": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/rexona-antitranspirante-nutritive-150-ml-WS1063572",
+          "ean": "7791293041735",
+          "eans_asociados": [
+            "7791293041735"
+          ],
+          "producto": "Desodorante antitranspirante Rexona nutritive en aerosol 150 ml",
+          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293041735": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-pro-v-acondicionador-hidratacion-intensa-200-ml-WS947355",
+          "ean": "7501007413099",
+          "eans_asociados": [
+            "7501007413099"
+          ],
+          "producto": "Acondicionador Pantene Hidratación 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7501007413099": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/huggies-flexi-comfort-xg-x-52-panales-WS972447",
+          "ean": "7794626012068",
+          "eans_asociados": [
+            "7794626012068"
+          ],
+          "producto": "Pañales Huggies Flexi Comfort Xl 52u",
+          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626012068": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/nutrisse-kit-colorissimo-121-azahar-WS937072",
+          "ean": "7509552812497",
+          "eans_asociados": [
+            "7509552812497"
+          ],
+          "producto": "Coloracion Nutrisse Colorissimos Azahar 121",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552812497": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/garnier-kit-color-ultra-cobertura-70-rubio-profundo-70-rubio-mediano-WS1058015",
+          "ean": "7509552811322",
+          "eans_asociados": [
+            "7509552811322"
+          ],
+          "producto": "Coloracion Nutrisse Rubio Profundo",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552811322": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-pro-v-acondicionador-fuerza-y-reconstruccion-200-ml-WS2448953",
+          "ean": "7500435168281",
+          "eans_asociados": [
+            "7500435168281"
+          ],
+          "producto": "Acondicionador Pantene Pro-v Essentials Fuerza 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435168281": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/karina-rabolini-gel-exfoliante-suave-rostro-y-cuerpo-150-ml-WS946786",
+          "ean": "7798112027970",
+          "eans_asociados": [
+            "7798112027970"
+          ],
+          "producto": "Gel exfoliante suave Karina Ravolini 150 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798112027970": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/schick-maquina-desechable-depilacion-quattro-woman-sparkle-x-2-unidades-WS1057729",
+          "ean": "7502214738951",
+          "eans_asociados": [
+            "7502214738951"
+          ],
+          "producto": "Máquina de afeitar Schick quattro fem spark 2 uni",
+          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7502214738951": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/ladysoft-toallas-femeninas-ultradelgada-con-alas-8-unidades-WS947756",
+          "ean": "7790250097464",
+          "eans_asociados": [
+            "7790250097464"
+          ],
+          "producto": "Toalla femenina delgada seca Ladysoft x 8 uni",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790250097464": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/issue-kit-sin-amoniaco-n-71-WS947614",
+          "ean": "7793008016090",
+          "eans_asociados": [
+            "7793008016090"
+          ],
+          "producto": "Kit de tintura permanente Issue sin amoníaco nº 7.1 rubio ceniza",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793008016090": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/leau-vive-kit-estuche-n1-color-rubio-extra-claro-ceniza-WS2471388",
+          "ean": "7793008019831",
+          "eans_asociados": [
+            "7793008019831"
+          ],
+          "producto": "Tintura en Crema con Aceite de Almendras N° 10.1 Rubio Extra Claro Ceniza 47 Ml L'Eau Vive",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793008019831": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmacia9dejulio.com.ar/shop/product/q-soft-toallas-humedas-baby-clasica-50-unidades-WS935821",
+          "ean": "7790773008602",
+          "eans_asociados": [
+            "7790773008602"
+          ],
+          "producto": "Toallas Húmedas Qsoft Clásicas 70 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790773008602": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7500435168540",
+          "nombre": "Pantene Shampoo Liso Extremo 400 ml",
+          "marca": "Pantene",
+          "precio": "1188.26",
+          "cat1": "Perfumes & Fragancias",
+          "cat2": "",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_5ee12ab5203944f4ae51a9dcc60bbb67_637857059345401958_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/electro-PC19398",
+          "/shop/nutricion-PC65931",
+          "/shop/accesorios-PC58684",
+          "/shop/perfumes-fragancias-PC19368"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "cebra.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 42,
@@ -232666,892 +233638,6 @@
         },
         "urls_categorias_muestra": [
           "https://elespejolibros.com.ar/infantil/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmacia9dejulio.com.ar",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 42,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-shampoo-liso-extremo-400-ml-WS937345",
-          "ean": "7500435168540",
-          "producto": "Shampoo Pantene Prov Essentials Liso Extra 400ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/johnsons-baby-acondicionador-manzanilla-400-ml-WS936288",
-          "ean": "7790010540254",
-          "producto": "Acondicionador Para Bebé Johnson's® Cabello Claro X 400 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/gillette-kit-maquina-para-afeitar-3-mach-recargable-2-cartuchos-WS936981",
-          "ean": "7500435198127",
-          "producto": "Máquina De Afeitar Gillette Mach3 Aquagrip C/2 Re",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/nosotras-toallas-femeninas-extra-proteccion-16-unidades-WS1939833",
-          "ean": "7702026196394",
-          "eans_asociados": [
-            "7702026196394"
-          ],
-          "producto": "Toallita Nosotras Día Y Noche 16u",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7702026196394": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/always-toallas-femeninas-ultrafina-seca-con-alas-8-unidades-WS1236688",
-          "ean": "7500435188692",
-          "eans_asociados": [
-            "7500435188692"
-          ],
-          "producto": "Toallitas Femeninas Always Ultrafina Seca 8 Un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435188692": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/bel-gioco-taza-avengers-WS1937745",
-          "ean": "7798391141626",
-          "eans_asociados": [
-            "7798391141626"
-          ],
-          "producto": "Taza Avengers Surtido Plástico 330 Ml Bel Gioco",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798391141626": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/colgate-pasta-dental-original-180-gr-WS2356321",
-          "ean": "7509546692166",
-          "eans_asociados": [
-            "7509546692166"
-          ],
-          "producto": "Crema dental max prot Colgate anticaries 180 g",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509546692166": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/alfaparf-alta-moda-acondicionador-argan-therapy-300-ml-WS936544",
-          "ean": "7798180960278",
-          "eans_asociados": [
-            "7798180960278"
-          ],
-          "producto": "Acondicionador Alta Moda Alfaparf argan therapy 300 cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798180960278": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/carefree-protectores-diarios-compact-sin-perfume-20-unidades-WS937203",
-          "ean": "7790010005661",
-          "eans_asociados": [
-            "7790010005661"
-          ],
-          "producto": "Protectores Diarios Sin Perfume Carefree Compact X 20 Un",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010005661": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/elvive-kera-liso-mk-acondicionador-x-200-ml-WS937128",
-          "ean": "7509552791426",
-          "eans_asociados": [
-            "7509552791426"
-          ],
-          "producto": "Acondicionador Elvive Kera-liso 230° 200ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552791426": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/cereal-infantil-nestum-multicereal-sin-azucar-agregada-x-500-gr-WS1171809",
-          "ean": "8445290118141",
-          "eans_asociados": [
-            "8445290118141"
-          ],
-          "producto": "Alimento multicereal Nestum sin azúcar 500 g",
-          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8445290118141": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/tulipan-preservativos-frutilla-x-3-WS3180293",
-          "ean": "7791014001178",
-          "eans_asociados": [
-            "7791014001178"
-          ],
-          "producto": "Preservativo Frutilla Tulipan 3 U",
-          "rubro": "Farmacia y Salud > Salud Sexual y Preservativos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791014001178": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/purocol-alcohol-en-gel-neutro-alcohol-70-250ml-WS1209435",
-          "ean": "7792378113590",
-          "eans_asociados": [
-            "7792378113590"
-          ],
-          "producto": "Alcohol gel Purocol 250 cc",
-          "rubro": "Farmacia y Salud > Botiquín y Primeros Auxilios",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792378113590": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/head-shoulders-acondicionador-suave-y-manejable-150-ml-WS936653",
-          "ean": "7500435147545",
-          "eans_asociados": [
-            "7500435147545"
-          ],
-          "producto": "Dermo Acondicionador Head & Shoulders Suave Y Manejable 150 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435147545": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/colgate-crema-dental-ultra-blanco-90-gr-WS947563",
-          "ean": "7891024137802",
-          "eans_asociados": [
-            "7891024137802"
-          ],
-          "producto": "Crema Dental Colgate Ultra Blanco X 90 Gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891024137802": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/babelito-shampoo-manzanilla-x-200-ml-WS1517014",
-          "ean": "7793970551261",
-          "eans_asociados": [
-            "7793970551261"
-          ],
-          "producto": "Shampoo Babelito Manzana 200 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793970551261": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/spiderman-set-infantil-body-splash-125-ml-shampoo-200-ml-WS1057987",
-          "ean": "7791274198366",
-          "eans_asociados": [
-            "7791274198366"
-          ],
-          "producto": "Set De Baño Infantil Algabo Avengers Spiderman Body Splash 125 Ml Y Shampoo 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791274198366": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/karina-rabolini-press-platinum-for-men-edt-x-75-ml-WS1058003",
-          "ean": "7798165915286",
-          "eans_asociados": [
-            "7798165915286"
-          ],
-          "producto": "Perfume Press for men platinum 75 cc",
-          "rubro": "Perfumería y Cuidado Personal > Fragancias",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798165915286": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/always-protectores-diarios-sin-perfume-15-unidades-WS1939472",
-          "ean": "7500435167543",
-          "eans_asociados": [
-            "7500435167543"
-          ],
-          "producto": "Protectores diarios Always sin perfume 15 u",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435167543": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/garnier-nutrisse-kit-de-coloracion-30-expresso-WS978146",
-          "ean": "7896014191482",
-          "eans_asociados": [
-            "7896014191482"
-          ],
-          "producto": "Coloraci«n Nutrisse Permanente-t30 Espresso-cja-un.-1 Coloración Nutrisse Permanente-t30 Espresso-cja",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896014191482": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/avent-tetinas-anticolic-fluir-medio-3-2-unidades-WS936955",
-          "ean": "8710103881247",
-          "eans_asociados": [
-            "8710103881247"
-          ],
-          "producto": "Tetinas Avent anticolic + 3 meses 2 u",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8710103881247": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/excellence-kit-coloracion-6-rubio-oscuro-WS936262",
-          "ean": "7896014195176",
-          "eans_asociados": [
-            "7896014195176"
-          ],
-          "producto": "Coloracion Excellence Keratina-rubio-cja",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7896014195176": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/chupetes-ultra-air-avent-deco-18-2-unidades-verde-WS2698059",
-          "ean": "8710103896494",
-          "eans_asociados": [
-            "8710103896494"
-          ],
-          "producto": "Chupetes Avent Verde Ultra Air Deco + 18 Meses",
-          "rubro": "Bebés y Maternidad > Maternidad y Lactancia",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8710103896494": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/acf-set-serum-humectante-vincha-toallita-desmaquillante-WS937823",
-          "ean": "7798111210939",
-          "eans_asociados": [
-            "7798111210939"
-          ],
-          "producto": "Set De Mujer Acf Sérum Vol. 1 + Toallita Desmaq. Ecológica Reutilizable + Vincha",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798111210939": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/tena-toallas-medium-para-mujer-10-unidades-WS1068347",
-          "ean": "7702026192334",
-          "eans_asociados": [
-            "7702026192334"
-          ],
-          "producto": "Toalla Tena discreet medium x 10 uni",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7702026192334": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/dove-acondicionador-oleo-nutricion-200-ml-WS1030796",
-          "ean": "7791293027647",
-          "eans_asociados": [
-            "7791293027647"
-          ],
-          "producto": "Dove Acondicionador Botella Oleo Nutrición 200ml Acondicionador Dove Oleo Nutrición 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293027647": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-pro-v-acondicionador-restauracion-200-ml-WS1057735",
-          "ean": "7506339347258",
-          "eans_asociados": [
-            "7506339347258"
-          ],
-          "producto": "Acondicionador Pantene Restaura 200ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7506339347258": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/esmalte-para-unas-cutex-color-classic-negro-noche-WS1937877",
-          "ean": "7790416640183",
-          "eans_asociados": [
-            "7790416640183"
-          ],
-          "producto": "Esmalte Cutex Negro Noche X 6,4 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790416640183": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/masajeador-delfin-c3-cabezales-WS1212615",
-          "ean": "7798151870902",
-          "eans_asociados": [
-            "7798151870902"
-          ],
-          "producto": "Masajeador multicorporal gravity",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798151870902": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/huggies-flexi-comfort-xxg-x-50-panales-WS973156",
-          "ean": "7794626012075",
-          "eans_asociados": [
-            "7794626012075"
-          ],
-          "producto": "Pañales Huggies Flexi Comfort Xxg 50u",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626012075": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/babelito-colonia-para-bebe-WS1937789",
-          "ean": "7793970551223",
-          "eans_asociados": [
-            "7793970551223"
-          ],
-          "producto": "Colonia De Toilette Babelito 105 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793970551223": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/rexona-antitranspirante-nutritive-150-ml-WS1063572",
-          "ean": "7791293041735",
-          "eans_asociados": [
-            "7791293041735"
-          ],
-          "producto": "Desodorante antitranspirante Rexona nutritive en aerosol 150 ml",
-          "rubro": "Perfumería y Cuidado Personal > Desodorantes y Antitranspirantes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293041735": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-pro-v-acondicionador-hidratacion-intensa-200-ml-WS947355",
-          "ean": "7501007413099",
-          "eans_asociados": [
-            "7501007413099"
-          ],
-          "producto": "Acondicionador Pantene Hidratación 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7501007413099": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/huggies-flexi-comfort-xg-x-52-panales-WS972447",
-          "ean": "7794626012068",
-          "eans_asociados": [
-            "7794626012068"
-          ],
-          "producto": "Pañales Huggies Flexi Comfort Xl 52u",
-          "rubro": "Bebés y Maternidad > Pañales y Toallitas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626012068": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/nutrisse-kit-colorissimo-121-azahar-WS937072",
-          "ean": "7509552812497",
-          "eans_asociados": [
-            "7509552812497"
-          ],
-          "producto": "Coloracion Nutrisse Colorissimos Azahar 121",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552812497": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/garnier-kit-color-ultra-cobertura-70-rubio-profundo-70-rubio-mediano-WS1058015",
-          "ean": "7509552811322",
-          "eans_asociados": [
-            "7509552811322"
-          ],
-          "producto": "Coloracion Nutrisse Rubio Profundo",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552811322": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/pantene-pro-v-acondicionador-fuerza-y-reconstruccion-200-ml-WS2448953",
-          "ean": "7500435168281",
-          "eans_asociados": [
-            "7500435168281"
-          ],
-          "producto": "Acondicionador Pantene Pro-v Essentials Fuerza 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435168281": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/karina-rabolini-gel-exfoliante-suave-rostro-y-cuerpo-150-ml-WS946786",
-          "ean": "7798112027970",
-          "eans_asociados": [
-            "7798112027970"
-          ],
-          "producto": "Gel exfoliante suave Karina Ravolini 150 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798112027970": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/schick-maquina-desechable-depilacion-quattro-woman-sparkle-x-2-unidades-WS1057729",
-          "ean": "7502214738951",
-          "eans_asociados": [
-            "7502214738951"
-          ],
-          "producto": "Máquina de afeitar Schick quattro fem spark 2 uni",
-          "rubro": "Perfumería y Cuidado Personal > Afeitado y Depilación",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7502214738951": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/ladysoft-toallas-femeninas-ultradelgada-con-alas-8-unidades-WS947756",
-          "ean": "7790250097464",
-          "eans_asociados": [
-            "7790250097464"
-          ],
-          "producto": "Toalla femenina delgada seca Ladysoft x 8 uni",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790250097464": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/issue-kit-sin-amoniaco-n-71-WS947614",
-          "ean": "7793008016090",
-          "eans_asociados": [
-            "7793008016090"
-          ],
-          "producto": "Kit de tintura permanente Issue sin amoníaco nº 7.1 rubio ceniza",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793008016090": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmacia9dejulio.com.ar/shop/product/leau-vive-kit-estuche-n1-color-rubio-extra-claro-ceniza-WS2471388",
-          "ean": "7793008019831",
-          "eans_asociados": [
-            "7793008019831"
-          ],
-          "producto": "Tintura en Crema con Aceite de Almendras N° 10.1 Rubio Extra Claro Ceniza 47 Ml L'Eau Vive",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793008019831": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7500435168540",
-          "nombre": "Pantene Shampoo Liso Extremo 400 ml",
-          "marca": "Pantene",
-          "precio": "1188.26",
-          "cat1": "Perfumes & Fragancias",
-          "cat2": "",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_5ee12ab5203944f4ae51a9dcc60bbb67_637857059345401958_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/electro-PC19398",
-          "/shop/nutricion-PC65931",
-          "/shop/accesorios-PC58684",
-          "/shop/perfumes-fragancias-PC19368"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -306408,6 +306494,355 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "cyeonline.com.ar",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 16,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://cyeonline.com.ar/producto/gama-pack-clipper-race-r647-arg/",
+          "ean": "8023277145986",
+          "eans_asociados": [
+            "8023277145986"
+          ],
+          "producto": "Pack Gama Clipper Race R642 + Trimmer Race R727",
+          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/etiqueta-producto/horno-bgh-30-litros/",
+          "ean": "7796885482569",
+          "eans_asociados": [
+            "7796885482569"
+          ],
+          "producto": "Horno Freidora BGH con Spiedo Antiadherente Negro 30L",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/horno-electrico-bgh-con-air-fryer-30-litros-1600-w-negro/",
+          "ean": "7796885482569",
+          "eans_asociados": [
+            "7796885482569"
+          ],
+          "producto": "Horno Freidora BGH con Spiedo Antiadherente Negro 30L",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/celular-motorola-moto-g13-ds-xt2331-1-ds-128gb-4gb-ram/",
+          "ean": "7790894900687",
+          "eans_asociados": [
+            "7790894900687"
+          ],
+          "producto": "Celular Moto G13 128GB Rosa Motorola",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/pava-electrica-electrolux-efficient-corte-para-mate-eka10/",
+          "ean": "7896347193849",
+          "eans_asociados": [
+            "7896347193849"
+          ],
+          "producto": "Jarra Eléctrica 1,7 Lts 1850 W Negra EKA10 Electrolux Jarra Eléctrica Mate Eka10 Electrolux",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/drean-lavarropas-concept-505-v1__trashed/",
+          "ean": "7795473006774",
+          "eans_asociados": [
+            "7795473006774"
+          ],
+          "producto": "Lavarropas Drean Concept 5.05 V1",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795473006774": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/lavarropas-codini-q-bico-8054-10kgs-blanco/",
+          "ean": "7798016681827",
+          "eans_asociados": [
+            "7798016681827"
+          ],
+          "producto": "Lavarropas Semiautomático QBICO 10 kg 9 Programas Sistema de lavado oriental Blanco Codini - 8054",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798016681827": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/panquequera-electrica-kanji-800w-con-bowl-y-batidor-kjh-cm800sec02/",
+          "ean": "8107370146443",
+          "eans_asociados": [
+            "8107370146443"
+          ],
+          "producto": "Panquequera eléctrica Kanji 800W KJH SM80 negro",
+          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8107370146443": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/westinghouse-licuadora-wh-bl0800la02-negra/",
+          "ean": "8107370147297",
+          "eans_asociados": [
+            "8107370147297"
+          ],
+          "producto": "Licuadora Westinghouse Bl0800la02",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8107370147297": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/kanji-minipimer-3en1-800w-bl0800hb01-blanca/",
+          "ean": "8107370144791",
+          "eans_asociados": [
+            "8107370144791"
+          ],
+          "producto": "Licuadora de mano Kanjihome KJH-BL0800HB",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8107370144791": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/licuadora-portatil-usb-kanji-kj-pl001p-rosa/",
+          "ean": "7635718718430",
+          "eans_asociados": [
+            "7635718718430"
+          ],
+          "producto": "Licuadora portatil usb Kanjihome negro kj pl001b",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7635718718430": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/mixer-de-mano-philco-lmph21132bn-600-w/",
+          "ean": "7796962006244",
+          "eans_asociados": [
+            "7796962006244"
+          ],
+          "producto": "Licuadora de Mano Mixer Philco 3 en 1 600W LMPH21132BN",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796962006244": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/motorola-moto-g35-5g-4gb128gb-leaf-green/",
+          "ean": "7790894901325",
+          "eans_asociados": [
+            "7790894901325"
+          ],
+          "producto": "Celular Moto G35 Verde 128 Gb Motorola",
+          "rubro": "Electro y Tecnología > Celulares y Telefonía",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790894901325": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/atma-plancha-a-vapor-perfecto-care-pav2453pi-2/",
+          "ean": "7799111033566",
+          "eans_asociados": [
+            "7799111033566"
+          ],
+          "producto": "Plancha a Vapor Philco PVP2453N 2000W Ceramica",
+          "rubro": "Electro y Tecnología > Lavado y Secado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799111033566": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/bateria-de-cocina-marmicoc-sabores-5-piezas-aluminio-teflon-negro/",
+          "ean": "7798177390736",
+          "eans_asociados": [
+            "7798177390736"
+          ],
+          "producto": "Set 5 piezas Marmicoc -sabores (cacerola c/tapa 24cm, olla c/tapa 20cm, sarten 24cm) negro/negro",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798177390736": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cyeonline.com.ar/producto/aire-acondicionado-enova-split-3400w-2924fg-f-c-aes12nx10-e-tdfa/",
+          "ean": "7798181993305",
+          "eans_asociados": [
+            "7798181993305"
+          ],
+          "producto": "Aire Acondicionado eNOVA Split 3275 W 2816 fg Frío Calor Kit",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798181993305": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8023277145986",
+          "nombre": "Pack Clipper Corta Pelo +trimmer Corta Barba Gama Race R647",
+          "marca": "Gama",
+          "precio": "64999",
+          "cat1": "Cuidado Personal",
+          "cat2": "Electrodomésticos",
+          "imagen": "https://cyeonline.com.ar/wp-content/uploads/2023/06/8023277145986_1.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://cyeonline.com.ar/product-category/electrodomesticos/",
+          "https://cyeonline.com.ar/product-category/electrodomesticos/cocinas-y-hornos/",
+          "https://cyeonline.com.ar/product-category/electrodomesticos/heladeras-y-freezer/",
+          "https://cyeonline.com.ar/product-category/electrodomesticos/lavado-lavado/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "somosmobu.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 15,
@@ -308720,333 +309155,6 @@
         "urls_categorias_muestra": [
           "https://tiendaomega.com.ar/wp/categoria-producto/almacenamiento/",
           "https://tiendaomega.com.ar/wp/categoria-producto/impresion/resmas/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cyeonline.com.ar",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 15,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://cyeonline.com.ar/producto/gama-pack-clipper-race-r647-arg/",
-          "ean": "8023277145986",
-          "eans_asociados": [
-            "8023277145986"
-          ],
-          "producto": "Pack Gama Clipper Race R642 + Trimmer Race R727",
-          "rubro": "Electro y Tecnología > Cuidado Personal y Salud",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/etiqueta-producto/horno-bgh-30-litros/",
-          "ean": "7796885482569",
-          "eans_asociados": [
-            "7796885482569"
-          ],
-          "producto": "Horno Freidora BGH con Spiedo Antiadherente Negro 30L",
-          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/horno-electrico-bgh-con-air-fryer-30-litros-1600-w-negro/",
-          "ean": "7796885482569",
-          "eans_asociados": [
-            "7796885482569"
-          ],
-          "producto": "Horno Freidora BGH con Spiedo Antiadherente Negro 30L",
-          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/celular-motorola-moto-g13-ds-xt2331-1-ds-128gb-4gb-ram/",
-          "ean": "7790894900687",
-          "eans_asociados": [
-            "7790894900687"
-          ],
-          "producto": "Celular Moto G13 128GB Rosa Motorola",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/pava-electrica-electrolux-efficient-corte-para-mate-eka10/",
-          "ean": "7896347193849",
-          "eans_asociados": [
-            "7896347193849"
-          ],
-          "producto": "Jarra Eléctrica 1,7 Lts 1850 W Negra EKA10 Electrolux Jarra Eléctrica Mate Eka10 Electrolux",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/drean-lavarropas-concept-505-v1__trashed/",
-          "ean": "7795473006774",
-          "eans_asociados": [
-            "7795473006774"
-          ],
-          "producto": "Lavarropas Drean Concept 5.05 V1",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795473006774": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/lavarropas-codini-q-bico-8054-10kgs-blanco/",
-          "ean": "7798016681827",
-          "eans_asociados": [
-            "7798016681827"
-          ],
-          "producto": "Lavarropas Semiautomático QBICO 10 kg 9 Programas Sistema de lavado oriental Blanco Codini - 8054",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798016681827": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/panquequera-electrica-kanji-800w-con-bowl-y-batidor-kjh-cm800sec02/",
-          "ean": "8107370146443",
-          "eans_asociados": [
-            "8107370146443"
-          ],
-          "producto": "Panquequera eléctrica Kanji 800W KJH SM80 negro",
-          "rubro": "Electro y Tecnología > Electrodomésticos de Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8107370146443": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/westinghouse-licuadora-wh-bl0800la02-negra/",
-          "ean": "8107370147297",
-          "eans_asociados": [
-            "8107370147297"
-          ],
-          "producto": "Licuadora Westinghouse Bl0800la02",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8107370147297": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/kanji-minipimer-3en1-800w-bl0800hb01-blanca/",
-          "ean": "8107370144791",
-          "eans_asociados": [
-            "8107370144791"
-          ],
-          "producto": "Licuadora de mano Kanjihome KJH-BL0800HB",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8107370144791": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/licuadora-portatil-usb-kanji-kj-pl001p-rosa/",
-          "ean": "7635718718430",
-          "eans_asociados": [
-            "7635718718430"
-          ],
-          "producto": "Licuadora portatil usb Kanjihome negro kj pl001b",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7635718718430": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/mixer-de-mano-philco-lmph21132bn-600-w/",
-          "ean": "7796962006244",
-          "eans_asociados": [
-            "7796962006244"
-          ],
-          "producto": "Licuadora de Mano Mixer Philco 3 en 1 600W LMPH21132BN",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796962006244": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/motorola-moto-g35-5g-4gb128gb-leaf-green/",
-          "ean": "7790894901325",
-          "eans_asociados": [
-            "7790894901325"
-          ],
-          "producto": "Celular Moto G35 Verde 128 Gb Motorola",
-          "rubro": "Electro y Tecnología > Celulares y Telefonía",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790894901325": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/atma-plancha-a-vapor-perfecto-care-pav2453pi-2/",
-          "ean": "7799111033566",
-          "eans_asociados": [
-            "7799111033566"
-          ],
-          "producto": "Plancha a Vapor Philco PVP2453N 2000W Ceramica",
-          "rubro": "Electro y Tecnología > Lavado y Secado",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799111033566": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cyeonline.com.ar/producto/bateria-de-cocina-marmicoc-sabores-5-piezas-aluminio-teflon-negro/",
-          "ean": "7798177390736",
-          "eans_asociados": [
-            "7798177390736"
-          ],
-          "producto": "Set 5 piezas Marmicoc -sabores (cacerola c/tapa 24cm, olla c/tapa 20cm, sarten 24cm) negro/negro",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798177390736": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8023277145986",
-          "nombre": "Pack Clipper Corta Pelo +trimmer Corta Barba Gama Race R647",
-          "marca": "Gama",
-          "precio": "64999",
-          "cat1": "Cuidado Personal",
-          "cat2": "Electrodomésticos",
-          "imagen": "https://cyeonline.com.ar/wp-content/uploads/2023/06/8023277145986_1.jpg"
-        },
-        "urls_categorias_muestra": [
-          "https://cyeonline.com.ar/product-category/electrodomesticos/",
-          "https://cyeonline.com.ar/product-category/electrodomesticos/cocinas-y-hornos/",
-          "https://cyeonline.com.ar/product-category/electrodomesticos/heladeras-y-freezer/",
-          "https://cyeonline.com.ar/product-category/electrodomesticos/lavado-lavado/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -1197744,6 +1197852,214 @@
         "7793890260915": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://borrachines.com.ar/producto/alamos-dulce-natural-750ml/",
+      "dominio": "borrachines.com.ar",
+      "dominio_raiz": "borrachines.com.ar",
+      "ean_buscado": "7794450943217",
+      "producto_referencia": "Vino Alamos Dulce Natural 750cc",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794450943217"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794450943217",
+          "producto": "Vino Alamos Dulce Natural 750cc",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794450943217": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.mercadolaplata.com.ar/VINO_ALAMOS_DULCE_NAT_BOT_750CC-928.shtml",
+      "dominio": "www.mercadolaplata.com.ar",
+      "dominio_raiz": "mercadolaplata.com.ar",
+      "ean_buscado": "7794450943217",
+      "producto_referencia": "Vino Alamos Dulce Natural 750cc",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794450943217"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794450943217",
+          "producto": "Vino Alamos Dulce Natural 750cc",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794450943217": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/vino-alamos-dulce-natural-750ml",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7794450943217",
+      "producto_referencia": "Vino Alamos Dulce Natural 750cc",
+      "rubro": "Bebidas > Vinos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794450943217"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794450943217",
+          "producto": "Vino Alamos Dulce Natural 750cc",
+          "rubro": "Bebidas > Vinos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794450943217": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://cyeonline.com.ar/producto/aire-acondicionado-enova-split-3400w-2924fg-f-c-aes12nx10-e-tdfa/",
+      "dominio": "cyeonline.com.ar",
+      "dominio_raiz": "cyeonline.com.ar",
+      "ean_buscado": "7798181993305",
+      "producto_referencia": "Aire Acondicionado eNOVA Split 3275 W 2816 fg Frío Calor Kit",
+      "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7798181993305"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7798181993305",
+          "producto": "Aire Acondicionado eNOVA Split 3275 W 2816 fg Frío Calor Kit",
+          "rubro": "Electro y Tecnología > Climatización y Agua Caliente",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7798181993305": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmacia9dejulio.com.ar/shop/product/q-soft-toallas-humedas-baby-clasica-50-unidades-WS935821",
+      "dominio": "www.farmacia9dejulio.com.ar",
+      "dominio_raiz": "farmacia9dejulio.com.ar",
+      "ean_buscado": "7790773008602",
+      "producto_referencia": "Toallas Húmedas Qsoft Clásicas 70 U",
+      "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790773008602"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790773008602",
+          "producto": "Toallas Húmedas Qsoft Clásicas 70 U",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790773008602": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
