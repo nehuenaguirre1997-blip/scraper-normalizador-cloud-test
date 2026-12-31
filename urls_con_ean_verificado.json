@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T11:22:12.227569+00:00",
-  "total_eans_buscados": 54820,
-  "total_urls_candidatas_visitadas": 223562,
-  "total_urls_con_ean_verificado": 20184,
+  "updated_at": "2026-12-31T11:38:27.800179+00:00",
+  "total_eans_buscados": 54856,
+  "total_urls_candidatas_visitadas": 223566,
+  "total_urls_con_ean_verificado": 20185,
   "total_tiendas_distintas": 1937,
   "total_urls_en_revision": 176,
   "total_urls_descartadas": 1762,
@@ -260859,7 +260859,7 @@
     {
       "dominio": "checkclean.com.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 27,
+      "cantidad_urls_verificadas": 28,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -261428,6 +261428,27 @@
           ],
           "evidencia_ean": {
             "7790520023797": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://checkclean.com.ar/producto/lyfebuoy-jabon-ant-bac-x125/",
+          "ean": "7791293028880",
+          "eans_asociados": [
+            "7791293028880"
+          ],
+          "producto": "Jabón De Tocador Antibacterial Lifebuoy Cream 125 G",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293028880": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -1202092,6 +1202113,47 @@
       ],
       "evidencia_ean": {
         "9789506444808": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://checkclean.com.ar/producto/lyfebuoy-jabon-ant-bac-x125/",
+      "dominio": "checkclean.com.ar",
+      "dominio_raiz": "checkclean.com.ar",
+      "ean_buscado": "7791293028880",
+      "producto_referencia": "Jabón De Tocador Antibacterial Lifebuoy Cream 125 G",
+      "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7791293028880"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7791293028880",
+          "producto": "Jabón De Tocador Antibacterial Lifebuoy Cream 125 G",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7791293028880": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
