@@ -294,6 +294,9 @@ def _validar_contrato_scraper_actual(
     host = quitar_www(str(dominio or ""))
     if not host:
         return False, "EMPTY_DOMAIN", False
+    # Forzar re-validación si detectamos estancamiento persistente
+    if progreso.get('ciclos_consecutivos_sin_crecimiento', 0) > 100:
+        registrar_revalidacion_scraper_cuarentena(progreso, host, 'estancamiento_critico')
 
     migracion = progreso.setdefault("scrapers_migracion_contrato", {})
     if not isinstance(migracion, dict):
