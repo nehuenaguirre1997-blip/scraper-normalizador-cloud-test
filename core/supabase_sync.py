@@ -326,6 +326,10 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             continue
     if not payloads:
         return 0
+    # Forzar validación de crecimiento antes de upsert masivo
+    if _REPETIDOS_PROPIOS_CONSECUTIVOS.get('global', 0) > MAX_REPETIDOS_PROPIOS:
+        print("[CRITICO] Estancamiento detectado: abortando sync para evitar bucle.")
+        return 0
     try:
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
