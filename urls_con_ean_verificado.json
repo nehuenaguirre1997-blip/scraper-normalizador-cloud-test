@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T01:22:53.523930+00:00",
-  "total_eans_buscados": 53302,
-  "total_urls_candidatas_visitadas": 218799,
-  "total_urls_con_ean_verificado": 19748,
+  "updated_at": "2026-12-31T01:36:28.684158+00:00",
+  "total_eans_buscados": 53340,
+  "total_urls_candidatas_visitadas": 218923,
+  "total_urls_con_ean_verificado": 19756,
   "total_tiendas_distintas": 1926,
   "total_urls_en_revision": 177,
   "total_urls_descartadas": 1760,
@@ -31138,7 +31138,7 @@
     {
       "dominio": "drzeta.com.ar",
       "plataforma": "Magento",
-      "cantidad_urls_verificadas": 371,
+      "cantidad_urls_verificadas": 372,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -38258,6 +38258,26 @@
           ],
           "evidencia_ean": {
             "7509552849653": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.drzeta.com.ar/vogue-esmalte-fantastic-bonanza-340-x-10-ml.html",
+          "ean": "7509552843606",
+          "eans_asociados": [
+            "7509552843606"
+          ],
+          "producto": "Esmalte De Uñas Vogue Fantastic Bonanza 10 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552843606": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -64506,7 +64526,7 @@
     {
       "dominio": "farmaciasnatal.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 236,
+      "cantidad_urls_verificadas": 237,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -69350,6 +69370,28 @@
           ],
           "evidencia_ean": {
             "7509552930337": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://farmaciasnatal.com.ar/productos/7509552843606/",
+          "ean": "7509552843606",
+          "eans_asociados": [
+            "7509552843606"
+          ],
+          "producto": "Esmalte De Uñas Vogue Fantastic Bonanza 10 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552843606": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -240029,6 +240071,682 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "farmaciageneralpaz.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 34,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/shampoo-sedal-ceramidas-x-340ml-WS1177991",
+          "ean": "7791293045733",
+          "producto": "Shampoo Sedal Ceramidas x 340cc",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/jabon-dove-en-barra-piel-sensible-x-90gr-WS2399093",
+          "ean": "7891150095618",
+          "producto": "Jabón De Tocador Piel Sensible 90 Grs Dove",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/raid-aerosol-mata-cucarachas-y-aranas-sin-olor-x-360-ml-WS1943755",
+          "ean": "7790520025777",
+          "producto": "Mata cucarachas y arañas Raid max sin olor en aerosol 360 cc",
+          "rubro": "Limpieza > Insecticidas y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/shampoo-pantene-liso-extremo-x-400-ml-WS1177751",
+          "ean": "7500435168540",
+          "producto": "Shampoo Pantene Prov Essentials Liso Extra 400ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/protector-solar-nivea-sun-play-kids-trigger-fps60-x-270-ml-WS2397258",
+          "ean": "4005900963369",
+          "producto": "Protector Solar En Loción Nivea Protect & Play Kids Trigger Spray Fps 60 270 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/agua-micelar-neutrogena-hydro-boost-para-pie-normalseca-x-400-ml-WS1162918",
+          "ean": "7891010251055",
+          "producto": "Agua micelar Neutrogena hydro boost 400 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/suplemento-nutricional-boost-en-polvo-sabor-vainilla-en-lata-x-370-gr-WS79004",
+          "ean": "7891000250389",
+          "producto": "Suplemento Boost Vainilla 370 Gr",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/aromatizante-en-aerosol-saphirus-bamboo-x-185g-WS3444392",
+          "ean": "7798184680424",
+          "eans_asociados": [
+            "7798184680424"
+          ],
+          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
+          "rubro": "Limpieza > Desodorantes y Aromatizantes",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798184680424": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/elvive-crema-de-tratamiento-reparacion-total-300-gr-WS359840",
+          "ean": "7899026485167",
+          "eans_asociados": [
+            "7899026485167"
+          ],
+          "producto": "Tratamiento Elvive Rep Total 5 300gr",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7899026485167": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/proteina-ena-truemade-diet-whey-protein-sabor-chocolate-x-894-gr-WS3124220",
+          "ean": "7792981070815",
+          "eans_asociados": [
+            "7792981070815"
+          ],
+          "producto": "Truemade Diet Whey - Proteína + Fibra Sabor Chocolate",
+          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792981070815": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/cepillo-dental-orthodontic-oral-b-kit-expert-hilo-superfloss-WS1171784",
+          "ean": "7500435156011",
+          "eans_asociados": [
+            "7500435156011"
+          ],
+          "producto": "Cepillo dental kit ortodoncia expert Oral B x 1 uni",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435156011": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/repelente-off-family-spray-x-170-ml-WS1936261",
+          "ean": "7790520996329",
+          "eans_asociados": [
+            "7790520996329"
+          ],
+          "producto": "Repelente Para Mosquitos Off! Family Aerosol 170cc",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790520996329": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/protector-solar-eucerin-sun-spray-toque-seco-fps30-x-200-ml-WS13093",
+          "ean": "4005800126550",
+          "eans_asociados": [
+            "4005800126550"
+          ],
+          "producto": "Protector Solar Eucerin Spray Oil Control Fps 30 200ml",
+          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4005800126550": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/polvo-compacto-vogue-resist-miel-x-14-gr-WS360295",
+          "ean": "7509552827996",
+          "eans_asociados": [
+            "7509552827996"
+          ],
+          "producto": "Polvo Compacto Vogue Miel",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552827996": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/vaso-termico-stanley-one-hand-x-473-ml-polar-WS2213633",
+          "ean": "6939236352284",
+          "eans_asociados": [
+            "6939236352284"
+          ],
+          "producto": "Vaso One Hand Polar 473 Ml Stanley",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6939236352284": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/toalla-nosotras-buenas-noches-natural-suave-x-8u-WS241964",
+          "ean": "7790770601622",
+          "eans_asociados": [
+            "7790770601622"
+          ],
+          "producto": "Toallas Nosotras Buenas Noches 8u",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790770601622": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/mascara-de-pestanas-vogue-resist-negro-waterproof-WS1178472",
+          "ean": "7509552842852",
+          "eans_asociados": [
+            "7509552842852"
+          ],
+          "producto": "Máscara De Pestañas Vogue Resist Color Negro 9 G",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7509552842852": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/protector-kotex-diario-antibacterial-20-x-un-WS1177862",
+          "ean": "7794626997327",
+          "eans_asociados": [
+            "7794626997327"
+          ],
+          "producto": "Protector Diario Kotex Antibacterial X 20 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626997327": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/elvive-shampoo-color-vive-200-ml-WS359889",
+          "ean": "7898587761826",
+          "eans_asociados": [
+            "7898587761826"
+          ],
+          "producto": "Shampoo Elvive Color Vive 200ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7898587761826": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/acondicionador-johnsons-baby-gotas-de-brillo-x-200-ml-WS86854",
+          "ean": "7790010540193",
+          "eans_asociados": [
+            "7790010540193"
+          ],
+          "producto": "Acondicionador Para Niños Johnson's® Gotas De Brillo® X 200 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010540193": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/biferdil-kit-coloracion-bio-color-8-rubio-claro-WS359001",
+          "ean": "7791001003024",
+          "eans_asociados": [
+            "7791001003024"
+          ],
+          "producto": "Tintura Biferdil Bio Color Shock 8",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791001003024": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/protectores-diarios-nosotras-largos-x-15u-WS10604",
+          "ean": "7790770003976",
+          "eans_asociados": [
+            "7790770003976"
+          ],
+          "producto": "Protectores Diarios Nosotras Largo 15 U",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790770003976": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/acondicionador-dove-oleo-nutricion-x-200-ml-WS55888",
+          "ean": "7891150017375",
+          "eans_asociados": [
+            "7891150017375"
+          ],
+          "producto": "Acondicionador Dove óleo nutrición 200 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891150017375": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/acondicionador-johnsons-baby-para-bebes-hidratacion-intensa-x-200-ml-WS1162952",
+          "ean": "7790010002486",
+          "eans_asociados": [
+            "7790010002486"
+          ],
+          "producto": "Acondicionador Niños Johnson's Hidratación Intensa 200 Ml",
+          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790010002486": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/ropa-interior-plenitud-femme-pant-pm-x-8u-WS55859",
+          "ean": "7794626011818",
+          "eans_asociados": [
+            "7794626011818"
+          ],
+          "producto": "Ropa interior Femme Pant P/M 8 uni",
+          "rubro": "Farmacia y Salud > Cuidado del Adulto",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794626011818": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/cutex-esmalte-de-unas-fresia-salvaje-WS268255",
+          "ean": "7790416640091",
+          "eans_asociados": [
+            "7790416640091"
+          ],
+          "producto": "Esmalte Cutex Fresia Salvaje X 6,4 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790416640091": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/enjuague-bucal-colgate-luminous-white-x-500-ml-WS1180379",
+          "ean": "7793100141348",
+          "eans_asociados": [
+            "7793100141348"
+          ],
+          "producto": "Enjuague Bucal Colgate Luminous White 500 Ml Promo Lleve 500 Ml Pague 350 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793100141348": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/leche-vital-2-pouch-x-1kg-WS944692",
+          "ean": "7795323774914",
+          "eans_asociados": [
+            "7795323774914"
+          ],
+          "producto": "Leche en polvo infantil Vital etapa 2 pouch 1 kg",
+          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7795323774914": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/enjuague-bucal-listerine-freshburst-x-500-ml-WS451171",
+          "ean": "7891010254483",
+          "eans_asociados": [
+            "7891010254483"
+          ],
+          "producto": "Enjuague Bucal LISTERINE® FRESHBURST Frescura Intensa 500 ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7891010254483": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/jabon-lux-rosas-francesas-125-gr-x-3-unid-WS1179978",
+          "ean": "7791293037547",
+          "eans_asociados": [
+            "7791293037547"
+          ],
+          "producto": "Jabón En Barra Lux Rosas Francesas 3x125 G",
+          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791293037547": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/acondicionador-pantene-miracle-micelar-x-200-ml-WS125737",
+          "ean": "7500435175951",
+          "eans_asociados": [
+            "7500435175951"
+          ],
+          "producto": "Acondicionador Pantene Pro-v Miracles Micelar 200 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7500435175951": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/protectores-diarios-nosotras-largos-x-50u-WS1169413",
+          "ean": "7790770601585",
+          "eans_asociados": [
+            "7790770601585"
+          ],
+          "producto": "Protector Diario Nosotras Largos Con Aloe X 50",
+          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790770601585": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/crema-facial-bagovit-pro-lifting-dia-todo-tipo-de-piel-x-55-gr-WS47670",
+          "ean": "7790375268671",
+          "eans_asociados": [
+            "7790375268671"
+          ],
+          "producto": "Crema Facial Pro Lifting Día 55 Grs Bagovit",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790375268671": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.farmaciageneralpaz.com/shop/product/aromatizador-ultrasonico-para-automovil-aspen-pure-car-12v-WS389785",
+          "ean": "7790808039045",
+          "eans_asociados": [
+            "7790808039045"
+          ],
+          "producto": "Aromatizador Ultrasonico Aspen 3904 Pure-Car",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790808039045": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7791293045733",
+          "nombre": "Shampoo Sedal Ceramidas x 340ml",
+          "marca": "Sedal",
+          "precio": "7737.21",
+          "cat1": "Cuidado Personal",
+          "cat2": "Cuidado Capilar",
+          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_cad6817ea342499caa86fe42364086a7_639313759090540670_0_m.jpg"
+        },
+        "urls_categorias_muestra": [
+          "/shop/dermocosmetica-PC1155",
+          "/shop/perfumes-PC1156",
+          "/shop/cuidado-personal-PC8877",
+          "/shop/maquillajes-PC1159",
+          "/shop/maternidad-y-bebes-PC1157"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pampadirect.com",
       "plataforma": "Shopify",
       "cantidad_urls_verificadas": 33,
@@ -241134,661 +241852,6 @@
         "urls_categorias_muestra": [
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/",
           "https://jugueteriaelgato.com.ar/juguetes-y-juegos/bebes-y-primera-infancia/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "farmaciageneralpaz.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 33,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/shampoo-sedal-ceramidas-x-340ml-WS1177991",
-          "ean": "7791293045733",
-          "producto": "Shampoo Sedal Ceramidas x 340cc",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/jabon-dove-en-barra-piel-sensible-x-90gr-WS2399093",
-          "ean": "7891150095618",
-          "producto": "Jabón De Tocador Piel Sensible 90 Grs Dove",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/raid-aerosol-mata-cucarachas-y-aranas-sin-olor-x-360-ml-WS1943755",
-          "ean": "7790520025777",
-          "producto": "Mata cucarachas y arañas Raid max sin olor en aerosol 360 cc",
-          "rubro": "Limpieza > Insecticidas y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/shampoo-pantene-liso-extremo-x-400-ml-WS1177751",
-          "ean": "7500435168540",
-          "producto": "Shampoo Pantene Prov Essentials Liso Extra 400ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/protector-solar-nivea-sun-play-kids-trigger-fps60-x-270-ml-WS2397258",
-          "ean": "4005900963369",
-          "producto": "Protector Solar En Loción Nivea Protect & Play Kids Trigger Spray Fps 60 270 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/agua-micelar-neutrogena-hydro-boost-para-pie-normalseca-x-400-ml-WS1162918",
-          "ean": "7891010251055",
-          "producto": "Agua micelar Neutrogena hydro boost 400 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/suplemento-nutricional-boost-en-polvo-sabor-vainilla-en-lata-x-370-gr-WS79004",
-          "ean": "7891000250389",
-          "producto": "Suplemento Boost Vainilla 370 Gr",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/aromatizante-en-aerosol-saphirus-bamboo-x-185g-WS3444392",
-          "ean": "7798184680424",
-          "eans_asociados": [
-            "7798184680424"
-          ],
-          "producto": "Desodorante Ambiente Saphirus Bamboo x 280cc",
-          "rubro": "Limpieza > Desodorantes y Aromatizantes",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798184680424": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/elvive-crema-de-tratamiento-reparacion-total-300-gr-WS359840",
-          "ean": "7899026485167",
-          "eans_asociados": [
-            "7899026485167"
-          ],
-          "producto": "Tratamiento Elvive Rep Total 5 300gr",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7899026485167": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/proteina-ena-truemade-diet-whey-protein-sabor-chocolate-x-894-gr-WS3124220",
-          "ean": "7792981070815",
-          "eans_asociados": [
-            "7792981070815"
-          ],
-          "producto": "Truemade Diet Whey - Proteína + Fibra Sabor Chocolate",
-          "rubro": "Juguetería y Tiempo Libre > Deportes y Fitness",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792981070815": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/cepillo-dental-orthodontic-oral-b-kit-expert-hilo-superfloss-WS1171784",
-          "ean": "7500435156011",
-          "eans_asociados": [
-            "7500435156011"
-          ],
-          "producto": "Cepillo dental kit ortodoncia expert Oral B x 1 uni",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435156011": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/repelente-off-family-spray-x-170-ml-WS1936261",
-          "ean": "7790520996329",
-          "eans_asociados": [
-            "7790520996329"
-          ],
-          "producto": "Repelente Para Mosquitos Off! Family Aerosol 170cc",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790520996329": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/protector-solar-eucerin-sun-spray-toque-seco-fps30-x-200-ml-WS13093",
-          "ean": "4005800126550",
-          "eans_asociados": [
-            "4005800126550"
-          ],
-          "producto": "Protector Solar Eucerin Spray Oil Control Fps 30 200ml",
-          "rubro": "Perfumería y Cuidado Personal > Protección Solar y Repelentes",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4005800126550": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/polvo-compacto-vogue-resist-miel-x-14-gr-WS360295",
-          "ean": "7509552827996",
-          "eans_asociados": [
-            "7509552827996"
-          ],
-          "producto": "Polvo Compacto Vogue Miel",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552827996": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/vaso-termico-stanley-one-hand-x-473-ml-polar-WS2213633",
-          "ean": "6939236352284",
-          "eans_asociados": [
-            "6939236352284"
-          ],
-          "producto": "Vaso One Hand Polar 473 Ml Stanley",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6939236352284": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/toalla-nosotras-buenas-noches-natural-suave-x-8u-WS241964",
-          "ean": "7790770601622",
-          "eans_asociados": [
-            "7790770601622"
-          ],
-          "producto": "Toallas Nosotras Buenas Noches 8u",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790770601622": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/mascara-de-pestanas-vogue-resist-negro-waterproof-WS1178472",
-          "ean": "7509552842852",
-          "eans_asociados": [
-            "7509552842852"
-          ],
-          "producto": "Máscara De Pestañas Vogue Resist Color Negro 9 G",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7509552842852": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/protector-kotex-diario-antibacterial-20-x-un-WS1177862",
-          "ean": "7794626997327",
-          "eans_asociados": [
-            "7794626997327"
-          ],
-          "producto": "Protector Diario Kotex Antibacterial X 20 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626997327": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/elvive-shampoo-color-vive-200-ml-WS359889",
-          "ean": "7898587761826",
-          "eans_asociados": [
-            "7898587761826"
-          ],
-          "producto": "Shampoo Elvive Color Vive 200ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7898587761826": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/acondicionador-johnsons-baby-gotas-de-brillo-x-200-ml-WS86854",
-          "ean": "7790010540193",
-          "eans_asociados": [
-            "7790010540193"
-          ],
-          "producto": "Acondicionador Para Niños Johnson's® Gotas De Brillo® X 200 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010540193": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/biferdil-kit-coloracion-bio-color-8-rubio-claro-WS359001",
-          "ean": "7791001003024",
-          "eans_asociados": [
-            "7791001003024"
-          ],
-          "producto": "Tintura Biferdil Bio Color Shock 8",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791001003024": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/protectores-diarios-nosotras-largos-x-15u-WS10604",
-          "ean": "7790770003976",
-          "eans_asociados": [
-            "7790770003976"
-          ],
-          "producto": "Protectores Diarios Nosotras Largo 15 U",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790770003976": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/acondicionador-dove-oleo-nutricion-x-200-ml-WS55888",
-          "ean": "7891150017375",
-          "eans_asociados": [
-            "7891150017375"
-          ],
-          "producto": "Acondicionador Dove óleo nutrición 200 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891150017375": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/acondicionador-johnsons-baby-para-bebes-hidratacion-intensa-x-200-ml-WS1162952",
-          "ean": "7790010002486",
-          "eans_asociados": [
-            "7790010002486"
-          ],
-          "producto": "Acondicionador Niños Johnson's Hidratación Intensa 200 Ml",
-          "rubro": "Bebés y Maternidad > Higiene y Baño del Bebé",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790010002486": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/ropa-interior-plenitud-femme-pant-pm-x-8u-WS55859",
-          "ean": "7794626011818",
-          "eans_asociados": [
-            "7794626011818"
-          ],
-          "producto": "Ropa interior Femme Pant P/M 8 uni",
-          "rubro": "Farmacia y Salud > Cuidado del Adulto",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794626011818": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/cutex-esmalte-de-unas-fresia-salvaje-WS268255",
-          "ean": "7790416640091",
-          "eans_asociados": [
-            "7790416640091"
-          ],
-          "producto": "Esmalte Cutex Fresia Salvaje X 6,4 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Maquillaje y Cosmética",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790416640091": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/enjuague-bucal-colgate-luminous-white-x-500-ml-WS1180379",
-          "ean": "7793100141348",
-          "eans_asociados": [
-            "7793100141348"
-          ],
-          "producto": "Enjuague Bucal Colgate Luminous White 500 Ml Promo Lleve 500 Ml Pague 350 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793100141348": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/leche-vital-2-pouch-x-1kg-WS944692",
-          "ean": "7795323774914",
-          "eans_asociados": [
-            "7795323774914"
-          ],
-          "producto": "Leche en polvo infantil Vital etapa 2 pouch 1 kg",
-          "rubro": "Bebés y Maternidad > Alimentación del Bebé",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7795323774914": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/enjuague-bucal-listerine-freshburst-x-500-ml-WS451171",
-          "ean": "7891010254483",
-          "eans_asociados": [
-            "7891010254483"
-          ],
-          "producto": "Enjuague Bucal LISTERINE® FRESHBURST Frescura Intensa 500 ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Bucal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7891010254483": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/jabon-lux-rosas-francesas-125-gr-x-3-unid-WS1179978",
-          "ean": "7791293037547",
-          "eans_asociados": [
-            "7791293037547"
-          ],
-          "producto": "Jabón En Barra Lux Rosas Francesas 3x125 G",
-          "rubro": "Perfumería y Cuidado Personal > Jabones e Higiene Corporal",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791293037547": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/acondicionador-pantene-miracle-micelar-x-200-ml-WS125737",
-          "ean": "7500435175951",
-          "eans_asociados": [
-            "7500435175951"
-          ],
-          "producto": "Acondicionador Pantene Pro-v Miracles Micelar 200 Ml",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Capilar",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7500435175951": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/protectores-diarios-nosotras-largos-x-50u-WS1169413",
-          "ean": "7790770601585",
-          "eans_asociados": [
-            "7790770601585"
-          ],
-          "producto": "Protector Diario Nosotras Largos Con Aloe X 50",
-          "rubro": "Perfumería y Cuidado Personal > Protección Femenina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790770601585": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.farmaciageneralpaz.com/shop/product/crema-facial-bagovit-pro-lifting-dia-todo-tipo-de-piel-x-55-gr-WS47670",
-          "ean": "7790375268671",
-          "eans_asociados": [
-            "7790375268671"
-          ],
-          "producto": "Crema Facial Pro Lifting Día 55 Grs Bagovit",
-          "rubro": "Perfumería y Cuidado Personal > Cuidado Facial",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7790375268671": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7791293045733",
-          "nombre": "Shampoo Sedal Ceramidas x 340ml",
-          "marca": "Sedal",
-          "precio": "7737.21",
-          "cat1": "Cuidado Personal",
-          "cat2": "Cuidado Capilar",
-          "imagen": "https://cdn.batitienda.com/baticloud/images/product_picture_cad6817ea342499caa86fe42364086a7_639313759090540670_0_m.jpg"
-        },
-        "urls_categorias_muestra": [
-          "/shop/dermocosmetica-PC1155",
-          "/shop/perfumes-PC1156",
-          "/shop/cuidado-personal-PC8877",
-          "/shop/maquillajes-PC1159",
-          "/shop/maternidad-y-bebes-PC1157"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -274352,6 +274415,435 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "tumaquina.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 21,
+      "ubicaciones_ean_detectadas": [
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.tumaquina.com.ar/productos/bomba-sumergible-900w-agua-limpia-desagote-lusqtoff-llp-900/",
+          "ean": "7798225220862",
+          "producto": "Bomba Sumergible Lüsqtoff Llp-900 Extracción De Napa",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/bomba-sumergible-desagote-3-en-1-lusqtoff-llp-250/",
+          "ean": "7798225223641",
+          "producto": "Bomba Sumergible LLP-250 250w 1/3 Hp Pileta 6 Mts Agua Sucia Limpia",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/kit-engrapadora-clavadora-prof-3-en-1-hamilton-pepkit/",
+          "ean": "7799092004920",
+          "eans_asociados": [
+            "7799092004920"
+          ],
+          "producto": "Engrampadora Clavadora Profesional Hamilton Maletin Grapas 3 en 1",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799092004920": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/motobomba-agua-naftera-a-explosion-2-55-hp-lusqtoff-lmb-20/",
+          "ean": "7798225220299",
+          "eans_asociados": [
+            "7798225220299"
+          ],
+          "producto": "Motobomba Naftera A Explosión Centrifuga Lüsqtoff LMB-20 5.5hp",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798225220299": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/cortacerco-lusqtoff-a-explosion-60cm-motor-23cc-1hp-nafta-2t/",
+          "ean": "7798225220022",
+          "eans_asociados": [
+            "7798225220022"
+          ],
+          "producto": "Cortacerco a explosión Lusqtoff naftero Podador 23 cc con espada de 60 cm",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798225220022": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/soplador-aspirador-20volt-hamilton-ultimate-ult119/",
+          "ean": "7799092001455",
+          "eans_asociados": [
+            "7799092001455"
+          ],
+          "producto": "Soplador aspirador Hamilton ULT119",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799092001455": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/cargador-bateria-20a-12v-auto-camioneta-moto-lusqtoff-lcc-20/",
+          "ean": "7798225224112",
+          "eans_asociados": [
+            "7798225224112"
+          ],
+          "producto": "Cargador De Batería Inteligente Lusqtoff LCC-20 20a 12v",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798225224112": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/cargador-arrancador-auto-10000ma-usb-400-amp-lusqtoff-pi-300/",
+          "ean": "7798225221715",
+          "eans_asociados": [
+            "7798225221715"
+          ],
+          "producto": "Cargador Arrancador Portátil Lusqtoff PI-300 Auto Usb Celular Luz",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798225221715": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/pistola-de-pintar-hamilton-hvlp-profesional-con-accesorios1/",
+          "ean": "7798320221795",
+          "eans_asociados": [
+            "7798320221795"
+          ],
+          "producto": "Pistola de pintar por gravedad Hamilton HVLP PG200MA kit con accesorios",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798320221795": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/kit-accesorios-compresor-5-pzs-pistola-lusqtoff-aa-5000k/",
+          "ean": "7798225220084",
+          "eans_asociados": [
+            "7798225220084"
+          ],
+          "producto": "Kit para Compresor Lusqtoff AA-5000K Set 5 piezas",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798225220084": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/aspiradora-20volt-hamilton-ultimate-ult120/",
+          "ean": "7799092001462",
+          "eans_asociados": [
+            "7799092001462"
+          ],
+          "producto": "Aspiradora ULT120",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799092001462": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/hidrolavadora-alta-presion-autostop-2200w-hamilton-hil006/",
+          "ean": "7799092007570",
+          "eans_asociados": [
+            "7799092007570"
+          ],
+          "producto": "Hidrolavadora alta presión Hamilton 170 Bar HIL006",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799092007570": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/pistola-de-pintar-hvlp-con-manometro-hamilton-pg200r/",
+          "ean": "7798197343224",
+          "eans_asociados": [
+            "7798197343224"
+          ],
+          "producto": "Pistola de pintar por gravedad Hamilton HVLP PG200R",
+          "rubro": "Ferretería y Construcción > Pinturería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798197343224": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/amoladora-de-banco-piedras-550w-2950-rpm-lusqtoff-ab-550/",
+          "ean": "7798225222002",
+          "eans_asociados": [
+            "7798225222002"
+          ],
+          "producto": "Amoladora De Banco Lüsqtoff Ab-550 550w 16mm",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798225222002": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/hidrolavadora-1600w-90bar-5-5-l-min-hamilton-hil003-c-acc/",
+          "ean": "7799092032183",
+          "eans_asociados": [
+            "7799092032183"
+          ],
+          "producto": "Hidrolavadora Hamilton alta presión 135 Bar HIL003",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799092032183": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/lijadora-rotorbital-electrica-125mm-300w-hamilton-hlr001/",
+          "ean": "7799092005316",
+          "eans_asociados": [
+            "7799092005316"
+          ],
+          "producto": "Lijadora Orbital Hamilton 300w 13000rpm Vel Variable",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799092005316": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/aparejo-cadena-manual-1-tonelada-3-mts-lusqtoff-nc1-3/",
+          "ean": "7798225222804",
+          "eans_asociados": [
+            "7798225222804"
+          ],
+          "producto": "Aparejo A Cadena Manual Lusqtoff NC1-3 1 Tonelada 3 Mts Metros Reforzado",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798225222804": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/juego-tubos-puntas-crique-28pz-1-4-set-hamilton-jb30-281/",
+          "ean": "7798320225410",
+          "eans_asociados": [
+            "7798320225410"
+          ],
+          "producto": "Juego de Bocallaves Set Hamilton 14 28 Piezas Acero Cromado JB30-28",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798320225410": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/pistola-de-calor-electrica-2000w-accesorios-hamilton/",
+          "ean": "7799092004067",
+          "eans_asociados": [
+            "7799092004067"
+          ],
+          "producto": "Pistola de calor Hamilton con accesorios HPC002",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799092004067": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/pistola-de-pintar-electrica-20v-hamilton-ult126-cargbat/",
+          "ean": "7799092007211",
+          "eans_asociados": [
+            "7799092007211"
+          ],
+          "producto": "Pistola de pintar Hamilton ULT126",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799092007211": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tumaquina.com.ar/productos/pistola-de-pintar-electrica-20v-hamilton-ultimate-ult126/",
+          "ean": "7799092007211",
+          "eans_asociados": [
+            "7799092007211"
+          ],
+          "producto": "Pistola de pintar Hamilton ULT126",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799092007211": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7798225220862",
+          "nombre": "Bomba sumergible 900W agua limpia desagote Lusqtoff LLP-900",
+          "marca": "Lusqtoff",
+          "precio": "No disponible en fragmento",
+          "cat1": "productos",
+          "cat2": "bomba-sumergible",
+          "imagen": "https://acdn-us.mitiendanube.com/stores/006/581/584/products/d_755055-mla47045638829_082021-b-368e47f5ab1cebe87617547432829569-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.tumaquina.com.ar/productos/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "cotishop.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 20,
@@ -283761,395 +284253,6 @@
           "/shop/cuidado-personal-PC18741",
           "/shop/cuidado-del-cabello-PC18742",
           "/shop/shampoo-PC18827"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "tumaquina.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 19,
-      "ubicaciones_ean_detectadas": [
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.tumaquina.com.ar/productos/bomba-sumergible-900w-agua-limpia-desagote-lusqtoff-llp-900/",
-          "ean": "7798225220862",
-          "producto": "Bomba Sumergible Lüsqtoff Llp-900 Extracción De Napa",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/bomba-sumergible-desagote-3-en-1-lusqtoff-llp-250/",
-          "ean": "7798225223641",
-          "producto": "Bomba Sumergible LLP-250 250w 1/3 Hp Pileta 6 Mts Agua Sucia Limpia",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/kit-engrapadora-clavadora-prof-3-en-1-hamilton-pepkit/",
-          "ean": "7799092004920",
-          "eans_asociados": [
-            "7799092004920"
-          ],
-          "producto": "Engrampadora Clavadora Profesional Hamilton Maletin Grapas 3 en 1",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799092004920": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/motobomba-agua-naftera-a-explosion-2-55-hp-lusqtoff-lmb-20/",
-          "ean": "7798225220299",
-          "eans_asociados": [
-            "7798225220299"
-          ],
-          "producto": "Motobomba Naftera A Explosión Centrifuga Lüsqtoff LMB-20 5.5hp",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798225220299": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/cortacerco-lusqtoff-a-explosion-60cm-motor-23cc-1hp-nafta-2t/",
-          "ean": "7798225220022",
-          "eans_asociados": [
-            "7798225220022"
-          ],
-          "producto": "Cortacerco a explosión Lusqtoff naftero Podador 23 cc con espada de 60 cm",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798225220022": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/soplador-aspirador-20volt-hamilton-ultimate-ult119/",
-          "ean": "7799092001455",
-          "eans_asociados": [
-            "7799092001455"
-          ],
-          "producto": "Soplador aspirador Hamilton ULT119",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799092001455": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/cargador-bateria-20a-12v-auto-camioneta-moto-lusqtoff-lcc-20/",
-          "ean": "7798225224112",
-          "eans_asociados": [
-            "7798225224112"
-          ],
-          "producto": "Cargador De Batería Inteligente Lusqtoff LCC-20 20a 12v",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798225224112": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/cargador-arrancador-auto-10000ma-usb-400-amp-lusqtoff-pi-300/",
-          "ean": "7798225221715",
-          "eans_asociados": [
-            "7798225221715"
-          ],
-          "producto": "Cargador Arrancador Portátil Lusqtoff PI-300 Auto Usb Celular Luz",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798225221715": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/pistola-de-pintar-hamilton-hvlp-profesional-con-accesorios1/",
-          "ean": "7798320221795",
-          "eans_asociados": [
-            "7798320221795"
-          ],
-          "producto": "Pistola de pintar por gravedad Hamilton HVLP PG200MA kit con accesorios",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798320221795": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/kit-accesorios-compresor-5-pzs-pistola-lusqtoff-aa-5000k/",
-          "ean": "7798225220084",
-          "eans_asociados": [
-            "7798225220084"
-          ],
-          "producto": "Kit para Compresor Lusqtoff AA-5000K Set 5 piezas",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798225220084": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/aspiradora-20volt-hamilton-ultimate-ult120/",
-          "ean": "7799092001462",
-          "eans_asociados": [
-            "7799092001462"
-          ],
-          "producto": "Aspiradora ULT120",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799092001462": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/hidrolavadora-alta-presion-autostop-2200w-hamilton-hil006/",
-          "ean": "7799092007570",
-          "eans_asociados": [
-            "7799092007570"
-          ],
-          "producto": "Hidrolavadora alta presión Hamilton 170 Bar HIL006",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799092007570": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/pistola-de-pintar-hvlp-con-manometro-hamilton-pg200r/",
-          "ean": "7798197343224",
-          "eans_asociados": [
-            "7798197343224"
-          ],
-          "producto": "Pistola de pintar por gravedad Hamilton HVLP PG200R",
-          "rubro": "Ferretería y Construcción > Pinturería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798197343224": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/amoladora-de-banco-piedras-550w-2950-rpm-lusqtoff-ab-550/",
-          "ean": "7798225222002",
-          "eans_asociados": [
-            "7798225222002"
-          ],
-          "producto": "Amoladora De Banco Lüsqtoff Ab-550 550w 16mm",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798225222002": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/hidrolavadora-1600w-90bar-5-5-l-min-hamilton-hil003-c-acc/",
-          "ean": "7799092032183",
-          "eans_asociados": [
-            "7799092032183"
-          ],
-          "producto": "Hidrolavadora Hamilton alta presión 135 Bar HIL003",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799092032183": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/lijadora-rotorbital-electrica-125mm-300w-hamilton-hlr001/",
-          "ean": "7799092005316",
-          "eans_asociados": [
-            "7799092005316"
-          ],
-          "producto": "Lijadora Orbital Hamilton 300w 13000rpm Vel Variable",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799092005316": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/aparejo-cadena-manual-1-tonelada-3-mts-lusqtoff-nc1-3/",
-          "ean": "7798225222804",
-          "eans_asociados": [
-            "7798225222804"
-          ],
-          "producto": "Aparejo A Cadena Manual Lusqtoff NC1-3 1 Tonelada 3 Mts Metros Reforzado",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798225222804": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/juego-tubos-puntas-crique-28pz-1-4-set-hamilton-jb30-281/",
-          "ean": "7798320225410",
-          "eans_asociados": [
-            "7798320225410"
-          ],
-          "producto": "Juego de Bocallaves Set Hamilton 14 28 Piezas Acero Cromado JB30-28",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798320225410": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.tumaquina.com.ar/productos/pistola-de-calor-electrica-2000w-accesorios-hamilton/",
-          "ean": "7799092004067",
-          "eans_asociados": [
-            "7799092004067"
-          ],
-          "producto": "Pistola de calor Hamilton con accesorios HPC002",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799092004067": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7798225220862",
-          "nombre": "Bomba sumergible 900W agua limpia desagote Lusqtoff LLP-900",
-          "marca": "Lusqtoff",
-          "precio": "No disponible en fragmento",
-          "cat1": "productos",
-          "cat2": "bomba-sumergible",
-          "imagen": "https://acdn-us.mitiendanube.com/stores/006/581/584/products/d_755055-mla47045638829_082021-b-368e47f5ab1cebe87617547432829569-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.tumaquina.com.ar/productos/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -370442,6 +370545,122 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "blukoo.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 4,
+      "ubicaciones_ean_detectadas": [
+        "Script / Variable JS",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.blukoo.com/products/baci-original-dark-chocolate-tube-3-pieces-25g.html",
+          "ean": "8000300388893",
+          "eans_asociados": [
+            "8000300388893"
+          ],
+          "producto": "Bombones 42,9 Grs x 3 Un Baci",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "8000300388893": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.blukoo.com/products/filippo-berio-truffle-pesto-190g.html",
+          "ean": "8002210132337",
+          "eans_asociados": [
+            "8002210132337"
+          ],
+          "producto": "Pesto Trufado Filippo Berio X 190 Grs Filippo Berio",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "8002210132337": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.blukoo.com/products/baci-original-dark-chocolate-bag-125g.html",
+          "ean": "8000300389067",
+          "eans_asociados": [
+            "8000300389067"
+          ],
+          "producto": "Bombones Baci Bolsa X143g",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "8000300389067": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.blukoo.com/products/illy-capsules-forte-set-of-10-57g-each.html",
+          "ean": "8003753158709",
+          "eans_asociados": [
+            "8003753158709"
+          ],
+          "producto": "Café Intenso Compatible Nespresso 57 Grs x 10 Un Illy",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "8003753158709": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "8000300388893",
+          "nombre": "null",
+          "marca": "null",
+          "precio": "7.95",
+          "cat1": "null",
+          "cat2": "null",
+          "imagen": "null"
+        },
+        "urls_categorias_muestra": [
+          "https://www.blukoo.com/categories/baby.html",
+          "https://www.blukoo.com/categories/beauty.html",
+          "https://www.blukoo.com/categories/embarrassing.html"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "clubsoftys.com.ar",
       "plataforma": "VTEX",
       "cantidad_urls_verificadas": 3,
@@ -378717,101 +378936,6 @@
         "urls_categorias_muestra": [
           "https://multiscope.com.ar/categoria-producto/school/",
           "https://multiscope.com.ar/categoria-producto/toys/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "blukoo.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 3,
-      "ubicaciones_ean_detectadas": [
-        "Script / Variable JS",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.blukoo.com/products/baci-original-dark-chocolate-tube-3-pieces-25g.html",
-          "ean": "8000300388893",
-          "eans_asociados": [
-            "8000300388893"
-          ],
-          "producto": "Bombones 42,9 Grs x 3 Un Baci",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "8000300388893": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.blukoo.com/products/filippo-berio-truffle-pesto-190g.html",
-          "ean": "8002210132337",
-          "eans_asociados": [
-            "8002210132337"
-          ],
-          "producto": "Pesto Trufado Filippo Berio X 190 Grs Filippo Berio",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "8002210132337": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.blukoo.com/products/baci-original-dark-chocolate-bag-125g.html",
-          "ean": "8000300389067",
-          "eans_asociados": [
-            "8000300389067"
-          ],
-          "producto": "Bombones Baci Bolsa X143g",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "8000300389067": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "8000300388893",
-          "nombre": "null",
-          "marca": "null",
-          "precio": "7.95",
-          "cat1": "null",
-          "cat2": "null",
-          "imagen": "null"
-        },
-        "urls_categorias_muestra": [
-          "https://www.blukoo.com/categories/baby.html",
-          "https://www.blukoo.com/categories/beauty.html",
-          "https://www.blukoo.com/categories/embarrassing.html"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -403689,6 +403813,149 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "tuttocialde.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.tuttocialde.com/30-capsule-coffee-gimoka-espresso-italia-lunch",
+          "ean": "8033745620020",
+          "eans_asociados": [
+            "8033745620020"
+          ],
+          "producto": "Cafe Gimoka En Capsulas Lunch X 30u cja",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.tuttocialde.com/10-illy-forte-aluminum-capsules-compatible-nespresso",
+          "ean": "8003753158709",
+          "eans_asociados": [
+            "8003753158709"
+          ],
+          "producto": "Café Intenso Compatible Nespresso 57 Grs x 10 Un Illy",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003753158709": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "8033745620020",
+          "nombre": "30 caps of Gimoka Espresso Italia Lunch",
+          "marca": "Gimoka",
+          "precio": "Not available",
+          "cat1": "Capsules",
+          "cat2": "Gimoka",
+          "imagen": ""
+        },
+        "urls_categorias_muestra": [
+          "https://www.tuttocialde.com/en/coffee-capsules/",
+          "https://www.tuttocialde.com/en/coffee-pods/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "coffeeplaza.net",
+      "plataforma": "WooCommerce",
+      "cantidad_urls_verificadas": 2,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://coffeeplaza.net/product/daniels-blend-lungo-aluminum-10-capsules/",
+          "ean": "8436553291152",
+          "eans_asociados": [
+            "8436553291152"
+          ],
+          "producto": "Capsulas De Café Lungo Daniels Blend",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8436553291152": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://coffeeplaza.net/product/illy-forte-nespresso-compatible-10-capsules/",
+          "ean": "8003753158709",
+          "eans_asociados": [
+            "8003753158709"
+          ],
+          "producto": "Café Intenso Compatible Nespresso 57 Grs x 10 Un Illy",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003753158709": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8436553291152",
+          "nombre": "Daniel's Blend Lungo (Aluminum) – 10 capsules",
+          "marca": "Illy",
+          "precio": "180",
+          "cat1": "Coffee",
+          "cat2": "Coffee Capsules",
+          "imagen": "https://coffeeplaza.net/wp-content/uploads/2024/08/Daniels-Blend-Lungo-Aluminum-–-10-capsules.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://coffeeplaza.net/product-category/coffee/",
+          "https://coffeeplaza.net/product-category/coffee/coffee_capsules/",
+          "https://coffeeplaza.net/product-category/equipment/",
+          "https://coffeeplaza.net/product-category/accessories/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "felcanwebshop.com.ar",
       "plataforma": "Tienda Nube",
       "cantidad_urls_verificadas": 1,
@@ -423758,52 +424025,6 @@
           "imagen": "https://elociovirtual.com/77247-home_default/power-bank-baseus-enerfill-fc41-con-2-cables-integrados-20000mah-100w-usb-c.jpg"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "tuttocialde.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Product identifier meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.tuttocialde.com/30-capsule-coffee-gimoka-espresso-italia-lunch",
-          "ean": "8033745620020",
-          "eans_asociados": [
-            "8033745620020"
-          ],
-          "producto": "Cafe Gimoka En Capsulas Lunch X 30u cja",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "8033745620020",
-          "nombre": "30 caps of Gimoka Espresso Italia Lunch",
-          "marca": "Gimoka",
-          "precio": "Not available",
-          "cat1": "Capsules",
-          "cat2": "Gimoka",
-          "imagen": ""
-        },
-        "urls_categorias_muestra": [
-          "https://www.tuttocialde.com/en/coffee-capsules/",
-          "https://www.tuttocialde.com/en/coffee-pods/"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -446091,60 +446312,6 @@
         },
         "urls_categorias_muestra": [
           "https://www.bestwaysupermarket.com/shop"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "coffeeplaza.net",
-      "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 1,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://coffeeplaza.net/product/daniels-blend-lungo-aluminum-10-capsules/",
-          "ean": "8436553291152",
-          "eans_asociados": [
-            "8436553291152"
-          ],
-          "producto": "Capsulas De Café Lungo Daniels Blend",
-          "rubro": "Almacén > Infusiones y Cacao",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8436553291152": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8436553291152",
-          "nombre": "Daniel's Blend Lungo (Aluminum) – 10 capsules",
-          "marca": "Illy",
-          "precio": "180",
-          "cat1": "Coffee",
-          "cat2": "Coffee Capsules",
-          "imagen": "https://coffeeplaza.net/wp-content/uploads/2024/08/Daniels-Blend-Lungo-Aluminum-–-10-capsules.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://coffeeplaza.net/product-category/coffee/",
-          "https://coffeeplaza.net/product-category/coffee/coffee_capsules/",
-          "https://coffeeplaza.net/product-category/equipment/",
-          "https://coffeeplaza.net/product-category/accessories/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -1174432,6 +1174599,332 @@
       ],
       "evidencia_ean": {
         "7790415127777": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.tumaquina.com.ar/productos/pistola-de-pintar-electrica-20v-hamilton-ult126-cargbat/",
+      "dominio": "www.tumaquina.com.ar",
+      "dominio_raiz": "tumaquina.com.ar",
+      "ean_buscado": "7799092007211",
+      "producto_referencia": "Pistola de pintar Hamilton ULT126",
+      "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799092007211"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799092007211",
+          "producto": "Pistola de pintar Hamilton ULT126",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799092007211": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.tumaquina.com.ar/productos/pistola-de-pintar-electrica-20v-hamilton-ultimate-ult126/",
+      "dominio": "www.tumaquina.com.ar",
+      "dominio_raiz": "tumaquina.com.ar",
+      "ean_buscado": "7799092007211",
+      "producto_referencia": "Pistola de pintar Hamilton ULT126",
+      "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7799092007211"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7799092007211",
+          "producto": "Pistola de pintar Hamilton ULT126",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7799092007211": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://farmaciasnatal.com.ar/productos/7509552843606/",
+      "dominio": "farmaciasnatal.com.ar",
+      "dominio_raiz": "farmaciasnatal.com.ar",
+      "ean_buscado": "7509552843606",
+      "producto_referencia": "Esmalte De Uñas Vogue Fantastic Bonanza 10 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7509552843606"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7509552843606",
+          "producto": "Esmalte De Uñas Vogue Fantastic Bonanza 10 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7509552843606": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.drzeta.com.ar/vogue-esmalte-fantastic-bonanza-340-x-10-ml.html",
+      "dominio": "www.drzeta.com.ar",
+      "dominio_raiz": "drzeta.com.ar",
+      "ean_buscado": "7509552843606",
+      "producto_referencia": "Esmalte De Uñas Vogue Fantastic Bonanza 10 Ml",
+      "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Magento",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7509552843606"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7509552843606",
+          "producto": "Esmalte De Uñas Vogue Fantastic Bonanza 10 Ml",
+          "rubro": "Perfumería y Cuidado Personal > Cuidado Corporal",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7509552843606": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://coffeeplaza.net/product/illy-forte-nespresso-compatible-10-capsules/",
+      "dominio": "coffeeplaza.net",
+      "dominio_raiz": "coffeeplaza.net",
+      "ean_buscado": "8003753158709",
+      "producto_referencia": "Café Intenso Compatible Nespresso 57 Grs x 10 Un Illy",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8003753158709"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8003753158709",
+          "producto": "Café Intenso Compatible Nespresso 57 Grs x 10 Un Illy",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8003753158709": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.blukoo.com/products/illy-capsules-forte-set-of-10-57g-each.html",
+      "dominio": "www.blukoo.com",
+      "dominio_raiz": "blukoo.com",
+      "ean_buscado": "8003753158709",
+      "producto_referencia": "Café Intenso Compatible Nespresso 57 Grs x 10 Un Illy",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8003753158709"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8003753158709",
+          "producto": "Café Intenso Compatible Nespresso 57 Grs x 10 Un Illy",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8003753158709": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.tuttocialde.com/10-illy-forte-aluminum-capsules-compatible-nespresso",
+      "dominio": "www.tuttocialde.com",
+      "dominio_raiz": "tuttocialde.com",
+      "ean_buscado": "8003753158709",
+      "producto_referencia": "Café Intenso Compatible Nespresso 57 Grs x 10 Un Illy",
+      "rubro": "Almacén > Infusiones y Cacao",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "8003753158709"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "8003753158709",
+          "producto": "Café Intenso Compatible Nespresso 57 Grs x 10 Un Illy",
+          "rubro": "Almacén > Infusiones y Cacao",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "8003753158709": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.farmaciageneralpaz.com/shop/product/aromatizador-ultrasonico-para-automovil-aspen-pure-car-12v-WS389785",
+      "dominio": "www.farmaciageneralpaz.com",
+      "dominio_raiz": "farmaciageneralpaz.com",
+      "ean_buscado": "7790808039045",
+      "producto_referencia": "Aromatizador Ultrasonico Aspen 3904 Pure-Car",
+      "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790808039045"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790808039045",
+          "producto": "Aromatizador Ultrasonico Aspen 3904 Pure-Car",
+          "rubro": "Hogar y Bazar > Decoración, Cotillón y Navidad",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790808039045": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
