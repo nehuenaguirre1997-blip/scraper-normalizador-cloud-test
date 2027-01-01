@@ -327,8 +327,9 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
     if not payloads:
         return 0
     try:
+        # Validar si el payload realmente aporta datos nuevos antes de upsert
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
-            payloads,
+            [p for p in payloads if p.get('ean')],
             on_conflict="ean,mercado,dominio_origen",
             returning="minimal",
         ).execute()
