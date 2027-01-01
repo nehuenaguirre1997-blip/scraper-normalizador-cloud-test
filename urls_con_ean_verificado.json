@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T06:51:46.125200+00:00",
-  "total_eans_buscados": 57842,
-  "total_urls_candidatas_visitadas": 233816,
-  "total_urls_con_ean_verificado": 21133,
+  "updated_at": "2027-01-01T07:06:51.150867+00:00",
+  "total_eans_buscados": 57880,
+  "total_urls_candidatas_visitadas": 233944,
+  "total_urls_con_ean_verificado": 21134,
   "total_tiendas_distintas": 1970,
   "total_urls_en_revision": 176,
   "total_urls_descartadas": 1767,
@@ -125362,7 +125362,7 @@
     {
       "dominio": "woopylibreria.com.ar",
       "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 150,
+      "cantidad_urls_verificadas": 151,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -128409,6 +128409,27 @@
           ],
           "evidencia_ean": {
             "7794008076138": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.woopylibreria.com.ar/productos/libro-para-pintar-vr-coloreanding-positivo/",
+          "ean": "9789877471779",
+          "eans_asociados": [
+            "9789877471779"
+          ],
+          "producto": "Historietas Manga-varios Titulos-guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9789877471779": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -1262457,6 +1262478,47 @@
       ],
       "evidencia_ean": {
         "7798363394906": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.woopylibreria.com.ar/productos/libro-para-pintar-vr-coloreanding-positivo/",
+      "dominio": "www.woopylibreria.com.ar",
+      "dominio_raiz": "woopylibreria.com.ar",
+      "ean_buscado": "9789877471779",
+      "producto_referencia": "Historietas Manga-varios Titulos-guadal",
+      "rubro": "Librería y Papelería > Libros y Revistas",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9789877471779"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9789877471779",
+          "producto": "Historietas Manga-varios Titulos-guadal",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9789877471779": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
