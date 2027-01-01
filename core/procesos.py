@@ -233,6 +233,8 @@ def obtener_scrapers_activos() -> Dict[str, int]:
 
         if cambio or len(activos) != len(registrados):
             _guardar_pids_disco(activos)
+        if not activos and delta_neto_productos == 0:
+            registrar_log("[CRITICO] Estancamiento detectado: forzando limpieza de memoria.")
     return activos
 
 
