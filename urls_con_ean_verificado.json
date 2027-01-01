@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T20:22:20.255504+00:00",
-  "total_eans_buscados": 59932,
-  "total_urls_candidatas_visitadas": 241099,
-  "total_urls_con_ean_verificado": 21833,
+  "updated_at": "2027-01-01T20:38:53.406599+00:00",
+  "total_eans_buscados": 59969,
+  "total_urls_candidatas_visitadas": 241156,
+  "total_urls_con_ean_verificado": 21835,
   "total_tiendas_distintas": 1997,
   "total_urls_en_revision": 179,
   "total_urls_descartadas": 1767,
@@ -14550,7 +14550,7 @@
     {
       "dominio": "supercoco.com.ar",
       "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 506,
+      "cantidad_urls_verificadas": 507,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "Meta tag",
@@ -24604,6 +24604,28 @@
           ],
           "evidencia_ean": {
             "7793008009245": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://supercoco.com.ar/producto/bolsas-de-residuos-asurin-34x38-lavanda-rollo-30u",
+          "ean": "7790117061294",
+          "eans_asociados": [
+            "7790117061294"
+          ],
+          "producto": "Bolsas para residuos Asurín baño lavanda 34x38cm x 30 u",
+          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790117061294": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -115915,7 +115937,7 @@
     {
       "dominio": "superonline.ar",
       "plataforma": "Next.js / React",
-      "cantidad_urls_verificadas": 177,
+      "cantidad_urls_verificadas": 178,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -119541,6 +119563,28 @@
           ],
           "evidencia_ean": {
             "7790790120738": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://superonline.ar/p/pano-skay-para-pisos-3u",
+          "ean": "7790117001719",
+          "eans_asociados": [
+            "7790117001719"
+          ],
+          "producto": "Paño Skay Para Pisos 3u",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7790117001719": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -1307267,6 +1307311,90 @@
         "7794008073304": {
           "method": "structured_product_identifier",
           "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://superonline.ar/p/pano-skay-para-pisos-3u",
+      "dominio": "superonline.ar",
+      "dominio_raiz": "superonline.ar",
+      "ean_buscado": "7790117001719",
+      "producto_referencia": "Paño Skay Para Pisos 3u",
+      "rubro": "Limpieza > Accesorios de Limpieza",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Next.js / React",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790117001719"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790117001719",
+          "producto": "Paño Skay Para Pisos 3u",
+          "rubro": "Limpieza > Accesorios de Limpieza",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790117001719": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://supercoco.com.ar/producto/bolsas-de-residuos-asurin-34x38-lavanda-rollo-30u",
+      "dominio": "supercoco.com.ar",
+      "dominio_raiz": "supercoco.com.ar",
+      "ean_buscado": "7790117061294",
+      "producto_referencia": "Bolsas para residuos Asurín baño lavanda 34x38cm x 30 u",
+      "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7790117061294"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7790117061294",
+          "producto": "Bolsas para residuos Asurín baño lavanda 34x38cm x 30 u",
+          "rubro": "Limpieza > Bolsas de Residuos y Consorcio",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7790117061294": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
         }
       }
     }
