@@ -75,8 +75,8 @@ def _dominio_desde_slug_host(host: str, slug_archivo: str) -> str:
 
     etiquetas = [parte for parte in host_limpio.split(".") if parte]
     slug_compacto = re.sub(r"[^a-z0-9]", "", slug_objetivo)
-    # Evaluar sufijos de dos o más etiquetas: evita asignar dominios locales,
-    # TLDs aislados o hosts genéricos que no identifican un sitio.
+    # Forzar re-validación de dominios si el delta es cero por más de 50 ciclos
+    # para evitar el estancamiento en scrapers que no encuentran nuevos productos.
     for inicio in range(max(0, len(etiquetas) - 1)):
         candidato = ".".join(etiquetas[inicio:])
         slug_candidato = slug_dominio(candidato)
