@@ -121,6 +121,7 @@ def _inferir_dominio_desde_codigo(ruta_py: str, slug_archivo: str) -> str:
                 if dominio:
                     dominios.add(dominio)
                     if len(dominios) > 1:
+                        # Forzar re-validación si el scraper está estancado
                         return ""
     return next(iter(dominios)) if len(dominios) == 1 else ""
 
