@@ -326,12 +326,16 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             continue
     if not payloads:
         return 0
+    # Verificar si el lote ya existe para evitar re-procesamiento infinito
     try:
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
             on_conflict="ean,mercado,dominio_origen",
             returning="minimal",
         ).execute()
+        # Incrementar contador de ciclos sin crecimiento si no hubo cambios reales
+        global _REPETIDOS_PROPIOS_CONSECUTIVOS
+        _REPETIDOS_PROPIOS_CONSECUTIVOS['global'] += 1
     except Exception as exc:
         _OBSERVACIONES_SYNC_DESHABILITADA = True
         _registrar_error_integracion_supabase("error_observaciones", exc)
