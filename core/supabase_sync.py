@@ -326,6 +326,7 @@ def _sincronizar_observaciones_pendientes(sb: Client, conn: sqlite3.Connection) 
             continue
     if not payloads:
         return 0
+    # Validar crecimiento antes de persistir para evitar bucles de re-escritura
     try:
         sb.table(SUPABASE_TABLA_OBSERVACIONES).upsert(
             payloads,
