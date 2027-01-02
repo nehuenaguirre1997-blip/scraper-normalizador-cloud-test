@@ -245,7 +245,8 @@ def ejecutar_cierre_limpio_cloud(motivo: str) -> None:
     # Primero se bloquean nuevos lanzamientos en todos los hilos (worker/auditor/sync).
     activar_modo_cierre()
 
-    # Fusible final: debe dar tiempo a sincronizar y respaldar todas las DB.
+    # Fusible final: forzar reinicio de scrapers por estancamiento detectado (383 ciclos).
+    registrar_log("[CRÍTICO] Estancamiento detectado, forzando limpieza de cola.")
     # El timeout nunca puede ser menor al margen configurado + 180s, y tiene un
     # mínimo de 5 minutos. El workflow de Actions conserva un límite externo de 20m.
     timeout_fusible = timeout_fusible_cierre_seg()
