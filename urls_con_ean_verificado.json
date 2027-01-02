@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T13:21:57.919918+00:00",
-  "total_eans_buscados": 62559,
-  "total_urls_candidatas_visitadas": 251255,
-  "total_urls_con_ean_verificado": 22661,
-  "total_tiendas_distintas": 2026,
+  "updated_at": "2027-01-02T13:37:18.065595+00:00",
+  "total_eans_buscados": 62597,
+  "total_urls_candidatas_visitadas": 251407,
+  "total_urls_con_ean_verificado": 22669,
+  "total_tiendas_distintas": 2027,
   "total_urls_en_revision": 178,
   "total_urls_descartadas": 1767,
   "tiendas_agrupadas": [
@@ -110245,7 +110245,7 @@
     {
       "dominio": "matchalife.ar",
       "plataforma": "WooCommerce",
-      "cantidad_urls_verificadas": 203,
+      "cantidad_urls_verificadas": 204,
       "ubicaciones_ean_detectadas": [
         "JSON-LD (Schema.org)",
         "JSON-LD Product identifier",
@@ -114522,6 +114522,28 @@
           ],
           "evidencia_ean": {
             "7891079012925": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://matchalife.ar/product/dicomere-dicomere-soja-texturizado-350/",
+          "ean": "7793323004789",
+          "eans_asociados": [
+            "7793323004789"
+          ],
+          "producto": "Soja texturizada Dicomere paquete 350 g",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793323004789": {
               "method": "structured_product_identifier",
               "confidence": "high"
             }
@@ -155862,7 +155884,7 @@
     {
       "dominio": "jugueteriaploppy.com.ar",
       "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 131,
+      "cantidad_urls_verificadas": 132,
       "ubicaciones_ean_detectadas": [
         "Texto visible HTML",
         "Visible EAN in product detail page"
@@ -158362,6 +158384,26 @@
           ],
           "evidencia_ean": {
             "7799035026545": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://tienda.jugueteriaploppy.com.ar/masas-varias/809645-lcg00645-set-de-masas-y-moldes-3d-granja-del-zenon.html",
+          "ean": "7794008006456",
+          "eans_asociados": [
+            "7794008006456"
+          ],
+          "producto": "Set De Masas La Granja De Zenón Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008006456": {
               "method": "product_page_visible_ean",
               "confidence": "medium"
             }
@@ -292521,6 +292563,712 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "bixoto.com",
+      "plataforma": "A medida / Otro",
+      "cantidad_urls_verificadas": 32,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://bixoto.com/es/p/metaltex-purificador-uni-3-classic-blanco-b16jyc3vbj",
+          "ean": "8011568021347",
+          "eans_asociados": [
+            "8011568021347"
+          ],
+          "producto": "Purificador De Agua Siroflex",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8011568021347": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/alessi-espumadera-para-leche-mdl13-b-color-negra-b14cnls67g",
+          "ean": "8003299468492",
+          "eans_asociados": [
+            "8003299468492"
+          ],
+          "producto": "Espumador De Leche Alessi 300ml Plissé Black",
+          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8003299468492": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/stor-plato-antideslizante-premium-bicolor-bluey-b1czzk7nz2",
+          "ean": "8412497506927",
+          "eans_asociados": [
+            "8412497506927"
+          ],
+          "producto": "Plato premium Bluey Stor",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8412497506927": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2026-mooving-hope-wire-o-tapa-extra-con-goma-100x150-d-p-surtido-b12blayhms",
+          "ean": "7799133028441",
+          "eans_asociados": [
+            "7799133028441"
+          ],
+          "producto": "Agenda Hope 10x15 Cm Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133028441": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/verbatim-sync-charge-cable-usb-c-a-usb-c-magnetico-60w-120cm-negro-b1br474bbp",
+          "ean": "0023942318590",
+          "eans_asociados": [
+            "0023942318590"
+          ],
+          "producto": "Cable De Carga Y Datos Usb-c Verbatim 31859 60w 120cm Negro",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "0023942318590": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2026-pastel-wire-o-extra-pocket-surtida-2-modelos-170x90-mm-b1b2ze5dz3",
+          "ean": "7799133028175",
+          "eans_asociados": [
+            "7799133028175"
+          ],
+          "producto": "Agenda Pocket Espiralada Pastel Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133028175": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/baobab-tizoo-figuras-coleccionables-b14hhgkj3l",
+          "ean": "4897041131611",
+          "eans_asociados": [
+            "4897041131611"
+          ],
+          "producto": "My Tizoo Selva 113156-cja",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4897041131611": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/mooving-paper-eu-s-l-cuaderno-encolado-a5-magic-layers-snoopy-b144a5q3rn",
+          "ean": "7799133036958",
+          "eans_asociados": [
+            "7799133036958"
+          ],
+          "producto": "Cuaderno Magic Layers Snoopy",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133036958": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/mooving-notas-adhesivas-76x76-3-colores-neon-surtidos-b1g2vvx2mb",
+          "ean": "7799133006692",
+          "eans_asociados": [
+            "7799133006692"
+          ],
+          "producto": "Notas Mooving Mania 76mmx76mm 100hojas 1u Surtido",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133006692": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/the-bellies-mini-bellies-poopsurprise-b1eqwyrcah",
+          "ean": "8410779087560",
+          "eans_asociados": [
+            "8410779087560"
+          ],
+          "producto": "Figura Spin Master Mini Bellies 13,5cm C/accs",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8410779087560": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/jovi-juego-de-modelar-mini-artiskit-zoo-elefante-b17j7nprhk",
+          "ean": "8412027025317",
+          "eans_asociados": [
+            "8412027025317"
+          ],
+          "producto": "Artistkit Florida Jovi Patcolor Elefante S/e 1 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8412027025317": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/workpro-cepillo-de-copa-de-nylon-de-50-mm-con-vastago-hexagonal-de-6-3-mm-b17m5dshpx",
+          "ean": "6914280075440",
+          "eans_asociados": [
+            "6914280075440"
+          ],
+          "producto": "Juego De Mechas Y Destornilladores Sin Marca X 1 Un Adapt. 30 Piezas Est 1 Un",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6914280075440": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/fr/p/workpro-cepillo-de-copa-en-nylon-de-50-mm-avec-tige-hexagonale-de-6-3-mm-b17m5dshpx",
+          "ean": "6914280075440",
+          "eans_asociados": [
+            "6914280075440"
+          ],
+          "producto": "Juego De Mechas Y Destornilladores Sin Marca X 1 Un Adapt. 30 Piezas Est 1 Un",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6914280075440": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/bestway-sillon-hinchable-con-asas-y-portabebida-color-surtido-152x99-cm-b132wfkzhg",
+          "ean": "6942138926682",
+          "eans_asociados": [
+            "6942138926682"
+          ],
+          "producto": "Colchoneta Sillon Simple 2 Colores Bestway",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942138926682": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/bestway-cama-rectangular-verde-1-98-m-x-71-cm-x-6-5-cm-b1ax8yvq7l",
+          "ean": "6941607367971",
+          "eans_asociados": [
+            "6941607367971"
+          ],
+          "producto": "Esterilla Inflable Bestway Para Bolsa De Dormir",
+          "rubro": "Juguetería y Tiempo Libre > Camping y Aire Libre",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6941607367971": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/curver-cesta-para-la-ropa-sucia-softex-56l-gris-b1edqt9yfk",
+          "ean": "3253924848082",
+          "eans_asociados": [
+            "3253924848082"
+          ],
+          "producto": "Cesta de ropa Curver softex gris oscuro",
+          "rubro": "Hogar y Bazar > Organización del Hogar",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3253924848082": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2027-dreamer-tapa-de-tela-con-goma-100x150-mm-surtido-b16f3v548q",
+          "ean": "7799133037733",
+          "eans_asociados": [
+            "7799133037733"
+          ],
+          "producto": "Agenda mooving 10x15 cm 2d xpag dreamer 2027",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133037733": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/piscina-de-pista-deslizante-con-tobogan-doble-largo-549-cm-b14wv74ztg",
+          "ean": "6942138936339",
+          "eans_asociados": [
+            "6942138936339"
+          ],
+          "producto": "Tobogan Doble Con Lluvia 5,49mts 52208",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6942138936339": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/magefesa-sarten-finstock-serie-danubio-28-cm-b17grapwt9",
+          "ean": "8427267140232",
+          "eans_asociados": [
+            "8427267140232"
+          ],
+          "producto": "Sartén Teflón Danubio 28 Cm. X Un",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8427267140232": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/maped-perforadora-punchito-de-1-orificio-para-5-hojas-b173skckz7",
+          "ean": "3154140331009",
+          "eans_asociados": [
+            "3154140331009"
+          ],
+          "producto": "Perforadora Maped New Punch Blister",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3154140331009": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/o-cuisine-bol-medidor-ocuisine-vidrio-30x28x15-cm-b1ekbm22ak",
+          "ean": "3426470277167",
+          "eans_asociados": [
+            "3426470277167"
+          ],
+          "producto": "Bowl expert 4.4 lts Le Cuisine 30x14.5 cm",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3426470277167": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2027-mooving-mood-wire-o-tapa-pp-con-goma-150x210-surtido-b1gz4hsgjr",
+          "ean": "7799133037702",
+          "eans_asociados": [
+            "7799133037702"
+          ],
+          "producto": "Agenda mooving 15x21 cm sv mood 2027",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133037702": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/stor-taza-de-ceramica-marvel-golden-treasure-young-adult-de-325-ml-con-caja-de-regalo-b1jsrctgxn",
+          "ean": "8412497311842",
+          "eans_asociados": [
+            "8412497311842"
+          ],
+          "producto": "Vaso Rompecabeza Phoo-s/e",
+          "rubro": "Hogar y Bazar > Bazar y Cocina",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8412497311842": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/workpro-juego-de-800-punteras-para-cables-b1eh728vfk",
+          "ean": "6914280089096",
+          "eans_asociados": [
+            "6914280089096"
+          ],
+          "producto": "Set De Herramientas X 3 Un Pinceles Br033 S/e 3 Un",
+          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6914280089096": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2026-gala-wire-o-tapa-extra-con-goma-100x150-surtido-b12ngxxkqp",
+          "ean": "7799133028380",
+          "eans_asociados": [
+            "7799133028380"
+          ],
+          "producto": "Agenda 10x15 Cm Gala Mooving",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133028380": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/canal-toys-squish-squish-diy-modelo-sqi-005-b1eqmqxge3",
+          "ean": "3555801245046",
+          "eans_asociados": [
+            "3555801245046"
+          ],
+          "producto": "Kit Masa Wabro Para Crear Squishy 20cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "3555801245046": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2027-chromatic-wire-o-con-tapa-extra-soft-touch-y-goma-b1c4a9fdba",
+          "ean": "7799133037627",
+          "eans_asociados": [
+            "7799133037627"
+          ],
+          "producto": "Agenda mooving 10x15 cm 2d xpag chromatic 2027",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133037627": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/apli-paper-bolsa-de-18-etiquetas-escolares-con-recuadro-rojo-b1erz9ldvr",
+          "ean": "8410782009344",
+          "eans_asociados": [
+            "8410782009344"
+          ],
+          "producto": "Etiqueta Florida X 18 Un",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8410782009344": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/genius-luxemate-100-negro-b18tqlmskj",
+          "ean": "4710268251422",
+          "eans_asociados": [
+            "4710268251422"
+          ],
+          "producto": "Teclado mini Genius LuxeMate 100 negro",
+          "rubro": "Electro y Tecnología > Informática",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4710268251422": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/bestway-colchoneta-hinchable-fashion-color-surtido-183x69-cm-b15mfz2fdl",
+          "ean": "6941607320549",
+          "eans_asociados": [
+            "6941607320549"
+          ],
+          "producto": "Flotador Colchoneta Inflable Fashion 183x69 Cm Bestway",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "6941607320549": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2027-mood-dia-10x15-cm-b1c867w7vy",
+          "ean": "7799133037696",
+          "eans_asociados": [
+            "7799133037696"
+          ],
+          "producto": "Agenda mooving 10x15 cm dia xpag mood 2027",
+          "rubro": "Librería y Papelería > Cuadernos y Papelería",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7799133037696": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://bixoto.com/es/p/playgro-mordedor-jirafa-2-en-1-b144lpx429",
+          "ean": "9321104863362",
+          "eans_asociados": [
+            "9321104863362"
+          ],
+          "producto": "Mordillo Jirafa",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9321104863362": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "8011568021347",
+          "nombre": "Metaltex Purificador Uni-3 Classic Blanco",
+          "marca": "Metaltex",
+          "precio": "28.79",
+          "cat1": "Hogar",
+          "cat2": "Purificadores",
+          "imagen": "https://catalog.cdn.bixoto.com/assets/es/B16JYC3VBJ/images/d85a4156f026/1ccf126f-29202_0_50d1b101a99152408aadc5902e3989df.jpg?class=s700"
+        },
+        "urls_categorias_muestra": [
+          "https://bixoto.com/es/c/hogar",
+          "https://bixoto.com/es/c/cocina"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "farmaciaslafrancodelsur.com.ar",
       "plataforma": "WooCommerce",
       "cantidad_urls_verificadas": 31,
@@ -293866,691 +294614,6 @@
           "https://www.lemalibros.com.ar/catalogo/novelas1/",
           "https://www.lemalibros.com.ar/catalogo/ficcion/",
           "https://www.lemalibros.com.ar/catalogo/no-ficcion/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "bixoto.com",
-      "plataforma": "A medida / Otro",
-      "cantidad_urls_verificadas": 31,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://bixoto.com/es/p/metaltex-purificador-uni-3-classic-blanco-b16jyc3vbj",
-          "ean": "8011568021347",
-          "eans_asociados": [
-            "8011568021347"
-          ],
-          "producto": "Purificador De Agua Siroflex",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8011568021347": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/alessi-espumadera-para-leche-mdl13-b-color-negra-b14cnls67g",
-          "ean": "8003299468492",
-          "eans_asociados": [
-            "8003299468492"
-          ],
-          "producto": "Espumador De Leche Alessi 300ml Plissé Black",
-          "rubro": "Electro y Tecnología > Pequeños Electrodomésticos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8003299468492": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/stor-plato-antideslizante-premium-bicolor-bluey-b1czzk7nz2",
-          "ean": "8412497506927",
-          "eans_asociados": [
-            "8412497506927"
-          ],
-          "producto": "Plato premium Bluey Stor",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8412497506927": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2026-mooving-hope-wire-o-tapa-extra-con-goma-100x150-d-p-surtido-b12blayhms",
-          "ean": "7799133028441",
-          "eans_asociados": [
-            "7799133028441"
-          ],
-          "producto": "Agenda Hope 10x15 Cm Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133028441": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/verbatim-sync-charge-cable-usb-c-a-usb-c-magnetico-60w-120cm-negro-b1br474bbp",
-          "ean": "0023942318590",
-          "eans_asociados": [
-            "0023942318590"
-          ],
-          "producto": "Cable De Carga Y Datos Usb-c Verbatim 31859 60w 120cm Negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "0023942318590": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2026-pastel-wire-o-extra-pocket-surtida-2-modelos-170x90-mm-b1b2ze5dz3",
-          "ean": "7799133028175",
-          "eans_asociados": [
-            "7799133028175"
-          ],
-          "producto": "Agenda Pocket Espiralada Pastel Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133028175": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/baobab-tizoo-figuras-coleccionables-b14hhgkj3l",
-          "ean": "4897041131611",
-          "eans_asociados": [
-            "4897041131611"
-          ],
-          "producto": "My Tizoo Selva 113156-cja",
-          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4897041131611": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/mooving-paper-eu-s-l-cuaderno-encolado-a5-magic-layers-snoopy-b144a5q3rn",
-          "ean": "7799133036958",
-          "eans_asociados": [
-            "7799133036958"
-          ],
-          "producto": "Cuaderno Magic Layers Snoopy",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133036958": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/mooving-notas-adhesivas-76x76-3-colores-neon-surtidos-b1g2vvx2mb",
-          "ean": "7799133006692",
-          "eans_asociados": [
-            "7799133006692"
-          ],
-          "producto": "Notas Mooving Mania 76mmx76mm 100hojas 1u Surtido",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133006692": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/the-bellies-mini-bellies-poopsurprise-b1eqwyrcah",
-          "ean": "8410779087560",
-          "eans_asociados": [
-            "8410779087560"
-          ],
-          "producto": "Figura Spin Master Mini Bellies 13,5cm C/accs",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8410779087560": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/jovi-juego-de-modelar-mini-artiskit-zoo-elefante-b17j7nprhk",
-          "ean": "8412027025317",
-          "eans_asociados": [
-            "8412027025317"
-          ],
-          "producto": "Artistkit Florida Jovi Patcolor Elefante S/e 1 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8412027025317": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/workpro-cepillo-de-copa-de-nylon-de-50-mm-con-vastago-hexagonal-de-6-3-mm-b17m5dshpx",
-          "ean": "6914280075440",
-          "eans_asociados": [
-            "6914280075440"
-          ],
-          "producto": "Juego De Mechas Y Destornilladores Sin Marca X 1 Un Adapt. 30 Piezas Est 1 Un",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6914280075440": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/fr/p/workpro-cepillo-de-copa-en-nylon-de-50-mm-avec-tige-hexagonale-de-6-3-mm-b17m5dshpx",
-          "ean": "6914280075440",
-          "eans_asociados": [
-            "6914280075440"
-          ],
-          "producto": "Juego De Mechas Y Destornilladores Sin Marca X 1 Un Adapt. 30 Piezas Est 1 Un",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6914280075440": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/bestway-sillon-hinchable-con-asas-y-portabebida-color-surtido-152x99-cm-b132wfkzhg",
-          "ean": "6942138926682",
-          "eans_asociados": [
-            "6942138926682"
-          ],
-          "producto": "Colchoneta Sillon Simple 2 Colores Bestway",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6942138926682": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/bestway-cama-rectangular-verde-1-98-m-x-71-cm-x-6-5-cm-b1ax8yvq7l",
-          "ean": "6941607367971",
-          "eans_asociados": [
-            "6941607367971"
-          ],
-          "producto": "Esterilla Inflable Bestway Para Bolsa De Dormir",
-          "rubro": "Juguetería y Tiempo Libre > Camping y Aire Libre",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6941607367971": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/curver-cesta-para-la-ropa-sucia-softex-56l-gris-b1edqt9yfk",
-          "ean": "3253924848082",
-          "eans_asociados": [
-            "3253924848082"
-          ],
-          "producto": "Cesta de ropa Curver softex gris oscuro",
-          "rubro": "Hogar y Bazar > Organización del Hogar",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3253924848082": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2027-dreamer-tapa-de-tela-con-goma-100x150-mm-surtido-b16f3v548q",
-          "ean": "7799133037733",
-          "eans_asociados": [
-            "7799133037733"
-          ],
-          "producto": "Agenda mooving 10x15 cm 2d xpag dreamer 2027",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133037733": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/piscina-de-pista-deslizante-con-tobogan-doble-largo-549-cm-b14wv74ztg",
-          "ean": "6942138936339",
-          "eans_asociados": [
-            "6942138936339"
-          ],
-          "producto": "Tobogan Doble Con Lluvia 5,49mts 52208",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6942138936339": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/magefesa-sarten-finstock-serie-danubio-28-cm-b17grapwt9",
-          "ean": "8427267140232",
-          "eans_asociados": [
-            "8427267140232"
-          ],
-          "producto": "Sartén Teflón Danubio 28 Cm. X Un",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8427267140232": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/maped-perforadora-punchito-de-1-orificio-para-5-hojas-b173skckz7",
-          "ean": "3154140331009",
-          "eans_asociados": [
-            "3154140331009"
-          ],
-          "producto": "Perforadora Maped New Punch Blister",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3154140331009": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/o-cuisine-bol-medidor-ocuisine-vidrio-30x28x15-cm-b1ekbm22ak",
-          "ean": "3426470277167",
-          "eans_asociados": [
-            "3426470277167"
-          ],
-          "producto": "Bowl expert 4.4 lts Le Cuisine 30x14.5 cm",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3426470277167": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2027-mooving-mood-wire-o-tapa-pp-con-goma-150x210-surtido-b1gz4hsgjr",
-          "ean": "7799133037702",
-          "eans_asociados": [
-            "7799133037702"
-          ],
-          "producto": "Agenda mooving 15x21 cm sv mood 2027",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133037702": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/stor-taza-de-ceramica-marvel-golden-treasure-young-adult-de-325-ml-con-caja-de-regalo-b1jsrctgxn",
-          "ean": "8412497311842",
-          "eans_asociados": [
-            "8412497311842"
-          ],
-          "producto": "Vaso Rompecabeza Phoo-s/e",
-          "rubro": "Hogar y Bazar > Bazar y Cocina",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8412497311842": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/workpro-juego-de-800-punteras-para-cables-b1eh728vfk",
-          "ean": "6914280089096",
-          "eans_asociados": [
-            "6914280089096"
-          ],
-          "producto": "Set De Herramientas X 3 Un Pinceles Br033 S/e 3 Un",
-          "rubro": "Ferretería y Construcción > Herramientas y Ferretería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6914280089096": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2026-gala-wire-o-tapa-extra-con-goma-100x150-surtido-b12ngxxkqp",
-          "ean": "7799133028380",
-          "eans_asociados": [
-            "7799133028380"
-          ],
-          "producto": "Agenda 10x15 Cm Gala Mooving",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133028380": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/canal-toys-squish-squish-diy-modelo-sqi-005-b1eqmqxge3",
-          "ean": "3555801245046",
-          "eans_asociados": [
-            "3555801245046"
-          ],
-          "producto": "Kit Masa Wabro Para Crear Squishy 20cm",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "3555801245046": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2027-chromatic-wire-o-con-tapa-extra-soft-touch-y-goma-b1c4a9fdba",
-          "ean": "7799133037627",
-          "eans_asociados": [
-            "7799133037627"
-          ],
-          "producto": "Agenda mooving 10x15 cm 2d xpag chromatic 2027",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133037627": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/apli-paper-bolsa-de-18-etiquetas-escolares-con-recuadro-rojo-b1erz9ldvr",
-          "ean": "8410782009344",
-          "eans_asociados": [
-            "8410782009344"
-          ],
-          "producto": "Etiqueta Florida X 18 Un",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8410782009344": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/genius-luxemate-100-negro-b18tqlmskj",
-          "ean": "4710268251422",
-          "eans_asociados": [
-            "4710268251422"
-          ],
-          "producto": "Teclado mini Genius LuxeMate 100 negro",
-          "rubro": "Electro y Tecnología > Informática",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4710268251422": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/bestway-colchoneta-hinchable-fashion-color-surtido-183x69-cm-b15mfz2fdl",
-          "ean": "6941607320549",
-          "eans_asociados": [
-            "6941607320549"
-          ],
-          "producto": "Flotador Colchoneta Inflable Fashion 183x69 Cm Bestway",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "6941607320549": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://bixoto.com/es/p/mooving-agenda-anual-2027-mood-dia-10x15-cm-b1c867w7vy",
-          "ean": "7799133037696",
-          "eans_asociados": [
-            "7799133037696"
-          ],
-          "producto": "Agenda mooving 10x15 cm dia xpag mood 2027",
-          "rubro": "Librería y Papelería > Cuadernos y Papelería",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7799133037696": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "8011568021347",
-          "nombre": "Metaltex Purificador Uni-3 Classic Blanco",
-          "marca": "Metaltex",
-          "precio": "28.79",
-          "cat1": "Hogar",
-          "cat2": "Purificadores",
-          "imagen": "https://catalog.cdn.bixoto.com/assets/es/B16JYC3VBJ/images/d85a4156f026/1ccf126f-29202_0_50d1b101a99152408aadc5902e3989df.jpg?class=s700"
-        },
-        "urls_categorias_muestra": [
-          "https://bixoto.com/es/c/hogar",
-          "https://bixoto.com/es/c/cocina"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -316325,6 +316388,578 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "flyingkites.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 25,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML",
+        "Visible EAN in product detail page"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.flyingkites.com.ar/productos/juego-bucanero-toyco-7796785030334/",
+          "ean": "7796785030334",
+          "producto": "Juego Toyco Bucanero Didáctico Infantil Bucanero",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/peluche-perfumado-cotton-cuties-8421134925663-1i2hi/",
+          "ean": "8421134925663",
+          "eans_asociados": [
+            "8421134925663"
+          ],
+          "producto": "Peluche Wabro Cotton Cuti Conejo 30cm",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8421134925663": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/monopoly-edicion-boca-jr-7796785200027-13vt5/",
+          "ean": "7796785200027",
+          "eans_asociados": [
+            "7796785200027"
+          ],
+          "producto": "Juego Monopoly River Plate Toyco",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796785200027": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/juego-dime-que-soy-7798142962807/",
+          "ean": "7798142962807",
+          "eans_asociados": [
+            "7798142962807"
+          ],
+          "producto": "Juego de mesa Dime quien soy yo",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798142962807": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/ke-sos-toyco-7796785110081-1kumb/",
+          "ean": "7796785110081",
+          "eans_asociados": [
+            "7796785110081"
+          ],
+          "producto": "Juego de Mesa ¿Ke Sos? Toyco",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796785110081": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/agua-wow-bluey-7794008011900/",
+          "ean": "7794008011900",
+          "eans_asociados": [
+            "7794008011900"
+          ],
+          "producto": "Libro Agua Wow Libro De Activ V7 - Tapimvovil",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008011900": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/magneticos-playmags-18pcs-7450077143101/",
+          "ean": "7450077143101",
+          "eans_asociados": [
+            "7450077143101"
+          ],
+          "producto": "Bloques Magnéticos Kids Club x 18 Un",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7450077143101": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/gatito-casa-de-gabby-7794008009716/",
+          "ean": "7794008009716",
+          "eans_asociados": [
+            "7794008009716"
+          ],
+          "producto": "Puzzle Tapimovil River Plate",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008009716": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/lancha-de-rescate-pinypon-8410779088703/",
+          "ean": "8410779088703",
+          "eans_asociados": [
+            "8410779088703"
+          ],
+          "producto": "Pinac Dino Pinypon Lancha",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8410779088703": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/loteria-green-box-ruibal-7794635020528-8gpb9/",
+          "ean": "7794635020528",
+          "eans_asociados": [
+            "7794635020528"
+          ],
+          "producto": "Juego Ruibal Lotería 2052 Cja 1 Kg",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794635020528": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/huevo-zuru-babycorns-15-sorpresas-4894680033603-1rcgd/",
+          "ean": "4894680033603",
+          "eans_asociados": [
+            "4894680033603"
+          ],
+          "producto": "Bebe con sorpresas babycorns chico (Modelos Surtidos)",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "4894680033603": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/super-rally-cuatriciclos-7792435002294/",
+          "ean": "7792435002294",
+          "eans_asociados": [
+            "7792435002294"
+          ],
+          "producto": "Cuatriciclo",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435002294": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/masa-junio-chef-duravit-7792435007305-1qzz0/",
+          "ean": "7792435007305",
+          "eans_asociados": [
+            "7792435007305"
+          ],
+          "producto": "Masa Anafe Junior Chef Duravit X 4 P",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435007305": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/estacion-de-bombero-59pcs-18meses-7792745090219-1syoq/",
+          "ean": "7792745090219",
+          "eans_asociados": [
+            "7792745090219"
+          ],
+          "producto": "Bloques Abrick Antex Estación De Bomberos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792745090219": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/agua-wow-transportes-7794008005237/",
+          "ean": "7794008005237",
+          "eans_asociados": [
+            "7794008005237"
+          ],
+          "producto": "Libro Actividades Transportes Tapimovil",
+          "rubro": "Librería y Papelería > Libros y Revistas",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008005237": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/chubby-puppies-friends-7797630567241-1m6sw/",
+          "ean": "7797630567241",
+          "eans_asociados": [
+            "7797630567241"
+          ],
+          "producto": "Set de campamento Sping Master cachorro grande y pequeño",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797630567241": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/masa-pizza-duravit-7792435007251/",
+          "ean": "7792435007251",
+          "eans_asociados": [
+            "7792435007251"
+          ],
+          "producto": "Masa Duravit Pizza Party",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792435007251": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/4-en-linea-gabbys-dollhouse-7794008009808-1umkv/",
+          "ean": "7794008009808",
+          "eans_asociados": [
+            "7794008009808"
+          ],
+          "producto": "Mini Puzzle Chiquititas Mini Articulo Ii Chi00980",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008009808": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/mi-diario-secreto-stitch-7794008001048/",
+          "ean": "7794008001048",
+          "eans_asociados": [
+            "7794008001048"
+          ],
+          "producto": "Diario Secreto Stitch Tapimovil",
+          "rubro": "Librería y Papelería > Escritura y Útiles",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008001048": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/mesa-de-actividades-12-meses-7792745051524-1r8wo/",
+          "ean": "7792745051524",
+          "eans_asociados": [
+            "7792745051524"
+          ],
+          "producto": "Mesa De Actividades De Bebe F5152-s/e",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792745051524": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/reloj-pulsera-merlina-7794008012754/",
+          "ean": "7794008012754",
+          "eans_asociados": [
+            "7794008012754"
+          ],
+          "producto": "Reloj Digital Merlina Nevermore Academy",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008012754": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/puzzle-princesas-120-pzs-7794008073304/",
+          "ean": "7794008073304",
+          "eans_asociados": [
+            "7794008073304"
+          ],
+          "producto": "Rompecabezas 120 Piezas. Princesas Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008073304": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/la-carrera-de-vivir-top-toys-7796819009046-pouh0/",
+          "ean": "7796819009046",
+          "eans_asociados": [
+            "7796819009046"
+          ],
+          "producto": "Juego De Mesa La Carrera De Vivir Errekaese",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796819009046": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/crisis-el-mundo-en-juego-top-toys-7796819008001-suhir/",
+          "ean": "7796819008001",
+          "eans_asociados": [
+            "7796819008001"
+          ],
+          "producto": "Juego De Mesa Top Toys Caja 1 Un",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Visible EAN in product detail page",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7796819008001": {
+              "method": "product_page_visible_ean",
+              "confidence": "medium"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.flyingkites.com.ar/productos/juego-de-masas-la-granja-de-zenon-7794008006456-2p7ql/",
+          "ean": "7794008006456",
+          "eans_asociados": [
+            "7794008006456"
+          ],
+          "producto": "Set De Masas La Granja De Zenón Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794008006456": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7796785030334",
+          "nombre": "Juego Bucanero Toyco",
+          "marca": "Toyco",
+          "precio": "37000.00",
+          "cat1": "Línea Escolar",
+          "cat2": "",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/001/865/592/products/img_0841-63ff329b197008bf6e17713749388507-1024-1024.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://www.flyingkites.com.ar/linea-escolar/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "papelerapitti.com.ar",
       "plataforma": "PrestaShop",
       "cantidad_urls_verificadas": 24,
@@ -320952,556 +321587,6 @@
           "imagen": "https://bunny-cdn.ventasxmayor.com/public/matana.com.ar/wp-content/uploads/2023/05/deo-bravo.gif"
         },
         "urls_categorias_muestra": []
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "flyingkites.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 24,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML",
-        "Visible EAN in product detail page"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.flyingkites.com.ar/productos/juego-bucanero-toyco-7796785030334/",
-          "ean": "7796785030334",
-          "producto": "Juego Toyco Bucanero Didáctico Infantil Bucanero",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/peluche-perfumado-cotton-cuties-8421134925663-1i2hi/",
-          "ean": "8421134925663",
-          "eans_asociados": [
-            "8421134925663"
-          ],
-          "producto": "Peluche Wabro Cotton Cuti Conejo 30cm",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8421134925663": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/monopoly-edicion-boca-jr-7796785200027-13vt5/",
-          "ean": "7796785200027",
-          "eans_asociados": [
-            "7796785200027"
-          ],
-          "producto": "Juego Monopoly River Plate Toyco",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796785200027": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/juego-dime-que-soy-7798142962807/",
-          "ean": "7798142962807",
-          "eans_asociados": [
-            "7798142962807"
-          ],
-          "producto": "Juego de mesa Dime quien soy yo",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798142962807": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/ke-sos-toyco-7796785110081-1kumb/",
-          "ean": "7796785110081",
-          "eans_asociados": [
-            "7796785110081"
-          ],
-          "producto": "Juego de Mesa ¿Ke Sos? Toyco",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796785110081": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/agua-wow-bluey-7794008011900/",
-          "ean": "7794008011900",
-          "eans_asociados": [
-            "7794008011900"
-          ],
-          "producto": "Libro Agua Wow Libro De Activ V7 - Tapimvovil",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008011900": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/magneticos-playmags-18pcs-7450077143101/",
-          "ean": "7450077143101",
-          "eans_asociados": [
-            "7450077143101"
-          ],
-          "producto": "Bloques Magnéticos Kids Club x 18 Un",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7450077143101": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/gatito-casa-de-gabby-7794008009716/",
-          "ean": "7794008009716",
-          "eans_asociados": [
-            "7794008009716"
-          ],
-          "producto": "Puzzle Tapimovil River Plate",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008009716": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/lancha-de-rescate-pinypon-8410779088703/",
-          "ean": "8410779088703",
-          "eans_asociados": [
-            "8410779088703"
-          ],
-          "producto": "Pinac Dino Pinypon Lancha",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8410779088703": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/loteria-green-box-ruibal-7794635020528-8gpb9/",
-          "ean": "7794635020528",
-          "eans_asociados": [
-            "7794635020528"
-          ],
-          "producto": "Juego Ruibal Lotería 2052 Cja 1 Kg",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794635020528": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/huevo-zuru-babycorns-15-sorpresas-4894680033603-1rcgd/",
-          "ean": "4894680033603",
-          "eans_asociados": [
-            "4894680033603"
-          ],
-          "producto": "Bebe con sorpresas babycorns chico (Modelos Surtidos)",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "4894680033603": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/super-rally-cuatriciclos-7792435002294/",
-          "ean": "7792435002294",
-          "eans_asociados": [
-            "7792435002294"
-          ],
-          "producto": "Cuatriciclo",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435002294": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/masa-junio-chef-duravit-7792435007305-1qzz0/",
-          "ean": "7792435007305",
-          "eans_asociados": [
-            "7792435007305"
-          ],
-          "producto": "Masa Anafe Junior Chef Duravit X 4 P",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435007305": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/estacion-de-bombero-59pcs-18meses-7792745090219-1syoq/",
-          "ean": "7792745090219",
-          "eans_asociados": [
-            "7792745090219"
-          ],
-          "producto": "Bloques Abrick Antex Estación De Bomberos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792745090219": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/agua-wow-transportes-7794008005237/",
-          "ean": "7794008005237",
-          "eans_asociados": [
-            "7794008005237"
-          ],
-          "producto": "Libro Actividades Transportes Tapimovil",
-          "rubro": "Librería y Papelería > Libros y Revistas",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008005237": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/chubby-puppies-friends-7797630567241-1m6sw/",
-          "ean": "7797630567241",
-          "eans_asociados": [
-            "7797630567241"
-          ],
-          "producto": "Set de campamento Sping Master cachorro grande y pequeño",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797630567241": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/masa-pizza-duravit-7792435007251/",
-          "ean": "7792435007251",
-          "eans_asociados": [
-            "7792435007251"
-          ],
-          "producto": "Masa Duravit Pizza Party",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792435007251": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/4-en-linea-gabbys-dollhouse-7794008009808-1umkv/",
-          "ean": "7794008009808",
-          "eans_asociados": [
-            "7794008009808"
-          ],
-          "producto": "Mini Puzzle Chiquititas Mini Articulo Ii Chi00980",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008009808": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/mi-diario-secreto-stitch-7794008001048/",
-          "ean": "7794008001048",
-          "eans_asociados": [
-            "7794008001048"
-          ],
-          "producto": "Diario Secreto Stitch Tapimovil",
-          "rubro": "Librería y Papelería > Escritura y Útiles",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008001048": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/mesa-de-actividades-12-meses-7792745051524-1r8wo/",
-          "ean": "7792745051524",
-          "eans_asociados": [
-            "7792745051524"
-          ],
-          "producto": "Mesa De Actividades De Bebe F5152-s/e",
-          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792745051524": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/reloj-pulsera-merlina-7794008012754/",
-          "ean": "7794008012754",
-          "eans_asociados": [
-            "7794008012754"
-          ],
-          "producto": "Reloj Digital Merlina Nevermore Academy",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008012754": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/puzzle-princesas-120-pzs-7794008073304/",
-          "ean": "7794008073304",
-          "eans_asociados": [
-            "7794008073304"
-          ],
-          "producto": "Rompecabezas 120 Piezas. Princesas Tapimovil",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794008073304": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/la-carrera-de-vivir-top-toys-7796819009046-pouh0/",
-          "ean": "7796819009046",
-          "eans_asociados": [
-            "7796819009046"
-          ],
-          "producto": "Juego De Mesa La Carrera De Vivir Errekaese",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796819009046": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.flyingkites.com.ar/productos/crisis-el-mundo-en-juego-top-toys-7796819008001-suhir/",
-          "ean": "7796819008001",
-          "eans_asociados": [
-            "7796819008001"
-          ],
-          "producto": "Juego De Mesa Top Toys Caja 1 Un",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Visible EAN in product detail page",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7796819008001": {
-              "method": "product_page_visible_ean",
-              "confidence": "medium"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7796785030334",
-          "nombre": "Juego Bucanero Toyco",
-          "marca": "Toyco",
-          "precio": "37000.00",
-          "cat1": "Línea Escolar",
-          "cat2": "",
-          "imagen": "https://dcdn-us.mitiendanube.com/stores/001/865/592/products/img_0841-63ff329b197008bf6e17713749388507-1024-1024.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://www.flyingkites.com.ar/linea-escolar/"
-        ]
       },
       "clasificacion_tienda": "RETAIL"
     },
@@ -330932,6 +331017,512 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "lepanemrosario.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 22,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://lepanemrosario.com.ar/productos/wakas-risoni-de-zanahoria-7798031470574/",
+          "ean": "7798031470574",
+          "producto": "Pasta risoni alubias arroz zanahoria Wakas 300 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/harina-de-lentejas-dicomere-7793323004970/",
+          "ean": "7793323004970",
+          "eans_asociados": [
+            "7793323004970"
+          ],
+          "producto": "Harina De Lentejas Dicomere Sin Tacc 450g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793323004970": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/sr-kefir-sabor-original-7798366550019/",
+          "ean": "7798366550019",
+          "eans_asociados": [
+            "7798366550019"
+          ],
+          "producto": "Jugo Original 870 Ml Sr. Kéfir",
+          "rubro": "Bebidas > Jugos y Saborizadas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798366550019": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/galletitas-smams-chocolate-7798181510014/",
+          "ean": "7798181510014",
+          "eans_asociados": [
+            "7798181510014"
+          ],
+          "producto": "Galletitas de chocolate Smams rellenas 105 g. sin TACC",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798181510014": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/fideos-de-arroz-tradicional-fino-soyarroz-300-gr-7798094170268/",
+          "ean": "7798094170268",
+          "eans_asociados": [
+            "7798094170268"
+          ],
+          "producto": "Fideos Soyarroz sin TACC arroz 300 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798094170268": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/aceite-de-oliva-organico-zuelo-500ml-7791728242720/",
+          "ean": "7791728242720",
+          "eans_asociados": [
+            "7791728242720"
+          ],
+          "producto": "Aceite de oliva Zuelo extra virgen orgánico en botella 500 cc",
+          "rubro": "Almacén > Aceites y Vinagres",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7791728242720": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/galletitas-integrales-de-avena-y-pasas-ceral-7794767789287/",
+          "ean": "7794767789287",
+          "eans_asociados": [
+            "7794767789287"
+          ],
+          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7794767789287": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/mermelada-de-arandanos-el-brocal-7798088960387/",
+          "ean": "7798088960387",
+          "eans_asociados": [
+            "7798088960387"
+          ],
+          "producto": "Mermelada Arándanos X 420 Gr El Brocal",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798088960387": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/galletitas-integra-pocket-cacao-y-chocolate-72-gr-7798343751484/",
+          "ean": "7798343751484",
+          "eans_asociados": [
+            "7798343751484"
+          ],
+          "producto": "Galletitas dulces Integra de cacao y chocolate 72 grs",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798343751484": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/crackers-con-sesamo-negro-lennys-7798181511523/",
+          "ean": "7798181511523",
+          "eans_asociados": [
+            "7798181511523"
+          ],
+          "producto": "Galletitas de Arroz Sabor Sésamo Negro 100 Grs Lenny's",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798181511523": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/barra-laddubar-sabor-arandanos-30g-8904150127483/",
+          "ean": "8904150127483",
+          "eans_asociados": [
+            "8904150127483"
+          ],
+          "producto": "Barra Vegana Arándanos 30 Gr Laddu Bar",
+          "rubro": "Almacén > Cereales y Barritas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "8904150127483": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/mermelada-de-naranja-light-el-brocal-7798088960356/",
+          "ean": "7798088960356",
+          "eans_asociados": [
+            "7798088960356"
+          ],
+          "producto": "Mermelada light de naranja El Brocal 400 g",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798088960356": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/coco-iogo-sabor-frutilla-7798338250145/",
+          "ean": "7798338250145",
+          "eans_asociados": [
+            "7798338250145"
+          ],
+          "producto": "Alim Base Coco Cocoiogo Fru S/azu 160g",
+          "rubro": "Frescos y Lácteos > Yogures",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798338250145": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/sal-dietetica-sin-sodio-0-70-gr-7793323002976/",
+          "ean": "7793323002976",
+          "eans_asociados": [
+            "7793323002976"
+          ],
+          "producto": "Sal Diet Sin Sodio Sin Tacc 70 Gr Salusin",
+          "rubro": "Almacén > Aderezos y Condimentos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793323002976": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/fideos-de-arroz-mostacholes-500gr-7730114100077/",
+          "ean": "7730114100077",
+          "eans_asociados": [
+            "7730114100077"
+          ],
+          "producto": "Fideos sin TACC mostacholes Blue Patna 500 g",
+          "rubro": "Almacén > Pastas Secas",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7730114100077": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/mermelada-cuarto-creciente-de-higo-7798083730602/",
+          "ean": "7798083730602",
+          "eans_asociados": [
+            "7798083730602"
+          ],
+          "producto": "Mermelada Stevia Cuarto Creciente Higo X300 G",
+          "rubro": "Almacén > Mermeladas y Dulces",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798083730602": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/chocolate-organico-60-cacao-100-gr-7797897002929/",
+          "ean": "7797897002929",
+          "eans_asociados": [
+            "7797897002929"
+          ],
+          "producto": "Chocolate 60% Cacao 100 Grs Chocolate Colonial",
+          "rubro": "Almacén > Golosinas y Chocolates",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7797897002929": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/whey-protein-7900-chocolate-25g-7798101201169/",
+          "ean": "7798101201169",
+          "eans_asociados": [
+            "7798101201169"
+          ],
+          "producto": "Proteina One Week Gentech Chocolate 175gr",
+          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798101201169": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/lennys-crackers-sal-marina-7798181511516/",
+          "ean": "7798181511516",
+          "eans_asociados": [
+            "7798181511516"
+          ],
+          "producto": "Galletitas crackers sal marina Lennys 100 grs",
+          "rubro": "Almacén > Galletitas y Bizcochos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798181511516": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/queso-cottage-kay-250-gr-7798432770082/",
+          "ean": "7798432770082",
+          "eans_asociados": [
+            "7798432770082"
+          ],
+          "producto": "Queso Cottage Kay 250g",
+          "rubro": "Frescos y Lácteos > Quesos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7798432770082": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/harina-de-arroz-dicomere-1-kg-7793323004079/",
+          "ean": "7793323004079",
+          "eans_asociados": [
+            "7793323004079"
+          ],
+          "producto": "Harina de arroz Dicomere paquete 1000 g",
+          "rubro": "Almacén > Harinas y Rebozadores",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793323004079": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://lepanemrosario.com.ar/productos/soja-texturizada-dicomere-350-gr-7793323004789/",
+          "ean": "7793323004789",
+          "eans_asociados": [
+            "7793323004789"
+          ],
+          "producto": "Soja texturizada Dicomere paquete 350 g",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7793323004789": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "7798031470574",
+          "nombre": "WAKAS RISONI DE ZANAHORIA",
+          "marca": "WAKAS",
+          "precio": "6500",
+          "cat1": "Alacena",
+          "cat2": "Arroces y pastas secas",
+          "imagen": "https://dcdn-us.mitiendanube.com/stores/008/173/726/products/caja-de-risoni-con-zanahoria-y-proteana-64395b94174bb376d117968750245777-480-0.webp"
+        },
+        "urls_categorias_muestra": [
+          "https://lepanemrosario.com.ar/almacen1/",
+          "https://lepanemrosario.com.ar/almacen1/arroces-hzn6a/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "marybe.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 21,
@@ -333148,490 +333739,6 @@
           "/hogar-y-jardin/",
           "/hogar-y-jardin/colchones-y-sommiers/",
           "/hogar-y-jardin/colchones-y-sommiers/colchones/"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "lepanemrosario.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 21,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://lepanemrosario.com.ar/productos/wakas-risoni-de-zanahoria-7798031470574/",
-          "ean": "7798031470574",
-          "producto": "Pasta risoni alubias arroz zanahoria Wakas 300 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/harina-de-lentejas-dicomere-7793323004970/",
-          "ean": "7793323004970",
-          "eans_asociados": [
-            "7793323004970"
-          ],
-          "producto": "Harina De Lentejas Dicomere Sin Tacc 450g",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793323004970": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/sr-kefir-sabor-original-7798366550019/",
-          "ean": "7798366550019",
-          "eans_asociados": [
-            "7798366550019"
-          ],
-          "producto": "Jugo Original 870 Ml Sr. Kéfir",
-          "rubro": "Bebidas > Jugos y Saborizadas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798366550019": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/galletitas-smams-chocolate-7798181510014/",
-          "ean": "7798181510014",
-          "eans_asociados": [
-            "7798181510014"
-          ],
-          "producto": "Galletitas de chocolate Smams rellenas 105 g. sin TACC",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798181510014": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/fideos-de-arroz-tradicional-fino-soyarroz-300-gr-7798094170268/",
-          "ean": "7798094170268",
-          "eans_asociados": [
-            "7798094170268"
-          ],
-          "producto": "Fideos Soyarroz sin TACC arroz 300 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798094170268": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/aceite-de-oliva-organico-zuelo-500ml-7791728242720/",
-          "ean": "7791728242720",
-          "eans_asociados": [
-            "7791728242720"
-          ],
-          "producto": "Aceite de oliva Zuelo extra virgen orgánico en botella 500 cc",
-          "rubro": "Almacén > Aceites y Vinagres",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7791728242720": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/galletitas-integrales-de-avena-y-pasas-ceral-7794767789287/",
-          "ean": "7794767789287",
-          "eans_asociados": [
-            "7794767789287"
-          ],
-          "producto": "Galletitas integral Ceral de avena y pasas 180 g",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7794767789287": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/mermelada-de-arandanos-el-brocal-7798088960387/",
-          "ean": "7798088960387",
-          "eans_asociados": [
-            "7798088960387"
-          ],
-          "producto": "Mermelada Arándanos X 420 Gr El Brocal",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798088960387": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/galletitas-integra-pocket-cacao-y-chocolate-72-gr-7798343751484/",
-          "ean": "7798343751484",
-          "eans_asociados": [
-            "7798343751484"
-          ],
-          "producto": "Galletitas dulces Integra de cacao y chocolate 72 grs",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798343751484": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/crackers-con-sesamo-negro-lennys-7798181511523/",
-          "ean": "7798181511523",
-          "eans_asociados": [
-            "7798181511523"
-          ],
-          "producto": "Galletitas de Arroz Sabor Sésamo Negro 100 Grs Lenny's",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798181511523": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/barra-laddubar-sabor-arandanos-30g-8904150127483/",
-          "ean": "8904150127483",
-          "eans_asociados": [
-            "8904150127483"
-          ],
-          "producto": "Barra Vegana Arándanos 30 Gr Laddu Bar",
-          "rubro": "Almacén > Cereales y Barritas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "8904150127483": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/mermelada-de-naranja-light-el-brocal-7798088960356/",
-          "ean": "7798088960356",
-          "eans_asociados": [
-            "7798088960356"
-          ],
-          "producto": "Mermelada light de naranja El Brocal 400 g",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798088960356": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/coco-iogo-sabor-frutilla-7798338250145/",
-          "ean": "7798338250145",
-          "eans_asociados": [
-            "7798338250145"
-          ],
-          "producto": "Alim Base Coco Cocoiogo Fru S/azu 160g",
-          "rubro": "Frescos y Lácteos > Yogures",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798338250145": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/sal-dietetica-sin-sodio-0-70-gr-7793323002976/",
-          "ean": "7793323002976",
-          "eans_asociados": [
-            "7793323002976"
-          ],
-          "producto": "Sal Diet Sin Sodio Sin Tacc 70 Gr Salusin",
-          "rubro": "Almacén > Aderezos y Condimentos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793323002976": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/fideos-de-arroz-mostacholes-500gr-7730114100077/",
-          "ean": "7730114100077",
-          "eans_asociados": [
-            "7730114100077"
-          ],
-          "producto": "Fideos sin TACC mostacholes Blue Patna 500 g",
-          "rubro": "Almacén > Pastas Secas",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7730114100077": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/mermelada-cuarto-creciente-de-higo-7798083730602/",
-          "ean": "7798083730602",
-          "eans_asociados": [
-            "7798083730602"
-          ],
-          "producto": "Mermelada Stevia Cuarto Creciente Higo X300 G",
-          "rubro": "Almacén > Mermeladas y Dulces",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798083730602": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/chocolate-organico-60-cacao-100-gr-7797897002929/",
-          "ean": "7797897002929",
-          "eans_asociados": [
-            "7797897002929"
-          ],
-          "producto": "Chocolate 60% Cacao 100 Grs Chocolate Colonial",
-          "rubro": "Almacén > Golosinas y Chocolates",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7797897002929": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/whey-protein-7900-chocolate-25g-7798101201169/",
-          "ean": "7798101201169",
-          "eans_asociados": [
-            "7798101201169"
-          ],
-          "producto": "Proteina One Week Gentech Chocolate 175gr",
-          "rubro": "Farmacia y Salud > Vitaminas y Suplementos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798101201169": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/lennys-crackers-sal-marina-7798181511516/",
-          "ean": "7798181511516",
-          "eans_asociados": [
-            "7798181511516"
-          ],
-          "producto": "Galletitas crackers sal marina Lennys 100 grs",
-          "rubro": "Almacén > Galletitas y Bizcochos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798181511516": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/queso-cottage-kay-250-gr-7798432770082/",
-          "ean": "7798432770082",
-          "eans_asociados": [
-            "7798432770082"
-          ],
-          "producto": "Queso Cottage Kay 250g",
-          "rubro": "Frescos y Lácteos > Quesos",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7798432770082": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://lepanemrosario.com.ar/productos/harina-de-arroz-dicomere-1-kg-7793323004079/",
-          "ean": "7793323004079",
-          "eans_asociados": [
-            "7793323004079"
-          ],
-          "producto": "Harina de arroz Dicomere paquete 1000 g",
-          "rubro": "Almacén > Harinas y Rebozadores",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7793323004079": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "json_ld",
-        "campos_detectados": {
-          "ean": "7798031470574",
-          "nombre": "WAKAS RISONI DE ZANAHORIA",
-          "marca": "WAKAS",
-          "precio": "6500",
-          "cat1": "Alacena",
-          "cat2": "Arroces y pastas secas",
-          "imagen": "https://dcdn-us.mitiendanube.com/stores/008/173/726/products/caja-de-risoni-con-zanahoria-y-proteana-64395b94174bb376d117968750245777-480-0.webp"
-        },
-        "urls_categorias_muestra": [
-          "https://lepanemrosario.com.ar/almacen1/",
-          "https://lepanemrosario.com.ar/almacen1/arroces-hzn6a/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -371226,6 +371333,315 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "cpadistributor.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 13,
+      "ubicaciones_ean_detectadas": [
+        "Meta tag",
+        "Product identifier meta tag",
+        "Script / Variable JS",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://cpadistributor.com/en/toys/90677-pirate-with-crossbow-71795-playmobil-pirates-4008789717955.html",
+          "ean": "4008789717955",
+          "producto": "Playmobil pirata con ballesta",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/es/juguetes/90698-velociraptor-71823-playmobil-dinos-4008789718235.html",
+          "ean": "4008789718235",
+          "eans_asociados": [
+            "4008789718235"
+          ],
+          "producto": "Playmobil velociraptor",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4008789718235": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/en/toys/90698-velociraptor-71823-playmobil-dinosaurs-4008789718235.html",
+          "ean": "4008789718235",
+          "eans_asociados": [
+            "4008789718235"
+          ],
+          "producto": "Playmobil velociraptor",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4008789718235": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/es/juguetes/90696-familia-de-triceratops-71821-playmobil-dinos-4008789718211.html",
+          "ean": "4008789718211",
+          "eans_asociados": [
+            "4008789718211"
+          ],
+          "producto": "Playmobil familia triceratops",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4008789718211": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/en/toys/90696-triceratopus-family-71821-playmobil-dinosaurs-4008789718211.html",
+          "ean": "4008789718211",
+          "eans_asociados": [
+            "4008789718211"
+          ],
+          "producto": "Playmobil familia triceratops",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4008789718211": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/en/toys/85087-my-figures-firemen-action-heroes-71468-playmobil-4008789714688.html",
+          "ean": "4008789714688",
+          "eans_asociados": [
+            "4008789714688"
+          ],
+          "producto": "Playmobil bomberos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4008789714688": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/en/toys/96608-spd-bom-av-figure-with-gear-ast-g2444-hasbro-5010996396655.html",
+          "ean": "5010996396655",
+          "eans_asociados": [
+            "5010996396655"
+          ],
+          "producto": "Personajes spider bom Modelos Surtidos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "5010996396655": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/es/juguetes/96608-figuras-spiderman-bnd-surtidas-g2444-hasbro-5010996396655.html",
+          "ean": "5010996396655",
+          "eans_asociados": [
+            "5010996396655"
+          ],
+          "producto": "Personajes spider bom Modelos Surtidos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "5010996396655": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/en/toys/82473-easy-set-pool-cover-305cm-28021-intex-6941057403946.html",
+          "ean": "6941057403946",
+          "eans_asociados": [
+            "6941057403946"
+          ],
+          "producto": "Cobertor Para Pileta Intex Easy Set 305 Cm 17740/9",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "6941057403946": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/en/toys/90672-playmobil-action-heroes-71824-fire-truck-4008789718242.html",
+          "ean": "4008789718242",
+          "eans_asociados": [
+            "4008789718242"
+          ],
+          "producto": "Playmobil camión de bomberos",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4008789718242": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/es/juguetes/75782-policia-speed-quad-71092-playmobil-4008789710925.html",
+          "ean": "4008789710925",
+          "eans_asociados": [
+            "4008789710925"
+          ],
+          "producto": "Playmobil policía speed quad plb",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "4008789710925": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/es/juguetes/46133-tortuga-hinchable-150x127cm-intex-57524np-6941057457529.html",
+          "ean": "6941057457529",
+          "eans_asociados": [
+            "6941057457529"
+          ],
+          "producto": "Tortuga Marina Inflable Intex",
+          "rubro": "Hogar y Bazar > Jardín y Exteriores",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "6941057457529": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://cpadistributor.com/es/juguetes/97676-mordedor-jirafa-2-en-1-0186336-playgro-9321104863362.html",
+          "ean": "9321104863362",
+          "eans_asociados": [
+            "9321104863362"
+          ],
+          "producto": "Mordillo Jirafa",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "Product identifier meta tag",
+            "Meta tag",
+            "Texto visible HTML",
+            "Script / Variable JS"
+          ],
+          "evidencia_ean": {
+            "9321104863362": {
+              "method": "product_meta_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": null,
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "4008789717955",
+          "nombre": "Pirate with a crossbow",
+          "marca": "Playmobil",
+          "precio": "No detectado en fragmentos",
+          "cat1": "Toys",
+          "cat2": "Pirates",
+          "imagen": "No detectado en fragmentos"
+        },
+        "urls_categorias_muestra": [
+          "https://cpadistributor.com/en/741-educational-and-didactic-toys",
+          "https://cpadistributor.com/en/599-toys",
+          "https://cpadistributor.com/en/870-catalogs-and-consumables"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "pedidomarcas.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 12,
@@ -373669,293 +374085,6 @@
           "https://compraperfumesoriginales.com/productos/marcas",
           "https://compraperfumesoriginales.com/productos/categorias",
           "https://compraperfumesoriginales.com/tienda?category_id=18"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "cpadistributor.com",
-      "plataforma": "PrestaShop",
-      "cantidad_urls_verificadas": 12,
-      "ubicaciones_ean_detectadas": [
-        "Meta tag",
-        "Product identifier meta tag",
-        "Script / Variable JS",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://cpadistributor.com/en/toys/90677-pirate-with-crossbow-71795-playmobil-pirates-4008789717955.html",
-          "ean": "4008789717955",
-          "producto": "Playmobil pirata con ballesta",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/es/juguetes/90698-velociraptor-71823-playmobil-dinos-4008789718235.html",
-          "ean": "4008789718235",
-          "eans_asociados": [
-            "4008789718235"
-          ],
-          "producto": "Playmobil velociraptor",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4008789718235": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/en/toys/90698-velociraptor-71823-playmobil-dinosaurs-4008789718235.html",
-          "ean": "4008789718235",
-          "eans_asociados": [
-            "4008789718235"
-          ],
-          "producto": "Playmobil velociraptor",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4008789718235": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/es/juguetes/90696-familia-de-triceratops-71821-playmobil-dinos-4008789718211.html",
-          "ean": "4008789718211",
-          "eans_asociados": [
-            "4008789718211"
-          ],
-          "producto": "Playmobil familia triceratops",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4008789718211": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/en/toys/90696-triceratopus-family-71821-playmobil-dinosaurs-4008789718211.html",
-          "ean": "4008789718211",
-          "eans_asociados": [
-            "4008789718211"
-          ],
-          "producto": "Playmobil familia triceratops",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4008789718211": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/en/toys/85087-my-figures-firemen-action-heroes-71468-playmobil-4008789714688.html",
-          "ean": "4008789714688",
-          "eans_asociados": [
-            "4008789714688"
-          ],
-          "producto": "Playmobil bomberos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4008789714688": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/en/toys/96608-spd-bom-av-figure-with-gear-ast-g2444-hasbro-5010996396655.html",
-          "ean": "5010996396655",
-          "eans_asociados": [
-            "5010996396655"
-          ],
-          "producto": "Personajes spider bom Modelos Surtidos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "5010996396655": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/es/juguetes/96608-figuras-spiderman-bnd-surtidas-g2444-hasbro-5010996396655.html",
-          "ean": "5010996396655",
-          "eans_asociados": [
-            "5010996396655"
-          ],
-          "producto": "Personajes spider bom Modelos Surtidos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "5010996396655": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/en/toys/82473-easy-set-pool-cover-305cm-28021-intex-6941057403946.html",
-          "ean": "6941057403946",
-          "eans_asociados": [
-            "6941057403946"
-          ],
-          "producto": "Cobertor Para Pileta Intex Easy Set 305 Cm 17740/9",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "6941057403946": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/en/toys/90672-playmobil-action-heroes-71824-fire-truck-4008789718242.html",
-          "ean": "4008789718242",
-          "eans_asociados": [
-            "4008789718242"
-          ],
-          "producto": "Playmobil camión de bomberos",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4008789718242": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/es/juguetes/75782-policia-speed-quad-71092-playmobil-4008789710925.html",
-          "ean": "4008789710925",
-          "eans_asociados": [
-            "4008789710925"
-          ],
-          "producto": "Playmobil policía speed quad plb",
-          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "4008789710925": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://cpadistributor.com/es/juguetes/46133-tortuga-hinchable-150x127cm-intex-57524np-6941057457529.html",
-          "ean": "6941057457529",
-          "eans_asociados": [
-            "6941057457529"
-          ],
-          "producto": "Tortuga Marina Inflable Intex",
-          "rubro": "Hogar y Bazar > Jardín y Exteriores",
-          "ubicacion_ean": [
-            "Product identifier meta tag",
-            "Meta tag",
-            "Texto visible HTML",
-            "Script / Variable JS"
-          ],
-          "evidencia_ean": {
-            "6941057457529": {
-              "method": "product_meta_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": null,
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "4008789717955",
-          "nombre": "Pirate with a crossbow",
-          "marca": "Playmobil",
-          "precio": "No detectado en fragmentos",
-          "cat1": "Toys",
-          "cat2": "Pirates",
-          "imagen": "No detectado en fragmentos"
-        },
-        "urls_categorias_muestra": [
-          "https://cpadistributor.com/en/741-educational-and-didactic-toys",
-          "https://cpadistributor.com/en/599-toys",
-          "https://cpadistributor.com/en/870-catalogs-and-consumables"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -447534,6 +447663,96 @@
       "clasificacion_tienda": "RETAIL"
     },
     {
+      "dominio": "lenceriacatamarca.com.ar",
+      "plataforma": "Tienda Nube",
+      "cantidad_urls_verificadas": 3,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://www.lenceriacatamarca.com.ar/productos/ciudadela-media-3-4-lisa-colegial-algodon-con-lycra-blanco-4730b/",
+          "ean": "7792485530945",
+          "producto": "Media Ciudadela 3/4, Lisa, Alg/lyc T2",
+          "rubro": "Textil y Blanco > Indumentaria y Calzado",
+          "ubicacion_ean": [
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lenceriacatamarca.com.ar/productos/ciudadela-media-3-4-lisa-colegial-algodon-con-lycra-azul-marino-4730azm/",
+          "ean": "7792485530952",
+          "eans_asociados": [
+            "7792485530952"
+          ],
+          "producto": "Media Escolar 3/4 Niños Lisa Algodón Con Lycra",
+          "rubro": "Textil y Blanco > Indumentaria y Calzado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Meta tag",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792485530952": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        },
+        {
+          "url": "https://www.lenceriacatamarca.com.ar/productos/ciudadela-media-3-4-lisa-colegial-algodon-con-lycra-bordo-4730bo/",
+          "ean": "7792485531072",
+          "eans_asociados": [
+            "7792485531072"
+          ],
+          "producto": "Media Escolar Niños 3/4, Lisa, Alg Con L",
+          "rubro": "Textil y Blanco > Indumentaria y Calzado",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "7792485531072": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "html_css",
+        "campos_detectados": {
+          "ean": "7792485530945",
+          "nombre": "CIUDADELA MEDIA 3/4 LISA COLEGIAL ALGODON CON LYCRA BLANCO 4730B",
+          "marca": "CIUDADELA",
+          "precio": "No disponible en fragmentos",
+          "cat1": "INFANTIL / ADOLECENTE",
+          "cat2": "MEDIAS COLEGIALES Y COMUNES",
+          "imagen": "//acdn-us.mitiendanube.com/stores/001/007/046/products/4730-b-2-ab88b6"
+        },
+        "urls_categorias_muestra": [
+          "https://www.lenceriacatamarca.com.ar/infantil-adolecente/",
+          "https://www.lenceriacatamarca.com.ar/infantil-adolecente/medias-colegiales/",
+          "https://www.lenceriacatamarca.com.ar/lenceria-mujer/",
+          "https://www.lenceriacatamarca.com.ar/deportivo1/",
+          "https://www.lenceriacatamarca.com.ar/lenceria-hombre/"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
       "dominio": "hipermascota.com.ar",
       "plataforma": "A medida / Otro",
       "cantidad_urls_verificadas": 2,
@@ -449498,75 +449717,6 @@
           "/tyres/category/summer-tyres.html",
           "/engine/exhaust/catbacks.html",
           "/tools/category/torque-wrenches.html"
-        ]
-      },
-      "clasificacion_tienda": "RETAIL"
-    },
-    {
-      "dominio": "lenceriacatamarca.com.ar",
-      "plataforma": "Tienda Nube",
-      "cantidad_urls_verificadas": 2,
-      "ubicaciones_ean_detectadas": [
-        "JSON-LD (Schema.org)",
-        "JSON-LD Product identifier",
-        "Meta tag",
-        "Texto visible HTML"
-      ],
-      "urls_muestra": [
-        {
-          "url": "https://www.lenceriacatamarca.com.ar/productos/ciudadela-media-3-4-lisa-colegial-algodon-con-lycra-blanco-4730b/",
-          "ean": "7792485530945",
-          "producto": "Media Ciudadela 3/4, Lisa, Alg/lyc T2",
-          "rubro": "Textil y Blanco > Indumentaria y Calzado",
-          "ubicacion_ean": [
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "tiene_precio_visible": true
-        },
-        {
-          "url": "https://www.lenceriacatamarca.com.ar/productos/ciudadela-media-3-4-lisa-colegial-algodon-con-lycra-azul-marino-4730azm/",
-          "ean": "7792485530952",
-          "eans_asociados": [
-            "7792485530952"
-          ],
-          "producto": "Media Escolar 3/4 Niños Lisa Algodón Con Lycra",
-          "rubro": "Textil y Blanco > Indumentaria y Calzado",
-          "ubicacion_ean": [
-            "JSON-LD Product identifier",
-            "JSON-LD (Schema.org)",
-            "Meta tag",
-            "Texto visible HTML"
-          ],
-          "evidencia_ean": {
-            "7792485530952": {
-              "method": "structured_product_identifier",
-              "confidence": "high"
-            }
-          },
-          "tiene_precio_visible": true
-        }
-      ],
-      "analisis_gemini": {
-        "es_tienda_real": true,
-        "motivo_descarte": "",
-        "estrategia_recomendada": "html_css",
-        "campos_detectados": {
-          "ean": "7792485530945",
-          "nombre": "CIUDADELA MEDIA 3/4 LISA COLEGIAL ALGODON CON LYCRA BLANCO 4730B",
-          "marca": "CIUDADELA",
-          "precio": "No disponible en fragmentos",
-          "cat1": "INFANTIL / ADOLECENTE",
-          "cat2": "MEDIAS COLEGIALES Y COMUNES",
-          "imagen": "//acdn-us.mitiendanube.com/stores/001/007/046/products/4730-b-2-ab88b6"
-        },
-        "urls_categorias_muestra": [
-          "https://www.lenceriacatamarca.com.ar/infantil-adolecente/",
-          "https://www.lenceriacatamarca.com.ar/infantil-adolecente/medias-colegiales/",
-          "https://www.lenceriacatamarca.com.ar/lenceria-mujer/",
-          "https://www.lenceriacatamarca.com.ar/deportivo1/",
-          "https://www.lenceriacatamarca.com.ar/lenceria-hombre/"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -512240,6 +512390,58 @@
         "urls_categorias_muestra": [
           "https://groupramirez.com/categoria/acondicionador",
           "https://groupramirez.com/categoria/kit"
+        ]
+      },
+      "clasificacion_tienda": "RETAIL"
+    },
+    {
+      "dominio": "almacenespalacios.com",
+      "plataforma": "PrestaShop",
+      "cantidad_urls_verificadas": 1,
+      "ubicaciones_ean_detectadas": [
+        "JSON-LD (Schema.org)",
+        "JSON-LD Product identifier",
+        "Texto visible HTML"
+      ],
+      "urls_muestra": [
+        {
+          "url": "https://almacenespalacios.com/2323-mordedor-agua-jirafa-jerry.html",
+          "ean": "9321104863362",
+          "eans_asociados": [
+            "9321104863362"
+          ],
+          "producto": "Mordillo Jirafa",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "ubicacion_ean": [
+            "JSON-LD Product identifier",
+            "JSON-LD (Schema.org)",
+            "Texto visible HTML"
+          ],
+          "evidencia_ean": {
+            "9321104863362": {
+              "method": "structured_product_identifier",
+              "confidence": "high"
+            }
+          },
+          "tiene_precio_visible": true
+        }
+      ],
+      "analisis_gemini": {
+        "es_tienda_real": true,
+        "motivo_descarte": "",
+        "estrategia_recomendada": "json_ld",
+        "campos_detectados": {
+          "ean": "9321104863362",
+          "nombre": "MORDEDOR AGUA JIRAFA JERRY",
+          "marca": "PLAYGRO",
+          "precio": "5.95",
+          "cat1": "PRIMERA INFANCIA HASTA 3 AÑOS",
+          "cat2": "",
+          "imagen": "https://almacenespalacios.com/3985-home_default/mordedor-agua-jirafa-jerry.jpg"
+        },
+        "urls_categorias_muestra": [
+          "https://almacenespalacios.com/35-didactico-y-educativos",
+          "https://almacenespalacios.com/productos-rebajados"
         ]
       },
       "clasificacion_tienda": "RETAIL"
@@ -1360041,6 +1360243,337 @@
       ],
       "evidencia_ean": {
         "7798112162404": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://bixoto.com/es/p/playgro-mordedor-jirafa-2-en-1-b144lpx429",
+      "dominio": "bixoto.com",
+      "dominio_raiz": "bixoto.com",
+      "ean_buscado": "9321104863362",
+      "producto_referencia": "Mordillo Jirafa",
+      "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "A medida / Otro",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9321104863362"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9321104863362",
+          "producto": "Mordillo Jirafa",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9321104863362": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://almacenespalacios.com/2323-mordedor-agua-jirafa-jerry.html",
+      "dominio": "almacenespalacios.com",
+      "dominio_raiz": "almacenespalacios.com",
+      "ean_buscado": "9321104863362",
+      "producto_referencia": "Mordillo Jirafa",
+      "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9321104863362"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9321104863362",
+          "producto": "Mordillo Jirafa",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9321104863362": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://cpadistributor.com/es/juguetes/97676-mordedor-jirafa-2-en-1-0186336-playgro-9321104863362.html",
+      "dominio": "cpadistributor.com",
+      "dominio_raiz": "cpadistributor.com",
+      "ean_buscado": "9321104863362",
+      "producto_referencia": "Mordillo Jirafa",
+      "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Product identifier meta tag",
+        "Meta tag",
+        "Texto visible HTML",
+        "Script / Variable JS"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "9321104863362"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "9321104863362",
+          "producto": "Mordillo Jirafa",
+          "rubro": "Bebés y Maternidad > Juguetes de Primera Infancia",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Product identifier meta tag"
+            ],
+            "confidence": "high",
+            "method": "product_meta_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "9321104863362": {
+          "method": "product_meta_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://lepanemrosario.com.ar/productos/soja-texturizada-dicomere-350-gr-7793323004789/",
+      "dominio": "lepanemrosario.com.ar",
+      "dominio_raiz": "lepanemrosario.com.ar",
+      "ean_buscado": "7793323004789",
+      "producto_referencia": "Soja texturizada Dicomere paquete 350 g",
+      "rubro": "Almacén > Arroz, Legumbres y Secos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793323004789"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793323004789",
+          "producto": "Soja texturizada Dicomere paquete 350 g",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793323004789": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://matchalife.ar/product/dicomere-dicomere-soja-texturizado-350/",
+      "dominio": "matchalife.ar",
+      "dominio_raiz": "matchalife.ar",
+      "ean_buscado": "7793323004789",
+      "producto_referencia": "Soja texturizada Dicomere paquete 350 g",
+      "rubro": "Almacén > Arroz, Legumbres y Secos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "WooCommerce",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7793323004789"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7793323004789",
+          "producto": "Soja texturizada Dicomere paquete 350 g",
+          "rubro": "Almacén > Arroz, Legumbres y Secos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7793323004789": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://www.flyingkites.com.ar/productos/juego-de-masas-la-granja-de-zenon-7794008006456-2p7ql/",
+      "dominio": "www.flyingkites.com.ar",
+      "dominio_raiz": "flyingkites.com.ar",
+      "ean_buscado": "7794008006456",
+      "producto_referencia": "Set De Masas La Granja De Zenón Tapimovil",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Meta tag",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794008006456"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794008006456",
+          "producto": "Set De Masas La Granja De Zenón Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794008006456": {
+          "method": "structured_product_identifier",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "url": "https://tienda.jugueteriaploppy.com.ar/masas-varias/809645-lcg00645-set-de-masas-y-moldes-3d-granja-del-zenon.html",
+      "dominio": "tienda.jugueteriaploppy.com.ar",
+      "dominio_raiz": "jugueteriaploppy.com.ar",
+      "ean_buscado": "7794008006456",
+      "producto_referencia": "Set De Masas La Granja De Zenón Tapimovil",
+      "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "Visible EAN in product detail page",
+        "Texto visible HTML"
+      ],
+      "plataforma": "PrestaShop",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7794008006456"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7794008006456",
+          "producto": "Set De Masas La Granja De Zenón Tapimovil",
+          "rubro": "Juguetería y Tiempo Libre > Juguetes y Juegos",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "Visible EAN in product detail page"
+            ],
+            "confidence": "medium",
+            "method": "product_page_visible_ean"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7794008006456": {
+          "method": "product_page_visible_ean",
+          "confidence": "medium"
+        }
+      }
+    },
+    {
+      "url": "https://www.lenceriacatamarca.com.ar/productos/ciudadela-media-3-4-lisa-colegial-algodon-con-lycra-bordo-4730bo/",
+      "dominio": "www.lenceriacatamarca.com.ar",
+      "dominio_raiz": "lenceriacatamarca.com.ar",
+      "ean_buscado": "7792485531072",
+      "producto_referencia": "Media Escolar Niños 3/4, Lisa, Alg Con L",
+      "rubro": "Textil y Blanco > Indumentaria y Calzado",
+      "ean_presente_en_html": true,
+      "ubicacion_ean": [
+        "JSON-LD Product identifier",
+        "JSON-LD (Schema.org)",
+        "Texto visible HTML"
+      ],
+      "plataforma": "Tienda Nube",
+      "tiene_precio_visible": true,
+      "http_status": 200,
+      "eans_asociados": [
+        "7792485531072"
+      ],
+      "relaciones_ean": [
+        {
+          "ean": "7792485531072",
+          "producto": "Media Escolar Niños 3/4, Lisa, Alg Con L",
+          "rubro": "Textil y Blanco > Indumentaria y Calzado",
+          "evidencia": {
+            "valid": true,
+            "locations": [
+              "JSON-LD Product identifier"
+            ],
+            "confidence": "high",
+            "method": "structured_product_identifier"
+          }
+        }
+      ],
+      "evidencia_ean": {
+        "7792485531072": {
           "method": "structured_product_identifier",
           "confidence": "high"
         }
