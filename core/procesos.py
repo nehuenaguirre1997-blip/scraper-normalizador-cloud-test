@@ -233,6 +233,8 @@ def obtener_scrapers_activos() -> Dict[str, int]:
 
         if cambio or len(activos) != len(registrados):
             _guardar_pids_disco(activos)
+        if not activos and len(registrados) > 0:
+            print("[CRITICO] Todos los scrapers registrados en disco han muerto.", flush=True)
     return activos
 
 
